@@ -1,0 +1,41 @@
+id,name,text,trans
+1004001001010010,恋鐘,ねぇねぇー、プロデューサーにもなんか夢ってあると？,"Hei hei, apakah ada sesuatu yang kamu impikan, 
+Produser?"
+0000000000000,プロデューサー,夢か……恋鐘の夢はアイドルだって言ってたよな,"Mimpi... 
+Kamu pernah menyebut mimpimu adalah menjadi idol."
+1004001001010020,恋鐘,"うん！　うち、アイドルになるんがずっと夢で
+それが叶って今はばり嬉しかばい！","Iya! Aku selalu bermimpi menjadi idol, jadi aku sangat 
+senang itu menjadi kenyataan!"
+0000000000000,プロデューサー,（俺の叶えたい夢か……そうだな……）,(Mimpi yang kuinginkan... mari kita lihat...)
+select,,"恋鐘を業界一の
+アイドルにする","Untuk menjadikan Kogane
+idol terbaik
+di industri ini"
+select,,"プロデューサーを
+ずっと続ける","Untuk terus
+menjadi Produser"
+select,,"アイドル事務所を
+自分で作る","Untuk membentuk agensiku
+idol sendiri"
+1004001001010030,恋鐘,"んふふー、ありがとー！　うちもプロデューサーが
+業界一のプロデューサーって呼ばれるように頑張るばい！","Mheheー, makasihー! Aku akan berusaha sebaik mungkin supaya kamu 
+disebut produser terbaik di industri ini juga!"
+1004001001010040,恋鐘,"ドーンと大船に乗ったつもりでおってね！
+プロデューサー！","Jadi tenang saja dan andalkan aku, ya! Produser!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, itu berjalan sangat baik.)"
+1004001001010050,恋鐘,"おー、やっぱりそうなん？
+うちと一緒やねー！","Ohー, begitu ya? 
+Bersama denganku, ya!"
+1004001001010060,恋鐘,"うちもずーっとアイドル続けていきたかばい！
+もちろん、プロデューサーと一緒に！","Aku juga ingin terus menjadi idol! 
+Tentu saja, itu bersama denganmu!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa itu berjalan baik-baik saja.)"
+1004001001010070,恋鐘,"おおー、社長になるってことかー
+それはでっかい夢やね！","Oooh... seperti menjadi presiden perusahaanmu sendiriー? 
+Itu mimpi yang besar!"
+1004001001010080,恋鐘,"ばってん……プロデューサーが
+うちのプロデューサーじゃなくなるのは寂しかねー……","Tapi kalau begitu... aku akan kesepian kalau Produser tidak bisa menjadi 
+produserku lagiー..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/100400100101.json,,
+Translator,Batsu,,
