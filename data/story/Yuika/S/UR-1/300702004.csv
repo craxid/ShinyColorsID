@@ -1,0 +1,41 @@
+id,name,text,trans
+3007020040010,結華,プロデューサー、いるー？,Produser-san? Ada di sana?
+0000000000000,プロデューサー,"おお、結華か
+いるよ。どうぞ","Oh, Yuika?
+Aku di sini, iya. Masuklah."
+3007020040020,結華,はーい,Okaaay～
+0000000000000,プロデューサー,どうかしたか？,Ada perlu apa?
+3007020040030,結華,"や、着替えみんなより先に終わったからさ
+このあとのこともっかい確認しとこうと思って","Nggak, aku baru selesai ganti baju duluan dari yang lain
+jadi aku pikir aku mau cek dulu
+apa yang ada di depan."
+3007020040040,結華,変わりない？,"Nggak ada yang berubah, kan?"
+0000000000000,プロデューサー,"ああ
+特に変更点は聞いてないよ","Iya, aku belum dengar ada perubahan."
+3007020040050,結華,おっけーありがと,"Oke, makasih."
+0000000000000,プロデューサー,おう,Hmm.
+3007020040060,結華,……ところでＰたん,"Ngomong-ngomong, P-tan……"
+0000000000000,プロデューサー,うん？,Iya?
+3007020040070,結華,"三峰に他に何か
+言うことないです？","Kamu nggak ada yang mau
+bilang ke Mitsumine?"
+0000000000000,プロデューサー,"他に……
+ああ","Ada……
+Ada."
+0000000000000,プロデューサー,結華は黒うさぎなんだな,"""Jadi Yuika kelinci hitamnya, ya."""
+3007020040080,結華,そうだけどそうじゃないー！,Ayo dong! Ikuti naskahnya!
+0000000000000,プロデューサー,ははっ,Haha!
+0000000000000,プロデューサー,"冗談だよ
+衣装、よく似合ってる","Cuma bercanda.
+""Kostumnya cocok banget buatmu."""
+3007020040090,結華,最初からそれ言って！,Dari awal bilang gitu dong!
+3007020040091,結華＆プロデューサー,──ふふふっ,──Hahaha!
+3007020040100,結華,意地悪めー,Kamu jahat banget!
+0000000000000,プロデューサー,"試すような言い方するのは
+意地悪じゃないのか？","Bukannya mencoba mengujiku seperti itu membuat
+KAMU yang jahat?"
+3007020040110,結華,今のがもう意地悪な返しじゃん！,Lihat siapa yang jahat sekarang!
+3007020040111,結華＆プロデューサー,──,──
+3007020040112,結華＆プロデューサー,──あははっ,──Ahahaha!
+info,produce_events/300702004.json,,
+Translator,Lewdacriz,,
