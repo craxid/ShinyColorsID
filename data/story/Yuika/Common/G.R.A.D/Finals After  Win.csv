@@ -1,0 +1,38 @@
+id,name,text,trans
+0000000000000,プロデューサー,おかえり、結華,"Selamat datang kembali, Yuika."
+6007003080010,結華,──……ただいま、プロデューサー,"Aku pulang, Produser!"
+6007003080020,結華,"どうでした～？
+プロデューサー自慢のアイドルの出来ばえは","Gimaaana～?
+Ada yang mau kamu katakan ke idol kebanggaanmu ini?"
+0000000000000,プロデューサー,俺としては、逆に聞きたい気持ちなんだけどな,Aku justru mau nanya pendapatmu soal dia.
+6007003080030,結華,え？,Hah?
+0000000000000,プロデューサー,"──アイドル好きの、三峰結華さん
+俺の自慢のアイドルのステージは、どうでした？","──Mitsumine Yuika-san, sebagai penggemar idol bersertifikat,
+gimana penampilan bintangku di panggung hari ini?"
+6007003080040,結華,ちょっ──,Tunggu──
+6007003080050,結華,……～～～～っ,……～ ～ ～ ～ ～
+6007003080060,結華,"──……まだ直さなきゃいけないところは多いと思います
+ミスだってなかったわけじゃない","──……Dia masih banyak yang harus diperbaiki.
+Bukan penampilan yang sempurna juga sih."
+0000000000000,プロデューサー,ほう,Hoh.
+6007003080070,結華,"～～っでも、まぁ……！
+頑張るぞって気合いは一番だったんじゃないです……？！","～～Tapi……! Kalau ngomongin siapa
+yang paling semangat di sana, itu dia banget,
+kan?!"
+0000000000000,プロデューサー,"なるほど、ありがとうございます
+……じゃあ","Begitu ya, makasih udah ngebelain dia.
+……Kalau begitu……"
+0000000000000,プロデューサー,そういううちのアイドルのこと、どう思われます？,"Boleh dong ceritain pendapatmu soal idol YANG
+INI?"
+6007003080080,結華,はあっ……！？,Haaa?!
+0000000000000,プロデューサー,ぜひ聞かせてください,Kami dengan senang hati mendengarkanmu.
+6007003080090,結華,あーーーーっ、も～～～～……！,"Aaaah, apaan sih?!"
+6007003080100,結華,"……………………悪くないと思いますっ！
+これで満足！？　っていうか限界！","……Menurutku dia nggak jelek-jelek amat! Nah!
+Puas sekarang?! Itu aja yang kamu dapet!"
+0000000000000,プロデューサー,"はは、うん
+ありがとう、結華","Haha! Oke, oke……!
+Makasih, Yuika!"
+6007003080110,結華,……お礼言われる意味、わかんないから……,……Aku nggak ngerti kenapa kamu berterima kasih soal itu……
+info,produce_events/600700308.json,,
+Translator,Lewdacriz,,
