@@ -1,0 +1,161 @@
+id,name,text,trans
+2023005040010,雛菜,…………,......
+2023005040020,雛菜,…………！,......!
+2023005040030,雛菜,"へ～……？
+なんか爆発した～……？","Hmm～?
+Ada yang meledak...?"
+2023005040040,雛菜,"あ～……
+ミニトマト入ってたのか～～～","Ahh...
+Ternyata ada tomat ceri di dalamnya......"
+2023005040050,雛菜,失敗～…………,Gagal total......
+0,プロデューサー,──雛菜、大丈夫か……？,"—Hinana, kamu tidak apa-apa...?"
+0,プロデューサー,"なんか、破裂するみたいな
+音がしたけど……",Kedengarannya seperti ada ledakan dari sini...
+2023005040060,雛菜,"あは～
+プロデューサー、聞こえた～？","Aha～
+Kamu mendengarnya, Produser?"
+2023005040070,雛菜,"お弁当チンしてたら
+ミニトマトが爆発しちゃった～！","Hinana lagi menghangatkan makan
+siangnya lalu tomat cerinya meledak～!"
+0,プロデューサー,"ああ……
+何かと思ったらそういうことか","Ahh...
+Sempat khawatir sebentar tadi."
+2023005040080,雛菜,"ごめんね～？
+電子レンジ、ちょっと汚れちゃったかも","Maaf, microwave-nya mungkin agak kotor sekarang～"
+2023005040090,雛菜,でも、たぶん壊れてないよ～？,"Tapi mungkin tidak rusak, kok～?"
+0,プロデューサー,"ああ、それはいいんだ
+……怪我とかしてないか？","Iya, itu tidak masalah.
+Kamu tidak terluka atau apa, kan...?"
+2023005040100,雛菜,"うん～！
+雛菜は平気だけど……","Iya～! Hinana baik-baik saja, tapi..."
+2023005040110,雛菜,"ママに作ってもらった
+ユアクマちゃんのキャラ弁",Bento YourKuma yang dibuatkan Mama...
+2023005040120,雛菜,なんかすごいことになっちゃった～,...sekarang bentuknya jadi aneh banget～!
+0,プロデューサー,"おお……
+これは、ちょっとした惨劇だな……","Wah...
+Itu memang kelihatan menyedihkan......"
+2023005040130,雛菜,あは～……,...Aha～
+2023005040140,雛菜,"こんなことになるなら
+先に写真撮っておけばよかったな～","Andai Hinana tahu akan meledak seperti
+ini, dia pasti sudah memotretnya lebih dulu～"
+2023005040150,雛菜,あ、でもママが撮ってるか～,"Oh, Mama mungkin sudah memotretnya～!"
+0,プロデューサー,……………,......
+0,プロデューサー,──雛菜,—Hinana.
+2023005040160,雛菜,ん～？,Hmm～
+0,プロデューサー,"こんな時に言うのも
+なんなんだけどさ","Mungkin aneh membuka topik ini sekarang, tapi..."
+2023005040170,雛菜,"へ～？
+何～？","Hmm～?
+Ada apa～?"
+0,プロデューサー,"この間、断った方の仕事
+ずっと、なんとかならないか交渉してて","Soal tawaran pekerjaan yang kita tolak waktu itu.
+Aku sudah berusaha menegosiasikannya dengan klien..."
+0,プロデューサー,"……それで、別日でやらせて
+もらえることになりそうなんだ","...Dan sepertinya kamu akan bisa melakukan
+pekerjaan itu di tanggal yang berbeda."
+2023005040180,雛菜,"……！
+すごい、ほんとに～？","......!
+Wah, benarkah～?!"
+0,プロデューサー,"ああ
+でも、この間雛菜にも見てもらった通り","Iya, dan seperti yang kamu lihat
+di materi waktu kita membahas ini..."
+0,プロデューサー,その仕事の内容っていうのが──……,Pekerjaannya akan tentang—
+2023005040190,雛菜,"お料理系でしょ～？
+雛菜ちゃんと覚えてるよ～","Masak-masak, kan?
+Hinana ingat, kok～"
+0,プロデューサー,…………そうなんだ,...Begitu ya.
+2023005040200,雛菜,"あは～
+そんな顔しなくても大丈夫だよ～","Aha～
+Tidak usah pasang wajah muram begitu～"
+2023005040210,雛菜,"今日はミニトマトが入ってるの知らなくて
+そのままチンしちゃったけど","Kebetulan saja Hinana memasukkan makan siangnya ke
+microwave tanpa tahu ada
+tomat ceri di dalamnya, tapi..."
+2023005040220,雛菜,普段は爆発させたりとかしないから！,"Hinana biasanya tidak meledakkan
+apa pun, jadi tenang saja～!"
+0,プロデューサー,……そうか,......Begitu ya.
+0,プロデューサー,"それなら雛菜
+この仕事、挑戦してくれるか？","Kalau begitu, apa kamu tetap
+ingin menerima tawarannya, Hinana?"
+2023005040230,雛菜,いいよ、やる～～～！,"Tentu～
+Hinana akan melakukannya～!"
+0,プロデューサー,"はは……
+相変わらずの即決っぷりだな","Haha...
+Pengambilan keputusan secepat kilat seperti biasa."
+2023005040240,雛菜,うん～！,Betul sekali～!
+2023005040250,雛菜,"だって、いつでも雛菜がしあわせ～って
+思える方を選ぶんだもん","Soalnya Hinana selalu memutuskan berdasarkan
+apa yang akan membuatnya paling bahagia～"
+2023005040260,雛菜,"そんなの、
+プロデューサーも知ってたでしょ？","Kamu sudah tahu
+itu, kan, Produser～?"
+select,,"ああ、
+そうだな","Iya,
+benar juga."
+select,,"うん、
+楽しみだな","Iya, sekarang
+aku tidak sabar
+menantikannya."
+select,,"よし、
+頑張ろうな","Baiklah,
+ayo lakukan
+yang terbaik!"
+0,プロデューサー,"あの時は、どっちかを
+選ばせる形になっちゃったけど","Waktu itu memang aku harus
+membuatmu memilih salah satu, tapi..."
+0,プロデューサー,"でも、雛菜は
+本当は両方やりたいって言ってくれてたからさ","Kamu memang bilang ingin melakukan
+kedua pekerjaan itu, jadi..."
+0,プロデューサー,だから、粘って交渉してよかったよ,Aku senang sudah bersikeras dan semuanya berakhir baik.
+2023005040270,雛菜,"うん～
+ありがとう、プロデューサー","Iya～
+Makasih banyak, Produser～!"
+2023005040280,雛菜,"前にこのキッチン紹介した時に
+料理してるところ見たい～ってコメントもあったし","Ada komentar waktu tur dapur dulu yang
+bilang ingin melihat Hinana memasak, jadi..."
+2023005040290,雛菜,"みんなも、きっと
+楽しいと思うな～","Hinana yakin itu akan membuat
+semua orang senang juga～!"
+0,プロデューサー,"……そうだな
+俺も楽しみだよ","......Benar.
+Aku juga tidak sabar menantikannya."
+2023005040300,雛菜,"そうだね～
+何作るんだろう～","Iya～
+Kira-kira Hinana akan disuruh masak apa ya～?"
+0,プロデューサー,"雛菜は何か
+得意な料理とかあるのか？","Apa kamu punya masakan andalan, Hinana?"
+2023005040310,雛菜,"へ～？
+ん～……","Hah～?
+Hmmmm..."
+2023005040320,雛菜,"雛菜、普段あんまり
+お料理ってしないけど～","Hinana tidak terlalu sering memasak, tapi..."
+2023005040330,雛菜,"でも、レシピ見れば
+大体できると思うな～！","Hinana rasa dia bisa memasak hampir
+apa pun asal mengikuti resep～!"
+0,プロデューサー,え…………！,Hah......?!
+2023005040340,雛菜,"あは～
+やってみないとわかんないけど～","Aha～ Tidak akan tahu kalau Hinana
+tidak mencobanya sungguhan, sih～"
+2023005040350,雛菜,楽しみだね～？,"Kedengarannya seru, kan～?"
+0,プロデューサー,"出るって決めたからには
+……楽しく、しあわせにさ","Karena kamu sudah memutuskan untuk melakukannya...
+Ayo lakukan dengan cara yang seru dan bahagia."
+2023005040360,雛菜,"うん～！
+そうだよね～","Iya～!
+Benar juga～"
+2023005040370,雛菜,"雛菜、普段は
+お料理ってしないけど～","Hinana biasanya tidak memasak, tapi～"
+2023005040380,雛菜,"でも、食べるのはすきだから
+作るのもすきになる気がする！","Hinana suka makan, jadi pasti
+dia juga akan suka memasak～!"
+0,プロデューサー,え…………！,Hah......?!
+2023005040390,雛菜,"でも、作るの担当より
+食べるの担当のほうがしあわせかも～","Tapi Hinana mungkin akan lebih bahagia kalau
+dia yang makan, bukan yang memasak, sih～"
+2023005040400,雛菜,本番は作ったやつ、食べられるのかな～？,"Kira-kira Hinana boleh makan
+hasil masakannya di lokasi nanti～?"
+2023005040410,雛菜,"あは～
+楽しみだね、プロデューサー","Aha～
+Kedengarannya seru kan, Produser～?"
+info,produce_events/202300504.json,,
+Translator,pygoscelis,,
