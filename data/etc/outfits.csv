@@ -1,10 +1,10 @@
 text,trans
-白いツバサ,White Wing 
-ビヨンドザブルースカイ,Beyond the Blue Sky
-オーバーキャストモノクローム,Overcast Monochrome
-サンセットスカイパッセージ,Sunset Sky Passage
+白いツバサ,Sayap Putih
+ビヨンドザブルースカイ,Di Balik Langit Biru
+オーバーキャストモノクローム,Monokrom Mendung
+サンセットスカイパッセージ,Lintasan Langit Senja
 ユナイトバースプラネタリ,Unite Birth Planetary
-セレスティアルカラーズ,Celestial Colors
+セレスティアルカラーズ,Warna-Warna Langit
 フローウィングベル,Flowing Bhelle
 リフレジェントプルマージュ,Refulgent Plumage
 レジスタンスオーダー・ネオス,Resistance Order NEOS
@@ -12,13 +12,13 @@ text,trans
 プライベートドレスダウン,Private Dress-Down
 リスペクティブワークスタイル,Respective Workstyle
 ドレスアップパルファム,Dress-Up Perfume
-エモーショナルユニフォーム,Emotional Uniform
+エモーショナルユニフォーム,Seragam Emosional
 ジャージ,Jersey
-スターリー・フューチャーズ,Starry Futures
-フリスキーサマー,Frisky Summer
-ミッドナイトモンスター,Midnight Monster
+スターリー・フューチャーズ,Masa Depan Berbintang
+フリスキーサマー,Musim Panas Lincah
+ミッドナイトモンスター,Monster Tengah Malam
 ホーリーナイトケープ,Holynight Cape
-スパークルイルミネーション,Sparkle illumination
+スパークルイルミネーション,Iluminasi Berkilau
 シリウスリークラウン,Sirius Three Crown
 トゥインクリーチアフル,Twinkly Cheerful
 プラテネステラ,Planetes Stella
@@ -26,7 +26,7 @@ text,trans
 プラテネスソール,Planetes Sol
 アステレスオーロライズ,Asteles Auroraize
 ファンテジィソナーレ,Fantaisie Sonare
-ワンツーマーチングパレード,"1, 2, Marching Parade"
+ワンツーマーチングパレード,"1, 2, Parade Baris-Berbaris"
 ディバインクロンヌ,Divine Couronne
 エクスプロアセラータ,Explore Serata
 プレゼントフロムエストレア,Present from Estrella
@@ -35,28 +35,28 @@ text,trans
 スリースターパティシエ,Three Star Patissiere
 フロウリッシュブルーム,Flowlish Bloom
 ポンポンサポート,Pom-Pom Support
-プレイドピジョン,Plaid Pigeon
-ペンギィガイド,Penguin Guide
+プレイドピジョン,Merpati Kotak-Kotak
+ペンギィガイド,Pemandu Penguin
 カプリスボールド,Caprice Bold
-ディテクティブビジョン,Detective Vision
+ディテクティブビジョン,Penglihatan Detektif
 オールマイシャイニー,All My Shiny
 メルヒェンニューミィ,Märchen New Me
 スターリングダイヤモンド,Starling Diamond
 チェックドノエル,Check du Noel
-クッキングアイドル,Cooking Idol
-オクトーバーウィッチ,October Witch
+クッキングアイドル,Idol Memasak
+オクトーバーウィッチ,Penyihir Oktober
 ファンタムファロス,Phantom Pharos
 スローモーヴィメント,Slow Movimento
 ディアーシグニフィカント,Dear Significant
 リンギングプレッピーガール,Ringing Preppy Girl
-レッドメリーレインディア,Red Merry Reindeer
+レッドメリーレインディア,Rusa Kutub Merah Ceria
 バーガーローラースケーター,Burger Roller Skater
-ブルーイン・ユアアイズ,Blue In Your Eyes
+ブルーイン・ユアアイズ,Biru di Matamu
 キューショットポニーテール,Cue Shot Ponytail
 フレフレハレバレ,Hurray x2 HAREBARE
 アッパレキセキセンセーション,Appare Miracle Sensation
-シンフォニックスチーム,Symphonic Steam
-フェイスオブトレジャー,Faith of Treasure
+シンフォニックスチーム,Uap Simfonik
+フェイスオブトレジャー,Keyakinan Harta Karun
 ラ・ロッソグリム,La Rosso Grimm
 ルーラーブライク,Ruler Blake
 ブライクブラン,Blake Blanc
@@ -70,16 +70,16 @@ text,trans
 ミュゼオフォルマーリナーシタ,Museo Forma Rinascita
 クロックドオルアンルーレ,Clockdoll Enrouler
 キアロスクーロカテゴリコ,Chiaroscuro Categorico
-ホリディプリンセス,Holiday Princess
+ホリディプリンセス,Putri Liburan
 リフレクションテーマパーク,Reflection Thema Park
-ワンダーランドシリーズ,Wonderland Series
+ワンダーランドシリーズ,Seri Negeri Ajaib
 ピンキーマイハート,Pinky My Heart
 ラブロブシーフ,Love Rob Thief
-セイリングセーラー,Sailing Sailor
+セイリングセーラー,Pelaut Berlayar
 ムーンリーラビット,Moonly Rabbit
-マイハート・シグナル,My Heart Signal
+マイハート・シグナル,Sinyal Hatiku
 アルティミスネーベル,Artemis Nebel
-ミスティックマエストラ,Mystic Maestro
+ミスティックマエストラ,Maestro Mistis
 ドレープドパープル,Draped Purple
 パンキマイゴーラウンド,Punky My Go Round
 サンプリングバタフライ,Sampling Butterfly
@@ -87,32 +87,32 @@ text,trans
 メルティアイデンティティ,Melty Identity
 ,
 ノーブルベッラ,Noble Bella
-ミリタリーテイマー,Military Tamer
+ミリタリーテイマー,Penjinak Militer
 スピリットオブゾロ,Spirit of Zoro
 サンプリングアドラブル,Sampling Adorable
 アルフライラリペーテレ,Alf Layla Repetere
 シントニアフュジオーネ,シントニアフュジオーネ
 パステリックライブリー,Pastellic Lively
-エモーショナルレイニー,Emotional Rainy
+エモーショナルレイニー,Hujan Emosional
 オープンマインドローラー,Open Mind Roller
-イセカイエレベーターガール,Isekai Elevator Girl
+イセカイエレベーターガール,Gadis Lift Isekai
 フィールズ・プラスチック,Feels Plastic
 ポタンシエリーウィット,Potentially White
 シークレットキュアリー,Secret Curey
-プロミスドローズ,Promised Rose
+プロミスドローズ,Mawar yang Dijanjikan
 ダイヤチェックゴシック,Diamond Check Gothic
 メルティハニー,Melty Honey
 プレイヤーアンノウン,Player Unknown
 セゾンカンヴィアーレ,Saison Cambiare
 カルメジンデフィニツィオーネ,Carmegine Definizione
-ブレイブヒーロージャージ,Brave Hero Jersey
+ブレイブヒーロージャージ,Jersey Pahlawan Pemberani
 愛羅武紅蘭偉魔空珠,愛羅武紅蘭偉魔空珠
 デコデコクリアスプラッシュ,Deco Deco Clear Splash
-ギャラクティックヒーロー,Galactic Hero
-ギャラクティックチアー,Galactic Cheergirl
-ギャラクティックカウボーイ,Galactic Cowboy
-ギャラクティックヒロイン,Galactic Heroine
-ギャラクティックパイレーツ,Galactic Pirate
+ギャラクティックヒーロー,Pahlawan Galaksi
+ギャラクティックチアー,Pemandu Sorak Galaksi
+ギャラクティックカウボーイ,Koboi Galaksi
+ギャラクティックヒロイン,Pahlawan Wanita Galaksi
+ギャラクティックパイレーツ,Bajak Laut Galaksi
 セーフクエクストリーム！,Seifuku Extreme!
 C.キャッツユニフォーム,C.Cats Uniform
 ドンシャンマツリバヤシ,DONSHAN MATSURIBAYASHI
@@ -120,44 +120,44 @@ C.キャッツユニフォーム,C.Cats Uniform
 エキサイティーンコレクション,Excite Teen Collection
 ウィーアーブレイクスーラー！,We Are Breakthrougher!
 コズミックスアスリー,Cosmics Athle
-アンユージュアルアワー,Unusual Hour
+アンユージュアルアワー,Jam yang Tidak Biasa
 喫茶くらいまっくす制服,Cafe Climax Uniform
 ドルチェチョッコラータ,Dolce Cioccolata
 パッショネイトボニータ,Passionate Bonita
 トリッキーシバ★,Tricky Shiba★
 スタートチェッカー,Start Checker
 ロッキングユー,Rocking You
-ロンギングプリンス,Longing Prince
+ロンギングプリンス,Pangeran Kerinduan
 ハナマルサンライズ,HANAMARU Sunrise
 トゥービーワン！ダフル,To Be One! Double
 ショコラチョコレート,Chocolat Chocolate
 ヤムヤムウェイトレス,Yumyum Waitress
-フラジールダーリン,Fragile Darling
+フラジールダーリン,Sayang yang Rapuh
 マジカルショコラーチ,Magical Chocolatey
 サンデーチョコデート♡,Sunday ChocoDate♡
 ハイパーチヨコバイタリティ,Hyper Chiyoko Vitality
 ロッキンバッドガール,Rockin' Bad Girl
-タイトロープスタイル,Tightrope Style
+タイトロープスタイル,Gaya Tali Penyeimbang
 フリフリラブリーメイドリボン,Frilly Lovely Maid Ribbon
-アイムユアナイト,I'm Your Knight
+アイムユアナイト,Aku Ksatriamu
 トリコロールデリバー,Tricolor Deliver
 ストラミングブリーチ,Strumming Bleach
 サーロリーアバンドーネ,サーロリーアバンドーネ
 ルリイロフレア,Ruriiro Flare
-ミンティーアテンダント,Minty Attendant
+ミンティーアテンダント,Pelayan Mint
 エレガントベールテール,エレガントベールテール
-ステディマイキャット,Steady My Cat
+ステディマイキャット,Kucingku yang Tenang
 ゴシックドーリィロリータ,Gothic Dolly Lolita
 シーピースリーピー,Sheepy Sleepy
 トコサキノトキワ,TOKOSAKI NO TOKIWA
 ゼンマトイマウハゴロモ,ゼンマトイマウハゴロモ
 グリッターバブリー,Glitter Bubbly
-ハイ・マンダリンドレス,High Mandarin Dress
+ハイ・マンダリンドレス,Gaun Mandarin Tinggi
 クラッシィセカンドフラッシュ,Classy Second Flash
 エイジェント[D],Agent[D]
 アブルマドールダマスカス,Abrumador Damascus
 ヴァーテックスヴァシリッサ,ヴァーテックスヴァシリッサ
-ウィッシュフルリリー,Wishful Lily
+ウィッシュフルリリー,Lili Penuh Harapan
 ドルミールアテンタ,Dormir Atenta
 デヴォーティングリンネ,Devoting Rinne
 ガルディエーヌトルマリン,Gardienne Tourmaline
@@ -171,28 +171,28 @@ C.キャッツユニフォーム,C.Cats Uniform
 レプラシャートファエンツァ,レプラシャートファエンツァ
 サクラノスプリング,Sakura no Spring
 オポーズパラディーソ,オポーズパラディーソ
-クラシカルメイド,Classical Maid
+クラシカルメイド,Maid Klasik
 クラシカルマドモアゼル,Classical Mademoiselle
-エンジェリックリボン,Angelic Ribbon
+エンジェリックリボン,Pita Malaikat
 スウィーティーブラックナース,Sweetie Black Nurse
 ポッピンスウィーティー,Poppin' Sweetie
 アラビエントラッカーサ,アラビエントラッカーサ
 マゼンタッチレースクイーン,Magenta Touch Race Queen
-チェリッシュメモリーズ,Cherish Memories
+チェリッシュメモリーズ,Kenangan Berharga
 クイーンオブザルナリィ,Queen of the Lunary
-デビリッシュフューチャー,Devilish Fortune
+デビリッシュフューチャー,Keberuntungan Iblis
 ポッピンジューシー,Poppin' Juicy
 プレシャスドールボンネット,Precious Doll Bonnet
 スウィートパティシエール,Sweet Patissiere
-チャイルディッシュスモッグ,Childish Smock
+チャイルディッシュスモッグ,Celemek Kekanakan
 ノルタルジックガーリー,Nostalgic Girly
 キャッチュードマーニ,Catch you Domani
 エグゼキュートプレイヤー,エグゼキュートプレイヤー
-セイントリーホワイト,Saintly White
+セイントリーホワイト,Putih Suci
 カーミィブルーム,カーミィブルーム
 サジェスティブテンダー,Suggestive Tender
 ウェルカムブティック,Welcome Boutique
-チアアップリーダー,Cheer Up Leader
+チアアップリーダー,Pemimpin Penyemangat
 リュバン・フォー・エヴァー,Ruban forEver
 ヒューレーヌニュンフェ,ヒューレーヌニュンフェ
 ネオンライトロマンサー,Neonlight Romancer
@@ -206,26 +206,26 @@ C.キャッツユニフォーム,C.Cats Uniform
 インターダスプロール,Inter the Sprawl
 コード：アルファ,Code: Alpha
 フリーサイドジェイケー,Freeside JK
-スペイスアテンダント,Space Attendant
+スペイスアテンダント,Pelayan Antariksa
 ドラムメジャーマーチ,Drum Major March
-ポゼッションプリンス,Possession Prince
+ポゼッションプリンス,Pangeran Kerasukan
 メロディック・l2,Melodic I2
-ストロベリーカバー,Strawberry Cover
-イフワナビーアスター,If wanna be a Star
-ハイアー・ザン・ザ・スカイ,Higher Than The Sky
+ストロベリーカバー,Sampul Stroberi
+イフワナビーアスター,Jika Ingin Menjadi Bintang
+ハイアー・ザン・ザ・スカイ,Lebih Tinggi dari Langit
 ユメカワパステル,Dreamy Cute Pastel
-アクアティックマーメイド,Aquatic Mermaid
+アクアティックマーメイド,Putri Duyung Akuatik
 ロンリィロップイヤー,Lonely Lop-ear
 ディープディープラバー,Deep Deep Lover
 スペシャルオンスペシアル,Special on Special
 パラレルケットディスカバリー,パラレルケットディスカバリー
 ヘヴンリイセリアル,Heavenly Serial
 キープアウトバインド,KEEP OUT Bind
-シルクハットマジック,Silk Hat Magic
-ツートンリボンリボン,Two-Tone Ribbon
+シルクハットマジック,Sihir Topi Sutra
+ツートンリボンリボン,Pita Dua Warna
 バーンナップフロア,Burn Up Floor
 ゴーイング・ストレイト,Going Straight
-ギラギラトレンドセッター,Dazzling Trendsetter
+ギラギラトレンドセッター,Penentu Tren yang Memukau
 クリアマリンカーム,Clear Marine Calm
 リップリングクリアマリン,Rippling Clear Marine
 セイルテイルブリーズ,Sailtail Breeze
@@ -235,18 +235,18 @@ C.キャッツユニフォーム,C.Cats Uniform
 パンチュールピッカウト,パンチュールピッカウト
 シロクロフォンセ,シロクロフォンセ
 テディフォローホワイト,テディフォローホワイト
-スパークル・ガラス,Sparkle Glass
+スパークル・ガラス,Kaca Berkilau
 シトラスティックイエロー,Citrustic Yellow
-ダーケストエバーレッド,Darkest Ever Red
+ダーケストエバーレッド,Merah Paling Gelap
 リーヴィングスターチス,Leaving statice
 マリンブルーレミニサンス,Marine Blue Reminiscence
-タイムイン・ア・ガラス,Time in a Glass
+タイムイン・ア・ガラス,Waktu dalam Gelas
 パステリックピーヴイシー,Pastellic PVC
-ドリームオブバタフライ,Dream of Butterfly
-ブリングバックオーディナリー,Bring Back Ordinary
+ドリームオブバタフライ,Mimpi Kupu-Kupu
+ブリングバックオーディナリー,Mengembalikan yang Biasa
 ヴィオレイアフィオーレ,ヴィオレイアフィオーレ
 ミニヨンプチランジュ,Mignon Petit L'ange
-ウィズユアフライト,With Your Flight
+ウィズユアフライト,Dengan Penerbanganmu
 ワタシプリティコンフィデント,Watashi Pretty Confident
 ,
 サニサニサンフラワー,Sunny Sunny Sunflower
@@ -263,7 +263,7 @@ C.キャッツユニフォーム,C.Cats Uniform
 マジーナリーフォルモン,マジーナリーフォルモン
 アカデミカルブルー,Academical Bleu
 アストロリーチュー,Astro Reach
-リヴィングフェアリー,Living Fairy
+リヴィングフェアリー,Peri yang Hidup
 スプリティミスメイカー,Pretty Miss Maker
 ブリキスチーミィブルー,Tin Steamy Blue
 ダンサブルシアー,Danceable Sheer
@@ -276,13 +276,13 @@ C.キャッツユニフォーム,C.Cats Uniform
 プリートリィチェイン,Pleatly Chain
 ブレイキングコーション,Breaking Caution
 リガーズトゥアバンドーン,Regards to Abandon
-ワンソールユアサード,"One Soul, Your Third"
+ワンソールユアサード,"Satu Jiwa, Ketigamu"
 ペルーシアバットマイセルフ,Parousia Bat Myself
 ,Princess Luteus
 クロップド・リラ,Cropped Lila
 イミットイノセンシア,Emit Inocencia
 パピエドゥラーム,Papier de la me
-グレイスフルスリーブ,Graceful Sleeve
+グレイスフルスリーブ,Lengan Anggun
 アンフィニィキャンバス,Infinie Canvas
 マディーナガリーバ,Madinat Ghiriba
 ヴォンディウィルティメント,ヴォンディウィルティメント
