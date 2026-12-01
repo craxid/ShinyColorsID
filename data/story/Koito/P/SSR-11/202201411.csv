@@ -1,0 +1,68 @@
+id,name,text,trans
+0000000000000,夜行バスの運転手,荷物の受け取りがまだの方は──……,"Perhatian. Bagi penumpang yang belum mengambil
+bagasinya──……"
+2022014110010,小糸,……ほんとに、来ちゃった,……Aku benar-benar…… sampai!
+2022014110020,小糸,……どこかで朝ごはん、食べて……,"……Makan pagi di suatu tempat, lalu……"
+2022014110030,小糸,そこから電車──……,Dari sana naik kereta──……
+2022014110040,小糸,…………,......
+2022014110050,小糸,"（当たり前だけど
+全然知らない景色）","(Wajar saja, pemandangan yang sama sekali tidak kukenal)"
+2022014110060,小糸,（……次の駅、なんて読むんだろう）,"(……Stasiun berikutnya, bagaimana cara
+membacanya, ya)"
+2022014110070,小糸,（調べたら出てくるかな……）,"(Kalau kucari, mungkin ketemu……)"
+2022014110080,小糸,──着いた……！,──Sampai……!
+2022014110090,小糸,……綺麗,……Indah sekali.
+2022014110100,off,"みんなとの時間でも、お仕事でも……
+いつも、海があった気がする","Baik saat bersama semua orang maupun saat bekerja……
+rasanya selalu ada laut di sana."
+2022014110110,off,だからかな,"Mungkin karena itu, ya."
+2022014110120,off,"海は『みんなと来る場所』だって
+なんとなく思ってた","Entah kenapa, aku selalu berpikir laut adalah
+『tempat untuk datang bersama semua orang』."
+2022014110130,off,……でも、今はわたしだけ,"……Tapi, sekarang hanya aku sendiri."
+2022014110140,小糸,……もっと、寂しいと思ってたな,……Kupikir aku akan merasa jauh lebih kesepian.
+2022014110150,off,他の人と比べたら全然かもしれないけど,"Dibandingkan orang lain mungkin ini bukan apa-apa,
+tapi"
+2022014110160,off,わたし、少しは大人になれたってことなのかな……,Mungkin ini artinya aku sudah sedikit lebih dewasa……
+2022014110170,小糸,"……あっ、そうだ
+人がいないうちに……","……Ah, benar juga.
+Selagi tidak ada orang……"
+2022014110180,小糸,…………,......
+2022014110190,小糸,……これからどうしよう,"……Mulai sekarang, apa yang harus kulakukan, ya."
+2022014110200,小糸,何するか、全然決めてなかった……,Aku sama sekali belum memutuskan mau apa……
+2022014110210,小糸,……そういうのも調べておけばよかったかな,"……Seharusnya hal seperti itu juga kucari tahu, ya."
+2022014110220,小糸,"……あっ、お母さんとプロデューサーさんに
+『着いたよ』って連絡……！","……Ah, aku harus memberi kabar ke ibu dan Produser-san
+bahwa aku sudah sampai……!"
+2022014110230,小糸,…………,......
+2022014110240,小糸,"せっかくだし、みんなに写真送ってみようかな
+お土産のことも聞いて──……","Mumpung di sini, kucoba kirim foto ke semua orang.
+Sekalian tanya soal oleh-oleh──……"
+2022014110250,小糸,……あ,……Ah.
+2022014110260,小糸,（そうだ、ファンレターのお返事……）,"(Oh benar, balasan untuk surat penggemar itu……)"
+2022014110270,小糸,"（送られても困るかもしれないし
+そもそも、やっていいのかわからないけど）","(Mungkin akan merepotkan kalau aku membalasnya,
+lagi pula aku tidak tahu apakah boleh melakukannya)"
+2022014110280,小糸,"（絵葉書の場所に行ったよって、
+できれば写真もつけて……）","(Aku ingin memberitahu bahwa aku pergi ke tempat di kartu pos itu,
+kalau bisa sekalian melampirkan foto……)"
+2022014110290,小糸,"（こちらこそ、踏み出すきっかけをありがとうって
+伝えられたら……）","(Kalau aku bisa menyampaikan terima kasih karena
+dia juga memberiku keberanian untuk melangkah……)"
+2022014110300,小糸,…………,.......
+2022014110310,小糸,……プロデューサーさんに聞いてみよう,……Akan kutanyakan ke Produser-san.
+2022014110320,off,"何がしたいか決めてなくても
+何かしてるうちに、少しずつ見えてくる","Meski belum memutuskan apa yang ingin dilakukan,
+sambil melakukannya, sedikit demi sedikit akan terlihat."
+2022014110330,off,"アイドルになってどうしたいのかわからなかった
+あの頃みたいに","Seperti dulu, saat aku tidak tahu ingin jadi apa
+setelah menjadi idol."
+2022014110340,off,"……今のわたしは、何がしたくて
+何になりたいんだろう","……Aku yang sekarang ingin melakukan apa,
+dan ingin menjadi orang seperti apa, ya."
+2022014110350,off,"……まだ、思いつかないけど
+踏み出し続ければ、前には進めるから","……Meski belum terpikirkan,
+kalau terus melangkah, aku bisa maju ke depan."
+2022014110360,off,ちょっとずつ、考えてみよう──……,"Sedikit demi sedikit, mari kupikirkan──……"
+info,produce_events/202201411.json,,
+Translator,pyon,,
