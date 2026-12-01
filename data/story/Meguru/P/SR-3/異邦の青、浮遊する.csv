@@ -1,0 +1,132 @@
+id,name,text,trans
+0000000000000,プロデューサー,あっ……めぐる、ここにいたのか,"Oh, Meguru. Ternyata kamu di sini."
+2003006010010,めぐる,"プロデューサー！
+お疲れさまー！","Halo, Produser!"
+0000000000000,プロデューサー,"あれ、ひとりか？
+なにか声が聞こえたけど……","Eh, kamu sendirian?
+Tadi rasanya aku mendengar suara orang lain."
+2003006010020,めぐる,"うん！　演技の自主トレしてたの！
+もうすぐクランクインだし！","Iya! Aku lagi latihan akting sendiri!
+Soalnya sebentar lagi hari syutingnya!"
+2003006010030,めぐる,"急いで上手くならなくちゃでしょ？
+レッスンの時間だけじゃ足りないんだよー！","Aku harus cepat-cepat jadi lebih jago, kan?
+Cuma dengan Latihan waktunya nggak cukup!"
+0000000000000,プロデューサー,あ、ああ……,I-Iya.
+2003006010040,めぐる,"この台本ね、読めば読むほど、
+もっと役のこと知りたいーってなるんだ！","Soalnya, makin kubaca naskah ini, makin aku penasaran sama perannya!"
+2003006010050,めぐる,"そうしたらもうじっとしてられなくて！
+気持ちが止まらなくなっちゃって──","Makanya, aku nggak bisa diam saja!
+Perasaanku nggak bisa kutahan lagi."
+0000000000000,プロデューサー,"めぐる……ごめんな
+そのことで大事な話があるんだ","Meguru... maaf, tapi ada hal penting soal peran itu yang harus kamu tahu."
+2003006010060,めぐる,？　……うん、どうかしたの？,"...Oh, ada apa?"
+0000000000000,プロデューサー,実は……その映画に出る話がなくなってしまったんだ,Sebenarnya... kesempatan kita untuk main di film itu sudah hilang.
+2003006010070,めぐる,えっ……！？,Eh?
+0000000000000,プロデューサー,すまない……,Aku benar-benar minta maaf...
+2003006010080,めぐる,そ、そうなんだ……,B-Begitu ya...
+2003006010090,めぐる,そっか……,Jadi begitu ceritanya...
+select,,"仕事がなくなった
+理由は……","Alasan pekerjaan itu
+hilang adalah..."
+select,,頑張っていたのにな,"Padahal kamu sudah
+berusaha begitu keras."
+select,,"でも…………
+もう一度……",Tapi... aku akan coba lagi...
+2003006010100,めぐる,……,......
+0000000000000,プロデューサー,"脚本を修正したら、
+めぐるの役の出番がなくなってしまったと……",Naskahnya direvisi dan peranmu jadi dihapus...
+2003006010110,めぐる,！　脚本の修正で……？,Naskahnya direvisi?
+0000000000000,プロデューサー,先方も、本当に申し訳ないって、謝ってたよ,Pihak mereka juga benar-benar minta maaf soal ini.
+2003006010120,めぐる,そっか……そうだったんだね……,Oh... begitu ya...
+0000000000000,プロデューサー,"あっ……！
+このことに関して、めぐるは何も悪くないぞ！","Tapi, kamu sama sekali nggak salah dalam hal ini!"
+0000000000000,プロデューサー,"すまん、先に言うべきだった
+不安にさせちゃったよな……","Maaf, harusnya itu yang kukatakan lebih dulu.
+Sepertinya aku membuatmu cemas."
+2003006010130,めぐる,"ううん、違うの！
+脚本の都合も……あったかもだけど","Bukan begitu.
+Mungkin... ada urusan dari pihak naskahnya juga."
+2003006010140,めぐる,"わたしがもっと上手だったら
+やっぱりこの役は必要だって思ってもらえたかもだよね？","Kalau aku jauh lebih jago, mungkin mereka akan menganggap peranku itu penting, kan?"
+2003006010150,めぐる,"だからごめんなさい、プロデューサー！
+次はもっとアピールできるようにするね！","Makanya aku benar-benar minta maaf, Produser!
+Aku akan berusaha lebih keras supaya bisa lebih menarik perhatian lain kali!"
+0000000000000,プロデューサー,（めぐる……）,(Meguru...)
+0000000000000,プロデューサー,（俺にも、もっとプロデューサーとしての力があれば……）,(Andai saja aku juga berusaha lebih keras...)
+0000000000000,プロデューサー,（……）,(......)
+0000000000000,プロデューサー,"……ああ！　めぐるの努力は絶対に実る！
+次に向けて頑張ろう！","Iya! Aku yakin usahamu pasti akan membuahkan hasil!
+Ayo kita sama-sama berusaha untuk yang berikutnya!"
+2003006010160,めぐる,うんっ！　プロデューサー！,"Siap, Produser!"
+2003006010170,めぐる,……わたし、頑張るね,Aku akan berusaha sebaik mungkin.
+0000000000000,プロデューサー,"めぐるがすごく力を入れていたことは知ってるよ
+だから余計に……","Aku tahu betapa kerasnya usahamu untuk ini.
+Makanya..."
+2003006010180,めぐる,…………うん,...Iya.
+0000000000000,プロデューサー,"大正時代の日本にやってきた青い目の女の子
+大人しくて、喋るのが苦手……","Seorang gadis bermata biru yang datang ke Jepang pada zaman Taisho, pendiam dan kesulitan berbicara."
+0000000000000,プロデューサー,めぐるとはちょっと違うタイプだよな,"Dia tipe gadis yang agak berbeda denganmu, Meguru."
+2003006010190,めぐる,えへへ……やっぱりそう思う？,"Ehehe, kamu juga berpikir begitu?"
+2003006010200,めぐる,"──この子はね、
+いつもひとりで空を見ているんだよ","Anak ini,
+dia selalu memandangi langit sendirian."
+2003006010210,めぐる,"台本を読んでいたら
+この子に……なにか声をかけてあげたくなって",Waktu membaca naskahnya... aku jadi ingin menyapa anak itu.
+2003006010220,めぐる,"わたしもこの子が見てた空のことを
+ずっとずっと考えてたんだ……",Aku terus memikirkan langit yang dia pandangi itu.
+0000000000000,プロデューサー,ああ……かける言葉は見つかったのか？,"Iya... Jadi, sudah ketemu kata-kata untuk menyapanya?"
+2003006010230,めぐる,"もし見つかってたら
+自主トレはあっという間に終わってたよー","Kalau sudah ketemu, latihan akting sendirianku pasti langsung selesai sekejap."
+2003006010240,めぐる,"もうちょっとのような気もしたんだけど
+……今回はもう時間切れだねっ","Rasanya sudah hampir ketemu, tapi... waktuku sudah habis kali ini."
+2003006010250,めぐる,"プロデューサー、事務所に戻る？
+わたしも一緒に行こうかなっ","Produser, kamu mau balik ke kantor sekarang?
+Aku ikut juga deh."
+0000000000000,プロデューサー,"ああ……戻りながら昼飯にしよう
+今日は美味しいものを思いっきり食べる日にするか","Iya. Gimana kalau sekalian makan siang di jalan pulang?
+Kita jadikan hari ini hari makan enak sepuasnya."
+2003006010260,めぐる,"ああっ、わたしなら大丈夫だよっ！？
+もう元気出すからっ！","Ah, aku nggak apa-apa, kok!
+Aku sudah semangat lagi!"
+0000000000000,プロデューサー,これは内緒だが、俺も少しだけ落ち込んだんだ,"Ini rahasia ya, aku sendiri juga agak sedih."
+2003006010270,めぐる,プロデューサーもっ？,Produser juga?
+0000000000000,プロデューサー,"そうだ、だから心に元気をあげなくちゃならない
+めぐるも一緒に付き合ってくれないか？","Iya. Makanya aku harus menghibur diri.
+Boleh temani aku sebentar?"
+2003006010280,めぐる,"あははっ！
+──じゃあ、すぐに着替えてくる……待っててね！","Ahaha
+Oke, aku ganti baju dulu sebentar. Tunggu ya!"
+0000000000000,プロデューサー,"もう一度……
+かけあってみるよ",Akan kucoba bernegosiasi dengan mereka sekali lagi.
+2003006010290,めぐる,"えっ！　ええっ！　そんな大丈夫だよ！
+ごめんなさい、無理しないで！","Eh? EH? Nggak usah begitu!
+Maaf, tolong jangan memaksakan diri demi ini!"
+2003006010300,めぐる,"監督さんも、脚本を考えている人も
+いっぱいいっぱい考えて決めたんだろうし",Sutradara dan orang yang menyusun naskahnya pasti sudah berpikir panjang sebelum mengambil keputusan.
+0000000000000,プロデューサー,"それはそうかもしれないが
+だからって諦めるわけにはいかないだろう","Mungkin memang begitu, tapi bukan berarti kita boleh menyerah semudah itu."
+2003006010310,めぐる,"ううん、本当に大丈夫だから！
+また次のお仕事がもらえるように頑張るよ！","Nggak, sungguh, aku nggak apa-apa dengan kejadian ini!
+Aku akan berusaha supaya kita dapat pekerjaan berikutnya!"
+0000000000000,プロデューサー,めぐる……,Meguru...
+0000000000000,プロデューサー,"ありがとう……
+じゃあ……ひとつだけお願いがあるんだが、いいか？","Terima kasih.
+Ehm... boleh aku minta satu hal saja?"
+2003006010320,めぐる,うん！　なんでも言って！,Boleh! Bilang saja!
+0000000000000,プロデューサー,"……めぐるの正直な気持ちだけ教えてほしい
+どうしても、この仕事がやりたかったんだよな？","Aku mau kamu bilang perasaanmu yang sebenarnya.
+Kamu benar-benar ingin peran ini apa pun yang terjadi, kan?"
+2003006010330,めぐる,……！,......!
+2003006010340,めぐる,………………………,......
+2003006010350,めぐる,うん……,Iya...
+0000000000000,プロデューサー,ああ……わかった,"Oke, aku paham."
+2003006010360,めぐる,プロデューサー……！,Produser...
+2003006010370,めぐる,もう……もう……！,Aku... aku...
+0000000000000,プロデューサー,（そりゃあ仕事だからすべて思い通りにはいかない）,"(Yah, namanya juga pekerjaan. Nggak semua berjalan sesuai harapan.)"
+0000000000000,プロデューサー,（そのことも知ってもらわないといけないけど）,"(Meski begitu, ini hal yang harus dia pelajari.)"
+0000000000000,プロデューサー,"俺も頑張るからな
+めぐると一緒に","Aku juga akan berusaha bersamamu, Meguru."
+2003006010380,めぐる,……うう……,Uuh...
+2003006010390,めぐる,うん……！,Iya...!
+info,produce_events/200300601.json,
+Translator,,
