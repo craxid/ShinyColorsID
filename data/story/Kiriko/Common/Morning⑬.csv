@@ -1,0 +1,38 @@
+id,name,text,trans
+1008001001310010,霧子,"あ、あの……朝、スムージーを作ったんですけれど……
+いかがですか……？","Um... pagi ini, saya mencoba membuat smoothie...
+B-Bolehkah Anda mencobanya...?"
+0000000000000,プロデューサー,"（朝から甘い香りがするなと思ったら……
+正体はスムージーだったのか）","(Saya kira ada aroma manis yang samar
+ di udara pagi ini... jadi ini penyebabnya.)"
+1008001001310020,霧子,"よかったら……
+か、身体にも、とってもいいので……！",Um... ini sangat bagus... untuk tubuh Anda...!
+0000000000000,プロデューサー,（なるほど、霧子お手製のスムージーか……）,"(Smoothie buatan tangan Kiriko, ya...)"
+select,,早速いただくよ！,Tentu saja saya mau!
+select,,"最近野菜不足だから
+すごく助かるな～！","Akhir-akhir ini saya
+jarang makan sayur,
+jadi terima kasih!"
+select,,"不思議な色だけども
+何が入ってるんだ？","Warnanya kok aneh ya...
+Kamu masukin
+apa aja ke dalamnya?"
+1008001001310030,霧子,わぁ……一気飲み……ですね……！,Wah...! Diminum... sekaligus...!
+1008001001310040,霧子,"……お、おいしい……ですか？
+の、飲んでくださって……ありがとうございます……","A-Apakah... enak...? 
+T-Terima kasih... sudah meminumnya..."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi berjalan lancar.)"
+1008001001310050,霧子,"野菜不足……ですか……？
+そ、それは心配です……","Produser-san... akhir-akhir ini kurang makan sayur ya...?
+K-Kalau begitu saya khawatir..."
+1008001001310060,霧子,"よければ……明日もスムージー、
+作ってきますね……","Kalau Produser-san tidak keberatan... besok saya buatkan smoothie
+lagi... ya...?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, sepertinya obrolan tadi berjalan biasa saja.)"
+1008001001310070,霧子,"す、すみません……
+変色……してしまいました……",M-Maafkan saya... warnanya... jadi aneh...
+1008001001310080,霧子,"中に入ってるのは……
+普通のお野菜ですけど……","T-Tapi, um... saya hanya memasukkan sayuran biasa... kok..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... seharusnya tadi saya bilang hal lain saja...)
+info,produce_communications/100800100131.json,,
+Translator,萌え豚,,

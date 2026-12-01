@@ -1,0 +1,31 @@
+id,name,text,trans
+0000000000000,プロデューサー,何の本を読んでいるんだ？,"Oh, kamu sedang membaca buku? Tentang apa?"
+1008001000810010,霧子,"お料理の本を……
+りんごって、いろんな食べ方があって……","Ini... tentang memasak... Saya baru sadar, ternyata ada banyak sekali...
+cara untuk makan apel..."
+1008001000810020,霧子,"プロデューサーさんは……
+どんなふうに食べるのが……お好きですか……？",Produser-san... Anda biasanya makan apel bagaimana...?
+0000000000000,プロデューサー,（りんごの食べ方か……うーん、そうだな）,"(Apel, ya. Yah...)"
+select,,"そのままかじるのが
+まぁ、多いかな","Saya langsung menggigitnya,
+beserta kulitnya."
+select,,リンゴジュースかな,"Saya suka jus
+apel."
+select,,アップルパイかな,"Pai apel
+itu enak!"
+1008001000810030,霧子,"皮もむかず……そのまま……？
+今度……わたしがむきますね……","Tanpa... mengupas kulitnya...?
+Lain kali... saya yang akan mengupaskannya untuk Anda..."
+1008001000810040,霧子,こういうの……得意なんです……！,Saya sangat pandai... dalam hal itu...!
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1008001000810050,霧子,ジュースも……美味しいですね……！,Iya... jus juga... sangat enak...!
+1008001000810060,霧子,"すりおろしたものは……
+風邪の時にも……効きます……","Dan, um... apel parut... juga sangat bagus...
+untuk membantu saat pilek..."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya berjalan biasa saja.)"
+1008001000810070,霧子,わぁ……アップルパイですか……！,Wah... pai apel...!
+1008001000810080,霧子,"作るのは……難しそうですけど……
+美味しいですよね……","Membuatnya... sangat sulit, tapi... rasanya sangat enak..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... seharusnya saya bilang hal lain saja...)
+info,produce_communications/100800100081.json,,
+Translator,萌え豚,,

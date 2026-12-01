@@ -1,0 +1,27 @@
+id,name,text,trans
+4008001000110010,霧子,"プロデューサーさん……
+きょ、曲の振り……と……飛んでしまいました……","Produser-san...
+S-Saya lupa... koreografi lagunya..."
+0000000000000,プロデューサー,（本番前に緊張しすぎたのか……）,(Dia segugup ini...)
+select,,落ち着いて深呼吸だ,"Tenanglah dan 
+tarik napas dalam-dalam."
+select,,"たしかこんな振りで
+よかったはず","Saya yakin tariannya
+seperti ini."
+select,,困ったらアドリブだ,"Paling buruk
+kita ad-lib saja!"
+4008001000110020,霧子,"は、はい……すぅ……はぁ……
+わ……頭がすっきりしてきました……","B-Baik... Aah...
+Kepala saya terasa lebih jernih..."
+0000000000000,プロデューサー,（よし、もう大丈夫だな）,"(Bagus, dia kelihatan baik-baik saja sekarang.)"
+4008001000110030,霧子,"……ふふ、少し違います……
+でも……思い出せました……！","Hehe, ada beberapa bagian yang salah...
+tapi akhirnya saya ingat...!"
+0000000000000,プロデューサー,"（間違えてたか……
+でも、霧子は心配なさそうだな）","(Saya salah ya... Tapi, dia tidak
+kelihatan khawatir lagi.)"
+4008001000110040,霧子,"え……ア、アドリブですか……？
+わ……わたしに、できるでしょうか……",Eh... Ad-lib...? S-Saya tidak tahu apakah saya bisa melakukannya...
+0000000000000,プロデューサー,（かえって不安にさせたかな……）,(Sepertinya saya malah membuatnya lebih gugup...)
+info,produce_communication_cheers/400800100011.json,,
+Translator,萌え豚,,
