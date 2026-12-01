@@ -1,0 +1,29 @@
+id,name,text,trans
+0000000000000,プロデューサー,"おはよう
+昨日の夜は、メンバーのみんなと食事に行ったんだってな","Pagi. Kamu makan malam bareng teman-teman unitmu
+semalam, kan?"
+1005001001510010,摩美々,"おはよーございまぁす……
+そうですねー。なんかぁ、誘われたのでー","Selamaat pagiii... Betul.
+Entah kenapa aku diajakー"
+1005001001510020,摩美々,みんないつも通り、にぎやかでしたよー,Semua ramai seperti biasaー
+0000000000000,プロデューサー,そうか……,Begitu ya...
+select,,楽しかったか？,Seru nggak?
+select,,美味しかったか？,Enak nggak?
+select,,食べ過ぎてないか？,Kamu kekenyangan nggak?
+1005001001510030,摩美々,私は別にー……まぁ、悪くはなかったですケド,"Nggak terlalu... Yah, nggak buruk juga, sih."
+1005001001510040,摩美々,"……なんでプロデューサーまでそんな反応するんですかぁ？
+親も嬉しそうにしてたんですケドー……","...Kenapa Produser juga bereaksi begitu?
+Orang tuaku juga kelihatan senang soal itu..."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1005001001510050,摩美々,"フツー、ですかねー……
+ひとりで食べるよりは、良かったんじゃないですかぁ？","Biasa saja, kurasa... Nggak lebih enak juga
+dibanding makan sendiri?"
+1005001001510060,摩美々,また行ってみても……いいですケド,Tapi kurasa nggak apa-apa... pergi lagi.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan baik.)"
+1005001001510070,摩美々,"さすがにそこまではぁ、食べないですねー……
+加減はわかりますよー","Ya tentu saja aku nggak makan sebanyak itu...
+Aku tahu batasnya kokー"
+1005001001510080,摩美々,……私、そんなに食べるように見えましたかぁ？,...Memangnya aku kelihatan seperti orang yang makan kebanyakan?
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……),(Ah... harusnya tadi aku bilang hal lain saja...)
+info,produce_communications/100500100151.json,,
+Translator,Batsu,,

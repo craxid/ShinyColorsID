@@ -1,0 +1,30 @@
+id,name,text,trans
+0000000000000,プロデューサー,それ、朝ご飯か？,Itu sarapanmu?
+1005001001010010,摩美々,"そうですよー
+美味しそうなサンドイッチを見かけたので、ついー","Betul～
+Kebetulan aku melihat sandwich yang enak."
+1005001001010020,摩美々,……あ、手にソースがついちゃいましたぁ,"...Ah, tanganku kena saus."
+select,,水道はすぐそこだぞ,Wastafelnya dekat kok.
+select,,"ウェットティッシュが
+あるぞ",Ini ada tisu basah.
+select,,服にじゃないのか,"Nggak kena
+bajumu, kan?"
+1005001001010030,摩美々,"ソースもすっごく美味しいのにー、
+もったいないですー","Padahal sausnya enak banget～
+Sayang kalau dibuang～"
+1005001001010040,摩美々,"あ。プロデューサー、味見してみますかぁ？
+……ふふー。冗談ですよー","Ah. Produser, mau mencicipi?
+...Hehe～ Bercanda～"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1005001001010050,摩美々,プロデューサーは優しいですねー,Produser baik sekaliー
+1005001001010060,摩美々,"助かりましたぁ
+すぐに渡してくれるなんて、準備いいんですねー","Aku tertolong.
+Kamu langsung siap memberikannya～"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan baik.)"
+1005001001010070,摩美々,えー、流石にそこまで子どもじゃないんですケド,"Eh～ Yah, tentu saja aku nggak se-anak kecil itu."
+1005001001010080,摩美々,"そういうこと言うのはぁ、
+ちょっと失礼だと思いますー","Kalau kamu bilang begitu, kurasa itu agak
+kurang sopan～"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……),(Ah... harusnya tadi aku bilang hal lain saja...)
+info,produce_communications/100500100101.json,,
+Translator,Batsu,,

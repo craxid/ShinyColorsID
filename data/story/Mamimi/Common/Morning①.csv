@@ -1,0 +1,38 @@
+id,name,text,trans
+0000000000000,プロデューサー,"おはよう、摩美々
+ん？　どうかしたのか？","Selamat pagi, Mamimi.
+Hmm? Ada apa?"
+1005001000110010,摩美々,"……はぁ
+ちょっと今日は、調子が出ない感じがしますねー","...Haah.
+Badanku rasanya lagi nggak fit hari inii."
+1005001000110020,摩美々,"こんな状態でレッスン受けても、
+身にならないと思いますー","Kalau ikut Latihan dalam keadaan begini,
+kurasa nggak akan banyak gunanya deh..."
+0000000000000,プロデューサー,（……どうしようかな）,(...Gimana ya?)
+select,,"体調管理も、
+仕事のうちだ","Menjaga kondisi
+tubuhmu juga
+bagian dari Pekerjaanmu."
+select,,"見学するだけでも、
+違うぞ","Meski cuma
+buat menonton,
+kamu harus tetap pergi."
+select,,サボりたいのか？,"Mau bolos, ya?"
+1005001000110030,摩美々,真面目ですねー？　別にー、体調は悪くないんですよー？,"Serius amat～
+Bukannya kondisi badanku lagi buruk, tauu?"
+1005001000110040,摩美々,"こう言ったらぁ、気分の管理も仕事のうちだって、
+プロデューサーは言いそうですねー","Tapi kalau kubilang begitu, Produser pasti balas,
+""mengatur suasana hati juga bagian dari pekerjaan"", iyaa kan?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1005001000110050,摩美々,"そんなこと勧めるなんて……
+レッスンって、単位制なんですかぁ？","Menyarankan hal seperti itu...
+Latihan itu pakai sistem kredit, yaa?"
+1005001000110060,摩美々,"見学するぐらいならぁ……
+ちゃんと受けまぁす","Tapi kalau cuma buat menonton...
+Kalau begitu aku ikut benerannn."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan baik.)"
+1005001000110070,摩美々,別にー、サボりたいなんて言ってませんケド,"Nggak juga, aku nggak pernah bilang mau bolos..."
+1005001000110080,摩美々,プロデューサー、テキトーに話聞いてたんですかねー？,"Produser, kamu mendengarkanku baik-baik nggak sih?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……),(Ah... harusnya tadi aku bilang hal lain saja...)
+info,produce_communications/100500100011.json,,
+Translator,,,

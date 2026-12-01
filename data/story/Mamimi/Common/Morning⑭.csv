@@ -1,0 +1,30 @@
+id,name,text,trans
+1005001001410010,摩美々,"この前、テレビで温泉特集があったんですよー
+たまにはゆっくり温泉に行きたいですー","Tadi ada acara khusus pemandian air panas di TVー
+Sesekali aku mau pergi bersantai di pemandian air panasー"
+0000000000000,プロデューサー,ああ、いいよなあ……,"Iya, kedengarannya enak..."
+1005001001410020,摩美々,"プロデューサーは、
+どういうのがお好みですかー？","Produser, kamu sukanya yang seperti apaー?"
+0000000000000,プロデューサー,そうだな。温泉行くなら……,Hmm. Kalau aku pergi ke pemandian air panas...
+select,,露天風呂かな,"Mungkin pemandian
+terbuka?"
+select,,足湯かな,Mungkin rendam kaki?
+select,,いや、サウナかな,"Bukan, mungkin sauna?"
+1005001001410030,摩美々,"わかりますー。露天風呂は、
+風にあたるのが気持ちいいんですよねー","Aku juga mikir begituー Angin yang menerpa di pemandian
+terbuka itu enak, yaー"
+1005001001410040,摩美々,"さらにいい景色だったらぁ、
+たまりませんよねー","Apalagi kalau pemandangannya indah.
+Nggak tertahankan, yaー"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1005001001410050,摩美々,"へー、足湯ですかぁ
+それなら私と一緒に入れますもんねー？","Ohhh, rendam kaki? Kalau begitu, kamu mau
+pergi bareng akuー?"
+1005001001410060,摩美々,"プロデューサーって、
+結構可愛いところあるんですねー","Produser, kamu punya sisi yang cukup lucu juga, yaー"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan baik.)"
+1005001001410070,摩美々,サウナも嫌いじゃないですー,Aku juga nggak benci saunaー
+1005001001410080,摩美々,でもー、せっかくの温泉ならお風呂に入りたいですねー,"Tapiー, aku benar-benar mau berendam di pemandian air panasー"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……),(Ah... harusnya tadi aku bilang hal lain saja...)
+info,produce_communications/100500100141.json,,
+Translator,Batsu,,

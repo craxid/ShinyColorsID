@@ -1,0 +1,24 @@
+id,name,text,trans
+0000000000000,プロデューサー,おはよう、摩美々！,"Selamat pagi, Mamimi!"
+1005001000210010,摩美々,あ……,Ah...
+1005001000210020,摩美々,プロデューサー、はいポーズ,"Produser, pose."
+select,,ピース！　んっ！？,Peace! Hmm!?
+select,,なんでいきなり？,Kenapa mendadak begitu?
+select,,変顔しようか？,"Perlu kubuat
+ekspresi lucu?"
+1005001000210030,摩美々,驚かせちゃいましたぁ？,"Kaget, ya?"
+1005001000210040,摩美々,"私もノってくれるプロデューサーに、
+ビックリしましたけどねー","Aku juga kaget kamu mau ikut-ikutan
+main bersamaku."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1005001000210050,摩美々,"朝からいい顔をしてたのでー、
+これは残しておかないと、って思ったんですー","Dari pagi ekspresimu bagus terus,
+jadi kupikir harus kuabadikan."
+1005001000210060,摩美々,はい。よく撮れてますよー,"Iya. Hasil fotonya bagus, kok."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan baik.)"
+1005001000210070,摩美々,"……そういうのはちょっとー、
+求めてないですねー……","...Bukan itu yang kumaksud, sih..."
+1005001000210080,摩美々,普通の写真がいいかな……,Foto yang biasa saja sebenarnya cukup...
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……),(Ah... harusnya tadi aku bilang hal lain saja...)
+info,produce_communications/100500100021.json,,
+Translator,,,

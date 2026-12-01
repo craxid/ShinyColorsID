@@ -1,0 +1,32 @@
+id,name,text,trans
+1005001000810010,摩美々,"おはよーございまぁす
+今日はなんだかぁ、早く目が覚めちゃいましたぁ","Selamaat pagiii. Entah kenapa aku bisa bangun
+pagi sekali hari ini."
+0000000000000,プロデューサー,"おはよう
+そうなのか？　こんな朝早くから来るなんて真面目だな","Pagi. Oh ya? Kamu kelihatan serius sekali datang
+sepagi ini."
+1005001000810020,摩美々,そーですかぁ？  ヒマだっただけなんですケドー,Oh yaa? Aku cuma lagi senggang sajaー
+0000000000000,プロデューサー,もしかして……,Jangan-jangan...
+select,,イタズラしてた！？,"Kamu lagi
+ngerjain aku!?"
+select,,よく眠れなかった？,"Kamu nggak bisa
+tidur nyenyak?"
+select,,仕事の話がしたい？,"Kamu mau
+bicara soal pekerjaan?"
+1005001000810030,摩美々,"ふふーどうでしょうねー
+いっぱい悩んでくださいねー","Fufuー Gimana yaー
+Pikirkan baik-baik sampai pusing yaー"
+1005001000810040,摩美々,事務所って、意外と広くて楽しいですよねー,"Kantor ini ternyata luas dan menyenangkan, yaー"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1005001000810050,摩美々,そんなことないですケド……,"Bukan begitu, sih..."
+1005001000810060,摩美々,"でもー、心配してくれたんですよねー？
+ありがとうございますー","Tapi kamu khawatir padaku, iyaa kan?
+Makasih yaー"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan baik.)"
+1005001000810070,摩美々,ちがいますねー……朝からそれはちょっとー……,Bukan yaー... Pagi-pagi begini itu agak keterlaluanー...
+1005001000810080,摩美々,"プロデューサーと私のテンションの差、
+考えてくださいねー","Tolong ingat perbedaan
+tingkat energi kita, yaー"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……),(Ah... harusnya tadi aku bilang hal lain saja...)
+info,produce_communications/100500100081.json,,
+Translator,Batsu,,

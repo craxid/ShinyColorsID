@@ -1,0 +1,39 @@
+id,name,text,trans
+1005001000510010,摩美々,…………,......
+0000000000000,プロデューサー,（すごく真剣に、鏡と向かい合ってるな……）,"(Wah, dia menatap cermin itu serius sekali.)"
+0000000000000,プロデューサー,"摩美々、どうしたんだ？
+家でセットしてこなかったのか？","Mamimi, ada apa?
+Kamu nggak menata rambutmu di rumah tadi?"
+1005001000510020,摩美々,"してきましたけどー……今日風が強くてー、
+髪がくしゃくしゃになってないか気になってるんですー","Sudah, tapi... Hari ini anginnya kencang, danー
+rambutku jadi berantakan, jadi sedang kuperbaiki."
+select,,ここ、崩れてるぞ,"Lihat, bagian itu
+berantakan."
+select,,紫の綿飴みたい,"Kelihatannya seperti
+permen kapas ungu."
+select,,いつも通りだな,"Kelihatannya
+sama seperti biasa."
+1005001000510030,摩美々,"うそ……
+あれ？　崩れてないじゃないですかぁ","Bohong... Eh?
+Rambutku sama sekali nggak berantakan."
+1005001000510040,摩美々,"あ、もしかして私に意地悪したんですかぁ？
+ふふー受けて立ちますよー","Ah- Jangan-jangan ada yang iseng
+mengganggu aku? Fufu～ Kena aku～"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1005001000510050,摩美々,"えー……それ、どういうことですかぁ？
+褒めてますー……？","Ehh... Maksudmu apa?
+Itu pujian...?"
+1005001000510060,摩美々,"そんなに共感はできませんケド……
+プロデューサー、綿飴なんてかわいいこと言うんですねー","Aku sendiri sih nggak terlalu merasa begitu, tapi...
+Produser, lucu juga kamu bilang seperti
+permen kapas."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan baik.)"
+1005001000510070,摩美々,"これをいつも通りって……
+プロデューサー、ちゃんと見てませんねー？","Ini sama seperti biasa...?
+Produser, kamu nggak melihatnya dengan teliti～"
+1005001000510080,摩美々,"ほらぁ、こことか……
+くしゃくしゃになってるじゃないですかぁ","Lihat, di sini...
+Bukankah berantakan?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……),(Ah... harusnya tadi aku bilang hal lain saja...)
+info,produce_communications/100500100051.json,,
+Translator,Peach,,

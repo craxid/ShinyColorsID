@@ -1,0 +1,32 @@
+id,name,text,trans
+1005001000710010,摩美々,どれにしようかなぁ……,Yang mana ya yang kupilih...?
+0000000000000,プロデューサー,摩美々、どうしたんだそれ,"Mamimi, ini semua apa?"
+1005001000710020,摩美々,"たまにはお菓子でも食べようかと思って、
+テキトーに買ってきたんですケド……","Kadang kupikir, ""Enak kali ya kalau makan
+camilan?"" Nah, pas ada kesempatan kubeli,
+tapi..."
+1005001000710030,摩美々,"買いすぎちゃったから、何食べるか悩んでるんですよー
+プロデューサーはどれがいいと思いますかぁ？","Aku kebanyakan beli,\nsekarang aku bingung mau coba
+yang manaー Produser, menurutmu yang mana yang enak?"
+select,,紫色の棒付き飴,Permen lolipop ungu
+select,,カラフルドーナツ,Donat warna-warni
+select,,爬虫類グミ,Permen jeli reptil
+1005001000710040,摩美々,"味が想像できないですよねー
+だから気になって買ってきたんですー","Aku nggak bisa membayangkan rasanya seperti apaー
+Makanya kubeli buat cari tahu."
+1005001000710050,摩美々,"……３本ありますし、
+プロデューサーも一緒に食べませんかぁ？","...Aku punya tiga, jadi kenapa nggak kamu coba bareng aku?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1005001000710060,摩美々,"あ、これはプロデューサーにあげようと思って、
+買ってきたんですよー","Ah, yang ini kubelikan buatmu."
+1005001000710070,摩美々,可愛いと思いませんかぁ？　私のイチオシですー,"Lucu, kan? Ini rekomendasiku～"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan baik.)"
+1005001000710080,摩美々,"これ、すっごく可愛いですよねー
+だからぁ、逆に食べづらいんですー","Ini lucu banget, yaー
+Justru jadi susah dimakan."
+1005001000710090,摩美々,"食べなきゃもったいないのは……
+わかってますケド","Harus kumakan karena sayang kalau nggak...
+Aku tahu itu, tapi..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……),(Ah... harusnya tadi aku bilang hal lain saja...)
+info,produce_communications/100500100071.json,,
+Translator,Peach,,
