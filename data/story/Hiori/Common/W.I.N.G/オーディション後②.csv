@@ -1,0 +1,20 @@
+id,name,text,trans
+0000000000000,プロデューサー,（灯織、落ち込んでるか……？）,(Hiori kelihatan agak murung...?)
+5002001000120010,灯織,"プロデューサー、すぐレッスン室の予約をお願いします
+今日ダメだったところは、すぐに直したいんです","Produser, tolong segera reservasi ruang latihan.
+Bagian yang gagal hari ini ingin segera kuperbaiki."
+0000000000000,プロデューサー,"お、おいおい。終わったばかりだぞ？
+少しは休んだらどうだ？","H-hei, hei, ini baru saja selesai, lho? Bagaimana kalau istirahat sebentar?"
+5002001000120020,灯織,"そんな時間もったいないです
+体が感覚を覚えているうちに、復習しておかないと","Itu buang-buang waktu. Aku harus mengulang selagi
+tubuhku masih mengingat rasanya."
+0000000000000,プロデューサー,……わかった、すぐに手配するよ,"...Baiklah, segera kuatur."
+0000000000000,プロデューサー,でも、せめて手配が終わるまでは休んでいてくれ,"Tapi, setidaknya istirahatlah sampai aku selesai
+mengaturnya."
+5002001000120030,灯織,はい、お願いします,"Baik, kumohon bantuannya."
+0000000000000,プロデューサー,"（やれやれ、頼もしいけど危なっかしくもあるんだよな……
+無理しすぎないよう、サポートしていかないと）","(Astaga, dia bisa diandalkan tapi juga mengkhawatirkan...
+Aku harus mendukungnya supaya dia tidak
+memaksakan diri berlebihan.)"
+info,produce_communication_auditions/500200100012.json,
+Translator,,

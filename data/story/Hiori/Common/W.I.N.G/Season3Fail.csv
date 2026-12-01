@@ -1,0 +1,38 @@
+id,name,text,trans
+7902001060010,社長,"やはりここまで来ると、
+乗り越えるべき壁も高かったな……","Tembok yang harus dilewati setelah sampai sejauh ini
+memang tinggi..."
+7901001060010,はづき,"結果は残念でしたけど……
+おふたりは立派にやってましたよ！","Sayang sekali soal hasilnya...
+Kalian berdua sudah tampil luar biasa!"
+7901001060020,はづき,"ここまで来れただけでも、
+胸を張って誇れることだと私は思います","Kurasa bisa sampai sejauh ini saja sudah sesuatu yang
+patut dibanggakan."
+7902001060020,社長,"ああ、良い活躍だった
+それはたしかだ","Ya, itu memang perjuangan yang hebat."
+0000000000000,プロデューサー,"……俺もそう思います
+彼女はよくやってくれました",...Aku juga berpikir begitu. Dia sudah berusaha dengan baik.
+7901001060030,はづき,"その言葉を、彼女に直接
+言ってあげましょう？",Bagaimana kalau kamu sampaikan itu langsung padanya?
+0000000000000,プロデューサー,……はい,...Baik.
+7002001060010,灯織,……ここで１回転して……手の振りは……,...Di sini berputar sekali... lalu ayunan tangannya...
+0000000000000,プロデューサー,……灯織、ちょっといいか？,"Hiori, bisa bicara sebentar?"
+7002001060020,灯織,"あ……プロデューサー
+どうかしましたか？",Ah... Produser. Ada apa?
+0000000000000,プロデューサー,あのな……,Begini...
+0000000000000,プロデューサー,"（灯織はこんなにも頑張っているのに……
+なんて結果を伝えればいいのか）","(Hiori sudah berusaha sekeras ini... Gimana caraku menyampaikan
+hasilnya padanya?)"
+7002001060030,灯織,"その様子だと……
+私は『W.I.N.G.』に参加、できないんですね",Dari sikapmu... aku nggak bisa ikut W.I.N.G. ya.
+0000000000000,プロデューサー,……ああ、すまない,"Iya, maaf."
+7002001060040,灯織,"こうなった以上、またレッスンや仕事を重ねて
+やれることをやるしかありません",Yang bisa kulakukan cuma terus Latihan dan bekerja.
+7002001060050,灯織,"でも、正直に言うと……
+『W.I.N.G.』に出たかったです",Jujur saja... aku ingin tampil di W.I.N.G.
+0000000000000,プロデューサー,"アイドルとしての活動は続いていく
+やれることをやっていこう","Aktivitasmu sebagai idol masih berlanjut, teruslah lakukan apa
+yang kamu bisa."
+7002001060060,灯織,……はい！,...Baik!
+info,produce_events/700200106.json,
+Translator,,

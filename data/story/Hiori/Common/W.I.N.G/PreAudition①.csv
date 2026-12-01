@@ -1,0 +1,23 @@
+id,name,text,trans
+4002001000110010,灯織,"ふう……もうすぐ始まりますね
+結果を出せるように、頑張らないと……","Fuh... Sebentar lagi mulai. Aku harus berusaha keras untuk
+mendapatkan hasil yang baik..."
+0000000000000,プロデューサー,"（肩に力が入ってるみたいだな
+何か声をかけてやろう……）",(Bahunya kelihatan tegang. Aku harus bilang sesuatu...)
+select,,落ち着いていけ,Tenanglah.
+select,,１度深呼吸してみよう,"Tarik napas
+dalam-dalam."
+select,,水でも飲もう,"Minum air
+dulu."
+4002001000110020,灯織,……私はずっと落ち着いています,...Aku selalu tenang kok.
+0000000000000,プロデューサー,（うーん、確かにいつも通りの灯織だったか……）,"(Hmm, dia memang kelihatan seperti biasanya...)"
+4002001000110030,灯織,"ふぅ……少しリラックスできたかもしれません
+自分でも気づかないうちに、緊張していたのかも……","Fuh... Mungkin aku jadi sedikit lebih rileks.
+Mungkin tadi aku gugup tanpa sadar..."
+0000000000000,プロデューサー,（よし、肩の力が抜けたみたいだ！）,"(Bagus, sepertinya dia sudah lebih rileks!)"
+4002001000110040,灯織,"水なんて持っていませんが……
+プロデューサーも持っていませんよね？","Aku nggak bawa air...
+Kamu juga nggak bawa, kan?"
+0000000000000,プロデューサー,（しまった、用意しておけばよかった……！）,"(Sial, harusnya aku bawa air...!)"
+info,produce_communication_cheers/400200100011.json,
+Translator,,

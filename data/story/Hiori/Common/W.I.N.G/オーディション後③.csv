@@ -1,0 +1,20 @@
+id,name,text,trans
+0000000000000,プロデューサー,"合格おめでとう！
+さすが灯織だな","Selamat lolos! Memang pantas untukmu, Hiori."
+5002001000210010,灯織,"大げさですよ。日々の努力が実ったまでです
+それに、完璧だったわけじゃありません","Kamu berlebihan. Ini cuma hasil dari usaha harianku.
+Lagipula, penampilanku tidak sempurna."
+5002001000210020,灯織,慢心せず、今後も努力していかないと,Aku harus terus berusaha tanpa berpuas diri.
+0000000000000,プロデューサー,"あいかわらずストイックだな
+受かった時くらい、素直に喜んでもいいんだぞ？","Kamu tetap keras seperti biasa. Sesekali jujur merasa
+senang saat lolos juga tidak apa-apa, kan?"
+5002001000210030,灯織,……別に、嬉しくないとは言っていません,...Aku tidak bilang aku tidak senang.
+5002001000210040,灯織,"ですが、あくまでオーディション合格
+本番は、これからですから","Tapi itu baru lolos audisi.
+Pertunjukan sesungguhnya baru dimulai setelah ini."
+0000000000000,プロデューサー,"そうだよな、気を抜かずやっていこう
+早速、本番の打ち合わせをしようか","Benar juga, kita jalan terus tanpa lengah.
+Ayo kita briefing sebelum pertunjukannya."
+5002001000210050,灯織,はい。しっかり準備して、本番に臨みましょう,Baik. Akan kupersiapkan dengan benar dan menghadapinya.
+info,produce_communication_auditions/500200100021.json,
+Translator,,

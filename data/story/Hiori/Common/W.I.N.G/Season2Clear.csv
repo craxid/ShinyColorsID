@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,"お疲れ、灯織！
+『W.I.N.G.』第２審査も通過したぞ！","Kerja bagus, Hiori! Kamu lolos penjurian W.I.N.G.
+yang kedua!"
+7002001030010,灯織,"……そうですか
+ありがとうございます、プロデューサー","...Begitu ya. Terima kasih, Produser."
+0000000000000,プロデューサー,"ああ、順調で何よりだ
+これからきっと、忙しくなるぞ","Iya, syukurlah kamu lancar-lancar saja. Aku yakin
+kita akan makin sibuk sebentar lagi."
+0000000000000,プロデューサー,"今よりもたくさんの人に、灯織のことが
+知ってもらえるってことだ！","Artinya, akan lebih banyak orang yang mengenalmu
+daripada sekarang!"
+7002001030020,灯織,"そうですね
+では、早速レッスンを増やさないといけません","Benar juga. Kalau begitu aku harus menambah Latihanku
+secepat mungkin."
+7002001030030,灯織,"まだ第２審査を通過できただけ……先は長いですから
+ここで気を抜くわけにはいきません","Aku baru lolos penjurian kedua... Jalanku masih panjang.
+Aku nggak boleh lengah sekarang."
+0000000000000,プロデューサー,たしかに灯織の言うとおりだが……,"Memang seperti katamu, tapi..."
+0000000000000,プロデューサー,少しぐらいお祝いさせてくれないか,"Rayakan sedikit, dong?"
+7002001030040,灯織,お祝い、ですか……？,Merayakannya?
+0000000000000,プロデューサー,そうだ、何か欲しいものはあるか？,"Iya, ada sesuatu yang kamu inginkan?"
+7002001030050,灯織,別に……特にありません,Nggak... nggak ada.
+7002001030060,灯織,"そもそも、お世話になっているのはこちらです
+私のほうが、お礼をしなければいけません","Lagipula, akulah yang berutang budi padamu.
+Harusnya aku yang berterima kasih."
+0000000000000,プロデューサー,えっ！？　俺は別に……,Eh?! Aku nggak...
+0000000000000,プロデューサー,ほら、灯織をプロデュースするのが、俺の仕事だしな！,"Ayolah, memproduserimu itu pekerjaanku!"
+7002001030070,灯織,……ふふ,...Fufu.
+0000000000000,プロデューサー,な、なんだ,A-Ada apa?
+7002001030080,灯織,自分のこととなると慌てるんですね,"Kalau soal dirimu sendiri, kamu jadi gugup ya."
+7002001030090,灯織,……,......
+7002001030100,灯織,あの、プロデューサー,"Anu, Produser."
+0000000000000,プロデューサー,なんだ？,Apa?
+7002001030110,灯織,私の欲しいもの、思いつきました,Aku sudah tahu apa yang kuinginkan.
+7002001030120,灯織,……『W.I.N.G.』の優勝です,...Aku ingin jadi juara W.I.N.G.
+7002001030130,灯織,だから……最後まで、お付き合いお願いします,Jadi... tolong temani aku sampai akhir.
+info,produce_events/700200103.json,
+Translator,,

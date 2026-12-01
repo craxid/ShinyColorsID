@@ -1,0 +1,22 @@
+id,name,text,trans
+0000000000000,プロデューサー,灯織。オーディション合格おめでとう！,Hiori. Selamat sudah lolos audisinya!
+5002001000110010,灯織,"はぁ……はぁ……
+はい……勝てて、良かったです",Hah... Hah... Iya... Syukurlah kita menang.
+0000000000000,プロデューサー,"（だいぶ息が荒い。疲れてるな……）
+大丈夫か？","(Napasnya berat sekali. Dia kelelahan...)
+Kamu baik-baik saja?"
+5002001000110020,灯織,"はい。……でも、体力が全然足りてません
+歌もダンスも、まだまだですし……","Iya... Tapi Stamina-ku masih kurang. Lagu dan tarianku
+juga masih jauh dari cukup..."
+5002001000110030,灯織,"もっと頑張らないと
+今後のレッスン、今より増やしてください",Aku harus lebih giat. Tolong tambah porsi latihanku berikutnya.
+0000000000000,プロデューサー,"わかった。手配するよ。でも、まずはＴＶ本番だ
+ひとまず休憩して、体力回復しなきゃな","Baiklah, akan kuatur. Tapi untuk sekarang, istirahatlah dulu
+sebelum tampil di TV dan pulihkan tenagamu."
+5002001000110040,灯織,"……はい。……次のオーディションまでには、
+もっと体力をつけないと",...Baik. Aku akan meningkatkan Stamina-ku sebelum audisi berikutnya.
+0000000000000,プロデューサー,"（良い刺激になったみたいだ
+灯織のやる気に、俺も応えていかないとな！）","(Sepertinya itu jadi penyemangat yang bagus. Aku juga harus
+menanggapi semangat Hiori!)"
+info,produce_communication_auditions/500200100011.json,
+Translator,,

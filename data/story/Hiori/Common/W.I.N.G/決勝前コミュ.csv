@@ -1,0 +1,19 @@
+id,name,text,trans
+0000000000000,プロデューサー,灯織、いよいよ決勝本番だ,"Hiori, akhirnya babak final tiba juga."
+6002001040010,灯織,"はい。本当に最後のライブが、始まるんですね
+私がここまで来れるなんて……夢のようです","Iya. Live terakhir benar-benar akan dimulai.
+Bisa sampai sejauh ini... rasanya seperti mimpi."
+0000000000000,プロデューサー,"夢じゃない。灯織が自分を好きになろうとして、
+ひたむきに頑張り続けた結果だよ","Ini bukan mimpi. Ini hasil dari kerja kerasmu selama ini
+dengan sungguh-sungguh, demi bisa mencintai
+dirimu sendiri."
+6002001040020,灯織,……,......
+6002001040030,灯織,"プロデューサー
+最後にひとつ、お願いをしてもいいですか？",Produser. Boleh aku meminta satu hal terakhir?
+0000000000000,プロデューサー,ああ、何でも言ってくれ,"Tentu, katakan saja apa pun."
+6002001040040,灯織,どうか私を、見ていてください,Tolong saksikan aku.
+6002001040050,灯織,……それだけです,...Hanya itu.
+0000000000000,プロデューサー,ああ！,Baik!
+6002001040060,灯織,じゃあ、行ってきます！,"Kalau begitu, aku berangkat!"
+info,produce_events/600200104.json,
+Translator,,

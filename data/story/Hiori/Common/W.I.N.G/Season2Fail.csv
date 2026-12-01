@@ -1,0 +1,38 @@
+id,name,text,trans
+7901001040010,はづき,"残念ですね……。一次審査を突破できたんですし、
+この調子で、と思ったんですけど","Sayang sekali ya.... Kupikir karena kamu sudah lolos
+penjurian pertama, kamu akan terus melaju."
+7901001040020,はづき,現実は、なかなか厳しいですね……,"Tapi, kenyataan memang cukup kejam..."
+7902001040010,社長,"しかし、新人アイドルと新人プロデューサーにしては、
+悪くない結果だった","Untuk idol baru dan produser baru, hasilnya nggak
+begitu buruk."
+0000000000000,プロデューサー,"でも、まだまだ先にも行けたと思うんです
+俺にもっと力があれば……！","Kurasa aku masih bisa melangkah lebih jauh.
+Andai saja kemampuanku lebih besar...!"
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Aku memang memujimu, tapi aku nggak mau dengar keluhan."
+7902001040030,社長,"力が足りないのなら、彼女とともに
+これから成長していけばいいだけのことだ","Artinya cuma satu: kalau kemampuanmu kurang, kamu harus
+terus bertumbuh bersamanya."
+0000000000000,プロデューサー,"……そうですね
+彼女に、会いに行ってきます",...Benar. Aku akan pergi menemuinya.
+7902001040040,社長,ああ、行ってこい,"Baik, pergilah temui dia."
+0000000000000,プロデューサー,灯織……結果、聞いたか？,Hiori... Kamu sudah dengar hasilnya?
+7002001040010,灯織,"はい
+……まだ、レッスンが足りなかったようですね",Iya. Sepertinya Latihanku masih kurang.
+0000000000000,プロデューサー,"灯織、その……
+灯織は十分に頑張って……","Hiori, anu... Kamu sudah berusaha banyak, jadi..."
+7002001040020,灯織,大丈夫です、そんな言葉は必要ありません,"Nggak apa-apa, kamu nggak perlu bilang begitu."
+7002001040030,灯織,"……今は慰めよりも、
+優先すべきことがあります","...Ada hal lain yang lebih penting
+daripada dihibur sekarang."
+7002001040040,灯織,"私に何が足りなかったのかを考え、
+今後のレッスンに反映すべきです","Aku harus memikirkan apa kekuranganku dan menerapkannya
+pada Latihan berikutnya."
+0000000000000,プロデューサー,"（……そうか、灯織はまだ諦めていないんだ
+俺もその気持ちに応えないと……！）","(...Begitu ya, Hiori belum menyerah.
+Aku harus mendukung perasaannya itu!)"
+0000000000000,プロデューサー,"ああ、そうだよな
+さっそく、作戦会議しないとな！","Iya, benar. Ayo segera rapat strategi!"
+7002001040050,灯織,はい。よろしくお願いします,Baik. Mohon bantuannya.
+info,produce_events/700200104.json,
+Translator,,

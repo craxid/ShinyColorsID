@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,Begitu ya... Kami nggak bisa ikut serta ya.
+7901001080010,はづき,"……不参加って連絡が来たとき、
+聞き間違いかと思いました","...Waktu kabarnya datang, kupikir aku
+salah dengar."
+7901001080020,はづき,"私には、どうして彼女が参加できないのか
+ちっともわかりません……！","Aku nggak bisa memahaminya.
+Kenapa dia nggak boleh ikut serta...!?"
+7902001080010,社長,"その気持ちはわかるが……これが結果なんだ
+受け入れるより他にあるまい","Aku paham perasaanmu, tapi... inilah
+hasilnya. Kita cuma bisa menerimanya."
+7901001080030,はづき,"……私、きっとあの子のファンだったんですね
+だからこの結果が、悔しくてたまらないんです……","Rupanya... aku memang penggemarnya. Makanya
+aku frustrasi banget dengan hasil ini..."
+0000000000000,プロデューサー,"俺もです。彼女のプロデューサーである俺自身が、
+誰よりも彼女のファンでしたから","Aku juga. Sebagai produsernya, akulah penggemarnya
+yang paling besar."
+0000000000000,プロデューサー,"……社長
+俺、彼女に会いに行ってきます",...Pak Direktur. Aku akan pergi menemuinya.
+7902001080020,社長,ああ、そうするといい,"Ya, sebaiknya begitu."
+7002001080010,灯織,……『W.I.N.G.』まで、あと少しだったのに,"Padahal tinggal sedikit lagi menuju ""W.I.N.G.""."
+7002001080020,灯織,"どうして、こうなっちゃうんだろう……
+もっともっと、レッスンすればよかった……","Kenapa jadinya begini...
+Harusnya aku Latihan lebih banyak lagi..."
+0000000000000,プロデューサー,ごめん……俺の力不足だよ,Maaf... Kemampuanku yang kurang.
+7002001080030,灯織,"謝らないでください
+プロデューサーに謝ってほしいわけじゃないです",Tolong jangan minta maaf. Bukan berarti aku ingin kamu minta maaf.
+7002001080040,灯織,"ただ……プロデューサーにも、ファンの人たちにも
+喜んでもらいたかっただけなんです","Aku cuma... aku cuma ingin membuatmu dan para penggemar
+senang."
+7002001080050,灯織,それなのに、私の努力が足りなくて……,Tapi usahaku ternyata nggak cukup...
+0000000000000,プロデューサー,"灯織の想いはわかったよ
+だが、アイドルとしての活動が終わったわけじゃない","Aku paham perasaanmu, tapi pekerjaanmu
+sebagai idol juga belum berakhir kok."
+7002001080060,灯織,……はい。もっともっと、精進してみせます,...Baik. Akan kutunjukkan aku bisa lebih tekun lagi.
+info,produce_events/700200108.json,
+Translator,,

@@ -1,0 +1,103 @@
+id,name,text,trans
+1002001050010,灯織,ふぅ……もうちょっとリズムを意識して……,Fuh... Aku harus lebih memperhatikan ritmenya...
+1002001050020,灯織,"あ……
+プロデューサー、いつから見てたんですか？","Ah... Produser, sejak kapan kamu melihatku?"
+0000000000000,プロデューサー,"ついさっきからだよ
+仕事がひと段落したから見に来たんだが……","Baru saja kok. Pekerjaanku baru selesai satu tahap,
+jadi aku datang melihatmu..."
+0000000000000,プロデューサー,"朝からずっとレッスンしてるじゃないか
+大丈夫か？","Kamu latihan terus sejak pagi, lho.
+Kamu baik-baik saja?"
+1002001050030,灯織,"はい。まだまだやるつもりです
+イベント、必ず成功させたいので","Iya. Aku masih berniat melanjutkannya. Aku ingin acara ini
+pasti berhasil."
+1002001050040,灯織,"プロデューサーが企画してくれた、
+初めてのファンイベントですから……",Ini acara penggemar pertama yang kamu rencanakan untukku.
+0000000000000,プロデューサー,"ユニットとしても知名度が上がってきているから
+そろそろいいタイミングだと思ってな","Popularitas unitmu juga makin naik, jadi
+kupikir sekarang saat yang tepat."
+0000000000000,プロデューサー,"俺も全力で準備頑張ってるから
+当日、楽しみにしててくれ！","Aku juga akan berusaha keras menyiapkannya, jadi
+nantikan ya!"
+1002001050050,灯織,"はい、私も全力でレッスンしておきます
+よろしくお願いします","Iya, aku juga akan berlatih sekuat tenaga.
+Mohon bantuannya."
+1002001050060,灯織,……,......
+0000000000000,プロデューサー,"灯織、準備は出来てるみたいだな……
+ってぼんやりしてどうしたんだ？","Hiori, persiapanmu sepertinya sudah beres...
+Eh, kenapa kamu melamun?"
+1002001050070,灯織,"あ……いえ、すみません
+ちょっと、客席のほうを見てたんですが……","Ah... Bukan, maaf.
+Aku cuma sedang melihat ke arah kursi penonton..."
+0000000000000,プロデューサー,ああ！　すごい人数が集まってるだろう？,"Iya! Banyak sekali orang yang datang, kan?"
+0000000000000,プロデューサー,本当に灯織は、すごいアイドルになったよな,"Kamu benar-benar sudah jadi idol yang luar biasa, Hiori."
+1002001050080,灯織,"そう……ですか？
+そうなんでしょうか？",Begitu... kah? Benarkah begitu?
+0000000000000,プロデューサー,……何か納得できないことでもあるのか？,...Ada hal yang tidak bisa kamu terima dari itu?
+1002001050090,灯織,"……その
+想像以上にたくさんの人が集まっているので……","Anu... Orang yang datang jauh lebih banyak dari
+yang kubayangkan..."
+1002001050100,灯織,"本当に、ここにいる全員が私のファンだなんて
+とても信じられなくて……",Sungguh sulit percaya bahwa semua orang di sini adalah penggemarku...
+0000000000000,プロデューサー,灯織……ファンを疑うな,Hiori... Jangan meragukan penggemarmu.
+1002001050110,灯織,そうですよね……でも、私のためにこんな……,"Benar juga... Tapi, sampai segitunya demi aku..."
+0000000000000,プロデューサー,……灯織は、自分のことが大嫌いだって言ってたな,"...Kamu pernah bilang kamu membenci dirimu sendiri, kan, Hiori."
+0000000000000,プロデューサー,"今日のイベントで、自分がどんな人間なのか
+ファンの声を聞いて確かめてこい","Di acara hari ini, dengarkan suara para penggemar dan pastikan
+sendiri orang seperti apa dirimu."
+1002001050120,灯織,"……！
+わかりました。行ってきます……！","......!
+Baik. Aku berangkat sekarang...!"
+1002001050130,灯織,――集まってくれた皆さん,──Semuanya yang sudah datang berkumpul.
+1002001050140,灯織,本当に……ありがとうございました！,Sungguh... terima kasih banyak!
+0000000000000,プロデューサー,"お疲れ、灯織！
+良いステージだったぞ！","Kerja bagus, Hiori! Panggung yang hebat!"
+1002001050150,灯織,"プロデューサー
+ふぅ……あの……","Produser.
+Fuh... Anu..."
+1002001050160,灯織,……すごかった、です,"...Luar biasa, rasanya."
+1002001050170,灯織,"こんな私を……
+好きって言ってくれる人がたくさんいて……","Begitu banyak orang...
+yang bilang menyukai orang sepertiku..."
+0000000000000,プロデューサー,（すごく感動してるみたいだな……）,(Dia kelihatan sangat terharu...)
+select,,"『こんな私』
+じゃないだろ","Bukan ""orang
+sepertiku""."
+select,,最高のファンだな,"Mereka penggemar
+yang terbaik."
+select,,"忘れられない
+思い出になるな","Ini akan jadi
+kenangan yang
+tak terlupakan."
+0000000000000,プロデューサー,"灯織がここまで積み上げてきたすべてがつながって
+こんなにたくさんのファンができたんだ","Semua yang sudah kamu bangun selama ini terhubung,
+dan menghasilkan penggemar sebanyak ini."
+0000000000000,プロデューサー,"そろそろ、今までの自分の頑張りと
+実績を認めてやったらどうだ？","Sudah saatnya kamu mengakui kerja keras dan
+pencapaianmu sendiri, bukan?"
+1002001050180,灯織,……はい、そうですね,"...Iya, benar juga."
+1002001050190,灯織,認めないと、ファンの方々にも失礼ですよね,"Tidak mengakuinya justru tidak sopan pada para penggemar, kan."
+0000000000000,プロデューサー,（本当に、今日のイベントを企画して良かったな）,(Untung saja aku merencanakan acara hari ini.)
+1002001050200,灯織,"はい
+本当に……私にはもったいないぐらいです","Iya. Sungguh... ini terlalu berlebihan untuk
+orang sepertiku."
+0000000000000,プロデューサー,いいや、灯織にぴったりのファンだよ,"Tidak, penggemar itu memang pantas untukmu, Hiori."
+1002001050210,灯織,ありがとうございます,Terima kasih banyak.
+1002001050220,灯織,"……だとしたら、『私には』なんて言ってたら
+だめですよね","...Kalau begitu, aku tidak boleh lagi bilang ""orang sepertiku""."
+1002001050230,灯織,もう……自分のことをちゃんと認めようと思います,Aku akan berusaha mengakui diriku sendiri dengan benar mulai sekarang.
+0000000000000,プロデューサー,（本当に、最高のイベントになったな）,(Acara ini benar-benar jadi yang terbaik.)
+0000000000000,,忘れられない思い出になるな,Ini akan menjadi kenangan yang tak terlupakan.
+1002001050240,灯織,"はい。『W.I.N.G.』のステージに立っても
+もっとたくさんのファンに囲まれても――","Iya. Sekalipun aku berdiri di panggung ""W.I.N.G."",
+dikelilingi lebih banyak penggemar lagi──"
+1002001050250,灯織,"今日のことは、きっとずっと
+私の記憶に残ると思います","Kurasa hari ini akan selalu kuingat
+seumur hidupku."
+1002001050260,灯織,"今日のことを心に刻んで
+よりアイドル活動に励んでいきたいと思います","Dengan hari ini terukir di hatiku, aku ingin lebih giat
+berjuang dalam aktivitasku sebagai idol."
+0000000000000,プロデューサー,（俺も、今日を忘れずにプロデュースを頑張ろう！）,"(Aku juga akan berjuang memproduseri tanpa pernah
+melupakan hari ini!)"
+info,produce_events/100200105.json,
+Translator,,

@@ -1,0 +1,153 @@
+id,name,text,trans
+0000000000000,プロデューサー,"少し時間が押してるな……
+急いで次の仕事に向かおう","Waktu kita agak mepet...
+Kita harus buru-buru ke pekerjaan berikutnya."
+1002001020010,灯織,……はい、そうですね,"...Iya, benar."
+0000000000000,プロデューサー,"そろそろ仕事やイルミネーションスターズには慣れたか？
+新人アイドルはやることが多くて大変だからな","Sudah mulai terbiasa dengan pekerjaan dan
+illumination STARS? Pasti berat, soalnya idol baru
+punya banyak hal yang harus dikerjakan."
+1002001020020,灯織,……はい,...Iya.
+0000000000000,プロデューサー,（……なんだか、灯織の表情が暗いな）,(...Ekspresinya kelihatan muram.)
+0000000000000,プロデューサー,"灯織、大丈夫か？
+体調でも悪いのか？","Hiori, kamu baik-baik saja? Badanmu lagi tidak enak?"
+1002001020030,灯織,"……いえ、体調は万全です
+ただ、その……","...Tidak, badanku sehat sekali. Hanya saja..."
+1002001020040,灯織,"プロデューサー、先日の顔合わせのときは
+申し訳ありませんでした","Produser, aku minta maaf soal kejadian saat
+pertemuan waktu itu."
+0000000000000,プロデューサー,え？　先日って自己紹介のときか？,Eh? Maksudmu waktu perkenalan diri itu?
+1002001020050,灯織,"はい。あのような失礼な態度をとってしまって
+反省しています……","Iya. Aku menyesali sikapku yang tidak sopan
+waktu itu..."
+0000000000000,プロデューサー,（それを気にしていて暗い顔をしていたのか……）,"(Jadi wajahnya muram karena dia memikirkan
+hal itu...?)"
+0000000000000,プロデューサー,大丈夫だ、気にしてないよ,"Tidak apa-apa, aku tidak memikirkannya kok."
+1002001020060,灯織,"……そうですか
+少し安心しました",...Benarkah? Aku jadi agak lega.
+1002001020070,灯織,"それと実は、今日の仕事は少し緊張していて……
+返事もちゃんとできなくて、すみません","Sebenarnya, aku juga agak gugup soal pekerjaan
+hari ini... Maaf tadi aku kurang bisa menanggapi."
+0000000000000,プロデューサー,そうか、緊張か……,"Jadi kamu gugup, ya..."
+select,,"次は新しい現場
+だったな","Lokasi selanjutnya
+tempat baru."
+select,,まぁ、大丈夫だろう,"Yah, pasti
+baik-baik saja."
+select,,"手のひらに
+人という字を……","Tulis aksara
+""orang"" di
+telapak
+tanganmu..."
+0000000000000,,//★選択肢①【次は新しい現場だったな】,//★選択肢①
+1002001020080,灯織,はい、できる限りの準備はしたつもりですが……,"Iya, aku sudah berniat mempersiapkan semampuku, tapi..."
+0000000000000,プロデューサー,（だいぶ不安を感じているようだな）,(Dia kelihatan cukup cemas soal ini.)
+0000000000000,プロデューサー,"……よし、なら『10分前に次の現場に
+到着できたら仕事は成功する』これで行こう！","...Baiklah, pakai ini saja: ""kalau kita bisa tiba 10
+menit lebih awal, pekerjaan kita pasti berhasil!"""
+1002001020090,灯織,"……何ですか、急に
+話の意図が見えません",...Ada apa ini tiba-tiba? Aku tidak paham maksudnya.
+0000000000000,プロデューサー,"なに、マイルールっていうか
+即席のジンクスみたいなものだ","Itu aturanku sendiri, semacam jimat
+keberuntungan dadakan."
+1002001020100,灯織,ジンクス……,Jimat keberuntungan...
+0000000000000,プロデューサー,"ジンクスだって意外とバカにできないぞ？
+それだけで、なんだか大丈夫な気がしてくるもんだからな","Jimat keberuntungan jangan diremehkan, lho?
+Kalau punya satu, rasanya jadi serba baik-baik saja."
+1002001020110,灯織,"……なるほど、わかりました
+では、それを叶えるためにも急ぎましょう","...Begitu ya, aku mengerti.
+Kalau begitu, ayo bergegas supaya syaratnya terpenuhi."
+0000000000000,プロデューサー,"え？
+あ、ああ。そうだな……","Eh? A-ah, iya, benar juga..."
+1002001020120,灯織,"プロデューサー？
+どうしました？",Produser? Ada apa?
+0000000000000,プロデューサー,"いや、まさかノッてくれるとは
+思わなかったから……","Eh, aku cuma tidak menyangka kamu mau ikut saja..."
+1002001020130,灯織,"別に……プロデューサーに
+合わせたわけじゃありませんよ","Bukannya... aku ikut-ikutan demi kamu, lho."
+1002001020140,灯織,もともと、ジンクスとかはちょっと好きというか……,Dari dulu aku memang agak suka hal-hal seperti jimat keberuntungan...
+0000000000000,プロデューサー,へえ……,Hee...
+0000000000000,プロデューサー,"（てっきり非現実的だとバッサリ切られるかと
+思ったんだが……）","(Kupikir dia bakal langsung menolaknya karena tidak masuk akal,
+tapi...)"
+0000000000000,プロデューサー,"（何から何までストイックというわけでは
+ないんだな……）",(Ternyata dia tidak sekaku itu dalam segala hal...)
+0000000000000,プロデューサー,……って、待て灯織！　俺を置いていくな！,"...Eh, tunggu, Hiori! Jangan tinggalkan aku!"
+1002001020150,灯織,"待ちません。今からでも10分前には間に合いますが
+念のためもっと早めの到着を目指します","Tidak akan. Kita seharusnya bisa tiba sepuluh
+menit lebih awal, tapi untuk jaga-jaga aku berusaha
+tiba lebih cepat lagi."
+1002001020160,灯織,さあ、急ぎますよ、プロデューサー,"Ayo, bergegas, Produser."
+0000000000000,,//★選択肢②【まぁ、大丈夫だろう】,//★選択肢②
+1002001020170,灯織,……根拠もないのに、どうして簡単に言えるんですか？,...Bagaimana kamu bisa bilang begitu dengan entengnya tanpa dasar apa pun?
+1002001020180,灯織,"お仕事なんですから
+もっと真面目にやってください","Ini pekerjaan, jadi tolong lebih serius."
+1002001020190,灯織,"……すみません
+私、またキツい言い方を……",...Maaf. Aku bicara terlalu ketus lagi...
+0000000000000,プロデューサー,いいって、いいって。気にするな,"Tidak apa-apa, tidak apa-apa. Jangan dipikirkan."
+0000000000000,プロデューサー,"でもな、俺も何の根拠もなく
+言ったわけじゃないぞ？","Tapi ya, aku juga tidak asal bicara tanpa dasar, lho."
+0000000000000,プロデューサー,"なにせ今朝のテレビの占いによると
+今日の俺の運勢は最高、仕事は成功間違いなしだからな！","Menurut ramalan di TV pagi ini, keberuntunganku
+hari ini paling tinggi, jadi pekerjaanku hari ini
+pasti berhasil!"
+1002001020200,灯織,え？,Eh?
+0000000000000,プロデューサー,"俺の仕事の成功ってことは
+灯織の成功ってことでもあるからな、だから大丈……","Keberhasilanku dalam pekerjaan berarti keberhasilanmu juga,
+jadi pasti baik-baik saja..."
+1002001020210,灯織,……本当ですか？,...Benarkah?
+0000000000000,プロデューサー,"あ、ああ、本当だよ
+馬鹿にするかと思ったが、意外と食いつくんだな","I-iya, benar. Kupikir kamu bakal menertawakanku,
+tapi ternyata kamu antusias juga."
+1002001020220,灯織,"すみません……今日の私の運勢は
+良くも悪くもなかったので……",Maaf... Keberuntunganku hari ini biasa saja...
+0000000000000,プロデューサー,"へぇ、そうだったのか
+灯織も、占いとか見るんだな","Hee, begitu ya. Hiori juga suka melihat ramalan, ya."
+1002001020230,灯織,はい。気づまりしたときなんかに時々、ですけど……,"Iya. Kadang-kadang saja, saat aku merasa tidak nyaman..."
+0000000000000,プロデューサー,"（呆れさせて肩の力を抜いてもらおうと
+思っただけなんだが……）","(Padahal aku cuma berniat membuatnya kesal supaya
+ketegangan di pundaknya sedikit hilang...)"
+0000000000000,プロデューサー,"（思わぬところで、
+意外な灯織の一面を知ることができたな）","(Tanpa diduga, aku jadi tahu sisi Hiori
+yang tidak kuduga.)"
+1002001020240,灯織,"あの、プロデューサー。もう少し占いの話を
+うかがってもよろしいでしょうか？","Anu, Produser. Boleh aku bertanya sedikit lagi
+soal ramalan?"
+0000000000000,プロデューサー,ああ、じゃあ歩きながら話そうか,"Iya, kita obrolkan sambil jalan saja."
+0000000000000,プロデューサー,"（結局、ただの気休めになってしまったが……
+ま、結果オーライだな）","(Pada akhirnya itu cuma jadi penenang hati saja...
+Yah, hasilnya baik-baik saja.)"
+0000000000000,,//★選択肢③【手のひらに人という字を……】,//★選択肢③
+1002001020250,灯織,"３回書いて飲み込む、ですか？
+それはもうやりました","Menulisnya tiga kali lalu menelannya, maksudmu?
+Itu sudah kulakukan."
+0000000000000,プロデューサー,なんだ、そうだったのか……って、え？,"Oh, sudah ya... Eh, tunggu, apa?"
+1002001020260,灯織,……何ですか？,...Ada apa?
+0000000000000,プロデューサー,"あ、いや。ジンクスに頼るなんて、
+よっぽど緊張しているんだなって……","Ah, bukan. Aku cuma berpikir, kamu pasti gugup sekali
+sampai mengandalkan jimat keberuntungan..."
+1002001020270,灯織,……別に、緊張してるからというわけではないです,...Bukan berarti aku melakukannya karena gugup.
+1002001020280,灯織,"占いとかジンクスとかなら
+普段から使っているというか……",Ramalan dan jimat keberuntungan memang biasa kupakai sehari-hari...
+0000000000000,プロデューサー,え？　普段からか？,Eh? Sehari-hari?
+1002001020290,灯織,はい……って何ですかその顔は？,Iya... Kenapa ekspresimu begitu?
+0000000000000,プロデューサー,"（いつも自分に厳しくて、冷静な子だとばかり
+思っていたが……）","(Kupikir dia selalu bersikap keras pada diri sendiri dan tenang,
+tapi...)"
+0000000000000,プロデューサー,"（さっきの謝罪といい、ジンクスといい
+案外、不器用なところもあるんだな）","(Dari permintaan maaf tadi sampai jimat ini,
+dia ternyata punya sisi kikuk juga.)"
+1002001020300,灯織,"プロデューサー、
+いつまでしまらない顔をしているんですか","Produser, sampai kapan kamu mau pasang wajah
+melongo begitu?"
+1002001020310,灯織,"これから仕事だというのに
+気が緩んでいますよ！","Padahal setelah ini masih ada pekerjaan,
+kamu terlalu santai!"
+0000000000000,プロデューサー,ああ、すまん、すまん,"Ah, maaf, maaf."
+1002001020320,灯織,もう……,Huh...
+0000000000000,プロデューサー,"（怒らせてしまったか……
+でも上手い具合に緊張はほぐれたようだ）","(Sepertinya aku membuatnya marah...
+Tapi gugupnya berhasil hilang.)"
+0000000000000,プロデューサー,（……少しは、灯織との距離も近くなったかな？）,(...Rasanya aku jadi sedikit lebih dekat dengan Hiori?)
+info,produce_events/100200102.json,
+Translator,,

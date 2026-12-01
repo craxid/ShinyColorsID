@@ -1,0 +1,22 @@
+id,name,text,trans
+0000000000000,プロデューサー,"おめでとう、灯織！
+優勝だ……！","Selamat, Hiori! Kamu menang!"
+6002001060010,灯織,"……本当に……本当に優勝できるなんて……
+優勝……したんだ。私、やれたんだ……","Kita benar-benar... benar-benar berhasil menang...
+Aku menang, aku berhasil..."
+0000000000000,プロデューサー,"ああ
+正真正銘、灯織の実力で勝ち取った優勝だ","Iya, ini kemenangan yang benar-benar kamu raih dengan kemampuanmu sendiri."
+6002001060020,灯織,"いいえ、私だけで勝ち取れた優勝じゃありません
+プロデューサーがいなければ、ここまで来れませんでした","Tidak, bukan aku saja yang membuat kita menang.
+Aku tidak akan bisa sampai sejauh ini tanpamu."
+6002001060030,灯織,"プロデューサー。ステージの上の私は……
+輝けていましたか？","Produser, saat aku di atas panggung... apakah aku bersinar?"
+0000000000000,プロデューサー,"ああ、誰よりも輝いていたぞ
+文句なしに最高のステージだった","Iya, kamu bersinar lebih dari siapa pun.
+Tidak ada yang kurang, itu panggung terbaik."
+6002001060040,灯織,"ありがとうございます。私、ほんの少しですけど、
+自分の事を認めてもいいかなって、思えました","Terima kasih banyak.
+Rasanya aku jadi bisa menerima diriku sendiri, sedikit saja."
+6002001060050,灯織,……私、アイドルになって良かったです！,Aku senang bisa menjadi idol!
+info,produce_events/600200106.json,
+Translator,,

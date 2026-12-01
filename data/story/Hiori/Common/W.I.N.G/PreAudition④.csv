@@ -1,0 +1,20 @@
+id,name,text,trans
+4002001000210010,灯織,"……ふぅ。プロデューサー
+もうすぐ本番です。何か１言お願いします","...Fuh. Produser, sebentar lagi tampil.
+Tolong bilang sesuatu, satu kata saja."
+0000000000000,プロデューサー,"（今の灯織は、かなりリラックスできてるみたいだし……
+なんて声をかけようか？）",(Hiori sepertinya cukup rileks... Aku harus bilang apa ya?)
+select,,必ず勝つ！,"Pastikan
+kamu menang!"
+select,,この調子でいこう！,"Terus seperti
+ini!"
+select,,落ち着いていこう！,Tenanglah.
+4002001000210020,灯織,もちろんです。全力を出して、絶対に勝ちます,Tentu saja. Aku akan mengerahkan seluruh kemampuanku untuk menang.
+0000000000000,プロデューサー,（うーん、気合を入れすぎたか……？）,"(Hmm, dia kelihatan terlalu bersemangat?)"
+4002001000210030,灯織,はい。冷静に取り組みます,Baik. Aku akan menghadapinya dengan tenang.
+0000000000000,プロデューサー,（冷静だが、情熱も感じる。本当に調子が良さそうだ）,"(Dia tenang, tapi aku juga merasakan semangatnya.
+Dia benar-benar sedang dalam kondisi baik.)"
+4002001000210040,灯織,……落ち着いてはいます,...Aku sudah tenang kok.
+0000000000000,プロデューサー,（……今、わざわざ言うことじゃなかったな）,(...Nggak perlu aku bilang itu sekarang.)
+info,produce_communication_cheers/400200100021.json,
+Translator,,

@@ -1,0 +1,26 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,"Menurutmu, bagaimana idol yang kamu tangani?"
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","...Kami memang kalah, tapi meski begitu aku tetap menganggapnya idol terbaik."
+6902001070020,社長,……！　そうか……,Hmm... Begitu...
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね","Fufu. Kata-kata yang ingin didengar Presiden keluar begitu saja, ya."
+6901001070020,はづき,"もし違う言葉が出てきたら、
+説教してやるって言って聞かなかったのに","Padahal kalau kata-katamu berbeda, beliau bilang akan memarahimu habis-habisan."
+6902001070030,社長,"……うるさいぞ。とにかく、
+そういうことなら私から言うことはない","Berisik. Baiklah, kalau memang begitu menurutmu, aku tidak perlu berkata apa-apa lagi."
+6902001070040,社長,"さあ、早くその最高のアイドルに
+会いに行ってこい","Nah, cepat pergi temui idol terbaik itu!"
+0000000000000,プロデューサー,……はい！,Baik!
+6002001070010,灯織,こんな結果になって、すみません……,Maaf hasilnya jadi seperti ini...
+6002001070020,灯織,"応援してくれたファンの人たちにも、
+プロデューサーにも、申し訳ないです","Aku tidak bisa membela diri di hadapan para penggemar yang mendukungku, dan juga di hadapanmu."
+6002001070030,灯織,でも……それ以上にすごく、悔しいです,"Tapi... lebih dari itu, aku sangat kesal."
+0000000000000,プロデューサー,……俺は諦めたくないよ,...Aku tidak mau menyerah.
+6002001070040,灯織,……私も、諦めたくないです,...Aku juga tidak mau menyerah.
+0000000000000,プロデューサー,ああ、そう言ってくれると思っていたよ,"Iya, sudah kuduga kamu akan bilang begitu."
+6002001070050,灯織,私……また、頑張ります,Aku... akan terus berusaha.
+6002001070060,灯織,プロデューサーと、トップアイドルを目指します,Aku akan mengejar gelar idol papan atas bersamamu.
+0000000000000,プロデューサー,ああ、また一緒に頑張ろうな！,"Iya, ayo berjuang bersama lagi!"
+info,produce_events/600200107.json,
+Translator,,

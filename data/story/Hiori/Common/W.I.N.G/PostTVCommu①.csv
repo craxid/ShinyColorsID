@@ -1,0 +1,20 @@
+id,name,text,trans
+6002001000110010,灯織,プロデューサー、どうでしたか？,"Produser, gimana tadi?"
+0000000000000,プロデューサー,"お疲れ様、灯織
+全力でやっていて良かったよ","Kerja bagus, Hiori.
+Senang kamu sudah mengerahkan seluruh kemampuanmu."
+0000000000000,プロデューサー,"でも……灯織自身、気になるところも
+あったんじゃないか？","Tapi... kamu sendiri juga ada yang mengganjal, kan,
+Hiori?"
+6002001000110020,灯織,"……そうですね。単純なミスも多かったと思います
+素直に良かったとは言えませんね","...Benar juga. Kurasa aku membuat banyak kesalahan sepele.
+Jujur saja, aku nggak bisa bilang itu bagus."
+0000000000000,プロデューサー,"それじゃあ、事務所に戻ったら反省会だな
+どうしたらもっと良くなるか、一緒に考えてみよう","Kalau begitu, kita kembali ke kantor untuk rapat evaluasi.
+Kita pikirkan bersama gimana caranya supaya bisa lebih baik."
+6002001000110030,灯織,"はい。……次こそは、もっといい
+パフォーマンスができるよう、頑張ります","Baik. ...Lain kali, aku akan berusaha keras untuk meningkatkan
+penampilanku."
+6002001000110040,灯織,プロデューサー、引き続きよろしくお願いします,"Produser, mohon bimbingannya terus, ya."
+info,produce_communication_televisions/600200100011.json,
+Translator,meri,

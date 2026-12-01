@@ -1,0 +1,17 @@
+id,name,text,trans
+6002001000210010,灯織,"ふぅ……プロデューサー、
+私のパフォーマンス、どうでした？","Fuh... Produser, gimana penampilanku?"
+0000000000000,プロデューサー,ああ、すごく良かったぞ！　灯織もそう思っただろ？,"Wah, bagus banget! Menurutmu gimana?"
+6002001000210020,灯織,はい……上手く、やれたと思います,Yah... aku bisa melakukannya dengan lancar.
+6002001000210030,灯織,"でも、完璧だったわけじゃありません
+もっと……もっといいパフォーマンスをしたいです","Tapi, itu masih belum sempurna.
+Aku... aku ingin tampil lebih baik lagi."
+0000000000000,プロデューサー,ああ、そうだよな,"Ah, iya juga ya."
+0000000000000,プロデューサー,"もっといいステージにするためにも、
+レッスン頑張っていこうな","Teruslah berusaha keras selama Latihan, demi
+mewujudkan panggung yang lebih baik."
+6002001000210040,灯織,"はい。まだまだ、上を目指します
+引き続き、よろしくお願いします","Baik. Aku akan terus membidik lebih tinggi lagi.
+Mohon bimbingannya terus, ya."
+info,produce_communication_televisions/600200100022.json,
+Translator,meri,

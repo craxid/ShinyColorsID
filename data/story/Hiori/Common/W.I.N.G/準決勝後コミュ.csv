@@ -1,0 +1,22 @@
+id,name,text,trans
+0000000000000,プロデューサー,おめでとう、灯織。決勝進出だ！,"Selamat, Hiori. Lolos ke final!"
+6002001030010,灯織,"ふう……なんとか勝てました
+上手くいって良かったです",Fuh... Aku berhasil menang. Syukurlah berjalan lancar.
+6002001030020,灯織,"次がもう決勝なんて、あっという間ですね
+なんだか、早すぎてちょっと怖いくらいです","Sebentar lagi sudah final.
+Rasanya cepat sekali, sampai agak menakutkan."
+0000000000000,プロデューサー,"順調な証拠だよ
+この調子でいけば絶対大丈夫だ","Itu bukti kamu baik-baik saja.
+Kalau terus seperti ini, pasti tidak akan ada masalah."
+0000000000000,プロデューサー,（……っと。また楽観的だとか言われてしまうかな）,"(...Ups, nanti dibilang terlalu optimis
+lagi nih.)"
+6002001030030,灯織,"……プロデューサー、いつも励ましてくれて
+ありがとうございます","...Produser, terima kasih banyak karena selalu
+menyemangatiku."
+6002001030040,灯織,"その気持ちに応えられるよう、努力します
+決勝でベストを尽くせるように","Aku akan berusaha membalasnya. Aku akan memberikan yang terbaik
+di final."
+0000000000000,プロデューサー,"灯織……
+ああ、楽しみにしているよ！","Hiori... Iya, aku menantikannya!"
+info,produce_events/600200103.json,
+Translator,,

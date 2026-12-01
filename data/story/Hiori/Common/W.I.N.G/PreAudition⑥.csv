@@ -1,0 +1,27 @@
+id,name,text,trans
+4002001000230010,灯織,"今日は占いの運勢が悪くて……
+少し、不安です",Ramalan keberuntunganku hari ini jelek... Aku agak cemas.
+0000000000000,プロデューサー,（不安を取り除いてあげたいけど……どう答えよう？）,"(Aku ingin menghilangkan kecemasannya, tapi... Aku harus
+bilang apa?)"
+select,,灯織自身を信じろ,"Percayalah pada
+dirimu sendiri."
+select,,占いなんて信じるな,"Jangan
+percaya
+ramalan."
+select,,きっとなんとかなるさ,"Pasti
+ada jalan
+keluarnya."
+4002001000230020,灯織,"……そうですよね
+自分よりも占いを信じてるようじゃ、いけませんよね","...Benar juga. Aku nggak boleh lebih percaya ramalan daripada
+diriku sendiri."
+0000000000000,プロデューサー,（よし、立ち直ってくれたみたいだ！）,"(Bagus, sepertinya dia sudah pulih!)"
+4002001000230030,灯織,"……そうですよね
+悪い占いなんて忘れたほうがいいですよね",...Benar juga. Lebih baik lupakan saja ramalan jelek itu.
+0000000000000,プロデューサー,（もう少し言い方を考えるべきだったかな……？）,"(Mungkin harusnya aku lebih memikirkan
+apa yang mau kukatakan?)"
+4002001000230040,灯織,"そうでしょうか……？　いえ、
+なんとかするしかないんですよね……","Benarkah...? Bukan begitu, aku memang harus mengusahakannya sendiri..."
+0000000000000,プロデューサー,"（言葉はしっかりしてるけど、
+不安はぬぐえなかったかな……）","(Kata-katanya sih tegas, tapi kecemasannya belum hilang...)"
+info,produce_communication_cheers/400200100023.json,
+Translator,,

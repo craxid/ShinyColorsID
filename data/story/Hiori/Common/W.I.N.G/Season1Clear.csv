@@ -1,0 +1,34 @@
+id,name,text,trans
+7002001010010,灯織,……結果、聞きました,...Aku sudah dengar hasilnya.
+7002001010020,灯織,最初の審査、通過したって……,Katanya aku lolos penjurian pertama...
+0000000000000,プロデューサー,ああ。おめでとう、灯織！,"Ah. Selamat, Hiori!"
+7002001010030,灯織,……はい、ありがとうございます,"...Iya, terima kasih banyak."
+0000000000000,プロデューサー,本当によくやったよ！,Kamu benar-benar hebat!
+0000000000000,プロデューサー,"俺も、はづきさんから聞いたとき驚いたけど
+この調子で行けば、きっと――","Aku juga kaget waktu dengar dari
+Hazuki, tapi kalau kita pertahankan tempo ini pasti──"
+7002001010040,灯織,……プロデューサー、少しは落ち着いてください,"...Produser, tolong tenang sedikit."
+7002001010050,灯織,まだ先があるということ、わかっているんですか？,"Kamu tahu masih ada jalan panjang di depan kita, kan?"
+0000000000000,プロデューサー,"あ、ああ……そうだな
+ちょっと喜びすぎたよな","Ah, iya... Benar juga. Aku terlalu senang."
+0000000000000,プロデューサー,……灯織はいつも落ち着いていて、偉いな,"...Hebat ya, kamu selalu tenang, Hiori."
+7002001010060,灯織,だから、そうやって安易に褒めるのもやめて……,"Sudah kubilang, berhenti memujiku semudah itu..."
+7002001010070,灯織,……,......
+0000000000000,プロデューサー,どうしたんだ？　灯織,Ada apa? Hiori.
+7002001010080,灯織,いえ……少し、思い出しただけです,Nggak apa-apa. ...Aku cuma teringat sesuatu.
+7002001010090,灯織,最初にプロデューサーに会った頃のことを……,Saat pertama kali aku bertemu denganmu...
+0000000000000,プロデューサー,最初……？,Pertama kali bertemu?
+7002001010100,灯織,"はい。あの頃は、あなたにプロデュースを任せて
+大丈夫か考えていたんです","Iya. Waktu itu, aku sempat berpikir apa nggak apa-apa
+menyerahkan produserku padamu."
+0000000000000,プロデューサー,それって、灯織を不安にさせてたってことか？,"Maksudmu, aku membuatmu khawatir?"
+7002001010110,灯織,"いえ、不安とは違いますが……
+とにかく、もう終わった話です","Bukan, beda dengan khawatir, tapi...
+Pokoknya, itu sudah berlalu."
+7002001010120,灯織,今はそんなことは考えていません,Sekarang aku nggak berpikir begitu lagi.
+7002001010130,灯織,"プロデューサー
+これからもプロデュース、よろしくお願いします","Produser. Mohon bantuannya untuk terus
+memproduseriku."
+0000000000000,プロデューサー,ああ！　こちらこそ、よろしく頼むよ,Iya! Aku juga mohon bantuannya.
+info,produce_events/700200101.json,
+Translator,,

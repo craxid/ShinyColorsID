@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,灯織、聞いてくれ！,"Hiori, dengarkan aku!"
+0000000000000,プロデューサー,"結果が出たんだ！
+『W.I.N.G.』に参加できることが決まったぞ！",Hasilnya sudah keluar! Kamu bisa tampil di W.I.N.G.!
+7002001070010,灯織,え……,Eh...
+7002001070020,灯織,そうですか……,Benarkah?
+0000000000000,プロデューサー,"どうした？
+嬉しくないのか？",Kenapa? Kamu nggak senang?
+7002001070030,灯織,いえ、そういうわけでは……,"Bukan, bukan begitu..."
+7002001070040,灯織,"ただ……今まで見てるだけだったアイドルたちと
+肩を並べるんだって、改めて考えてただけです","Aku cuma... kepikiran bahwa sekarang aku sejajar
+dengan idol-idol yang selama ini cuma bisa kutonton."
+7002001070050,灯織,……,......
+0000000000000,プロデューサー,（表情は普段と変わらないが……不安なんだろう）,"(Ekspresinya nggak beda dari biasanya...
+Apa dia cemas?)"
+0000000000000,プロデューサー,……灯織、聞いてくれ,"Hiori, dengarkan."
+0000000000000,プロデューサー,"灯織はこれまで、すごく頑張って
+レッスンも仕事もしてきたんだから、大丈夫だ","Kamu sudah berusaha keras dalam Latihan
+dan pekerjaanmu, jadi nggak apa-apa."
+7002001070060,灯織,プロデューサー……,Produser...
+0000000000000,プロデューサー,"１番近くで灯織の姿を見てきた俺が
+言うんだ、間違いない！","Akulah yang selalu paling dekat dan memperhatikanmu,
+jadi yang kukatakan ini pasti benar!"
+0000000000000,プロデューサー,それに……,Selain itu...
+7002001070070,灯織,"プロデューサー
+もう、わかりましたから",Produser. Aku sudah mengerti kok.
+7002001070080,灯織,そうやって、いつも私のこと……,Kamu selalu begitu soal aku...
+7002001070090,灯織,……,......
+0000000000000,プロデューサー,灯織……？,Hiori?
+7002001070100,灯織,……いえ、なんでもありません,"Nggak, bukan apa-apa."
+7002001070110,灯織,……私、『W.I.N.G.』に全力で挑みます,"Aku akan menghadapi ""W.I.N.G."" dengan seluruh kemampuanku."
+0000000000000,プロデューサー,ああ、そうこないとな！,"Iya, harus begitu!"
+info,produce_events/700200107.json,
+Translator,,

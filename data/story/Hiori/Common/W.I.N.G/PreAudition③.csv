@@ -1,0 +1,23 @@
+id,name,text,trans
+4002001000130010,灯織,なんだか、髪が跳ねてるような……,Rasanya rambutku mencuat ke atas...
+0000000000000,プロデューサー,（前髪が気になるみたいだな……）,(Sepertinya dia khawatir soal poninya...)
+select,,"気にしなくても
+大丈夫だ","Nggak usah khawatir,
+pasti baik-baik saja."
+select,,くしを使うか？,"Pakai
+sisir?"
+select,,"スタイリストさんに
+見てもらうか？","Minta
+penata rambut
+melihatnya?"
+4002001000130020,灯織,……気にする、しないの話ではありません,...Ini bukan soal khawatir atau nggak.
+0000000000000,プロデューサー,（ちょっと機嫌を損ねてしまったみたいだ……）,(Sepertinya aku agak merusak suasana hatinya...)
+4002001000130030,灯織,"お借りしてもいいですか？
+助かります",Boleh aku pinjam? Itu sangat membantu.
+0000000000000,プロデューサー,（ひとまず、前髪はちゃんと直せそうだ）,(Sepertinya poninya sudah bisa dia rapikan)
+4002001000130040,灯織,"……今から頼んでも大丈夫ですか？
+でしたら、ぜひお願いします","...Nggak apa-apa minta sekarang?
+Kalau begitu, tolong ya."
+0000000000000,プロデューサー,（よし、すぐに呼んでこよう！）,"(Baik, akan kupanggil sekarang juga!)"
+info,produce_communication_cheers/400200100013.json,
+Translator,,

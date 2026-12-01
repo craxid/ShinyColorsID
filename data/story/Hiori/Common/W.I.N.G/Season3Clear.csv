@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,"よかったな、灯織！
+『W.I.N.G.』第３審査も通過だ！　よくやった！","Hebat, Hiori! Kamu lolos penjurian ketiga
+W.I.N.G.! Kerja bagus!"
+7002001050010,灯織,……そう、ですか,...Begitu ya?
+7002001050020,灯織,"まだ最終審査が残っていますが……
+少し、安心しました","Masih ada penjurian final, tapi... aku
+sedikit lega."
+0000000000000,プロデューサー,喜んでるのは俺たちだけじゃないぞ,Bukan cuma kita yang senang soal ini.
+0000000000000,プロデューサー,"ほら、ツイスタを見てみてくれ
+ファンもすごく喜んでるぞ！","Lihat Twesta, para penggemar juga senang banget!"
+7002001050030,灯織,……わぁ,...Wah.
+7002001050040,灯織,"すごい……結果が発表されたばかりなのに、
+こんなに書き込みが……","Luar biasa... Hasilnya baru saja diumumkan,
+tapi sudah ada sebanyak ini postingan..."
+7002001050050,灯織,"こんなにたくさんのファンが、
+私のことを応援してくれているんですね",Ada sebanyak ini penggemar yang mendukungku.
+0000000000000,プロデューサー,そうだ、すごいだろ？,"Iya kan, keren banget?"
+7002001050060,灯織,……なぜプロデューサーが自慢げなんですか,...Kenapa kamu yang bangga?
+0000000000000,プロデューサー,あ、いや、つい嬉しくてな……,"Ah, bukan, aku cuma terlalu senang saja..."
+7002001050070,灯織,……でも、そうですね,...Memang seperti katamu.
+7002001050080,灯織,"こんなにたくさんの人が
+応援してくれているんですから……",Sebanyak ini orang yang mendukungku...
+7002001050090,灯織,"『W.I.N.G.』にかならず出場できるよう、
+頑張らないといけませんね",Aku harus berusaha keras supaya bisa tampil di W.I.N.G.
+7002001050100,灯織,ファンの期待に……応えたいです,Aku ingin... memenuhi harapan para penggemar.
+0000000000000,プロデューサー,……ああ。一緒に頑張っていこう！,...Baiklah. Ayo berusaha bersama!
+7002001050110,灯織,はい。よろしくお願いします,Baik. Mohon bantuannya.
+7002001050120,灯織,……それじゃ私、行ってきます,"...Kalau begitu, aku pergi dulu."
+0000000000000,プロデューサー,え？　どこに行くんだ？,Eh? Kamu mau ke mana?
+7002001050130,灯織,もちろん、スタジオに練習に行くんです,Tentu saja ke studio untuk latihan.
+7002001050140,灯織,少しでも、時間は無駄にしたくありませんから,Aku nggak mau menyia-nyiakan waktu sedikit pun.
+0000000000000,プロデューサー,（結局レッスンか……灯織らしいな）,(Balik ke Latihan lagi... memang dia banget.)
+0000000000000,プロデューサー,"（しかし俺も……
+灯織に負けないよう、頑張らないとな！）","(Tapi... aku harus berusaha keras supaya nggak kalah
+darinya!)"
+0000000000000,プロデューサー,灯織、スタジオまで送って行くよ！,"Hiori, kuantar kamu ke studio!"
+info,produce_events/700200105.json,
+Translator,,

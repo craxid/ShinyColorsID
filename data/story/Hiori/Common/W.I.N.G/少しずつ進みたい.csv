@@ -1,0 +1,149 @@
+id,name,text,trans
+1002001040010,灯織,"ワン、ツー、スリー、フォー……
+ワン、ツー、スリー、フォー……","Satu, dua, tiga, empat...
+Satu, dua, tiga, empat..."
+0000000000000,プロデューサー,"灯織、練習熱心なのはいいことだけど、
+明日は本番なんだから、あまり無理をするな","Hiori, giat berlatih itu bagus, tapi besok adalah pertunjukannya,
+jangan memaksakan diri."
+1002001040020,灯織,ありがとうございます、プロデューサー,"Terima kasih banyak, Produser."
+1002001040030,灯織,"自分でも調子はいいと思うのですが……
+念のため、もう少しやっておきます","Kurasa kondisiku sedang bagus, tapi...
+untuk jaga-jaga, aku mau berlatih sedikit lagi."
+1002001040040,灯織,"明日のオーディションは
+絶対に合格したいから……","Audisi besok, aku benar-benar ingin lolos..."
+0000000000000,プロデューサー,"そうか……
+だが、気負いすぎるなよ",Begitu ya... Tapi jangan terlalu tegang.
+1002001040050,灯織,"はい。でも、プロデューサーが私のために
+見つけてくれたものだから、その期待に応えたいんです","Iya. Tapi ini kamu temukan untukku, Produser, jadi aku ingin
+memenuhi harapanmu."
+0000000000000,プロデューサー,灯織……,Hiori...
+select,,ならトコトンやるか！,"Kalau begitu, gas
+sampai tuntas!"
+select,,頼もしくなったな,"Kamu sekarang
+sudah bisa
+diandalkan."
+select,,"だからと言って、
+無茶はダメだ","Meski begitu,
+jangan berlebihan."
+1002001040060,灯織,……いえ、必要な分だけにとどめておきます,"...Tidak, akan kubatasi hanya pada bagian yang perlu saja."
+1002001040070,灯織,"プロデューサーの言うとおり、オーディション前に
+体力を使い切ったら本末転倒ですから","Seperti kata Produser, kalau aku kehabisan tenaga sebelum audisi,
+itu namanya salah prioritas."
+0000000000000,プロデューサー,"あ、ああ……
+すまんな、休めといったのに矛盾していたな……","A-ah, benar juga... Maaf, aku menyuruhmu istirahat
+tapi ucapanku malah bertentangan..."
+1002001040080,灯織,"ふふ。プロデューサーなりの気づかいだってこと
+ちゃんと伝わってますから、安心してください","Fufu. Kekhawatiranmu dengan caramu sendiri sudah
+tersampaikan kok, jadi tenang saja."
+0000000000000,プロデューサー,"そうか……なら、よかった
+灯織が満足できるまで残りも頑張ろう",Begitu ya... Kalau begitu syukurlah. Ayo berjuang sampai kamu puas dengan sisanya.
+1002001040090,灯織,はい……！,Iya...!
+1002001040100,灯織,"――ふう
+今日はここまでにします",──Fuh. Hari ini sampai di sini saja.
+0000000000000,プロデューサー,"お疲れ様、灯織
+満足のいく出来になったか？","Kerja bagus, Hiori. Hasilnya memuaskan?"
+1002001040110,灯織,……いいえ,...Tidak.
+1002001040120,灯織,"でも、キリがないし、明日のことを考えるのなら
+ここまでにしておかないと","Tidak ada habisnya, tapi memikirkan besok,
+lebih baik berhenti sampai di sini."
+0000000000000,プロデューサー,"（どうやら、少しはメンタルをコントロールできるように
+なったらしいな……）",(Sepertinya dia sudah mulai bisa mengendalikan Mental-nya...)
+1002001040130,灯織,"……プロデューサー
+私、成長できているんでしょうか？",......Produser. Apa aku sudah berkembang?
+0000000000000,プロデューサー,どうしたんだ？　急に,"Kenapa, tiba-tiba?"
+1002001040140,灯織,"いえ……どんなにレッスンを重ねても
+理想の自分に近づけている気がしなくて……","Bukan apa-apa... Sebanyak apa pun aku latihan,
+rasanya aku tidak makin dekat dengan diriku yang ideal..."
+0000000000000,プロデューサー,"……灯織は、間違いなく成長していると思う
+初めて会った時と比べると、見違えるほどだ","Kamu jelas berkembang, kok. Dibanding saat pertama kali bertemu,
+kamu seperti orang yang berbeda."
+1002001040150,灯織,"そうでしょうか……
+自分ではあまり実感できません……",Benarkah...? Aku sendiri tidak terlalu merasakannya...
+1002001040160,灯織,"でも、明日のオーディションに合格することができたら
+きっと……","Tapi, kalau aku lolos audisi besok, pasti..."
+0000000000000,プロデューサー,（明日は灯織の正念場でもある、か……）,"(Besok adalah momen penentuan bagi Hiori juga, ya...)"
+1002001040170,灯織,"プロデューサー。もしも……
+もしも、明日のオーディションに――","Produser. Kalau saja...
+Kalau saja, di audisi besok aku──"
+0000000000000,プロデューサー,たとえどんな結果になろうとも、灯織は灯織だ,"Apa pun hasilnya nanti, kamu tetaplah kamu, Hiori."
+1002001040180,灯織,！,......!
+0000000000000,プロデューサー,"だから、先の見えない不安を心配するよりも
+今日まで積み重ねてきた、灯織の実力を信じてやれ","Jadi daripada cemas memikirkan hal yang belum terlihat
+di depan, percayalah pada kekuatan sesungguhnya yang
+sudah kamu kumpulkan sampai hari ini."
+0000000000000,プロデューサー,俺は信じているぞ,Aku percaya padamu.
+1002001040190,灯織,……ありがとうございます、プロデューサー,"...Terima kasih banyak, Produser."
+1002001040200,灯織,明日のオーディション、私の全てを出し切ります,"Di audisi besok, akan kukeluarkan seluruh kemampuanku."
+1002001040210,灯織,頼もしく、ですか……？,"Bisa diandalkan, katamu...?"
+0000000000000,プロデューサー,"ああ、前までの灯織はどこか余裕がないように見えたけど
+今は、そうじゃないように見える","Dulu kamu kelihatan tidak punya kelonggaran sama sekali,
+tapi sekarang sepertinya sudah tidak begitu."
+1002001040220,灯織,……そうでしょうか？,...Benarkah?
+0000000000000,プロデューサー,灯織……？,Hiori...?
+1002001040230,灯織,今でも、余裕なんて全然ないです,"Bahkan sekarang pun, aku tidak punya kelonggaran sama sekali."
+1002001040240,灯織,"レッスンをこなせばこなすほど
+自分と理想の違いを思い知らされて……","Semakin banyak latihan yang kulakukan, semakin kusadari
+perbedaan antara diriku dan diriku yang ideal..."
+1002001040250,灯織,"プロデューサー
+私、本当に変われていますか……？","Produser, apa aku benar-benar sudah berubah...?"
+0000000000000,プロデューサー,"……俺は、
+人一倍灯織のことを見てきた",...Aku sudah memperhatikanmu jauh lebih banyak dari siapa pun.
+0000000000000,プロデューサー,"そんな俺が言うんだから間違いない
+灯織は、成長した。絶対にだ","Kalau aku yang mengatakannya, itu pasti benar.
+Hiori, kamu sudah berkembang. Pasti."
+1002001040260,灯織,プロデューサー……はい、ありがとうございます,"Produser... Iya, terima kasih banyak."
+1002001040270,灯織,"まだ不安な気持ちもありますけど
+少しは、自分に自信を持てた気がします","Aku memang masih cemas, tapi rasanya aku jadi punya
+sedikit kepercayaan diri sekarang."
+0000000000000,プロデューサー,"アイドルを続けていけば
+いつか、灯織が自分のことを認められる日が来るよ","Kalau kamu terus menjadi idol, suatu hari akan tiba hari
+di mana kamu bisa mengakui dirimu sendiri."
+1002001040280,灯織,……はい,...Iya.
+0000000000000,プロデューサー,"そのためにも、
+まずは明日のオーディション、頑張ろうな","Untuk mencapainya, pertama-tama
+ayo berjuang di audisi besok."
+1002001040290,灯織,はい……！,Iya...!
+1002001040300,灯織,"プロデューサー。最終確認をしたいので、
+もう少しだけ私に付き合ってくれますか？","Produser. Aku ingin melakukan pemeriksaan terakhir,
+maukah kamu menemaniku sedikit lebih lama?"
+0000000000000,プロデューサー,ああ、もちろんだ！,"Iya, tentu saja!"
+1002001040310,灯織,心配しないでくださいプロデューサー,"Tidak usah khawatir, Produser."
+1002001040320,灯織,私はいつもどおり、本気でやろうとしているだけです,Aku hanya melakukannya dengan serius seperti biasanya.
+0000000000000,プロデューサー,……だからこそ心配なんだ,...Justru karena itu aku khawatir.
+1002001040330,灯織,え……？,Eh...?
+0000000000000,プロデューサー,"灯織はいつだって本気だ。充分すぎるほど頑張っている
+……でも、頑張りすぎているようにも見えるんだ","Kamu selalu bersungguh-sungguh. Kamu sudah berusaha lebih dari cukup...
+Tapi kamu juga terlihat berusaha terlalu keras."
+0000000000000,プロデューサー,"いつか、突然倒れたりするんじゃないかって
+心配してるんだぞ？","Aku khawatir kamu bisa tiba-tiba pingsan
+suatu hari nanti, lho?"
+1002001040340,灯織,プロデューサー……すみません……,Produser... Maaf...
+0000000000000,プロデューサー,"いや、謝る必要はない。今の灯織があるのは
+その積み重ねてきたレッスンのおかげだからな","Tidak, tidak perlu minta maaf. Pencapaianmu sekarang ini
+berkat latihan yang kamu kumpulkan selama ini."
+0000000000000,プロデューサー,"よくここまで頑張ったな
+今の灯織は立派なアイドルだ","Kamu sudah berjuang keras sampai sejauh ini.
+Hiori yang sekarang adalah idol yang hebat."
+1002001040350,灯織,……,......
+1002001040360,灯織,"……でも、まだまだなんです
+私が理想としている姿には、まだほど遠いんです","...Tapi, aku masih jauh dari cukup.
+Wujud yang kuidealkan masih sangat jauh."
+0000000000000,プロデューサー,灯織……,Hiori...
+1002001040370,灯織,"でも……このオーディションに受かれば
+少し自信が持てるような気がします","Tapi... kalau aku lolos audisi ini,
+rasanya aku bisa punya sedikit kepercayaan diri."
+0000000000000,プロデューサー,（これもジンクスみたいなものか……）,"(Ini juga semacam jimat keberuntungan, ya...)"
+0000000000000,プロデューサー,そうか。でもな、俺は本当に今の灯織が良いと思ってる,Begitu ya. Tapi aku sungguh merasa Hiori yang sekarang sudah bagus.
+0000000000000,,もし落ちたって、審査員に見る目がなかっただけだ！,"Kalau gagal, itu karena jurinya saja yang tidak bisa menilai!"
+1002001040380,灯織,……プロデューサーだからって、私を信じすぎです,...Produser terlalu percaya padaku.
+0000000000000,プロデューサー,"そんなことはない。俺はプロデューサーであると同時に
+灯織の最初のファンなんだ","Tidak benar. Aku adalah produsermu, dan di saat yang sama
+penggemar pertamamu."
+0000000000000,プロデューサー,灯織のことを一番信じているのは当然だろ？,Wajar kan kalau aku yang paling percaya padamu?
+1002001040390,灯織,プロデューサー……,Produser...
+0000000000000,プロデューサー,だから、明日は最高のパフォーマンスを期待しているぞ,"Karena itu, besok aku mengharapkan penampilan terbaikmu."
+1002001040400,灯織,"……はい
+ファンをがっかりさせるわけにはいきませんからね","...Iya. Aku juga tidak boleh mengecewakan para penggemar, kan."
+1002001040410,灯織,明日の私をしっかり見ていてください。プロデューサー,Tolong perhatikan aku baik-baik besok. Produser.
+info,produce_events/100200104.json,
+Translator,,
