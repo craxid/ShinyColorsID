@@ -1,0 +1,108 @@
+id,name,text,trans
+0000000000000,プロデューサー,ううーーん……,Hmmmm...
+0000000000000,プロデューサー,"──『季節の野菜がゴロゴロ、カレードリア』
+『肉が生きてる！　ワイルドステーキ350ｇ』……","""Doria Kari dengan Potongan Besar Sayuran Musiman""
+""Dagingnya Hidup! Steak Liar 350g"""
+2005004030010,摩美々,"…………あのー
+決まりました？","Anuー, sudah memutuskan mau pesan apa?"
+0000000000000,プロデューサー,"……あ、すまん
+お腹の空きすぎか、どれも美味しそうに見えて……","...Oh, maaf soal itu.
+Aku lapar sekali sampai semuanya terlihat enak."
+0000000000000,プロデューサー,"朝からレッスンに長丁場の撮影だったし
+摩美々もお腹空いてるよな、急いで決めるよ","Pagi tadi kita latihan, lalu dilanjutkan pemotretan panjang.
+Kamu pasti juga lapar, Mamimi, jadi ayo cepat putuskan."
+0000000000000,プロデューサー,"あ、今日は俺がご馳走するぞ
+好きなだけ注文していいからな！","Oh iya, hari ini aku yang traktir.
+Jadi pesan saja apa pun yang kamu suka!"
+2005004030020,摩美々,奢りは……別にいいですー,Sebenarnya... tidak usah mentraktirku.
+2005004030030,摩美々,……それに、そういうつもりで来たわけじゃないのでー,"...Lagipula, aku datang ke sini bukan untuk itu."
+0000000000000,プロデューサー,そ、そうか……？,"O-Oh, begitu?"
+0000000000000,プロデューサー,……ん,Hmm?
+0000000000000,プロデューサー,"──悪い、仕事の電話だ。ちょっと出てくるよ
+先に摩美々の分だけ注文しててくれ","Maaf, ada telepon pekerjaan. Aku keluar sebentar.
+Pesan saja dulu untuk dirimu."
+2005004030040,摩美々,……わかりましたぁ,Baiklah.
+2005004030050,摩美々,"こんな時まで仕事なんてー
+プロデューサーは、やっぱり真面目ですねー","Di saat seperti ini pun masih bekerja...
+Kamu memang orang yang sungguh-sungguh ya, Produser."
+0000000000000,プロデューサー,"（結構時間がかかっちゃったな……
+摩美々はもう食べ始めてるか……？）","(Itu memakan waktu cukup lama.
+Kurasa Mamimi mungkin sudah mulai makan sekarang.)"
+2005004030060,摩美々,"遅かったですねー
+料理、来てますよー","Kamu lama sekali.
+Makanannya sudah datang, tahuー"
+0000000000000,プロデューサー,"あぁ……ってなんだこの量は！？
+確かに、好きなだけ注文していいとは言ったが……","Iya... Tunggu, kenapa makanannya sebanyak ini!?
+Memang kubilang kamu boleh pesan apa saja, tapi..."
+0000000000000,プロデューサー,（まさか、新手のイタズラか……！？）,(Jangan-jangan ini kejahilan barunya!?)
+2005004030070,摩美々,"プロデューサーも、今日はごはん食べるヒマ
+ありませんでしたよねー？","Produser, hari ini kamu juga tidak sempat
+makan, kanー?"
+0000000000000,プロデューサー,……！,...!
+0000000000000,プロデューサー,"（……そうか、摩美々……
+俺の分まで……）","(Oh, Mamimi...
+Kamu bahkan memesankan untukku juga...)"
+0000000000000,プロデューサー,"……摩美々！
+ありがとうな！","Mamimi!
+Terima kasih!"
+2005004030080,摩美々,"……改まってなんですかぁ？
+いつまでも立ってないで、早く座って食べましょー","Kenapa tiba-tiba serius begitu?
+Jangan hanya berdiri di situ,
+cepat duduk biar kita bisa makan."
+2005004030090,摩美々,ほら……カレードリア、冷めちゃいますよー,"Ayo, doria karinya nanti keburu dingin."
+0000000000000,プロデューサー,"はは、そうだな
+それじゃあ、いただきます──","Haha, benar juga.
+Baiklah, mari makan."
+0000000000000,プロデューサー,"……っ！　……ゲホッ、辛っ！？
+み、水……っ！","Uhk! *batuk*
+Pedas!? A-Air!"
+2005004030100,摩美々,"ふふー
+今日もリアクション、絶好調ですねー","Fufuー,
+reaksimu hari ini juga luar biasa yaー"
+0000000000000,プロデューサー,"これは……タバスコか……！？
+こら、ま、ゲホッ……摩美々ー！！","Ini... tabasco!?
+Hei, Ma― *batuk* MAMIMI!"
+2005004030110,摩美々,"ダメですよー？　お店で騒いじゃ……
+お客様、静かにしてくださぁい","Sudah, sudah.
+Jangan ribut-ribut di dalam restoran.
+Pak, tolong pelankan suaranya yaa."
+0000000000000,プロデューサー,ぐっ……,Grr...
+0000000000000,プロデューサー,"……しかし
+こっちのステーキはうまいな……","Meski begitu, steak ini
+rasanya enak..."
+0000000000000,プロデューサー,ふぅ……お腹がきつい……,Fuh... Aku kenyang...
+0000000000000,プロデューサー,"摩美々、そろそろ出ようか
+──あれ、伝票がない","Mamimi, bagaimana kalau kita pulang sekarang?
+Hmm? Bonnya tidak ada."
+2005004030120,摩美々,お会計なら、もう終わってますよー,"Kalau soal tagihan, sudah ada yang membayarkannya\nkok."
+0000000000000,プロデューサー,"えっ……
+摩美々が払ったのか？","Eh?
+Kamu yang membayarnya, Mamimi?"
+2005004030130,摩美々,正確には払ってもらった、ですかねー,"Lebih tepatnya, aku dibayari oleh orang lain."
+0000000000000,プロデューサー,？　一体誰に……,Oleh siapa memangnya?
+2005004030140,摩美々,……『上様』ですねー,"...""Sang Dermawan""."
+0000000000000,プロデューサー,はは……ちゃっかりしてるなぁ,Haha... kamu memang pandai memanfaatkan situasi.
+0000000000000,プロデューサー,"……だけど、ファミレスでこの金額か……
+これははづきさんに怒られるなぁ","Meski begitu, menghabiskan sebanyak ini di restoran keluarga...
+Hazuki pasti akan marah padaku."
+2005004030150,摩美々,"言い訳の腕の見せ所ですねー
+頑張ってくださいー","Saatnya menunjukkan keahlianmu membuat alasan.
+Semoga berhasil yaー"
+0000000000000,プロデューサー,"…………
+……今回はまぁ、仕方ないが……","......
+Kali ini mau bagaimana lagi..."
+2005004030160,摩美々,……？,Hm?
+0000000000000,プロデューサー,"今日俺がご馳走しようと思ったのは、
+摩美々が特別頑張ったからだ",Alasanku ingin mentraktirmu hari ini adalah karena kamu bekerja sangat keras hari ini.
+0000000000000,プロデューサー,"甘やかしているわけじゃなくて……
+だから、そういう気持ちは素直に受け取ること！","Ini bukan berarti aku memanjakanmu.
+Makanya, terimalah perasaan seperti itu dengan tulus!"
+0000000000000,プロデューサー,"あと、指でクリームをすくうのも行儀が悪いぞ
+もうやっちゃ駄目だからな","Dan lagi, menjilat krim memakai
+jarimu itu tidak sopan.
+Tidak boleh begitu lagi ya."
+2005004030170,摩美々,"ふふー
+……はぁい","Fufuー...
+Baiklah."
+info,produce_events/200500403.json,,
+Translator,,,
