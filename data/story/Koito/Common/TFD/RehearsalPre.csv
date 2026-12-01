@@ -1,0 +1,20 @@
+id,name,text,trans
+6022002010010,小糸,………………,………………
+6022002010020,小糸,"リハーサル……
+もし、ちゃんとできたら──……","Gladi……
+Kalau saja aku bisa melakukannya dengan benar──……"
+0000000000000,プロデューサー,"……小糸？
+大丈夫か？","……Koito?
+Kamu tidak apa-apa?"
+6022002010030,小糸,"ぴぇ……！
+あ、は、はい……！","Pyeh……!
+A, i, iya……!"
+6022002010040,小糸,ぜ、全然大丈夫ですよ……！,"A-Aku benar-benar baik-baik saja, kok……!"
+0000000000000,プロデューサー,"そんなに緊張しなくてもいい
+確認のための、リハーサルなんだからな","Kamu tidak perlu segugup itu.
+Ini hanya gladi untuk memastikan, kok."
+6022002010050,小糸,"……はい
+そ、そうですよね……","……Iya.
+B-Benar juga, ya……"
+info,produce_events/602200201.json,,
+Translator,pyon,,

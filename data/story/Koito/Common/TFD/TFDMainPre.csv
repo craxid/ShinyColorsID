@@ -1,0 +1,24 @@
+id,name,text,trans
+6022002030010,小糸,…………,…………
+0000000000000,プロデューサー,それ、いつも持ち歩いてるのか？,"Itu, selalu kamu bawa ke mana-mana?"
+0000000000000,プロデューサー,"……ファンレターだよな？
+小糸宛の","……Itu surat-surat dari penggemar, kan?
+Yang ditujukan untuk Koito."
+6022002030020,小糸,え、あ……はい,"E, eh, ah…… iya."
+6022002030030,小糸,"こ、こうやって送ってくれた気持ちに
+ちゃんと応えられるような","K-Kalau kubawa terus seperti ini, rasanya aku bisa
+menanggapi perasaan mereka yang mengirimkannya dengan pantas……
+atau semacam itulah."
+6022002030040,小糸,そんなステージにしたいなって……,Aku ingin membuat panggung yang seperti itu……
+0000000000000,プロデューサー,……うん、そうだな,"……Iya, benar juga."
+0000000000000,プロデューサー,"この先、小糸が抱えきれないくらいの
+ファンレターをもらって、全部持ち歩けなくなったとしても","Nanti pasti akan tiba saatnya kamu menerima begitu banyak
+surat penggemar sampai tidak bisa membawa semuanya."
+0000000000000,プロデューサー,その気持ちは、ずっと持っていような,"Kuharap meski saat itu tiba,
+kamu tetap selalu menjaga perasaan itu."
+6022002030050,小糸,"…………
+何言ってるんですか、プロデューサーさん","…………
+Apa yang Anda katakan, Produser-san."
+6022002030060,小糸,そんなの、当たり前じゃないですか……！,"S-Sudah sewajarnya, dong……!"
+info,produce_events/602200203.json,,
+Translator,pyon,,
