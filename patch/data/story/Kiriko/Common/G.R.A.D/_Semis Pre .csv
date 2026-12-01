@@ -1,0 +1,29 @@
+id,name,text,trans
+6008003010010,霧子,──『そこへ、いぬさんが通りかかりました』,"──""Saat itu juga, seekor anjing lewat."""
+6008003010020,霧子,…………────,......────
+0000000000000,プロデューサー,"……霧子？
+大丈夫か、ぼんやりして──","...Kiriko?
+Kamu baik-baik saja? Kamu melamun──"
+6008003010030,霧子,"──プロデューサーさん……
+す、すみません……！","─Produser-san...
+M-Maaf...!"
+0000000000000,プロデューサー,"気分でも悪いのか？
+ちょっと空気がこもってるかもしれないな……","Apa kamu merasa baik-baik saja?
+Mungkin di sini mulai agak pengap..."
+6008003010040,霧子,"い、いえ……！
+大丈夫です……","T-Tidak...!
+Aku baik-baik saja..."
+6008003010050,霧子,"少し……緊張して……
+…………────","Hanya... sedikit gugup...
+......────"
+0000000000000,プロデューサー,"…………
+緊張は、いいことだよ。けど──","......
+Gugup itu tidak apa-apa. Hanya──"
+0000000000000,プロデューサー,"──いや、いってらっしゃい
+応援してるぞ！","──Tidak, semoga beruntung di luar sana.
+Aku mendukungmu!"
+6008003010060,霧子,"──は、はい……！
+頑張って……きます……！","──I-Iya...!
+Aku akan... pergi dan berusaha sebaik mungkin...!"
+info,produce_events/600800301.json,,
+Translator,Rinka,,
