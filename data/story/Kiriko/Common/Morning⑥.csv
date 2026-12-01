@@ -1,0 +1,33 @@
+id,name,text,trans
+1008001000610010,霧子,……,...
+0000000000000,プロデューサー,（霧子、朝から熱心に何を作っているんだ……？）,"(Kiriko membuat sesuatu dengan penuh semangat, sejak pagi begini...?)"
+1008001000610020,霧子,"ここを……こうして……
+こうすれば……","Yang ini... ditaruh di sini...
+Lalu melakukan ini..."
+0000000000000,プロデューサー,"（すごく集中してるみたいだけど……
+そろそろ時間だし、声をかけるか）","(Dia sangat fokus, tapi... sudah hampir waktunya kita berangkat.
+Mungkin saya sapa saja dia.)"
+select,,それ、編みぐるみ？,"Itu boneka
+rajutan?"
+select,,そろそろ時間だぞ,Sudah waktunya berangkat.
+select,,後は俺が編もうか？,"Mau saya lanjutkan
+sisanya nanti?"
+1008001000610030,霧子,"わ……プ、プロデューサーさん……！
+はい、かわいい編みぐるみさん、です……♪","Ah... P-Produser-san...! 
+I-Iya, ini boneka rajutan-san yang lucu...♪"
+1008001000610040,霧子,"──あ、もう……こんな時間……
+き、気づきませんでした……","──Ah, sudah... selarut ini...
+M-Maaf... saya tidak sadar..."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1008001000610050,霧子,は、はい……！,B-Baik...!
+1008001000610060,霧子,"すみません……
+つい……夢中になってしまって……！",Maaf sekali... saya terlalu fokus... sampai tidak sadar...!
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya berjalan biasa saja.)"
+1008001000610070,霧子,"え……！
+プ、プロデューサーさんが……続きを……？","Eh...! P-Produser-san, Anda...?"
+1008001000610080,霧子,"あの……こ、今度……
+……編み方の本を持ってきます","U-Um... S-Saya akan... membawa buku tentang merajut...
+lain kali."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... seharusnya saya bilang hal lain saja...)
+info,produce_communications/100800100061.json,,
+Translator,萌え豚,,

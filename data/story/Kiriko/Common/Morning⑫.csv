@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,"今日はいつもより表情が明るいな
+何かいいことでもあったのか？","Wajahmu terlihat sangat ceria hari ini, Kiriko.
+Apakah terjadi sesuatu yang baik?"
+1008001001210010,霧子,"あ……え、と……
+献血をしてきました……！","Ah, u-um...
+Saya mendonorkan darah hari ini...!"
+1008001001210020,霧子,"少しでも……患者さんたちのお役に立てれば……
+うれしいなって……","M-Meskipun hanya sedikit... saya sangat senang...
+bisa membantu para pasien, dan semua orang yang
+membutuhkannya..."
+0000000000000,プロデューサー,（献血か……）,"(Mendonorkan darah, ya...)"
+select,,よく行くのか？,"Apakah kamu sering
+melakukannya?"
+select,,うれしそうな表情だ,"Kamu terlihat sangat
+senang."
+select,,"献血後のジュースは
+結構美味しいよな","Jus yang mereka
+berikan setelahnya
+sangat enak, kan?"
+1008001001210030,霧子,"はい……おうちが大学病院の寮で……近くなので……
+よく、献血するんです……","Iya... saya tinggal di asrama... rumah sakit pendidikan, jadi...
+Saya mendonorkan darah kalau bisa..."
+1008001001210040,霧子,ちょっと……楽しいかもしれませんよ……,Mungkin... bahkan agak menyenangkan...
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1008001001210050,霧子,は、はい……,I-Iya...
+1008001001210060,霧子,"だって……自分の血で……
+誰かの命が、強くなるって思うと……嬉しいです","Maksud saya... saat saya berpikir... darah saya membantu orang lain
+menjadi lebih kuat... saya jadi sangat senang..."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya berjalan biasa saja.)"
+1008001001210070,霧子,"たしかに……献血したら……
+ジュースをもらえるところ、ありますよね……","Iya... setelah mendonorkan darah...
+Kadang Anda bisa mendapat jus..."
+1008001001210080,霧子,"でも、献血後は……
+鉄分やたんぱく質、とってくださいね……！","Tapi, um... setelah mendonorkan... tolong jangan lupa
+mengonsumsi protein... dan zat besi...!"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... seharusnya saya bilang hal lain saja...)
+info,produce_communications/100800100121.json,,
+Translator,萌え豚,,
