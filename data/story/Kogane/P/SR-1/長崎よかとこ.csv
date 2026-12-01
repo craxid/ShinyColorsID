@@ -1,0 +1,114 @@
+id,name,text,trans
+2004003020010,恋鐘,プロデューサー、お仕事早よー終わったね～,"Produser, pekerjaan hari ini selesai lebih awal dari
+yang kuduga, kan~?"
+0000000000000,プロデューサー,"ああ、まだ次の予定まで時間があるし
+どこかで暇をつぶすか","Iya. Karena masih ada waktu sebelum rencana kita
+berikutnya, bagaimana kalau kita menghabiskan waktu di suatu tempat?"
+2004003020020,恋鐘,"あっ、それじゃ……
+うち、そこのショッピングモールに行きたか～。よか？","Oh, kalau begitu...
+Bolehkah kita pergi ke mal itu~?"
+0000000000000,プロデューサー,いいぞ。なにか買いたいものでもあるのか？,Tentu. Ada sesuatu yang ingin kamu beli di sana?
+2004003020030,恋鐘,"ほら、長崎フェアいうのをやっとるけん
+ばり気になるとよ～","Lihat, mereka mengadakan Pameran Nagasaki,
+dan aku sangat tertarik~!"
+0000000000000,プロデューサー,ああ、恋鐘の故郷だしな……って、走ると危ないぞー,"Yah, itu kan kampung halamanmu... Hei, berbahaya kalau berlari!"
+2004003020040,恋鐘,うわ～、懐かしか～！,"Aah, ini membawa kembali banyak kenangan~!"
+0000000000000,プロデューサー,"へぇ……長崎の特産品っていろいろあるんだな
+おすすめはなんだ？","Oh, ada banyak sekali produk lokal dari Nagasaki. 
+Apakah kamu punya rekomendasi?"
+2004003020050,恋鐘,もちろん、全部たい！,"Tentu saja, aku mau semuanya!"
+2004003020060,恋鐘,"ちゃんぽんは具沢山で栄養満点
+おなかもいっぱいになるし……","Champon itu mengenyangkan dan sangat bergizi.
+Juga sangat mengenyangkan..."
+2004003020070,恋鐘,五島うどんは麺にコシがあって、ダシの風味も最高たい！,"Udon Goto itu kenyal dan rasa dashinya
+terbaik!"
+2004003020080,恋鐘,"佐世保バーガーはお店のこだわりが詰まっとるけん
+ばり美味しか～","Burger Sasebo adalah makanan khas yang wajib dicoba.
+Enak banget~!"
+0000000000000,プロデューサー,（話を聞いてたら、全部食べたくなってきたぞ……）,"(Mendengar tentang semuanya membuatku ingin mencoba
+semuanya...)"
+0000000000000,プロデューサー,"そうだ！　せっかくだし、事務所のみんなに
+お土産を買っていこう……俺も食べたいし","Aku tahu! Selagi kita di sini, ayo kita beli oleh-oleh untuk yang
+di kantor... dan untukku coba juga."
+0000000000000,プロデューサー,恋鐘、選んでくれるか？,"Kogane, maukah kamu membantuku memilih?"
+2004003020090,恋鐘,まかせとって～！,Kamu bisa mengandalkanku!
+2004003020100,恋鐘,"んー、全部買っていきとうばってん
+それは無理やし……どれがよかかね～","Hmm, aku ingin membeli semuanya tapi itu tidak mungkin... 
+Aku penasaran mana yang harus kupilih~?"
+2004003020110,恋鐘,いやー、結局ほとんど買うてしもうたね～,"Ups, akhirnya kita membeli hampir semuanya~"
+0000000000000,プロデューサー,"どれも魅力的だったからな、仕方ないさ
+長崎って美味しそうなものが多いんだなぁ","Tidak bisa dihindari karena semuanya cukup
+menggoda. Nagasaki memang punya banyak makanan yang terlihat
+lezat."
+2004003020120,恋鐘,"すごかろー！？　ばってん、長崎のいいとこは
+食べ物だけじゃなか。温泉なんかもばりよかよ！","Hebat, kan!? Tapi Nagasaki bukan cuma soal makanan! 
+Pemandian air panas di sana juga bagus!"
+0000000000000,プロデューサー,"……恋鐘の話を聞いてたら
+実際に行きたくなってくるな","...Mendengarmu bercerita membuatku benar-benar ingin pergi
+ke sana."
+2004003020130,恋鐘,"おお！　きてきて！　
+絶対きて欲しいばい～！","Oh! Tolong datang!
+Aku sangat ingin kamu berkunjung~!"
+2004003020140,恋鐘,そんで、プロデューサーにはいつか……,"Dan juga, suatu hari nanti..."
+2004003020150,恋鐘,うちの実家にもきてほしかね！,Aku ingin kamu datang ke rumahku!
+select,,仕事で行くかもしれない,"Mungkin kita akan
+pergi untuk bekerja."
+select,,楽しい家なんだろうな,"Rumahmu
+terdengar manis."
+select,,"どうせなら
+事務所のみんなと","Kalau begitu kita harus
+membawa semua orang
+dari agensi."
+0000000000000,プロデューサー,"今はまだその予定はないけど
+長崎に行くこともあるだろうな","Walaupun belum ada rencana seperti itu untuk sekarang, kita mungkin
+perlu pergi ke Nagasaki."
+2004003020160,恋鐘,"そしたらうちの出番たい！
+長崎の案内で、うちの右に出るもんはおらんけん！","Dan saat itu tiba, giliranku untuk bersinar!
+Tidak ada orang lain yang bisa mengajakmu berkeliling
+Nagasaki seperti aku!"
+0000000000000,プロデューサー,ああ、そのときはよろしく,Iya. Aku akan mengandalkanmu saat itu tiba.
+2004003020170,恋鐘,まかせとって！　一緒にどこ行こうかね～,"Serahkan saja padaku! Aku penasaran ke mana kita harus pergi
+bersama~"
+2004003020180,恋鐘,"近くの海もキレイやし、温泉もあるし……
+あとは、夜景もはずせんね～","Pantai di dekatnya indah, dan ada juga
+pemandian air panas... Oh, jangan lupa pemandangan malam
+yang indah~!"
+0000000000000,プロデューサー,"……表情を見てるだけで
+いいところなのが伝わってくるよ","...Melihat raut wajahmu itu memberitahuku bahwa tempat itu benar-benar
+tempat yang bagus."
+2004003020190,恋鐘,んふふ……そうかねー,Mhehe~... begitu ya—?
+0000000000000,プロデューサー,（恋鐘の案内で回る長崎か……楽しそうだな）,"(Ditur keliling Nagasaki oleh Kogane... 
+Kedengarannya menyenangkan.)"
+2004003020200,恋鐘,"うん、最高よ！
+うちは家族んことばーり好いとーけん！","Iya, itu yang terbaik!
+Aku sangat menyayangi keluargaku~!"
+2004003020210,恋鐘,"港のみんなも好いとーし
+長崎の人はみーんなよか人ばい","Dan aku juga menyukai semua orang di pelabuhan.
+Semua orang di Nagasaki sangat baik."
+0000000000000,プロデューサー,"恋鐘がそれほど言うなら、本当にそうなんだろう
+……長崎っていいところなんだな","Kalau kamu bilang begitu, pasti memang benar...
+Nagasaki memang tempat yang bagus."
+2004003020220,恋鐘,んふふー♪　うちん故郷やけん、当たり前ばい！,"Mhehe~♪ Tentu saja, karena itu kampung halamanku!"
+2004003020230,恋鐘,あーあ、早く家にプロデューサーば連れて行きたか～,"Aah, aku ingin segera membawamu ke
+rumahku~!"
+2004003020240,恋鐘,"ばってん、実家に帰る前に……
+ここで、アイドルとして成功せんばいかんけどね！","Tapi, sebelum aku pulang ke rumah, aku harus sukses di sini sebagai
+idol dulu!"
+2004003020250,恋鐘,"そやから、プロデューサー
+もっとばりばりお仕事もってきてくれんね！　よろしく！","Karena itu, Produser, berikan aku banyak sekali pekerjaan,
+ya~? Aku mengandalkanmu!"
+0000000000000,プロデューサー,"事務所のみんながユニットを超えて
+もっと親睦を深めれるだろうし","Sepertinya itu bisa mempererat ikatan semua orang
+melampaui sekadar berada di unit yang sama."
+2004003020260,恋鐘,よかね～、みんなと一緒ならばり楽しそうたい！,"Kedengarannya bagus~ Aku ingin bersenang-senang bersama
+semua orang!"
+2004003020270,恋鐘,"そんときはうちがあっちこっち連れて行っちゃるけん
+きっと、楽しすぎて時間ば忘れるっちゃねー","Kalau begitu aku akan membawa semua orang ke banyak tempat! Aku yakin
+itu akan sangat menyenangkan sampai kita lupa waktu~!"
+2004003020280,恋鐘,そやけん、みんな東京に帰って来とうのうなるばい！,Dan kemudian tidak ada yang mau kembali ke Tokyo!
+0000000000000,プロデューサー,ははは、それは困るな,"Hahaha, kita akan berada dalam masalah besar kalau itu terjadi."
+0000000000000,プロデューサー,"（でも恋鐘に案内してもらったら
+本当にそうなりそうだな）","(Tapi, kalau Kogane yang memberi kita tur, itu jujur
+bisa saja terjadi.)"
+info,produce_events/200400302.json,,
+Translator,,,
