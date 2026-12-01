@@ -1,0 +1,24 @@
+id,name,text,trans
+6007001010010,結華,やばい！　ちょーキンチョーしてきたぁ……！,Oh tidak! Aku stres banget...!
+0000000000000,プロデューサー,だ、大丈夫か……？,A-Apa kamu baik-baik saja...?
+6007001010020,結華,"し、心臓バクバクで無理かも……
+三峰、一旦控室に戻ってもいいかな……？","J-Jantungku berdebar kencang... Apa mungkin...
+aku kembali ke ruang tunggu...?"
+0000000000000,プロデューサー,"そ、そんなにか！？
+落ち着いて深呼吸をしてだな……！","S-Separah itu!? Tarik napas dalam-dalam dan coba
+tenang...!"
+6007001010030,結華,……なーんてね！,……Cuma bercandaaa!
+0000000000000,プロデューサー,……へ？,……Eh?
+6007001010040,結華,"ふっふっふー、三峰の迫真の演技に、
+さすがのプロデューサーも騙されちゃったかな？","Fu fu fuー Akting Hiper Realistis Mitsumine... seperti
+yang diharapkan, itu berhasil menipu Produser, kan?"
+0000000000000,プロデューサー,"結華……！　まったく……
+その調子なら問題ないな？","Yuika...! Sungguh...
+Jadi kamu sama sekali nggak merasa begitu?"
+6007001010050,結華,もっちろん！　安心して見ててー、プロデューサー,"Tentu saaaja tidak! Lihat aku tanpa khawatir,
+Produser."
+6007001010060,結華,"よーし！　緊張もほぐれてきたし、
+今日も頑張っちゃうよ～！","Baiklaaah! Sekarang stresku sudah hilang,
+aku akan berusaha sebaik mungkin hari ini～!"
+info,produce_events/600700101.json,,
+Translator,Batsu,,
