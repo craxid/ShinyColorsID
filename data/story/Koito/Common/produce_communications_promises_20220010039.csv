@@ -1,0 +1,11 @@
+id,name,text,trans
+202200100390010,小糸,"あ、あの……
+学校で課題がたくさん出たので……！","A, anu……
+Di sekolah ada banyak tugas yang diberikan, jadi……!"
+202200100390020,小糸,二週間後にお休みをしてもいいですか……？,Bolehkah aku istirahat dua minggu lagi……?
+select,,いいよ,Boleh.
+select,,ごめん,Maaf.
+202200100990010,小糸,あ、ありがとうございます……！,"A, terima kasih……!"
+202200100990020,小糸,そ、そうですよね……！,B-Benar juga……!
+info,produce_communications_promises/20220010039.json,,
+Translator,,,

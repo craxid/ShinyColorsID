@@ -1,0 +1,16 @@
+id,name,text,trans
+6022001060010,小糸,………………わたし,………………aku.
+0000000000000,プロデューサー,小糸、頑張ったな,"Koito, kamu sudah berusaha keras."
+6022001060020,小糸,はい……あの……\nプロデューサーさん……,Iya…… anu…… Produser-san……
+6022001060030,小糸,わたし、頑張りました……,Aku sudah berusaha keras……
+0000000000000,プロデューサー,うん、だからこその結果だ\nそんなに驚くようなことじゃないだろ？,"Iya, karena itulah kamu dapat hasil ini.
+Bukan hal yang perlu begitu dikagetkan, kan?"
+6022001060040,小糸,え……,Eh……
+0000000000000,プロデューサー,小糸ふうに言えば\n『こんなのよゆーで当然』かな？,"Kalau dengan gaya Koito, 『Segini sih enteng, sudah sewajarnya』, ya?"
+0000000000000,プロデューサー,……わかってたよ、小糸の努力は報われるって,……Aku tahu usaha Koito pasti akan terbayar.
+6022001060050,小糸,プロデューサーさん……\nあ、えっと、えへ……よ、よかった……,"Produser-san……
+Ah, ehm, ehe…… sy-syukurlah……"
+6022001060060,小糸,間違ってなかったってことですよね……\nわたしの、今までの全部……！,"Artinya, aku tidak salah selama ini, kan……
+Semua yang kulakukan sampai sekarang……!"
+info,produce_events/602200106.json,,
+Translator,,,
