@@ -1,0 +1,47 @@
+id,name,text,trans
+0000000000000,プロデューサー,"咲耶
+ちょっといいかな？","Sakuya, bisakah kita bicara sebentar?"
+7006001050010,咲耶,"大丈夫だよ
+もしかして、第３審査の結果のことかい？",Tentu saja. Apakah hasil babak 3 sudah keluar?
+0000000000000,プロデューサー,"ああ、今回も無事通過できたぞ
+おめでとう！　咲耶","Hmm, kau lolos lagi, tanpa masalah! Kerja bagus!"
+7006001050020,咲耶,"そうか……
+夢の舞台まで、あと１歩だな……","Benarkah...? Satu langkah terakhir, lalu aku akan berada di tempat yang 
+kuimpikan selama ini..."
+0000000000000,プロデューサー,（ん？　どうしたんだ、やけに冷静だな）,(Hah? Dia tampak agak tenang...)
+0000000000000,プロデューサー,"咲耶、第３審査まで残れたんだから
+もっと喜んでいいんだぞ？","Kau berhasil sampai ke musim final! 
+Kau boleh sedikit lebih bahagia, kau tahu!"
+7006001050030,咲耶,え……？,Eh...?
+7006001050040,咲耶,"フフ。これでも喜んでいるんだよ？
+ただ、喜びよりも先に、考えてしまっていたんだ","Heh, apa aku tidak terlihat bahagia?
+Kurasa aku lebih fokus pada apa yang akan datang."
+7006001050050,咲耶,"ここまで来たら、優勝したい
+なら今の自分には、何ができるか……をね","Sekarang aku sudah sampai sejauh ini, aku ingin menang.
+Jadi aku memikirkan apa yang bisa kulakukan untuk mewujudkan hal itu...
+Atau semacamnya."
+0000000000000,プロデューサー,"そうだったのか
+さすが咲耶だな、頼もしいよ","Oh, jadi begitu! Sakuya banget, selalu berpikir 
+praktis."
+7006001050060,咲耶,"頼もしいだなんて……
+私はただ、みんなの喜んでいる顔が見たいんだ","Praktis, ya... Aku hanya memikirkan betapa bahagianya 
+aku ingin membuat semua orang."
+7006001050070,咲耶,それに……,"Dan, yah, juga..."
+7006001050080,咲耶,プロデューサーに対しても同じ気持ちなんだよ,"Kau juga termasuk di dalamnya, Produser."
+0000000000000,プロデューサー,え？,Hah?
+7006001050090,咲耶,"プロデューサーにも、喜んでほしいんだ
+そう思えば私はがんばれる","Aku juga ingin membawakan kebahagiaan untukmu. Dan ketika aku memikirkan 
+hal itu, aku merasa bisa benar-benar memaksakan diriku."
+7006001050100,咲耶,私は、みんなのために必ず優勝してみせる,"Aku akan memastikan aku menang. 
+Itu sedikit yang bisa kulakukan untuk semua orang."
+7006001050110,咲耶,"だから、ちゃんと私を見ててくれるかい？
+プロデューサー……","Jadi, kalau kau berkenan, pastikan kau membimbingku dan melihatku 
+bersinar, Produser..."
+0000000000000,プロデューサー,"ああ、当然そのつもりだよ
+俺はいつでも咲耶を見ている","Ya. Tentu saja. Aku akan selalu mengawasimu, 
+Sakuya."
+7006001050120,咲耶,"ありがとう
+その言葉、なによりも心強いよ","Terima kasih.
+Kata-kata seperti itulah yang memberiku keberanian."
+info,produce_events/700600105.json,,
+Translator,,,

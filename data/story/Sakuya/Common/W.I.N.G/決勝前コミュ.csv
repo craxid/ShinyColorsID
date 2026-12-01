@@ -1,0 +1,26 @@
+id,name,text,trans
+6006001040010,咲耶,プロデューサー、ちょっといいかな,"Produser, apa kau punya waktu sebentar?"
+0000000000000,プロデューサー,"どうしたんだ？
+もうすぐ本番だぞ？",Ada apa? Bukankah sebentar lagi penampilanmu?
+6006001040020,咲耶,"わかってる……
+ちょっとだけ、聞いてほしいことがあるんだ……","Aku tahu... Tapi, aku ingin menanyakan sesuatu padamu
+sebentar..."
+6006001040030,咲耶,"……私は今まで、みんなに喜んでもらうため、
+アイドルをやってきた","...Sampai sekarang, aku sudah menjadi idol untuk membuat 
+semua orang bahagia."
+6006001040040,咲耶,"でも、プロデューサーと一緒に
+アイドル活動をしているうちに気づいたんだ","Tapi, aku menyadari sesuatu saat melakukan kegiatan idol 
+bersamamu."
+6006001040050,咲耶,"１番幸せにしてもらってるのは……
+私自身だったんだ、ってね",Apa yang membuatku paling bahagia... adalah diriku sendiri.
+0000000000000,プロデューサー,咲耶……今、すごくいい顔してるぞ,"Sakuya... Sekarang, kau punya ekspresi yang sangat 
+bagus."
+6006001040060,咲耶,"フフ……そうかもしれないね
+プロデューサー、私は今すごく楽しいんだ","Haha... Aku tidak tahu soal itu. Produser... 
+Aku sedang sangat bersenang-senang sekarang."
+6006001040070,咲耶,"だから、最後のステージも
+思いっきり楽しませてもらうよ！","Jadi, aku akan pergi dan menikmati panggung final sepuas 
+hatiku!"
+0000000000000,プロデューサー,……ああ、思いっきり楽しんで来い！,"...Ya, pergi dan nikmati dirimu sepenuhnya!"
+info,produce_events/600600104.json,,
+Translator,Batsu,,

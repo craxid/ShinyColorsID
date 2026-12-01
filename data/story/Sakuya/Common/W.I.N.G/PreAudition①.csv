@@ -1,0 +1,26 @@
+id,name,text,trans
+4006001000110010,咲耶,"フフ……もうすぐ私の番だね
+今日も頑張ってくるよ","Fufu... Sebentar lagi giliranku ya. Hari ini pun aku akan berusaha
+sebaik mungkin."
+0000000000000,プリデューサー,"（咲耶……いつもより少し笑顔が固いな
+何か緊張をほぐせるような言葉は……）","(Sakuya... Senyumnya sedikit lebih kaku dari biasanya.
+Kata-kata apa yang bisa meredakan ketegangannya...)"
+select,,楽しもう,Nikmatilah.
+select,,笑おう,Ayo tersenyum.
+select,,落ち着こう,"Ayo tenangkan
+diri."
+4006001000110020,咲耶,"楽しむか……そうだね、そうじゃなきゃ面白くない
+この会場で、私が一番楽しんでみせるよ！","Menikmatinya...? Benar juga, kalau tidak begitu tidak akan seru.
+Aku pasti akan bersenang-senang sepenuhnya di
+tempat ini!"
+0000000000000,プロデューサー,（うん、これなら大丈夫だろう）,"(Iya, dengan begini dia akan baik-baik saja.)"
+4006001000110030,咲耶,"そうだね、笑顔は基本で、だけどとても大事なことだ
+……フフ。これでどうかな？","Benar. Senyum itu hal dasar, tapi sangat penting...
+Fufu, bagaimana dengan ini?"
+0000000000000,プロデューサー,（少しは表情が和らいだな）,(Ekspresinya tampak sedikit lebih lembut.)
+4006001000110040,咲耶,"ああ、確かに。私としたことが……
+気をつけるよ","Iya, tentu. Aku akan berhati-hati dengan
+apa yang kulakukan."
+0000000000000,プロデューサー,（もっと、別の言い方があったかもしれないな……）,(Mungkin ada cara lain untuk mengatakannya...)
+info,produce_communication_cheers/400600100011.json,,
+Translator,Batsu,,

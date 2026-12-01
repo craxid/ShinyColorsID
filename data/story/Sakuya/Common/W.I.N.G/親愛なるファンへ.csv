@@ -1,0 +1,154 @@
+id,name,text,trans
+0000000000000,プロデューサー,"あれ、咲耶。まだいたのか
+もうだいぶ遅い時間だが、大丈夫なのか？","Oh, Sakuya. Kamu masih di sini?
+Sudah cukup larut, kamu baik-baik saja?"
+1006001030010,咲耶,ああ、ファンレターの返事を書いておきたくてね,"Ya, saya sedang memikirkan cara menulis balasan untuk surat
+penggemar ini."
+0000000000000,プロデューサー,"それにしたって、今日はTVの収録もあったのに……
+ちゃんと休んでいないんじゃないのか？","Kamu tadi ada rekaman TV, bukan... 
+Apa kamu yakin kamu cukup beristirahat?"
+1006001030020,咲耶,フフ。私なら大丈夫だよ,Haha. Saya akan mengatasinya.
+1006001030030,咲耶,"ファンの子たちをいち早く喜ばせてあげたいからね
+休んでなんかいられないよ","Yang saya inginkan hanyalah membuat para penggemar saya sebahagia mungkin,
+sesegera mungkin. Saya tidak butuh istirahat!"
+0000000000000,プロデューサー,"そうか……それにしても、こんな時間までかかるなんて……
+いったい、何人分だ？","Begitu... Yah, masuk akal, tapi kamu tidak seharusnya bekerja
+selarut ini... Berapa banyak yang sedang kamu tulis?"
+1006001030040,咲耶,まだ１人分かな,"Oh, hanya satu."
+0000000000000,プロデューサー,え……？　この長文が！？,Hmm..? Semua ini satu surat!?
+1006001030050,咲耶,ああ。そうだけど、どうしたんだい？,"Ya. Kenapa, ada masalah?"
+0000000000000,プロデューサー,"……咲耶、熱心なファンはとても大切な存在だ
+それは俺もよく分かる","……Sakuya, saya mengerti keinginanmu untuk membalas
+para penggemar terbesarmu, tapi..."
+0000000000000,プロデューサー,だが、くれぐれも無理のない範囲にしてくれよ,Saya rasa kali ini kamu mungkin sudah terlalu jauh!
+0000000000000,プロデューサー,"最近、仕事も増えてきて
+ただでさえ休む時間が減ってるだろう","Pekerjaanmu semakin banyak belakangan ini,
+jadi meluangkan waktu untuk beristirahat itu penting!"
+1006001030060,咲耶,クス。心配してくれているのかい？,Heh. Apakah kamu begitu mengkhawatirkan saya?
+1006001030070,咲耶,"大丈夫だよ、まだまだ体力はある
+それに、これは私の好きでやっていることだからね","Jangan khawatir, saya masih punya banyak semangat tersisa.
+Lagipula, saya menikmati melakukan semua ini."
+0000000000000,プロデューサー,なら、いいんだが……,"Yah, saya rasa itu tidak apa-apa, tapi..."
+1006001030080,咲耶,"ところで、プロデューサーの意見を
+聞かせてもらいたいんだけど……","Ngomong-ngomong, sebenarnya saya ingin meminta
+pendapatmu, Produser..."
+1006001030090,咲耶,"ファンの子たちは、
+どうしたらもっと喜んでくれるだろう",Menurutmu apa yang akan membuat semua penggemar kesayangan saya bahagia?
+0000000000000,プロデューサー,もう充分喜ばせられていると思うぞ,Apa yang sudah kamu lakukan sepertinya sudah berhasil!
+1006001030100,咲耶,"ファンの子たちが喜んでくれる方法なら
+どんなことでも知りたいんだ","Tapi kalau ada yang lebih bisa saya lakukan, saya ingin tahu!"
+0000000000000,プロデューサー,"やれやれ……
+咲耶は本当に熱心だな","Serius, Sakuya...
+Kamu selalu memberikan 110%."
+0000000000000,プロデューサー,そうだな、あえて言うなら……,"Tapi bagaimanapun, kalau saya harus memikirkan sesuatu..."
+select,,"ダンスや歌のレベルを
+上げることだな","Bekerja keras untuk
+meningkatkan kemampuan
+penampilanmu?"
+select,,"ありのままの咲耶で
+いることが大事だ","Jangan berubah atau berusaha
+terlalu keras, jadilah
+Sakuya yang sebenarnya."
+select,,"咲耶自身が
+楽しむことが大事だ","Saya rasa mereka paling
+ingin melihatmu
+bahagia."
+0000000000000,プロデューサー,"咲耶のダンスはキレがあってスピード感もある
+だが、止めの時に少しブレてしまっているだろう？","Tarianmu indah dan punya ritme yang nyata,
+tapi kamu bisa tersandung saat harus berhenti
+mendadak."
+0000000000000,プロデューサー,"ダンスは土台作りも大切だ
+これからは体幹を鍛えることを意識してみてはどうだ？","Penting juga untuk memastikan kamu menguasai dasar-dasar kebugaran
+dalam menari. Mungkin kamu bisa
+melatih otot perutmu lebih banyak?"
+1006001030110,咲耶,なるほど……,Begitu...
+1006001030120,咲耶,"ありがとう、プロデューサー
+もっと美しいパフォーマンスができるよう頑張るよ！","Terima kasih, Produser.
+Saya akan berusaha sebaik mungkin agar penampilan kita menjadi lebih baik!"
+1006001030130,咲耶,"自分のためにも、ファンのためにも、
+もっと技術を磨かないとね","Saya perlu meningkatkan kemampuan saya, baik demi diri saya sendiri maupun
+demi para penggemar saya!"
+1006001030140,咲耶,"よし！　このファンレターの返事を書きあげたら
+早速レッスンだ！","Baiklah! Begitu saya selesai dengan surat ini,
+saatnya latihan menari!"
+0000000000000,プロデューサー,"うーん……。この調子でファンレターを書いていたら
+レッスンをするのは深夜になってしまうぞ？","Hmm... Kalau begini, kamu baru selesai dengan surat itu
+tengah malam nanti."
+1006001030150,咲耶,"でも、上達するのが早ければ早いほど
+ファンに喜んでもらえるだろう？","Tapi pikirkanlah! Semakin cepat saya memperbaiki diri,
+semakin cepat para penggemar saya bahagia!"
+0000000000000,プロデューサー,"はぁ……。熱心なのはいいことだが、もうこんな時間だ
+今日は帰って休んだ方がいい","Ah... Saya sangat menghormati kerja kerasmu, tapi saya rasa kamu
+sebaiknya segera pulang."
+0000000000000,プロデューサー,体調管理もアイドルの仕事のうちだぞ,"Maksud saya, memastikan idol kita tetap sehat
+dan aman juga bagian dari pekerjaan saya!"
+1006001030160,咲耶,"……そうだね。今日はレッスンのスケジュールを
+立てるだけにしておくよ","……Benar juga. Yah, saya akan menahan diri untuk sekarang dan hanya
+memasukkannya ke dalam jadwal."
+1006001030170,咲耶,"よし！　レッスンは明日にしよう
+見ていてくれ、プロデューサー！","Nah! Besok rejimen latihan baru saya dimulai.
+Awasi saya, Produser!"
+1006001030180,咲耶,でも、それじゃファンは喜んでくれないだろう？,Apakah itu benar-benar akan membuat para penggemar saya bahagia?
+0000000000000,プロデューサー,"ファンのみんなは、常に今の咲耶を見て
+好きになってくれているんだ","Semua penggemarmu menjadi penggemarmu karena mereka menyukaimu
+apa adanya, Sakuya."
+0000000000000,プロデューサー,"無理をしている咲耶を、見たいわけじゃない
+かえって不安にさせるぞ","Dan saya rasa mereka tidak ingin melihatmu berusaha terlalu
+keras menjadi orang lain. Justru, itu bisa membuat mereka
+merasa tidak tenang!"
+1006001030190,咲耶,……確かに、プロデューサーの言う通りだね,"……Kamu memang ada benarnya, Produser."
+1006001030200,咲耶,"けれど……もっと努力すべきだと思うし
+努力したくもあるんだ","Tapi... Saat saya berpikir saya harus melakukan lebih banyak, saya pun
+mulai ingin melakukan lebih banyak."
+1006001030210,咲耶,今のままじゃ、私自身が納得できない……,Saya tidak puas dengan diri saya saat ini...
+0000000000000,プロデューサー,"とはいえ、最近レッスンの量も増やして
+ますます頑張っているだろう","Kamu bilang begitu, tapi kamu sudah berlatih lebih keras dari
+sebelumnya belakangan ini!"
+0000000000000,プロデューサー,"咲耶がこの調子でやっていけば、
+きっとファンも安心して喜んでくれるぞ","Saya rasa kalau kamu terus bekerja sekeras yang sudah
+kamu lakukan sampai sekarang, para penggemarmu akan merasa bahagia.
+Tapi lebih dari itu, mereka akan merasa lega."
+1006001030220,咲耶,本当に、今のままの私でも大丈夫なのかな,Apakah saya benar-benar baik-baik saja apa adanya?
+0000000000000,プロデューサー,"ありのままの咲耶が１番だ
+だから、くれぐれも無理はしないでくれ","Kamu luar biasa apa adanya, Sakuya.
+Jadi jangan sampai kelelahan."
+1006001030230,咲耶,"ありのままの自分で、無理のないように、か……
+それは少し、難しいかもしれないな……","Apa adanya, tanpa memaksakan diri untuk melangkah lebih jauh...
+Agak sulit untuk memahami gagasan itu..."
+0000000000000,プロデューサー,"咲耶は、人の繋がりを大事にしているよな
+だから、ファンサービスもこんなに頑張っているだろう？","Sakuya, saya tahu kamu menghargai hubungan dengan
+orang lain. Karena itulah kamu bekerja begitu keras untuk menyenangkan para
+penggemarmu, kan?"
+1006001030240,咲耶,ああ、人と人との繋がりは美しいからね,"Ya, berbagai cara orang terhubung satu sama lain selalu
+indah bagi saya."
+1006001030250,咲耶,"そのためにも、ファンのみんなを笑顔にして
+幸せにしてあげたいんだ","Karena itulah saya ingin semua penggemar saya bahagia dan
+membawa senyum kepada mereka."
+0000000000000,プロデューサー,良い考えだと思うぞ,Itu pandangan dunia yang saya kagumi!
+0000000000000,プロデューサー,"その上で、咲耶自身が楽しんでいれば……
+仕事やパフォーマンスに、もっと磨きがかかるんじゃないか","Dan di atas itu, Sakuya, kalau kamu bahagia...
+Saya rasa itu akan terlihat baik dalam pekerjaanmu maupun
+di atas panggung."
+1006001030260,咲耶,"ああ、私はちゃんと楽しんでいるよ
+みんなに喜んでもらうことが、私の生きがいだからね","Ah, jangan khawatir. Saya selalu menikmati diri saya.
+Lagipula, membuat orang bahagia adalah alasan saya hidup."
+1006001030270,咲耶,……ところで、プロデューサーはどうなんだい？,"……Ngomong-ngomong, Produser, bagaimana dengan dirimu sendiri?"
+0000000000000,プロデューサー,何がだ？,Bagaimana dengan saya?
+1006001030280,咲耶,私をプロデュースするのは、楽しいかい？,Apakah menyenangkan menjadi Produser saya?
+0000000000000,プロデューサー,そうだな、楽しいというよりは、幸せかな,"Tentu saja. Mungkin lebih dari sekadar menyenangkan?
+Mungkin itu juga membuat saya bahagia."
+1006001030290,咲耶,"幸せ……
+私は、プロデューサーも幸せにできているのかな？","Kebahagiaan... Apakah itu berarti saya juga membawakan
+kebahagiaan untukmu, Produser?"
+0000000000000,プロデューサー,"精一杯頑張って、どんどん輝いていく咲耶を
+間近で応援できるんだ。こんな幸せ者、そうそういないぞ？","Saya bisa berdiri di belakangmu dan mendukungmu, Sakuya,
+saat kamu melakukan yang terbaik dan bersinar begitu terang.
+Siapa yang tidak bahagia melakukan itu?"
+1006001030300,咲耶,"フフ。そんな風に言ってもらえるなんて
+私のほうこそ幸せ者だな……","Hehe. Teruslah berkata seperti itu dan mungkin saya
+yang akan menjadi orang yang bahagia di sini."
+1006001030310,咲耶,"それじゃあ、プロデューサーをもっと喜ばせるためにも
+私自身も楽しんで頑張らなくてはね","Baiklah, kalau begitu, Produser, demi kebahagiaanmu,
+saya akan berusaha sebaik mungkin untuk menikmati diri saya."
+info,produce_events/100600103.json,,
+Translator,,,

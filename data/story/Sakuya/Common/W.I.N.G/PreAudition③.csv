@@ -1,0 +1,21 @@
+id,name,text,trans
+4006001000130010,咲耶,"プロデューサー、審査員の方々を楽しませるには、
+どうするべきだろう？","Produser, apa yang harus kulakukan untuk menghibur para juri
+di sana?"
+0000000000000,プロデューサー,（審査員を楽しませる方法か……）,(Cara menghibur para juri...?)
+select,,審査員を見る,Perhatikan mereka.
+select,,完璧にこなす,Tampil sempurna.
+select,,視線を意識しない,Abaikan tatapan mereka.
+4006001000130020,咲耶,"表情を見て、相手が何を欲しているか見極めろということか
+なるほど……とても参考になるよ、ありがとう","Memperhatikan wajah mereka untuk mengetahui apa yang mereka
+inginkan? Begitu ya... Sangat membantu, terima kasih."
+0000000000000,プロデューサー,（伝わったようだな……これなら大丈夫だろう）,(Sepertinya pesanku tersampaikan... Dia akan baik-baik saja.)
+4006001000130030,咲耶,"もちろんそのつもりだ
+私のパフォーマンスでみんなを笑顔にしてみせるよ","Tentu saja itu rencanaku. Aku akan membuat semua orang tersenyum
+dengan penampilanku."
+0000000000000,プロデューサー,（伝わったなら良いんだが……）,(Apakah pesanku tersampaikan...?)
+4006001000130040,咲耶,そうだね。意識しすぎると緊張してしまうからね,"Begitu ya. Terlalu memperhatikannya malah membuat
+gugup, ya."
+0000000000000,プロデューサー,（しまった……逆に緊張させてしまったか……？）,(Sial... Apakah aku malah membuatnya gugup...?)
+info,produce_communication_cheers/400600100013.json,,
+Translator,Batsu,,

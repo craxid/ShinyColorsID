@@ -1,0 +1,26 @@
+id,name,text,trans
+0000000000000,プロデューサー,咲耶、おめでとう！,Sakuya! Selamat!
+6006001030010,咲耶,"プロデューサー！
+私のステージどうだったかな？",Produser! Bagaimana penampilan saya di luar sana?
+0000000000000,プロデューサー,ああ、もちろん完ぺきだったぞ！,Kamu hampir sempurna!
+6006001030020,咲耶,そうか……ありがとう、安心したよ,"Benarkah... Yah, terima kasih. Sekarang saya merasa tenang."
+6006001030030,咲耶,"ステージからは、ファンのみんなの顔がたくさん見えたよ
+みんな笑っていて……とてもきらめいていたよ","Dari atas panggung saya bisa melihat semua wajah penggemar saya!
+Mereka semua tersenyum... Mereka bersinar."
+0000000000000,プロデューサー,"ステージの上の咲耶を見て、みんな自然とそうなったんだ
+それくらい、いいパフォーマンスだった","Saya rasa orang-orang akan tersenyum dengan sendirinya
+saat melihatmu di atas sana. Penampilan itu memang
+sebagus itu."
+6006001030040,咲耶,"……それがすごく嬉しくてね、パワーをもらえたんだ
+おかげで、いつも以上にライブを楽しめた","……Itu membuat saya sangat bahagia. Senyum mereka benar-benar memberi
+saya kekuatan, tahu! Saya merasa bisa memberikan
+konser yang lebih baik dari sebelumnya!"
+6006001030050,咲耶,もっともっと、みんなを喜ばせたいな,Dan saya ingin membuat mereka lebih bahagia lagi!
+0000000000000,プロデューサー,"そうか……
+それじゃあ次もがんばらないとな！","Begitu... Kalau begitu kamu hanya perlu memberikan yang terbaik
+di babak final!"
+6006001030060,咲耶,"ああ、もちろんそのつもりだ
+次が最後……全力で挑ませてもらうよ！","Hm, itu persis yang saya pikirkan! Sekali lagi...
+Saya akan mengerahkan seluruh kekuatan!"
+info,produce_events/600600103.json,,
+Translator,,,

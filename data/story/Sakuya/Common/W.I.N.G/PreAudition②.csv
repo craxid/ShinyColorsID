@@ -1,0 +1,19 @@
+id,name,text,trans
+4006001000120010,咲耶,"もうすぐ出番だね……
+……私らしくないな、少し緊張してしまっているようだ……","Sebentar lagi giliranku... Tidak seperti biasanya, sepertinya aku
+sedikit gugup..."
+0000000000000,プロデューサー,（咲耶にしては珍しいな……こういう時は……）,(Jarang sekali Sakuya seperti ini... Di saat seperti ini...)
+select,,考えなくていい,"Tidak usah
+dipikirkan."
+select,,咲耶を信頼してるぞ,Aku percaya padamu.
+select,,大丈夫だ！,Kamu pasti bisa!
+4006001000120020,咲耶,"そうか……私にできる全力を出すだけ、ということだね？
+……うん、それならやれそうだよ","Begitu ya... Maksudmu aku hanya perlu memberikan semua yang
+kumiliki, ya...? Iya, kalau begitu akan kulakukan."
+0000000000000,プロデューサー,（いい表情だ……これなら大丈夫だろう）,(Ekspresi yang bagus... Dia akan baik-baik saja sekarang.)
+4006001000120030,咲耶,フフ、うれしい言葉だな。ありがとう,"Fufu, kata-kata itu membuatku senang. Terima kasih."
+0000000000000,プロデューサー,（だいぶ不安が和らいだようだ）,(Sepertinya kegugupannya sudah jauh berkurang.)
+4006001000120040,咲耶,どんと構えてくれるのはありがたいね,Aku bersyukur kamu selalu tenang mendukungku.
+0000000000000,プロデューサー,（まだ、笑顔が硬いな……）,(Senyumnya masih tampak kaku...)
+info,produce_communication_cheers/400600100012.json,,
+Translator,Batsu,,

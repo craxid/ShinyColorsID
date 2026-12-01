@@ -1,0 +1,51 @@
+id,name,text,trans
+7006001070010,咲耶,プロデューサー、待っていたよ,"Produser, aku sudah menunggumu."
+7006001070020,咲耶,最終結果、もう出たんだろう？,Apakah hasil final sudah diumumkan?
+0000000000000,プロデューサー,"ああ！
+咲耶、最終審査通過、おめでとう！","Ya! Sakuya, kau lolos! Selamat!"
+7006001070030,咲耶,ふう……,Ooh...
+7006001070040,咲耶,"そうか……
+たくさんの人の前でパフォーマンスができるんだね……","Wah, wah. Kurasa aku akan tampil di depan penonton 
+yang sangat besar, ya..."
+0000000000000,プロデューサー,"そのとおりだ
+今までとは比較にならないくらい大勢の人に見てもらえるぞ","Tepat sekali! Kau akan naik ke panggung untuk penonton 
+terbesarmu sejauh ini!"
+7006001070050,咲耶,"とうとう、ここまで辿り着いたんだね
+プロデューサー","Jalan ini panjang dan sulit, tapi akhirnya kita sampai di sini, 
+Produser."
+0000000000000,プロデューサー,"ああ。ずっと目指してきた、大きな舞台だ
+緊張するか？","Hmm! Kau sudah bekerja sangat keras selama ini untuk 
+sampai ke panggung W.I.N.G., dan saatnya tiba. Apa kau 
+gugup?"
+7006001070060,咲耶,"そうだね
+まったくしていないと言えば、嘘になるよ","Itu pertanyaan yang bagus. Kalau kubilang aku sama sekali tidak gugup, 
+ah, aku pasti berbohong."
+7006001070070,咲耶,むしろ、今までで１番、緊張しているかもしれない,"Bahkan, aku mungkin sedang paling gugup yang pernah kurasakan."
+0000000000000,プロデューサー,さすがの咲耶でもそうなってしまうか,"Aku tidak tahu kau bisa merasakan hal seperti itu, Sakuya?"
+7006001070080,咲耶,でも……同時に絶対大丈夫だと思えるんだ,"Hmm... Tapi di saat yang sama, aku juga merasa cukup 
+tenang soal itu."
+7006001070090,咲耶,"数多くのレッスンをこなしてきた。体調も万全
+そして……","Aku sudah berlatih begitu banyak dan memastikan aku berada di kondisi 
+terbaik. Dan..."
+7006001070100,咲耶,"私の傍には、プロデューサーがいる
+だから、安心して舞台に立てる","Aku punya dirimu di sini, Produser.
+Jadi aku akan naik ke panggung setakut apa pun yang kurasakan."
+0000000000000,プロデューサー,"咲耶……
+そう言ってもらえると、プロデューサー冥利に尽きるよ","Sakuya... Aku bisa mati kalau kau mengatakan hal seperti itu
+lagi."
+7006001070110,咲耶,"フフ、感動するのはまだ早いよ
+プロデューサー","Haha, yah, masih terlalu pagi untuk itu, 
+Produser."
+7006001070120,咲耶,"ここまで来たんだ、
+きっと頂点に立ってみせるからね","Sekarang kita sudah sampai di sini, aku tahu akulah yang harus 
+berdiri di puncak."
+0000000000000,プロデューサー,ああ、咲耶なら、きっとできるよ！,"Ya! Sakuya, kau pasti bisa!"
+7006001070130,咲耶,ありがとう、プロデューサー,"Terima kasih, Produser."
+7006001070140,咲耶,私と一緒に『W.I.N.G.』まで行こう！,"Sekarang, ayo kau dan aku melangkah menuju W.I.N.G.!"
+0000000000000,プロデューサー,あぁ！　がんばるぞ！,Hore! Ayo lakukan!
+0000000000000,プロデューサー,（本番を通して、咲耶はきっともっと成長する）,"(Kalau dia bisa memenangkan final, Sakuya akan berkembang lebih jauh lagi.)"
+0000000000000,プロデューサー,"（これからどんな風に咲耶が成長するのか、
+今から楽しみだな……）","(Apa pun yang terjadi atau apa pun yang ingin dia lakukan, 
+aku menantikan ke mana hal itu akan membawanya...)"
+info,produce_events/700600107.json,,
+Translator,,,

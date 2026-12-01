@@ -1,0 +1,29 @@
+id,name,text,trans
+4006001000220010,咲耶,"プロデューサー、
+今からステージに挑む私に、何かアドバイスはないかな？","Produser, untuk panggung yang akan segera kutantang, apakah 
+ada saran yang bisa kau berikan?"
+0000000000000,プロデューサー,（そうだな、今の咲耶に言うとしたら……）,"(Hmm, apa yang sebaiknya kukatakan pada Sakuya...)"
+select,,いつもの咲耶で,"Jadilah Sakuya
+seperti biasa."
+select,,俺も見ている,"Aku juga akan
+menonton."
+select,,観客がいると思って,"Pikirkan
+penontonmu."
+4006001000220020,咲耶,"いつもどおりの気持ちを大切にということだね？
+それじゃあ、今日もみんなとアナタのために頑張ってくるよ","Kau bilang penting untuk merasa seperti diriku yang biasa, ya? 
+Baiklah, hari ini pun aku akan berusaha sebaik mungkin demi para 
+penonton, dan demi dirimu."
+0000000000000,プロデューサー,（いい緊張感を保てているな、これなら大丈夫だ）,"(Dia mempertahankan suasana hatinya yang bagus, jadi dia akan baik-baik saja.)"
+4006001000220030,咲耶,"フフ……それじゃあ、精一杯頑張るとしよう
+アナタにも、私のパフォーマンスを楽しんで欲しいからね","Haha... Kalau begitu, aku harus berusaha sebaik mungkin. 
+Aku ingin kau menikmati penampilanku apa pun yang terjadi."
+0000000000000,プロデューサー,（よし、いい顔をしているな）,"(Baiklah, dia menunjukkan ekspresi yang bagus.)"
+4006001000220040,咲耶,"私にとっては審査員もお客さんと同じさ
+全力で楽しませるだけだよ","Bagiku, juri dan penggemar itu sama saja. Aku akan mengerahkan
+seluruh usahaku untuk membuat mereka
+senang."
+0000000000000,プロデューサー,"（うっ……そうだよな、
+言葉を間違えてしまったか……）","(Aduh... Sepertinya itu benar. Mungkin aku salah memilih 
+kata-kata...?)"
+info,produce_communication_cheers/400600100022.json,,
+Translator,Batsu,,

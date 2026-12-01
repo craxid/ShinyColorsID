@@ -1,0 +1,23 @@
+id,name,text,trans
+4006001000230010,咲耶,"フフ、私の出番はまだだろうか
+早くパフォーマンスをしたくてウズウズしてしまっているよ","Hehe, sudah giliranku? Semoga cepat tiba karena aku 
+sudah tidak sabar untuk tampil!"
+0000000000000,プロデューサー,（いいテンションだ、こんな時にかける言葉は……）,"(Dia sedang bersemangat, apa yang sebaiknya kukatakan di saat 
+seperti ini...)"
+select,,楽しめそうだな！,"Kurasa kau akan
+menikmatinya!"
+select,,楽しませよう！,"Buat mereka
+menikmatinya!"
+select,,全力でいけ！,Berikan yang terbaik!
+4006001000230020,咲耶,"ああ、みんなを楽しませることが、
+私にとって最高に楽しいことだからね","Ya, membuat semua orang menikmati penampilanku, 
+itu hiburan terbaik bagiku."
+0000000000000,プロデューサー,（よし、いい感じだな）,"(Baiklah, itu terasa bagus.)"
+4006001000230030,咲耶,フフ。今から、審査員の笑顔が楽しみだ,Hehe. Sekarang aku menantikan senyum para juri.
+0000000000000,プロデューサー,（なんだかいつもより情熱的だな）,(Dia tampak sedikit lebih bersemangat dari biasanya.)
+4006001000230040,咲耶,"もちろんだよ
+手を抜くような真似なんてするわけないだろう？","Tentu saja. Apa kau pikir aku bisa melakukan 
+hal seperti setengah-setengah?"
+0000000000000,プロデューサー,（しまった、当たり前だったな……）,"(Aduh, itu tampak terlalu jelas...)"
+info,produce_communication_cheers/400600100023.json,,
+Translator,Batsu,,
