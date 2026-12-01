@@ -1,0 +1,33 @@
+id,name,text,trans
+6002003090010,灯織,…………,.........
+6002003090020,灯織,力不足でした……,Aku benar-benar tidak cukup baik...
+6002003090030,灯織,優勝を狙うだなんて、言えるほどじゃ、全然……,"Aku benar-benar tidak... berada di level untuk mengatakan bahwa
+aku bertekad memenangkan ini..."
+0000000000000,プロデューサー,"いや、そんなことないよ
+ファンの応援はたくさんもらっていたじゃないか","Sama sekali tidak benar!
+Bukankah kamu mendapat banyak dukungan dari penggemarmu?"
+0000000000000,プロデューサー,"優勝は十分に狙える位置にいたって、
+俺は思ってる","Kurasa kamu cukup baik untuk mengincar kemenangan, bahkan.
+Aku sungguh berpikir begitu."
+6002003090040,灯織,"でも……
+優勝を逃したのは事実です","Tapi...
+Tetap benar bahwa aku kehilangan semua kesempatanku
+untuk memenangkan ini."
+0000000000000,プロデューサー,"それは、そうなんだけど……
+でも、これはオーディションだからさ","Itu benar, tapi...
+Ini adalah audisi, tahu?"
+0000000000000,プロデューサー,選ばれるにも、基準があるんだよな,"Aku yakin ada beberapa kriteria yang harus kamu
+penuhi untuk terpilih..."
+6002003090050,灯織,…………私は、今回の基準には合致しなかった,".......Iya, dan aku tidak memenuhi kriteria kali ini."
+6002003090060,灯織,そういうことでしょうか……？,Apakah itu maksudmu...?
+0000000000000,プロデューサー,俺はそうだって思ってるよ,Setidaknya itulah yang kupikirkan.
+0000000000000,プロデューサー,"だから……あまり気に病みすぎないで、
+次のこと、考えていこう","Itulah kenapa... kamu tidak perlu terlalu khawatir
+tentang hal itu. Ayo mulai memikirkan langkah kita
+berikutnya, ya?"
+0000000000000,プロデューサー,灯織が一番輝ける場所が、必ずあるから,"Pasti ada tempat bagimu untuk bersinar terang
+di luar sana."
+6002003090070,灯織,はい……！,Iya...!
+6002003090080,灯織,ありがとうございます、プロデューサー,"Terima kasih banyak, Produser."
+info,produce_events/600200309.json,
+Translator,bike,

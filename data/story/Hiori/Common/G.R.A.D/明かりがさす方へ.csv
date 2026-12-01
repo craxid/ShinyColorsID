@@ -1,0 +1,74 @@
+id,name,text,trans
+0000000000000,プロデューサー,『15時からの打ち合わせ、よろしくな』,"""Rapat jam 3 nanti, mohon bantuannya, ya."""
+1002003030010,灯織,"──『はい。これから向かいます
+よろしくお願いします』","--""Baik. Aku berangkat sekarang. Mohon bantuannya."""
+1002003030020,灯織,よし……,Baiklah...
+0000000000000,off,『今週はイルミネーションスターズの現場に潜入！』,"""Minggu ini kita akan menyusup ke lokasi Illumination STARS!"""
+1002003030030,灯織,……あ,...Ah.
+0000000000000,off,"『ミニライブ前のリハーサルにお邪魔しました』
+『お楽しみに！』","""Kami menyambangi latihan mereka sebelum mini live""
+""Nantikan, ya!"""
+1002003030040,灯織,この取材、もう放送されるんだ……,Liputan ini sudah mau tayang...
+1002003030050,灯織,…………,......
+1002003030060,灯織,リハの時……,Waktu latihan...
+1002003030070,灯織,真乃、『ステップ間違えちゃった……っ』って言ってたな,"Mano bilang, ""Aku salah langkah..."""
+1002003030080,灯織,めぐるは『ちょっと音程外しちゃった！』って……,"Meguru bilang, ""Nadaku agak meleset!"""
+1002003030090,灯織,"本番も、完璧にリカバリーできてたわけじゃなかった
+それでも──","Di penampilan sesungguhnya pun, pemulihannya tidak sepenuhnya sempurna. Tapi--"
+1002003030100,灯織,それでも、ふたりはアイドルとして輝いてる……,"Meski begitu, mereka berdua bersinar sebagai idol..."
+1002003030110,灯織,ふたりと違うところってどこなんだろう……？,Di mana bedanya mereka denganku...?
+1002003030120,灯織,ふたりにあって、私にないもの……,"Yang mereka berdua punya, dan aku tidak..."
+1002003030130,灯織,技術……？,Kemampuan...?
+1002003030140,灯織,"確かに、技術は大事
+歌も、ダンスも、それ以外もそう","Memang benar kemampuan itu penting. Nyanyian, tarian, dan hal lainnya juga begitu."
+1002003030150,灯織,"でも、技術だけじゃダメ……
+それに、真乃もめぐるも、完璧なわけじゃない","Tapi kemampuan saja tidak cukup... Mano dan Meguru juga bukannya sempurna, kok."
+1002003030160,灯織,笑顔、とか……？,Senyum mereka...?
+1002003030170,灯織,"真乃みたいに癒される笑顔も、
+めぐるみたいに元気になれる笑顔もできない","Aku tidak bisa tersenyum menenangkan seperti Mano, atau tersenyum yang membuat orang semangat seperti Meguru."
+1002003030180,灯織,"私はあまり自然に笑えてないかも……
+──でも",Aku mungkin juga tidak tersenyum senatural itu... --Tapi
+1002003030190,灯織,"笑顔を売りにしているアイドルばかりじゃない
+笑わなくても、活躍している人はたくさんいる",Tidak semua idol menjual senyum mereka. Ada banyak orang yang berkarya tanpa tersenyum.
+1002003030200,灯織,理由としては弱い……,Alasan itu lemah...
+1002003030210,灯織,じゃあ、人気……？,"Kalau begitu, popularitas mereka...?"
+1002003030220,灯織,…………,......
+1002003030230,灯織,"アイドルはファンがいてくれてこそ
+これは正しい",Idol ada karena penggemarnya. Itu benar.
+1002003030240,灯織,だけど……人数が多ければいいってものじゃない,Tapi... bukan berarti makin banyak makin baik.
+1002003030250,灯織,……………………,.........
+1002003030260,灯織,"わからない……
+どうして……","Aku tidak tahu...
+Kenapa..."
+1002003030270,灯織,…………あれ,......Eh?
+1002003030280,灯織,"私の理想って、
+目指していたアイドルって……","Cita-citaku, idol yang ingin kuwujudkan..."
+1002003030290,灯織,……どういうものなんだっけ────,"...Seperti apa, ya--"
+0000000000000,？？？,……り,....ri.
+0000000000000,？？？,……おり……灯織？,...ori. ...Hiori?
+1002003030320,灯織,え……,Eh...
+1002003030330,灯織,あ……！　すみません、私また……,"Ah...! Maaf, aku melakukannya lagi..."
+0000000000000,プロデューサー,"いや、大丈夫だよ
+それより、灯織の方が心配だ","Tidak, tidak apa-apa. Aku justru khawatir padamu."
+0000000000000,プロデューサー,"ちょっと顔色も良くないように見えるし
+打ち合わせ、残りはリスケしようか",Wajahmu juga kelihatan pucat. Bagaimana kalau sisa rapatnya kita jadwalkan ulang?
+1002003030340,灯織,"いえ、大丈夫です
+問題ありません","Tidak, tidak apa-apa. Tidak ada masalah."
+0000000000000,プロデューサー,そうか……？,Begitukah...?
+0000000000000,プロデューサー,"じゃあ、一回休憩を挟もう
+飲み物淹れてくるから、ちょっと待っててくれ","Kalau begitu, kita istirahat dulu. Aku buatkan minuman, tunggu sebentar, ya."
+1002003030350,灯織,…………,......
+1002003030360,灯織,プロデューサーの迷惑になってる……,Aku jadi merepotkan Produser...
+1002003030370,灯織,どうすれば……,Apa yang harus kulakukan...?
+1002003030380,灯織,"客観的に見られたら、冷静に判断できるのかな
+でも客観視ってどうしたら……","Kalau bisa melihatnya secara objektif, mungkin aku bisa menilai dengan tenang. Tapi bagaimana caranya bersikap objektif?"
+1002003030390,灯織,──距離を取る、とか……？,"--Mengambil jarak, mungkin...?"
+1002003030400,灯織,いやいや、そんなことできるわけないし……,"Tidak, tidak, tidak mungkin aku bisa melakukan itu..."
+1002003030410,灯織,"……でも、遠くから見られたら
+何かわかるかもしれない……","...Tapi, kalau bisa melihat dari jauh, mungkin aku bisa memahami sesuatu..."
+1002003030420,灯織,……………………,.........
+1002003030430,灯織,……ダメ、今は仕事に集中しなきゃ,"...Tidak, sekarang aku harus fokus bekerja."
+0000000000000,プロデューサー,（灯織…………）,(Hiori...)
+0000000000000,プロデューサー,（……大丈夫だろうか）,(...Apa dia baik-baik saja?)
+info,produce_events/100200303.json,
+Translator,,

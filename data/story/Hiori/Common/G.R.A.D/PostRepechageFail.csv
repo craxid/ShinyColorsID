@@ -1,0 +1,15 @@
+id,name,text,trans
+0000000000000,プロデューサー,灯織……,Hiori...
+6002003060010,灯織,プロデューサー、すみません……,"Produser, maafkan aku..."
+6002003060020,灯織,…………,......
+6002003060030,灯織,私、いったい何をしに来たんだろう……,Aku bertanya-tanya untuk apa aku datang ke sini...
+6002003060040,灯織,"答えを見つけられて、『理想』もわかって、
+やっと、十分なパフォーマンスができるようになるって","Kupikir dengan menemukan jawabanku sendiri dan
+memahami idealku, aku akhirnya bisa memberikan
+penampilan yang layak di sini..."
+6002003060050,灯織,そう、思っていたんです,Aku sungguh berpikir begitu.
+6002003060060,灯織,でも…………,Tapi...
+6002003060070,灯織,思っていただけ、だったみたいです,Sepertinya itu hanya asumsiku sendiri.
+6002003060080,灯織,本当に、すみません……,"Aku benar-benar, sungguh minta maaf..."
+info,produce_events/600200306.json,
+Translator,bike,

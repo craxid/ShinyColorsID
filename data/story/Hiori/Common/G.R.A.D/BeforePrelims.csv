@@ -1,0 +1,16 @@
+id,name,text,trans
+6002003010010,灯織,……,......
+0000000000000,プロデューサー,灯織……,Hiori...
+6002003010020,灯織,…………大丈夫です,......Tidak apa-apa.
+6002003010030,灯織,今の私にできる、100パーセントを出し切ります,Aku akan memberikan 100% dalam batas kemampuanku.
+6002003010040,灯織,そうじゃないと、真乃とめぐるに……──,"Kalau aku tidak melakukan itu, dengan Mano dan Meguru, aku..."
+6002003010050,灯織,……いえ、なんでもありません,"...Tidak, lupakan saja. Bukan apa-apa."
+0000000000000,プロデューサー,そうか……,"Begitu, ya..."
+0000000000000,プロデューサー,出場するだけでもいい経験になるオーディションだ,"Bahkan hanya dengan ikut serta, aku yakin kamu akan mendapatkan
+pengalaman yang bagus dari audisi ini."
+0000000000000,プロデューサー,"プレッシャーもあるだろうと思う
+でも、あまり気負いすぎずに行こう","Aku yakin kamu merasakan banyak tekanan sekarang,
+tapi jangan terlalu memikirkannya."
+6002003010060,灯織,……はい,...Baik.
+info,produce_events/600200301.json,
+Translator,bike,

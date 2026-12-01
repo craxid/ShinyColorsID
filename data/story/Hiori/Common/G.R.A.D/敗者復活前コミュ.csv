@@ -1,0 +1,24 @@
+id,name,text,trans
+0000000000000,プロデューサー,"プロデューサーの立場でこんなこと言うの、
+本当はいけないと思うんだけどさ……","Sebenarnya tidak pantas aku berkata begini
+dalam posisiku sebagai Produser, tapi..."
+0000000000000,プロデューサー,勝たなくても、いいと思ってるんだ,Menurutku tidak apa-apa walaupun kamu tidak menang.
+0000000000000,プロデューサー,勝つために出たわけじゃないから,Karena kita ikut kompetisi ini bukan untuk menang.
+0000000000000,プロデューサー,"だから、灯織は灯織のやりたいように
+思うように、やっておいで","Karena itu, lakukanlah sesukamu,
+seperti yang kamu inginkan."
+6002003040010,灯織,プロデューサー……,Produser...
+6002003040020,灯織,そう言ってくださるのは、きっと私のためだと思います,Aku yakin kamu berkata begitu demi kebaikanku.
+6002003040030,灯織,"気持ち、とても嬉しいです
+でも──",Aku sangat senang dengan perasaan itu. Tapi--
+6002003040040,灯織,"せっかくなら、『這い上がって、勝ってこい！』
+くらいは言ってください","Kalau mau menyemangatiku, setidaknya katakan
+""Bangkitlah, lalu pergi dan menangkan itu!"""
+6002003040050,灯織,"その期待に応えられるよう、頑張るので……
+お願いします、プロデューサー","Aku akan berusaha sebaik mungkin untuk memenuhi harapan itu, jadi...
+Kumohon, Produser."
+0000000000000,プロデューサー,"……わかった
+灯織──勝ってこい！","...Baiklah.
+Hiori-- menangkan ini!"
+info,produce_events/600200304.json,
+Translator,bike,

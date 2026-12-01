@@ -1,0 +1,99 @@
+id,name,text,trans
+0000000000000,スタッフ,"風野さんー！　そろそろ本番です！
+いけますか──！","Hiori! Kita akan segera mulai!
+Apa kamu siap──!?"
+1002003050010,灯織,はい！　準備できています！　すぐに行きます……！,Iya! Aku siap berangkat! Aku akan segera ke sana...!
+0000000000000,プロデューサー,──灯織！,──Hiori!
+1002003050020,灯織,"プロデューサー！
+そろそろ出番みたいです",Produser! Sepertinya sudah waktuku tampil.
+1002003050030,灯織,注意した方がいいこと、何かありますか？,"Apa ada hal khusus yang perlu
+kuwaspadai?"
+0000000000000,プロデューサー,そうだな……,Hmm...
+0000000000000,プロデューサー,……いや。何もない！,"...Tidak, tidak ada apa-apa!"
+0000000000000,プロデューサー,みんなに灯織の全力を見せつけてやれ！,"Tunjukkan pada semua orang kemampuan terbaikmu, Hiori!"
+1002003050040,灯織,"ふふっ……できるかわかりませんが……
+やってみます","Fufu... Aku tidak tahu apakah aku akan bisa
+melakukan itu, tapi... Aku akan berusaha sebaik mungkin."
+0000000000000,プロデューサー,ああ、それでいいよ,"Iya, itu sudah cukup bagus."
+0000000000000,プロデューサー,……,...
+0000000000000,プロデューサー,ふっきれたみたいだな,Sepertinya kamu akhirnya bisa melepaskannya.
+1002003050050,灯織,…………はい,...Iya.
+1002003050060,灯織,"あ、その……本当に解決したのかどうかは
+わからないんですけど……","Ah, tapi hmm... Aku masih tidak tahu apakah semua kekhawatiranku
+sudah hilang sekarang, tapi..."
+1002003050070,灯織,今の私の中では、答えが出ました,Aku sudah mendapatkan jawaban yang kubutuhkan di dalam diriku sekarang.
+0000000000000,プロデューサー,そうか……！,"Begitu, ya...!"
+0000000000000,プロデューサー,"じゃあ、あとは灯織の思う通りにやるだけだ
+いっておいで！","Kalau begitu, kamu hanya perlu melakukan apa yang ingin kamu lakukan!
+Berusahalah sebaik mungkin di sana!"
+1002003050080,灯織,"ふふっ……はい！
+いってきます……！","Fufu... Iya!
+Aku pergi dulu!"
+1002003050090,灯織,"『灯織ちゃん』
+『初めてお手紙を書きました』──","""Hiori.""
+""Ini pertama kalinya aku menulis surat.""──"
+1002003050100,灯織,"『どうしても伝えたいことがあって』
+『この前、灯織ちゃんが出ている番組を見ました』","""Ada sesuatu yang harus kukatakan padamu apa pun
+yang terjadi."" ""Tempo hari, aku melihat acara TV tempat
+kamu tampil."""
+1002003050110,灯織,"『可愛くて、真剣で、まじめで、ストイックで、
+きらきらしてて、とってもとっても眩しくて』","""Kamu sangat lucu, sungguh-sungguh, dan sangat serius pada
+saat yang sama... sambil tetap tabah, kamu berbinar
+dan bersinar begitu terang di sana..."""
+1002003050120,灯織,『私、灯織ちゃんが大好き』,"""Aku sangat menyayangimu, Hiori."""
+1002003050130,灯織,『灯織ちゃんみたいなアイドルになりたいって思いました』,"""Itulah kenapa, kurasa aku ingin menjadi Idol
+sepertimu."""
+1002003050140,灯織,『今、歌とダンスを習っています』,"""Sekarang, aku mulai belajar bernyanyi dan menari."""
+0000000000000,プロデューサー,"灯織がアイドルを目指そうと思った時みたいに、
+今の灯織は、誰かの目標になってるんだな","Sama seperti saat kamu ingin menjadi Idol dulu,
+sepertinya kali ini kamu menjadi inspirasi
+bagi orang lain."
+0000000000000,プロデューサー,"灯織が誰かに輝きを届けて、
+その輝きを見た誰かが、また輝きを届けようと頑張ってる","Saat kamu mengirimkan sinarmu kepada orang lain,
+orang yang melihat sinar itu juga berusaha sebaik mungkin
+untuk menyebarkannya lagi."
+1002003050150,灯織,"誰かに追いかけてもらえるようなことは、
+まだまだ全然、できてないと思うんですけど……","Kurasa aku belum melakukan apa pun yang akan membuat
+orang lain menjadikanku tujuan mereka, sih..."
+1002003050160,灯織,でも、すごく……,"Tapi, aku merasa..."
+1002003050170,灯織,すごく、嬉しいです,Aku merasa sangat bahagia.
+1002003050180,灯織,今までやってきたことが、間違っていなかったって,"Aku merasa sangat bahagia karena hal-hal yang telah kulakukan sampai
+hari ini ternyata tidak salah."
+1002003050190,灯織,この手紙は、そういうことだと思うので,"Kurasa surat ini adalah buktinya, jadi..."
+1002003050200,灯織,…………,......
+1002003050210,灯織,私……,Aku...
+1002003050220,灯織,"今なら、自分のこと
+少しだけ肯定できます……","Kurasa aku bisa...
+Menerima diriku sedikit lebih baik sekarang."
+0000000000000,プロデューサー,……少しだけでいいのか？,...Hanya sedikit?
+1002003050230,灯織,はい、少しだけです,"Iya, hanya sedikit."
+1002003050240,灯織,だって、まだ歩き始めたばかりですから,"Maksudku, aku baru saja mulai berjalan sekarang, kan?"
+1002003050250,灯織,ずっと続いていく道の、本当に最初なんです,"Aku berada tepat di awal jalan yang akan kulalui
+mulai sekarang."
+1002003050260,灯織,もっともっと、届けていきたい……,Aku ingin menjangkau lebih banyak orang lagi.
+0000000000000,プロデューサー,ああ,Iya.
+0000000000000,プロデューサー,"俺もさ
+灯織がアイドルを続ける限りプロデューサーでいるから","Aku juga.
+Selama kamu menjadi Idol, aku akan selalu terus
+menjadi Produser."
+0000000000000,プロデューサー,"よかったら、
+いつか灯織が歩くのを止めるその時まで、ずっと","Jadi, kalau kamu tidak keberatan...
+Sampai kamu berhenti berjalan di jalan ini..."
+0000000000000,プロデューサー,一緒に歩かせてほしい,"Tolong biarkan aku berjalan bersamamu selamanya mulai
+sekarang."
+1002003050270,灯織,プロデューサー……,Produser...
+1002003050280,灯織,"もちろんです
+プロデューサー以外の人は、嫌ですからね","Tentu saja!
+Lagipula aku tidak ingin berjalan dengan siapa pun selain
+kamu."
+1002003050290,灯織,これからも、よろしくお願いします,Mohon bimbingannya mulai sekarang.
+0000000000000,プロデューサー,こちらこそだ！,Kamu juga ya!
+0000000000000,プロデューサー,たくさんの人に、輝きを届けていこう,Ayo kirimkan sinarmu kepada banyak orang.
+1002003050300,灯織,はい……！,Iya...!
+0000000000000,プロデューサー,ともあれ、まずはその手紙だな,"Bagaimanapun, apa yang akan kamu lakukan dengan surat itu?"
+0000000000000,プロデューサー,"返事、するんだろ？
+なんて書こうと思ってるんだ？","Kamu akan membalasnya, kan?
+Apa yang akan kamu tulis?"
+1002003050310,灯織,そうですね────,Hmm... Kurasa aku...────
+info,produce_events/100200305.json,
+Translator,bike,

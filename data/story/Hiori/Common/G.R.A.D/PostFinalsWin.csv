@@ -1,0 +1,25 @@
+id,name,text,trans
+0000000000000,プロデューサー,灯織！,Hiori!
+0000000000000,プロデューサー,お疲れ！　優勝おめでとう！,Kerja bagus! Selamat atas kemenanganmu!
+6002003080010,灯織,お疲れ様です、プロデューサー,"Kerja bagus juga, Produser."
+6002003080020,灯織,私、本当に優勝したんでしょうか……？,Apakah aku... benar-benar menang...?
+6002003080030,灯織,正直、あまり実感が湧いていなくて,"Sejujurnya, rasanya tidak seperti itu."
+6002003080040,灯織,嘘、とかじゃ……──,"Ini bukan kebohongan, kan...──"
+0000000000000,プロデューサー,ないぞ,Bukan.
+0000000000000,プロデューサー,今日の灯織はすごくいいパフォーマンスをしてた,"Kamu melakukan penampilan yang luar biasa hari ini, Hiori"
+0000000000000,プロデューサー,優勝は当然だと思えるくらいにな！,"Sampai-sampai aku berpikir bahwa sudah sewajarnya kamu
+memenangkan ini!"
+6002003080050,灯織,そうですか……よかった,Benarkah? ...Aku lega.
+6002003080060,灯織,"優勝を狙う、なんて言いましたけど、
+ステージに上がったら、忘れてしまっていたんです","Aku bilang aku mengincar kemenangan, tapi begitu
+aku naik panggung, aku melupakan semua itu."
+6002003080070,灯織,"今見えてる人たちに、輝きを届けたいって、
+そればかり考えていました","Yang kupikirkan hanyalah aku ingin sinarku
+menjangkau orang-orang yang menontonku sekarang."
+0000000000000,プロデューサー,だからじゃないかな,Bukankah itu alasannya?
+0000000000000,プロデューサー,"そういう、灯織のひたむきなところが
+審査員に届いたんだよ",Kurasa bagian dirimu yang sungguh-sungguh itu sampai ke para juri.
+6002003080080,灯織,"ふふ……
+だとしたら、こんなに嬉しいことはありませんね","Fufu... Jika begitu, aku tidak bisa lebih bahagia lagi."
+info,produce_events/600200308.json,
+Translator,bike,

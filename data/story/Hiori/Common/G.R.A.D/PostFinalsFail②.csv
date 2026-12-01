@@ -1,0 +1,32 @@
+id,name,text,trans
+6002003100010,灯織,私が優勝なんて、おこがましかったですね,"Rasanya konyol bagiku bahkan untuk berpikir
+tentang menang, ya"
+6002003100020,灯織,"力不足どころか、身の程知らずという方が
+妥当だと思います","Bukannya aku tidak cukup baik,
+kurasa ini lebih karena aku terlalu sombong dan
+melebih-lebihkan kemampuanku sendiri..."
+6002003100030,灯織,"優勝を狙う、なんて
+一体どの口が言うんだろうって──","""Mengincar kemenangan""?
+Bagaimana aku bisa mengatakan hal seperti itu..."
+0000000000000,プロデューサー,灯織,Hiori.
+0000000000000,プロデューサー,"そんな悲しいこと言わないでくれ
+俺は全然思ってないよ","Tolong jangan katakan itu tentang dirimu sendiri.
+Aku sama sekali tidak berpikir begitu, tahu."
+0000000000000,プロデューサー,灯織は、自分に対して厳しすぎるなぁ……,"Hiori, kamu terlalu keras terhadap dirimu sendiri,
+tidakkah kamu berpikir begitu?"
+6002003100040,灯織,ですが……！,Tapi...!
+6002003100050,灯織,"応援が少なかったのは、
+私が応援されるに値しなかったということだと思います","Kurasa alasan aku tidak mendapat banyak
+dukungan dari penonton adalah karena aku tidak
+pantas mendapatkannya."
+6002003100060,灯織,決勝前の自分が、いかに調子に乗っていたか,Aku menjadi terlalu percaya diri sebelum final...
+6002003100070,灯織,恥ずかしくて恥ずかしくて……,"Aku sangat, sangat malu pada diriku sendiri......"
+0000000000000,プロデューサー,違うよ、灯織,"Itu tidak benar, Hiori."
+0000000000000,プロデューサー,灯織は決勝まで勝ち上がってきたんだ,"Kamu sudah menang sampai final, kan?"
+0000000000000,プロデューサー,戦うだけの力が、ちゃんとあった,"Itu berarti kamu memiliki kemampuan untuk bersaing di
+kompetisi ini."
+0000000000000,プロデューサー,今回は、色んな巡りあわせが悪かっただけ,"Hanya saja banyak hal yang tidak sejalan
+kali ini."
+0000000000000,プロデューサー,それだけだから……！,"Hanya itu, sungguh...!"
+info,produce_events/600200310.json,
+Translator,bike,

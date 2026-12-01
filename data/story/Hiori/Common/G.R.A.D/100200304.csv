@@ -1,0 +1,149 @@
+id,name,text,trans
+0000000000000,プロデューサー,"灯織……もしかしてなんだけど、
+悩みごとでもあったりするか？","Hiori... ini hanya firasatku, tapi...
+Apa ada sesuatu yang mengganggumu?"
+1002003040010,灯織,……え,...Hah?
+0000000000000,プロデューサー,"……最近、何か考え込んでること多いなって、
+ちょっと気になってな","...Kurasa akhir-akhir ini kamu sering terlihat melamun.
+Jadi aku agak khawatir."
+0000000000000,プロデューサー,"灯織は、必要なことだったらちゃんと話してくれる
+だから、俺が色々聞くべきじゃないのかもしれないけど","Kamu biasanya memberitahuku dengan benar kalau kamu butuh
+sesuatu, jadi mungkin aku tidak seharusnya terlalu banyak
+bertanya, tapi..."
+0000000000000,プロデューサー,"……俺にできることがあるなら、
+なんでもしたいって思ってる","...Kalau ada yang bisa kubantu,
+aku bersedia melakukan apa saja."
+1002003040020,灯織,えっと……………………,Hmm.........
+0000000000000,プロデューサー,"──無理に全部話してくれとは言わない
+だから、差し支えなければ、ひとつだけ教えてほしくて……","──Kamu tidak perlu memaksakan diri menceritakan
+semuanya. Jadi, kalau kamu tidak keberatan aku bertanya, bisakah kamu
+memberitahuku satu hal...?"
+1002003040030,灯織,プロデューサー……,Produser...
+1002003040040,灯織,……はい、答えられることなら,"...Iya, kalau itu sesuatu yang bisa kujawab."
+0000000000000,プロデューサー,ありがとう……！,Terima kasih...!
+0000000000000,プロデューサー,"その、さ
+最近ずっと考えてるのは、アイドルのことか？","Jadi, hal yang akhir-akhir ini banyak kamu pikirkan...
+apakah itu tentang Idol?"
+1002003040050,灯織,…………,......
+1002003040060,灯織,アイドルのこと、です,"Iya, ini tentang idol."
+0000000000000,プロデューサー,そうか……よかった,Benarkah? ...Aku lega.
+1002003040070,灯織,……え？,...Hah?
+0000000000000,プロデューサー,それなら、俺にも少しは手伝えるかもしれないからさ,"Kalau begitu, setidaknya aku akan bisa
+membantumu sedikit."
+1002003040080,灯織,いえ、そんな,"Tidak, itu..."
+1002003040090,灯織,"詳しいことを話していないのに、
+何かしてもらうなんて都合がよすぎます","Aku bahkan belum menceritakan detailnya,
+jadi berharap kamu membantuku rasanya terlalu
+enak bagiku."
+0000000000000,プロデューサー,そんなことないぞ？,"Tidak begitu, tahu?"
+0000000000000,プロデューサー,"俺にも、灯織が元気にアイドルをやってくれるっていう
+いいことがあるんだ","Bagiku juga bagus kalau kamu bisa menjadi Idol dengan bahagia
+tanpa kekhawatiran."
+1002003040100,灯織,それは…………,Itu......
+1002003040110,灯織,"その、すみません……
+今、ちゃんとできていないですよね","Hmm, maaf...
+Apa saat ini aku tidak bekerja sebagai Idol dengan benar?"
+0000000000000,プロデューサー,"違うよ、灯織
+『元気に』っていうのは『ちゃんと』ってことじゃない","Bukan begitu, Hiori.
+Yang kumaksud dengan ""bahagia"" bukan cara ""benar""
+dalam melakukan sesuatu."
+0000000000000,プロデューサー,"灯織は灯織の思うように、
+アイドルとして輝いてほしいんだ","Aku ingin kamu bersinar terang sebagai idol dengan cara
+yang menurutmu terbaik."
+0000000000000,プロデューサー,"だからさ……
+俺からの提案、聞いてくれるか",Jadi... maukah kamu mendengarkan usulku?
+select,,"灯織のステージを
+見てみよう","Ayo lihat
+penampilanmu"
+select,,アイドルの研究をしよう,"Ayo pelajari
+tentang idol"
+select,,現場に行こう,"Ayo pergi ke
+tempat konser"
+1002003040120,灯織,それは……その……,Itu... Hmm...
+1002003040130,灯織,"それだと、ダメかもしれません……
+今の私には……──","Itu mungkin tidak bagus...
+Saat ini, aku...──"
+0000000000000,プロデューサー,そうかな、きっと役に立つよ,Benarkah? Kurasa itu akan sangat membantumu.
+0000000000000,プロデューサー,"灯織のステージを見たら、
+次はアイドルのステージを見にいくんだ","Setelah kita menonton penampilanmu, ayo lihat
+penampilan idol lain berikutnya."
+1002003040140,灯織,"アイドルの……？
+２８３プロのみんなのですか？","Idol lain...? Maksudmu gadis-gadis lain
+di 283Pro?"
+0000000000000,プロデューサー,"いや、全然関係ないユニットがいいと思うんだ
+そうだな……今日すぐ行けるところで……","Tidak, kupikir unit yang benar-benar tidak berhubungan
+akan bagus. Hmm... Suatu tempat yang bisa kita datangi
+hari ini..."
+0000000000000,プロデューサー,このユニットのライブに行こう,Ayo pergi ke konser unit ini.
+0000000000000,プロデューサー,"灯織、最近気になっているアイドル、
+いくつか挙げてみてくれ","Hiori, beritahu aku idol mana yang akhir-akhir ini
+membuatmu penasaran."
+1002003040150,灯織,わかりました,Baiklah.
+1002003040160,灯織,えっと……,Hmm...
+1002003040170,灯織,このあたり……でしょうか……,Mungkin... gadis-gadis ini...?
+0000000000000,プロデューサー,"なるほど、このグループなら確か、
+今日ライブをやるはずだ！","Begitu ya! Kalau aku ingat dengan benar, grup ini
+mengadakan konser hari ini!"
+1002003040180,灯織,現場……って、アイドルのライブってことですか？,Tempat konser... Maksudmu kita akan menontonnya?
+1002003040190,灯織,どうして……？,Kenapa...?
+0000000000000,プロデューサー,きっと見えるものがあるって、思うからだよ,Kurasa kamu akan bisa melihat sesuatu dengan cara itu.
+1002003040200,灯織,"……そうですか
+プロデューサーがそう言うなら……","...Benarkah? Kalau Produser bilang begitu, maka..."
+0000000000000,プロデューサー,決まりだな！,Kalau begitu sudah diputuskan!
+0000000000000,プロデューサー,今から行けるところがいいんだけど……,Lebih baik memilih tempat yang bisa kita datangi sekarang...
+0000000000000,プロデューサー,お、このグループはどうだ？,"Oh, bagaimana dengan grup ini?"
+1002003040210,灯織,きょ、今日、これから行くんですか……？,K-kita pergi hari ini...?
+0000000000000,プロデューサー,ああ、そうだ！　行こう……！,Iya! Ayo pergi...!
+1002003040220,灯織,ま、待ってくださいプロデューサー……！,"T-tolong tunggu, Produser...!"
+0000000000000,プロデューサー,今日はさ,Untuk hari ini...
+1002003040230,灯織,……？,...?
+0000000000000,プロデューサー,"アイドル・風野灯織じゃなくて、
+普通の女の子として、ライブを見てくれないか","Aku ingin kamu menonton live hari ini bukan sebagai idol
+Hiori Kazano, tapi sebagai gadis biasa."
+1002003040240,灯織,それで……何かがわかるんでしょうか,Jadi... akankah aku bisa memahami sesuatu dengan cara itu?
+0000000000000,プロデューサー,どうだろう、俺には断言できないけど,"Entahlah, aku tidak bisa memastikan apa pun sekarang."
+0000000000000,プロデューサー,"でも、いつもと違う見方をするっていうのは
+きっといい刺激になるよ","Aku yakin melihat sesuatu secara berbeda dari
+biasanya akan menjadi stimulus yang baik untukmu."
+1002003040250,灯織,"……そうですね
+ただ単純に、楽しむことにだけ集中しようと思います","...Kamu benar. Kurasa aku akan berkonsentrasi untuk
+menikmati pertunjukannya saja."
+1002003040260,灯織,あ……,Ah...
+1002003040270,灯織,この気持ち……,Perasaan ini...
+0000000000000,アイドル,みんな、今日は全力で楽しんでくれたかなー？,"Semuanya, apa kalian menikmati hari ini sepenuhnyaー?"
+0000000000000,観客,いえーーーーーい！,Yaaaaaaaay!
+1002003040280,灯織,──……！！,ー...!!
+1002003040290,灯織,いえーーーーーい！,Yaaaaaaaay!
+1002003040300,灯織,…………,......
+1002003040310,灯織,ふふっ……ふふ……,Fufu... Fufu...
+1002003040320,灯織,"昔の私も、こんな気持ちで
+アイドルのステージを見ていました……","Dulu sekali, aku biasa...
+Menonton penampilan Idol dengan perasaan yang persis
+sama seperti ini..."
+1002003040330,灯織,こんなふうに叫んだりは……できませんでしたけど……,"Aku tidak berteriak... seperti yang baru saja kulakukan, sih."
+0000000000000,プロデューサー,……うん,...Iya.
+1002003040340,灯織,ただ、静かにステージを見ながら……,Hanya diam-diam menonton penampilannya...
+1002003040350,灯織,私もキラキラ輝きたい、誰かを笑顔にしたいって……,"Aku juga ingin bersinar seperti itu,
+aku juga ingin membuat orang lain tersenyum..."
+1002003040360,灯織,……思っていたんです,...Itulah yang kupikirkan saat itu.
+1002003040370,灯織,そう思っていたんです……！,Hanya itu yang bisa kupikirkan saat itu...!
+1002003040380,灯織,そんなアイドルになりたい、って……！,Bahwa aku ingin menjadi Idol seperti itu...!
+1002003040390,灯織,……,......
+1002003040400,灯織,"でも、今は……
+他のアイドルはみんな研究対象で","Tapi, sekarang...
+Aku menganggap Idol lain sebagai orang untuk belajar..."
+1002003040410,灯織,ライバルで──,sekaligus sainganku──
+1002003040420,灯織,…………,......
+1002003040430,灯織,"ずっと、大事にしていた気持ちを
+いつの間にか、忘れていました","Di suatu titik aku telah melupakan perasaan
+yang selalu kuhargai."
+0000000000000,プロデューサー,そうか……,"Begitu, ya..."
+1002003040440,灯織,どうして忘れていたんだろう…………,Aku bertanya-tanya kenapa aku melupakannya...
+0000000000000,プロデューサー,…………,......
+0000000000000,プロデューサー,きっとさ,Aku yakin itu...
+0000000000000,プロデューサー,灯織が、『アイドル』になったからなんじゃないかな,"Itu karena kamu sendiri menjadi seorang ""Idol"", Hiori."
+1002003040450,灯織,アイドルになったから……,Aku menjadi... seorang Idol...
+1002003040460,灯織,私が、アイドルになった、から……,"Itu karena, aku menjadi seorang Idol..."
+1002003040470,灯織,…………！,......!
+info,produce_events/100200304.json,
+Translator,bike,

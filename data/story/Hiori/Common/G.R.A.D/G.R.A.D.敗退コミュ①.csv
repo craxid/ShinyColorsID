@@ -1,0 +1,11 @@
+id,name,text,trans
+0000000000000,プロデューサー,今日はオフにしよう,Ayo libur hari ini.
+1002003080010,灯織,でも、レッスンを……──,"Tapi, latihanku...──"
+0000000000000,プロデューサー,"根詰めすぎてもよくない
+リフレッシュすることも、立派なレッスンだぞ？","Memaksakan diri terlalu keras juga tidak baik.
+Mengambil waktu untuk menyegarkan diri juga bagian
+dari latihan, tahu?"
+1002003080020,灯織,"……わかりました
+今日は休みます",...Baiklah. Aku akan beristirahat hari ini.
+info,produce_events/100200308.json,
+Translator,bike,

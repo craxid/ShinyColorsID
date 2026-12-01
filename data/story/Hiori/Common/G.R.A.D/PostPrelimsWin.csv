@@ -1,0 +1,25 @@
+id,name,text,trans
+6002003020010,灯織,…………ふう,......Fuh.
+0000000000000,プロデューサー,お疲れ、まずは予選突破おめでとう！,"Kerja bagus, selamat lolos babak penyisihan!"
+6002003020020,灯織,ありがとうございます,Terima kasih banyak.
+6002003020030,灯織,"予選は抜けられましたけど、
+これじゃあ、きっと決勝は難しいです","Aku lolos babak penyisihan sekarang, tapi aku yakin memenangkan
+final akan sulit."
+6002003020040,灯織,100パーセントを出し切るだなんて、全然できてなくて,Aku sama sekali tidak bisa memberikan 100% dari yang bisa kulakukan.
+6002003020050,灯織,"それに……
+今の私が力を出し切っても、きっと──","Selain itu... Bahkan jika aku memberikan segalanya, dengan keadaanku
+sekarang, aku yakin──"
+0000000000000,プロデューサー,"それじゃあ、決勝も戦い抜けるように
+どうしたらいいか考えよう",Kalau begitu ayo pikirkan bagaimana kita akan berjuang sampai akhir.
+6002003020060,灯織,…………え？,......Hah?
+0000000000000,プロデューサー,"優勝は目指すに越したことはないよ
+それに、俺は灯織ならできるって思ってる","Tidak ada salahnya mengincar kemenangan, tahu.
+Bagaimanapun, aku pasti tahu kamu bisa melakukannya."
+0000000000000,プロデューサー,"どんな結果だったとしても、きっといい経験になるから
+……な？","Apa pun hasilnya, aku yakin itu akan menjadi
+pengalaman yang baik untukmu.
+...Kamu paham, kan?"
+6002003020070,灯織,"……わかりました
+やってみます",...Aku paham. Aku akan berusaha sebaik mungkin.
+info,produce_events/600200302.json,
+Translator,bike,
