@@ -291,7 +291,7 @@ $nameのSRサポートアイドルです,Idol pendukung peringkat SR milik $1,ex
 アイドルロードをみてみよう,Lihat Idol Road,exp
 1回のW.I.N.G.で$nounを6回以上行おう,Lakukan $1 sebanyak 6 kali atau lebih di W.I.N.G.,exp
 $nounが$num以上のフェスアイドルを1人誕生させよう,Ciptakan Idol Fes dengan status $1 $2 atau lebih,exp
-『W.I.N.G.』編のオーディションで特定の$noun審査員からトップアピールをとろう,,exp
+『W.I.N.G.』編のオーディションで特定の$noun審査員からトップアピールをとろう,"Di Audisi arc 『W.I.N.G.』, dapatkan Top Appeal dari Juri $noun tertentu",exp
 W.I.N.G.編のプロデュースで$noun以上のCreate 1 Fes Idols,Mainkan sesi Produksi W.I.N.G. dan ciptakan idol $1 atau lebih,exp
 W.I.N.G.編のプロデュースで$noun以上のフェスアイドルを1人誕生させよう,Mainkan sesi Produksi W.I.N.G. dan ciptakan idol $1 atau lebih,exp
 W.I.N.G.のプロデュースで$noun以上のフェスアイドルを1名誕生させよう,Mainkan sesi Produksi W.I.N.G. dan ciptakan idol $1 atau lebih,exp
@@ -304,7 +304,7 @@ W.I.N.G.編のプロデュースで$noun以上のフェスアイドルを1名誕
 サポートアイドルのレベルを上げると、プロデュースを有利に進めることができます～トレーニング以外にも、営業も活用してくださいね,"Kalau kamu menaikkan level pendukung, kamu bisa melaju lebih jauh di Produksi～ Selain latihan, kamu juga bisa naik level lewat Pekerjaan.",exp
 フェスアイドルを誕生させるには最後までプロデュースをしてくださいね～♪,"Untuk menciptakan Idol Fes, mainkan mode Produksi sampai selesai～♪",exp
 誕生させたフェスアイドルを編成してフェスに参加してみましょう♪,Ayo pasang Idol Fes yang baru kita buat ke tim Fes kita♪,exp
-レベルの高いサポートアイドルを編成すれば、プロデュースを有利に進めることができますよ〜,,exp
+レベルの高いサポートアイドルを編成すれば、プロデュースを有利に進めることができますよ〜,"Dengan menyusun Idol Pendukung berlevel tinggi, kamu bisa menjalani Produce dengan lebih menguntungkan, lho~",exp
 ライブスキルはオーディション攻略に欠かせませんスキルの有無で難易度が大きく変わるので、大事なステージの前には取り忘れがないか確認を〜,"Skill live sangat penting untuk menaklukkan audisi, pastikan kamu mengambilnya sebelum stage penting～",exp
 アイドルを特訓すると新しいスキルが覚えられます♪特訓には、「同じイラストのアイドルで特訓」と「特訓はづきさんで特訓」の二つの方法がありますよ～,Idol kamu bisa mempelajari skill baru lewat Evolusi♪ Kamu bisa mengevolusi idol dengan salinan kartu yang sama atau segel Hazuki yang sesuai～,exp
 それぞれのポジションに合ったアイドルを編成するとフェスで高いスコアを残すことができますよ～,"Kalau kamu memasang idol yang cocok di setiap posisi, kamu bisa meraih skor tinggi di Fes～",exp
