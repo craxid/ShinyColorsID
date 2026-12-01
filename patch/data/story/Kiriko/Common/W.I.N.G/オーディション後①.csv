@@ -1,0 +1,21 @@
+id,name,text,trans
+0000000000000,プロデューサー,"合格だ
+やったな、霧子！","Kita lolos.
+Kita berhasil, Kiriko!"
+5008001000110010,霧子,は、はい……でも……,Y-Ya... tapi...
+0000000000000,プロデューサー,どうした……？,...?
+5008001000110020,霧子,"い、いえ……他の参加者の方々の……
+ご迷惑になってなかったか、気になってしまって……","T-Tidak, um... semua peserta lainnya...
+Saya tidak bisa tidak khawatir... kalau saya merepotkan mereka..."
+0000000000000,プロデューサー,"はは、何を言ってるんだ
+むしろ、他の人の刺激になってたんじゃないか？","Haha, apa yang kamu katakan? Kalau ada, saya rasa kamu
+malah menjadi motivasi yang baik bagi mereka."
+0000000000000,プロデューサー,"合格できたのは、全部霧子の実力だ
+もっと自信持っていいんだぞ？","Lolos ini semua berkat usahamu, dan
+jasamu. Kamu bisa bangga akan itu, tahu?"
+5008001000110030,霧子,……ありがとうございます,...Terima kasih.
+5008001000110040,霧子,"プロデューサーさんにそう言ってもらえると……
+少し安心できます……","Produser-san, terima kasih sudah berkata begitu...
+Saya jadi sedikit tidak khawatir sekarang..."
+info,produce_communication_auditions/500800100011.json,,
+Translator,萌え豚,,

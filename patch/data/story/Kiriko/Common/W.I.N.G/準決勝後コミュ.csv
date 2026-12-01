@@ -1,0 +1,19 @@
+id,name,text,trans
+0000000000000,プロデューサー,"お疲れさま
+霧子、良かったよ","Selamat datang kembali.
+Kau hebat sekali, Kiriko."
+6008001030010,霧子,ありがとうございます、プロデューサーさん,"Terima kasih, Produser-san."
+0000000000000,プロデューサー,次はいよいよ決勝だな,"Berikutnya adalah final, ya."
+6008001030020,霧子,そう……ですね……,Ya...
+6008001030030,霧子,あ……あのっ……！　プロデューサーさん……,A-Anu...! Produser-san...
+0000000000000,プロデューサー,なんだ？,Ada apa?
+6008001030040,霧子,えっと……,Umm...
+6008001030050,霧子,"えっと、その……ここまで来たからには
+優勝したいって思ってしまってもいいのでしょうか……？","Umm... sampai sejauh ini...
+Apakah boleh berpikir... aku ingin menang...?"
+0000000000000,プロデューサー,"いいじゃないか！
+思い切り、全力で決勝に臨んでこよう！",Tentu saja boleh! Mari kita raih kemenangan itu dengan sekuat tenaga!
+6008001030060,霧子,"はい……！
+決勝も頑張ります",Ya...! Aku akan berusaha sebaik mungkin di final juga.
+info,produce_events/600800103.json,,
+Translator,萌え豚,,

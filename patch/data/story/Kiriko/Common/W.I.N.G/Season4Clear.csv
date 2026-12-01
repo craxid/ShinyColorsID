@@ -1,0 +1,43 @@
+id,name,text,trans
+0000000000000,プロデューサー,霧子、ついに『W.I.N.G.』に出場できるぞ……！,"Kiriko, kamu akan segera tampil di ""W.I.N.G.""...!"
+7008001070010,霧子,……ほ、本当でしょうか……！,...B-Benarkah...!
+0000000000000,プロデューサー,"本当だぞ……！
+霧子がここまで頑張ってきたから、来れたんだ","Benar...!
+Kerja kerasmu sudah membawamu sejauh ini."
+7008001070020,霧子,嬉しいです……,Saya sangat senang...
+0000000000000,プロデューサー,"(それだけ喜べるのは、
+やっぱり霧子自身が頑張ったからだよな)","(Bahkan bisa merayakan seperti ini saja sudah menunjukkan betapa
+kerasnya Kiriko bekerja.)"
+7008001070030,霧子,『W.I.N.G.』……,"""W.I.N.G.""..."
+0000000000000,プロデューサー,"どうしたんだ？
+……不安か？","Ada apa?
+...Apakah kamu cemas?"
+7008001070040,霧子,そ、そうじゃ……ないです,B-Bukan... begitu.
+7008001070050,霧子,"あの……
+やってみたいことが……いっぱいあって……","Um...
+Ada banyak... yang ingin saya coba..."
+0000000000000,プロデューサー,……？,...?
+7008001070060,霧子,"『W.I.N.G.』に出られたら……やってみたいことが
+いっぱいあって……","Kalau saya bisa tampil di ""W.I.N.G.""...
+Ada banyak hal yang ingin saya coba lakukan..."
+0000000000000,プロデューサー,"はは……！
+霧子、それはすごいな……！","Haha...!
+Kiriko, itu luar biasa...!"
+0000000000000,プロデューサー,何でも言ってみてくれ、とことん相談に乗ろう,"Katakan apa pun yang kamu mau, dan saya akan mendukungmu sampai
+akhir."
+7008001070070,霧子,プロデューサーさん……！,Produser...!
+7008001070080,霧子,"わたし……衣装とか、パフォーマンスとか……
+もっと……","Saya... Saya ingin lebih... Lebih banyak kostum, lebih banyak
+penampilan..."
+7008001070090,霧子,"もっともっと、
+ちゃんと考えてみたくって……",Saya sudah memikirkan betapa saya menginginkan lebih...
+0000000000000,プロデューサー,ああ,Iya.
+7008001070100,霧子,"『W.I.N.G.』に出られるってことが……
+とても……うれしくて……","Tampil di ""W.I.N.G.""... membuat saya sangat senang..."
+7008001070110,霧子,それで──,Dan-
+0000000000000,プロデューサー,(驚いたな……),(Dia sangat bersemangat...)
+0000000000000,プロデューサー,"(霧子は、本当にいいアイドルになれる……
+俺は、そう確信したよ……！)","(Kiriko benar-benar menjadi idol yang hebat...
+Saya sungguh percaya itu...!)"
+info,produce_events/700800107.json,,
+Translator,,,

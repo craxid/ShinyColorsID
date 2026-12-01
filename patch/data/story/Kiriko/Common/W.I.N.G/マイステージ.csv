@@ -1,0 +1,165 @@
+id,name,text,trans
+0000000000000,プロデューサー,"霧子、準備できてるか？
+……お、バッチリみたいだな","Kiriko, apa kamu siap?
+Oh, sepertinya kamu sudah siap."
+1008001040010,霧子,は、はい……！,Y-Ya...!
+0000000000000,プロデューサー,"そんなに緊張しなくて大丈夫だぞ
+まあ、大きめのステージではあるけどな","Jangan terlalu kaku. Tapi, ya... Saya mengerti
+perasaanmu, melihat ukuran panggung
+sebesar ini."
+1008001040020,霧子,"はい……えっと……
+ここ……病院のすぐ近くなんです……","Ya... umm...
+Tempat ini... dekat dengan rumah sakit..."
+0000000000000,プロデューサー,"あー！　いつも霧子が手伝いに行ってるとこか
+たしかにそうだな","Oh, rumah sakit tempat kamu selalu membantu,
+kan? Ya, sekarang kamu menyebutkannya..."
+1008001040030,霧子,"わたしの歌も聞こえちゃうかも……
+って思うと……落ち着かなくて……","Mereka mungkin bahkan mendengar saya bernyanyi...
+Ketika saya memikirkan itu, saya tidak bisa tenang..."
+1008001040040,霧子,あっ……,Ah...
+0000000000000,プロデューサー,"ん？　包帯ほどけてるじゃないか
+……ずいぶん握りしめてたみたいだな","Hm? Oh, salah satu perbanmu terlepas...
+...Sepertinya kamu memegangnya terlalu erat, ya."
+1008001040050,霧子,そ……そうみたいです……,Y-Ya... sepertinya begitu...
+0000000000000,プロデューサー,"……お守りなんだろ？
+俺が直そう──","...Itu salah satu jimat keberuntunganmu, kan?
+Biarkan aku memperbaikinya──"
+1008001040060,霧子,"す、すみません……プロデューサーさん！
+わたし、自分でやりますから……","M-Maaf... Produser-san!
+Saya akan melakukannya sendiri..."
+0000000000000,プロデューサー,"大丈夫だ、俺に任せてくれ……
+……っと、よし","Tidak apa-apa, biarkan aku saja.
+...Nah, sudah."
+1008001040070,霧子,あ……ありがとうございます！,Um... terima kasih banyak!
+0000000000000,プロデューサー,……霧子,...Kiriko.
+1008001040080,霧子,は、はい……,Y-Ya...
+0000000000000,プロデューサー,"今日は心配も遠慮もいらない
+霧子のステージなんだから","Kamu tidak perlu khawatir atau menahan diri hari ini.
+Ini pertunjukanmu, bagaimanapun juga."
+1008001040090,霧子,……はい,...Ya.
+0000000000000,プロデューサー,"それに、霧子にとってホームみたいな場所なんだろ？
+思いっきり、行ってこい……！","Dan selain itu, tempat ini seperti kandangmu, kan?
+Jadi ayo, semoga sukses!"
+1008001040100,霧子,"わ、わかりました……
+行ってきます、プロデューサーさん！","Um, ya...
+Saya akan berusaha sebaik mungkin, Produser-san!"
+0000000000000,観客,キャー、霧子ちゃーん！,Aaaah! Kiriko-chan!!
+1008001040110,霧子,"……あ、こんなに近くに……
+みんな……来てくれたんだ……","...Ah. Begitu dekat...
+Semua orang... ada di sini..."
+1008001040120,霧子,"みなさん……
+今日は来てくださって、ありがとうございます！","Semua orang...
+Terima kasih sudah datang hari ini!"
+1008001040130,霧子,"（わ、事務のみんなだ……！
+あ、この前退院したおじいちゃんも……ふふ♪）","(Wah, itu staf rumah sakit...!
+Ah, dan dia baru saja keluar dari rumah sakit belum lama ini... hehe♪)"
+0000000000000,プロデューサー,"（会場の空気があたたかいな……
+ずいぶん病院関係のお客さんが来てくれてるみたいだ）","(Tempat ini memancarkan suasana yang cukup hangat... sepertinya
+mayoritas orang yang datang berkaitan dengan
+rumah sakit dalam beberapa hal.)"
+0000000000000,プロデューサー,（いい調子だぞ……頑張れ、霧子……！）,"(Ini berjalan cukup baik... teruskan, Kiriko...!)"
+1008001040140,霧子,では、続けて２曲、歌わせてくださ……,"Sekarang, saya akan menyanyikan lagu berikutnya..."
+0000000000000,赤ちゃん,おぎゃあ……おぎゃあ……!,Waaaah... Waaaaaah...!
+0000000000000,プロデューサー,……！,...!
+0000000000000,プロデューサー,"（ん……？
+どこかで赤ちゃんが泣きだしちゃったか……？）","(Hah...?
+Apa ada bayi menangis di suatu tempat...?)"
+0000000000000,赤ちゃん,おぎゃあ……！　おぎゃあ……！,Waaaaaah...! Waaaaaaaaaaaah...!
+0000000000000,プロデューサー,"（な、泣き止まないな……曲を始めにくい
+スタッフに見に来てもらうか……？）","(B-Bayi itu tidak mau berhenti menangis... ini membuat sulit untuk memulai
+lagu berikutnya. Haruskah saya meminta salah satu staf
+untuk memeriksanya...?)"
+0000000000000,プロデューサー,（それに、き、霧子は大丈夫──）,"(Yang lebih penting, Kiriko! B-Bagaimana keadaannya...)"
+0000000000000,プロデューサー,……！,...!
+1008001040150,霧子,"ふふ、赤ちゃんさん……
+来てくださって、ありがとうございます……♪","Hehe, dan kamu juga, bayi kecil...
+Terima kasih banyak... sudah datang...♪"
+1008001040160,霧子,♪ねーむれー……,♪Tidur─ Tidurlah dengan nyenyak─...
+0000000000000,プロデューサー,（き、霧子……！）,(K-Kiriko...!)
+0000000000000,プロデューサー,"（き……きれいな歌声だな……
+会場が静まり返っている……）","(N-Nyanyian yang begitu indah...
+Tempat ini menjadi hening...)"
+0000000000000,プロデューサー,（赤ちゃんも……泣き止んだ……のか）,(Dan bayinya... apakah sudah berhenti menangis...?)
+1008001040170,霧子,"み、みなさん……！
+ふふ……ありがとうございます……♪","S-Semuanya...!
+Hehe... Terima kasih banyak...♪"
+0000000000000,プロデューサー,"お疲れ様、霧子
+……最高のパフォーマンスだったよ","Selamat datang kembali, Kiriko. Kamu luar biasa di luar sana."
+1008001040180,霧子,"……プロデューサーさん
+今日、わたし……すごくリラックスしてできました……！","...Produser-san. Hari ini, saya... saya bisa tetap tenang...!"
+1008001040190,霧子,"赤ちゃんには……びっくりしましたけど、
+普段、よく歌ってあげたりしてたし……","Bayi itu... benar-benar mengejutkan saya, tapi... saya... punya
+sedikit pengalaman menenangkan mereka, dan..."
+1008001040200,霧子,それに、たくさんの、知ってる方々が来てくれて……,Dan... banyak orang yang saya kenal datang menonton...
+1008001040210,霧子,"ステージが、すごく楽しくて……
+すごく嬉しくて……","Itu sangat menyenangkan...
+Saya sangat senang..."
+1008001040220,霧子,"プロデューサーさんの言うとおり……
+心配も遠慮も……いりませんでした","Seperti yang kamu katakan, Produser-san... saya tidak perlu
+khawatir... atau menahan diri..."
+select,,"自信を手に
+入れたみたいだな","Akhirnya kamu belajar
+untuk percaya
+pada dirimu sendiri."
+select,,"イベントを楽しめた
+みたいだな","Sepertinya kamu
+benar-benar menikmati
+waktumu di atas panggung."
+select,,"お客さんも、
+みんな笑ってたな","Para penonton,
+semua orang──mereka
+semua tersenyum,
+ya."
+1008001040230,霧子,そう……そうかもしれません,Ya... mungkin begitu...
+1008001040240,霧子,病院の方々が、あんなに喜んでくれるなんて……,"Saya tidak menyangka... semua orang dari rumah sakit, akan
+begitu senang..."
+0000000000000,プロデューサー,"そりゃあ、いつも優しくしてくれた
+霧子がアイドルになったんだ","Nah, gadis yang selalu menjaga mereka
+dan membantu mereka kini menjadi idol."
+0000000000000,プロデューサー,ファンになって当然だろ？,"Itu sudah cukup alasan untuk menjadi penggemar, bukan begitu?"
+1008001040250,霧子,そ、そんな……！,"T-Tidak, um...!"
+1008001040260,霧子,"でも、わたしのいつも感じている気持ちが、
+みなさんに伝わってるんだって、わかった気がして……","Tapi... saya merasa seperti... semua yang saya rasakan, biasanya...
+Seperti, saya benar-benar bisa membagikannya dengan semua orang lain..."
+1008001040270,霧子,"プロデューサーさん……
+送り出してくださって、本当にありがとうございます……！","Produser-san...
+Terima kasih banyak sudah memberiku dorongan... yang saya butuhkan...!"
+1008001040280,霧子,……はい……！,...Ya!
+1008001040290,霧子,"今までは……不安とか緊張の連続で……
+でも今日は、本当に……楽しめました……！","Sampai sekarang... saya tidak bisa... melakukan lebih banyak
+selain khawatir, dan khawatir... tapi hari ini berbeda...
+Saya sangat menikmatinya...!"
+0000000000000,プロデューサー,"お客さんたちもあたたかい雰囲気だったからな……
+霧子、いつも病院ではあんなふうなんだな","Penonton yang begitu hangat terhadapmu mungkin
+membantu... meskipun, ya, saya yakin itu hal sehari-hari
+di rumah sakit setiap kali kamu di sana."
+1008001040300,霧子,"はい……みんなと、
+いつものように楽しくお話できました……！","Ya... Saya...
+Hanya bersenang-senang dengan semua orang, seperti biasa...!"
+0000000000000,プロデューサー,"普段の霧子の心遣いとか心配とか……
+そういうことがきっと全部出たステージだったと思う","Saya pikir ini adalah pertunjukan di mana kebaikanmu yang biasa
+benar-benar menjadi pusat perhatian."
+0000000000000,プロデューサー,……アイドルとしても大切なことを見つけたのかもな,"...Kamu mungkin telah menemukan sesuatu yang sangat berharga
+untuk dimiliki seorang idol."
+1008001040310,霧子,"今日みたいなこと……あるんですね
+アイドルになって、よかったって……思います……！","Ada hari-hari... seperti hari ini juga, ya... Saya sangat senang...
+Saya menjadi seorang idol...!"
+1008001040320,霧子,"……はい……！　それが嬉しくて……
+アイドルって、こういうことなのかもしれないって……","...Ya...! Itu membuat saya sangat senang...
+Saya merasa... idol mungkin tentang momen-momen seperti ini..."
+0000000000000,プロデューサー,"霧子は普段から、
+病院の人たちを笑顔にしてきたんだよな……きっと","Meskipun, membayangkanmu di rumah sakit...
+Senyuman itu hal sehari-hari bagimu, kan?"
+0000000000000,プロデューサー,だから、今日もアイドルとして同じことができたんだよ,"Itulah mengapa kamu bisa melakukan hal yang sama
+sebagai seorang idol."
+1008001040330,霧子,そう……かもしれません……,Itu... ya... mungkin...
+0000000000000,プロデューサー,霧子も、笑顔が似合うな,"Dan Kiriko, kamu juga terlihat paling baik saat tersenyum."
+1008001040340,霧子,"そ、そんな……
+プロデューサーさん……！","T-Tidak mungkin...
+Produser-san...!"
+0000000000000,プロデューサー,最近は、本当にいい顔をしてると思うぞ,Kamu akhir-akhir ini terlihat sangat baik.
+1008001040350,霧子,"は、はい……今は……
+もっといいアイドルになりたいって……思います","Y-Ya, itu... Saya berpikir tentang...
+menjadi idol yang lebih baik lagi..."
+info,produce_events/100800104.json,,
+Translator,萌え豚,,
