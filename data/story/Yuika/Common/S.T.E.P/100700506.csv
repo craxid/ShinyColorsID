@@ -1,0 +1,64 @@
+id,name,text,trans
+0000000000000,結華の友達１,三峰ちゃんお疲れ～,"Yo, Mitsumine-chan!"
+1007005060010,結華,お疲れ！,Heeey!
+0000000000000,結華の友達２,今日も元気にお仕事ー？,Kerja keras hari ini?
+1007005060020,結華,おかげさまで,"Iya, makasih sudah nanya."
+0000000000000,結華の友達２,"ほんと働くねぇ……体調とか気をつけなよー？
+板書も代返も全然やるから！","Kamu benar-benar makin sibuk... Kamu yakin menjaga
+dirimu baik-baik? Aku bisa mencatat untukmu di kelas
+dan menggantikanmu di kerjaan kalau kamu mau!"
+0000000000000,結華の友達１,優しい悪い友達じゃん,Kamu contoh yang buruk dari teman baik.
+0000000000000,結華の友達２,"優しいんだからいいでしょ
+──もちろん、空いてる日も募集中！","Tapi aku bersikap baik soal itu.
+──Dan setidaknya, aku masih berusaha mengajaknya bergabung dengan kita."
+1007005060030,結華,"ごめんね
+いっつも誘ってくれてるのに","Maaf... Aku tahu kamu terus mengajakku,
+tapi aku nggak bisa pergi sekarang."
+1007005060040,結華,──あ,──Ah.
+0000000000000,結華の友達２,おっ、どこかある！？,"Oke kalau begitu, kapan kamu luang!?"
+1007005060050,結華,"あー……金曜だったら、夕方空いてるんだけど……
+でもふたりとも遅い授業なかったよね……？","Hmm... Aku luang Jumat malam...
+Kita nggak ada kelas malam hari itu, kan?"
+0000000000000,結華の友達１,ないけど全然,Kurasa nggak.
+0000000000000,結華の友達２,"うんうん！　待ってる！
+ケーキとパフェどっちがいい？","Yay! Aku akan menunggu!
+Kita pergi makan kue atau parfait?"
+1007005060060,結華,──……！,──......!
+1007005060070,結華,そしたらふたりが食べたい方で！,Kalian berdua saja yang pilih!
+1007005060080,off,もう、胸を張って言える,Akhirnya aku bisa mengatakannya dengan bangga.
+1007005060090,結華,私は、アイドル,Aku adalah... seorang idol.
+1007005060100,結華,お待たせー！,Maaf aku lama!
+0000000000000,プロデューサー,おう、お疲れ様,Nggak apa-apa.
+0000000000000,プロデューサー,"悪いな……
+終わって急いで出てきてもらう感じだっただろ","Akulah yang seharusnya minta maaf...
+Aku membuatmu buru-buru ke sini begitu kelas selesai..."
+1007005060110,結華,"まぁそうだけど、全然全然
+お迎え来てもらう分で補って余りあるし！","Yah, bukan berarti aku bermasalah dengan itu.
+Kamu sudah datang jauh-jauh untuk menjemputku, lagipula!"
+1007005060120,結華,感謝してます、プロデューサー,"Jadi aku menghargai itu, Produser."
+0000000000000,プロデューサー,はは、ありがたく受け取っておくよ,"Haha, aku terima kata-katamu."
+0000000000000,プロデューサー,車、こっちだ,Mobilnya di sebelah sini.
+1007005060130,結華,おっけー,Oke～
+0000000000000,プロデューサー,"──そういえば
+ちょっと打ち合わせが必要な仕事があるんだけど……","──Ngomong-ngomong, kita harus menghadiri rapat
+untuk pekerjaanmu berikutnya..."
+1007005060140,結華,"！
+ど、どこか空き時間使う……！？","!
+B-Benar, kurasa aku harus melihat kapan aku luang."
+0000000000000,プロデューサー,"うん、そうしてもらえるとありがたい
+でもどこにするかは結華が決めて大丈夫だよ","Iya, tolong lakukan itu, tapi aku serahkan padamu
+kapan kamu luang untuk melakukannya."
+0000000000000,プロデューサー,無理なのは？,Jadi hari apa saja kamu nggak luang?
+1007005060150,結華,"あは、金曜日はパスで……
+今さっき約束してきた……","Heehee, bisakah hari Jumat...
+Aku sudah punya rencana..."
+0000000000000,プロデューサー,"了解
+お友達と楽しんでな！","Mengerti.
+Selamat bersenang-senang dengan teman-temanmu!"
+1007005060160,結華,……うん,Pasti!
+1007005060170,結華,"まさか自分の身に起こるなんて
+思っていなかった夢みたいな話","Aku nggak pernah menyangka ini akan terjadi padaku.
+Apa yang selama ini hanya kupikirkan sebagai mimpi..."
+1007005060180,結華,それが、今の私の当たり前,……sekarang sudah menjadi bagian dari hidupku.
+info,produce_events/100700506.json,,
+Translator,Lewdacriz,,

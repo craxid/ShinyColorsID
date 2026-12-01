@@ -1,0 +1,34 @@
+id,name,text,trans
+4007001000230010,結華,"今日の三峰は一味違うよ……！
+いつもより燃えてる感じがする……！","Mitsumine lagi mood-nya bagus banget hari ini!
+Dia bahkan lebih semangat dari biasanya!"
+0000000000000,プロデューサー,（よし、この勢いを後押ししよう！）,"(Oke, aku harus mendukung antusiasme Yuika!)"
+select,,"ステージが
+華やかになるな","Kamu bakal
+menerangi
+panggung."
+select,,"結華の全力、
+見せつけてやれ！","Tunjukkin yang terbaik
+ke para juri!"
+select,,"省エネは
+ここだけ封印だな","Ini satu-satunya
+kesempatan kamu nggak
+bersikap santai."
+4007001000230020,結華,"いつもよりもっと輝いちゃうかもって？　おだて上手だなぁ
+……ね、知ってたＰたん？　三峰、乗せられ上手なんだよね","Kamu pikir aku bakal bersinar lebih terang dari sebelumnya? Kamu
+tukang rayu banget sih... Kamu tahu nggak, P-tan?
+Buat Mitsumine, sedikit pujian itu berarti banget."
+0000000000000,プロデューサー,（よし、結華がやる気であふれているぞ！）,"(Yes! Sekarang Yuika meluap-luap motivasinya!)
+"
+4007001000230030,結華,"わぉ、プロデューサーも気合い入ってるね
+まっかせて！　やる気２倍で頑張るよー！","Wah! Kamu sendiri kelihatan semangat banget, Produser.
+Serahin ke aku! Motivasiku sekarang 200%!"
+0000000000000,プロデューサー,（うん、これなら大丈夫そうだ！）,"(Bagus, kayaknya aku berhasil menyemangatinya.)
+"
+4007001000230040,結華,"あっひどい！　三峰、締める時は締めるタイプですけどー？
+……なんちゃってー。もちろん、脱省エネで行ってくるよ","Kamu jahat! Mitsumine selalu serius kalau memang
+perlu, tahu? ...Bercanda kok, sebagian besar. Jelas aku nggak
+bakal bersikap santai di sini."
+0000000000000,プロデューサー,（もう少し真面目に答えるべきだった……）,(Kayaknya seharusnya aku ngomong sesuatu yang lebih sungguh-sungguh.)
+info,produce_communication_cheers/400700100023.json,,
+Translator,Belvera,,

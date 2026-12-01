@@ -1,0 +1,36 @@
+id,name,text,trans
+4007001000120010,結華,"おぉっ、すごい緊張感……！
+まさしくオーディション本番っ！　って感じだね……！","Wah, aku gugup banget sekarang!
+Kayak, ini beneran! Ini audisi yang sebenarnya!"
+0000000000000,プロデューサー,"（会場の熱気に感化されてるみたいだな……
+張りきってくれるか、緊張してしまうか……）","(Tekanan audisi kayaknya mulai terasa buat
+Yuika... Susah bedain dia antusias atau
+gugup.)"
+select,,"結華の魅力で
+会場を飲み込め！","Pikat para juri
+dengan
+pesonamu!"
+select,,"リハーサルだと
+思えばいい","Anggap aja
+ini cuma
+latihan."
+select,,"いつもの結華なら
+大丈夫だろ？","Jadi dirimu sendiri
+aja, pasti
+baik-baik aja, kan?"
+4007001000120020,結華,"おわっ、Ｐたんいきなり無茶ぶりするね！？　……でも、
+そういう気持ちがないと勝てないか。おっけ、任せといて！","Wah! Itu permintaan yang berat, P-tan!? ...Tapi kamu benar.
+Aku nggak bisa menang kalau nggak berpikir positif. Oke, aku
+bisa kok!"
+0000000000000,プロデューサー,（上手くやる気を出せたみたいで良かった）,"(Bagus, dia kelihatan termotivasi banget sekarang.)"
+4007001000120030,結華,"なるほど？　これは前哨戦みたいなものだもんね
+でも、まずはここからって気持ちも忘れないよ！","Oh, aku ngerti? Tinggal anggap ini pemanasan
+sebelum yang sebenarnya. Tapi aku nggak boleh
+terlalu lengah!"
+0000000000000,プロデューサー,（うん、気負いすぎてはいないかな）,"(Oke, dia udah nggak terlalu tegang lagi.)"
+4007001000120040,結華,"えー……？　いつもの三峰だと、
+オーディション向きじゃないんじゃない？","Eh...? Mitsumine yang biasanya nggak cocok buat audisi
+sama sekali, lho?"
+0000000000000,プロデューサー,（……あまり上手い励ましにはならなかったか）,(Kayaknya itu sama sekali nggak menyemangatinya.)
+info,produce_communication_cheers/400700100012.json,,
+Translator,Belvera,,

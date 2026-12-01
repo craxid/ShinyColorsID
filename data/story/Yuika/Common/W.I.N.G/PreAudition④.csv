@@ -1,0 +1,31 @@
+id,name,text,trans
+4007001000210010,結華,"あの子たちみんなライバルなんだよね……
+でも！　今の三峰なら大丈夫かな？","Semua idol lain di sini adalah rivalku sekarang...
+Tapi! Itu bukan masalah lagi buat Mitsumine, kan?"
+0000000000000,プロデューサー,"（何も言わなくても平気そうだけど……
+一言ぐらいかけておきたい）","(Kayaknya dia bakal baik-baik aja walau aku nggak ngomong apa-apa,
+tapi... Beberapa kata penyemangat pasti bagus.)"
+select,,絶対勝てるさ！,"Kamu pasti
+menang!"
+select,,競り勝ってこい！,"Semangat!
+Kamu bisa menang!"
+select,,"今だけは
+ファンじゃないよな？","Ingat jangan sampai
+masuk mode fangirl,
+ya?"
+4007001000210020,結華,"絶対、ねぇ？　言い切れちゃうくらいなんだ？
+じゃ、プロデューサーの信頼に乗っかっちゃおうかな！","Pasti, ya? Kamu kelihatan yakin banget!
+Oke, aku bakal jadikan kepercayaanmu padaku sebagai kekuatanku!"
+0000000000000,プロデューサー,（よし！　いい具合に気合が入ったみたいだ！）,"(Oke! Kayaknya dia lagi semangat banget.)
+"
+4007001000210030,結華,"もちろんそのつもりだよ！
+やれるだけやってくるから、ちゃんと見ててよねＰたん","Yah, memang itu rencananya! Aku bakal ngelakuin semua yang aku bisa,
+jadi perhatiin baik-baik ya, P-tan!"
+0000000000000,プロデューサー,（うん、調子は悪くないな）,"(Oke, kayaknya mood-nya lumayan bagus.)
+"
+4007001000210040,結華,"今さら～？
+……もう、三峰だってちゃんとわきまえてるんだからね","Kamu masih ngomong gitu～?
+Ayolah, Mitsumine tahu kok kapan waktunya."
+0000000000000,プロデューサー,（冗談のつもりだったんだけど、まずかったな……）,"(Aku bermaksud bercanda, tapi kayaknya nggak kena...)"
+info,produce_communication_cheers/400700100021.json,,
+Translator,Belvera,,

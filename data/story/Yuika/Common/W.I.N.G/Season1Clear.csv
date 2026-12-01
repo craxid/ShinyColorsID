@@ -1,0 +1,44 @@
+id,name,text,trans
+0000000000000,プロデューサー,一次審査、通ってたぞ。おめでとう！,Kamu lolos seleksi pertama. Selamat!
+7007001010010,結華,"おぉっ！　さすが三峰！
+いやー、いけると思ったんだよねー","Wah! Nah, itu baru Mitsumine!
+Aduh, aku tahu aku pasti bisa."
+0000000000000,プロデューサー,"余裕そうだな
+もっとドキドキしてるかと思ってたのに","Kamu tenang banget ya.
+Kukira kamu bakal lebih semangat."
+7007001010020,結華,"まぁ三峰だからねぇ
+こんなところであっさり落ちない落ちない！","Yah, aku kan Mitsumine, aku nggak bakal tersandung dan
+jatuh semudah itu di level ini!"
+0000000000000,プロデューサー,"そうやって、きちんと自分を信じられるのも大切なことだ
+忘れないようにな","Kamu benar, penting untuk percaya dengan teguh pada
+diri sendiri. Jangan lupakan itu."
+7007001010030,結華,"おおー、プロデューサーも思わず
+名言言っちゃうぐらい喜んでるー！","Oooh, Produser tanpa sengaja ngasih aku
+kata-kata bijak yang keren──"
+0000000000000,プロデューサー,……茶化すなよ。あと、過信も禁物だぞ,"……kamu ngeledekin aku. Juga, jangan terlalu percaya diri."
+7007001010040,結華,あはは、冗談だって！　良い言葉だと思うよ？,"Ahaha, aku bercanda! Bukannya itu sesuatu yang bagus
+untuk dipikirkan?"
+7007001010050,結華,"それに、さすがの三峰だって
+身の程弁えないようなことはしないから安心して！","Lagipula, itu yang diharapkan dari Mitsumine.
+Tenang aja, aku tahu kok nggak boleh ngomong sembarangan!"
+0000000000000,プロデューサー,……わかってるならいいけど……,……Kukira nggak apa-apa kalau kamu paham itu...
+7007001010060,結華,"それにしてもさ、『審査通過』なんてアイドルっぽいよね！
+本当に、アイドルになったんだねー","Pokoknya, ""lolos seleksi pertama"" itu banget idol,
+kan! Aku beneran... jadi idol──"
+0000000000000,プロデューサー,今頃か？　これまで仕事もやってきただろう,"Baru sekarang? Kamu udah kerja selama ini,
+tahu."
+7007001010070,結華,それはそうなんだけど……１歩進んだ感があるっていうかさ,"Itu lebih seperti... langkah pertama dalam perjalanan, kurasa?"
+7007001010080,結華,"三峰でもちゃんとアイドルやれてるし、
+まわりの人からも許されてるんだなって思えて、嬉しくて","Lebih dari kerja keras sebagai idol, diakui sebagai idol
+oleh orang-orang di sekitarku, itulah yang bikin aku
+senang."
+0000000000000,プロデューサー,"そういう自覚が湧いてきたのはいいことだな
+……でも、喜ぶのはまだ早い。この先もあるんだから","Punya kesadaran diri seperti itu bagus... tapi, masih
+terlalu dini untuk merayakan. Masih ada lagi yang
+akan datang."
+0000000000000,プロデューサー,次の審査も頑張ろう,Ayo berusaha lagi untuk seleksi berikutnya.
+7007001010090,結華,"これで終わりじゃないんだもんね
+まだ次があるんなら──頑張らないと！","Ini bukan akhir, ya. Kalau masih ada lagi,
+──aku nggak akan menyerah!"
+info,produce_events/700700101.json,,
+Translator,"Batsu, minor edits by Lewdacriz",,

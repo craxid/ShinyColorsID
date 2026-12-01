@@ -1,0 +1,34 @@
+id,name,text,trans
+4007001000220010,結華,"三峰、このオーディションに合格したら、
+ほしかったアクセ買いに行くんだ……！","Kalau Mitsumine berhasil selamat dari audisi ini,
+dia bakal beli aksesori
+yang udah lama diincarnya."
+0000000000000,プロデューサー,（また変なフラグのようなものを……）,(Ini semacam referensi ya?)
+select,,"そんなこと言ってると
+買いに行けなくなるぞ","Ngomong gitu
+bakal jadi pertanda
+buruk buatmu."
+select,,いいぞ、その意気だ！,"Nah, itu dia
+semangatnya!"
+select,,"今は
+ちゃんと集中しような","Kenapa nggak
+fokus ke
+saat ini aja."
+4007001000220020,結華,"あはは、フラグだって分かった？　折ってくれてありがとう
+よっし、おふざけ終了！　頑張ってきますよ～","Ahaha, kamu nangkep referensinya? Kamu nyelametin
+Mitsumine dari kehancuran yang sudah pasti! Oke, waktu bercanda
+selesai. Saatnya berusaha sekuat tenaga!"
+0000000000000,プロデューサー,"（ああ、話を合わせて正解だったみたいだ
+ちゃんと切り替えてくれたし、良かった良かった）","(A-ha, kayaknya jawaban itu yang dia harapkan.
+Dia juga kelihatan siap sekarang. Sempurna.)"
+4007001000220030,結華,"ちゃんと乗ってくれるなんてプロデューサーは優しいなぁ
+アクセ買ったら、一番に見せたげようね","Kamu baik banget udah nyemangatin aku, Produser. Kalau aku
+bertahan cukup lama sampai bisa beli aksesori itu, aku
+pastiin kamu orang pertama yang aku tunjukkin."
+0000000000000,プロデューサー,（やる気は出た……のかな？）,(Aku menyemangatinya... Kurasa?)
+4007001000220040,結華,"もう、冗談だってば～
+まぁそろそろ出番だし、切り替えますけどねー","Ayolah, itu jelas-jelas bercanda!
+Tapi giliranku udah dekat. Kayaknya aku mulai bersiap."
+0000000000000,プロデューサー,（うーん……調子を合わせた方がよかったかな）,(Hmm... Mungkin seharusnya aku ikut bercanda.)
+info,produce_communication_cheers/400700100022.json,,
+Translator,Belvera,,

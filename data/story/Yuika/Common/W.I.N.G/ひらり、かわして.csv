@@ -1,0 +1,153 @@
+id,name,text,trans
+1007001030010,結華,はぁ、はぁ、はぁ……！　……ひー……やっと休憩だ……,"Hah, hah, hah...! ...Huuuh... Akhirnya waktu istirahat...
+"
+0000000000000,プロデューサー,大丈夫か？,"Kamu baik-baik aja?
+"
+1007001030020,結華,"……ああ、プロデューサー……三峰はもうダメだよ……
+全然力が湧いてこなくって……","……Ah, Produser... Mitsumine sudah habis...
+Nggak ada lagi kekuatan tersisa di tubuhnya yang malang dan lemah ini..."
+0000000000000,プロデューサー,"かなりハードなレッスンだしな……
+もうちょっと頑張れるか？","Latihan itu cukup berat...
+Kamu pikir kamu bisa bertahan sedikit lebih lama?"
+1007001030030,結華,"もう……もうダメ、もう限界……
+あの店の……ケーキがないと……","Nggak... Aku nggak bisa, aku sudah di batas maksimalku...
+Aku harus makan kue... Dari kafe itu.."
+0000000000000,プロデューサー,……あの店？,……Kafe itu?
+1007001030040,結華,"……この前の、ラジオの収録の帰りに見かけた
+美味しそうなお店……","……Kafe yang kelihatan enak itu yang kita lihat dalam perjalanan pulang
+setelah rekaman tadi..."
+1007001030050,結華,……あの店のケーキさえあれば、きっと……！,"……Kalau aku punya kue dari sana, aku yakin aku bisa terus melanjutkannya...!
+"
+0000000000000,プロデューサー,……本当に疲れてるんだよな？,"……Kamu yakin benar-benar kelelahan?
+"
+1007001030060,結華,もしかしてプロデューサー、三峰のことを疑ってるの……？,"Produser, mungkinkah kamu... Meragukan kata-kata Mitsumine...?"
+1007001030070,結華,"純粋無垢で……真面目な性格でおなじみの三峰の
+ささやかなお願いを、嘘だって言うの……！？","Apa kamu menyiratkan bahwa permintaan Mitsumine yang murni dan polos, selalu
+rajin, selalu setia... adalah kebohongan?"
+0000000000000,プロデューサー,……あんまり覚えがない属性ばっかり出てるけど,"……Nggak ada satu pun dari deskripsi itu yang cocok dengan Yuika yang kukenal.
+"
+0000000000000,プロデューサー,"でも、わかったよ
+今日のレッスンが終わったら連れていく。約束だ","Tapi, oke. Setelah kamu menyelesaikan latihanmu hari ini,
+Aku akan mengajakmu ke sana. Itu janji."
+1007001030080,結華,ほんと？　やったー！,"Beneran? Yesss!
+"
+0000000000000,プロデューサー,現金だなぁ……,"Kamu termotivasi karena dapat barang gratis, ya..."
+0000000000000,プロデューサー,"でも、落ち込んでなさそうで良かったよ
+今日来てくれてるトレーナーさん、厳しいことで有名だから","Tapi aku senang kamu kelihatan nggak patah semangat.
+Pelatih yang kamu punya hari ini terkenal galak."
+1007001030090,結華,"そうなんだ？　でも、言うこと的確だし、
+三峰的には全然嫌じゃないよ","Oh ya? Dia memberitahumu persis apa yang perlu kamu perbaiki,
+jadi itu sama sekali nggak menggangguku."
+0000000000000,プロデューサー,"だったらなおさら、しっかりついていくといい
+あの人、見込みのある相手にしか厳しくしないって話なんだ","Kalau begitu kamu harus mendengarkan dengan saksama dan terus
+mengikuti lebih lagi. Pelatih itu hanya galak pada mereka yang
+dia pikir punya kemampuan."
+0000000000000,プロデューサー,"結華はあの人に見込まれるだけの何かを持ってるんだよ
+自信を持って頑張ってこい","Dia pasti melihat sesuatu yang istimewa dalam dirimu, Yuika.
+Jadi tegakkan kepalamu dan terus berusaha sebaik mungkin."
+1007001030100,結華,"……いや～、三峰の隠れた才能、発見されちゃいました？
+新たな三峰、開花しちゃう？","Oh wooow! Mungkin dia sudah menemukan
+potensi rahasia Mitsumine? Apakah Mitsumine yang belum pernah terlihat
+akan segera mekar?"
+1007001030110,結華,はー、自分が怖いなぁ……,"Astaga, aku kadang menakuti diriku sendiri..."
+0000000000000,プロデューサー,俺は楽しみにしてるよ。結華がどこまで成長するのか,"Aku juga menantikannya.
+Aku ingin melihat seberapa jauh kamu bisa berkembang, Yuika."
+1007001030120,結華,"あらら、楽しみにされちゃったか。それじゃ仕方ないなぁ、
+いっちょ張りきって……ってもうこんな時間","Ups, sekarang aku membuatmu ikut menantikannya juga?
+Kurasa memang begitu, aku harus mendorongnya sampai
+batas──... Sial, aku kehilangan jejak waktu!"
+1007001030130,結華,休憩終了！　行ってきますかね……！,Istirahat selesai! Harus kembali bekerja...!
+0000000000000,プロデューサー,"（明るく振舞ってはいるけど、
+やっぱり少し疲れてるよな……）","(Dia memasang wajah ceria,
+tapi aku bisa tahu dia sebenarnya kelelahan...)"
+0000000000000,プロデューサー,……なあ、結華,"……Kamu tahu, Yuika.
+"
+select,,"もう少し、休憩時間を
+延ばしてもらおうか？","Kenapa kamu nggak
+istirahat sedikit
+lebih lama?"
+select,,"才能を隠し持った
+結華なら楽勝だよな？","Dengan ""potensi rahasia""
+mu itu, bukannya
+akan mudah?"
+select,,"今頑張れば、ケーキに
+コーヒーもつけよう","Kalau kamu bekerja keras
+aku akan membelikanmu
+kopi juga."
+1007001030140,結華,？　大丈夫だよ？,"Hah? Aku baik-baik aja kok?
+"
+0000000000000,プロデューサー,"でも、まだ疲れは取れきってないだろ？
+休憩を延長できないか掛け合うくらいなら、俺から……","Tapi, sepertinya kamu masih cukup lelah.
+Aku bisa bernegosiasi dengan pelatih tentang
+membiarkanmu beristirahat sedikit lebih lama..."
+1007001030150,結華,"プロデューサーは心配性だなぁ、三峰なら平気だって
+普段が省エネだしね、たまにはこのぐらい負荷かけなきゃ","Kamu terlalu khawatir, Produser. Aku bilang aku akan baik-baik saja.
+Biasanya aku cukup santai soal banyak hal, jadi berusaha keras
+sesekali itu baik buatku."
+1007001030160,結華,それに、ペーペーがそんな生意気なこと言えないでしょ？,"Lagipula, pemula sepertiku tidak seharusnya membuat tuntutan
+seperti itu."
+0000000000000,プロデューサー,それはそうだけど──,"Kurasa begitu, tapi──
+"
+1007001030170,結華,まだ心配？　でもさ、,"Kamu masih khawatir? Yah, lihat──
+"
+1007001030180,結華,"三峰、やればできるじゃないか！
+さすがだ！　俺は絶対できると思っていたぞ！","""Mitsumine, kamu benar-benar punya kemampuan!
+Tentu saja! Aku selalu yakin kamu
+bisa melakukannya!"""
+1007001030190,結華,"って、あのトレーナーさんに言ってもらえたら面白くない？
+実は三峰、それ狙ってんだよね","Bukankah akan menyenangkan kalau pelatih mengatakan itu padaku?
+Itu semacam yang kuincar."
+0000000000000,プロデューサー,"……確かに、あの人にそんなこと言ってもらえたら、
+痛快だろうな","……Akan cukup seru kalau kamu bisa membuatnya
+mengatakan itu padamu, aku akui."
+1007001030200,結華,"でしょ？
+だからＰたん、今は止めなくて大丈夫だよ","Kan? Jadi P-tan, kamu tidak perlu menghentikanku.
+"
+1007001030210,結華,"いざとなったらすぐ甘えるから、そしたら守って？
+じゃ、いってきます！","Kalau kamu membiarkanku bermalas-malasan, aku akan cepat lembek.
+Jadi biarkan aku melanjutkan ini? Pokoknya, aku berangkat!"
+1007001030220,結華,"やだ、三峰の株爆上がりしてる？
+これは大暴落する前にレッスンに戻らなきゃですね～","Uh-oh, apakah harga saham Mitsumine sedang naik?
+Lebih baik kembali ke latihanku sebelum harganya jatuh～"
+1007001030230,結華,プロデューサーは人をやる気にさせるのが上手いなぁ,"Kamu pandai sekali membuat orang termotivasi, Produser～
+"
+0000000000000,プロデューサー,"そんなんじゃないよ
+俺は本当に結華の可能性を信じてるんだ","Sama sekali tidak. Aku benar-benar percaya pada potensimu, Yuika."
+0000000000000,プロデューサー,しっかり開花させてきてくれ,"Aku ingin kamu pergi ke sana dan menunjukkan hasil padaku.
+"
+1007001030240,結華,はいはーい,"Iya, iya.
+"
+1007001030250,結華,"……あ、でも、眠れる獅子のままの方が
+二つ名的にはかっこいいか？","……Oh. Tapi, bukankah menyimpan potensi tersembunyiku
+tetap tersembunyi itu keren, dari segi julukan? Seperti, panggil aku
+""Si Potensi Tersembunyi""."
+0000000000000,プロデューサー,いいわけないだろ、眠ったままじゃ困る,"Tentu saja tidak. Tidak ada gunanya menyembunyikannya.
+"
+1007001030260,結華,"うそうそ。ちゃんと頑張ってくるよ
+Ｐたん、応援ありがとねー","Aku cuma bercanda! Aku akan terus berusaha sebaik mungkin.
+Makasih sudah menyemangatiku, P-tan."
+1007001030270,結華,"お？　ここで賭け金の上乗せとは
+プロデューサーも勝負に出たね","Oh, menambah taruhannya, ya?
+Kamu punya selera bertaruh, Produser."
+1007001030280,結華,でもあの店、いい豆使ってるから結構お高いんだよー？,"Tapi, mereka memakai biji kopi yang sangat bagus di sana,
+jadi bukannya akan mahal?"
+1007001030290,結華,"Ｐたんの薄いお財布がさらに薄くなっちゃうけど……
+大丈夫？","Itu akan membuat dompet P-tan yang sudah tipis jadi lebih tipis...
+Kamu yakin soal ini?"
+0000000000000,プロデューサー,"本音を言えばちょっと困る……が、
+それで結華のレッスンが上手くいくなら安いもんだ","Sejujurnya agak berat, tapi... Kalau itu yang dibutuhkan
+untuk membantumu melewati latihan ini,
+itu harga yang kecil."
+1007001030300,結華,"Ｐたん……いいえ、プロデューサー……！
+その気持ち、確かに受け取りました……！","P-tan... Bukan, Produser...!
+Aku menerima perasaanmu dengan sepenuh hati...!"
+1007001030310,結華,"三峰、全力で頑張ってくるね！
+ケーキとコーヒー頼み放題の恩に報いるために！","Mitsumine akan berusaha sebaik mungkin sekarang! Untuk memastikan
+rencananya mendapatkan kue dan kopi gratis terwujud!"
+0000000000000,プロデューサー,"え。いや、ちょっと待て！
+そこまでは言ってな──あ、おいっ！","Eh. Wah, tunggu dulu! Aku tidak bilang begitu── Oi, ayolah!"
+1007001030320,結華,"先に言っとくね、ごちそうさま、プロデューサー！
+張りきっていってきまーす！","Aku berangkat! Makasih sudah mentraktirku lebih dulu,
+Produser! Aku akan memberikan segalanya!"
+info,produce_events/100700103.json,,
+Translator,Belvera,,

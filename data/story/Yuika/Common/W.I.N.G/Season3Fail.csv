@@ -1,0 +1,40 @@
+id,name,text,trans
+7902001060010,社長,"やはりここまで来ると、
+乗り越えるべき壁も高かったな……","Jadi temboknya ternyata terlalu tinggi untukmu, sekarang
+kamu sudah sampai di sini..."
+7901001060010,はづき,"結果は残念でしたけど……
+おふたりは立派にやってましたよ！","Hasilnya memang disayangkan, tapi...
+Kalian berdua sudah bekerja dengan sangat baik!"
+7901001060020,はづき,"ここまで来れただけでも、
+胸を張って誇れることだと私は思います","Saya rasa kalian bisa tetap tegak dan bangga
+pada diri kalian hanya karena sudah sampai sejauh ini."
+7902001060020,社長,"ああ、良い活躍だった
+それはたしかだ","Ya, itu kerja yang bagus.
+Itu bisa saya jamin."
+0000000000000,プロデューサー,"……俺もそう思います
+彼女はよくやってくれました","……Saya juga berpikir begitu.
+Dia benar-benar sudah berusaha keras."
+7901001060030,はづき,"その言葉を、彼女に直接
+言ってあげましょう？","Tolong sampaikan kata-kata itu langsung padanya, ya?"
+0000000000000,プロデューサー,……はい,……Baik.
+0000000000000,プロデューサー,……三次審査は、通らなかった,Kamu tidak lolos babak ketiga...
+7007001060010,結華,嘘……,Nggak mungkin...
+7007001060020,結華,……や、ごめん。ちょっと驚いちゃって,"……Oh, maaf. Aku cuma agak kaget."
+0000000000000,プロデューサー,"……あんなに頑張ってたんだから悲しいのは当たり前だ
+無理しなくていい","Kamu sudah bekerja keras untuk ini... Wajar kalau merasa
+frustrasi. Kamu tidak perlu memaksakan diri..."
+7007001060030,結華,"いやいや、無理とかじゃないし！
+……そういうんじゃ、ないんだけど……","Oh, bukan begitu! Aku sama sekali tidak memaksakan diri!
+.........Bukan begitu... maksudku, sebenarnya..."
+7007001060040,結華,"……プロデューサー。……私、負けたけど……
+まだアイドル続けたいって、思っちゃってるんだよね","……Produser... Meskipun aku kalah... Aku... rasa aku masih ingin
+terus menjadi idol."
+7007001060050,結華,……もうちょっと、付き合ってくれる？,"……Jadi, maukah kamu tetap bersamaku? Sebentar lagi?"
+0000000000000,プロデューサー,"もちろんだ
+言われなくたって、いくらでも結華をプロデュースする","Tentu saja. Kamu bahkan tidak perlu bertanya.
+Aku akan terus memproduserimu, Yuika. Apa pun yang terjadi."
+0000000000000,プロデューサー,そのために俺は結華をスカウトしたんだから,Itulah sebabnya aku merekrutmu.
+7007001060060,結華,……ありがと、プロデューサー,"……Makasih, Produser."
+7007001060070,結華,──それじゃ、早速レッスンでもしよっかな！,──Oke! Ayo langsung mulai latihan!
+info,produce_events/700700106.json,,
+Translator,Lewdacriz,,

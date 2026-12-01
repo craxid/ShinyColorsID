@@ -1,0 +1,36 @@
+id,name,text,trans
+4007001000110010,結華,"やだ……どうしよう、楽しくなってきちゃった……！
+審査員がいるステージとか、これぞアイドルって感じ……！","Ya ampun... Gimana dong! Aku semangat banget!
+Tampil di depan juri, rasanya bener-bener kayak jadi
+idol...!"
+0000000000000,プロデューサー,"（緊張……というより興奮してるな。テンションが高い……
+……どう言葉をかけようか）","(Dia bukan gugup, tapi... semangat?
+Dia penuh energi. Kira-kira aku harus ngomong apa ya.)"
+select,,"その嬉しさを
+ぶつけるんだ！","Semangat itu
+bakal jadi bahan bakar
+penampilanmu!"
+select,,"審査員を
+気にしすぎるなよ","Jangan terlalu
+memerhatikan
+para juri."
+select,,緊張してないか？,Kamu gugup?
+4007001000110020,結華,"もっちろん！　憧れのアイドルみたいに頑張ってくるよー！
+三峰の舞台度胸の見せどころって感じかな？","Pastinya! Aku bakal berusaha sebaik mungkin, kayak idol-idol
+yang menginspirasiku! Udah waktunya nunjukin pesona
+panggung Mitsumine yang menyilaukan?"
+0000000000000,プロデューサー,（よし、いい感じに気合が入ったみたいだ）,"(Oke, dia kelihatannya semangat banget.)
+"
+4007001000110030,結華,"えー？　そこは意識しないとダメでしょ～
+ま、構えすぎるなってことだよね？　ご忠告どうもです！","Haaa? Bikin juri terkesan itu kan intinya,
+ya? Maksudmu jangan terlalu tegang, gitu?
+Makasih sarannya!"
+0000000000000,プロデューサー,"（落ち着いてはくれたかな
+これなら、空回りすることもなさそうだ）","(Mungkin itu sedikit menenangkannya.)
+"
+4007001000110040,結華,"大丈夫だってば！　むしろワクワクしてるぐらいだよ～
+……Ｐたんちょっと過保護が過ぎない？","Ah, aku baik-baik aja! Malah aku seneng banget!
+...P-tan jadi agak terlalu protektif nih?"
+0000000000000,プロデューサー,（うーん、余計なお世話だったみたいだ）,"(Hmm, kayaknya aku nggak perlu khawatir soal itu.)"
+info,produce_communication_cheers/400700100011.json,,
+Translator,Belvera,,
