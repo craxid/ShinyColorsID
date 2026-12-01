@@ -1,0 +1,13 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──霧子、そろそろ休んでくれたって
+かまわないんだぞ？","──Kiriko, aku akan menjadwalkan istirahat untukmu sebentar lagi.
+Kamu tidak keberatan, kan?"
+1008003080010,霧子,"……は、はい……！
+でも……今は……","...I-Iya...!
+Tapi... sekarang..."
+1008003080020,霧子,"────はい……
+そうした方が……いいですよね……","────Benar...
+Lebih baik kalau... aku istirahat, kan...?"
+1008003080030,霧子,はい……,Baiklah...
+info,produce_events/100800308.json,,
+Translator,Rinka,,
