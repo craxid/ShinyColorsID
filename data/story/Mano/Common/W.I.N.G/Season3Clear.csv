@@ -1,6 +1,6 @@
 id,name,text,trans
 7001001050010,真乃,"あ、あの……プロデューサーさん
-審査の結果は……どうでしたか？","E-Ehm... Produser.
+審査の結果は……どうでしたか？","E-Ehm... Produser-san.
 Hasil... seleksinya bagaimana?"
 0000000000000,プロデューサー,"やったぞ、真乃！
 おめでとう、三次審査通過だ！","Kamu berhasil!
@@ -55,7 +55,7 @@ Kamu tinggal selangkah lagi menuju babak final!"
 Aku yakin semua penggemarmu juga begitu!"
 7001001050120,真乃,"ほわわ……プロデューサーさんにそう言ってもらえると
 本当にできちゃう気がしてきますっ","Howawa... Mendengar itu darimu,
-Produser, aku jadi merasa benar-benar bisa melakukannya."
+Produser-san, aku jadi merasa benar-benar bisa melakukannya."
 7001001050130,真乃,"そうですよね……みなさんのためにも、
 出場するだけではなく……その先も目指して……","Benar juga... Demi semua penggemarku, aku bukan cuma akan tampil
 di W.I.N.G.... tapi juga mengincar lebih tinggi lagi."
@@ -64,6 +64,6 @@ di W.I.N.G.... tapi juga mengincar lebih tinggi lagi."
 mulai sekarang aku akan berusaha sekuat tenaga!"
 0000000000000,プロデューサー,ああ、俺も精一杯サポートするぞ！,"Baik, aku juga akan mendukungmu dengan sekuat tenaga!"
 7001001050150,真乃,"はいっ、これからも頼りにしてますね、
-プロデューサーさんっ","Baik, aku akan terus mengandalkanmu ya, Produser."
+プロデューサーさんっ","Baik, aku akan terus mengandalkanmu ya, Produser-san."
 info,produce_events/700100105.json,
 Translator,kobster#1446,

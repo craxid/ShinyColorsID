@@ -1,7 +1,7 @@
 id,name,text,trans
 1001001050010,真乃,"ほわ……大きなお仕事なのに……
 灯織ちゃんもめぐるちゃんも今日はいないなんて……","Howa... Ini pekerjaan besar, tapi...
-Hiori dan Meguru hari ini nggak ada..."
+Hiori-chan dan Meguru-chan hari ini nggak ada..."
 0000000000000,プロデューサー,だいぶ緊張してるみたいだな,Kamu kelihatan tegang banget.
 1001001050020,真乃,"本当にこんな大きな歌番組に
 新人の私が参加しても大丈夫なんでしょうか？","Apa benar nggak apa-apa aku ikut serta dalam
@@ -24,13 +24,13 @@ kan? Howawa... Aku nggak tahu harus bagaimana."
 ステージに上がればわかるはずだから","Kamu terlalu khawatir, Mano. Begitu naik
 panggung, kamu akan tahu harus berbuat apa."
 1001001050050,真乃,"プロデューサーさんは間違ったことを言いません
-わ、わかりました……覚悟を決め……決めて……","Produser nggak pernah bilang sesuatu yang nggak
+わ、わかりました……覚悟を決め……決めて……","Produser-san nggak pernah bilang sesuatu yang nggak
 benar. A-Aku paham... Aku harus mempersiapkan diri...
 Mempersiapkan diri..."
 0000000000000,プロデューサー,お、そろそろ出番みたいだぞ。,"Oh, sepertinya sudah waktunya naik panggung."
 1001001050060,真乃,"いよいよ……い、いよいよです……
 大丈夫ですよね、プロデューサーさん？","Sudah waktunya... S-Sudah waktunya...
-Aku akan baik-baik saja kan, Produser?"
+Aku akan baik-baik saja kan, Produser-san?"
 select,,アドバイスはしないよ,"Aku nggak akan
 memberimu nasihat apa pun."
 select,,俺を信じて,"Percayalah
@@ -66,14 +66,14 @@ di sini."
 1001001050150,真乃,"勇気をくれたファンのみなさんに
 最高のステージを届けたいです……！","Untuk para penggemar yang sudah memberiku keberanian, akan kuberikan
 penampilan terbaik...!"
-1001001050160,真乃,プロデューサーさん、見守っていてくれますか？,"Produser, maukah kamu mengawasiku baik-baik?"
+1001001050160,真乃,プロデューサーさん、見守っていてくれますか？,"Produser-san, maukah kamu mengawasiku baik-baik?"
 1001001050170,真乃,私……今なら、どこまでも飛べる気がしますっ,Aku... Aku merasa sekarang aku bisa terbang ke mana saja.
 1001001050180,真乃,"……信じる？
 プロデューサーさんを、信じる……？","...Percaya?
-Percaya pada Produser...?"
+Percaya pada Produser-san...?"
 1001001050190,真乃,"ほわっ、そうです
 私はいつでもプロデューサーさんを信じてきましたっ","Howa, tentu saja.
-Aku selalu percaya pada Produser."
+Aku selalu percaya pada Produser-san."
 1001001050200,真乃,"挫けそうになったら励ましてくれて、
 逆に頑張りすぎたら止めてくれるんですっ","Saat aku merasa putus asa, kamu menyemangatiku, tapi di sisi
 lain, saat aku memaksakan diri terlalu keras kamu menghentikanku."
@@ -85,7 +85,7 @@ aku, aku juga bisa mendukungmu."
 Semua yang sudah kamu lakukan untuk sampai di titik ini
 adalah bukti bahwa itu mungkin."
 1001001050210,真乃,"はいっ……プロデューサーさんがそう言うなら
-私は信じますっ","Aku paham... kalau Produser bilang begitu, aku akan percaya."
+私は信じますっ","Aku paham... kalau Produser-san bilang begitu, aku akan percaya."
 1001001050220,真乃,"私……やれます
 やってみせます","Aku... bisa melakukannya.
 Aku akan berhasil!"
@@ -94,7 +94,7 @@ Aku akan berhasil!"
 Pergilah."
 1001001050230,真乃,はいっ！,Siap!
 1001001050240,真乃,"プロデューサーさん！
-私、できましたっ！","Produser!
+私、できましたっ！","Produser-san!
 Aku berhasil melakukannya!"
 0000000000000,プロデューサー,"ああ、見てた
 よくやったね","Ah, aku melihatmu.
@@ -105,7 +105,7 @@ Kerja bagus."
 1001001050260,真乃,"私だけでは今この場に立てていません
 全部プロデューサーさんのおかげです","Aku nggak bisa berada di sini sekarang hanya
 karena usahaku sendiri. Ini semua berkat
-dukungan Produser."
+dukungan Produser-san."
 1001001050270,真乃,"ありがとうございますっ！
 プロデューサーさんを信じてよかった","Terima kasih banyak!
 Aku senang sudah percaya padamu."
@@ -139,13 +139,13 @@ penggemarmu juga terus berada di sisimu."
 Aku ingin menanggapi semua orang yang sudah memberiku
 dukungan mereka."
 1001001050330,真乃,"ありがとうございます
-プロデューサーさんのおかげで大切なことに気付けました","Terima kasih. Dukungan Produser membantuku menyadari
+プロデューサーさんのおかげで大切なことに気付けました","Terima kasih. Dukungan Produser-san membantuku menyadari
 apa yang penting bagiku."
 1001001050340,真乃,私、やります！,Aku akan berhasil!
 0000000000000,プロデューサー,"よし、出番だ
 行っておいで","Baiklah, sudah waktunya naik panggung.
 Pergilah."
 1001001050350,真乃,"はい、見ててくださいね
-プロデューサーさんっ","Baik. Tolong awasi aku ya, Produser."
+プロデューサーさんっ","Baik. Tolong awasi aku ya, Produser-san."
 info,produce_events/100100105.json,
 Translator,,
