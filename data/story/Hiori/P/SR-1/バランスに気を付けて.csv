@@ -1,0 +1,113 @@
+id,name,text,trans
+2002003020010,灯織,"プロデューサー。今日はお休みなのに
+レッスンに付き合っていただいて、ありがとうございました","Produser, terima kasih banyak sudah menemaniku latihan hari ini padahal sedang libur."
+0000000000000,プロデューサー,"いや、気にするな
+俺も見させてもらえて良かったよ",Tidak usah dipikirkan. Aku juga senang bisa ikut menyaksikannya.
+2002003020020,灯織,プロデューサー、この後予定はありますか？,"Produser, sesudah ini ada rencana?"
+0000000000000,プロデューサー,"いや、もう帰ろうと思ってたところだ
+灯織は違うのか？","Tidak, aku baru saja mau pulang. Hiori sendiri bagaimana?"
+2002003020030,灯織,"少し買い物をしてから帰ろうと思っていたんです
+……プロデューサーも、良かったら一緒に行きませんか？","Aku berencana belanja sebentar sebelum pulang.
+...Kalau kamu mau, bagaimana kalau ikut bersamaku?"
+0000000000000,プロデューサー,"買い物か……
+今日のうちに買い込んでおきたかったし、俺も一緒に行くよ","Belanja, ya... Kebetulan ada yang harus kubeli juga hari ini, jadi aku ikut."
+2002003020040,灯織,"……そういえばプロデューサー
+今日は私服なんですね","...Ngomong-ngomong, hari ini Produser memakai pakaian santai, ya."
+0000000000000,プロデューサー,……もしかして、まだ休日に呼んだことを気にしてるのか？,...Jangan-jangan kamu masih merasa tidak enak karena memanggilku di hari libur?
+0000000000000,プロデューサー,"さっきも言ったけど、気を遣わなくても大丈夫だぞ
+家にいても、どうせ寝てるだけだしな","Sudah kubilang tadi, tidak apa-apa. Di rumah pun aku paling hanya tidur."
+2002003020050,灯織,"そう言っていただけると……
+……お休みの日、いつも寝てるだけなんですか？","Kalau kamu bilang begitu...
+...Apa di hari libur kamu selalu tidur saja seharian?"
+0000000000000,プロデューサー,"う……ま、まぁな
+良くないと思うんだけど、どうしてもな……","Uh... I-Iya. Aku tahu itu tidak baik, tapi mau bagaimana lagi..."
+2002003020060,灯織,"……別に
+お説教をしたかったわけではありません","...Aku tidak bermaksud menceramahimu, kok."
+2002003020070,灯織,"ただプロデューサーも、プロデューサーじゃない時間が
+あるんだなって思って……","Aku hanya berpikir, ternyata Produser juga punya waktu saat tidak menjadi produser..."
+2002003020080,灯織,休めてるなら、良かったです……,Syukurlah kalau kamu bisa beristirahat...
+0000000000000,プロデューサー,"え？
+今、何か言ったか？",Eh? Barusan kamu bilang sesuatu?
+2002003020090,灯織,"いえ、何でもありません
+それより、もう着きましたよ","Bukan apa-apa. Lebih dari itu, kita sudah sampai."
+0000000000000,プロデューサー,"ふぅ……セールだったとはいえ、
+ちょっと買いすぎたな……","Fuh... Memang lagi obral, tapi tetap saja aku membeli terlalu banyak..."
+2002003020100,灯織,"でもそれ、ほとんど冷凍食品ですよね？
+栄養バランスが偏りますよ","Itu kebanyakan makanan beku, kan? Nanti gizimu jadi tidak seimbang, lo."
+0000000000000,プロデューサー,"う……
+灯織は、野菜たっぷりだ……",Uh... Hiori membeli banyak sayuran...
+2002003020110,灯織,"はい
+お肉は家にあるので、今日はシチューでも作ります","Iya. Daging sudah ada di rumah, jadi hari ini aku mau membuat stew."
+0000000000000,プロデューサー,そういえば、灯織は料理が得意だもんな……,"Oh iya, Hiori pintar memasak, ya..."
+2002003020120,灯織,"得意というか……
+昔から作っているので慣れているだけです","Bukan pintar... Hanya saja sudah kulakukan sejak lama, jadi terbiasa."
+0000000000000,プロデューサー,"いや、それでもすごいぞ
+俺なんて、好きなものも自分で作れないし……","Tidak, itu tetap hebat. Aku saja tidak bisa membuat makanan kesukaanku sendiri..."
+2002003020130,灯織,そうなんですか,Benarkah?
+2002003020140,灯織,"……あの
+プロデューサーの好きなものって何ですか？","...Anu, makanan kesukaan Produser apa?"
+select,,揚げ物だよ,"Makanan
+yang
+digoreng"
+select,,煮物が好きだな,"Aku suka
+rebusan"
+select,,卵焼きかな,"Mungkin
+tamagoyaki"
+2002003020150,灯織,"油っこいのが好きなんですね
+食べ過ぎると、太っちゃいますよ","Jadi kamu suka makanan berminyak, ya. Kalau kebanyakan makan, nanti gemuk, lo."
+0000000000000,プロデューサー,"まぁ、確かにそうなんだが……
+でも、美味しいじゃないか","Yah, memang benar sih... Tapi rasanya enak sekali, mau bagaimana lagi."
+2002003020160,灯織,"ふふ、子どもみたい
+……あ、悪い意味じゃないですよ","Fufu, seperti anak kecil... Ah, bukan maksudku yang buruk, lo."
+0000000000000,プロデューサー,"そ、そうか……？
+それなら良いんだが……","Be-Begitu...? Kalau begitu syukurlah, tapi..."
+2002003020170,灯織,"確かに唐揚げとか美味しいですよね
+でも、揚げ物は私もあまり作ったことないです","Memang enak, sih. Tapi aku sendiri jarang membuat gorengan."
+0000000000000,プロデューサー,"へぇ
+やっぱり、用意が面倒だからか？","Oh, begitu. Pasti karena persiapannya merepotkan, ya?"
+2002003020180,灯織,"そういうわけではないんですけど……
+今まで機会がなかったので",Bukan begitu... Selama ini memang belum ada kesempatan saja.
+2002003020190,灯織,"でも、せっかくなので
+今度、ちょっと挑戦してみます","Tapi mumpung begini, lain kali aku akan mencobanya."
+0000000000000,プロデューサー,"ああ、それはいいな！
+揚げ物にするとなんでも美味しいからな","Oh, bagus itu! Apa pun jadi enak kalau digoreng."
+2002003020200,灯織,"……ふふ
+本当にお好きなんですね","...Fufu, kamu benar-benar menyukainya, ya."
+2002003020210,灯織,"煮物……ですか？
+ちょっと意外です","Rebusan...? Agak tidak terduga, ya."
+0000000000000,プロデューサー,そうか？,Begitukah?
+2002003020220,灯織,"男の人は、ステーキとか
+お肉が好きなんだと思ってました",Kupikir laki-laki itu suka steak dan daging-dagingan.
+0000000000000,プロデューサー,"それもいいんだけど……
+煮物の懐かしい味が、たまに恋しくなるんだ","Itu juga enak, sih, tapi... Rasa rebusan itu membawa nostalgia, jadi kadang aku merindukannya."
+2002003020230,灯織,"懐かしい……
+ちょっとわかる気がします",Nostalgia... Sedikit banyak aku bisa memahaminya.
+0000000000000,プロデューサー,"俺は特にこだわったりはしないから
+煮てしまえば、なんでもいいとは思うんだけどな","Aku tidak terlalu pemilih, kok. Kalau direbus, apa pun menurutku enak."
+2002003020240,灯織,"……プロデューサー
+『なんでもいい』は作ってくれる人に失礼ですよ","...Produser. Bilang ""apa saja"" itu tidak sopan pada orang yang memasaknya, lo."
+0000000000000,プロデューサー,"い、いや、自分で作るならの話だぞ
+作ってもらったものに、そんなこと言わないよ","Bu-Bukan, maksudku kalau aku yang memasak sendiri. Aku tidak akan berkata begitu pada orang yang memasakkan untukku."
+2002003020250,灯織,"あ……そうですよね
+す、すみません……てっきり私が……","Ah... Begitu, ya. Ma-Maaf... Kupikir tadi aku yang..."
+2002003020260,灯織,……い、いえ、なんでもありません！,"...Bu-Bukan, bukan apa-apa!"
+2002003020270,灯織,……自分で作れないんですか？,...Kamu tidak bisa membuatnya sendiri?
+0000000000000,プロデューサー,"いや、卵焼きは結構難しいんだぞ！
+いつも巻くのを失敗するんだ……","Jangan salah, tamagoyaki itu cukup sulit, lo! Aku selalu gagal saat menggulungnya..."
+2002003020280,灯織,そうですか……,"Begitu, ya..."
+2002003020290,灯織,"私は小学生の時から作っていたので……
+慣れてない人には、難しいものなんですね","Aku sudah membuatnya sejak SD... Bagi yang tidak terbiasa, ternyata memang sulit, ya."
+0000000000000,プロデューサー,"へぇ……
+灯織は、そんな昔から料理をしていたんだな","Wah... Berarti Hiori sudah memasak sejak lama sekali, ya."
+2002003020300,灯織,"はい
+少しずつ、親の家事を手伝うようになって……",Iya. Sedikit demi sedikit aku mulai membantu pekerjaan rumah orang tuaku...
+2002003020310,灯織,"そういえば私が初めて作ったのも卵焼きでした
+父が美味しいと言ってくれたので、喜んだのを覚えていて","Ngomong-ngomong, masakan pertama yang kubuat juga tamagoyaki. Aku ingat betapa senangnya aku saat ayah bilang masakanku enak."
+0000000000000,プロデューサー,"そうだったのか
+初めての時から、上手くできたのか？","Oh, begitu. Waktu pertama kali itu, apa langsung berhasil dengan baik?"
+2002003020320,灯織,"いえ、少し焦がしてしまった記憶があります
+でも、父はすごく笑顔で……","Tidak, aku ingat sempat sedikit gosong. Tapi ayah tersenyum lebar sekali..."
+2002003020330,灯織,"ふふっ
+絶対に美味しくはなかったはずなんですけどね",Fufu. Padahal pasti rasanya sama sekali tidak enak.
+info,produce_events/200200302.json,
+Translator,,

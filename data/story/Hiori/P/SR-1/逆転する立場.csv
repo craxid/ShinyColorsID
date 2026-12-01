@@ -1,0 +1,68 @@
+id,name,text,trans
+0000000000000,プロデューサー,"ふぅ……午前の外回りも一段落したし
+ちょっと事務所に戻って休憩するか",Fuh... Urusan keliling pagi ini sudah beres. Aku kembali ke kantor dan istirahat sebentar.
+2002003110010,灯織,"あ……！　プロデューサー……！
+お、お疲れ様です……",Ah...! Produser...! Te-Terima kasih atas kerja kerasmu...
+0000000000000,プロデューサー,"あれ？　灯織、お疲れ
+どうしたんだ？　今日、何かスケジュールあったか？","Eh? Hiori, terima kasih atas kerja kerasmu. Ada apa? Hari ini ada jadwal?"
+2002003110020,灯織,"あ、いえ、特にそういうわけではないんですけど
+近くに寄ったものですから……","Ah, tidak, bukan begitu. Aku hanya kebetulan mampir ke dekat sini..."
+2002003110030,灯織,……お邪魔でしたか？,...Apa aku mengganggumu?
+0000000000000,プロデューサー,"いや、いつでも大歓迎だよ
+でも、休めるときに休んでおいた方がいいと思ってな","Tidak, kamu selalu diterima kapan pun. Hanya saja kupikir lebih baik kamu beristirahat selagi bisa."
+2002003110040,灯織,"……ふふ、いつも私の心配ばかりですね
+でも、たまには自分のことにも気を遣ってください","...Fufu, kamu selalu mengkhawatirkanku. Tapi sesekali perhatikan juga dirimu sendiri."
+0000000000000,プロデューサー,"ははは
+ありがとう、気を付けるよ","Hahaha. Terima kasih, akan kuperhatikan."
+2002003110050,灯織,"……実は今日、最近のプロデューサーが
+ちょっと心配で様子を見にきたんです",...Sebenarnya hari ini aku datang untuk melihat keadaanmu karena belakangan ini aku agak mengkhawatirkan Produser.
+0000000000000,プロデューサー,"俺のことが？
+何か心配させるようなことをしたか？",Mengkhawatirkanku? Apa aku melakukan sesuatu yang membuatmu khawatir?
+2002003110060,灯織,いえ、そういうわけじゃないんですが……,"Tidak, bukan begitu..."
+2002003110070,灯織,"ただ……『W.I.N.G.』で優勝して
+たくさんお仕事をいただけるようになりました","Hanya saja... Setelah memenangkan ""W.I.N.G."", kita jadi menerima banyak pekerjaan."
+2002003110080,灯織,"そのおかげで
+私もアイドルとして成長できていると実感しています","Berkat itu, aku juga merasa sudah berkembang sebagai idol."
+0000000000000,プロデューサー,なんだ、いいことじゃないか,"Lho, bukankah itu hal yang baik?"
+2002003110090,灯織,"……でも、それがプロデューサーの
+負担を増やしてしまっているんじゃないかと思ったんです","...Tapi, kupikir itu juga berarti beban Produser jadi bertambah."
+2002003110100,灯織,最近、あんまりお休みが取れていないみたいですし……,Belakangan ini sepertinya kamu jarang beristirahat...
+0000000000000,プロデューサー,それで心配してくれたのか……ありがとう、灯織,"Jadi itu yang kamu khawatirkan... Terima kasih, Hiori."
+0000000000000,プロデューサー,"でも、俺は担当アイドルがどんどん成長していってるのが
+嬉しいんだよ。だから、全然大丈夫だ","Tapi aku senang idol yang kutangani terus berkembang. Jadi, sama sekali tidak apa-apa."
+2002003110110,灯織,"……ありがとうございます
+でも、無理はしないでくださいね","...Terima kasih banyak. Tapi jangan memaksakan diri, ya."
+0000000000000,プロデューサー,"はは。今までは、俺が心配するばかりだったのに
+すっかり立場が逆転しちゃったな","Haha. Selama ini aku yang selalu mengkhawatirkanmu, tapi sekarang posisinya benar-benar terbalik."
+2002003110120,灯織,"もう……
+笑いごとじゃないですよ","Ish... Ini bukan hal untuk ditertawakan, lo."
+2002003110130,灯織,あ、あの、プロデューサー……！,"A-Anu, Produser...!"
+2002003110140,灯織,"実は、受け取ってもらいたい物があるんです
+これ、良かったら……","Sebenarnya ada sesuatu yang ingin kuberikan. Ini, kalau kamu berkenan..."
+0000000000000,プロデューサー,ん？　これは？,Hmm? Ini apa?
+2002003110150,灯織,私が作ってきたお弁当です,Ini bekal yang kubuat.
+0000000000000,プロデューサー,"えっ、俺にくれるのか？
+でも、どうして急に？","Eh, untukku? Tapi kenapa tiba-tiba?"
+2002003110160,灯織,"『身体が資本なんだから、しっかり食べないと』ですよね？
+だから、ちゃんとしたものを食べてください","Kamu pernah bilang ""tubuh adalah modal, jadi harus makan dengan benar"", kan? Jadi, makanlah makanan yang layak."
+0000000000000,プロデューサー,"はは……俺が言ったこと、覚えててくれたんだな
+ありがとう。さっそく食べてもいいか？","Haha... Kamu mengingat kata-kataku, ya. Terima kasih. Boleh langsung kumakan?"
+2002003110170,灯織,"はい
+……お口に合うと良いんですが",Silakan. ...Semoga cocok dengan seleramu.
+0000000000000,プロデューサー,"それじゃあ、いただくとするよ
+中身は、っと……","Baiklah, aku makan, ya. Isinya adalah..."
+0000000000000,プロデューサー,"……おお！
+これは、すごく豪勢だな……！",...Wah! Ini mewah sekali...!
+2002003110180,灯織,"少し前に聞いた、プロデューサーの好きなもの
+たくさん入れてみました",Aku memasukkan banyak makanan kesukaanmu yang dulu pernah kutanyakan.
+2002003110190,灯織,"ちょっと偏っているかもしれないんですけど
+やっぱり、喜んで欲しかったので……","Mungkin agak tidak seimbang, tapi aku ingin kamu gembira menerimanya..."
+0000000000000,プロデューサー,"覚えていてくれたんだな。ありがとう、嬉しいよ
+これで、もっとがんばれそうだ！","Kamu mengingatnya. Terima kasih, aku senang. Dengan ini aku jadi bisa lebih semangat bekerja!"
+2002003110200,灯織,"そ、そうですか……ふふ
+喜んでもらえて、良かったです",Be-Begitu... Fufu. Syukurlah kamu menyukainya.
+2002003110210,灯織,"プロデューサー。しっかり食べて、これからも
+私のプロデュースをしてください","Produser. Makanlah dengan benar, dan teruslah memproduseriku."
+2002003110220,灯織,……あなたがいないと、困りますから,"...Karena tanpamu, aku akan kesulitan."
+info,produce_events/200200311.json,
+Translator,,

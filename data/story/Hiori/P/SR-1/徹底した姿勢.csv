@@ -1,0 +1,89 @@
+id,name,text,trans
+0000000000000,プロデューサー,"ふぅ……
+今日の仕事はちょっと時間かかったな……","Fuh...
+Pekerjaan hari ini memakan waktu cukup lama..."
+2002003010010,灯織,……,......
+0000000000000,プロデューサー,"あれ？　灯織じゃないか
+こんな時間までどうしたんだ？","Eh? Itu Hiori, kan. Ngapain kamu di jam segini?"
+2002003010020,灯織,"あ……プロデューサー
+お疲れ様です",Ah... Produser. Terima kasih atas kerja kerasmu.
+2002003010030,灯織,"少し時間があったので
+さっきまで自主レッスンをしていました","Tadi ada sedikit waktu luang, jadi aku latihan mandiri sampai barusan."
+0000000000000,プロデューサー,"そう言えば、スケジュールを組んだとき
+ダンスを重点的にやる期間だって言ってたな","Ngomong-ngomong, waktu menyusun jadwal dulu kamu bilang ini masa untuk fokus pada dance, ya."
+2002003010040,灯織,覚えていてくれたんですね,"Kamu mengingatnya, ya."
+0000000000000,プロデューサー,"そりゃあ覚えてるさ
+遅くまでお疲れ様",Tentu saja aku ingat. Terima kasih sudah bekerja sampai selarut ini.
+2002003010050,灯織,"ありがとうございます……
+でも、やる度に自分ができないことに気付かされて……","Terima kasih banyak... Tapi, setiap kali kulakukan, aku justru menyadari hal-hal yang tidak bisa kulakukan..."
+0000000000000,プロデューサー,"……灯織
+もしかして、何か悩んでるのか？","...Hiori, apa ada yang sedang kamu pikirkan?"
+2002003010060,灯織,"え？
+いえ、そんなことは……ないと思いますが","Eh? Tidak, sepertinya bukan begitu..."
+0000000000000,プロデューサー,"人に話して解決することもあると思うぞ
+良かったら、俺に話してくれないか？","Kadang ada hal yang bisa terselesaikan dengan bercerita ke orang lain, lo. Kalau mau, ceritakan saja padaku."
+2002003010070,灯織,"……はい、そうですね
+プロデューサーの言うとおり、最近行き詰まっていて","...Iya, kamu benar. Seperti katamu, belakangan ini aku memang sedang mentok."
+0000000000000,プロデューサー,"そうか……でも、俺が前に見た時には
+かなり仕上がってるように見えたんだけどな","Begitu... Padahal waktu aku melihatnya dulu, rasanya sudah cukup matang."
+2002003010080,灯織,"振り付けどおりにできているとは思います
+でも、最後のポーズが今ひとつなんです","Menurutku koreografinya sudah sesuai, tapi pose terakhirnya masih kurang mantap."
+0000000000000,プロデューサー,"キメのポーズか……
+自分ではどう感じてるんだ？","Pose penentu, ya... Menurutmu sendiri bagaimana?"
+2002003010090,灯織,"そうですね……動画を撮って見返してみても
+迫力がなく、印象に残らないような……","Hmm... Sudah kurekam dan kutonton ulang, tapi rasanya kurang berkesan, kurang membekas..."
+0000000000000,プロデューサー,"迫力……
+もしかしたら、メリハリが足りてないんじゃないか？",Kurang berkesan... Mungkin karena kurang kontras gerakannya?
+2002003010100,灯織,メリハリ、ですか……？,Kontras...?
+0000000000000,プロデューサー,"ああ。他のアイドルのダンスの動画なんだが……
+これを見てくれ",Iya. Ini video dance idol lain... Coba lihat ini.
+0000000000000,プロデューサー,"かなりアレンジをきかせてるけど
+緩急があって、最後はビシッと決まってるだろ？","Aransemennya cukup banyak, tapi ada naik-turun temponya dan di akhir ditutup dengan tegas, kan?"
+2002003010110,灯織,"すごいですね……
+最後のポーズに引き込まれるような……",Hebat sekali... Rasanya aku tersedot oleh pose terakhirnya...
+0000000000000,プロデューサー,"振り付けをなぞるだけじゃなくて、
+灯織がどう見せたいのかを動きに取り入れてもいいかもな","Jangan hanya meniru koreografinya, mungkin baik juga kalau kamu memasukkan caramu ingin dilihat ke dalam gerakanmu."
+2002003010120,灯織,"プロデューサー……ありがとうございます！
+さっそく、今から試してきます",Produser... Terima kasih banyak! Akan langsung kucoba sekarang.
+0000000000000,プロデューサー,"もうかなり遅い時間だぞ？　
+今日は休んだ方が良い","Ini sudah cukup larut, lo? Hari ini istirahat saja lebih baik."
+2002003010130,灯織,あ……そうですよね、すみません,"Ah... Iya juga, maaf."
+0000000000000,プロデューサー,"その様子だと、ご飯も食べてないんじゃないか？
+ダメだぞ？　身体が資本なんだから、しっかり食べないと","Dengan keadaanmu itu, makan malam pun belum, kan? Tidak boleh begitu. Tubuhmu adalah modalmu, jadi harus makan dengan benar."
+2002003010140,灯織,"……プロデューサーこそ
+こんな時間までお仕事して、ちゃんと食べたんですか？","...Produser sendiri bagaimana? Bekerja sampai jam segini, sudah makan dengan benar?"
+0000000000000,プロデューサー,"あれ？　そう言えば、俺も今日はまだだったな
+灯織のこと言えないな……すまん","Eh? Oh iya, aku juga belum makan hari ini. Tidak pantas aku menasihatimu... Maaf."
+2002003010150,灯織,ふふ……お互い様、ですね,"Fufu... Kita sama saja, ya."
+select,,今から食べに行くか,"Kita makan
+sekarang"
+select,,"似たもの同士って
+ことかな","Mungkin kita
+memang mirip"
+select,,携帯食ならあるぞ,"Ada makanan
+cadangan, kok"
+2002003010160,灯織,"え？　でも、この時間だと空いているお店もないですし
+今日はもう我慢しようかと……","Eh? Tapi di jam segini tidak ada toko yang buka. Hari ini tahan saja dulu, bagaimana...?"
+0000000000000,プロデューサー,"……実は、近くに夜までやってるお店があるんだ
+だけど、オシャレすぎて男ひとりじゃ入りづらいんだよな","...Sebenarnya, di dekat sini ada tempat makan yang buka sampai malam. Tapi tempatnya terlalu modis, jadi canggung kalau masuk sendirian sebagai laki-laki."
+0000000000000,プロデューサー,"それに、やっぱり我慢は良くない
+しっかりと食べないとな",Lagipula menahan lapar itu tidak baik. Kita harus makan dengan cukup.
+2002003010170,灯織,そういうことなら……私もご一緒させてください,Kalau begitu... izinkan aku ikut bersamamu.
+2002003010180,灯織,……ありがとうございます、プロデューサー,"...Terima kasih banyak, Produser."
+2002003010190,灯織,"今まで考えたこともありませんでしたが……
+意外と、そうなのかもしれませんね","Selama ini aku tidak pernah memikirkannya... Di luar dugaan, mungkin memang begitu, ya."
+0000000000000,プロデューサー,『意外と』とはなんだ、『意外と』とは……,"Apa maksudmu dengan ""di luar dugaan""?"
+2002003010200,灯織,"ふふっ、
+ごめんなさい、他意はないんです","Fufu, maaf, tidak ada maksud buruk, kok."
+2002003010210,灯織,"ただ、そんな風に思えるって
+考えたことなかったので……",Hanya saja aku belum pernah berpikir seperti itu...
+2002003010220,灯織,"……プロデューサー
+いつもそういうので済ませてるんですか？","...Produser, apa kamu selalu makan seadanya seperti itu?"
+0000000000000,プロデューサー,"え？　いつもってわけじゃないけど……
+まぁ、たまには……","Eh? Tidak selalu, kok... Yah, kadang-kadang..."
+2002003010230,灯織,"確かに便利ですけど
+ちゃんと食べなきゃだめですよ","Memang praktis, tapi kamu harus makan dengan benar."
+2002003010240,灯織,"『身体は資本』って、
+自分で言ったばかりなんですから……","""Tubuh adalah modal"" itu baru saja kamu katakan sendiri, kan..."
+info,produce_events/200200301.json,
+Translator,,
