@@ -1,0 +1,66 @@
+id,name,text,trans
+1001004060010,真乃,"本日の収録でリポートは最後になります
+……ありがとうございました","Hari ini adalah syuting terakhir kami di sini.
+Terima kasih atas segalanya..."
+0000000000000,プロデューサー,"色々と便宜を取り計らってくださったこと、
+感謝しております","Iya, terima kasih sudah banyak membantu kami selama ini."
+0000000000000,飼育員,"とんでもありません
+私はただ飼育員としての知識を伝えただけで……","Sama sekali tidak.
+Aku hanya membagikan sedikit pengetahuanku sebagai petugas perawatan burung."
+0000000000000,飼育員,"櫻木さんの目を通じて語っていただいたからこそ、
+たくさんの反響をいただくことができたんです","Sakuragi menyampaikan semua itu dari sudut pandangnya sendiri, dan itulah yang membuatnya begitu disukai penonton."
+0000000000000,飼育員,"感謝するのは私たちの方です
+本当にありがとうございました","Kamilah yang seharusnya berterima kasih.
+Terima kasih banyak."
+0000000000000,飼育員,"よかったら花鳥園の思い出として、
+こちらをもらってくれませんか？",Maukah kamu membawa salah satu dari ini sebagai kenang-kenangan?
+0000000000000,飼育員,新商品のぬいぐるみなんですが……,Ini boneka seri terbaru kami.
+1001004060020,真乃,"わ……っ
+いいんですか……？","Waaah...!
+Boleh aku ambil satu...?"
+0000000000000,飼育員,ええ、櫻木さんがリポートしてくれた子たちを集めました,Iya. Seri terbaru kami berisi semua burung yang pernah kamu liput.
+0000000000000,飼育員,フラミンゴ、ハシビロコウ、ペンギン──,"Flamingo, burung paruh sepatu, penguin──"
+1001004060030,真乃,ペリカンさん、クジャクさん……っ,"Pelikan, dan merak...!"
+0000000000000,飼育員,"どうでしょう？
+お好きな子がいましたら。もちろん全部でも──","Bagaimana? Ada yang paling kamu suka?
+Sebenarnya, ambil saja satu dari masing-masing."
+1001004060040,真乃,……ふふ,"......
+Hihi."
+1001004060050,真乃,すみません、それではお言葉に甘えて……,"Kalau begitu aku terima tawarannya ya, terima kasih..."
+0000000000000,プロデューサー,はは、帰りの車は随分賑やかになったなあ,"Hehe, tidak kusangka perjalanan pulangku jadi seramai ini penumpangnya. Rame sekali!"
+1001004060070,真乃,"……最後の日なので、
+もっとさみしい気持ちになると思っていたんですけれど","Karena ini yang terakhir, kukira aku akan merasa sedih. Tapi ternyata..."
+0000000000000,プロデューサー,ああ……部屋に飾るのか？,"Iya...
+Jadi, kamu akan menaruh semua ini di kamarmu?"
+1001004060080,真乃,"はい、ちょっと居場所をつくります
+でも手乗りサイズのぬいぐるみなのでそんなには","Iya. Aku harus menyiapkan tempatnya dulu. Tapi karena bonekanya seukuran telapak tangan, tidak butuh banyak ruang."
+1001004060090,真乃,フラミンゴさん、ハシビロコウさん、ペンギンさん,"Flamingo, burung paruh sepatu, penguin──"
+1001004060100,真乃,ペリカンさん、クジャクさん……,"Pelikan, merak..."
+1001004060110,真乃,フクロウさん……,Dan burung hantu...
+1001004060120,真乃,……どんな時もフクロウさんが見守ってくれているので,Burung hantu selalu menjagaku...
+1001004060130,真乃,……私も、あまり迷わないように頑張ります,Jadi aku akan berusaha supaya tidak mudah goyah.
+1001004060140,真乃,……ちゃんと前を向いて歩くように頑張ります,"Aku akan berusaha tetap tegak, terus berjalan ke arah yang benar..."
+1001004060150,真乃,……でも……それでも迷ってしまった時には,"Tapi... mungkin aku masih akan tersesat sesekali...
+Dan saat itu terjadi..."
+1001004060160,真乃,……また、優しくてあたたかい言葉をください,Tolong biarkan aku mendengar suaramu yang lembut dan hangat lagi.
+0000000000000,フクロウ,『モチロンだッ』,"""Tentu saja!"""
+1001004060170,真乃,……！,......!
+0000000000000,プロデューサー,"いや……フクロウは物知りそうだし……
+もっと貫禄がある方がいいのかな……","Hmm, rasanya kurang pas.
+Burung hantu itu katanya bijaksana, jadi mungkin harus terdengar lebih berwibawa..."
+0000000000000,プロデューサー,『モチロンじゃッ！』とか……？,"""Tentu saja, anak muda!""
+Bagaimana yang itu...?"
+1001004060180,真乃,…………,......
+0000000000000,プロデューサー,"……あ、いや……
+はは……！　すまん忘れてくれ","......
+Ah, anu...
+Haha...! Sudahlah, lupakan saja."
+0000000000000,プロデューサー,変なモノマネはやめた方がいいな……,Lebih baik aku berhenti meniru-niru suara yang jelek ini...
+1001004060190,真乃,ふふ……っ,Hihi...!
+1001004060200,真乃,"…………ふふふ…………っ
+はい、できれば……","......
+Hihihi...!
+Iya, kalau bisa sih...──"
+1001004060210,真乃,いつものプロデューサーさんの声で,"──ucapkan dengan suaramu yang biasa saja, Produser."
+info,produce_events/100100406.json,
+Translator,Pluie,

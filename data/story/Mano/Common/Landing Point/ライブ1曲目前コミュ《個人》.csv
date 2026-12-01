@@ -1,0 +1,22 @@
+id,name,text,trans
+6001004010010,真乃,…………,......
+6001004010020,真乃,………………,.........
+6001004010030,真乃,ん……っ,......!
+6001004010040,真乃,"──いってきますっ
+プロデューサーさん","──Aku berangkat ke panggung ya, Produser!"
+0000000000000,プロデューサー,ああ、いってらっしゃい,"Iya, hati-hati ya."
+6001004010041,真乃＆プロデューサー,…………,......
+6001004010050,真乃,ふふ……っ,Fufu...!
+0000000000000,プロデューサー,"はは……これ以上の言葉は、
+もう必要ない……かな？","Haha, kurasa kamu tidak butuh kata-kata lagi dariku...
+Ya kan...?"
+6001004010060,真乃,い、いえ……っ,B-Bukan...!
+6001004010070,真乃,"そうじゃないんです
+とってもとっても……必要で……","Bukan begitu...!
+Aku sangat, sangat membutuhkannya..."
+6001004010080,真乃,私にとって大事な言葉なので……,Kata-kata itu sangat berarti bagiku...
+6001004010090,真乃,……胸の中に、ちゃんといます,"......
+Kata-kata itu tersimpan baik di dalam hatiku."
+6001004010100,真乃,優しくて、あたたかい──,Lembut dan hangat──
+info,produce_events/600100401.json,
+Translator,Pluie,
