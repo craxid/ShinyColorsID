@@ -20,7 +20,7 @@ id,name,text,trans
 1002005040140,灯織,衝動を発散するためだけの,"Hanya untuk memuaskan keinginanku sendiri, tidak lebih."
 1002005040150,灯織,あの……,Anu...
 0000000000000,女子生徒A,"！　風野さん！
-おはよう","! Kazano!
+おはよう","! Kazano-san!
 Selamat pagi."
 1002005040160,灯織,"……おはよう
 あの、これ……","...Selamat pagi.
@@ -33,10 +33,10 @@ Tidak usah buru-buru mengembalikannya."
 Aku sudah menyalin lagu-lagunya, jadi tidak apa-apa."
 0000000000000,女子生徒A,"……そっか！
 私ね、風野さんともっとお話できると嬉しいな","...Begitu ya!
-Aku senang bisa lebih banyak mengobrol denganmu, Kazano."
+Aku senang bisa lebih banyak mengobrol denganmu, Kazano-san."
 1002005040180,灯織,…………そう,......Baiklah.
 1002005040190,はづき,"プロデューサーさん、お疲れ様です～
-応募者資料のお届けです","Kerja bagus, Produser~
+応募者資料のお届けです","Kerja bagus, Produser-san~
 Ini berkas pendaftarnya."
 0000000000000,プロデューサー,ありがとうございます！,Terima kasih!
 1002005040200,はづき,スカウトの成果はどうでしたか？,Bagaimana hasil pencarian bakatnya?
@@ -100,9 +100,9 @@ select,,（うん、この子がいい）,"(Ya,
 akan kupilih dia.)"
 0000000000000,プロデューサー,（活動を始めれば、経験なんていくらでも積めるもんな！）,"(Begitu dia mulai bekerja, dia bisa mendapatkan pengalaman sebanyak yang dia mau!)"
 0000000000000,プロデューサー,"（そうしたら、風野さんとの相性とか
-バランスが取れそうな子を探して……）","(Lalu, aku akan mencari gadis yang tampaknya punya keseimbangan yang baik dengan Kazano...)"
+バランスが取れそうな子を探して……）","(Lalu, aku akan mencari gadis yang tampaknya punya keseimbangan yang baik dengan Kazano-san...)"
 0000000000000,プロデューサー,"（そうだな、風野さんが静のイメージだから、
-動のイメージがあって……）","(Begini. Kazano kelihatannya pendiam, jadi aku akan mencari seseorang yang lebih aktif...)"
+動のイメージがあって……）","(Begini. Kazano-san kelihatannya pendiam, jadi aku akan mencari seseorang yang lebih aktif...)"
 0000000000000,プロデューサー,"（ぱっと見正反対な方がいいかもしれない
 性格も、似ているよりは違う方が補い合えるはず）","(Akan menyenangkan kalau mereka terlihat bertolak belakang pada pandangan pertama. Kalau kepribadian mereka juga berbeda, mereka bisa saling melengkapi dengan baik.)"
 0000000000000,プロデューサー,"（まだ期間はあるから、
