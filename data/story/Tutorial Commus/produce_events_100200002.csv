@@ -1,0 +1,40 @@
+id,name,text,trans
+1901001010130,はづき,"プロデューサーさんが書類審査で選んだ
+風野灯織さんですね！","Gadis yang kamu pilih dari seleksi dokumen,
+Hiori Kazano!"
+1901001010140,はづき,"彼女にはもうレッスンスタジオに入ってもらっていますので
+今から顔合わせに行きましょう！","Dia sudah berada di studio latihan,
+jadi kamu harus pergi menemuinya sekarang!"
+0000000000000,プロデューサー,"（えっと、たしか……
+あのダンスレッスンをしてる子だよな）","(Ehm, kalau aku tidak salah ingat...
+Dia gadis yang sedang latihan menari itu)"
+1002001010010,灯織,ワン、ツー、スリー……！,"Satu, dua, tiga!"
+0000000000000,プロデューサー,君、ちょっといいかな,Boleh aku minta waktumu sebentar?
+1002001010020,灯織,！　もしかして、プロデューサーですか？,Oh! Apakah kamu Produserku?
+0000000000000,プロデューサー,"ああ、今日から君をプロデュースさせてもらうことになったんだ
+よろしく頼むな","Ya, mulai hari ini aku yang akan memproduserimu.
+Aku mengandalkanmu, ya."
+1002001010030,灯織,"……風野灯織です
+こちらこそ、よろしくお願いします",...Namaku Hiori Kazano. Aku juga mengandalkanmu.
+0000000000000,プロデューサー,"（うーん……礼儀正しいが、どうも距離があるな……
+よし、ここは……！）","(Hm... Dia sopan, tapi terasa menjaga jarak...
+Baiklah, coba saja!)"
+0000000000000,プロデューサー,"レッスン、すごく頑張ってるみたいだし
+君は努力家なんだな","Kamu terlihat berusaha keras dengan latihanmu.
+Kamu pasti pekerja keras."
+1002001010040,灯織,……,......
+0000000000000,プロデューサー,（な、なんだ？　機嫌が悪くなったような……）,(Hah? Sepertinya suasana hatinya memburuk...)
+1002001010050,灯織,少し見ただけでわかるんですか？,Kamu bisa tahu hanya dengan sekilas melihat?
+0000000000000,プロデューサー,えっ？,Hah?
+1002001010060,灯織,"いえ、なんでもありません
+……レッスンに戻ります","Tidak, bukan apa-apa.
+...Aku kembali latihan."
+0000000000000,プロデューサー,（……行ってしまった）,(...Dia pergi.)
+1002001010070,灯織,アーアーアーアーアー♪,Ah-Ah-Ah-Ah-Ah-♪
+1002001010080,灯織,……もっとお腹に力を入れないと……,...Aku harus memberi lebih banyak tenaga dari perut.
+0000000000000,プロデューサー,"（一切手を抜かない姿勢……
+やっぱり、クールだけどすごく真面目な子だ）","(Dia tidak mengendurkan posturnya sama sekali...
+Dia memang gadis yang keren dan serius.)"
+0000000000000,プロデューサー,（よし、これからプロデュース頑張るぞ！）,"(Baiklah, aku akan berusaha sebaik mungkin memproduserinya!)"
+info,produce_events/100200002.json,
+Translator,,

@@ -1,0 +1,63 @@
+id,name,text,trans
+0000000000000,プロデューサー,──そうですか\nアイドルには興味ない、ですか……,"──Begitu ya.
+Kamu tidak tertarik jadi idol, ya..."
+0000000000000,プロデューサー,わかりました\nお時間取らせてすみません,"Baiklah.
+Maaf sudah mengganggu waktumu."
+0000000000000,プロデューサー,…………\nやっぱり、スカウトはなかなか難しいな,"......
+Ternyata mencari idol memang sulit."
+0000000000000,プロデューサー,素質を持っていそうな子が、必ずしも\nアイドルになりたいってわけじゃないしな……,"Meski kutemukan anak yang berbakat, bukan berarti
+semuanya ingin menjadi idol."
+0000000000000,プロデューサー,…………！,......!
+0000000000000,プロデューサー,……誰から……って、\n社長から！？,"...Dari siapa...?
+Direktur!?"
+0000000000000,プロデューサー,もしもし、はい……！,"Halo, ya...!"
+0000000000000,プロデューサー,えっ……────,Eh...────
+0000000000000,プロデューサー,あ、はい\n……了解しました、すぐに戻ります！,"Ah, baik...
+Siap, saya segera kembali!"
+0000000000000,プロデューサー,…………\n会わせたい人って……,"......
+Orang yang ingin dipertemukan denganku..."
+0000000000000,プロデューサー,──失礼します,──Permisi.
+0000000000000,プロデューサー,社長、会わせたい人がいるって\n一体──……,"Direktur, katanya ada orang yang ingin dipertemukan denganku.
+Sebenarnya siapa──......"
+1025001010010,？？？,天井社長なら外せない別件があるって\n事務所を出られたけど,"Kalau kamu mencari Direktur Amai, beliau ada urusan mendadak.
+Beliau sudah keluar kantor."
+0000000000000,プロデューサー,え…………\n君は確か……！,"Eh...
+Bukankah kamu...?"
+1025001010020,美琴,──緋田美琴\nよろしくね,"──Mikoto Aketa.
+Mohon bantuannya."
+0000000000000,プロデューサー,よ、よろしくお願いします……\nって、そうじゃなくて……！,"M-Mohon bantuannya juga...
+Tapi, lebih dari itu...!"
+0000000000000,プロデューサー,どうして、ここに……？,Kenapa kamu bisa ada di sini...?
+1025001010030,美琴,…………私、前に組んでいた\nユニットでの活動が終わって,"...Unit idol yang kubentuk sebelumnya
+sudah berhenti beraktivitas."
+1025001010040,美琴,それから所属していた事務所も退所して、\n新しい所属先を探していたの,"Setelah itu, aku keluar dari agensi lamaku.
+Aku sedang mencari agensi baru."
+1025001010050,美琴,だから、２８３プロの\nオーディションを受けたくて,"Makanya, aku ingin ikut audisi 283Pro."
+0000000000000,プロデューサー,えっ…………！,Oh...!
+1025001010060,美琴,問い合わせたら\n事務所に呼んでもらえたから,"Setelah bertanya-tanya, aku dipanggil ke kantor ini."
+1025001010070,美琴,ここでプロデューサーを待つようにって\n天井社長に言われたんだけど……,"Katanya di sini aku bisa bertemu Produser.
+Setidaknya, begitu kata Direktur Amai..."
+1025001010080,美琴,君がその、プロデューサー？,Mungkinkah kamu Produser itu?
+0000000000000,プロデューサー,は、はい\nプロデューサーをやらせてもらっていますが……,"I-Iya, aku memang produser, tapi..."
+1025001010090,美琴,そう、よかった\nそれで──……,"Begitu, bagus.
+Kalau begitu, langsung ke intinya──......"
+1025001010100,美琴,２８３プロでは、アイドルを所属させるにあたって\nどんなテストをしているの？,"Untuk menjadi idol di 283Pro,
+tes seperti apa yang harus dijalani?"
+1025001010110,美琴,ダンス？　歌？\nそれとも別の何か？,"Dance? Nyanyi?
+Atau hal lain?"
+1025001010120,美琴,一応、なんでも出来るように\n準備はしてきたつもり,"Pada dasarnya aku bisa melakukan apa saja.
+Aku sudah mempersiapkan diri untuk itu."
+0000000000000,プロデューサー,……………………\nわかりました,"......
+Baiklah."
+0000000000000,プロデューサー,そういうことなら、今からレッスン室で\n歌やダンスを見せてもらってもいいですか？,"Kalau begitu, bisa tolong tunjukkan nyanyian dan dance-mu
+untukku di ruang latihan?"
+1025001010130,美琴,もちろん\n今日はそのために来たんだから,"Tentu saja.
+Memang untuk itu aku datang hari ini."
+0000000000000,プロデューサー,よし、それなら移動しましょう\n……こちらへお願いします,"Baik, mari kita berangkat...
+Silakan lewat sini."
+1025001010140,美琴,──ねえ、プロデューサー,"──Hei, Produser."
+0000000000000,プロデューサー,うん？,Hm?
+1025001010150,美琴,私、アイドルになりたいの,Aku ingin menjadi idol.
+1025001010160,美琴,……死ぬほど,...Sampai rasanya mau mati.
+info,produce_events/102500002.json,
+Translator,,

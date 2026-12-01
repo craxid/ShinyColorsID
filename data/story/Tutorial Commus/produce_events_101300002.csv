@@ -1,0 +1,67 @@
+id,name,text,trans
+1901001010210,はづき,"プロデューサーさんが書類で合格を出した子ですけど……
+今の時間は、ダンスレッスン場にいるみたいですよ","Dia itu anak yang Produser nyatakan lulus lewat berkas...
+Tapi sepertinya sekarang dia lagi ada di studio tari."
+0000000000000,プロデューサー,"そうですか
+じゃあ、会いに行ってきます","Oh, begitu?
+Kalau begitu aku samperin dia ke sana."
+0000000000000,プロデューサー,"（……有栖川夏葉さん、か。いいところの
+お嬢様みたいだけど、いったいどんな子だろう……）","(...Natsuha Arisugawa, ya? Kelihatannya dia memang
+anak dari keluarga berada, tapi sebenarnya anak
+seperti apa dia...?)"
+1013001010010,夏葉,ワン、ツー、スリー、フォー！,"Satu, dua, tiga, empat!"
+0000000000000,プロデューサー,"（……すごい熱気だな
+邪魔するのも良くないし、このまま待っていよう）","(...Semangatnya luar biasa.
+Kalau aku ganggu malah jadi penghalang, jadi kutunggu
+saja di sini.)"
+1013001010020,夏葉,アナタが私のプロデューサーね？,"Kamu produserku, kan?"
+0000000000000,プロデューサー,ああ、君が有――,"Ah, kamu pasti Natsu──"
+1013001010030,夏葉,いい？　目指すならトップだけよ！,"Dengar ya. Yang kita incar cuma puncak tertinggi!
+Paham?"
+0000000000000,プロデューサー,……え、えーっと？,...E-Eh?
+1013001010040,夏葉,"あら、何を呆けているのかしら
+当然のことでしょう！","Astaga, kenapa bengong begitu?
+Itu kan sudah sewajarnya!"
+1013001010050,夏葉,"アイドルだろうとなんだろうと、
+世界一以外の目標はありえないわ！","Mau jadi idol atau apa pun, tidak ada target lain
+yang masuk akal selain jadi nomor satu di
+dunia!"
+1013001010060,夏葉,"アナタも私のプロデューサーなら
+そのつもりでいなさい！","Kamu produserku, jadi bersikaplah sesuai itu!"
+0000000000000,プロデューサー,"……わかった。じゃあ、そのために
+どうすればいいか、一緒に考えていこう","...Baiklah, aku mengerti. Kalau begitu, ayo kita bicarakan
+langkah kita ke depannya."
+1013001010070,夏葉,いいえ、その必要はないわ,"Tidak, itu tidak perlu."
+0000000000000,プロデューサー,どういうことだ？,Maksudmu?
+1013001010080,夏葉,"アイドルのプロデュースならアナタのほうが
+経験があるかもしれないけど","Soal memproduseri idol, mungkin kamu memang
+lebih berpengalaman."
+1013001010090,夏葉,"有栖川夏葉のプロデュースなら私のほうが
+経験が長いというだけの話よ","Tapi kalau soal aku, lain cerita.
+Tidak ada yang bisa mengurusku lebih baik daripada diriku sendiri."
+1013001010100,夏葉,"だからアナタは何も考えなくていいの
+全部私に任せておきなさい","Jadi kamu tidak perlu memikirkan apa-apa.
+Serahkan semuanya padaku."
+0000000000000,プロデューサー,"うーん……さすがにそういうわけにもいかないけど、
+君の意見はできるだけ取り入れていくことにしよう","Hmm... Memang tidak bisa begitu saja, tapi pendapatmu
+pasti akan kupertimbangkan sebisa mungkin."
+0000000000000,プロデューサー,"それと、君には『放課後クライマックスガールズ』という
+五人組ユニットで活動してもらうことになっているが……","Selain itu, kamu akan beraktivitas sebagai salah satu dari lima
+anggota unit ""Hokago Climax Girls""."
+1013001010110,夏葉,別にいいわよ,Tidak masalah.
+1013001010120,夏葉,"ソロだろうとユニットだろうと、
+私がトップを目指すことには変わりないもの","Mau solo atau unit, tekadku mengejar puncak
+tidak akan berubah."
+0000000000000,プロデューサー,"そうか
+じゃあ、これからよろしく頼むよ","Begitu ya.
+Kalau begitu, mohon kerja samanya mulai sekarang."
+1013001010130,夏葉,"ええ
+しっかり私についてきなさい、プロデューサー","Tentu. Ikuti aku baik-baik, Produser."
+0000000000000,プロデューサー,"（……清楚なお嬢様を想像してたけど、
+かなり芯の強い女の子なんだな）","(...Kubayangkan nona muda yang anggun dan sopan, tapi ternyata
+dia gadis yang sangat berpendirian kuat.)"
+0000000000000,プロデューサー,"（よし、この個性をなるべく活かしていけるよう
+頑張ってプロデュースしていこう）","(Baiklah, sebagai produsernya, aku akan berusaha sebaik mungkin
+memanfaatkan kepribadiannya yang unik itu.)"
+info,produce_events/101300002.json,
+Translator,,

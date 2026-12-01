@@ -1,0 +1,57 @@
+id,name,text,trans
+0000000000000,プロデューサー,"ふぅ……
+少し休憩するか","Fuh...
+Istirahat sebentar kali ya..."
+0000000000000,プロデューサー,"（さすがにそう簡単に、
+ピンとくる子は見つからないよなぁ……）","(Ternyata tidak gampang menemukan anak yang menjanjikan, ya...)"
+0000000000000,プロデューサー,"あのモニターに映ってるCM、最近よく見るなぁ
+人気のアイドルだけあって、歌もダンスも本格的だな","Iklan di layar itu lagi-lagi yang kemarin sering muncul.
+Idol populer memang beda, nyanyi dan tarinya
+benar-benar profesional."
+1017001010010,？？？,よっ……ほっ……っと,Hup... hah... hup...
+0000000000000,プロデューサー,よし……そろそろ行こう──,Yosh... Aku pergi dulu deh──
+1017001010020,？？？,──ここは……こう？──,──Bagian ini... begini?──
+0000000000000,プロデューサー,"（あの子、さっきから踊ってるな……
+ん？　でもあのダンス……！）","(Anak itu dari tadi menari terus...
+Hmm? Tapi tarian itu...!)"
+1017001010030,？？？,──っと……うん、決まった！,"...Hup! ...Nah, pas!"
+0000000000000,プロデューサー,君、ちょっといいかな？,"Permisi, boleh minta waktunya sebentar?"
+1017001010040,？？？,？　わたしっすか？,Eh? Aku?
+0000000000000,プロデューサー,"ああ、さっきのダンスって、
+モニターで流れてたCMのやつだよね？　練習してたの？","Tarian yang barusan kamu lakukan itu, yang dari iklan
+di monitor tadi, kan? Kamu lagi latihan?"
+1017001010050,？？？,"ううん、ちょっとやってみただけっすよ
+見てたら楽しそうだったんで！","Bukan, cuma nyoba-nyoba aja kok.
+Kelihatannya seru sih!"
+0000000000000,プロデューサー,"え？　それってつまり……
+その場で見て、マネしてみたってことなのか？","Hah? Jadi maksudnya... kamu barusan menirunya
+begitu saja cuma dengan melihatnya?"
+1017001010060,？？？,はいっす！,Iya!
+0000000000000,プロデューサー,"（……簡単に言ってのけたけど、
+この子、すごいことをしている自覚はないのか……）","(...Dia bilang begitu seolah biasa saja, tapi sepertinya
+dia tidak sadar betapa luar biasanya itu...)"
+0000000000000,プロデューサー,（もしかしたら……とんでもない才能を持ってるのかも）,(Jangan-jangan... dia punya bakat yang luar biasa?)
+1017001010070,？？？,～♪,♪Hmm-hmm-hmmmm♪
+0000000000000,プロデューサー,実は俺、こういうものなんだ,"Sebenarnya, terimalah ini dariku."
+1017001010080,？？？,……,.......
+1017001010090,？？？,『プロデューサー』……っすか？,"Kamu seorang ""produser""...?"
+0000000000000,プロデューサー,"ああ、アイドルのプロデュースをしてるんだ
+君、もし良かったらアイドルになってみないか？","Iya, aku produser idol. Kalau kamu mau,
+maukah kamu jadi idol?"
+1017001010100,？？？,アイドルって、どんなことするんすか？,Idol itu ngapain aja sih?
+0000000000000,プロデューサー,"さっき君がマネをしてた女の子のように
+ダンスしたり、歌を歌ったりするんだ","Nyanyi dan menari, seperti anak yang barusan
+kamu tirukan itu."
+0000000000000,プロデューサー,他には──,Selain itu juga──
+0000000000000,プロデューサー,──といった具合だね,──Kurang lebih begitulah.
+1017001010110,？？？,……！,Ooooh!
+1017001010120,？？？,"面白そーっす！
+わたし、アイドルやってみたいっす！","Kedengarannya seru!
+Aku mau coba jadi idol!"
+0000000000000,プロデューサー,"そ、そうか！　ありがとう！
+これからよろしく！","Be-Begitu ya! Terima kasih!
+Mulai sekarang mohon kerja samanya!"
+1017001010130,あさひ,"はい！　わたし、芹沢あさひっす！
+よろしくっす！",Siap! Aku Asahi Serizawa. Salam kenal!
+info,produce_events/101700002.json,
+Translator,,
