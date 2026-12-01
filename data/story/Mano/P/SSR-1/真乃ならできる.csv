@@ -1,0 +1,173 @@
+id,name,text,trans
+0000000000000,プロデューサー,"（……ん？　あそこにいるのは真乃と
+……誰だ？）",(......Hm? Itu Mano dan... siapa orang satunya?)
+2001004020010,真乃,"……は、はい。そうです。その先を右に、曲がって……
+ほわっ！？　い、いえいえ。それではお気をつけて……","......I-Iya. Betul. Lalu belok kanan...
+Howa!? B-Bukan, bukan begitu. 
+Kalau begitu, hati-hati di jalan ya..."
+2001004020020,真乃,……ふう,......Fiuh.
+0000000000000,プロデューサー,真乃、どうしたの？,"Hei, ada apa, Mano?"
+2001004020030,真乃,はいっ……！,I-Iya...!
+0000000000000,プロデューサー,うわっ！？,Wah...!?
+2001004020040,真乃,"あ……プロデューサーさんでしたか
+ほわぁ……","Oh... Ternyata kamu, Produser...
+Howa..."
+0000000000000,プロデューサー,"大丈夫？
+さっきまで話してた人は……？","Kamu baik-baik saja?
+Tadi kamu bicara dengan siapa...?"
+2001004020050,真乃,"さっきの人には、道を聞かれたんです
+この先の、郵便局に行きたかったそうで……","Dia menanyakan arah kepadaku. Sepertinya dia
+ingin pergi ke kantor pos yang sedikit lebih jauh
+ke arah sana..."
+2001004020060,真乃,"でも私、あんまり上手に教えられませんでした
+あの人が、迷子になったらどうしましょう……","Tapi kurasa aku tidak berhasil menjelaskannya dengan baik...
+Bagaimana kalau dia tersesat...?"
+0000000000000,プロデューサー,そうか、それで心配そうな顔をしてたのか,"Begitu rupanya, itu menjelaskan raut wajah khawatir
+di wajahmu."
+0000000000000,プロデューサー,"ちょっとだけ会話が聞こえてたけど、
+真乃はちゃんと説明できてたよ。充分伝わったと思う","Yah, aku hanya mendengar sebagian percakapannya, tapi kamu
+menjelaskannya dengan cukup baik. Kurasa dia mengerti
+maksudmu dengan baik."
+2001004020070,真乃,"ほわ～よかったです
+安心しましたっ",Howa... Syukurlah.
+2001004020080,真乃,"急に道を聞かれたから、
+私、びっくりしちゃって……","Aku agak kaget saat seseorang tiba-tiba datang menanyakan
+arah..."
+2001004020090,真乃,"もっと落ち着いて、わかりやすくお伝えできたら
+良かったんですけど……","Seandainya aku bisa tetap tenang dan menjelaskannya kepadanya
+lebih jelas..."
+0000000000000,プロデューサー,"そういう心配ってあるよな
+でも突然のことなら仕方ないよ","Oh, iya, aku juga begitu. Tapi tidak banyak
+yang bisa dilakukan kalau itu terjadi secara tak terduga."
+2001004020100,真乃,"……はい
+私って、急にお話がくるとあわあわしちゃうんです","......Iya. Aku selalu panik kalau seseorang tiba-tiba
+mengajakku bicara."
+2001004020110,真乃,もっと上手にお話できたらって思うんですけど……,"Seandainya aku bisa lebih baik dalam berbicara dengan orang lain
+entah bagaimana..."
+0000000000000,プロデューサー,だったら、話す練習でもしてみるか？,"Kalau begitu, bagaimana kalau kita coba berlatih?"
+0000000000000,プロデューサー,"それじゃあ、
+急に話を振られた時の練習を始めてみようか","Baiklah, ayo kita lakukan ini. Kita akan berlatih apa yang harus dilakukan
+saat seseorang tiba-tiba mengajak bicara."
+0000000000000,プロデューサー,俺が話を振るからそれに応えてみて,"Aku akan melemparkan pertanyaan kepadamu, kamu coba menjawabnya."
+2001004020120,真乃,"は、はいっ
+よろしくお願いしますっ……","B-Baiklah...!
+Akan kucoba...!"
+0000000000000,プロデューサー,"（そこまで緊張しなくても……
+何か真乃がリラックスして応えられる話題を……）","(Tidak perlu tegang seperti itu...
+Aku harus memikirkan topik yang nyaman dibicarakan
+Mano...)"
+select,,"お出かけが好き
+なんだって？","Katanya kamu
+suka berada
+di luar ruangan?"
+select,,植物に詳しいんだって？,"Katanya kamu
+banyak tahu
+tentang tanaman?"
+select,,"どんな公園が
+好きなんだ？","Taman seperti apa
+yang kamu
+sukai?"
+0000000000000,プロデューサー,お出かけが好きなんだって？,Katanya kamu suka berada di luar ruangan?
+2001004020130,真乃,"……はい。お日様の光を浴びながら、
+お散歩するのが好きです","......Iya, benar. Aku senang berjalan-jalan, berjemur di bawah
+sinar matahari."
+0000000000000,プロデューサー,歩いていくなら……やっぱり公園とかか？,"Saat kamu pergi berjalan-jalan... kamu pergi ke taman
+atau semacamnya?"
+2001004020140,真乃,"はいっ、公園は大好きでよく行きます
+でも、街に行って、お買い物するのも好きです","Iya, aku sering pergi ke taman, aku sangat menyukainya di sana.
+Tapi aku juga senang berbelanja di kota."
+2001004020150,真乃,"全然知らないところへ行って、商店街を回ったりするのも
+初めて見るものがあったりで、とっても楽しいんです","Juga sangat menyenangkan pergi ke tempat yang belum pernah kudatangi
+sebelumnya, dan menjelajahi jalan-jalan pertokoan.
+Selalu ada hal baru untuk ditemukan."
+0000000000000,プロデューサー,そうか、真乃はいろんなところに行ってるんだな,"Begitu ya. Kamu mengunjungi banyak tempat berbeda, ya?"
+2001004020160,真乃,"はい。お散歩してたら、いつの間にか
+遠くまでお出かけしちゃってることが多いんです","Iya, aku hanya pergi jalan-jalan, dan sebelum kusadari aku
+berakhir di tempat yang cukup jauh. Itu sering terjadi."
+0000000000000,プロデューサー,それは、真乃の良いところだね,"Kurasa itu salah satu kelebihanmu, Mano."
+0000000000000,プロデューサー,"アイドルは、仕事を通していろんな場所に行けるんだ
+真乃なら、アイドルの仕事を楽しんでいけるね","Lagipula, idol bisa pergi ke berbagai tempat untuk
+pekerjaan mereka. Jadi itu akan memudahkanmu menikmati
+pekerjaanmu sebagai idol."
+2001004020170,真乃,"私の好きなお散歩みたいに、アイドルの仕事を楽しむ……
+私、とってもわくわくしてきました","Menikmati pekerjaanku sebagai idol sama seperti aku menikmati
+jalan-jalan santai... Aku mulai merasa sangat bersemangat
+soal itu sekarang!"
+2001004020180,真乃,"私がこれからどこまで進んでいけるか、
+まだよくわかりませんけど……","Aku masih tidak tahu sejauh mana aku bisa melangkah, tapi..."
+2001004020190,真乃,"素敵な場所に行けるように、頑張りますねっ
+むんっ","Aku akan berusaha sebaik mungkin, berharap bisa mengunjungi
+tempat-tempat indah! Mun!"
+0000000000000,プロデューサー,植物に詳しいんだって？,Katanya kamu banyak tahu tentang tanaman?
+2001004020200,真乃,"はい。道の端っこにある樹や、お花を見て回ってます
+季節が変わったら咲く花も変わって、面白いです","Benar. Aku sering berjalan-jalan melihat bunga,
+atau pohon-pohon di pinggir jalan. Bunganya
+berubah mengikuti musim, jadi tidak pernah membosankan."
+2001004020210,真乃,後は……山に咲いているお花を見にいったりもします,"Selain itu... aku kadang pergi melihat bunga
+yang tumbuh di pegunungan."
+0000000000000,プロデューサー,"山にも行くんだ？
+結構行動力あるんだな","Kamu bahkan pergi ke pegunungan?
+Petualang juga, ya."
+2001004020220,真乃,"外に出ていろんなものを見て回るのが好きなんです
+ふふっ、私……山菜にもくわしいんですよっ","Aku hanya senang berada di luar dan melihat banyak
+hal berbeda. Hihihi.. Aku sebenarnya juga cukup banyak tahu
+tentang tanaman liar yang bisa dimakan, lho!"
+2001004020230,真乃,"山菜を使ったお料理も好きで、よく美味しく頂くんです
+心がとってもあったかくなって……ほわほわ～ってなります","Aku juga suka masakan dari bahan itu. Aku sering memakannya, selalu jadi
+hidangan istimewa! Itu benar-benar menghangatkan hatiku...
+Nyaman sekali～!"
+0000000000000,プロデューサー,山菜を使った料理か……本当に美味しそうだ,"Hidangan dari tanaman liar... itu memang terdengar
+enak sekali."
+2001004020240,真乃,"はいっ
+そうだ、今度作ったとき事務所に持ってきますね","Memang! Oh, aku tahu!
+Lain kali aku membuatnya akan kubawakan ke kantor,
+ya?"
+2001004020250,真乃,"みんなにも食べてもらえたらなぁ……
+山菜のかき揚げは……アツアツのほうがいいし……","Aku ingin semua orang mencobanya juga... Tapi kalau
+menggorengnya dengan adonan tepung... lebih enak kalau masih panas..."
+2001004020260,真乃,"山菜の……おにぎりなら？　それならいいかも
+頑張って作りますね、むんっ","Bagaimana kalau... onigiri? Itu mungkin bisa.
+Aku akan coba membuatnya. Mun!"
+0000000000000,プロデューサー,"そんなことまで考えてくれて、ありがとうな
+真乃の手作り、楽しみに待ってるよ","Terima kasih! Kamu memikirkannya dengan sungguh-sungguh.
+Aku akan menantikan untuk mencoba onigiri
+buatanmu."
+0000000000000,プロデューサー,どんな公園が好きなんだ？,Taman seperti apa yang kamu sukai?
+2001004020270,真乃,"ほわっ
+それは、難しい質問ですね……む～ん……","Howa!
+Itu pertanyaan yang sulit... Hmm～......"
+2001004020280,真乃,"あのおっきな公園も気持ちがいいですし……
+あ、すぐ近くの自然公園も……","Taman besar itu tempat yang menenangkan, jadi...
+Ah, dan taman alam di dekat sini juga cukup..."
+0000000000000,プロデューサー,（悩ませすぎてしまったか……？）,(Apa pertanyaan itu terlalu sulit...?)
+2001004020290,真乃,"……あっ、今一番のお気に入りは、
+事務所のすぐ近くにある、いつもの公園ですっ","......Oh, tapi taman favoritku saat ini adalah tempat biasaku
+tepat di dekat kantor!"
+2001004020300,真乃,"ちょっと疲れちゃったときも、
+あの公園に行けば元気になれるんです","Kapan pun aku merasa sedikit lelah, aku bisa pergi ke sana untuk
+mengisi ulang energiku."
+0000000000000,プロデューサー,それが、真乃の元気の源なんだな,"Jadi taman itu sumber energimu, ya."
+2001004020310,真乃,"はいっ
+お話してたら、今日も行きたくなってきました","Iya, benar! Aku mulai merasa ingin pergi ke sana lagi
+hari ini, hanya dari membicarakannya."
+2001004020320,真乃,"あ……こんなにのんびりお話ししてたら、
+上手にお話しする練習にはなりませんよね……？","Ehm... percakapan santai seperti ini tidak akan benar-benar
+membantuku jadi lebih baik dalam berbicara dengan orang, kan?"
+0000000000000,プロデューサー,"いいや、真乃は考え迷いながらも、
+ちゃんと終わり方の用意された話をした","Oh, tapi akan membantu. Apa yang kamu katakan barusan punya
+awal dan akhir yang jelas, bahkan saat kamu masih
+memikirkan jawabannya."
+0000000000000,プロデューサー,"一生懸命に話をしようとする真乃は……
+アイドルとして、いいＭＣができるんじゃないかな","Aku bisa melihat kamu memikirkan dengan sungguh-sungguh apa
+yang kamu katakan. Kamu akan jadi MC yang bagus sebagai idol."
+2001004020330,真乃,"ほわ、ＭＣ……
+私にできるでしょうか……？","Howa... MC...
+Menurutmu aku bisa melakukannya...?"
+0000000000000,プロデューサー,"うん、大丈夫
+真乃ならできるって、俺は信じてるよ","Iya, kamu akan baik-baik saja.
+Aku yakin kamu punya kemampuan itu."
+2001004020340,真乃,"じゃあ私、これからも勉強して、
+楽しいお話ができるアイドルになりますねっ","Baiklah, kalau begitu aku akan memastikan untuk banyak berlatih
+dan menjadi idol yang menarik untuk didengarkan!"
+info,produce_events/200100402.json,
+Translator,Pluie,

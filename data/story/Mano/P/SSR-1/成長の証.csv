@@ -1,0 +1,169 @@
+id,name,text,trans
+0000000000000,プロデューサー,"あれ？　まだいたのか、真乃
+もう遅いぞ？","Hah? Masih di sini, Mano?
+Sudah malam, lho."
+2001004030010,真乃,"あ、プロデューサーさん……
+ほわっ、もうこんな時間だったんですね","Oh, Produser...
+Howa... sudah semalam ini?"
+0000000000000,プロデューサー,"写真を見てたんだ？
+それは……この間撮った、宣材写真か","Kamu sedang melihat foto-foto itu?
+Ah, bukankah itu foto promosi yang kita ambil belum
+lama ini?"
+2001004030020,真乃,"はい。撮った後にも見せてもらいましたが
+もう一度、見てみたくなったんです","Iya. Mereka membiarkanku melihatnya sesudah pemotretan,
+tapi aku ingin melihatnya lagi dengan baik."
+2001004030030,真乃,"ずっと前に撮った写真よりも、
+自然な笑顔になってる気がします","Dibandingkan foto yang kita ambil dulu sekali, rasanya
+aku tersenyum lebih alami di foto ini."
+0000000000000,プロデューサー,"うん、
+かわいく撮れてる",Tentu saja. Terlihat imut.
+2001004030040,真乃,"ほわっ！
+か、かわいい……","Howa!
+I-Imut..."
+0000000000000,プロデューサー,"ん？
+そんなに驚くのか？","Hm?
+Apa itu mengejutkanmu?"
+0000000000000,プロデューサー,"いつもカメラマンさんやファンに、
+かわいいって言ってもらってるだろ？","Bukankah juru kamera dan penggemarmu selalu menyebutmu imut
+sepanjang waktu?"
+2001004030050,真乃,そ、それは……そうですけど,"Y-Yah, memang sih... tapi..."
+2001004030060,真乃,"他の方からかわいいって言われるのと、
+プロデューサーさんが言ってくれるのじゃ、違います……","Ada bedanya antara orang lain yang mengatakannya
+dengan kamu yang mengatakannya..."
+2001004030070,真乃,"プロデューサーさんはいつも、
+いい感じに撮れてるな、みたいな言い方ですから……","Kamu biasanya hanya bilang foto-fotonya ""hasilnya bagus"",
+atau semacamnya..."
+0000000000000,プロデューサー,"そうなのか
+じゃあ、これからはもっとかわいいって言っていこうか","Begitukah? Kalau begitu aku harus memastikan untuk memakai
+kata ""imut"" lebih sering mulai sekarang."
+2001004030080,真乃,"ほわわっ
+いえ、そんなにいつも言ってもらわなくても！","Howawa!
+Tidak, kamu tidak harus mengatakannya setiap saat...!"
+0000000000000,プロデューサー,"そうなんだ？
+まぁでも、かわいいのはかわいいからなぁ","Kalau kamu bilang begitu.
+Tapi yah, yang imut ya imut. Mau bagaimana lagi."
+2001004030090,真乃,ほわわ……,Howawa...
+0000000000000,真乃,"あの……
+じゃあ、どの写真がよく撮れてると思いますか？","Ehm... Kalau begitu foto mana yang menurutmu
+hasilnya paling bagus?"
+select,,優しく微笑んでいる写真,"Yang dengan
+senyum lembut."
+select,,ウインクしている写真,"Yang saat
+kamu mengedip
+ke kamera."
+select,,ほわっとした顔の写真,"Yang dengan
+ekspresi
+melamun."
+0000000000000,プロデューサー,優しく微笑んでいる写真,Yang dengan senyum lembut.
+2001004030110,真乃,"これ……あまりアイドルらしくない笑い方のような……？
+他のアイドルの方はもっと、笑顔がまぶしい感じです","Yang itu...? Rasanya itu bukan senyum yang terlalu khas idol...
+Idol lain sepertinya punya senyum yang lebih bersinar
+entah bagaimana."
+0000000000000,プロデューサー,"そうかな？
+これが一番真乃らしく撮れてると思うよ","Begitu menurutmu?
+Kurasa yang ini yang paling terasa seperti Mano."
+0000000000000,プロデューサー,"写真を見た人が、つられて優しい気持ちになって
+穏やかな笑顔になれるような力がある","Ada semacam kekuatan pada foto ini. Ini
+jenis senyum menular yang akan membuat siapa pun
+yang melihatnya merasa rileks."
+2001004030120,真乃,"ほわ……もしそうなってくれるならすごくうれしいですっ
+ありがとうございます、プロデューサーさん","Howa... kalau memang punya kekuatan itu, itu akan membuatku
+sangat senang. Terima kasih, Produser."
+2001004030130,真乃,"……あの、
+この写真、私がもらっても良いですか？","......Ehm, bolehkah aku memiliki foto ini?"
+0000000000000,プロデューサー,いいよ。写真のデータは残ってるしね,Tentu. Lagipula kita masih punya salinan digitalnya.
+2001004030140,真乃,わあ、ありがとうございます,"Oh, terima kasih banyak!"
+2001004030150,真乃,"それじゃあ……あの……
+もしこれ、よかったら……","Kalau begitu... ehm...
+Kalau tidak keberatan, maukah kamu..."
+0000000000000,プロデューサー,え……俺にくれるのか？,Hah... kamu memberikannya kepadaku?
+2001004030160,真乃,"はい、いつも頑張ってくれて、
+大変そうなプロデューサーさんが……","Iya. Kamu selalu bekerja sangat keras, Produser.
+Sepertinya melelahkan, jadi..."
+2001004030170,真乃,少しでも笑顔になってくれたらって思って……,"Ini tidak seberapa, tapi kalau ini bisa membuat
+wajahmu tersenyum..."
+0000000000000,プロデューサー,"そうか
+俺は、真乃からいつも元気をもらってるんだけどな","Ah, aku mengerti. Padahal kamu sudah menyemangatiku setiap
+hari, lho."
+0000000000000,プロデューサー,"でも……うん、もらっておくよ
+ありがとう","Tapi... ya, kurasa akan kusimpan ini.
+Terima kasih."
+2001004030180,真乃,"はい。これからもいい笑顔を撮ってもらえるように、
+私、頑張りますね","Sama-sama. Aku akan memastikan menyiapkan senyum terbaikku
+untuk pemotretan berikutnya juga, ya?"
+0000000000000,プロデューサー,ウインクしている写真,Yang saat kamu mengedip ke kamera.
+2001004030190,真乃,こ、これですか！？,Y-Yang ini!?
+2001004030200,真乃,"この写真は、その……
+カメラマンさんに思い切ってみてって言われて……","Yang itu... ehm...
+Itu saat fotografer menyuruhku mencoba
+sesuatu yang lebih berani..."
+2001004030210,真乃,"わ、私じゃないみたいで……
+恥ずかしいです……",I-Ini memalukan. Rasanya seperti bukan aku...
+0000000000000,プロデューサー,"そんなことないよ、
+これも真乃で間違いない","Ayolah, jangan bilang begitu.
+Itu jelas-jelas kamu."
+0000000000000,プロデューサー,新しい真乃の魅力が、よく出ているよ,"Memang, ini sisi barumu, tapi itu terlihat cocok untukmu."
+2001004030220,真乃,本当……ですか？,Apa kamu benar-benar... bersungguh-sungguh?
+0000000000000,プロデューサー,改めてこの写真を見て、どう思う？,Coba lihat lagi foto ini. Bagaimana menurutmu?
+2001004030230,真乃,"最初は、私らしくないんじゃないかなって
+感じてました","Awalnya, aku merasa itu mungkin bukan
+gayaku..."
+2001004030240,真乃,"でも、プロデューサーさんに言われてみると、
+私もこんな表情ができるようになったんだなって……","Tapi sesudah mendengar perkataanmu...
+Kurasa aku sudah belajar untuk bisa terlihat seperti itu juga..."
+2001004030250,真乃,そんなふうに思えてきました,Begitulah pandanganku sekarang.
+2001004030260,真乃,"この写真、いただいてもいいですか？
+今のプロデューサーさんの言葉、忘れずにいたいんです","Bolehkah aku menyimpan foto ini?
+Aku tidak ingin melupakan apa yang baru kamu katakan."
+0000000000000,プロデューサー,うん。データはあるし、持っていくといいよ,"Tentu. Datanya ada pada kami, jadi kamu bisa
+membawanya."
+2001004030270,真乃,"ありがとうございます
+新しい私、これからもっと出せるように頑張りますねっ","Terima kasih.
+Aku akan berusaha menunjukkan lebih banyak sisi baruku ini."
+0000000000000,プロデューサー,ほわっとした顔の写真,Yang dengan ekspresi melamun.
+2001004030280,真乃,"これは……自分では、あまり良いとは思ってませんでした
+なんだか力が抜けすぎてる気がして……","Yang itu...? Aku sendiri tidak menganggapnya bagus.
+Entah bagaimana itu membuatku terlihat agak terlalu santai..."
+2001004030290,真乃,"最初の頃から
+成長してないように思えてしまいます","Melihatnya, rasanya aku belum benar-benar bertumbuh
+sama sekali sejak aku mulai."
+0000000000000,プロデューサー,"そうかな？
+よし、少し待ってて","Benarkah?
+Baiklah, tunggu sebentar..."
+0000000000000,プロデューサー,"最初の頃に撮った写真を持ってきたよ
+さっきの写真と並べてみよう","Ini, kutemukan foto dari pemotretan pertamamu.
+Ayo kita letakkan di samping foto yang baru kita bicarakan
+tadi."
+2001004030300,真乃,やっぱり前とは変わってないような……,Aku tetap tidak melihat banyak perbedaan...
+0000000000000,プロデューサー,"もっとよく見て？
+同じような表情でも、今の写真の方が輝けてるよ","Perhatikan lebih dekat. Meski jenis ekspresinya sama,
+foto yang lebih baru punya lebih banyak
+kilau di dalamnya."
+2001004030310,真乃,"そう言われてみればそんなふうにも……？
+私、成長できてるんでしょうか？","Kalau kamu bilang begitu, mungkin memang agak begitu...?
+Apa menurutmu aku sudah bertumbuh?"
+0000000000000,プロデューサー,"今の写真も前の写真も、真乃らしい１枚だね
+だけど、今の真乃の方が――","Kedua foto ini menangkap dirimu dengan sangat baik.
+Tapi yang baru jelas――"
+0000000000000,プロデューサー,アイドルとして、魅力的だと思うよ,Menunjukkan lebih banyak pesona khas idol.
+2001004030320,真乃,"ほわ……プロデューサーさんに、そう言ってもらえると
+……とてもうれしいですっ","Howa...
+Mendengarmu mengatakan itu... membuatku sangat senang!"
+2001004030330,真乃,"私、アイドルになって……
+もっと、もっと自分を変えたいって思っていて……","Sejak aku menjadi idol...
+Aku merasa lebih kuat lagi ingin mengubah
+diriku..."
+2001004030340,真乃,"あの、この写真、２枚ともいただいていいですか？
+変われてるっていつでも確かめられるようにしたいんです","Ehm, bolehkah aku menyimpan kedua foto
+ini? Dengan begitu, aku bisa kembali mengeceknya
+kapan pun aku tidak yakin apakah aku benar-benar berubah."
+0000000000000,プロデューサー,"うん、いいよ
+これからも、真乃はどんどん成長していくからな","Iya, tidak masalah.
+Karena aku yakin kamu akan terus bertumbuh."
+2001004030350,真乃,"プロデューサーさんと一緒なら……
+どこまでも頑張れそうです","Selama ada kamu bersamaku... rasanya tidak ada batas untuk
+ke mana kita bisa pergi."
+2001004030360,真乃,"ありがとうございます
+プロデューサーさんっ","Terima kasih banyak, Produser."
+info,produce_events/200100403.json,
+Translator,Pluie,

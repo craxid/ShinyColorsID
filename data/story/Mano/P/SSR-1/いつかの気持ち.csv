@@ -1,0 +1,168 @@
+id,name,text,trans
+0000000000000,プロデューサー,"よし、今日の撮影は終わりだ
+真乃、お疲れ様","Baiklah, pemotretan hari ini selesai.
+Kerja bagus, Mano."
+2001004040010,真乃,はい、今日は屋外の撮影だったので楽しかったです,"Terima kasih. Aku cukup menikmatinya, apalagi karena kita
+pemotretan di luar ruangan hari ini."
+0000000000000,プロデューサー,"じゃあ、今日はレッスンも仕事も終わりだから、
+早めに帰って休むといいよ","Kamu sudah tidak ada Latihan atau Pekerjaan lagi hari ini, jadi
+kamu bisa pulang lebih awal dan beristirahat."
+2001004040020,真乃,"はいっ
+……でもその","Baik!
+......Tapi, ehm..."
+0000000000000,プロデューサー,ん？　どうしたんだ？,Hm? Ada apa?
+2001004040030,真乃,"今日はとってもいいお天気なので、
+まだお日様の下にいて身体を動かしたくて……","Cuaca hari ini sangat cerah, aku ingin mendapat sedikit
+lebih banyak sinar matahari dan bergerak..."
+2001004040040,真乃,だから、まだ帰らずにお出かけしてもいいですか？,"Apa boleh mampir sebentar dulu, sebelum pulang?"
+0000000000000,プロデューサー,"そうか
+……うん、それくらいはいいんじゃないか","Begitu ya...
+Yah, kurasa tidak ada salahnya."
+2001004040050,真乃,"ありがとうございます
+じゃあ、行きましょう","Terima kasih.
+Kalau begitu, ayo pergi."
+0000000000000,プロデューサー,……ん？　俺もか？,....Hm? Aku ikut denganmu?
+2001004040060,真乃,"ほわ……
+そうでした、私ってば勝手に……","Howa...
+Maaf, aku asal mengira saja..."
+2001004040070,真乃,"ほわわ……プロデューサーさんと一緒にいることが
+増えたから、つい勝手な思い込みを……","Howawa... akhir-akhir ini kita sering menghabiskan waktu bersama,
+aku jadi asal mengira bahwa kamu..."
+2001004040080,真乃,"いつも一緒にいるものだって思ってしまうなんて
+私ってば……私ってば……","Aku tidak boleh menganggap wajar bahwa kamu
+selalu bersamaku. Aku ini kenapa, sih..."
+0000000000000,プロデューサー,"ああ、そういうことか
+じゃあ、これから一緒に出かけよう","Aah, begitu maksudnya. Baiklah, ayo pergi ke suatu tempat
+bersama sekarang."
+2001004040090,真乃,"え、いいんですか……
+本当はお忙しいんですよね？","A-Apa tidak apa-apa...?
+Jadwalmu padat, kan...?"
+0000000000000,プロデューサー,"いつでもできる事務仕事だけだよ
+どこか行きたいところあるかな？","Tidak, cuma pekerjaan administrasi yang bisa kulakukan kapan saja.
+Ada tempat tertentu yang ingin kamu datangi?"
+2001004040100,真乃,"ありがとうございますっ
+えっと、プロデューサーさんはどこがいいと思いますか？","Terima kasih banyak!
+Ehm, menurutmu kita ke mana, Produser?"
+select,,公園にしよう,"Ayo pergi ke
+taman."
+select,,"ショッピングモールに
+しよう","Ayo kita pergi
+ke
+mal saja."
+select,,デパートの屋上にしよう,"Ayo naik ke
+atap
+department store."
+0000000000000,プロデューサー,公園にしよう,Ayo pergi ke taman.
+0000000000000,プロデューサー,って思ったけど、歩くには距離があったかな,"...itu yang kupikirkan, tapi ternyata jaraknya cukup
+jauh untuk berjalan kaki."
+2001004040110,真乃,"私なら平気です
+たくさんお散歩して、お日様から元気をもらえました","Aku tidak keberatan. Berjalan di bawah matahari memberiku banyak
+semangat."
+0000000000000,プロデューサー,"それならよかった
+……お、鳩が集まってきた","Syukurlah kalau begitu.
+......Ah, dan itu para merpatinya."
+2001004040120,真乃,"ふふ……こんにちは、鳩さんたち
+みんなも元気そうだね","Hihihi... Halo, merpati-merpati yang manis. Kalian semua terlihat sehat
+hari ini, ya!"
+0000000000000,プロデューサー,じゃあ、鳩と一緒にあっちのベンチで休もうか,"Bagaimana kalau kita berhenti dan beristirahat di bangku di sana,
+bersama para merpati?"
+0000000000000,プロデューサー,"公園でのんびりするのもいいもんだな
+真乃がよく公園へ行くのもわかる気がする","Bersantai di taman seperti ini ternyata menyenangkan. Aku jadi
+mengerti kenapa kamu sering datang ke sini."
+2001004040130,真乃,"今日は特に、プロデューサーさんがいてくれて
+安らげます……","Hari ini terasa lebih menenangkan, karena kamu juga ada
+di sini."
+0000000000000,プロデューサー,"そうなのか？
+なら、時々一緒に公園に来ようか？","Begitu menurutmu? Kalau begitu, sesekali aku akan menemanimu
+ke taman, ya?"
+2001004040140,真乃,"本当ですか……
+とてもうれしいです……","Kamu mau...?
+Aku akan sangat senang..."
+0000000000000,プロデューサー,"大丈夫か、真乃？
+眠そうな声してるけど","Kamu baik-baik saja, Mano?
+Suaramu terdengar agak mengantuk."
+0000000000000,プロデューサー,（おっと……）,(Ah...)
+2001004040150,真乃,すう……すう……,......
+0000000000000,プロデューサー,"（寝てしまったか
+お疲れ様、真乃……）","(Sepertinya dia tertidur...
+Hari yang melelahkan, ya, Mano...?)"
+0000000000000,プロデューサー,ショッピングモールにしよう,Ayo kita pergi ke mal.
+2001004040160,真乃,"とても素敵です
+この辺りはかわいいお店がいっぱいあるんですよ","Daerah ini indah sekali.
+Ada banyak toko kecil yang lucu di sekitar sini."
+0000000000000,プロデューサー,買い物にはよく来るんだ？,Kamu sering berbelanja?
+2001004040170,真乃,"はいっ。お洋服を見たり、鳥さんの小物を見たり……
+いろいろなお店を、ゆっくり回るのが好きです","Iya. Aku pergi melihat pakaian baru, atau aksesori burung
+yang lucu... Aku senang meluangkan waktuku untuk mengunjungi banyak
+toko yang berbeda."
+0000000000000,プロデューサー,"そうか
+じゃあ今日は、真乃の買い物に付き合うぞ","Begitu ya. Kalau begitu, hari ini aku akan menemanimu
+berbelanja."
+2001004040180,真乃,"え、でも……
+私のお買い物は、とっても時間がかかっちゃいますよ？","Hah, tapi... Apa tidak apa-apa?
+Kalau aku berbelanja, itu memakan waktu sangat lama."
+2001004040190,真乃,"だから私、お買い物する時はいつもひとりなんです
+誰かと一緒だと、お待たせしちゃうのが気になって……","Karena itu aku selalu berbelanja sendirian. Kalau ada orang lain
+bersamaku, aku merasa tidak enak membuat mereka menunggu..."
+0000000000000,プロデューサー,"そうなんだ？
+最近はどうかな？",Benarkah? Bagaimana dengan akhir-akhir ini?
+2001004040200,真乃,ほわ……？,Howa...?
+0000000000000,プロデューサー,"アイドルになってから、仲間が増えただろ
+事務所のみんなと買い物に行ったりはしないのか？","Kamu sudah punya teman baru sejak menjadi idol,
+kan? Kamu tidak pergi berbelanja dengan teman-teman lain
+dari kantor?"
+2001004040210,真乃,"あ、そういえば……
+時々、めぐるちゃんに誘ってもらえるようになりました","Ah, kalau kamu bilang begitu...
+Kadang-kadang, Meguru mengajakku pergi bersamanya."
+2001004040220,真乃,"お待たせしてないか少し心配ですけど……
+とっても楽しいです","Aku masih khawatir membuatnya menunggu, tapi aku sangat
+menikmatinya."
+0000000000000,プロデューサー,"そうか
+めぐるもきっと、楽しいから真乃を誘うんだと思うな","Bagus. Aku yakin Meguru mengajakmu karena dia
+juga menikmatinya."
+0000000000000,プロデューサー,"真乃と一緒にいられて、俺も楽しいよ
+だから、そんなに気を遣うことはないんだ","Dan begitu juga denganku. Aku senang menghabiskan waktu
+bersamamu. Jadi tidak ada yang perlu kamu khawatirkan."
+2001004040230,真乃,"プロデューサーさんが、そう言ってくれるなら……
+実は私……行きたいお店があるんです","Kalau kamu bilang begitu...
+Sebenarnya... ada toko di dekat sini yang ingin kudatangi."
+0000000000000,プロデューサー,じゃあ、これからそこへ行こうか,"Baiklah, kalau begitu ayo kita ke sana sekarang."
+2001004040240,真乃,はいっ、よろしくお願いします,"Iya, terima kasih!"
+0000000000000,プロデューサー,デパートの屋上にしよう,Ayo naik ke atap department store.
+2001004040250,真乃,日当たりもいいし、風も気持ちいいですっ,"Di sini banyak sinar matahari, dan anginnya juga
+sejuk."
+0000000000000,プロデューサー,そうだな,"Iya, benar."
+0000000000000,プロデューサー,――お、舞台でヒーローショーが始まるみたいだ,"――Ooh, sepertinya ada pertunjukan pahlawan super di
+panggung itu."
+2001004040260,真乃,"ふふ……子どもたち、みんな楽しそうです
+ヒーローさんは大人気ですねっ","Hihihi... anak-anak semuanya terlihat menikmatinya.
+Mereka benar-benar menyukai para pahlawan itu, ya!"
+0000000000000,プロデューサー,真乃だって子どもたちの人気者になれるさ,"Yah, kamu juga bisa sama populernya dengan anak-anak kalau kamu
+mau."
+2001004040270,真乃,"ほわっ？
+私が……ですか？","Howa?
+Aku...?"
+0000000000000,プロデューサー,"子どもたちは、
+ヒーローだけじゃなくアイドルも好きだからね","Kamu tahu, anak-anak tidak hanya menyukai pahlawan.
+Mereka juga menyukai idol."
+0000000000000,プロデューサー,"真乃はどう？
+子どもの頃、アイドルは好きだった？","Bagaimana denganmu, Mano? Apa kamu menyukai idol saat kecil?"
+2001004040280,真乃,"子どもの頃にみたアイドル……
+はい、キラキラふわふわしていて好きでしたっ","Idol yang kulihat saat kecil... Iya, aku menyukainya!
+Mereka selalu berkilauan dan lembut."
+0000000000000,プロデューサー,"真乃と同じような気持ちでいる子は、
+他にもいるはずだよ","Aku yakin ada anak-anak lain di luar sana yang merasakan
+hal yang persis sama sepertimu."
+2001004040290,真乃,そうなんですか？,Apa kamu benar-benar berpikir begitu?
+0000000000000,プロデューサー,"真乃は小さな頃の自分の気持ちを大切にして、
+今度はみんなに夢を届ければいい","Ingat saja bagaimana perasaanmu saat kamu masih
+kecil. Sekarang, giliranmu untuk meneruskan mimpi itu
+kepada mereka."
+2001004040300,真乃,"……ほわぁ
+私の歌やダンスで、誰かに何かを届けられたら……","...Howa. Kalau nyanyian dan tarianku bisa berarti
+sesuatu bagi seseorang..."
+2001004040310,真乃,"私、頑張りますね！
+むんっ","Aku akan berusaha sebaik mungkin!
+Mun!"
+info,produce_events/200100404.json,
+Translator,Pluie,
