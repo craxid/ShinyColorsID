@@ -2,8 +2,8 @@ id,name,text,trans
 3002006010010,めぐる,よしっ！　これで今日のメニューは終わりかなー！,"Baiklah! Kurasa menu hari ini sudah selesai
 semua!"
 3002006010020,真乃,"うん
-灯織ちゃん、めぐるちゃんお疲れ様","Iya. Terima kasih atas kerja kerasnya, Hiori,
-Meguru."
+灯織ちゃん、めぐるちゃんお疲れ様","Iya. Terima kasih atas kerja kerasnya, Hiori-chan,
+Meguru-chan."
 3002006010030,灯織,"ふたりは、先に帰っててもらってもいい？
 ちょっと練習したいことがあるから残りたいの","Boleh tidak kalian berdua pulang duluan tanpaku?
 Aku mau tinggal sebentar lagi untuk latihan."
@@ -14,7 +14,7 @@ jadi aku ingin berlatih keras hal-hal seperti olah vokal
 dan menghafal dialog sebisa mungkin."
 3002006010060,真乃,"主役のシンデレラだもんね
 ドレス姿の灯織ちゃん、きっと綺麗なんだろうなぁ","Dan kamu akan memerankan Cinderella. Aku yakin
-kamu akan terlihat cantik dengan gaun, Hiori."
+kamu akan terlihat cantik dengan gaun, Hiori-chan."
 3002006010070,灯織,衣装負けしないように……頑張らないと……,"Agar tidak kalah dari gaunnya...
 Aku harus berusaha sebaik mungkin."
 3002006010080,真乃,私、公演が始まったら絶対観に行くねっ,"Saat pementasannya dimulai nanti, aku pasti akan datang
@@ -26,14 +26,14 @@ Lagipula itu momen besarnya Hiori!"
 3002006010110,灯織,"でも……まだまだできないところも多いから……
 本当に頑張らないと","Tapi, masih banyak hal yang belum bisa kulakukan.
 Aku benar-benar harus bekerja keras untuk ini."
-3002006010120,真乃,灯織ちゃん……,Hiori...
+3002006010120,真乃,灯織ちゃん……,Hiori-chan...
 3002006010130,めぐる,……はいはい！,Baiklah!
 3002006010140,めぐる,わたし、練習手伝いたいな！,Aku mau membantu latihanmu!
 3002006010150,灯織,え？,Eh?
 3002006010160,めぐる,"相手役とかいた方が
 役に入り込めるかなって思ったんだけど……どうかな？","Kurasa akan lebih mudah masuk ke peran
 kalau ada lawan main. Bagaimana?"
-3002006010170,真乃,私も灯織ちゃんのお手伝いしたいな,"Aku juga mau membantumu, Hiori."
+3002006010170,真乃,私も灯織ちゃんのお手伝いしたいな,"Aku juga mau membantumu, Hiori-chan."
 3002006010180,灯織,でも、練習終わって疲れてるのに……いいの？,"Tapi, kalian berdua pasti capek setelah latihan.
 Tidak apa-apa?"
 3002006010190,真乃,もちろん！,Tentu!
@@ -97,7 +97,7 @@ bersamaku?"""
 3002006010450,灯織,『はい……王子様……！』,"""Dengan senang hati, Pangeranku!"""
 3002006010460,灯織,……ふぅ,Fuh.
 3002006010470,真乃,"お疲れ様、灯織ちゃん！
-すっごく良かったよっ","Kerja bagus, Hiori!
+すっごく良かったよっ","Kerja bagus, Hiori-chan!
 Kamu tadi hebat sekali."
 3002006010480,めぐる,"うんっ！
 わたしもドキドキしちゃった！","Iya!
@@ -111,7 +111,7 @@ yang perlu kulatih."
 3002006010510,灯織,"だから、もしよかったら
 また練習に付き合ってもらってもいいかな？","Makanya, kalau kalian berdua tidak keberatan,
 bolehkah kalian membantuku latihan lagi?"
-3002006010520,真乃,大丈夫だよ、灯織ちゃん,"Tidak apa-apa, Hiori."
+3002006010520,真乃,大丈夫だよ、灯織ちゃん,"Tidak apa-apa, Hiori-chan."
 3002006010530,めぐる,当然だよっ,Tentu saja!
 3002006010540,灯織,"……ありがとう、ふたりとも
 じゃあ早速、もう１回お願い！","Makasih.
