@@ -1,0 +1,158 @@
+id,name,text,trans
+0000000000000,プロデューサー,"（まずい、完全に道に迷った……！
+このままだと待ち合わせに遅れる……！）","(Gawat, aku tersesat total...!
+Kalau begini, aku bakal telat...!)"
+0000000000000,プロデューサー,（とりあえず結華に連絡しないと──）,(Aku harus ngasih tahu Yuika dulu──)
+2007004010010,結華,あれ、プロデューサーからだ,"Oh, pasti itu produser."
+2007004010020,結華,はいもしもしー,Haaaloo? Ada apa?
+0000000000000,プロデューサー,すまん！　結華か？,Maaf! Yuika?
+2007004010030,結華,"はいはい三峰ですー
+どしたのプロデューサー、なんか慌ててる感じ？","Iya iya, ini Mitsumine～
+Ada apa, Produser? Kedengarannya kamu lagi buru-buru."
+0000000000000,プロデューサー,"いや申し訳ない、今ちょっと道に迷ってて……！
+多分、時間通りに着けないと思う……！","Maaf, aku lagi agak tersesat sekarang!
+Aku nggak yakin bisa ketemu kamu tepat waktu...!"
+0000000000000,プロデューサー,結華は今どこだ……？,"Kamu di mana sekarang, Yuika?"
+2007004010040,結華,んーと、こっちは今待ち合わせ場所に着いたとこかな,"Hmm, aku baru sampai di tempat ketemuan."
+2007004010050,結華,"ごめんね、わかりづらいとこ指定しちゃって
+駅とかにしといたら良かった","Maaf ya.
+Aku milih tempat yang susah dijangkau.
+Seharusnya kita ketemu di stasiun atau semacamnya."
+0000000000000,プロデューサー,"結華は悪くない！　地図さえあればなんとかなると
+思った俺が甘かったんだ……！","Bukan salahmu! Aku cuma berpikir bisa
+mengandalkan peta saja..."
+2007004010060,結華,"あー……この辺、道も入り組んでるし、
+何より土日は人が多いもんねぇ……","Ahh, jalannya berbelit di sini, dan
+ramai orang pas akhir pekan..."
+2007004010070,結華,"……そだ、プロデューサー、
+今いるとこから何が見える？","...Oh iya, Produser.
+Kamu lihat apa dari tempatmu?"
+0000000000000,プロデューサー,"え。……そうだな……大きい交差点と、
+化粧品の看板があるビルが見える……","Hmm... Ah, oke. Aku lihat persimpangan dan
+gedung dengan papan kosmetik."
+2007004010080,結華,"なるほど？
+そのビルってプロデューサーから見てどっち側？","Begitu... Kamu bisa bilang di mana itu dari
+tempatmu, Produser?"
+0000000000000,プロデューサー,えっと、交差点を渡って右手側、かな,"Hmm, menyeberang persimpangan di
+sisi kanan, kayaknya?"
+2007004010090,結華,おっけおっけ、じゃあその交差点渡ってから左ね,"Oke-oke, belok kiri habis menyeberang
+persimpangan itu."
+2007004010100,結華,"しばらく行くとクレープ屋さんがあると思うんだ、
+多分路地３本目ぐらい。そしたらその通りに入って？","Seharusnya ada toko crepe tiga gang lagi.
+Terus masuk ke jalan itu."
+0000000000000,プロデューサー,"すごいな結華、わかるのか……！？
+というか、案内してくれるのか……！？","Aku kagum, Yuika!
+Kamu benar-benar hafal jalan di sini, ya?
+Ah, tapi bisakah kamu tetap di sana buat memanduku?"
+2007004010110,結華,"ご名答！
+安心してナビされちゃっていいよー？","Serahkan padaku!
+Aku bakal memandumu tanpa masalah!"
+0000000000000,プロデューサー,待たせている上に、申し訳ない……！,"Maaf banget sudah membebanimu ini semua di samping bikin
+kamu menunggu...!"
+2007004010120,結華,"やだなぁ畏まんないでって！　こういう時こそお互い様！
+……それよりほら、足、止まってない？","Jangan terlalu sungkan! Kita saling jaga!
+...Ngomong-ngomong, kamu sudah jalan dari tempatmu?"
+0000000000000,プロデューサー,"ああすまない！
+渡って左だったよな？","Oh, maaf! Kamu bilang belok kiri habis
+menyeberang persimpangan, kan?"
+2007004010130,結華,そうそう、それで次は──,Betul. Selanjutnya──
+2007004010140,結華,"よーしもうちょっと！
+後はその道まっすぐ来るだけだよ～","Baguuus! Sedikit lagi!
+Tinggal lurus saja di jalan itu～"
+0000000000000,プロデューサー,ありがとう結華……！　助かったよ……！,"Makasih, Yuikaaa...! Kamu menyelamatkanku!"
+2007004010150,結華,……,...
+2007004010160,結華,ね、プロデューサー,Hei Produser?
+2007004010170,結華,ここで三峰が動いたら、面白いことになりそうだね？,"Bakal lucu nggak kalau Mitsumine pindah dari
+sini?"
+0000000000000,プロデューサー,──え,──Eh?
+2007004010180,結華,"逃げる三峰、追うプロデューサー……
+壮大な追いかけっこが、今、始まる……！","Mitsumine kabur... Dan produser mengejarnya...
+Permainan kejar-kejaran epik dimulai sekarang!"
+0000000000000,プロデューサー,えええ！？,Ehhhhh!?
+select,,"頼む！
+合流させてくれ……！","Tolong jangan!
+Biarkan aku bertemu
+denganmu!"
+select,,"もう少しだけ
+待ってもらえないか","Aku hampir sampai.
+Bisa tunggu?"
+select,,"……わかった、
+受けて立とう","...Baiklah.
+Aku akan ikut bermain."
+2007004010190,結華,おや～？　Ｐたん、必死だねぇ,"Wah～
+P-tan, kamu kedengarannya putus asa."
+0000000000000,プロデューサー,"そりゃあそうだよ、今結華を見失ったら、
+すぐに探し出せる自信ないし……！","Ya iyalah! Aku nggak yakin bisa menemukanmu
+kalau kamu tiba-tiba menghilang dariku...!"
+0000000000000,プロデューサー,"ただでさえ俺が遅れてるせいで結華に迷惑かけてるんだ、
+これ以上時間を使わせるわけにはいかない","Aku sudah cukup merepotkanmu karena telat.
+Aku nggak mau menghabiskan lebih banyak waktumu
+buat mengejarmu."
+0000000000000,プロデューサー,だからお願いだ、そこで待っていてくれないか……！,Jadi tolong! Tunggu saja di sana untukku...!
+2007004010200,結華,"あははっ、もう！
+プロデューサーはほんっと真面目だなぁ","Ahaha! Aduh!
+Kamu memang suka menanggapinya serius, Produser."
+2007004010210,結華,"こっちからふざけてるんだから、
+三峰への迷惑なんて考えなくたっていいのに","Tapi aku cuma bercanda. Mitsumine
+nggak keberatan kamu santai saja."
+0000000000000,プロデューサー,"そういうわけにはいかないよ
+……この状況で何言っても説得力ないかもしれないけど……","Nggak mungkin aku membiarkanmu memaafkanku.
+...Tapi aku nggak dalam posisi untuk mengatakan sesuatu yang meyakinkan..."
+2007004010220,結華,"確かに！
+絶賛迷子のＰたんが言うと、かっこよさは半減かな？","Betul! Seperti kata P-tan! Mungkin karena
+tersesat, Stat Karisma kamu turun 50%?"
+2007004010230,結華,"でもほら、もう少しでそのデバフもなくなるから安心して？
+あ、携帯ショップの通りを右だよ～","Tapi nggak masalah. Nanti hilang sendiri setelah beberapa giliran, oke?
+Ah, jalan menyusuri jalan di sebelah kanan toko
+HP."
+0000000000000,プロデューサー,あ、ありがとう,"Oh, makasih."
+2007004010240,結華,うん,Yup.
+2007004010250,結華,"言いつけ守って大人しく待ってるから、
+早く来てよねー、プロデューサー","Aku akan menurut dan menunggu dengan tenang. Jadi cepat datang, Produser!"
+2007004010260,結華,"少しー？
+別にいいけど、ほんとに少しだよー？","Hampir? Aku nggak keberatan menunggu kalau begitu, tapi
+kamu yaaakin sudah hampir sampai?"
+2007004010270,結華,じゅーう、きゅーう、はーち、なーな──,"Sepuluh, sembilaan, delapaan, tujuuh..."
+0000000000000,プロデューサー,──見つけた！,──Ketemu kamu!
+2007004010280,結華,あれっ、プロデューサー！？,Wah! Produser!?
+0000000000000,プロデューサー,"間に合って良かった……
+いや、正確には間に合ってないんだけど……","Aku berhasil tepat waktu... Tunggu...
+Aku nggak bisa bilang kalau aku benar-benar tepat waktu, ya?"
+0000000000000,プロデューサー,待たせて悪かった、結華……！,"Maaf banget sudah bikin kamu menunggu, Yuika!"
+2007004010290,結華,"あーあー、そんな息切らしてまで
+走ってこなくても良かったのに……","Ya ampun, kamu ngos-ngosan.
+Kamu nggak perlu bersusah payah sampai sini..."
+2007004010300,結華,大丈夫？,Kamu nggak apa-apa?
+0000000000000,プロデューサー,"あ、ああ……大丈夫だ
+とにかく、結華が動き出す前に合流できて良かった……","Ahh... haa... Ya, aku baik-baik saja. Pokoknya, aku
+lega bisa bertemu denganmu sebelum
+kamu sempat kabur..."
+2007004010310,結華,"ふふっ、ほんとにもう
+まさかここまで一生懸命になってくれるとは思わなかったよ","Hehe, kamu memang luar biasa.
+Siapa sangka kamu bakal berusaha sekuat itu demi aku..."
+2007004010320,結華,"せっかくのおふざけだったのになぁ
+ざーんねんっ","...Aku juga pengin main permainan kecil kita lebih lama.
+Sayang sekali."
+2007004010330,結華,……じゃ、少し休んだら出発しよっか,"Oke, mari kita santai sebentar sebelum berangkat."
+2007004010340,結華,"あれっ、乗ってくれるんだ？　珍しいね
+ちょっと待っててくれとか言われるかと思ってた","Hah? Kamu setuju? Aneh.
+Kukira kamu bakal memintaku menunggu atau semacamnya."
+0000000000000,プロデューサー,"いや、待たせて迷惑をかけているのはこっちだし……
+結華がそうしたいなら、付き合いたいなと……","Sudah cukup merepotkanmu dengan membuatmu menunggu.
+Jadi kalau kamu mau melakukan ini, aku akan menghiburmu."
+2007004010350,結華,"ふふっ……！
+Ｐたん、律儀……！",Hehe! P-tan memang bersemangat...!
+2007004010360,結華,別にちょっとの遅れぐらいそんなに気にしないのにー,Aku nggak keberatan kalau kita agak telat dari jadwal...
+2007004010370,結華,でも、三峰的にはその心意気が嬉しいよ……！,...karena Mitsumine senang melihat kamu begitu bersedia!
+2007004010380,結華,──ということなので、追いかけっこスタート！,"Jadi tanpa basa-basi lagi, permainan kejar-kejaran kita dimulai!"
+2007004010390,結華,"せっかくのプロデューサーの心遣い、
+ムダにしたくないから……！","Aku akan memanfaatkan sepenuhnya kebaikan
+itu yang kamu berikan padaku, Produser."
+0000000000000,プロデューサー,あ、ああ。お手柔らかに頼む……！,Ya ampun... Kasihanilah aku...!
+2007004010400,結華,大丈夫だよぉ、どっちに行ったかは教えたげるから,Nggak apa-apa! Aku bahkan akan memberimu petunjuk.
+2007004010410,結華,"そうだねぇ……最初の待ち合わせ場所から見てー、
+一番目立つビルの方に歩こっかな～","Mari kita lihat apa yang ada di sekitar sini...
+Mungkin aku harus jalan ke gedung di sana～"
+2007004010420,結華,……ちゃーんと探し出してよね？,"...Pastikan kamu datang mencariku, oke?"
+info,produce_events/200700401.json,,
+Translator,Lewdacriz,,
