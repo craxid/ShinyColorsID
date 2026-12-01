@@ -1,0 +1,18 @@
+id,name,text,trans
+6003002010010,めぐる,──よーし、ばっちりリハーサルしちゃうよーっ！,"--Yosh, kita latihan gladi sampai mantap!"
+0000000000000,プロデューサー,気合い十分だな,"Kamu semangat banget hari ini, ya!"
+6003002010020,めぐる,"もちろん！　だってプロデューサーも、
+いっぱい練習に付き合ってくれたんだもん！","Jelas dong! Kan Produser juga
+udah banyak nemenin aku latihan, kan?"
+6003002010030,めぐる,張りきらなかったら、そんなの嘘だよーっ,"Bohong banget kalau Produser bilang
+Produser nggak semangat juga!"
+0000000000000,プロデューサー,はは、そうか──ありがとうな,"Haha, begitu ya...
+Makasih, Meguru"
+0000000000000,プロデューサー,"めぐるには、見せかけじゃなくて、ちゃんとみんなで
+積み重ねてきたことがあるんだ。それを確かめておいで","Meguru, yang kamu punya sekarang itu bukan kepalsuan, tapi
+sesuatu yang udah kamu kumpulkan dengan bekerja bersama
+semua orang. Pergi dan buktikan sendiri di sana!"
+6003002010040,めぐる,──！,--!
+6003002010050,めぐる,うんっ！,Iya!
+info,produce_events/600300201.json,
+Translator,bike,

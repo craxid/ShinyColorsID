@@ -1,0 +1,45 @@
+id,name,text,trans
+1003002010010,めぐる,"プロデューサーお疲れさまっ！
+ねぇ、聞いて聞いて！","Produser, makasih buat kerja kerasnya hari ini!
+Eh, dengerin aku dong!"
+1003002010020,めぐる,"今日ね、スタッフさんみんなから、
+『めぐるちゃん』って呼んでもらえたんだー！","Hari ini tuh, semua staf
+manggil aku 'Meguru', tau!"
+0000000000000,プロデューサー,"お、おう……そうか……
+よかったな……？","O-oh, begitu ya...
+Syukurlah kalau gitu...?"
+1003002010030,めぐる,"うんっ！
+すっごく嬉しいよーっ！",Iya! Aku senang banget!
+0000000000000,プロデューサー,"でも……それって、当り前じゃないのか……？
+いつもは違う……？","Tapi... bukannya itu hal yang biasa, ya?
+Emangnya beda...?"
+1003002010040,めぐる,あはは、ううん、そうじゃないの！,"Ahaha, bukan! Nggak gitu kok!"
+1003002010050,めぐる,"前はね、すぐ名前が出なかったりして
+『そこの君』とか呼ばれることもあったから","Dulu tuh, kadang mereka nggak langsung
+ingat namaku dan cuma manggil
+dengan 'Hei, kamu yang di sana!' atau semacamnya..."
+1003002010060,めぐる,"今日のスタッフさんはみんな、
+わたしがめぐるだってわかっててくれたんだなーって思って！","Tapi hari ini, semua staf tahu
+kalau namaku itu 'Meguru'!"
+1003002010070,めぐる,"それに、『八宮さん』より仲良しな感じもするし！
+だからいつもよりもーっと嬉しいんだ！","Terus, dipanggil 'Meguru' tuh rasanya
+lebih akrab daripada dipanggil
+'Hachimiya', kan? Makanya aku senang!"
+0000000000000,プロデューサー,なるほど、そういうことか,"Ohh, oke. Jadi begitu ceritanya."
+0000000000000,プロデューサー,"前よりたくさんの人に覚えてもらえてるってことなら、
+めぐるが一生懸命アイドルをやっている成果だな","Kalau sekarang jauh lebih banyak orang yang mengingatmu
+dari sebelumnya, mungkin itu salah satu hasil
+dari kerja kerasmu sebagai Idol!"
+0000000000000,プロデューサー,最近はファンもどんどん増えてるし,Penggemarmu juga belakangan ini makin banyak
+1003002010080,めぐる,えへへっ、だったらいいなー……！,"Ehehe, semoga memang begitu, yaa...!"
+1003002010120,めぐる,"──わたしのことをね、
+もっとたくさんの人に知ってもらいたいの",--Aku ingin lebih banyak orang lagi yang mengenalku.
+1003002010130,めぐる,"見た目だけじゃなくて、歌だけじゃなくて、
+ダンスだけじゃなくて──","Bukan cuma dari penampilanku, nyanyianku,
+atau tarianku--"
+1003002010140,めぐる,"イルミネーションスターズの八宮めぐるはこんなだよーっ！
+って！","Tapi aku mau mereka tahu kalau
+Meguru Hachimiya dari illumination STARS itu
+orangnya seperti ini!"
+info,produce_events/100300211.json,
+Translator,bike,

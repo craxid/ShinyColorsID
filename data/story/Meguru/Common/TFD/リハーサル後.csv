@@ -1,0 +1,41 @@
+id,name,text,trans
+6003002020010,めぐる,──……！,--......!
+0000000000000,プロデューサー,……めぐる？,......Meguru?
+6003002020020,めぐる,"──あっ、プロデューサー！
+ごめんね、ちょっとぼーっとしちゃってた……！","--Ah, Produser!
+Maaf ya, aku tadi agak melamun......!"
+0000000000000,プロデューサー,"……何か考えてたんじゃないのか？
+ぼーっとしてるだけには、見えなかったけど","......Kamu lagi mikirin sesuatu, ya?
+Soalnya kelihatannya bukan cuma melamun."
+6003002020030,めぐる,"わ、すごい……！　お見通しなんだ……！
+──あのね、感謝祭の本番のことを考えてたの","Wah, Produser jago banget...! Ketahuan deh!
+--Itu, anu... aku lagi mikirin hari-H
+Acara Thanksgiving nanti."
+6003002020040,めぐる,"リハーサルでこんなに楽しかったんだから、
+本番はきっと、もーっと楽しくなるんだろうなって……！","Kalau gladinya aja seseru ini, aku mikirnya
+acara aslinya nanti pasti jauh lebih
+seru dari ini...!"
+0000000000000,プロデューサー,"そうだな……確かに、それは間違いない
+だって、めぐるが楽しいステージにしてくれるんだから","Hmm, benar juga... itu sih nggak perlu diragukan lagi!
+Soalnya kamu yang bakal menyajikan penampilan yang seru
+nanti, Meguru!"
+6003002020050,めぐる,えっ、わたし？,Eh? Aku?
+0000000000000,プロデューサー,"ああ。めぐるはきっと自分も楽しみながら、
+俺たち見ている人もみんな楽しませてくれる","Iya! Aku yakin, karena kamu bersenang-senang
+di atas panggung, aku dan para penonton lain
+juga ikut senang menontonmu."
+0000000000000,プロデューサー,"そういうパフォーマンスをしてくれるはずだ
+しかも、今日よりもっとすごいやつを。……違うか？","Aku yakin kamu bisa menyajikan penampilan
+seperti itu, atau bahkan... sesuatu yang lebih hebat
+dari yang kamu tampilkan hari ini. Salah nggak?"
+6003002020060,めぐる,"……
+そっか……","...
+...Jadi begitu, ya..."
+6003002020070,めぐる,"プロデューサーは、そう思ってくれるんだね──
+そっかそっか……","Jadi Produser mikirnya begitu, ya?
+Hmm, hmm......--"
+6003002020080,めぐる,"──えへへ、もっちろんだよ！
+任せて、プロデューサー！","--Ehehe, tentu dong!
+Serahkan aja sama aku, Produser!"
+info,produce_events/600300202.json,
+Translator,bike,
