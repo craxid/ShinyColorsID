@@ -1,0 +1,68 @@
+id,name,text,trans
+2007008110010,結華,『すみません』,"""Maaf.""
+"
+2007008110020,結華,"『熱が出てしまったので、
+今日のレッスンはお休みさせてください』","""Aku demam, jadi aku ingin istirahat dari Latihan hari ini."""
+0000000000000,プロデューサー,"（熱か……
+『了解した。お大事にな』と……）","(Demam, ya... ""Baik. Jaga kesehatanmu,"" lalu kirim...)"
+0000000000000,プロデューサー,"（……あれ、待てよ
+結華って一人暮らしだったよな……）","(...Tunggu dulu. Yuika tinggal sendiri, kan...)
+"
+0000000000000,プロデューサー,（…………）,(...)
+2007008110030,結華,…………はぁい……,...Halo...
+2007008110040,結華,"──って、えっ……はぁ！？
+プロデューサー！？","Tunggu, apa... hah!?
+Produser!?"
+0000000000000,プロデューサー,おおっ！？　ゆい──,Wah!? Yui──
+2007008110050,結華,なんで……！？,Kenapa...!?
+0000000000000,プロデューサー,"すまん！　やっぱりメッセージ見てないか
+一応、様子を見に行きたいって──",Maaf! Sepertinya kamu melewatkan pesan yang kukirim. Aku cuma mau mampir mengecek keadaan──
+2007008110060,結華,"──わ、ほんとだ
+ごめん、さっきまで寝てたから──","Oh, benar juga.
+Maaf, aku baru saja tidur──"
+0000000000000,プロデューサー,いや！　こちらこそ、急に来て本当に悪かった,"Tidak apa-apa! Seharusnya aku yang minta maaf, datang tiba-tiba begini."
+0000000000000,プロデューサー,"一人暮らしだろ、
+しんどかったり何か困ってたりしてないかと思って──","Kamu tinggal sendiri, jadi aku berpikir kamu mungkin sedang kesusahan atau butuh sesuatu atau──"
+2007008110070,結華,プロデューサー……,Produser...
+2007008110080,結華,ありがとう……,Makasih...
+0000000000000,プロデューサー,"とんでもない！
+……ひとまず、大丈夫そうか？","Santai saja!
+...Ngomong-ngomong, kamu baik-baik saja?"
+2007008110090,結華,……ん,...Iya.
+0000000000000,プロデューサー,ならよかった,Baguslah.
+0000000000000,プロデューサー,"──じゃあ俺は戻るけど、
+何かあったら遠慮なく連絡してくれていいからな","Kalau begitu aku pergi dulu, tapi kalau kamu butuh sesuatu, jangan ragu untuk menghubungiku."
+0000000000000,プロデューサー,お大事に,Jaga kesehatanmu.
+2007008110100,結華,あ……待って──,Oh... tunggu──
+0000000000000,プロデューサー,？,?
+2007008110110,結華,"……えーっと……既に何かあると言いますかー……
+あー……その──……",...Um... Mungkin sudah ada sesuatu... eh... ya...
+2007008110120,結華,"もう少しだけ、一緒に……
+おしゃべり……とか、してくれない……？",Bisakah kamu... tinggal sebentar lagi... dan mengobrol denganku...?
+0000000000000,プロデューサー,……結華──,...Yuika──
+0000000000000,プロデューサー,……おう！　もちろんだ,...Tentu! Bisa.
+2007008110130,結華,先日はどうも、お世話様でした……,Terima kasih banyak sudah merawatku tempo hari...
+0000000000000,プロデューサー,これはこれはご丁寧に……,"Wah, wah. Kamu formal sekali hari ini..."
+2007008110140,結華,"──ごめんね
+貴重な昼休み、三峰のために使わせちゃったね","──Maaf ya.
+Mitsumine sudah membuatmu menghabiskan satu-satunya jam istirahat makan siangmu hari itu."
+0000000000000,プロデューサー,問題ない,Bukan masalah.
+2007008110150,結華,帰ってから、仕事、遅れなかった？,Jadi tidak membuatmu ketinggalan kerja waktu kembali?
+0000000000000,プロデューサー,"当然だ
+あの日はちゃんと定時退社キメたよ","Tentu saja tidak.
+Keseimbangan kerja dan hidupku hari itu sempurna."
+2007008110160,結華,ふふふっ……さすが！　優秀！,Hehe... Kerja bagus! Bintang emas untukmu!
+0000000000000,プロデューサー,はは……,Haha...
+2007008110170,結華,"……でも本当に、ありがとう
+心細かったから、嬉しかった","...Tapi aku sungguh-sungguh, makasih. Aku merasa sangat tidak berdaya, jadi itu mencerahkan hariku."
+0000000000000,プロデューサー,……そうか,"...Benarkah?
+"
+2007008110180,結華,そう！,Iya!
+2007008110190,結華,"だからね、
+『プロデューサーが熱出したら三峰が看病してあげる♡』","Jadi, ""Kalau kamu sakit, Mitsumine akan merawatmu sampai sembuh ♡"""
+2007008110200,結華,……とかじゃなくて、さ,...Bercanda saja.
+2007008110210,結華,"……本当に嬉しかったから、この先プロデューサーが
+熱出したりしないように、見ててあげる","...Malahan, karena kamu benar-benar membuatku senang, aku akan mengawasimu supaya kamu tidak jatuh sakit dulu."
+2007008110220,結華,──お礼として！,──Sebagai ucapan terima kasihku!
+info,produce_events/200700811.json,,
+Translator,"Enzo and Mondo, Minor edits by Belvera",,

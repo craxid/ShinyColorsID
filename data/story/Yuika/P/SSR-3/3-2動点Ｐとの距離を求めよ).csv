@@ -1,0 +1,108 @@
+id,name,text,trans
+2007008020010,結華,……本当は、こんなわがまま言いたくないのに,...Aku benar-benar tidak ingin merepotkan.
+2007008020020,結華,──でも私、勘違いだけはしたくない……,Tapi aku tidak bisa salah...
+2007008020030,結華,…………,...
+0000000000000,プロデューサー,──結華,Yuika.
+2007008020040,結華,！,!
+2007008020050,結華,"──あっ、プロデューサー、どしたの？
+三峰になんか用事？","Ah, Produser, ada apa? Kamu butuh sesuatu dari Mitsumine?"
+0000000000000,プロデューサー,……まぁ、そうだな,"...Yah, kira-kira begitu."
+2007008020060,結華,"なになに？　次の仕事のこととか？
+いいよーなんでもドンとこーい","Masa sih? Ada pekerjaan yang sudah dijadwalkan? Serahkan padaku, aku akan membuat mereka terkesan."
+0000000000000,プロデューサー,…………,...
+2007008020070,結華,っ、えへへ……,"Eh, ehehe..."
+2007008020080,結華,……プロデューサー……？,...Produser...?
+0000000000000,プロデューサー,"仕事のことでもあるが、
+プライベートなことにも関わるかもしれない",Ini juga terkait pekerjaan tapi kurasa mungkin juga masalah pribadi.
+2007008020090,結華,……,"...
+"
+0000000000000,プロデューサー,最近、どうしたんだ？,Ada apa akhir-akhir ini?
+2007008020100,結華,や、どうもこうもなんでもな──,"A-apa, tidak ada apa-apa, aku benar-benar b──"
+0000000000000,プロデューサー,さすがになんでもないは通用しないぞ,Jelas sekali kamu tidak benar-benar baik-baik saja.
+2007008020110,結華,…………,...
+2007008020120,結華,……ですよね……,"...Sebegitu jelasnya, ya..."
+2007008020130,結華,……その。確かに、調子はよくないの,"...Hmm. Ya, aku tidak dalam kondisi yang baik."
+0000000000000,結華,っていうか絶不調。ご覧の通り隠せてないしね,"Cukup buruk, sebenarnya. Seperti yang kamu lihat, aku bahkan tidak bisa menyembunyikannya."
+0000000000000,プロデューサー,……ああ,...Ya.
+2007008020140,結華,"でも！　……あの、これだけは信じてほしいんだけど
+プロデューサーはなんにも悪くないし──","Tapi! ...Hmm, aku hanya ingin memastikan kamu mengerti ini tapi semua ini bukan salahmu──"
+2007008020150,結華,もちろんアンティーカでなんかあったわけでもなくて、,"Dan ini jelas tidak ada hubungannya dengan L'Antica! Tidak ada yang terjadi dengan pekerjaan juga, "
+0000000000000,結華,仕事がどうこうって話でもなくて、ほんと、個人的なアレで,Aku benar-benar hanya sedang mengalami masalah pribadi.
+0000000000000,プロデューサー,ああ,Aku mengerti.
+2007008020160,結華,"──ちゃんと！　ちゃんと自分で解決するから！
+むしろ自分で落としどころ見つけなきゃいけないやつだから",Dan pasti! Aku benar-benar akan memastikan untuk mengurusnya sendiri! Ini situasi di mana aku harus menjadi orang yang menemukan solusinya.
+2007008020170,結華,だから──,Jadi──
+2007008020180,結華,"……ごめんなさい
+もう少しだけ、時間がほしい……です……",...Maaf. Bisakah kamu memberiku sedikit waktu lagi... tolong...
+0000000000000,プロデューサー,……,...
+0000000000000,プロデューサー,"（結華はひとりで抱え込みやすい
+でも──……）",(Yuika punya kebiasaan memendam segalanya. Tapi...)
+2007008020190,結華,"……こういう時の三峰信用ならないだろうなぁっていうのは
+本人としても重々承知してるんだけどさ",...Aku tahu lebih dari siapa pun bahwa sulit mempercayai Mitsumine di saat seperti ini.
+2007008020200,結華,今回は、ほんとに……,Tapi kali ini aku serius...
+2007008020210,結華,……,...
+0000000000000,プロデューサー,（……無理に聞くべきじゃない、な）,(...Tidak mungkin aku bisa mendesaknya soal ini.)
+0000000000000,プロデューサー,…………わかったよ、結華,"...Baiklah, Yuika."
+2007008020220,結華,"！
+ありがとう……","!
+Terima kasih..."
+2007008020230,結華,──……それから、もう一個わがままがあって,"...Juga, aku punya satu permintaan lagi."
+0000000000000,プロデューサー,うん……？,"Oke...?
+"
+2007008020240,結華,"みんながいる時とか、
+しょうがない時はそのままでもいいから","Saat ada orang di sekitar atau tidak ada cara lain, kamu tidak perlu memaksakannya."
+2007008020250,結華,"……できれば
+『結華』って呼ばないでほしいなって……──","...Tapi aku berharap kamu bisa berhenti memanggilku ""Yuika"" kalau tidak begitu..."
+0000000000000,プロデューサー,…………,...
+0000000000000,プロデューサー,……それもわかった,...Apa pun yang kamu butuhkan.
+select,,極力、名前は呼ばない,"Aku akan berusaha
+untuk tidak memanggilmu
+dengan nama depanmu."
+select,,"何かあったら
+相談してくれ","Jangan takut
+meminta bantuan
+kalau kamu butuh."
+select,,……待ってるな,...Aku akan ada di sini.
+0000000000000,プロデューサー,約束だ,Aku berjanji.
+2007008020260,結華,ごめんなさい、プロデューサー……,"Maaf, Produser..."
+0000000000000,プロデューサー,"謝らなくていい
+これは、今必要なことなんだろ？","Kamu tidak perlu meminta maaf. Kamu membutuhkan ini sekarang, kan?"
+2007008020270,結華,"！
+うん……","!
+Ya..."
+0000000000000,プロデューサー,"だったら、気兼ねしなくていいんだ
+──ただし、ちゃんと成果は出してくれよ","Kalau begitu ini bukan beban bagiku. Hanya, pastikan kamu menyelesaikan ini."
+2007008020280,結華,っ、うん……！,Uh huh...!
+0000000000000,結華,ちょっとだけ待ってて……！,Hanya sebentar saja...!
+0000000000000,プロデューサー,"言いにくいことだったら
+俺じゃなくてもいいから",Tidak harus aku kalau kamu kesulitan mengatakannya.
+0000000000000,プロデューサー,"溜め込んであふれさせる前に、必ず
+必ず誰かに声をかけてほしい","Tapi kalau terus menumpuk, tolong, tolong bicaralah dengan seseorang sebelum kamu kewalahan.
+"
+2007008020290,結華,……そんなに危なっかしそうかな？,...Kurasa aku pasti terlihat cukup putus asa?
+0000000000000,プロデューサー,というよりも、俺が心配なんだ,Hanya saja aku khawatir.
+2007008020300,結華,……,...
+0000000000000,プロデューサー,"調子が悪いって申告もあったことだしな
+──いつもより自分で気を付けてほしい",Kamu bahkan sudah menyatakan bahwa kamu tidak baik-baik saja. Aku ingin kamu menjaga dirimu lebih baik dari biasanya.
+2007008020310,結華,……,"...
+"
+2007008020320,結華,……うん、おっけー……,"...Ya, tentu saja..."
+2007008020330,結華,……勝手なのに、怒らないんだね,...Kamu tidak marah bahkan saat aku membebanimu dengan ini.
+0000000000000,プロデューサー,"怒るわけあるか
+何も悪いことしてないだろ","Apa yang harus dimarahi? Kamu tidak melakukan kesalahan apa pun.
+"
+2007008020340,結華,……進行形で面倒かけてるじゃん,...Aku sedang merepotkanmu.
+0000000000000,プロデューサー,心配はしてるけど、面倒じゃない,Aku mungkin khawatir tapi kamu tidak merepotkan.
+0000000000000,プロデューサー,"それに、仮に面倒だったとしたって、
+やっぱり悪いことじゃないよ","Lagipula, kalaupun kamu merepotkan, tidak ada yang salah dengan itu."
+2007008020350,結華,……それはプロデューサーがお人よしだから,...Tentu saja orang baik sepertimu akan berpikir begitu.
+0000000000000,プロデューサー,お褒めに与り光栄だ,Aku akan menganggap itu sebagai pujian.
+2007008020360,結華,……ふふ……,"...Fufu...
+"
+0000000000000,プロデューサー,……よかった,...Syukurlah.
+2007008020370,結華,え……？,Hah...?
+0000000000000,プロデューサー,"──なんでもない
+それより、ゆっくりでいいから、頑張れよ？","──Jangan khawatirkan itu. Ngomong-ngomong, ambil waktu sebanyak yang kamu butuhkan dan atasi ini, oke?"
+2007008020380,結華,……はい,...Aku akan melakukannya.
+info,produce_events/200700802.json,,
+Translator,"Enzo and Mondo, Minor edits by Belvera",,
