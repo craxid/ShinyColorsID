@@ -1,0 +1,66 @@
+id,name,text,trans
+produce_events10060050110,咲耶,ただいま,Aku pulang.
+produce_events10060050113,咲耶,ひとりは、寂しい,Sendirian itu... sepi.
+produce_events10060050116,咲耶の父,咲耶にはお父さんがついてるよ！,"Ayah ada di sini bersamamu, Sakuya!"
+produce_events10060050117,咲耶の父,──────だから大丈夫。大丈夫だからな,──────Kamu akan baik-baik saja. Pasti baik-baik saja.
+produce_events10060050120,咲耶,ひとりでも、大丈夫,"Aku baik-baik saja, meski sendirian."
+produce_events10060050133,咲耶,──いってきます！,──Aku berangkat!
+produce_events10060050140,咲耶,……ひとりは、寂しい,...Sendirian itu... sepi.
+produce_events10060050144,咲耶の友達１,うち、夜ごはんからあげって言ってた！,"Kata mereka, makan malam kami nanti karaage!"
+produce_events10060050145,咲耶の友達２,"わっ、いいな～！
+うちはね、カレー！","Wah, enak tuh～!
+Kalau kami kari!"
+produce_events10060050146,咲耶の友達１,咲耶ちゃんのおうちは？,Kalau Sakuya-chan makan apa?
+produce_events10060050147,咲耶,あ……,Ah...
+produce_events10060050148,咲耶,なんだろ、わかんないや,Hmm... Aku tidak tahu.
+produce_events10060050150,咲耶の友達１,あーっ、鳴っちゃったぁ,"Aah, belnya bunyi."
+produce_events10060050151,咲耶の友達２,もう帰らなきゃだねー,Berarti kita harus pulang.
+produce_events10060050152,咲耶,……そうだね,...Iya.
+produce_events10060050155,咲耶,一緒にいたい,Aku ingin bersama.
+produce_events10060050162,咲耶,！,!
+produce_events10060050166,咲耶の父,"遅くなってごめんなぁ咲耶……！
+すぐ夕飯にしような……！","Maaf Ayah terlambat, Sakuya...!
+Ayo kita siapkan makan malam...!"
+produce_events10060050167,咲耶,"うん……！
+おかえり、お父さん","Iya...!
+Selamat datang, Ayah."
+produce_events10060050168,咲耶の父,今日はどうだった？,Bagaimana harimu tadi?
+produce_events10060050169,咲耶,え、と……,"Eh, itu..."
+produce_events10060050172,咲耶,ひとりにしないで,Jangan tinggalkan aku sendirian.
+produce_events10060050175,咲耶,────九九のテストがあったよ,────Tadi ada tes perkalian.
+produce_events10060050176,咲耶,"ちゃんと見ないで全部言えたんだ
+あとね、お昼休みのドッジボールで最後まで残ったの！","Aku bisa menjawab semuanya tanpa melihat!
+Terus waktu istirahat, aku yang bertahan paling akhir
+di dodgeball!"
+produce_events10060050177,咲耶の父,"おっ！
+そっかそっか、咲耶は頑張ってて偉いなぁ！","Wah!
+Hebat, hebat, kamu pintar sekali, Sakuya!"
+produce_events10060050178,咲耶,えへへ……！,Ehehe...!
+produce_events10060050181,咲耶,……でも、それよりも、いい子でいたい,"...Tapi, lebih dari apa pun, aku ingin jadi anak yang baik."
+produce_events10060050182,咲耶,お父さんが喜んでくれるような、いい子で,Anak baik yang bisa membuat Ayah senang.
+produce_events10060050187,咲耶の祖母,"咲耶ちゃん
+今日からここが、咲耶ちゃんのおうちだからね","Sakuya-chan.
+Mulai sekarang, di sinilah rumahmu."
+produce_events10060050188,咲耶の祖母,"おじいちゃんとおばあちゃんを
+お父さんみたいに頼っていいんだからね","Kamu boleh mengandalkan Nenek dan Kakek, sama seperti
+kamu mengandalkan Ayah."
+produce_events10060050189,咲耶,……うん、ありがとうおばあちゃん,"...Iya, Nek. Terima kasih."
+produce_events10060050192,咲耶,みんなが好きだと言ってくれるような、いい子で,Anak baik yang disukai semua orang.
+produce_events10060050197,咲耶の後輩,"──お……っ
+おはようございますっ、白瀬先輩……っ","──Se...
+Selamat pagi, Shirase-senpai..."
+produce_events10060050198,咲耶,"フフ、おはよう
+──勇気を出して声をかけてくれたんだね、嬉しいな","Fufu, selamat pagi.
+──Jadi kamu memberanikan diri menyapaku ya,
+senang rasanya."
+produce_events10060050199,咲耶,"気持ちのいい挨拶をありがとう
+キミのおかげで、今日という日がより素晴らしくなりそうだ","Terima kasih, sapaanmu menyenangkan.
+Sepertinya hariku akan jadi lebih indah,
+berkat kamu."
+produce_events100600501100,咲耶の後輩,そ、そんな……！,"A-Ah, tidak usah begitu...!"
+produce_events100600501101,咲耶,"次は私が勇気を出そう
+キミのことを教えてほしい","Sekarang giliranku yang memberanikan diri.
+Aku ingin mendengar tentangmu."
+produce_events100600501102,咲耶,さぁ、話を聞かせてくれるね？,"Jadi, ceritakanlah kisahmu, ya?"
+info,produce_events/100600501.json,,
+Translator,K,,
