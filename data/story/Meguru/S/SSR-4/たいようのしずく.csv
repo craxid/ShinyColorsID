@@ -10,13 +10,13 @@ id,name,text,trans
 Festival sekolah tidak akan benar-benar berakhir...)"
 0000000000000,生徒会長,（…………）,(......)
 0000000000000,生徒会長,（本当に大丈夫……だよね……？）,(Ini pasti akan baik-baik saja... kan...?)
-0000000000000,スタッフ,──八宮さん、間もなくステージに到着します！,──Hachimiya akan segera tiba di panggung!
+0000000000000,スタッフ,──八宮さん、間もなくステージに到着します！,──Hachimiya-san akan segera tiba di panggung!
 0000000000000,生徒会長,！,!
 3003011010010,めぐる,はっ……はぁっ…………,*terengah*... *terengah*...
 3003011010020,めぐる,"時間は大丈夫でしょうかっ
 すぐにステージにあがってもいいですかっ──！？","Apakah masih ada waktu?
 Bolehkah aku langsung naik ke panggung sekarang!?"
-0000000000000,生徒会長,八宮さん──！,Hachimiya!
+0000000000000,生徒会長,八宮さん──！,Hachimiya-san!
 3003011010030,めぐる,！　生徒会長さん！,! Ketua OSIS!
 0000000000000,生徒会長,"水、飲んでください！
 あとタオルもよかったら……","Silakan minum ini!
@@ -43,7 +43,7 @@ Kamu boleh naik ke panggung sekarang!"
 3003011010100,めぐる,……お水とタオルありがとう、使わせてもらうね,"... Terima kasih untuk minuman dan handuknya, akan kupakai."
 0000000000000,生徒会長,う、うん……！ 頑張って……！,I-Iya...! Semangat...!
 0000000000000,生徒会長,"八宮さん……イルミネーションスターズさんが、
-今日の主役なんですから……！","Hachimiya... Illumination Stars,
+今日の主役なんですから……！","Hachimiya-san... Illumination Stars,
 adalah pemeran utama hari ini...!"
 3003011010110,めぐる,！,!
 3003011010120,めぐる,主役はこの学校の生徒さんたち……みんなだよ,Pemeran utamanya adalah para siswa di sekolah ini... Semuanya.
@@ -57,7 +57,7 @@ adalah pemeran utama hari ini...!"
 Agar para pengunjung bisa bersenang-senang────』"
 0000000000000,生徒会長,…………,......
 0000000000000,スタッフ,"櫻木さん、風野さんも到着しまーす！
-準備が整い次第──……","Sakuragi dan Kazano juga sudah tiba!
+準備が整い次第──……","Sakuragi-san dan Kazano-san juga sudah tiba!
 Mohon segera bersiap──..."
 3003011010160,真乃,はっ……はぁ……っ……,*terengah*... *terengah*...
 3003011010170,灯織,間に……合った…………？,Apakah kita... tiba tepat waktu...?
