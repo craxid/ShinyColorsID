@@ -1,0 +1,136 @@
+id,name,text,trans
+0000000000000,プロデューサー,ただいま戻りましたー,Aku kembaliー
+2001008040010,真乃,プロデューサーさん、お疲れさまでした,"Kerja bagus hari ini, Produser."
+0000000000000,プロデューサー,"うん、真乃もお疲れ様
+今日の仕事、ずっと歩き通しだったからようやく休めるな","Iya. Kamu juga, Mano. Kita banyak berjalan selama
+bekerja hari ini, akhirnya kita bisa beristirahat sekarang."
+0000000000000,プロデューサー,"……あれ？
+エアコンついてないのか……","...Hah?
+AC-nya tidak menyala ya..."
+2001008040020,真乃,"ほわ……
+お外よりも暑くなっちゃってます……","Howa...
+Rasanya jauh lebih panas daripada di luar..."
+0000000000000,プロデューサー,"冷房つけよう……
+リモコンは──えーっと……","Ayo nyalakan AC...
+Remotenya di mana ya..."
+2001008040030,真乃,"あ……あの、私……
+冷たいお茶を入れてきますね……っ",A-Anu... Aku... akan membuat teh dingin...
+0000000000000,プロデューサー,ん？　ああ、すまん頼むな,"Hm? Ah, baiklah. Terima kasih."
+2001008040040,真乃,はいっ,Tidak masalah!
+2001008040050,真乃,"お待たせしました
+……少しでも涼しくなれたらいいんですけれど……","Maaf membuatmu menunggu.
+...Akan menyenangkan jika ini lebih dingin..."
+0000000000000,プロデューサー,"ありがとう、真乃
+さっそく頂くよ","Terima kasih, Mano.
+Akan kuminum sekarang."
+0000000000000,プロデューサー,"────！
+このお茶、美味いなぁ！","────!
+Hei, teh ini enak sekali!"
+0000000000000,プロデューサー,"冷たいからっていうのもあるけど──
+ほんのり甘くて飲みやすいし……いつもと違うお茶なのか？","Kurasa karena dingin tapi──
+Rasanya juga sedikit manis dan mudah diminum...
+Apakah teh ini berbeda dari yang biasa?"
+2001008040060,真乃,"いえ、いつもと同じお茶に
+お砂糖を少しだけ入れてみました","Tidak, ini teh yang sama seperti biasa.
+Aku cuma mencoba menambahkan sedikit gula."
+2001008040070,真乃,夏の疲れに、糖分を摂るのもいいって聞いたので……,Aku dengar mengonsumsi gula itu bagus untuk musim panas...
+0000000000000,プロデューサー,"なるほどな……
+──うん、確かに身体もひんやりして疲れも取れそうだよ","Begitu ya... Iya, memang terasa tubuhku mendingin.
+Ini juga memberiku energi."
+2001008040080,真乃,"……プロデューサーさんにも
+気に入ってもらえてよかったです……っ","...Kamu sepertinya menyukainya, Produser.
+Aku senang...!"
+0000000000000,プロデューサー,"ああ、こんなに美味しいお茶なら
+もっと飲みたいくらいだ","Iya, kalau tehnya seenak ini,
+rasanya aku ingin minum lagi."
+2001008040090,真乃,それじゃあもう一杯入れてきますね……っ,Kalau begitu akan kubuatkan secangkir teh lagi untukmu...!
+2001008040091,真乃＆プロデューサー,……ふぅ,Fyuh...
+0000000000000,プロデューサー,はは、ようやく暑さも落ち着いてきたかな,"Haha, akhirnya kita bisa mendingin ya?"
+2001008040100,真乃,ふふっ……そうですねっ,Hehe... Benar.
+2001008040110,真乃,"……こうやって氷の入ったグラスを見ているだけでも
+涼しい気持ちになれそうです……っ","...Bahkan hanya melihat gelas berisi es ini saja
+membuat tubuhku terasa sejuk...!"
+0000000000000,プロデューサー,"ああ、確かに……
+グラスに入ったお茶もなんだかさわやかに見えるしな","Aah. Benar juga...
+Itu membuat teh di gelas ini terlihat menyegarkan juga."
+0000000000000,プロデューサー,"……暑い夏でも、こんなふうにちょっとしたことで
+涼しさを感じられるものってあるよな──","...Hanya dengan melakukan hal seperti ini,
+panasnya musim panas benar-benar bisa
+hilang begitu saja."
+0000000000000,プロデューサー,例えば──,Misalnya──
+select,,打ち水をするとか,"Menyiram air
+di jalan"
+select,,ミストシャワーとか,"Menggunakan shower
+kabut"
+select,,わらび餅もいいよな,"Warabi mochi
+dingin juga
+enak"
+2001008040120,真乃,"ふふっ、はい……っ
+街で見かけるだけでも、なんだか涼しく感じます……っ","Hehe, iya... Melihatnya saat aku berjalan-jalan memang
+membuatku sejuk..."
+0000000000000,プロデューサー,"あれは見た目だけじゃなくて
+実際に効果もあるらしいからな","Itu bukan hanya dari melihatnya.
+Katanya itu benar-benar memengaruhi suhu."
+2001008040130,真乃,どのくらい、涼しくなるものなんでしょうか？,Seberapa sejuk sebenarnya?
+0000000000000,プロデューサー,"俺も詳しくは分からないけど、結構涼しくなるみたいだ
+真乃はやったことないか？","Aku tidak tahu detailnya, tapi jadi cukup
+dingin. Kamu pernah melakukannya sebelumnya, Mano?"
+2001008040140,真乃,はい、自分でやったことはないです,"Tidak, aku belum pernah melakukannya."
+2001008040150,真乃,"ホースでお水を撒いているのを見た時は
+ちょっと楽しそうだなって思いました……っ","Saat aku melihat orang-orang menyiram air, kupikir
+itu terlihat agak menyenangkan..."
+0000000000000,プロデューサー,"はは、そうか。そしたら今度、事務所のみんなを誘って
+ベランダとか屋上に打ち水をしてみようか","Haha. Kalau begitu ayo lakukan dengan yang lain kapan-kapan.
+Kita bisa melakukannya di balkon atau atap kita."
+2001008040160,真乃,"ほわぁ、本当ですかっ？
+みんなと一緒に……っ","Howa, benarkah?
+Melakukannya dengan semua orang..."
+2001008040170,真乃,"ふふ、みんなでやれたら
+きっと楽しいですねっ","Hehe. Jika mereka ikut,
+Aku yakin itu akan menyenangkan."
+2001008040180,真乃,ミストシャワー……ですか？,Shower kabut...?
+0000000000000,プロデューサー,えっと……街中でたまにある、霧状の水を出すやつだよ,"Anu... Itu benda yang menyemprotkan kabut di sekitar
+kota."
+2001008040190,真乃,あっ……何度か見たことありますっ,Ah... Kurasa aku pernah melihatnya beberapa kali.
+2001008040200,真乃,"ふふっ
+通るとひんやりして気持ちいいですっ","Hehe.
+Saat aku melewatinya, rasanya sangat menyenangkan."
+0000000000000,プロデューサー,"ああ、水の冷たさを感じるのに
+濡れないんだからすごいよな","Iya, kurasa itu hebat karena kamu bisa merasakan
+airnya meski tidak basah sama sekali."
+2001008040210,真乃,"はいっ
+あ、でも……","Iya!
+Ah, tapi..."
+0000000000000,プロデューサー,ん？,Hm?
+2001008040220,真乃,"いつも気持ちがいいなーって立ち止まってしまって
+気が付いたら時間が過ぎてるんです……","Aku selalu berhenti sebentar untuk menikmati kabutnya.
+Tapi setelah beberapa saat aku sadar betapa banyak waktu telah berlalu."
+0000000000000,プロデューサー,"はは、それは確かに
+通る時は気を付けないとな","Haha, kamu harus memperhatikan lain kali saat kamu berada di dekat
+shower kabut."
+2001008040230,真乃,"はいっ……みなさんが利用する場所なので
+なるべくちょっとだけにしなくちゃですよねっ","Iya... Itu untuk penggunaan umum, jadi aku harus memberi orang lain
+kesempatan untuk menggunakannya juga."
+2001008040240,真乃,"ほわ、わらび餅……
+そうですねっ","Howa, warabi mochi...
+Benar juga!"
+2001008040250,真乃,"透明でプルプルしているのを見ると
+とっても涼しい気持ちになりますっ","Itu transparan dan kenyal.
+Saat aku melihatnya, itu membuatku merasa sejuk dan nyaman!"
+0000000000000,プロデューサー,"うん、それに美味いし……
+夏につい食べたくなるよな","Iya, selain itu rasanya benar-benar enak...
+Musim panas membuatku menginginkannya."
+2001008040260,真乃,"はいっ
+きな粉と黒蜜……どっちも美味しいですっ","Iya! Dengan kinako atau sirup gula merah...
+Keduanya enak!"
+0000000000000,プロデューサー,はは、両方かかってたらより美味そうだ,"Haha, kalau kamu menggabungkan keduanya mungkin rasanya
+akan lebih enak."
+0000000000000,プロデューサー,"よし……今度、買ってくるから
+みんなで食べよう","Baiklah... Aku akan membeli warabi mochi kapan-kapan,
+lalu ayo makan bersama semua orang."
+2001008040270,真乃,"ほわぁ……っ
+はいっ、ありがとうございますっ","Howa...!
+Baik! Terima kasih banyak!"
+2001008040280,真乃,ふふ、とっても楽しみですっ,"Hehe, aku sangat menantikannya."
+info,produce_events/200100804.json,
+Translator,Pie,
