@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,お、このアイドル、最近よくテレビで見るよな,"Oh, idol itu akhir-akhir ini sering muncul di TV."
+1007001000410010,結華,"そうだね、でも活動自体は意外と長いんだよ？
+三峰も前から応援してるんだー","Aku tahu, kan? Tapi tahukah kamu dia sebenarnya sudah
+berkecimpung cukup lama? Mitsumine sudah
+mendukungnya sejak sebelum dia terkenal."
+1007001000410020,結華,"トークも上手いし、いろんな仕事こなせちゃうし
+やっぱり経験値が違うって感じ","Dia pandai berbicara, dan sudah melakukan banyak jenis
+pekerjaan lain juga. Dia sudah mengumpulkan banyak
+pengalaman."
+0000000000000,プロデューサー,そんなことまで知ってるなんて……,"Kalau kamu tahu sebanyak itu, maka..."
+select,,でも俺の方が詳しいな,"Aku yakin aku tahu
+lebih banyak tentang dia
+daripada kamu."
+select,,ライバルだもんな,"Dia salah satu
+rivalmu sekarang."
+select,,よく調べてるな,"Aku lihat kamu sudah
+melakukan banyak
+riset."
+1007001000410030,結華,"お、プロデューサー、いいねその自信
+もしかして勝負がご所望かな？","Wah, aku suka kepercayaan diri itu, Produser.
+Mungkin kamu mau menyelesaikannya dengan pertarungan trivia?"
+1007001000410040,結華,この子についてどっちが詳しいか、決めちゃう？,"Apakah sudah waktunya kita menentukan siapa yang lebih tahu
+tentang idol ini, sekali dan untuk selamanya?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi berjalan lancar.)"
+1007001000410050,結華,なるほど。……今はたしかにそうかもね,"Oh, ya... Karena aku sekarang seorang idol, kurasa itu benar."
+1007001000410060,結華,"でもアイドルになりたての三峰じゃ、
+まだまだ差は大きいと思うよ","Meski begitu, veteran sepertinya dan pemula seperti
+Mitsumine berada di lapangan yang sama sekali berbeda."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa tadi berjalan cukup baik.)"
+1007001000410070,結華,"ざぁんねん、調べてるんじゃないよー
+好きだから情報が集まるだけ","Kamu salah paham, aku tidak tahu hal-hal itu
+karena ""riset""! Itu karena aku menyukainya."
+1007001000410080,結華,"これがファンってものだよ
+覚えといてね、プロデューサー","Itu bagian penting dari menjadi penggemar idol.
+Pastikan kamu mengingat itu, Produser."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/100700100041.json,,
+Translator,Belvera,,

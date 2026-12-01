@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,"お、その漫画、今話題になってるよな
+俺も読んだけど、面白かったよ","Oh, manga itu, sedang populer sekarang ya.
+Aku juga membaca beberapa, cukup menarik."
+1007001001110010,結華,え、プロデューサーもこれ読んだの？,"Eh, kamu juga baca ini Produser?"
+1007001001110020,結華,"漫画とか読むんだねぇ
+どんなのが好き？","Kamu baca hal-hal seperti manga, ya...
+Apa genre favoritmu?"
+0000000000000,プロデューサー,好きな漫画か……,Manga favoritku...
+select,,最近は読んでないな,"Aku belum banyak membaca
+akhir-akhir ini."
+select,,大体何でも,Hampir apa saja.
+select,,それが好き,Aku suka yang itu.
+1007001001110030,結華,"最近はってことは前は結構いけたクチ？
+もったいないなぁ","Kamu belum banyak membaca akhir-akhir ini, artinya kamu membaca
+sedikit sebelumnya? Yah itu sia-sia."
+1007001001110040,結華,"また何か読みたくなったら、三峰に言ってね
+いいの教えてあげるから","Kalau kamu memutuskan ingin mulai membaca lagi,
+tanya Mitsumine, oke? Aku akan memberitahumu apa yang bagus."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi berjalan lancar.)"
+1007001001110050,結華,そうなの？　ならもっと早く言ってほしかった……！,Oh ya? Kalau begitu seharusnya kamu bilang lebih cepat...!
+1007001001110060,結華,"今度おススメでも教えてよ、
+プロデューサーイチオシのやつ！","Lain kali kamu harus memberitahuku apa yang kamu rekomendasikan!
+Saran Harian Produser!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa tadi berjalan cukup baik.)"
+1007001001110070,結華,"ん？　これだけ？
+……あーもしかして、あまり読むわけじゃない？","Hm? Cuma ini...?
+...Ahh, mungkin kamu tidak terlalu banyak membaca?"
+1007001001110080,結華,"たまたまこれ読んでただけか……
+そっか、残念だなぁ","Kamu kebetulan membaca yang ini...?
+Begitu, sayang sekali."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/100700100111.json,,
+Translator,Batsu,,

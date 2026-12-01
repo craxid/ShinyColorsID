@@ -1,0 +1,42 @@
+id,name,text,trans
+0000000000000,プロデューサー,"結華？
+難しい顔して……何書いてるんだ？","Yuika?
+Kamu kelihatan serius... Apa yang sedang kamu tulis?"
+1007001000310010,結華,これ？　レッスン以外に何かやろっかなって思ってさー,"Oh, ini? Aku sedang memikirkan hal-hal yang harus kulakukan di luar
+latihanku."
+1007001000310020,結華,"アイドルらしい努力ってどういうのかわかんなかったから
+リストアップしてみたの","Aku tidak yakin apa lagi yang harus kulakukan untuk
+meningkatkan diriku sebagai idol. Jadi aku membuat daftar
+ide."
+0000000000000,プロデューサー,"（体力づくりに、ファッション研究
+……大食いまで。多様性はあるけど……）","(Daftarnya sejauh ini mencakup latihan fisik, riset
+fashion... Bahkan hal-hal seperti makan kompetitif.
+Variasi yang cukup banyak...)"
+select,,少し的を絞るか,"Kenapa kamu tidak
+coba mempersempitnya
+saja?"
+select,,俺も一緒に考えよう,"Aku akan membantumu
+memikirkannya."
+select,,"他のメンバーにも
+相談してみたら？","Kenapa kamu tidak
+berkonsultasi dengan anggota
+L'Antica lainnya?"
+1007001000310030,結華,"やっぱり、インテリアイドルと大食いアイドルの
+ちゃんぽんはやりすぎかな？","Mencoba menjadi idol yang sekaligus intelektual dan
+pemakan kompetitif mungkin agak berlebihan, ya?"
+1007001000310040,結華,"でも、なんでもござれのハイブリッドアイドルって
+なんかかっこよくない？","Meski begitu, bukankah idol hibrida yang unggul di semua
+bidang akan keren?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi berjalan lancar.)"
+1007001000310050,結華,"ほんと？　それは嬉しいな
+三峰ひとりじゃ煮詰まっちゃって","Kamu mau melakukannya? Aku akan sangat berterima kasih.
+Mitsumine jadi berputar-putar kalau sendirian."
+1007001000310060,結華,よーし、じゃあ一緒に渾身のアイディア考えよう！,"Baiklah, mari kita brainstorming bersama!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa tadi berjalan cukup baik.)"
+1007001000310070,結華,"やだなぁ、
+こういうのみんなに見せるの恥ずかしいじゃん？","Tidak mungkin! Aku tidak mau yang lain tahu kalau
+aku melakukan hal seperti ini."
+1007001000310080,結華,そういうとこ察してくれないとダメだぞーＰたん,"Seharusnya kamu bisa menebaknya, P-tan."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/100700100031.json,,
+Translator,Belvera,,

@@ -1,0 +1,18 @@
+id,name,text,trans
+200700100310010,結華,"アイドル三峰結華に今、足りないもの……
+それはズバリ！　誰もが聞き惚れるような歌声かと！","Sesuatu yang saat ini kurang dari idol Yuika Mitsumine...
+Jawaban: Suara nyanyian surgawi yang akan
+memikat siapa saja!"
+200700100310020,結華,"ということで、プロデューサー？
+二週間後にボーカルレッスンを入れて欲しいなー？","Jadi, Produser!
+Maukah kamu membiarkanku melakukan latihan vokal dua minggu dari sekarang?"
+select,,いいよ,Tentu.
+select,,ごめん,Maaf.
+200700100990010,結華,"さっすが！　プロデューサーは話が分かる男だなぁ
+そんじゃよろしくね！　頼みましたよっ","Sesuai harapanku! Kamu tipe yang mengerti,
+Produser. Terima kasih! Aku mengandalkanmu."
+200700100990020,結華,"おっと、ダメか。……ざーんねん
+三峰了解いたしましたー","Waduh, kurasa tidak... Sudahlah.
+Mitsumine mendengarmu dengan jelas."
+info,produce_communications_promises/20070010031.json,,
+Translator,,,

@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,どうした結華、なんか暗くないか？,"Ada apa, Yuika? Kamu kelihatan murung.
+"
+1007001000610010,結華,グッズにゲームに、ちょっと色々買いすぎてね……,"Antara merchandise dan video game, aku menghabiskan sedikit lebih
+banyak dari yang seharusnya..."
+1007001000610020,結華,……金欠に、なっちゃったんだ……,"...Untuk saat ini, aku benar-benar bangkrut."
+0000000000000,プロデューサー,趣味にお金を使いすぎたのか……,Jadi dia menghabiskan terlalu banyak uang untuk hobinya...
+select,,"使ってなくなるのは
+しょうがない","Untuk saat ini kamu bisa
+menikmati apa yang sudah
+kamu beli."
+select,,それはつらいな,"Kasihan ya.
+"
+select,,何買ったんだ？,"Apa yang kamu
+beli?"
+1007001000610030,結華,"……その通りだね。大事なこと忘れてたよ
+懐の寒さなんて、買ったものがあたためてくれる！","...Kamu benar. Aku lupa itu! Kekosongan
+dompet Mitsumine yang kosong bisa diisi dengan kesenangan
+dari merchandise dan video game barunya!"
+1007001000610040,結華,プロデューサーありがとう！　元気出た！,"Terima kasih, Produser! Aku merasa lebih baik sekarang!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi berjalan lancar.)"
+1007001000610050,結華,"そうなんだよ、つらいんだよー
+いや、仕方ないことではあるんだけどね？","Benar sekali! Ini sangat berat!
+Meski begitu, kurasa aku yang membawa ini pada diriku sendiri?"
+1007001000610060,結華,三峰はしばらく誘惑と戦う生活になりそうです……,"Untuk saat ini, Mitsumine harus tetap kuat dalam
+perjuangan melawan godaan materi..."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa tadi berjalan cukup baik.)"
+1007001000610070,結華,"んー？　そんな特別なものじゃないよ？　
+気にしない気にしない","Uhhh? Tidak ada yang spesial?
+Ini bukan sesuatu yang perlu kamu khawatirkan."
+1007001000610080,結華,流行りものを少々、みたいな感じかな,"Cuma beberapa hal yang sedang populer akhir-akhir ini, kurasa."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/100700100061.json,,
+Translator,Belvera,,
