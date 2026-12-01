@@ -1,0 +1,23 @@
+id,name,text,trans
+0000000000000,プロデューサー,"────あれ
+円香、まだ残ってたのか？","────Eh.
+Madoka, kamu masih di sini?"
+4901700410010,円香,もう帰るところです,Baru mau pulang.
+0000000000000,プロデューサー,そうか、お疲れ様,"Begitu ya, terima kasih atas kerja kerasnya."
+0000000000000,プロデューサー,"ん、荷物が届いてるな
+円香が受け取ってくれたのか？　ありがとな","Hm, ada paket yang datang ya.
+Kamu yang menerimanya? Terima kasih."
+4901700410020,円香,……では、お先に,"……Kalau begitu, saya duluan."
+0000000000000,プロデューサー,"飾り付けしてくれてた
+……わけでもなさそうだな","Dia membantu memasang dekorasi ya.
+……Sepertinya bukan juga."
+0000000000000,プロデューサー,それで、この荷物は……？,"Lalu, paket ini……?"
+0000000000000,メッセージカード,"『Merry Christmas!
+サンタさんからのプレゼントだよ』","『Selamat Natal!
+Ini hadiah dari Santa-san』"
+0000000000000,プロデューサー,…………,……
+0000000000000,プロデューサー,"……おーい、サンタさん
+よかったら送っていくよ","……Heei, Santa-san.
+Kalau mau, kuantar pulang!"
+info,special_communications/490170041.json,,
+Translator,Mycstea,,
