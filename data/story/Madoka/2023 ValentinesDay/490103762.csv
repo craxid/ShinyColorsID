@@ -1,0 +1,30 @@
+id,name,text,trans
+0000000000000,プロデューサー,"円香、起きてるか……？
+着いたぞ","Madoka, kamu bangun……?
+Sudah sampai."
+4901037620010,円香,はい,Bangun.
+0000000000000,プロデューサー,"今日も一日、お疲れ様……！
+明日と明後日はオフだから、ゆっくり休んで","Terima kasih atas kerja kerasnya hari ini……!
+Besok dan lusa kamu libur,
+jadi istirahat yang cukup ya."
+4901037620020,円香,"はい
+……では、お疲れ様でした","Baik.
+……Terima kasih atas kerja kerasnya hari ini."
+0000000000000,プロデューサー,"あと、そうだ……！
+これ返さないと────","Oh, iya……!
+Ini harus kukembalikan────"
+0000000000000,プロデューサー,"スマホの充電コード、ありがとな
+助かったよ","Kabel charger HP-nya, terima kasih ya.
+Sangat membantu."
+4901037620030,円香,ああ、はい,"Ah, iya."
+0000000000000,プロデューサー,"円香も忘れ物はないか？
+スマホとか財布とか……","Tidak ada barangmu yang tertinggal, Madoka?
+HP, dompet, dan sebagainya……"
+4901037620040,円香,……はい、あなたとは違うので,"……Baik-baik saja, aku tidak seperti kamu."
+4901037620050,円香,"もう置いておきました
+……ダッシュボードの中に","Sudah kutaruh.
+……Di dalam dashboard."
+0000000000000,プロデューサー,ん？,Hm?
+4901037620060,円香,……それでは、お疲れ様でした,"……Kalau begitu, terima kasih atas kerja kerasnya."
+info,special_communications/490103762.json,,
+Translator,Mycstea,,
