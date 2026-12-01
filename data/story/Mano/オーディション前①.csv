@@ -1,0 +1,22 @@
+id,name,text,trans
+4001001000110010,真乃,"緊張してきちゃいました……失敗しちゃうかもしれません
+ほわぁ……","Aku jadi gugup... bisa-bisa aku gagal.
+Howa..."
+0000000000000,プロデューサー,（何か緊張をほぐせるような言葉を……）,(Kata-kata apa yang bisa meredakan gugupnya...)
+select,,失敗したっていい！,Nggak apa-apa kalau gagal!
+select,,必ず成功できる！,Kamu pasti berhasil!
+select,,そんな弱気じゃダメだ！,Jangan lemah begitu!
+4001001000110020,真乃,"失敗したっていい、ですか？
+……そうですね、私が楽しまないといけませんよねっ","Nggak apa-apa kalau gagal, ya?
+...Bener juga, aku harus menikmatinya."
+0000000000000,プロデューサー,（伝わったようだ……これなら大丈夫だろう）,"(Syukurlah, pesannya sampai... dia pasti baik-baik saja.)"
+4001001000110030,真乃,"そ、そうですか！？
+プロデューサーさんがそう言うなら、そうかもしれません","B-Begitu, ya!?
+Kalau Produser yang bilang, mungkin memang benar."
+0000000000000,プロデューサー,（少しは緊張がほぐれたならいいんだが……）,(Asal gugupnya sedikit reda saja sudah bagus...)
+4001001000110040,真乃,"そ、そうですよねっ。それじゃあ、強気に……むんっ！
+も、もっと『むんっ！』したほうがいいですか？","B-Benar juga. Kalau begitu, percaya diri... Mun!
+A-Apa perlu Mun! lebih lagi?"
+0000000000000,プロデューサー,（なんだか混乱させてしまった……）,(Kayaknya aku malah bikin dia bingung...)
+info,produce_communication_cheers/400100100011.json,
+Translator,,

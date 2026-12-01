@@ -1,0 +1,47 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,"Jadi, bagaimana pendapatmu soal idol yang kamu tangani?"
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","......Memang kami kalah,
+tapi menurutku dialah idol terbaik."
+6902001070020,社長,……！　そうか……,......! Oh begitu...
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね","Hehe.
+Kamu mengucapkan persis kata-kata yang ingin didengar Presiden."
+6901001070020,はづき,"もし違う言葉が出てきたら、
+説教してやるって言って聞かなかったのに","Kalau keluar kata-kata lain,
+dia sudah bilang akan menceramahimu habis-habisan."
+6902001070030,社長,"……うるさいぞ。とにかく、
+そういうことなら私から言うことはない","...Diamlah. Pokoknya,
+kalau begitu, tak ada yang perlu kukatakan padamu."
+6902001070040,社長,"さあ、早くその最高のアイドルに
+会いに行ってこい","Nah, cepatlah pergi menemui
+idol terbaikmu itu."
+0000000000000,プロデューサー,……はい！,...Siap!
+6001001070010,真乃,"終わっちゃったんですね……
+私の『W.I.N.G.』への挑戦……","Sudah berakhir ya...
+Tantanganku di W.I.N.G...."
+0000000000000,プロデューサー,真乃……,Mano...
+6001001070020,真乃,"……あの、プロデューサーさん
+今だからこそ、お礼を言わせてください","...Anu, Produser.
+Mumpung sekarang, izinkan aku mengucapkan terima kasih."
+6001001070030,真乃,"何もできなかった私を……アイドルとして、
+ここまで成長させてくれて、ありがとうございますっ","Aku yang dulu tidak bisa apa-apa... Terima kasih banyak
+sudah membantuku tumbuh sebagai idol sampai sejauh ini."
+6001001070040,真乃,"最後に負けちゃいましたけど……ここまで来れたのは、
+プロデューサーさんが支えてくれたおかげですっ","Di akhir aku kalah, tapi... aku bisa sampai sejauh ini
+berkat dukungan Produser."
+0000000000000,プロデューサー,……真乃は、もう満足したのか？,...Apa Mano sudah puas?
+6001001070050,真乃,"……いえ、まだまだずっとアイドルを続けたいです
+ステージでファンのみなさんにいろんな思いを届けたい","...Tidak, aku ingin terus menjadi idol, perjalananku masih panjang.
+Di atas panggung, aku ingin menyampaikan berbagai perasaan kepada semua penggemar."
+6001001070060,真乃,"私、最初はここまで来れただけで満足だったのに……
+今はもっと先へと羽ばたいていきたいと思っています","Dulu, bisa sampai sejauh ini saja aku sudah puas...
+Tapi sekarang aku ingin terbang lebih jauh lagi."
+0000000000000,プロデューサー,"真乃がそう言ってくれてうれしいよ
+これからも最高のアイドルを目指して、二人で頑張ろうな","Aku senang sekali Mano berkata begitu.
+Mulai sekarang kita kejar jadi idol terbaik, berjuang berdua, ya?"
+6001001070070,真乃,"はいっ、私、まだまだアイドル頑張ります
+むんっ","Siap! Sebagai idol yang belum selesai berjuang, aku akan berusaha sekuat tenaga!
+Mun!"
+info,produce_events/600100107.json,
+Translator,,
