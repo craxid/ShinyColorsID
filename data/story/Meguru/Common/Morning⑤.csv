@@ -1,0 +1,33 @@
+id,name,text,trans
+1003001000510010,めぐる,おはよう、プロデューサー！,"Selamat pagi, Produser!"
+0000000000000,プロデューサー,おはよう、めぐる,"Selamat pagi, Meguru."
+1003001000510020,めぐる,"わたしね、今日、面白い夢を見たんだ！
+プロデューサーは何か夢とか見た？","Eh, tadi aku mimpi yang seru, lho!
+Produser mimpi apa semalam?"
+0000000000000,プロデューサー,えーっと、俺は……,"Hmm, aku..."
+select,,"めぐるがトップアイドル
+になる夢","Mimpi tentang
+kamu menjadi
+idol papan atas."
+select,,社長と遊ぶ夢,"Mimpi tentang
+main bareng
+direktur."
+select,,覚えていない,Nggak ingat.
+1003001000510030,めぐる,本当に！？　えへへ、夢でも嬉しいなぁ,"Serius?! Ehehe, aku senang walau cuma
+di dalam mimpi."
+1003001000510040,めぐる,"プロデューサーの夢を本当にするために、
+今日も頑張っちゃおー！","Aku akan bekerja keras, supaya mimpimu jadi
+kenyataan!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1003001000510050,めぐる,社長と遊ぶなんて、想像もつかないよ！,Aku nggak bisa membayangkan Produser main bareng direktur!
+1003001000510060,めぐる,"ね、どうやって遊んだの？
+教えて教えてっ","Eh, kalian main apa?
+Cerita dong, cerita!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan lancar.)"
+1003001000510070,めぐる,そういうこともあるよね！,"Kadang memang begitu, kan!"
+1003001000510080,めぐる,"……でも、プロデューサーがどんな夢を見たのか、
+ちょっと気になってきたなぁ","...Tapi aku jadi agak penasaran Produser mimpi
+apa semalam."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Harusnya tadi aku bilang yang lain saja...)
+info,produce_communications/100300100051.json,
+Translator,,

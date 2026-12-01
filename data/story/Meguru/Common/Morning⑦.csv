@@ -1,0 +1,37 @@
+id,name,text,trans
+1003001000710010,めぐる,おはよー！　プロデューサー！,Pagii-! Produser!
+0000000000000,プロデューサー,おっ、今日も元気だな！,"Oh, hari ini kamu semangat sekali!"
+1003001000710020,めぐる,"うん！　わたし今、元気いっぱいだから
+いろんなお仕事、取ってきてほしいな……！","Iya! Hari ini aku penuh energi, jadi carikan 
+banyak pekerjaan untukku, ya...!"
+0000000000000,プロデューサー,（すごいやる気だな……！）,(Semangatnya luar biasa...!)
+select,,"過酷な海外ロケ
+とかはどうだ？","Gimana kalau syuting
+berat di luar
+negeri?"
+select,,"持ち味を活かして
+バラエティ！","Kita isi variety show
+dengan memanfaatkan
+keunikanmu!"
+select,,まずは今の仕事に集中だ,"Kita fokus ke pekerjaan
+sekarang dulu."
+1003001000710030,めぐる,海外ロケかー！　なんだか面白そうだね！,Lokasi luar negeri-! Kedengarannya seru!
+1003001000710040,めぐる,"過酷なってことは色々動き回るのかな……
+今から楽しみになってきちゃった！","Berarti bakal banyak bergerak di tempat berat... Aku jadi nggak sabar
+menantikannya!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1003001000710050,めぐる,"いろんな人と話ができるなんて
+すっごい楽しそう！",Ngobrol dengan banyak orang kedengarannya seru!
+1003001000710060,めぐる,"それに、友達もいっぱいできそうだよね！
+ワクワクするなぁ","Terus aku mungkin bisa dapat banyak teman!
+Aku jadi bersemangat..."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan lancar.)"
+1003001000710070,めぐる,"そっか、今のお仕事もたしかに大事だよね……
+ちょっと焦っちゃってたかも","Betul, pekerjaan kita sekarang memang penting... Aku mungkin
+agak terlalu terburu-buru..."
+1003001000710080,めぐる,"でも、別のお仕事もしてみたいのは本当だから、
+また今度考えてみてね","Tapi, aku memang benar-benar ingin pekerjaan lain, jadi tolong
+pikirkan lagi kapan-kapan, ya."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Harusnya tadi aku bilang yang lain saja...)
+info,produce_communications/100300100071.json,
+Translator,Batsu,

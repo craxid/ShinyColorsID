@@ -1,0 +1,31 @@
+id,name,text,trans
+1003001000110010,めぐる,おはよう、プロデューサー！　ねえ、聞いて聞いて！,"Selamat pagi, Produser! Eh, dengar dengar!"
+1003001000110020,めぐる,"昨日学校でね、わたしのファンだっていう子に会ったの！
+だからすぐ友達になったんだ～！","Kemarin di sekolah, aku ketemu anak yang bilang
+dia penggemarku! Makanya kami langsung jadi teman
+saat itu juga～!"
+0000000000000,プロデューサー,"おはよう、めぐる
+そうか、良かったな","Selamat pagi, Meguru.
+Oh ya? Baguslah kalau begitu."
+0000000000000,プロデューサー,（友達が増えたことを喜んでいるみたいだ）,(Dia kelihatan senang karena dapat teman baru.)
+select,,友達作りが上手だな,"Kamu pintar
+berteman, ya."
+select,,大事にするんだぞ,"Jaga baik-baik
+temanmu itu, ya."
+select,,俺も友達がほしいなぁ,Aku juga mau punya teman.
+1003001000110030,めぐる,"えへへ……！　アイドルとして成長したら、
+もっと友達もファンも増えるよね！","Ehehe...! Kalau aku berkembang sebagai idol, aku bisa dapat lebih banyak
+teman, kan?"
+1003001000110040,めぐる,よーしっ！　もっと頑張ろーっと！,Baiklah! Aku harus lebih semangat lagi!
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1003001000110050,めぐる,うん。これからもっともっと仲良くなるんだ！,"Iya. Mulai sekarang kami bakal makin
+akrab!"
+1003001000110060,めぐる,"次のお休み、その子と遊びに行く約束もしてるの！
+楽しみだなー！","Kami sudah janji main bareng pas libur berikutnya!
+Nggak sabar, deh!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan lancar.)"
+1003001000110070,めぐる,プロデューサー、忙しそうだもんね……,"Produser, kamu kelihatan sibuk..."
+1003001000110080,めぐる,……今度、わたしの友達を紹介する？,...Mau kukenalkan ke teman-temanku kapan-kapan?
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Harusnya tadi aku bilang yang lain saja...)
+info,produce_communications/100300100011.json,
+Translator,,

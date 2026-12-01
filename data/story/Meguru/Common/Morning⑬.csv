@@ -1,0 +1,33 @@
+id,name,text,trans
+1003001001310010,めぐる,ねえ、プロデューサー。何か困ってることとかない？,"Eh, Produser. Ada yang mengganggu pikiranmu?"
+0000000000000,プロデューサー,なんでだ？,Kenapa memangnya?
+1003001001310020,めぐる,"プロデューサーにはいつもお世話になってるし、
+たまには恩返しをしないとって思ったんだ！","Produser selalu membantuku, jadi aku kepikiran
+sesekali aku harus membalas budi!"
+0000000000000,プロデューサー,"（めぐるの恩返し、か。
+気持ちは嬉しいが、そうだなぁ……）","(Balas budi dari Meguru, ya. Aku senang dengan niatnya, tapi hmm...)"
+select,,"お礼を言うのは
+俺のほうだよ","Justru aku yang seharusnya
+berterima kasih."
+select,,サプライズで頼む,"Minta yang kejutan, deh."
+select,,出世返しでいいよ,"Kesuksesanmu saja
+sudah cukup."
+1003001001310030,めぐる,"えー、プロデューサーがお礼しちゃうの！？
+お世話になってるのはわたしの方なのに！？","Eh, kok Produser yang berterima kasih!?
+Padahal aku yang selalu dibantu!?"
+1003001001310040,めぐる,"……えへへ！　でも、嬉しいな！
+それじゃあわたしは、これからもアイドル、頑張るね！","...Ehehe! Tapi, aku senang!
+Kalau begitu, aku akan terus berusaha sebagai idol!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1003001001310050,めぐる,"サプライズってわかってたら、
+サプライズにならないよー！","Kalau kejutannya sudah ketahuan, itu bukan
+kejutan lagi namanya!"
+1003001001310060,めぐる,"……あっ、そっか！
+それでも驚いちゃうような恩返しを考えればいいんだね？","...Ah, begitu! Kamu mau aku memikirkan cara membalas budi
+yang mengejutkan, kan?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan lancar.)"
+1003001001310070,めぐる,えー！　わたしは今すぐお礼がしたいのにー！,Eh-! Padahal aku maunya berterima kasih sekarangー!
+1003001001310080,めぐる,プロデューサーがそれでいいなら、いいけど……,"Kalau Produser bilang begitu sih nggak apa-apa, tapi..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Harusnya tadi aku bilang yang lain saja...)
+info,produce_communications/100300100131.json,
+Translator,Batsu,

@@ -1,0 +1,35 @@
+id,name,text,trans
+1003001000910010,めぐる,"昨日、真乃と灯織とダンスの練習をしたんだけど、
+人に教えるのって難しいなぁって思ったんだ","Kemarin, aku latihan Dance bareng Mano dan Hiori,
+tapi kurasa mengajari orang lain itu susah
+juga, ya."
+1003001000910020,めぐる,"ねぇプロデューサー、
+どうやったらうまく伝えられるのかなぁ？","Eh Produser, gimana caranya supaya bisa mengajari orang dengan lebih baik?"
+0000000000000,プロデューサー,そうだなぁ……,"Hmm, apa ya..."
+select,,相手の気持ちを考える,"Pikirkan perasaan
+mereka."
+select,,手取り足取り教える,"Ajari semuanya
+dari A sampai Z."
+select,,細かく説明する,"Pakai penjelasan
+yang rinci."
+1003001000910030,めぐる,"そっか！
+教える時もその人の気持ちになればいいんだね！","Aha! Aku harus memikirkan perasaan orang itu
+saat mengajarinya!"
+1003001000910040,めぐる,"真乃と灯織のことなら良くわかるし、
+次はちゃんとできるかも！","Karena aku kenal baik Mano dan Hiori, harusnya lain kali
+aku bisa melakukannya dengan baik!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1003001000910050,めぐる,言葉だけじゃ伝わらないこともあるよね……,Kadang kata-kata saja nggak cukup menyampaikan...
+1003001000910060,めぐる,"次のレッスンで試してみるよ！
+ふたりともっと仲良くなれるかもだし！","Aku akan mencobanya di Latihan berikutnya!
+Siapa tahu aku bisa makin akrab dengan mereka berdua!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan lancar.)"
+1003001000910070,めぐる,"細かく、説明……
+えーっと……","Penjelasan yang rinci...
+Hmmm..."
+1003001000910080,めぐる,"バーって動いて、チャチャッとやる感じ！
+……じゃ、ダメ？","Gerak dengan Bwahh, lalu kayak Chacha gitu...!
+Eh, nggak bisa, ya?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Harusnya tadi aku bilang yang lain saja...)
+info,produce_communications/100300100091.json,
+Translator,Batsu,

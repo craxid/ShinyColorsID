@@ -1,0 +1,31 @@
+id,name,text,trans
+1003001001110010,めぐる,おはよっ、プロデューサー！,"Pagi, Produser!"
+0000000000000,プロデューサー,おっ、いつにも増して元気そうだな！,"Oh, kamu kelihatan lebih bersemangat dari biasanya!"
+1003001001110020,めぐる,"うん！　今度バスケの試合で助っ人を頼まれたんだ！
+だからね、応援に来てくれたら嬉しいな！","Iya! Aku diminta membantu di pertandingan basket!
+Makanya aku senang kalau kamu datang mendukungku!"
+0000000000000,プロデューサー,（めぐるは、部活の応援に来てほしいみたいだ）,"(Kelihatannya Meguru sangat ingin aku datang mendukung kegiatan
+klubnya.)"
+select,,"真乃や灯織も
+誘って行こう","Aku ajak Mano
+dan Hiori juga."
+select,,"今度の仕事が
+上手くいったらな","Asal kamu mengerjakan
+pekerjaan berikutnya dengan baik."
+select,,予定がなければ行くよ,"Aku datang kalau
+jadwalku kosong."
+1003001001110030,めぐる,本当に！？　やったー！,Serius!? Hore-!
+1003001001110040,めぐる,"うーんっ、今から気合が入ってきちゃった！
+絶対、みんなも楽しめる試合にするからね！","Iya, aku jadi bersemangat sekarang! Pasti kubuat
+pertandingannya seru untuk semua orang!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1003001001110050,めぐる,わーい！　約束だよ、プロデューサー！,"Waaah! Janji, ya, Produser!"
+1003001001110060,めぐる,"よーし！　どんな仕事が来ても
+成功させちゃうよー！","Siap! Pekerjaan apa pun yang datang berikutnya
+pasti kubuat berhasil!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan lancar.)"
+1003001001110070,めぐる,でも、プロデューサーっていつも忙しいよね……,"Tapi, Produser selalu sibuk..."
+1003001001110080,めぐる,あんまり無理はしなくてもいいよ！,"Jangan memaksakan diri, ya!"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Harusnya tadi aku bilang yang lain saja...)
+info,produce_communications/100300100111.json,
+Translator,Batsu,

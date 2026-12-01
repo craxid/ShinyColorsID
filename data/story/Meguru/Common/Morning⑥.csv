@@ -1,0 +1,37 @@
+id,name,text,trans
+1003001000610010,めぐる,"おっはよー！　あっ、プロデューサー、ちょっといい？
+相談があるんだけど……","Pagiiー! Ah, Produser, boleh sebentar?
+Aku mau konsultasi, nih..."
+0000000000000,プロデューサー,どうしたんだ？,Ada apa?
+1003001000610020,めぐる,"あのね！　夜起きていたくても、すぐ眠くなっちゃうんだ
+どうしたらいいかな？","Anu! Walau aku berusaha melek di malam hari, aku langsung
+mengantuk. Gimana, ya?"
+0000000000000,プロデューサー,（めぐるは悩んでいるみたいだ）,(Meguru kelihatan lagi bingung.)
+select,,"早寝早起きが
+めぐるらしい","Kamu itu tipe
+tidur awal, bangun
+pagi."
+select,,コーヒーを飲むといい,Minum kopi.
+select,,"夜更かしは
+しないほうがいいぞ","Begadang itu
+nggak baik, lho."
+1003001000610030,めぐる,"わたしらしさって早寝早起きなの！？
+……でもプロデューサーが言うなら、そうなんだよね！","Menurutmu aku tipe yang tidur awal, bangun pagi...!?
+Kalau Produser yang bilang, pasti benar!"
+1003001000610040,めぐる,"じゃあこのままでもいいかも！
+ありがとう、プロデューサー！","Kalau begitu, biarin begini saja, deh!
+Makasih, Produser!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1003001000610050,めぐる,"プロデューサーもよく飲んでるもんね！
+……ちょっと苦いけど","Produser juga sering minum kopi, kan...!
+Agak pahit, sih."
+1003001000610060,めぐる,今度試してみようかな……わたしでも飲めると思う？,"Kapan-kapan aku coba, deh... kira-kira aku bisa
+minumnya nggak, ya?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan lancar.)"
+1003001000610070,めぐる,それはそうなんだけど……,"Aku tahu, tapi..."
+1003001000610080,めぐる,"でも、夜に見たいテレビがあったり、
+宿題が終わらなかったりすることもあるんだよ","Ada acara TV yang mau kutonton malam-malam, dan
+kadang PR-ku belum selesai."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Harusnya tadi aku bilang yang lain saja...)
+info,produce_communications/100300100061.json,
+Translator,Batsu,

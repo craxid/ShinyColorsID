@@ -1,0 +1,37 @@
+id,name,text,trans
+1003001000310010,めぐる,どうしよう、もうすぐテストだなぁ……,"Gimana, ya? Sebentar lagi ada ujian..."
+0000000000000,プロデューサー,ずいぶん深刻そうだな,"Kelihatannya serius sekali, ya."
+1003001000310020,めぐる,"うーん……やっぱり勉強って苦手だよー
+プロデューサー、何かコツとかないかな？","Hmm... Aku memang nggak jago belajar!
+Produser, ada triknya nggak?"
+0000000000000,プロデューサー,（勉強のコツか、そうだなぁ……）,"(Trik belajar? Hmm, apa ya...)"
+select,,勉強会を開いたら？,"Gimana kalau bikin
+kelompok belajar?"
+select,,努力あるのみ,"Yang dibutuhkan cuma
+usaha."
+select,,一夜漬けだ！,Belajar semalaman suntuk!
+1003001000310030,めぐる,"わぁ！　みんなで勉強したら楽しそうだね！
+わからないところは教えてもらえるし！","Wah! Belajar bareng semua orang kedengarannya seru!
+Terus bagian yang nggak kupahami bisa diajari,
+juga!"
+1003001000310040,めぐる,"早くやりたくなってきちゃった！
+後でみんなを誘ってみよーっと！","Aku jadi pengen cepat-cepat melakukannya!
+Nanti aku coba ajak semuanya!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1003001000310050,めぐる,"やっぱり、真面目に努力するのが一番だよね……
+普段からもっと勉強するようにしてみるよ！","Usaha sungguh-sungguh memang yang utama,
+kan... Aku akan coba belajar lebih giat dari
+biasanya!"
+1003001000310060,めぐる,"たまにでいいから、
+プロデューサーが勉強を教えてくれると嬉しいな！","Sesekali saja cukup, aku senang kalau
+Produser mau mengajariku belajar!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan lancar.)"
+1003001000310070,めぐる,"でもわたし、夜はあんまり起きてられないから
+集中できないかも","Tapi, aku nggak bisa begadang, jadi mungkin
+nggak bisa fokus."
+1003001000310080,めぐる,"……夜更かしのことを考えてたら、なんだか
+眠くなってきちゃった……。ふわぁ……","...Memikirkan begadang saja membuatku jadi
+agak mengantuk.... Huaah..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Harusnya tadi aku bilang yang lain saja...)
+info,produce_communications/100300100031.json,
+Translator,,

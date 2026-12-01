@@ -1,0 +1,22 @@
+id,name,text,trans
+1003001000810010,めぐる,"ねえねえ。プロデューサー！
+好きな食べ物ってある？","Eh, eh, Produser! Kamu punya makanan favorit?"
+0000000000000,プロデューサー,急にどうしたんだ？,Kenapa tiba-tiba bertanya?
+1003001000810020,めぐる,えへへ、ちょっと気になったの！,"Ehehe, aku agak penasaran saja!"
+0000000000000,プロデューサー,そうだなぁ……,"Hmm, apa ya..."
+select,,アイス,Es krim.
+select,,オムライス,Omurice.
+select,,納豆,Natto.
+1003001000810030,めぐる,"冷たくて、甘くて……おいしいよね！
+わたしも大好きだよー！",Dingin dan manis... enak banget! Itu juga favoritku-!
+1003001000810040,めぐる,お仕事が早めに終わったら、食べに行きたいね！,"Kalau pekerjaan selesai lebih awal, kita pergi makan, yuk!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1003001000810050,めぐる,プロデューサーがオムライス好きなのは、意外かも！,Nggak nyangka Produser suka omurice!
+1003001000810060,めぐる,えへへ、なんだか可愛く見えちゃうな！,"Ehehe, membayangkannya saja lucu!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan lancar.)"
+1003001000810070,めぐる,好き嫌いが分かれる食べ物だよね……,"Makanan yang orang suka atau benci banget, ya..."
+1003001000810080,めぐる,"わたしの友達は、苦手だって言ってた
+ネバネバしてるのがダメなんだって……","Temanku bilang dia nggak cocok. Terlalu lengket dan berlendir, katanya..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Harusnya tadi aku bilang yang lain saja...)
+info,produce_communications/100300100081.json,
+Translator,Batsu,

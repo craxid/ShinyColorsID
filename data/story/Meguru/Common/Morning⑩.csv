@@ -1,0 +1,36 @@
+id,name,text,trans
+1003001001010010,めぐる,……プロデューサー、おはようございます,"...Selamat pagi, Produser."
+0000000000000,プロデューサー,"ど、どうしたんだ、めぐる
+いつもと雰囲気が違うなぁ","K-Kenapa, Meguru?
+Kamu nggak seperti biasanya."
+1003001001010020,めぐる,"えへへ！　昨日学校でマナーの授業があったんだ！
+……プロデューサーにも、タメ口はダメかなと思って","Ehehe! Kemarin di sekolah ada pelajaran tata krama...!
+Aku kepikiran, bicara santai ke Produser juga nggak sopan
+kali, ya."
+0000000000000,プロデューサー,敬語かぁ……,"Bahasa sopan, ya...?"
+select,,"自然体の方が
+めぐるらしい","Gaya Meguru itu
+sikap yang santai."
+select,,タメ口でも問題ない,Bicara santai nggak masalah.
+select,,時と場合によるかな,"Tergantung waktu
+dan tempatnya."
+1003001001010030,めぐる,"そうなんだ？
+えへへー！　ありがとう！","Begitu, ya? Eheheー! Makasih!"
+1003001001010040,めぐる,"敬語だとなんだか変な感じがしちゃうし……
+今まで通りに話すね！","Bahasa sopan rasanya agak aneh buatku...
+Aku bicara kayak biasanya saja, ya!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1003001001010050,めぐる,"本当に！？
+あ、でも敬語は使ってなくても……","Serius!? Ah, tapi walau aku nggak pakai bahasa sopan..."
+1003001001010060,めぐる,"ちゃんと、プロデューサーのことはすごいって
+思ってるからね！","Aku tetap menganggap Produser itu hebat, kok!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan lancar.)"
+1003001001010070,めぐる,"どういう時に敬語を使えばいいんだろう……？
+社長には……敬語？","Di situasi kayak apa aku harus pakai bahasa sopan...?
+Ke... direktur?"
+1003001001010080,めぐる,"うーん……話すことよりも、
+いつ敬語を使えばいいかが気になっちゃうよー","Hmm... Aku malah jadi lebih memikirkan kapan
+memakai bahasa sopan daripada bicaranyaー"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Harusnya tadi aku bilang yang lain saja...)
+info,produce_communications/100300100101.json,
+Translator,Batsu,

@@ -1,0 +1,29 @@
+id,name,text,trans
+1003001001210010,めぐる,"今度、事務所のみんなでスポーツセンターに
+行こうって約束したんだー！","Kali ini, semua orang di kantor janji pergi
+ke pusat olahragaー!"
+1003001001210020,めぐる,ねえねえ！　プロデューサーはどんなスポーツが好き？,"Eh, eh! Produser suka olahraga
+apa?"
+0000000000000,プロデューサー,好きなスポーツか。そうだなぁ……,"Olahraga yang kusuka? Hmm, apa ya..."
+select,,バレーボール,Voli.
+select,,バドミントン,Bulu tangkis.
+select,,eスポーツ,eSports.
+1003001001210030,めぐる,わー！　わたしもバレーボールが大好きなんだー！,Wahhー! Aku juga suka voliー!
+1003001001210040,めぐる,"プロデューサーと試合するのも面白そう！
+えへへ！　今度、勝負しようね！","Pasti seru bertanding melawanmu!
+Ehehe! Kapan-kapan kita tanding, ya!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1003001001210050,めぐる,思いっきりスマッシュとか、気持ちいいよねー！,"Smash bola sepuasnya itu rasanya
+enak banget, kanー!"
+1003001001210060,めぐる,"ラケットとか持ってきたら、
+みんなで空き時間にできないかな！？","Kalau bawa raket atau semacamnya, kira-kira
+semua orang bisa main pas waktu luang nggak, ya!?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan lancar.)"
+1003001001210070,めぐる,"eスポーツ？　ごめんね、知らないや
+なんだか難しそうだね……","eSports? Maaf, aku nggak tahu, tapi kedengarannya
+agak sulit..."
+1003001001210080,めぐる,どんなスポーツなのか、今度教えてほしいな,"Kapan-kapan ajari aku itu olahraga
+macam apa, ya?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Harusnya tadi aku bilang yang lain saja...)
+info,produce_communications/100300100121.json,
+Translator,Batsu,

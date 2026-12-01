@@ -1,0 +1,24 @@
+id,name,text,trans
+1003001001410010,めぐる,"プロデューサー聞いてー！
+今日はね、真乃と灯織と遊びに行くんだ！","Dengar, Produser! Hari ini aku, Mano, dan Hiori mau pergi main!"
+1003001001410020,めぐる,"でも、どこへ行くかまだ決めてないんだよねー
+プロデューサーは、おすすめの場所ってあるかな？","Tapi, kami belum memutuskan mau ke mana. Produser, ada rekomendasi tempat?"
+0000000000000,プロデューサー,おすすめの場所か……,"Tempat rekomendasi, ya...?"
+select,,カラオケ！,Karaoke!
+select,,めぐるの家！,Rumahmu!
+select,,事務所！,Kantor!
+1003001001410030,めぐる,"それ素敵だよ！
+真乃と灯織のお仕事以外の歌、聞いてみたい！",Ide bagus! Aku mau dengar Mano dan Hiori menyanyikan lagu di luar pekerjaan!
+1003001001410040,めぐる,"何歌うのかなー
+あっ、わたしたちの歌を歌ってもいいよね！","Kira-kira lagu apa, ya- Ah, menyanyikan lagu kami sendiri juga seru!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1003001001410050,めぐる,"わぁ！　わたしの家に真乃と灯織が来るなんて、楽しそう！
+二人が来るなら、おもてなししなくっちゃ！","Wahh! Kedengarannya seru kalau Mano dan Hiori datang ke rumahku! Kalau mereka berdua datang, aku harus menjamu mereka!"
+1003001001410060,めぐる,"えーっと、お菓子でしょージュースでしょー……
+あとは何がいるかな！？","Hmmm... permen... terus jus... apa lagi, ya!?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan lancar.)"
+1003001001410070,めぐる,事務所で話をするのって楽しいんだよね！,"Ngobrol di kantor itu seru, kan!"
+1003001001410080,めぐる,……あれ、でもそれっていつもと変わらない……？,"...Eh, tapi bukannya itu yang selalu kami lakukan...?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Harusnya tadi aku bilang yang lain saja...)
+info,produce_communications/100300100141.json,
+Translator,Batsu,
