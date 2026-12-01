@@ -1,0 +1,43 @@
+id,name,text,trans
+1007001001010010,結華,"ねぇプロデューサー
+三峰がファンのみんなにできることってないかな？","Hei, Produser. Bisakah kamu memikirkan sesuatu yang
+bisa dilakukan Mitsumine untuk semua penggemarnya?"
+0000000000000,プロデューサー,できることって……ライブや握手会とかではなく？,"Sesuatu yang bisa kamu lakukan untuk mereka... Selain live
+dan acara jabat tangan, kurasa?"
+1007001001010020,結華,"んー、それもいいんだけど
+なんかもっとお礼とかしたいなって思ってさ","Yah, tentu saja itu juga penting.
+Tapi aku ingin melakukan sesuatu yang menunjukkan rasa terima kasihku."
+0000000000000,プロデューサー,（ファンにお礼として何ができるか、か……）,(Dia ingin melakukan sesuatu untuk menunjukkan rasa terima kasih kepada penggemarnya...)
+select,,手紙はどうだろう？,"Kenapa kamu tidak
+coba menuliskan mereka
+surat?"
+select,,"結華のファンは
+幸せだな","Penggemarmu sangat
+beruntung
+memilikimu."
+select,,"結華だったら、
+何が嬉しい？","Kamu juga penggemar
+idol. Apa
+yang kamu inginkan?"
+1007001001010030,結華,三峰の手紙って、もらって嬉しいものかな？,"Apakah menurutmu surat dariku akan menjadi
+sesuatu yang dihargai penggemarku?"
+1007001001010040,結華,"……逆の立場だったら嬉しいか
+……ありがと、ちょっと書いてみる！","...Yah, kalau aku menerima surat dari idol yang kudukung,
+Aku akan sangat senang. Terima kasih atas sarannya, aku akan
+mencobanya!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi berjalan lancar.)"
+1007001001010050,結華,"そうかな？　でも……プロデューサーから見て
+そう思ってもらえるんなら良かった","Kamu pikir begitu? Meski begitu... Aku senang mendengarnya sepertinya begitu
+bagimu, sebagai Produserku."
+1007001001010060,結華,"やっぱり、ファンのみんなは三峰のやる気の元だからさ！
+喜んでほしいよね","Penggemar Mitsumine adalah yang membuatnya terus maju, bagaimanapun juga!
+Jadi dia ingin membuat mereka bahagia."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa tadi berjalan cukup baik.)"
+1007001001010070,結華,"んー、やっぱり、近くで見れたり
+活躍してるのを応援したりがいいかな……","Hmmm, sebagai penggemar idol aku sudah sangat puas hanya
+menonton mereka dari jauh dan mendukung
+pekerjaan mereka..."
+1007001001010080,結華,って、これじゃいつもと変わらないかー,"Yang mana, tidak membantu sama sekali dalam kasus ini."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/100700100101.json,,
+Translator,Belvera,,

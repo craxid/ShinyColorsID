@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,"ん？　結華、何の本を読んでるんだ？
+……クイズ？","Hm? Apa yang sedang kamu baca, Yuika?
+...Buku trivia?"
+1007001000810010,結華,"そうだよ、バラエティとかにも出るかもだし？
+その時のための準備準備","Benar. Banyak acara varietas punya segmen kuis,
+kan? Aku harus siap saat
+waktunya tiba."
+1007001000810020,結華,"三峰ひとりで出るならまだしも、
+アンティーカとして出た時にお荷物にはなりたくないし","Jelas aku ingin siap kalau tampil solo,
+tapi kalau sebagai L'Antica aku tidak mau menjadi beban
+bagi tim kami juga."
+0000000000000,プロデューサー,なるほど、クイズ番組の話が来た時のためなのか……,"Begitu, ini latihan kalau-kalau dia tampil di acara kuis..."
+select,,さて、ここで問題です,"Jawab pertanyaan
+ini, kalau begitu."
+select,,"あっちの本も
+おススメだぞ","Buku ini juga akan
+membantumu
+berlatih."
+select,,必要ないと思うぞ？,"Apakah itu benar-benar
+diperlukan?"
+1007001000810030,結華,……プロデューサー、司会者の顔になってるね？,...Berpura-pura menjadi pembawa acara kuis ya?
+1007001000810040,結華,"おっけー！　だったら三峰も、プロデューサーの出す
+難問の数々を解いてっちゃおう！","Baiklah! Mitsumine akan menyelesaikan pertanyaan apa pun yang
+kamu ajukan, Produser!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi berjalan lancar.)"
+1007001000810050,結華,えっ、ほんと？　後で読んでみよーっと,"Wah, benarkah? Aku akan memeriksanya berikutnya.
+"
+1007001000810060,結華,協力してくれてありがとね、プロデューサー！,"Terima kasih atas rekomendasinya, Produser!
+"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa tadi berjalan cukup baik.)"
+1007001000810070,結華,そうかもしれないんだけど。まぁ、暇つぶしにもなるし,"Kamu mungkin benar. Tapi hei, lebih baik daripada tidak melakukan apa-apa.
+"
+1007001000810080,結華,それに、やってみると結構面白いんだよ？,"Lagipula, berlatih itu sendiri cukup menyenangkan?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/100700100081.json,,
+Translator,Belvera,,

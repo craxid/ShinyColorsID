@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,結華、なにしてるんだ？,"Kamu lagi mengerjakan apa, Yuika?
+"
+1007001000110010,結華,"お、プロデューサー
+今はねー、大学の課題やってるんだよー","Oh, hai Produser. Aku lagi mengerjakan tugas kuliahku
+sekarang."
+1007001000110020,結華,そろそろ終わるからちょっと待っててね,"Sebentar lagi selesai, tunggu sebentar ya. 
+"
+0000000000000,プロデューサー,課題か……,"Tugas, ya..."
+select,,勉強好きなんだな,"Kamu suka
+belajar, ya."
+select,,俺は勉強嫌いだったなぁ,"Aku selalu
+benci belajar."
+select,,真面目だな,"Kamu rajin
+banget."
+1007001000110030,結華,嫌いじゃないよー？　面白いのも多いしね,"Aku nggak keberatan kok? Lagipula, ada banyak
+hal menarik untuk dipelajari."
+1007001000110040,結華,"もしかして、プロデューサーは勉強苦手だったり、
+嫌いだったりしちゃったタイプ？","Waduh Produser, jangan-jangan kamu dulu tipe
+murid yang benci belajar?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi berjalan lancar.)"
+1007001000110050,結華,あははっ、はっきり言うね、プロデューサー,"Ahahah. Kamu nggak menahan diri ya, Produser.
+"
+1007001000110060,結華,"でもそういう人の方が多いと思うし、
+別にいいんじゃないかなぁ","Menurutku kebanyakan orang benci belajar.
+Tidak ada yang salah dengan itu."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa tadi berjalan cukup baik.)"
+1007001000110070,結華,さーてそれはどうかなぁ？,Aku nggak begitu yakin soal itu.
+1007001000110080,結華,"本当に真面目な人は、そもそも課題を
+こんなに溜めたりしないんだよね","Orang yang benar-benar rajin tidak akan membiarkan
+tugas sebanyak ini menumpuk, kan?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/100700100011.json,,
+Translator,Belvera,,

@@ -1,0 +1,18 @@
+id,name,text,trans
+200700100330010,結華,"メイクって言っても一筋縄じゃいかないんだなぁこれが
+奥深くって困っちゃうよ","Memahami makeup bukanlah tugas yang mudah, tahu.
+Ada banyak hal yang terlibat──agak sulit!"
+200700100330020,結華,"そんなわけなので、プロデューサーにお願いです！
+……二週間後にビジュアルレッスンを入れてほしいなっ","Jadi aku punya permintaan untukmu, Produser!
+...Aku ingin kamu menjadwalkan latihan visual untukku
+dua minggu dari sekarang."
+select,,いいよ,Tentu.
+select,,ごめん,Maaf.
+200700100990010,結華,"さっすが！　プロデューサーは話が分かる男だなぁ
+そんじゃよろしくね！　頼みましたよっ","Sesuai harapanku! Kamu tipe yang mengerti,
+Produser. Terima kasih! Aku mengandalkanmu."
+200700100990020,結華,"おっと、ダメか。……ざーんねん
+三峰了解いたしましたー","Waduh, kurasa tidak... Sudahlah.
+Mitsumine mendengarmu dengan jelas."
+info,produce_communications_promises/20070010033.json,,
+Translator,,,

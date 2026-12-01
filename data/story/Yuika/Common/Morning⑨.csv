@@ -1,0 +1,48 @@
+id,name,text,trans
+1007001000910010,結華,Ｐたんってさー、部屋綺麗にしてる？,"P-tan, apakah kamarmu tetap bersih?
+"
+0000000000000,プロデューサー,いきなりどうしたんだ？,"Ada apa ini?
+"
+1007001000910020,結華,"いやね、三峰の部屋がそろそろグッズで埋まりそうでさー
+こうすれば片付く！　みたいなの教えてほしいなって","Kamar Mitsumine mulai ditelan oleh semua
+merchandise-nya, tahu. Aku ingin tahu apakah kamu tahu semacam,
+tips hidup! Untuk membantu menjaga barang tetap rapi."
+0000000000000,プロデューサー,（部屋の片付けで悩んでいるのか……）,(Dia ingin tahu cara merapikan kamarnya...)
+select,,"収納スペースを
+ＤＩＹだ","Kamu bisa membuat
+wadah penyimpanan DIY
+sendiri."
+select,,"コンテナ
+借りるのはどうかな？","Kenapa kamu tidak
+coba menyewa
+unit penyimpanan?"
+select,,"１度リセットして
+みるのはどうだ？","Kenapa kamu tidak
+menyingkirkan semua
+barang lamamu?"
+1007001000910030,結華,"流行りに乗っかるわけだね？　
+確かに自分で棚とか作るの面白そう","Barang do-it-yourself itu memang sedang tren akhir-akhir ini.
+Dan membangun beberapa rak baru sendiri memang
+terdengar menyenangkan."
+1007001000910040,結華,"それに、もしハマったらガテン系アイドルとか？
+新しい路線開拓しちゃうかもだよね！","Lagipula, kalau aku benar-benar menekuninya! Aku bisa menjadi
+idol Tukang Kayu pertama yang pernah ada? Itu akan sepenuhnya merevolusi
+pasar!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi berjalan lancar.)"
+1007001000910050,結華,"あっ、割と現実的だった
+でも秘密基地みたいでかっこいいかも……？","Oh, itu solusi yang praktis. Dan rasanya seperti
+memiliki tempat persembunyian rahasiaku sendiri, itu cukup keren?"
+1007001000910060,結華,"コンテナ毎に作品別に──……したら、
+いくらかかるんだろ……？","Unit penyimpanan terpisah untuk setiap jenis merchandise...
+Tunggu, berapa biayanya per
+bulan?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa tadi berjalan cukup baik.)"
+1007001000910070,結華,"断捨離はお断りかな
+今のグッズも厳選してるんだからね","Mengurangi koleksiku tidak mungkin.
+Merchandise yang kumiliki sekarang sudah dipilih dengan cermat."
+1007001000910080,結華,"そもそもリセットできないから
+こうして悩んでるんだよＰたん……","Menyingkirkan barang tidak pernah jadi pilihan, P-tan!
+Itulah kenapa aku berada dalam kekacauan ini..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/100700100091.json,,
+Translator,Belvera,,

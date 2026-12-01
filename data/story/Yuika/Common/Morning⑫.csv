@@ -1,0 +1,36 @@
+id,name,text,trans
+0000000000000,プロデューサー,ん？　結華、それカメラか？,"Hm? Yuika, apakah itu kamera?"
+1007001001210010,結華,おっ、気づいちゃった？　いいでしょ！,"Oh, kamu menyadarinya? Kamu benar!"
+1007001001210020,結華,"写真撮るの好きなんだよね
+プロデューサー、何かいい素材ないかな？","Aku suka sekali mengambil foto.
+Produser, menurutmu hal bagus apa yang bisa
+kita temukan?"
+0000000000000,プロデューサー,（被写体を探しているのか）,(Mencari subjek foto?)
+select,,レッスン風景,"Ruang
+latihan."
+select,,事務所,Kantor.
+select,,俺以外で,"Apa saja
+selain aku."
+1007001001210030,結華,"やっぱそれだよね！
+だって２８３プロにはたくさんの宝がいるんだし！",Itu dia!! 283 Production memang penuh harta karun!
+1007001001210040,結華,"仲間ならではのベストショット決めてきちゃうよ～
+……あ。いいの撮れたら、広報とかでも使っちゃう？","Memilih foto terbaik yang hanya bisa didapat teman dekat～
+...Ah. Apakah boleh mengambil foto, atau haruskah kita
+bicara dengan PR?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi berjalan lancar.)"
+1007001001210050,結華,"なるほどね。馴染みの場所だから気づかなかったけど
+確かに公園とか街中にはない面白さがあるかも？","Ah begitu. Aku tidak mempertimbangkannya karena ini tempat yang familiar
+tapi, pasti ada beberapa tempat menarik yang
+tidak dimiliki tempat seperti taman atau pusat kota?"
+1007001001210060,結華,"ならプロデューサー、後で事務所の写真撮ってもいいか
+社長に聞いてきてもいいかな？","Kalau begitu, bolehkah aku mengambil beberapa foto kantor
+nanti, Produser? Apakah kita perlu bertanya kepada
+presiden perusahaan?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa tadi berjalan cukup baik.)"
+1007001001210070,結華,えっ？　あっ、もちろん！,"Ehh? Ah, tentu saja!"
+1007001001210080,結華,"……ごめん、最初からＰたんを撮るつもりは
+なかったかな～","...Maaf, aku bahkan tidak berencana mengambil foto
+P-tan sejak awal～"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/100700100121.json,,
+Translator,Batsu,,

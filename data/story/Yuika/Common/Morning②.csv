@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,おはよう結華。……なんだかぐったりしてるな,"Selamat pagi, Yuika.
+...Kamu kelihatan agak lelah."
+1007001000210010,結華,"おはよ、プロデューサー
+それがさ、レッスンの疲れが抜けないんだよ～","Pagi, Produser. Aku tidak bisa menghilangkan rasa lelah
+ini dari semua latihan yang kulakukan, tahu?"
+1007001000210020,結華,ねぇねぇ、なんか元気が出ることして？,"Hei, aku tahu. Bisakah kamu melakukan sesuatu untuk menyemangatiku?
+"
+0000000000000,プロデューサー,無茶ぶりもいいところだが……,"Kamu benar-benar menempatkanku di posisi sulit, tapi..."
+select,,社長の真似,"(Meniru
+Presiden.)"
+select,,はづきさんの真似,"(Meniru
+Hazuki.)"
+select,,"ならそろそろ
+レッスンに行くか","Kenapa kamu tidak
+langsung pergi ke
+latihanmu saja."
+1007001000210030,結華,"なんだろう、プロデューサーがやってるだけなのに、
+ただのモノマネだってわかってるのに……！","Wah, aku tahu itu cuma kamu berpura-pura dan bukan benar-benar
+Presiden yang memarahiku, tapi...!"
+1007001000210040,結華,立ち上がらなきゃいけない気になってくるよ！,"Tiba-tiba aku merasa harus segera berbenah!
+"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi berjalan lancar.)"
+1007001000210050,結華,はづきちさん！？　また意外なところを……,Berpura-pura jadi Hazukichi!? Tidak kusangka itu darimu......
+1007001000210060,結華,"……あれ、なんだか三峰まで眠くなってきた……
+冗談だって！　ちゃんと起きてますよー","...Waduh, sama seperti Hazukichi, Mitsumine mulai
+merasa mengantuk sekarang... Bercanda! Aku terjaga,
+jangan khawatir."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa tadi berjalan cukup baik.)"
+1007001000210070,結華,"元気が出ることって言ったのに
+それじゃ余計疲れちゃうじゃーん……！","Aku memintamu melakukan sesuatu yang menyemangatiku,
+tapi mengatakan itu justru membuatku merasa makin
+lelah...!"
+1007001000210080,結華,"……と思ったけど、あんまりだらけてたら
+本当に行きたくなくなるし、もう行こっかー……","...Tapi bermalas-malasan terlalu lama bisa membunuh motivasiku
+sepenuhnya, jadi kurasa aku akan segera berangkat."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/100700100021.json,,
+Translator,Belvera,,

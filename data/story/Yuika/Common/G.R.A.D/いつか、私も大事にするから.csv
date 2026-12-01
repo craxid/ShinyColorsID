@@ -1,0 +1,158 @@
+id,name,text,trans
+1007003040010,結華,……プロデューサー、話があります,"……Produser, kita perlu bicara."
+0000000000000,プロデューサー,どうした？,Ada apa?
+1007003040020,結華,…………,…………
+1007003040030,結華,"……自己評価の低さは、そうそうどうにもなりません
+やっぱりずっとこの性格で来たし","Nggak gampang memperbaiki pendapat buruk soal diri sendiri……
+Aku udah kayak gini seumur hidupku……"
+0000000000000,プロデューサー,…………,…………
+1007003040040,結華,……でも,Tapi tetap saja……
+1007003040050,結華,"なるべく、頑張って……
+やってきた努力とか、そういうのは","Aku bakal coba…… menghadapi usaha yang udah kulakukan……
+……dan semua yang menyertainya……"
+1007003040060,結華,認められるように…………します……,"……Meski susah…… aku bakal berusaha ngasih penghargaan yang
+layak……"
+1007003040070,結華,……人の大切なものを、バカにしたくはないから,"Soalnya aku nggak mau sampai…… meremehkan
+hal itu……"
+0000000000000,プロデューサー,──結華……！,──Yuika……!
+1007003040080,結華,"っあ～～もう……！
+何言わされてんだか……！","Aduh, astaga……!
+Apa yang kamu suruh aku katakan……!"
+1007003040090,結華,"──でも！　はい！
+この際だからハッキリ言っちゃいますが！","──……Pokoknya! Oke! Selagi kita di sini……
+Aku sekalian aja ngomong terus terang!"
+1007003040100,結華,"この間はごめんなさい！
+あなたの大事なアイドルを──","Maaf soal kemarin!
+Karena ngomong sesuatu tentang──"
+1007003040110,結華,"──……あなたの大事なアイドルを、
+貶すようなことを言って",──karena merendahkan idol yang kamu banggakan.
+0000000000000,プロデューサー,……──ありがとう,……Makasih.
+0000000000000,プロデューサー,"俺も悪かった！
+結華にばっかり負担かけたよな……！","Aku juga minta maaf!
+Aku beneran udah ngebebanin kamu terlalu banyak, Yuika……!"
+1007003040120,結華,"ほんっとそれね！
+三峰さすがに悩んだんだから","Bener banget!
+Mitsumine itu galau banget di dalam, tahu!"
+0000000000000,プロデューサー,"申し訳ない……！
+強硬手段しかないと思って……","Maaf……! Aku pikir bersikap keras padamu adalah satu-satunya
+pilihanku……"
+1007003040130,結華,……それは正解だからなんとも言えないんだけど……,"……Yah, bukan berarti aku bisa terus mengeluh.
+Soalnya itu memang keputusan yang tepat……"
+1007003040131,結華＆プロデューサー,──ふふっ,Fufu……
+1007003040140,結華,"それでね、プロデューサー
+早速相談があるんだけど、おっけー？","Pokoknya, Produser.
+Aku perlu minta pendapatmu soal sesuatu, oke?"
+0000000000000,プロデューサー,おう、なんでも来いだ,"Iya, silakan."
+1007003040150,結華,"次のオーディションまでのね、
+レッスンの予定を一緒に立ててほしいのね","Aku mau kita rencanain latihanku bareng-bareng buat audisi
+berikutnya."
+1007003040160,結華,あなた自慢のアイドルが、一番輝けるように,"Biar aku bisa bersinar lebih terang dari sebelumnya──
+Sebagai idol yang bisa kamu banggakan."
+1007003040170,結華,諸々、万端に整えてほしいの！,Aku mau semuanya disiapin dengan sempurna buatku!
+1007003040180,結華,"……三峰、割とギリギリまで──
+っていうか、納得いくまで？","Mitsumine itu tipe yang terus lanjut sampai menit terakhir, atau sampai
+semuanya klik?"
+1007003040190,結華,"がっつりみっちり練習してないと不安になっちゃうタイプ
+だから、ご存じの通り危なっかしくなるわけだけど──","Aku tipe yang jadi gelisah kalau nggak
+latihan intens. Dan yah, kamu udah lihat gimana itu
+bikin aku kacau."
+0000000000000,プロデューサー,そうならないように、ってオーダーだな？,"Jadi ini permintaan resmi biar itu nggak
+terjadi?"
+0000000000000,プロデューサー,"よし、じゃあ一緒に
+無理のない範囲で無茶する予定を立てよう","Oke. Jadi kita bakal mikir bareng buat bikin rencana latihan yang
+""gila tapi nggak nekat""."
+1007003040200,結華,ふはっ、何それ！,Fuhaha! Apaan tuh?!
+1007003040210,結華,──でも乗った！,"──Tapi oke, aku ikut!"
+select,,"乗ってくれて
+よかった","Senang bisa
+kerja sama denganmu"
+select,,いい案だろ？,"Rencana yang bagus,
+kan?"
+select,,"受けてくれると
+思った","Aku tahu kamu bakal
+bilang begitu"
+0000000000000,プロデューサー,"勢いで言っちゃったからな
+変なのって思われたらどうしようって一瞬……","Aku ngomong apa yang pertama kepikiran,
+jadi semoga nggak kedengeran aneh……"
+1007003040220,結華,え～、何？　Ｐたんテキトー言ったの～？,Eh? Apaan nih? Jadi P-tan cuma bercanda～?
+0000000000000,プロデューサー,違う違う！　そうじゃなくて！,"Nggak, nggak! Aku serius!"
+0000000000000,プロデューサー,"なんか言葉遊びだけで具体性がない、みたいな
+そういう感じにも聞こえるなと……","Aku sadar mungkin kedengerannya aku cuma pengen kelihatan keren……
+tapi tanpa isi apa-apa……"
+1007003040230,結華,"やっだなぁ、Ｐたん！
+三峰ってねぇ、結構遊び心を解するタイプだよ？","Santaaai, P-tan! Mitsumine itu tipe cewek yang suka sedikit
+gaya!"
+1007003040240,結華,そんなつまんないツッコミしないってー,Aku nggak di sini buat nyalahin kamu! Itu membosankan.
+1007003040250,結華,"……しっかりやってくれるプロデューサーさんだって
+よぉく知ってますし？","……Lagipula, kamu tahu kan aku sadar banget kalau produserku itu tipe orang yang bisa menyelesaikan
+sesuatu?"
+0000000000000,プロデューサー,"はは……
+プレッシャーありがとう結華","Haha…… Makasih, Yuika.
+Aku udah ngerasa tertekan."
+1007003040260,結華,信頼って言ってよ！,"Kamu seharusnya bilang ""makasih udah percaya padaku!"""
+1007003040270,結華,Ｐたんドヤ顔～,"Haha, P-tan kelihatan sombong banget sekarang～"
+0000000000000,プロデューサー,"……白状しよう
+上手いこと言えたと思ってちょっと嬉しかった","Aku harus ngaku, aku agak bangga sama diriku sendiri
+soal itu."
+1007003040280,結華,あははっ、かーわいい,"Ahahaha, kamu menggemaskan banget～"
+1007003040290,結華,"……でも残念だなぁ
+上手いこと言えたかっていうと、また判定は別──","Tapi sayangnya…… Kalau soal nilaimu yang sebenarnya?
+Jurinya masih belum mutusin, kayaknya."
+0000000000000,プロデューサー,そうなのか……！？,Serius?!
+1007003040300,結華,"本気でショックを受けるＰたんに
+ジェネレーションギャップを感じる三峰なのであった──","Dan begitulah, saat P-tan yang malang berdiri di sana
+dengan kaget, Mitsumine merasakan sengatan menyakitkan
+dari kesenjangan generasi."
+0000000000000,プロデューサー,"結華、ちょっとセンスがまずいと思ったんだったら
+ハッキリ言ってくれ！？","Yuika, kalau menurutmu yang kukatakan itu norak,
+kenapa nggak bilang langsung ke mukaku?!"
+1007003040310,結華,それは三峰の口からはとてもとても……,"Sayangnya kata-kata itu terlalu kejam buat Mitsumine ucapkan dengan
+lantang……"
+0000000000000,プロデューサー,おい……！？,Eh……?!
+1007003040320,結華,"だってー
+三峰心をくすぐる言い回ししてくれるんだもん","Soalnya! Kamu bener-bener punya cara ngomong yang bikin Mitsumine
+tersentuh."
+0000000000000,プロデューサー,"かっこつけていいなら──
+まぁ、相棒だしな？","Kalau aku boleh keren sebentar──
+Yah, soalnya aku partner-mu, kan?"
+1007003040330,結華,"あはっ、その自称最高！
+いいねーＰたん、わかってるねぇ","Pff! Ngasih izin ke diri sendiri?!
+Bagus, P-tan! Sekarang kamu ngerti!"
+1007003040340,結華,理解ある相棒を持てて三峰は幸せだよ、うん,"Iya. Mitsumine beruntung banget punya partner yang
+pengertian."
+0000000000000,プロデューサー,それはこちらこそだ,Sama-sama buatmu juga.
+1007003040350,結華,"……でもさ。『かっこつけていいなら』なんて
+予防線張らなくていいのよ？","Tapi hei, lain kali, jangan kasih izin ke diri sendiri buat ngomong apa yang sebenarnya mau kamu katakan,
+oke?"
+1007003040360,結華,もっと自信持って！,Punya tulang punggung dong!
+1007003040370,結華,"三峰に色々言う割に、プロデューサーも大概
+謙遜しがちなんだから","Dari semua hal yang kamu katakan ke Mitsumine, kamu sebenarnya cukup cepat meremehkan dirimu
+sendiri."
+1007003040380,結華,自慢のプロデューサーなんだよ？　ね！,"Bukannya kamu satu-satunya produserku?
+Kamu harus mengakuinya!"
+0000000000000,プロデューサー,──,──
+0000000000000,プロデューサー,"……ともあれ、だ
+頼ってくれてありがとう","Pokoknya……
+Makasih udah terbuka padaku."
+1007003040390,結華,"うっわ
+そこは流してよ、もう","Aduh……
+Kamu nggak perlu ngungkit itu lagi, astaga……"
+1007003040400,結華,"三峰的にそこはさらっと触れずにおきたいところじゃん？
+プロデューサーならわかるでしょ？","Bukannya kamu udah tahu kalau Mitsumine nggak mau bikin masalah besar dari hal-hal
+sepele?"
+0000000000000,プロデューサー,"ああ、まぁ──うん
+それはそうなんだけど","Hmm, iya.
+Aku sadar banget, tapi tetap saja……"
+0000000000000,プロデューサー,"やっぱり嬉しくてな、言わずにはいられなかった
+すまん","Aku senang banget kamu akhirnya terbuka, aku nggak bisa nahan.
+Maaf……"
+1007003040410,結華,…………,…………
+1007003040420,結華,──はぁ……！,──Haa……
+1007003040430,結華,"うちのＰたんはこういう人でしたね、ええ……！
+素直すぎて困っちゃう","Iya……! Itu P-tan banget……
+Ketulusan segitu kebangetan."
+1007003040440,結華,"──どういたしまして！
+これからもどうぞ頼らせてよねー","──Tapi aku pasti bakal datang padamu mulai sekarang!
+Jadi kamu siap-siap ya!"
+info,produce_events/100700304.json,,
+Translator,Lewdacriz,,

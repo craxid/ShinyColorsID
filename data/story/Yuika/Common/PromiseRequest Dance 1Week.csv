@@ -1,0 +1,18 @@
+id,name,text,trans
+200700100220010,結華,"プロデューサープロデューサー、ちょっと相談なんだけど
+……この前習った振り付けがね？　あんま上手くいかなくて","Produser, Produser! Aku ingin membicarakan sesuatu
+denganmu... Koreografi baru yang kami dapatkan? Itu
+membuatku sedikit kesulitan..."
+200700100220020,結華,"一週間後にダンスレッスン入れてもらえたらなーなんて……
+……どうかな？","Jadi, mungkin kamu bisa menjadwalkan latihan dance
+seminggu dari sekarang? ...Bagaimana?"
+select,,いいよ,Tentu.
+select,,ごめん,Maaf.
+200700100990010,結華,"さっすが！　プロデューサーは話が分かる男だなぁ
+そんじゃよろしくね！　頼みましたよっ","Sesuai harapanku! Kamu tipe yang mengerti,
+Produser. Terima kasih! Aku mengandalkanmu."
+200700100990020,結華,"おっと、ダメか。……ざーんねん
+三峰了解いたしましたー","Waduh, kurasa tidak... Sudahlah.
+Mitsumine mendengarmu dengan jelas."
+info,produce_communications_promises/20070010022.json,,
+Translator,,,

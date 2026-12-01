@@ -1,0 +1,38 @@
+id,name,text,trans
+1007001000510010,結華,ふわぁ……おはよう、プロデューサー,"Fwaaah... Pagi, Produser."
+0000000000000,プロデューサー,"ああ、おはよう
+……ずいぶん眠そうだな。夜更かしでもしたのか？","Oh, selamat pagi.
+...Kamu kelihatan mengantuk. Apakah kamu begadang?"
+1007001000510020,結華,"まあそんなとこかなー。ゲームのやめ時逃しちゃって
+あ、時間までには体調戻すから、心配しないでね？","Bisa dibilang begitu. Aku sampai di bagian bagus dalam game
+yang sedang kumainkan dan lupa waktu. Aku akan baik-baik saja nanti
+saat waktunya latihan, jangan khawatir!"
+0000000000000,プロデューサー,あ、ああ……わかった。けど……,"Oh, tentu... Aku percaya kamu akan baik-baik saja, tapi..."
+select,,"後で眠そうだったら、
+説教な","Kalau kamu kelihatan lelah
+nanti, kamu akan
+dapat ceramah."
+select,,コーヒー淹れるか,"Haruskah aku menyeduh
+kopi?"
+select,,"普段の生活、
+見直そうな","Mungkin kamu harus
+memikirkan kembali
+pilihan gaya hidupmu."
+1007001000510030,結華,"う、わっと！　はい、もう大丈夫！　
+眠気バッチリ飛びました！","A-Aduh! Jangan khawatir, aku sudah terjaga sekarang!
+Semua rasa kantukku tiba-tiba hilang!"
+1007001000510040,結華,三峰はちゃんと切り替えできる子だからね！,"Mitsumine selalu bisa beralih ke mode kerja kalau
+dia perlu, lihat!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi berjalan lancar.)"
+1007001000510050,結華,"あ、そんな気を遣わないでよＰたん！
+それくらい自分でやるって！","Oh, itu sama sekali tidak perlu, P-tan!
+Aku bisa melakukannya sendiri!"
+1007001000510060,結華,でも、気持ちは嬉しいです。ありがとね,"Aku menghargai perhatianmu. Terima kasih.
+"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa tadi berjalan cukup baik.)"
+1007001000510070,結華,む、趣味に打ち込むのはいいことだと思うけどー？,"Hmph, menurutku tidak ada yang salah dengan
+mengabdikan diri pada apa yang kamu nikmati?"
+1007001000510080,結華,プロデューサー、そういうことの楽しさ、忘れちゃったの？,"Apakah kamu sudah lupa betapa menyenangkannya itu, Produser?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/100700100051.json,,
+Translator,Belvera,,
