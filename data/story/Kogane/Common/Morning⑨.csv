@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,"おはよう、恋鐘
+熱心に何を読んでるんだ？","Pagi, Kogane. Apa yang sedang kamu baca dengan 
+sangat antusias?"
+1004001000910010,恋鐘,"これは料理のレシピ本ばい
+いろいろ載っとっておもしろかよ～","Ini buku memasak! Penuh dengan segala macam hal 
+menarik～"
+1004001000910020,恋鐘,"お！　これなんかみんなと作ったら楽しそうたい～
+チェックしとこ～","Oh! Aku ingin membuat sesuatu yang akan kalian nikmati～ 
+Saatnya mengecek～"
+0000000000000,プロデューサー,（恋鐘はレシピ本に夢中だ）,(Kogane asyik dengan buku resep.)
+select,,恋鐘は料理上手だよな,"Kamu pandai 
+memasak, bukan?"
+select,,俺も作ってみるかな,"Aku penasaran apakah aku 
+harus membuat 
+sesuatu juga."
+select,,"お店の方が
+美味しくないか","Bukankah yang dibeli di toko
+lebih enak?"
+1004001000910030,恋鐘,うん！　うちの料理の腕はプロ級やけんねー,Mhm! Masakanku sudah di tingkat profesionalー
+1004001000910040,恋鐘,"今度プロデューサーにもごちそうしてあげるばい！
+楽しみにしとってね！","Lain kali aku akan mentraktirmu pesta, Produser! 
+Nantikan itu!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, itu berjalan sangat baik.)"
+1004001000910050,恋鐘,お、プロデューサーも料理に興味あるん？,"Oh, Produser juga tertarik memasak?"
+1004001000910060,恋鐘,"じゃあ、一緒にやるばい！
+簡単なん教えてあげる―","Kalau begitu, ayo lakukan bersama! 
+Aku akan mengajarimu betapa mudahnya―"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa itu berjalan baik-baik saja.)"
+1004001000910070,恋鐘,"えー、そんなことなかよ！
+うちの料理は天下一ってみんな言うとったし！","Ehhh, itu sama sekali tidak benar! 
+Semua orang bilang masakanku yang terbaik di dunia!"
+1004001000910080,恋鐘,それに外食ばっかじゃ栄養も偏るばい！,"Selain itu, kalau kamu hanya makan di luar maka pola makanmu akan 
+tidak seimbang!"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/100400100091.json,,
+Translator,Batsu,,

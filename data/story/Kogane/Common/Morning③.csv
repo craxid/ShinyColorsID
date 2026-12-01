@@ -1,0 +1,36 @@
+id,name,text,trans
+1004001000310010,恋鐘,"んふふ～。事務所のみんな、ばり可愛か～
+うちに勝るとも劣らんばい！","Mhehe～. Semua gadis di agensi kami sangat
+imut～. Setidaknya sama imutnya denganku!"
+0000000000000,プロデューサー,"ああ、みんな俺が自信を持って選んだアイドルだからな
+もちろん、恋鐘もだぞ","Iya, aku percaya diri dengan semua pilihanku.
+Itu termasuk kamu juga, Kogane."
+1004001000310020,恋鐘,"おお～！　じゃあ、プロデューサーって
+うちのどこを見て決めたと？",Ooh～! Lalu apa yang membuatmu memilihku?
+0000000000000,プロデューサー,（恋鐘を選んだ理由か……）,(Alasan aku memilih Kogane...)
+select,,笑顔と行動力！,"Senyummu
+dan semangatmu!"
+select,,才能！,Bakat!
+select,,スタイル！,Postur tubuhmu!
+1004001000310030,恋鐘,"やろー！　うちの笑顔見たら元気になるって
+地元のみんなも言っとったばい！","Aku tahu, kan? Semua orang di kampung halaman bilang senyumku
+langsung membuat mereka ceria!"
+1004001000310040,恋鐘,"これからはアイドルとして世界中を元気にするけん
+見とってよー！","Aku akan membuat seluruh dunia ceria dengan
+senyumku, lihat saja!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, itu berjalan sangat baik.)"
+1004001000310050,恋鐘,"ふっふーん！
+うちの才能を見抜くとはプロデューサーもさすがたい！","Hah-ha!
+Aku tahu kamu bisa mendeteksi bakatku, Produser!"
+1004001000310060,恋鐘,"その期待に応えられるように
+これからももっと頑張らんとね！",Aku harus berusaha sebaik mungkin untuk memenuhi harapan itu!
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa itu berjalan baik-baik saja.)"
+1004001000310070,恋鐘,"お、おおー……
+ま、まぁ、スタイルも重要かもしれんけど……","O-oh...
+Y-Yah, postur yang bagus juga penting, tapi..."
+1004001000310080,恋鐘,"それだけじゃ……なかろ？
+うちのよかとこって……","Bukan hanya itu... kan?
+Apa yang kamu lihat dalam diriku..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/100400100031.json,,
+Translator,Toiski,,
