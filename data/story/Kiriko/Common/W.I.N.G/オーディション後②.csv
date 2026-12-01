@@ -1,0 +1,23 @@
+id,name,text,trans
+0000000000000,プロデューサー,霧子……今回は残念だったな……,Kiriko... sayang sekali...
+5008001000120010,霧子,"わたし……失敗したって思って……
+そしたら……と、とても動揺……してしまって……","Saya... Saya berpikir tentang bagaimana saya gagal, dan...
+dan kemudian... Saya tidak bisa berhenti merasa gelisah..."
+0000000000000,プロデューサー,"失敗したところがわかってるんだったら、直せばいい
+またしっかり練習して、一緒に頑張ろうな！","Kamu tahu persis apa yang salah, jadi itu hanya
+masalah memperbaikinya dengan latihan, dan berusaha
+lebih keras lain kali!"
+5008001000120020,霧子,"は、はい……！
+……んしょ、っと……","Y-Ya...!
+...Dan, di sana..."
+0000000000000,プロデューサー,"絆創膏、貼ってるのか……？
+さっきケガでもしちゃったか！？","Apakah kamu memasang plester...?
+Tunggu, apa kamu terluka di suatu tempat di sana!?"
+5008001000120030,霧子,"あ……い、いえ……！
+その……ケガじゃなくて、おまじない……です","Ah, t-tidak...! Um... Saya tidak terluka, hanya saja... ini jimat..."
+5008001000120040,霧子,失敗したことを……忘れないように、って……,Agar tidak lupa... bagaimana saya gagal barusan...
+0000000000000,プロデューサー,"そうか……はは
+じゃあ、それが取れる頃には、きっと乗り越えてるな！","Begitu ya... haha. Ayo atasi apa pun yang menyusahkanmu
+saat kamu melepasnya!"
+info,produce_communication_auditions/500800100012.json,,
+Translator,萌え豚,,
