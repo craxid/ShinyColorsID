@@ -1,0 +1,122 @@
+id,name,text,trans
+0000000000000,プロデューサー,（あれ、咲耶、まだ残ってるのか……）,"(Hah, Sakuya masih di sini...)"
+2006007010010,咲耶,…………,......
+0000000000000,プロデューサー,咲耶、こんな時間までどうしたんだ？,"Sakuya, ada apa sampai selarut ini?"
+2006007010020,咲耶,"ああ、お疲れ様、プロデューサー
+ちょっと……これを見ていたんだ","Oh, terima kasih sudah bekerja keras, Produser.
+Saya tadi sedang... melihat-lihat ini."
+0000000000000,プロデューサー,"ドレスのカタログ……
+ああ、今度のパーティーに着ていくやつか？","Katalog gaun...
+Oh, sedang mencari yang akan dipakai untuk pesta itu?"
+2006007010030,咲耶,まあ、そんなところ……かな,"Yah, kurang lebih begitu... mungkin?"
+0000000000000,プロデューサー,……何か、悩んでるのか？,...Ada yang sedang kau khawatirkan?
+2006007010040,咲耶,…………,......
+0000000000000,咲耶,プロデューサーは、このドレスをどう思う？,"Menurut Anda, bagaimana gaun ini, Produser?"
+0000000000000,プロデューサー,"ん？　……なるほど、
+かっこいいし綺麗で、咲耶によく似合いそうだな","Hm? ...Oh, gaun itu memang terlihat keren dan indah.
+Sangat cocok untuk Sakuya."
+2006007010050,咲耶,"フフ、ありがとう
+私も、自分ではそう思ってはいるんだ……","Hehe, terima kasih.
+Saya pun merasa gaun itu akan cocok untuk saya..."
+2006007010060,咲耶,でも……,Tetapi...
+0000000000000,プロデューサー,……何か、ダメな理由があるのか？,...Apakah ada sesuatu yang tidak kau sukai dari gaun itu?
+2006007010070,咲耶,"……このデザインだと、
+靴は高めのハイヒールが合うと思うんだ","...Dengan desain ini,
+menurut saya sepatu hak tinggi akan cocok dikenakan bersamanya."
+0000000000000,プロデューサー,確かに、その方がかっこよく着こなせそうだな,"Memang, sepertinya itu akan sangat cocok dikenakan."
+2006007010080,咲耶,だけど、私は背が高いだろう？,"Tetapi, badan saya cukup tinggi, bukan?"
+2006007010090,咲耶,"モデルをしていたころならば周りも背が高かったし、
+これくらいでちょうどよかったと思う","Saat saya masih menjadi model, orang-orang di sekitar saya juga tinggi,
+jadi saya rasa saat itu tidak masalah bila saya memakainya."
+2006007010100,咲耶,"けれど今回は、
+アイドルとしての私、でなくてはいけない","Namun sekarang,
+sebagai idol, saya harus tampil sebagai idol."
+2006007010110,咲耶,"では、どのような出で立ちをみんなに求められているのか
+それが果たして私に似合うものなのか……","Lalu, penampilan seperti apa yang diharapkan semua orang dari saya?
+Apakah itu benar-benar cocok untuk saya...?"
+2006007010120,咲耶,少し、わからなくなってね,Hal itu membuat saya sedikit bingung.
+0000000000000,プロデューサー,咲耶……,Sakuya...
+2006007010130,咲耶,ねぇ……アナタは、どうすればいいと思う？,"Hei... Menurut Anda, apa yang sebaiknya saya lakukan?"
+select,,"咲耶が
+着たいものを着よう","Kenakan saja yang
+kau inginkan."
+select,,"咲耶に
+似合うものを着よう","Kenakan sesuatu
+yang cocok untukmu."
+select,,咲耶はどうしたい？,"Apa yang
+kau inginkan?"
+2006007010140,咲耶,"それってつまり……
+このドレス、ということかい？","Apakah itu berarti...
+saya sebaiknya memilih gaun ini?"
+0000000000000,プロデューサー,"ああ。咲耶が最初に惹かれたものなんだ
+俺も、そのドレスがいいと思うぞ","Ya. Gaun itulah yang pertama menarik perhatian Sakuya.
+Saya juga menyukai gaun itu."
+2006007010150,咲耶,"しかし……
+アイドルとして相応しいかどうか……","Tetapi...
+Ada persoalan apakah gaun itu cocok untuk seorang idol..."
+0000000000000,プロデューサー,"もし、本当にアイドルとしての咲耶に
+よくないと思ったら俺は止める","Seandainya ada sesuatu yang benar-benar tidak baik
+untuk Sakuya sebagai idol, saya akan menghentikanmu."
+2006007010160,咲耶,……！,...!
+0000000000000,プロデューサー,そんなこと、これから先もきっとないけどな,Saya yakin hal seperti itu tidak akan terjadi di masa depan juga.
+0000000000000,プロデューサー,"……だから、俺を信じるってことで、
+考えてみてくれないか？","...Karena itu, dengan mempercayai saya,
+maukah kau mempertimbangkannya sekali lagi?"
+2006007010170,咲耶,"……クス
+ありがとう、プロデューサー","...Heh.
+Terima kasih, Produser."
+2006007010180,咲耶,"そうだね
+もう少し、私は私を……自分自身を信じてみるよ","Saya tahu.
+Saya akan mencoba... mempercayai diri saya sendiri sedikit lebih."
+2006007010190,咲耶,……アナタが、私を信じてくれているようにね,...Sama seperti Anda mempercayai saya.
+0000000000000,プロデューサー,"せっかく咲耶というアイドルがいるんだ
+咲耶の魅力を一番引き立てるものを着るべきだ","Sekarang kita punya idol berharga bernama Sakuya,
+jadi kau sebaiknya mengenakan sesuatu yang menonjolkan
+daya tarik terbaik Sakuya."
+2006007010200,咲耶,"しかし、いくら私に似合っていたとしても
+アイドルとして、場にそぐわないようでは……","Tetapi, betapa pun cocoknya gaun itu untuk saya,
+sebagai idol, jika itu tidak sesuai dengan karakter saya..."
+0000000000000,プロデューサー,"他のアイドルが着こなせないかもしれないドレスを
+着こなすのも、かっこいいと思うぞ？","Menurut saya, mengenakan gaun yang mungkin tidak bisa dikenakan idol lain
+itu keren, bukan?"
+2006007010210,咲耶,……かっこいい、のかい？,"...Keren, katamu?"
+0000000000000,プロデューサー,"ああ、誰よりも輝いている咲耶の姿に
+きっとみんな喜んでくれるはずだ","Ya, saya yakin semua orang akan sangat senang
+diberkahi kehadiran Sakuya
+yang bersinar seperti tidak ada yang lain."
+2006007010220,咲耶,"……フフ。そうだね、私が望んでいるのは
+何よりもみんなに喜んでもらうことだから……","...Hehe. Tentu, yang saya harapkan lebih dari apa pun
+adalah membuat semua orang bahagia..."
+2006007010230,咲耶,"それに、パーティーに呼んでもらったからには
+一番良い私を見せないとね","Lagipula, karena saya diundang ke pesta itu,
+saya harus menunjukkan yang terbaik dari diri saya!"
+0000000000000,プロデューサー,ああ、その通りだ！,"Ya, tepat begitu!"
+2006007010240,咲耶,"それならば、早速……私が決めたこのドレスに
+ピッタリな靴を探そうじゃないか！","Kalau begitu, mari segera... mencari sepasang sepatu yang sempurna
+untuk dipadukan dengan gaun ini!"
+2006007010250,咲耶,"ドレスと私の魅力を、最大限に引き出してくれる
+最高に素敵な靴をね！","Sepatu terbaik yang mengeluarkan
+daya tarik maksimal dari gaun ini dan diri saya!"
+2006007010260,咲耶,"私は……みんなに喜んでもらえるものがいいな
+だから……","Saya ingin... mengenakan sesuatu yang akan menyenangkan semua orang.
+Karena itu..."
+0000000000000,プロデューサー,それなら、もう答えは出ているじゃないか,"Kalau begitu, jawabannya sudah ada sekarang."
+2006007010270,咲耶,えっ……？,Eh...?
+0000000000000,プロデューサー,"みんなに一番喜んでもらえる咲耶は
+一番自由に笑っている咲耶なんだから","Sakuya yang akan paling menyenangkan semua orang adalah
+Sakuya yang tersenyum dengan cerah."
+0000000000000,プロデューサー,"だから、咲耶は咲耶が思ったままに
+行動したらいい","Karena itu, Sakuya sebaiknya melakukan
+apa yang menurutnya terbaik."
+2006007010280,咲耶,……プロデューサー……,...Produser...
+2006007010290,咲耶,"クス。アナタの言葉を聞くと、悩んでいた自分が
+とても愚かしく思えるよ","Heh. Saat mendengar kata-kata Anda,
+kekhawatiran saya ini terasa sangat bodoh."
+2006007010300,咲耶,"でも……ありがとう
+アナタのおかげで、決心したよ","Tetapi... Terima kasih.
+Berkat Anda, saya sudah memutuskan."
+2006007010310,咲耶,"いかなる時も
+私は私らしくあろう、とね","Kapan pun,
+saya harus selalu menjadi diri saya sendiri."
+info,produce_events/200600701.json,,
+Translator,Autumn Cloud,,
