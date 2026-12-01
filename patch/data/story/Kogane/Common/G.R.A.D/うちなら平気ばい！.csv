@@ -1,0 +1,111 @@
+id,name,text,trans
+1004003020010,恋鐘,"んん……？
+あ……！","Hmm......?
+Ah......!"
+1004003020020,恋鐘,"──オーディションの結果！？
+じゃなか……！","──Apa hasilnya sudah datang?
+Tunggu, ini bukan hasil audisi......!"
+1004003020030,恋鐘,"ふぇ……！
+今日アルバイトの日やった～～～！","Ah......!
+Aku ada shift kerja hari ini〜!"
+1004003020040,恋鐘,"はぁ～……
+うち、いつになったらアイドルになれるとやろ……","Hah......
+Kapan aku bisa menjadi idol......"
+1004003020050,恋鐘,"──あっ、いらっしゃいませ～
+どうぞ御覧ください～……！","──Oh, selamat datang〜
+Silakan lihat-lihat......!"
+1004003020060,恋鐘,…………,............
+1004003020070,恋鐘,"……ん～……
+やっぱオーディション結果の連絡、来とらん……","......Mmm〜......
+Hasilnya benar-benar lama sekali......"
+0000000000000,アルバイト先の社員,"──月岡さーん
+倉庫から商品取ってきてもらえるー？","──Tsukioka-san!
+Bisakah kamu mengambil beberapa barang dari belakang?"
+1004003020080,恋鐘,あ、は～い……！,"Ah, aku kerjakan〜!"
+0000000000000,アルバイト先の社員,それ終わったら休憩入っていいからね,Kamu bisa istirahat sesudah itu. 
+1004003020090,恋鐘,"えっと……はい！
+ありがとうございます！","Oh...... baik! 
+Terima kasih!"
+1004003020100,恋鐘,──よし、やっと休憩やね……！,"──Baiklah, waktunya istirahat......!"
+1004003020110,恋鐘,"……オーディション結果、気になりすぎて
+アルバイトにも身が入らん……！","......Aku sangat khawatir soal hasil itu 
+sehingga aku tidak bisa fokus bekerja......!"
+1004003020120,恋鐘,"メールか電話で……
+結果、来るとやったよね……！","Hasilnya akan datang lewat......
+telepon atau email, kurasa......!"
+1004003020130,恋鐘,"……！
+メール……！","......! 
+Aku dapat email......!"
+1004003020140,恋鐘,"ふぇ……！
+『オーディション結果につきまして』……！","Ah......!
+“Mengenai hasil audisi”......!"
+1004003020150,恋鐘,…………！,............!
+1004003020160,恋鐘,"つ、『月岡恋鐘さま
+先日はお時間を頂きありがとうございました』","D- “Kepada Yth. Kogane Tsukioka, 
+terima kasih atas waktu Anda kemarin.”"
+1004003020170,恋鐘,『審査の結果、残念ながら』──……,"“Setelah pertimbangan yang saksama, 
+dengan menyesal kami sampaikan”──......"
+1004003020180,恋鐘,………………,..................
+1004003020190,恋鐘,……また、だめやったとね,"......Gagal lagi, ya. "
+1004003020200,恋鐘,なんで、合格できんとやろ……,Kenapa aku tidak bisa lulus......
+1004003020210,恋鐘,………………,..................
+1004003020220,恋鐘,"──う、ううん！
+うちはアイドルになるために生まれてきたとやもん","──T- Tidak!
+Aku memang ditakdirkan menjadi idol!"
+1004003020230,恋鐘,こんくらいじゃめげん！,Aku tidak akan membiarkan ini mengalahkanku!
+1004003020240,恋鐘,"落ち込んでる暇があったら、
+練習練習ばい～！","Kalau ada waktu untuk murung, 
+ada waktu untuk berlatih〜!"
+1004003020250,恋鐘,"あ……その前に、アルバイト！
+ふぇ、もう休憩おわり～！？","Oh...... tapi sebelum itu, aku ada kerja!
+Hah, istirahatku sudah selesai〜!?"
+0000000000000,プロデューサー,（恋鐘、なかなか電話に出ないな……）,(Kogane sudah lama tidak menjawab......)
+0000000000000,プロデューサー,（着信に気が付いてないだけか……？）,(Mungkin dia tidak menyadari ada telepon......?)
+1004003020260,恋鐘,んん……？,Hmm......?
+1004003020270,恋鐘,"──オーディションの結果！？
+じゃなか……、そいは夢か～……","──Apa hasilnya sudah datang!?
+Tunggu...... Itu cuma mimpi〜"
+1004003020280,恋鐘,"で、電話……！
+プロデューサーから……！","S- Ada yang meneleponku......!
+Itu Produser......!"
+1004003020290,恋鐘,"──も、もしもし
+プロデューサー……！？","──H- Halo, Produser......!?"
+0000000000000,プロデューサー,"ああ、恋鐘
+今大丈夫か？",Hai Kogane. Kamu baik-baik saja?
+1004003020300,恋鐘,"う、うん……！
+うちは、平気……！","Y- Iya......!
+Aku baik-baik saja......!"
+0000000000000,プロデューサー,"明日の予定の確認で
+連絡したんだけど──","Aku cuma menelepon untuk memastikan rencana besok, tapi──"
+0000000000000,プロデューサー,……恋鐘、もしかして寝てたか？,"......Kogane, apa kamu sedang tidur?"
+1004003020310,恋鐘,"ふぇ……！
+なんでわかったと！？","Hah......!
+Bagaimana kamu tahu!?"
+0000000000000,プロデューサー,"なかなか出なかったし、
+なんとなく声が、そんな気がして……","Kamu lama mengangkatnya, 
+dan suaramu memberi kesan begitu......"
+0000000000000,プロデューサー,"というかすまん、起こしちゃったな
+疲れてるのに悪い……！","Maaf sudah membangunkanmu. 
+Kamu pasti kelelahan......!"
+0000000000000,プロデューサー,"電話じゃなくて、
+メッセージ送ればよかったか……","Seharusnya aku mengirim pesan saja, bukan menelepon......"
+1004003020320,恋鐘,"う、ううん……！
+そがんことなかよ","T- Tidak......!
+Bukan begitu. "
+1004003020330,恋鐘,"ちょっとうたた寝しとったと
+プロデューサーが電話してくれて助かったとよ","Aku baru saja tertidur sebentar,
+jadi kamu malah menyelamatkanku dengan menelepon!"
+0000000000000,プロデューサー,そうか、それならいいんだけど……,"Begitu, baguslah kalau begitu......"
+1004003020340,恋鐘,…………,............
+1004003020350,恋鐘,"夢見とったみたいやけん、
+ぐっすりは眠れんかったし……","Kurasa aku sedang bermimpi, 
+jadi aku tidak bisa tidur nyenyak juga......"
+0000000000000,プロデューサー,"……夢か
+どんな夢だったんだ？","......Bermimpi?
+Mimpi seperti apa?"
+1004003020360,恋鐘,ん～……そうやね,"Hmm〜
+Kurasa......"
+1004003020370,恋鐘,──懐かしくて……,──Mimpi itu nostalgik......
+1004003020380,恋鐘,そいで、ちょっとだけ怖か夢,Dan sedikit menakutkan.
+info,produce_events/100400302.json,,
+Translator,laynie,,

@@ -1,0 +1,35 @@
+id,name,text,trans
+6004003100010,恋鐘,──プロデューサー,──Produser.
+0000000000000,プロデューサー,恋鐘、お疲れ様,"Kogane, kerja bagus di luar sana. "
+6004003100020,恋鐘,……ごめん、だめやった～……！,"......Maaf, aku tidak berhasil〜......!"
+0000000000000,プロデューサー,"結果は確かに残念だったけど、
+恋鐘の成長ぶりには驚かされたよ","Hasilnya memang disayangkan, 
+tapi aku kagum dengan seberapa jauh kamu sudah bertumbuh. "
+0000000000000,プロデューサー,"そばで見てきた俺が言うんだ
+間違いないだろ？","Aku sudah memperhatikanmu cukup dekat, 
+jadi kalau aku bilang begitu, pasti benar, kan?"
+6004003100030,恋鐘,"……うちも、前より上手くできたと
+思っとったけん……","......Aku merasa aku tampil lebih baik dari sebelumnya, tapi......"
+6004003100040,恋鐘,その分……なんでやったとかなって,"Itulah kenapa aku terus bertanya-tanya...... 
+kenapa jadi begini?"
+0000000000000,プロデューサー,……ああ、俺も悔しいよ,"......Iya, aku juga frustrasi."
+0000000000000,プロデューサー,"恋鐘がこのステージに向けて
+すごく頑張ってたの、知ってるからさ","Karena aku tahu betapa keras kamu bekerja 
+untuk penampilan ini."
+6004003100050,恋鐘,…………うん,............Iya.
+0000000000000,プロデューサー,"だからこの次はさ、
+今よりもっと、成長した恋鐘で","Jadi lain kali, saat kamu sudah bertumbuh lebih jauh 
+dari sekarang."
+0000000000000,プロデューサー,"今日の観客を
+あっと驚かせるようなステージをしよう","Ayo kita tampilkan pertunjukan yang akan membuat penonton hari ini 
+terkesima."
+6004003100060,恋鐘,"……！
+そうやね……！　いかんいかん！","......! 
+Kamu benar......! Aku tidak boleh membiarkan ini mengalahkanku!"
+6004003100070,恋鐘,"うちのなりたかアイドルは、
+こがんとこで止まったりせんもん",Idol yang ingin kujadi tidak akan pernah berhenti di sini!
+6004003100080,恋鐘,"落ち込んでる暇があったら、
+練習練習ばい！","Kalau ada waktu untuk murung, 
+ada waktu untuk berlatih!"
+info,produce_events/600400310.json,,
+Translator,laynie,,

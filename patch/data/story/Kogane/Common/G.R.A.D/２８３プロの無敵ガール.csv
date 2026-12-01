@@ -1,0 +1,72 @@
+id,name,text,trans
+1004003010010,off,…………,............
+1004003010020,off,うちも、びゅ～んって飛んで……,Aku akan terbang seperti whoosh〜......
+1004003010030,off,そいで……──,Dan......──
+1004003010040,恋鐘,──ふぇ、オーディション？,"──Hah, audisi?"
+0000000000000,プロデューサー,"ああ、オーディション番組の
+オファーが来てるんだ","Iya, kamu mendapat tawaran untuk program audisi. "
+0000000000000,プロデューサー,『G.R.A.D.』って番組、聞いたことないか？,"Program itu bernama “G.R.A.D.”, pernahkah kamu mendengarnya?"
+1004003010050,恋鐘,"……！
+し、知っとる……！","............!
+B- Tentu saja......!"
+0000000000000,プロデューサー,"恋鐘はユニットとしても活躍してくれてるし、
+もちろんソロでの仕事も頑張ってくれてる","Kamu aktif terlibat dalam unit, dan tentu saja 
+kamu juga bekerja keras dalam kegiatan solo. "
+0000000000000,プロデューサー,"他の仕事もある中でこの番組の
+オファーを受けるかどうか、正直迷った","Mengingat komitmenmu yang lain, sejujurnya aku 
+bertanya-tanya apakah kita harus menerima tawaran ini. "
+1004003010060,恋鐘,……ふぇ……！,......Hah......!?
+0000000000000,プロデューサー,"恋鐘の負担になるようだったら、
+今回は見送ってもいいかとも思う","Kalau itu akan terlalu membebanimu, 
+kurasa kita bisa melewatkannya kali ini. "
+0000000000000,プロデューサー,"だけどきっと、恋鐘がアイドルとして
+より一層成長できるきっかけにもなると思うんだ","Tapi aku juga yakin ini bisa menjadi kesempatan yang bagus 
+untukmu bertumbuh lebih jauh lagi sebagai idol. "
+1004003010070,恋鐘,…………！,............!
+0000000000000,プロデューサー,"だからさ、まずは恋鐘の意見を聞きたい
+どうだ？","Jadi, aku ingin mendengar pendapatmu dulu. 
+Apa pendapatmu?"
+1004003010080,恋鐘,そ、そがんと……！,O- Oh......!
+1004003010090,恋鐘,"もっちろん出るばい！
+うちが出らんば始まらんもんね！","Tentu saja aku akan ikut! 
+Ini tidak akan terjadi tanpaku! "
+0000000000000,プロデューサー,はは、そうか,"Haha, mengerti. "
+0000000000000,プロデューサー,"それなら、うん
+一緒に頑張ろう！","Baiklah, kalau begitu. 
+Mari kita berusaha sebaik mungkin bersama!"
+1004003010100,恋鐘,"んふふ～、ば～りばりに頑張って
+絶対に優勝するばい！","Mhehe〜 Aku akan bekerja sangat keras, 
+dan memenangkan ini dengan pasti!"
+0000000000000,プロデューサー,……頼もしいな,......Itulah semangatnya. 
+1004003010110,恋鐘,…………,............
+1004003010120,恋鐘,──オーディション……,──Audisi......
+0000000000000,プロデューサー,……？,......?
+1004003010130,恋鐘,"──うち、絶対アイドルになるって言って
+上京してきてから","──Setelah aku bilang aku pasti akan menjadi idol, 
+dan datang ke Tokyo......"
+1004003010140,恋鐘,"数え切れんくらい、たくさん……
+もう片っ端からオーディションば受けてきたとよ","Aku mengikuti lebih banyak audisi daripada yang bisa kuhitung......
+Aku pergi ke setiap audisi yang bisa kutemukan. "
+0000000000000,プロデューサー,……最初にそう言ってたもんな,......Kamu pernah menyebut itu sebelumnya. 
+1004003010150,恋鐘,うん～、そうやったね……,Iya〜 Aku pernah......
+1004003010160,恋鐘,"うち、オーディションの経験やったら
+誰にも負けんってくらいあるし……","Tidak ada yang bisa mengalahkanku dalam hal 
+pengalaman audisi......"
+1004003010170,恋鐘,"アンティーカになってからは
+歌もダンスもば～りばりに鍛えてきたとよ！","Dan sejak aku bergabung dengan L'Antica, 
+Aku sudah berlatih keras menyanyi dan menari juga!"
+1004003010180,恋鐘,"オーディションに向けてこれからもっと練習して、
+今よりもっとすごかアイドルになれることも間違いなし！","Aku yakin kalau aku berlatih lebih keras lagi untuk audisi ini, 
+Aku akan menjadi idol yang lebih baik lagi dari sekarang! "
+0000000000000,プロデューサー,……うん,......Iya. 
+1004003010190,恋鐘,"そいで何より、うちは２８３プロのオーディションで
+プロデューサーに選ばれとるけん！","Dan yang terpenting, 
+Aku dipilih olehmu di audisi 283Pro! "
+1004003010200,恋鐘,実績も十分ばい！,Jadi aku punya rekam jejak yang solid!
+0000000000000,プロデューサー,あはは、そうだな,"Ahaha, kurasa begitu. "
+1004003010210,恋鐘,──やけん、プロデューサー,"──Itulah kenapa, Produser......"
+1004003010220,恋鐘,"オーディションば受けさせたら
+うちの右に出るもんはおらんとよ",Tidak ada satu jiwa pun yang lebih baik dalam audisi daripada aku. 
+1004003010230,恋鐘,ぜーんぶ、うちにまかせとって！,Serahkan saja semuanya padaku!
+info,produce_events/100400301.json,,
+Translator,laynie,,
