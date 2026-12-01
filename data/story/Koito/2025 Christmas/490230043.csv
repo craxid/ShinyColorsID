@@ -1,0 +1,31 @@
+id,name,text,trans
+0000000000000,プロデューサー,"（欲しいものを直接聞くのが確実なんだけど
+小糸を悩ませるかもしれないからなぁ……うーん……）","(Menanyakan langsung apa yang dia inginkan itu paling pasti,
+tapi aku tidak mau membuat Koito kepikiran... hmm...)"
+4902300430010,小糸,"……？
+プロデューサーさん、どうかしました……？","...?
+Produser-san, ada apa...?"
+0000000000000,プロデューサー,"えっ、えーっと……街中の電飾が増えてきただろう？
+もうすぐクリスマスだなって実感しててさ","Oh, e-ehm... lampu-lampu hias di kota makin banyak, kan?
+Rasanya Natal sudah dekat...!"
+4902300430020,小糸,"あ、そうですね……！
+昨日、妹もそういう話をしてました","A-ah, benar juga...!
+Kemarin adikku juga membicarakan itu."
+4902300430030,小糸,"欲しいもののリストも見せてくれたんですけど
+もう少し絞ってねってお母さんに言われてて……","Dia menunjukkan daftar keinginannya juga,
+tapi Ibu bilang harus dipersempit lagi..."
+0000000000000,プロデューサー,"この時期はクリスマス向けに
+色々でるから迷うよなぁ","Di musim ini banyak barang bertema Natal
+yang keluar, jadi bingung memilih ya."
+0000000000000,プロデューサー,"……ちなみに小糸は
+何か欲しいものがあったりするのか？","...Ngomong-ngomong, Koito,
+apa ada sesuatu yang kamu inginkan tahun ini?"
+4902300430040,小糸,わたしはまだ迷ってて……,Aku masih bingung...
+4902300430050,小糸,"……あ、そろそろペンのインクが切れるので
+新しいのが欲しいかもしれません","...Ah, tintaku sebentar lagi habis,
+jadi mungkin aku ingin yang baru."
+0000000000000,プロデューサー,"（なるほど、ペン……
+プレゼントの候補として探してみるか！）","(Oh, pulpen ya...
+Akan kucari sebagai kandidat hadiah!)"
+info,special_communications/490230043.json,,
+Translator,pyon,,
