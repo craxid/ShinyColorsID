@@ -1,0 +1,132 @@
+id,name,text,trans
+0000000000000,プロデューサー,……摩美々,"...Mamimi,"
+0000000000000,プロデューサー,"さっきの現場で差し入れにフィナンシェをもらったんだ
+プレーンとチョコ味、どっちが──","Tadi di lokasi kerja aku dapat oleh-oleh financier.
+Ada rasa original dan cokelat,
+kamu mau yang mana―"
+2005007010010,摩美々,チョコがいいですー,"Yang cokelat saja, deh."
+0000000000000,プロデューサー,"そうか
+じゃあ、はいこれ","Oh, oke.
+Nih, ambil."
+2005007010020,摩美々,ありがとうございまぁす,Makasih yaa...
+2005007010030,摩美々,…………,......
+0000000000000,プロデューサー,…………,......
+0000000000000,プロデューサー,あ、そういえば,"Oh, iya."
+0000000000000,プロデューサー,"今度の打ち上げの場所……
+和食と洋食、どっちがいいか希望はあるか？","Soal tempat acara syukuran nanti. Kamu lebih suka
+makanan Jepang atau Barat?"
+2005007010040,摩美々,洋食でー,Yang Barat.
+0000000000000,プロデューサー,わかった。いいところを探しておくよ,Oke. Nanti aku carikan restoran yang enak.
+2005007010050,摩美々,…………,......
+0000000000000,プロデューサー,…………,......
+0000000000000,プロデューサー,──そうだ,"Ah, benar juga."
+0000000000000,プロデューサー,"……このオファー、２誌から雑誌掲載について来てるんだが
+両方ともは難しいみたいなんだ","Ada tawaran dari dua majalah soal pemuatan artikel,
+tapi sepertinya sulit mengambil dua-duanya."
+0000000000000,プロデューサー,"どっちがいいか少し迷っていてな……
+摩美々の意見も聞かせてくれ","Aku agak bimbang mau ambil yang mana. Boleh minta
+pendapatmu soal ini, Mamimi?"
+2005007010060,摩美々,どれどれー……,Coba lihat...
+2005007010070,摩美々,……こっち一択ですねー,"Yang ini, jelas."
+0000000000000,プロデューサー,"そ、そうか
+相変わらずだが……即決だな","O-oh, oke.
+Masih seperti biasa, tapi ya sudah, diputuskan begitu."
+2005007010080,摩美々,まぁ……,Ya begitulah...
+0000000000000,プロデューサー,……仕事のことくらいは,"...Kalau soal pekerjaan,"
+0000000000000,プロデューサー,"もう少し時間をかけて、
+考えてもいいんじゃないか？","Bagaimana kalau kamu meluangkan waktu sedikit lebih lama
+untuk berpikir sebelum memutuskan? Setidaknya itu."
+2005007010090,摩美々,…………,......
+2005007010100,摩美々,"女は直感で判断する……
+って言うじゃないですかぁ","...Katanya perempuan itu mengambil keputusan
+dengan mengikuti intuisinya, kan?"
+2005007010110,摩美々,誰の言葉だったかは忘れましたケド,Tapi aku lupa siapa yang mengatakan itu.
+2005007010120,摩美々,"だから私は、即決というかぁ……
+直感を信じてるって感じですー。ふふー","Jadi, bukannya aku cepat memutuskan, tapi lebih ke
+aku percaya pada kata hatiku. Fufu."
+0000000000000,プロデューサー,…………,......
+select,,その考えはよくないぞ,"Itu bukan cara berpikir
+yang baik
+menurutku"
+select,,"やっぱりもう一度
+考えてみてくれ","Lebih baik kamu
+pikirkan lagi baik-baik"
+select,,そ、そうか……,"O-oh, begitu..."
+2005007010130,摩美々,えー……,Eh?
+2005007010140,摩美々,"これでいいって言う私とー
+それじゃだめって言うプロデューサー……","Aku bilang ini sudah oke,
+tapi Produser bilang tidak,"
+2005007010150,摩美々,……平行線ですねー,jadi sepertinya kita tidak bisa menemukan titik temu.
+0000000000000,プロデューサー,"そうだな……だが、これは摩美々のためだ
+俺も譲れないぞ……！","Iya... Tapi ini demi kebaikanmu!
+Aku tidak akan mengalah soal ini!"
+2005007010160,摩美々,"……わかりました
+それなら──白黒つけましょー","Begitu ya.
+Kalau begitu, ayo kita selesaikan sekarang juga."
+2005007010161,摩美々＆プロデューサー,──ポン！！,Suit!!
+0000000000000,プロデューサー,"（これで、24回目のあいこだ……
+つ、次こそは……！）","(Ini sudah seri ke-24 kalinya.
+B-berikutnya aku pasti menang!)"
+2005007010162,摩美々＆プロデューサー,"じゃーんけーん
+……ポン！","Batu, gunting, kertas...
+...suit!"
+0000000000000,プロデューサー,…………あ,...Ah.
+2005007010170,摩美々,ふふー、私の勝ちです,"Fufu, aku menang."
+0000000000000,プロデューサー,くっ……！,Cih...!
+2005007010180,摩美々,"ということで、私からは
+さっきのでファイナルアンサー、でお願いしますねー","Dengan begitu, pilihan yang tadi kupilih
+jadi jawaban finalnya, ya."
+0000000000000,プロデューサー,"あ、あぁ……わかったよ
+……今回はな","I-iya... Baiklah.
+Tapi cuma kali ini saja."
+2005007010190,摩美々,……ふふー,Fufu...
+0000000000000,プロデューサー,"この資料、摩美々に渡しておくから
+明日また意見を聞かせてほしい","Dokumen ini kuberikan padamu, Mamimi.
+Besok, aku akan menanyakan pendapatmu
+sekali lagi."
+2005007010200,摩美々,……えー,...Eh?
+0000000000000,プロデューサー,"……今の摩美々は
+直感で判断するだけじゃなくて","...Jangan hanya mengandalkan intuisi
+seperti yang kamu lakukan sekarang."
+0000000000000,プロデューサー,"じっくり考えてから
+答えを出す経験もしてみた方がいいと思うんだ","Tapi kurasa akan jadi pengalaman yang bagus kalau kamu
+juga mencoba memikirkannya dulu sebelum mengambil
+keputusan."
+2005007010210,摩美々,…………,......
+2005007010220,摩美々,……方向性の違いってやつですねー,"...Ini yang namanya ""perbedaan arah tujuan""
+itu, kan?"
+0000000000000,プロデューサー,え？,Eh?
+2005007010230,摩美々,──ということで、解散ー,"Kalau begitu, rapat selesai.
+"
+0000000000000,プロデューサー,ま、摩美々……,M-Mamimi...
+2005007010240,摩美々,"まぁ、それは冗談ですケド……
+……でも","Itu cuma bercanda, kok.
+Tapi..."
+2005007010250,摩美々,"私も私のやり方があって……
+ちゃんと『考えてる』のでー","Kuharap kamu ingat bahwa aku
+juga punya caraku sendiri."
+2005007010260,摩美々,"それは、忘れないでくださいねー
+ふふー……","Tetap saja, akan kupastikan untuk ""memikirkannya baik-baik"".
+Fufu."
+0000000000000,プロデューサー,……適当じゃないならいいんだ,"...Asal kamu tidak setengah hati, tidak apa-apa."
+2005007010270,摩美々,わかってもらえて何よりですー,Syukurlah kalau kamu mengerti.
+0000000000000,プロデューサー,ああ……,Iya...
+2005007010280,摩美々,"──それじゃー
+レッスンにでも行きましょうかねー","Nah,
+sebaiknya aku pergi Latihan sekarang."
+0000000000000,プロデューサー,"おお
+そうか、頑張ってくるんだぞ","Oh, oke.
+Kalau begitu, semangat ya."
+2005007010290,摩美々,"あ……
+さっきの仕事、楽しみにしてますからぁ","Ah, soal pekerjaan yang tadi,
+aku benar-benar menantikannya."
+2005007010300,摩美々,なんでしたっけ……あの、雑誌の撮影,"Apa ya tadi? Soal pemotretan majalah, kan?"
+2005007010310,摩美々,"テーマが、あれみたいなやつです
+えっと……チャンス","Temanya, sesuatu seperti itu...
+Ehm... kesempatan."
+0000000000000,プロデューサー,……『CHANGE!!!!』だな,"...Namanya ""CHANGE!!!"""
+2005007010320,摩美々,そーそー、チェンジでしたぁ,"Iya-iya, change..."
+2005007010330,摩美々,ふふー……,Fufu.
+0000000000000,プロデューサー,────適当じゃないか！！,ITU JELAS-JELAS SETENGAH HATI!!!
+info,produce_events/200500701.json,,
+Translator,,,
