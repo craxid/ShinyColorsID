@@ -1,0 +1,68 @@
+id,name,text,trans
+3003002020010,灯織,……,......
+3003002020020,めぐる,"ね、ね、灯織！
+一緒に遊ぼうよー！","Hei, hei, Hiori!
+Main bareng yuk!"
+3003002020030,灯織,"……他の人を誘ったら？
+私、やっておきたい練習があるから","...Bagaimana kalau ajak orang lain?
+Ada latihan yang ingin kulakukan."
+3003002020040,めぐる,"灯織、いつも練習してるんだし、
+たまには遊んだ方がいいよー！","Hiori, kamu selalu latihan. Sesekali santai juga bagus!"
+3003002020050,灯織,……腕、引っ張らないで,...Jangan tarik lenganku.
+3003002020060,灯織,どうして、私にここまでくっついてくるの？,Kenapa kamu nempel terus sama aku?
+3003002020070,めぐる,だって、同じユニットのメンバーだし！,"Yah, karena kita anggota unit yang sama!"
+3003002020080,灯織,"それはそうだけど……
+でも、真乃にはここまでしてないでしょ","Memang sih...
+Tapi kamu nggak segitunya sama Mano."
+3003002020090,めぐる,"んー……
+確かにそうかも","Hmm...
+Yah, itu memang benar."
+3003002020100,灯織,だったら、私にもくっつかなくたって……,"Jadi, kamu nggak perlu nempel terus sama aku."
+3003002020110,めぐる,"でも灯織には、
+どうしてもくっつきたくなっちゃうんだよねぇ","Tapi Hiori, aku memang pengin nempel terus sama kamu."
+3003002020120,めぐる,"なんでなのかなー
+うーん……","Kenapa ya-?
+Hmm..."
+3003002020130,めぐる,……あ、わかった！,"...Oh, aku tahu!"
+3003002020140,めぐる,"たぶん、灯織がそうやって
+わたしから離れようとするからじゃないかな？",Mungkin... karena rasanya kamu pengin menjauh dariku?
+3003002020150,灯織,……近すぎたら、距離は取るでしょ,"...Kita terlalu dekat, jadi aku cuma menjaga jarak."
+3003002020160,めぐる,"えっとね！　そういうふうにしてる灯織を見てると、
+もっと仲良くなりたいなー！　って思うの","Nah! Waktu melihatmu seperti itu, aku justru pengin makin dekat sama kamu!"
+3003002020170,灯織,そうしたらもう、どうしようもないじゃない……,"Jadi maksudmu, nggak ada yang bisa kulakukan?"
+3003002020180,灯織,"めぐるがくっついてこないようにするには、
+私はどうすればいいの？",Apa yang harus kulakukan supaya kamu nggak nempel terus?
+3003002020190,めぐる,"うーん……
+……あ！　そうだ！","Hmm...
+Oh, aku tahu!"
+3003002020200,めぐる,"灯織がわたしに、
+おんなじことをしてくれればいいんじゃないかな！","Hiori, bagaimana kalau kamu melakukan hal yang sama padaku!"
+3003002020210,灯織,どういうこと……？,Maksudmu...?
+3003002020220,めぐる,"わたしがいつもしてることを、
+灯織がわたしにするの！",Kamu lakukan hal yang selalu kulakukan padamu!
+3003002020230,めぐる,"そうしたらわたしも、
+灯織にくっつこうとしなくなるかもしれないよ！","Kalau kamu melakukannya, mungkin aku berubah pikiran dan nggak pengin nempel lagi!"
+3003002020240,灯織,なんで私がそんなこと……,Kenapa aku harus melakukan itu...?
+3003002020250,めぐる,"ほらほらー！　
+わたしはいつでもいいよー！","Sini, sini!
+Aku siap kapan pun!"
+3003002020260,灯織,……,......
+3003002020270,灯織,"（でも……ここでめぐるの言う通りにすれば、
+これからは静かになるのかも……）","(Tapi... kalau aku mengikuti kata Meguru, mungkin nanti jadi lebih tenang...)"
+3003002020280,めぐる,"ね！　ね！
+思いっきりくっついちゃってー！","Ayo, ayo!
+Nempel saja sepuasmu!"
+3003002020290,灯織,…………,......
+3003002020300,灯織,……そんなこと、するわけないでしょ,...Nggak mungkin aku melakukan itu.
+3003002020310,めぐる,えー！　残念,Eh!! Sayang sekali.
+3003002020320,めぐる,……でも今、ちょっと考えたでしょ？,"...Tapi, kamu sempat mempertimbangkannya sebentar kan?"
+3003002020330,灯織,……そんなの、知らない,...Mana mungkin.
+3003002020340,めぐる,"あー、そういう寂しいこと言ってると、
+またくっついちゃうよー！　えいっ！","Ah, kalau kamu bilang hal menyedihkan begitu, aku akan nempel lagi! Eyy!"
+3003002020350,灯織,"ちょっと……
+抱きついてこないでったら……","Hei...
+Sudah kubilang jangan nempel-nempel..."
+3003002020360,めぐる,"えっへへー、ちょっとだけだからー！
+……ね！","Ehehe, sebentar lagi saja-! Ya?"
+info,produce_events/300300202.json,
+Translator,,

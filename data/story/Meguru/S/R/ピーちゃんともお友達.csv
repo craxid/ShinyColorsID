@@ -1,0 +1,63 @@
+id,name,text,trans
+3003002010010,めぐる,ふん、ふふーん♪,"Hmm, hm-mmm♪"
+3003002010020,真乃,ふふっ……,Fufu...
+3003002010030,めぐる,"……あれ？
+あそこにいるのって……","Eh, bukankah itu...?"
+3003002010040,真乃,"……うん……うん
+……ふふっ","...Hm... Hm.
+Fufu."
+3003002010050,めぐる,"真乃ーっ！
+やっほー、何してるのー？","Manooo!
+Yahoo! Kamu lagi ngapain di sana?"
+3003002010060,真乃,ほわ……っ！,Howa...!
+3003002010080,めぐる,"ご、ごめんね！
+真乃……今、鳩とお話してたんだよね？",M-Maaf ya! Mano... Kamu tadi lagi ngobrol sama merpati ya?
+3003002010090,めぐる,なのに、わたしがうるさかったから……,"Tapi, aku berisik banget jadi..."
+3003002010100,真乃,"ううん
+気にしないで、めぐるちゃん","Nggak apa-apa, jangan dipikirkan, Meguru."
+3003002010110,真乃,みんな、すぐに帰ってきてくれるから大丈夫だよ,"Mereka semua akan segera kembali, jadi nggak apa-apa."
+3003002010120,めぐる,でも……あんなにびっくりしてたのに,Tapi... aku membuat mereka kaget banget...
+3003002010130,真乃,あっ、ほら,"Oh, lihat!"
+3003002010140,真乃,"ね？
+来てくれたでしょ","Lihat?
+Mereka kembali."
+3003002010150,めぐる,"わぁー！　みんな集まってきてくれたね！
+すごい、すごいよ！　真乃！","Ah! Semuanya berkumpul di sini!
+Ini... luar biasa banget, Mano!"
+3003002010160,真乃,"えへへ
+……あ、おかえりピーちゃん","Ehehe...
+Oh, selamat datang kembali, Pii."
+3003002010170,めぐる,ピーちゃん？,Pii?
+3003002010180,真乃,"うん
+この子はね、私が飼ってる鳩のピーちゃんだよ","Iya. Yang ini merpati peliharaanku, namanya Pii."
+3003002010190,めぐる,"真乃は、ピーちゃんとすごい仲良しなんだね！
+いいなー！","Mano, kamu akrab banget sama Pii! Senangnya!"
+3003002010200,真乃,"……め、めぐるちゃんも、よかったら
+ピーちゃんに触ってあげて……？","...K-Kalau kamu nggak keberatan, Meguru, mau mengelus Pii?"
+3003002010210,めぐる,え！　いいのーっ？,Eh? Beneran boleh?
+3003002010220,めぐる,"……あ、でも！　わたし、さっき驚かせちゃったから、
+嫌われたりしてないかな？","...Ah! Tapi, tadi aku membuatnya kaget, jadi mungkin dia membenciku, atau gimana?"
+3003002010230,真乃,"ううん
+そんなことないと思う","Nggak, kurasa nggak begitu."
+3003002010240,真乃,"あ、なでてあげるときはね……
+ゆっくり、優しくしてあげてね","Oh, waktu mengelusnya... tolong pelan-pelan dan lembut ya."
+3003002010250,めぐる,"う、うん！　わかった！
+じゃあ……","B-Baik, mengerti!
+Kalau begitu..."
+3003002010260,めぐる,…………わぁ……！,...Ahh!
+3003002010270,真乃,"ふふっ
+触るとほわほわで、とっても気持ちいいでしょ？","Fufu. Lembut banget, rasanya enak ya?"
+3003002010280,めぐる,"うん、うんっ！
+わたし今、すっごく幸せな気分！","Iya, iya!
+Aku senang banget sekarang!"
+3003002010290,めぐる,ありがとう、真乃！,"Makasih, Mano!"
+3003002010300,真乃,"う、うんっ
+ふふっ……","I-Iya.
+Fufu..."
+3003002010310,真乃,"……ピーちゃんも、めぐるちゃんのこと、
+もうお友達だと思ってるんじゃないかな",...Sepertinya Pii sudah menganggapmu temannya.
+3003002010320,めぐる,"ほんとに？
+うれしいなー！",Beneran? Senang banget!
+3003002010330,めぐる,これからも仲良くしてね、ピーちゃん！,"Ayo tetap akrab ya, Pii!"
+info,produce_events/300300201.json,
+Translator,,
