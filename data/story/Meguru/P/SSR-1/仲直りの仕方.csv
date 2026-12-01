@@ -1,0 +1,115 @@
+id,name,text,trans
+2003004030010,めぐる,……はぁ,...Hah.
+0000000000000,プロデューサー,（めぐるがため息をつくなんて珍しいな……）,(Jarang sekali Meguru mendesah...)
+0000000000000,プロデューサー,めぐる、どうかしたのか？,"Meguru, ada apa?"
+2003004030020,めぐる,"あ、プロデューサー！
+実はね……","Ah, Produser! Sebenarnya..."
+2003004030030,めぐる,"学校の友だちがケンカしちゃったんだ
+二人とも、すっごく仲が良かったのに……","Teman-teman sekolahku bertengkar.
+Padahal mereka berdua sahabat dekat..."
+0000000000000,プロデューサー,なるほどな。でもなんで、めぐるが落ち込んでるんだ？,Begitu ya. Tapi kenapa kamu yang murung?
+2003004030040,めぐる,"だってきっと、本当は仲直りしたいと思うんだ
+そう思うと、悲しくなっちゃって……","Soalnya aku yakin mereka sebenarnya mau baikan.
+Waktu memikirkan itu, aku jadi sedih..."
+0000000000000,プロデューサー,仲直りは難しそうなのか？,Apa sulit untuk baikan?
+2003004030050,めぐる,"うーん……変な意地を張ってて、
+どうしようもないって感じなんだ","Yah... mereka sama-sama gengsi, rasanya nggak ada
+yang bisa kulakukan."
+2003004030060,めぐる,わたしは早くお互い謝ったほうがいいって思うんだけど……,"Menurutku lebih baik mereka segera saling minta
+maaf saja..."
+2003004030070,めぐる,"でも……これは二人の問題だから、
+わたしが首を突っ込んで迷惑かけちゃうのも嫌なの","Tapi... karena ini masalah mereka berdua,
+aku nggak mau ikut campur dan malah jadi
+pengganggu."
+2003004030080,めぐる,"こういう時、
+どうすればいいのかなー……","Di saat seperti ini, kira-kira aku harus bagaimana ya..."
+0000000000000,プロデューサー,（友達思いなめぐるらしい悩みだな）,"(Meguru memang sangat memikirkan teman-temannya,
+ya?)"
+0000000000000,プロデューサー,めぐる、そんなときは……,"Meguru, di saat seperti itu..."
+select,,"めぐるが
+何とかしてあげよう","Meguru... kamu
+harus melakukan sesuatu."
+select,,"二人を信じて
+見守ってあげればいい","Percayalah pada mereka
+berdua, dan awasi
+mereka."
+select,,強行突破だ！,Terobos saja!
+0000000000000,プロデューサー,"めぐるが感じた気持ちを、
+それぞれに話してあげるんだ","Perasaan yang kamu rasakan itulah yang harus kamu
+sampaikan ke masing-masing dari mereka."
+2003004030090,めぐる,"わたしから……でも……
+おせっかいだって嫌がられないかな？","Dari aku... tapi...
+Apa mereka nggak akan kesal karena aku ikut campur?"
+0000000000000,プロデューサー,"めぐるの、本気で二人の力になりたいって思いは、
+きっと伝わるはずだよ","Meguru, keinginan tulusmu untuk membantu mereka berdua
+pasti akan tersampaikan."
+0000000000000,プロデューサー,"だって、めぐるから話を聞いた俺でも
+友だちへの思いが伝わったんだから","Buktinya, hanya dari mendengar ceritamu saja,
+aku bisa memahami perasaanmu pada teman-temanmu."
+0000000000000,プロデューサー,"相手のために、ときには一歩を踏み出すのも
+友だちの役目だ","Demi orang lain, terkadang mengambil langkah
+pertama adalah tugas seorang teman."
+2003004030100,めぐる,"そっか……
+そうだよね！",Begitu ya... Aku paham!
+2003004030110,めぐる,えへへ！　プロデューサーに相談してよかったよ！,Ehehe! Senang deh aku konsultasi ke kamu!
+2003004030120,めぐる,"わたし……二人がまた仲良くなるために、
+一番いいと思うことをやってみる！","Aku... supaya mereka berdua bisa akrab
+lagi, aku akan mencoba hal yang menurutku terbaik!"
+0000000000000,プロデューサー,"ああ、めぐるの気持ちが伝われば、
+きっとうまくいくさ！","Iya, kalau perasaanmu tersampaikan, aku yakin pasti
+berhasil!"
+2003004030130,めぐる,"ありがとうプロデューサー！
+頑張ってみるね！","Makasih, Produser! Aku akan berusaha!"
+2003004030140,めぐる,でも……それだけでいいのかな……？,Tapi... apa cukup hanya begitu saja...?
+0000000000000,プロデューサー,"二人が本当にめぐるが言うような
+仲の良い友だちだとしたら","Kalau mereka berdua benar seperti katamu, kalau mereka memang
+sahabat dekat..."
+0000000000000,プロデューサー,きっと二人だけで仲直りできると思うぞ,Kurasa mereka berdua pasti bisa baikan sendiri.
+2003004030150,めぐる,プロデューサー……,Produser...
+2003004030160,めぐる,そうだね……信じることも大切だよね,"Begitu ya... percaya itu penting, ya?"
+2003004030170,めぐる,"どうなっちゃうのかは分からないのは怖いけど……
+でもわたし、プロデューサーの言葉を信じてみるよ！","Rasanya takut karena nggak tahu apa yang akan terjadi...
+Tapi, aku akan percaya pada kata-kata Produser!"
+2003004030180,めぐる,二人とも、ちゃんと仲直りしてくれるといいな……,Kuharap mereka berdua bisa baikan dengan baik...
+2003004030190,めぐる,"でも大丈夫だよね、きっと
+だって、友だちだもん……！","Tapi pasti nggak apa-apa. Soalnya, mereka kan teman...!"
+2003004030200,めぐる,"プロデューサー、
+もしケンカが続いちゃったら、また相談に乗ってくれる？","Produser, kalau pertengkaran mereka berlanjut, boleh aku konsultasi
+lagi ke kamu?"
+0000000000000,プロデューサー,ああ、いつでも言ってくれ,"Iya, ceritakan saja kapan pun."
+2003004030210,めぐる,えへへ、頼りにしてるからね！,"Ehehe, aku mengandalkanmu ya!"
+2003004030220,めぐる,強行突破？,Terobos saja?
+0000000000000,プロデューサー,"ああ、ちょっと強引かもしれないけど、
+二人が仲直りできる場所を、めぐるが作ってあげるんだ","Iya, mungkin agak memaksa, tapi kamu
+harus menciptakan situasi di mana mereka berdua
+bisa baikan."
+2003004030230,めぐる,"でも、わたしが余計なことをして
+もっと仲が悪くなっちゃったら……","Tapi, kalau aku berlebihan, hubungan mereka bisa makin
+memburuk..."
+0000000000000,プロデューサー,"ケンカが長引いてもいいことなんてない
+めぐるだって早く仲直りしてほしいだろ？","Nggak ada baiknya pertengkaran yang berlarut-larut.
+Kamu juga mau mereka cepat baikan, kan?"
+0000000000000,プロデューサー,"めぐるが動けば、
+きっと二人も分かってくれるさ","Kalau kamu bergerak, mereka berdua pasti akan
+mengerti."
+2003004030240,めぐる,……そうだね,...Mungkin memang begitu.
+2003004030250,めぐる,"プロデューサー、
+わたしちょっと怖がってたのかも","Produser, mungkin aku agak takut..."
+2003004030260,めぐる,二人の仲が変にこじれちゃったらどうしようって……,Gimana kalau hubungan mereka malah jadi kacau?
+2003004030270,めぐる,"でも、仲良くなってほしいなら
+自分から話さなくちゃ、だよね！","Tapi, kalau aku mau mereka baikan, aku harus
+bicara sendiri pada mereka, kan!"
+0000000000000,プロデューサー,"そうやって人のことを考えて動けるところ、
+めぐるのいいところだと思うぞ","Bisa memikirkan orang lain dan bertindak demi mereka,
+menurutku itu sifat baikmu."
+2003004030280,めぐる,プロデューサー……,Produser...
+2003004030290,めぐる,"……わたし、やってみるよ！
+二人のために、わたしができることを！","...Aku akan mencobanya! Demi mereka berdua, aku akan melakukan apa yang
+kubisa!"
+0000000000000,プロデューサー,"ああ、また何か困ったことがあったら、
+いつでも俺に相談してくれ","Iya, dan kalau kamu kesulitan lagi, kamu selalu bisa
+konsultasi ke aku."
+2003004030300,めぐる,"うん……
+ありがとう、プロデューサー！","Iya... Makasih, Produser!"
+info,produce_events/200300403.json,
+Translator,Batsu,
