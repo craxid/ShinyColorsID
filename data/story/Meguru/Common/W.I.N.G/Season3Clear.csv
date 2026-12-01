@@ -1,0 +1,65 @@
+id,name,text,trans
+0000000000000,プロデューサー,"めぐるは……
+……ん？","Meguru, kamu...
+...Hm?"
+7003001050010,めぐる,……,......
+0000000000000,プロデューサー,"（なんだ？
+やけにおとなしいぞ……？）","(Ada apa ini?
+Dia diam banget.)"
+0000000000000,プロデューサー,（……そうか、お祈りをしてるんだな）,"(...Oh begitu, dia lagi berdoa.)"
+0000000000000,プロデューサー,……めぐる,...Meguru.
+7003001050020,めぐる,"わっ！
+プ、プロデューサー！","Wah!
+P-Produser!"
+7003001050030,めぐる,"け、結果が出たんだよね？
+待って！　わたし、まだ心の準備が……っ","H-hasilnya udah keluar, kan?
+Tunggu! Hatiku belum siap..."
+0000000000000,プロデューサー,"いやいや、そうはいかないぞ
+実はな……","Nggak bisa gitu.
+Sebenarnya..."
+7003001050040,めぐる,"ダメだってばー！
+まだ結果は言わないでよー！","Kubilang nggak boleh!
+Jangan kasih tahu hasilnya dulu!"
+0000000000000,プロデューサー,"……おめでとう！
+三次審査合格だ！","...Selamat!
+Kamu lolos seleksi tahap ketiga!"
+7003001050050,めぐる,"……えっ！？
+ほ、本当に！？","...Eh?!
+B-beneran?!"
+7003001050060,めぐる,"や、やった！！
+プロデューサー、わたしやったよ！","H-hore!!
+Produser, aku berhasil!"
+0000000000000,プロデューサー,"それだけ喜んでくれるなら、
+俺も無理に聞かせた甲斐があったよ","Kalau segitu aja bikin kamu senang, nggak sia-sia aku
+maksa ngasih tahu kamu."
+7003001050070,めぐる,"……あー、ほんとだ！　ひどいよ、もー！
+まだダメって、あれだけ言ったのにー！","...Ah, iya benar! Jahat banget sih, ih!
+Padahal udah kubilang jangan kasih tahu dulu!"
+0000000000000,プロデューサー,"ははは。悪かったよ
+でもめぐるの頑張りが、結果に結びついて良かったな！","Hahaha. Maaf ya.
+Tapi aku senang kerja kerasmu akhirnya
+membuahkan hasil!"
+7003001050080,めぐる,"うんっ！
+……あ、それでね","Iya!
+...Ah, ngomong-ngomong."
+7003001050090,めぐる,"……結果を知ったとき、
+プロデューサーはうれしかった？","...Waktu dengar hasilnya, kamu senang nggak?"
+0000000000000,プロデューサー,ああ、もちろんだ！,"Iya, jelas senang!"
+7003001050100,めぐる,えへへ……それなら良かった！,Ehehe... Syukurlah!
+7003001050110,めぐる,"……最近ね、一歩ずつだけど、アイドルとして
+ちゃんと前に進んでるって、実感してるんだ","...Belakangan ini, aku benar-benar merasa lagi maju
+sebagai idol, sedikit demi sedikit."
+7003001050120,めぐる,"プロデューサーが、わたしの隣で歩いてくれてるから、
+ここまで来れたんだと思うの。だから……","Kurasa aku bisa sampai sejauh ini karena kamu
+udah berjalan di sisiku. Jadi..."
+7003001050130,めぐる,"ありがとう、プロデューサー！
+すっごく感謝してるよ！","Makasih, Produser!
+Aku bersyukur banget!"
+0000000000000,プロデューサー,"（めぐるがこれだけ頑張ってるんだ。
+なんとしても応えてやらなくちゃな……）","(Meguru udah berusaha sekeras ini.
+Aku harus mendukungnya dengan cara apa pun yang kubisa...)"
+0000000000000,プロデューサー,"（『W.I.N.G.』に向けて、
+全力でめぐるを支えていくぞ！）","(Aku bakal mendukungnya sekuat tenaga menuju
+W.I.N.G.!)"
+info,produce_events/700300105.json,
+Translator,,

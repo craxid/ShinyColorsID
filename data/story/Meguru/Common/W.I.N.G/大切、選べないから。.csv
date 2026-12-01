@@ -1,0 +1,126 @@
+id,name,text,trans
+1003001040010,めぐる,"……あ
+プロデューサー、おはよう","...Ah.
+Produser, selamat pagi."
+0000000000000,プロデューサー,"ど、どうしためぐる
+ずいぶん疲れてるみたいだが……","A-Apa yang terjadi, Meguru?
+Kamu kelihatan sangat lelah..."
+1003001040020,めぐる,"えっ！？　そ、そんなことないよ！！
+ほら！　元気いっぱいだから心配しないで！","Eh?! I-Itu nggak benar sama sekali!!
+Lihat! Aku penuh energi, jadi jangan khawatir!"
+0000000000000,プロデューサー,"……無理はしなくていいんだぞ
+最近は仕事続きだったからな","...Kamu nggak perlu memaksakan diri.
+Akhir-akhir ini kamu bekerja tanpa henti."
+0000000000000,プロデューサー,"いくつかキャンセルして
+休みをとろうか？","Haruskah kubatalkan beberapa hal supaya kamu bisa
+beristirahat?"
+1003001040030,めぐる,"……！　ありがとう……でも、大丈夫だよ
+キャンセルはしたくない","...! Terima kasih... tapi, aku baik-baik saja.
+Aku nggak mau membatalkannya."
+1003001040040,めぐる,だって、自分でやりたいって言ったことばっかだから……,"Soalnya, aku sendiri yang bilang ingin melakukannya..."
+1003001040050,めぐる,"それに、プロデューサーがせっかく
+お仕事取ってきてくれたのに、そんなこと……","Lagipula, kamu sudah bekerja sangat keras untuk mendapatkan pekerjaan-pekerjaan itu untukku, jadi..."
+0000000000000,プロデューサー,俺のことなんて気にする必要は……,Kamu nggak perlu mengkhawatirkan aku...
+1003001040060,めぐる,あっ、電話だ……,"Ah, teleponku..."
+0000000000000,プロデューサー,"出てもいいぞ
+こっちの件はあとで話そう","Kamu boleh menjawabnya.
+Kita bisa membicarakan ini lebih lanjut nanti."
+1003001040070,めぐる,"う、うん。ありがとう……
+……もしもし","I-Iya, terima kasih...
+...Halo."
+1003001040080,めぐる,"……うん。……うん
+……分かった。じゃあ、また次のお休みにね","...Iya... iya.
+...Oke. Kalau begitu sampai jumpa di hari liburku berikutnya."
+0000000000000,プロデューサー,……次の休みになにかあるのか……？,...Apa kamu ada acara di hari liburmu...?
+1003001040090,めぐる,"うん。……友達から試合に出てほしい
+ってお願いされたんだ",Iya... temanku memintaku untuk ikut dalam salah satu pertandingan mereka.
+0000000000000,プロデューサー,"……ちょっと待て
+めぐる、もしかしてまだ助っ人を？","...Tunggu sebentar.
+Meguru, apa mungkin kamu masih membantu mereka?"
+1003001040100,めぐる,あはは……前より回数は減っちゃったけどね,"Ahaha... tapi aku nggak bisa sesering dulu, sih."
+1003001040110,めぐる,"その分、予定が合う日は頑張りたいんだ
+わたし、みんなの役に立ちたいから……！",Jadi aku ingin berusaha sebaik mungkin kapan pun jadwal kita cocok. Aku ingin berguna untuk semua orang...!
+0000000000000,プロデューサー,"そうは言うけどな……こんなこと続けてると、
+そのうち身体を壊すぞ？","Kamu boleh bilang begitu... tapi kalau terus begini, kamu akan menyakiti dirimu sendiri, lho?"
+1003001040120,めぐる,"……っ……
+ごめんなさい……","...
+Maaf..."
+1003001040130,めぐる,"わたしもね、ちゃんと選ばなきゃって思ってるんだよ
+でも、アイドルのお仕事も友達も、どっちも大切で……","Aku juga merasa harus memilih salah satu. Tapi, pekerjaan idolku dan teman-temanku, dua-duanya penting bagiku..."
+1003001040140,めぐる,……どっちかなんて選べなくなって、それでここまで……,"...Aku nggak bisa memilih salah satu, dan sekarang..."
+0000000000000,プロデューサー,めぐる……,Meguru...
+select,,"どっちも選んじゃ
+ダメなのか？","Memangnya kamu harus
+memilih salah satu?"
+select,,"みんなもめぐるを
+大事に思ってる","Kamu juga penting
+bagi semua orang."
+select,,今までよく頑張ったな！,"Kamu sudah bekerja
+sangat keras!"
+1003001040150,めぐる,え……？,Eh...?
+0000000000000,プロデューサー,"どっちも大切なんだろ？
+なら、諦めちゃダメだ","Dua-duanya penting bagimu, kan?
+Jadi nggak mungkin kamu bisa memilih salah satu."
+0000000000000,プロデューサー,"ふたつを両立できる道を探そう
+な？",Nggak bisakah kamu menemukan jalan yang membuat dua-duanya berjalan selaras?
+1003001040160,めぐる,"プロデューサー……！
+……でも、見つかるかな……？","Produser...!
+...Tapi, apa aku akan bisa menemukannya...?"
+0000000000000,プロデューサー,"今はわからない
+でも今度は、俺も一緒に探すから","Aku belum tahu sekarang.
+Tapi aku akan membantumu mencarinya."
+0000000000000,プロデューサー,一人きりで頑張るよりはずっとマシなはずだ,Itu pasti lebih baik daripada melakukannya sendirian.
+1003001040170,めぐる,"……えへへ、こんなことなら、
+もっと早くプロデューサーに相談すればよかったな","...Ehehe, kalau tahu akan seperti ini, harusnya aku bercerita padamu lebih awal."
+0000000000000,プロデューサー,"よし。じゃあめぐるもちゃんと納得できるように、
+二人でいろいろと考えてみるか！","Baiklah. Ayo kita pikirkan bersama supaya kamu tahu
+apa yang bisa kamu lakukan!"
+1003001040180,めぐる,"うん！
+……ありがとう、プロデューサー！","Iya!
+...Terima kasih, Produser!"
+0000000000000,プロデューサー,"めぐるの友達だって、めぐるには
+無茶してほしくないって思ってるはずだ",Teman-temanmu pasti nggak ingin kamu memaksakan diri terlalu keras.
+1003001040190,めぐる,でも……,Tapi...
+0000000000000,プロデューサー,"俺も同じだから分かる
+つらそうなだけの姿なんて見たくないんだよ","Aku tahu itu karena aku juga merasakan hal yang sama.
+Aku nggak ingin melihatmu kesakitan."
+1003001040200,めぐる,プロデューサー……,Produser...
+1003001040210,めぐる,"……そうなんだね。わたし、
+わたしが頑張れば、みんなのためになると思ってた……","...Iya, kamu benar. Aku berpikir kalau aku berusaha sekuat tenaga, aku bisa membantu semua orang..."
+1003001040220,めぐる,"だけど、違ったんだね
+反対に、みんなに心配かけちゃってたんだ……","Tapi aku salah.
+Sebaliknya, aku malah membuat semua orang mengkhawatirkanku..."
+1003001040230,めぐる,"……でも、それでもやっぱり、
+アイドルも友達も、どっちかを選ぶことは……","...Tapi tetap saja, aku nggak yakin harus bagaimana soal memilih antara jadi idol dan teman-temanku..."
+0000000000000,プロデューサー,……なら、一緒に考えていこう,"...Kalau begitu, ayo kita pikirkan bersama."
+1003001040240,めぐる,え……？,Eh...?
+0000000000000,プロデューサー,"めぐるがみんなのために頑張ろうと思ったみたいに
+めぐるの力になりたいと思う人間もいるってことだ","Sama seperti kamu ingin bekerja keras untuk membantu semua orang, ada orang-orang yang juga ingin membantu Meguru."
+0000000000000,プロデューサー,"無茶にならずに、両立ができる方法を
+一緒に探そう","Tanpa memaksakan diri, ayo kita cari bersama cara agar kamu bisa memiliki dua-duanya."
+1003001040250,めぐる,"プロデューサー……
+うぅ～っ、ありがとー！","Produser...
+Uh, terima kasih!"
+0000000000000,プロデューサー,……一緒に頑張っていかなくちゃな！,...Kita harus berjuang bersama!
+1003001040260,めぐる,うんっ！,Iya!
+1003001040270,めぐる,え……？,Eh...?
+1003001040280,めぐる,プロデューサー、怒らないの……？,"Produser, kamu nggak marah...?"
+0000000000000,プロデューサー,"仕事で手を抜いていたら怒っただろうな
+でも、めぐるは立派にやってきただろ","Aku akan marah kalau kamu melewatkan pekerjaan.
+Namun, kamu sudah melakukan pekerjaan yang sangat baik."
+0000000000000,プロデューサー,"たしかに無理をし続けてきたのは
+褒められたことじゃないけど……","Aku nggak bermaksud memuji dan mendorongmu untuk terus memaksakan diri, tapi..."
+0000000000000,プロデューサー,"それでも仕事も友達付き合いも続けようとした、
+めぐるの努力を、俺は素直にすごいと思うよ",Sejujurnya menurutku usaha yang sudah kamu lakukan untuk pekerjaan dan teman-temanmu itu luar biasa.
+1003001040290,めぐる,プロデューサー……,Produser...
+0000000000000,プロデューサー,"だから俺も、めぐるの力になりたいな
+めぐるが守ろうとしてきたものを一緒に守りたいんだ","Itulah kenapa aku ingin membantumu, Meguru. Aku ingin melindungi hal-hal yang ingin kamu lindungi, bersamamu."
+0000000000000,プロデューサー,"……俺と一緒に考えよう
+アイドルと友達、どっちも両立できる方法を！","...Ayo kita pikirkan bersama.
+Cara agar pekerjaan idolmu dan teman-temanmu bisa berjalan bersama!"
+1003001040300,めぐる,……ありがとう、プロデューサー,"...Terima kasih, Produser."
+1003001040310,めぐる,"うん、きっと見つかるよ
+プロデューサーが一緒なら、きっと……！","Iya, aku yakin kita akan menemukannya.
+Kalau aku bersamamu, kita pasti bisa...!"
+info,produce_events/100300104.json,
+Translator,,

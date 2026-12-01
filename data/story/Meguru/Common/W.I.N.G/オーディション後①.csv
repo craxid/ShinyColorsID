@@ -1,0 +1,23 @@
+id,name,text,trans
+5003001000110010,めぐる,"やった、やったー！　合格だー！
+テレビに出れるよー！","Berhasil, berhasil! Aku lulus!
+Aku bisa tampil di TV!"
+0000000000000,プロデューサー,"よくやったな、めぐる！　せっかくのチャンスだ、
+今度の収録に向けて、また頑張ろう！","Kerja bagus, Meguru! Ini kesempatan besar.
+Ayo bekerja keras untuk rekaman ini!"
+5003001000110020,めぐる,うん！　わたし、もっともーっと頑張るよ！,Iya! Aku akan bekerja lebih dan lebih keras lagi!
+5003001000110030,めぐる,"……嬉しいなぁ、みんなも喜んでくれるかなぁ……？
+そうだったらもっと嬉しいけど……！","...Aku senang sekali. Kira-kira semua orang akan ikut senang juga, nggak, ya...?
+Kalau iya, aku akan lebih senang lagi...!"
+0000000000000,プロデューサー,（なんだかそわそわしてるな……）,(Dia kelihatan agak gelisah...)
+0000000000000,プロデューサー,"……友達に報告したいんだろ
+少しなら、連絡してきてもいいぞ","...Kamu ingin membagikan kabar ini ke teman-temanmu, kan?
+Kamu boleh meluangkan waktu sebentar untuk menghubungi mereka."
+5003001000110040,めぐる,"どうしてわかったの！？
+すごいね！","Kok kamu tahu!?
+Luar biasa!"
+5003001000110050,めぐる,"えへへ！　ありがとう、プロデューサー！
+ちょっと行ってくるね！","Ehehe! Terima kasih, Produser!
+Aku pergi sebentar, ya!"
+info,produce_communication_auditions/500300100011.json,
+Translator,,

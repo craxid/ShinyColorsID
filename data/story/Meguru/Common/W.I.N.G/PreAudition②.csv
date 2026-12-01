@@ -1,0 +1,30 @@
+id,name,text,trans
+4003001000120010,めぐる,"本番前ってドキドキするなー……
+ねえ、プロデューサー。わたし、上手くできるかなぁ？","Menjelang audisi tuh bikin deg-degan...
+Eh, Produser. Kira-kira aku bakal tampil baik nggak, ya?"
+0000000000000,プロデューサー,"そうだな……。緊張しそうになったら、
+審査員のことを……","Hmm... Kalau kamu mulai gugup, anggap aja para
+juri itu..."
+select,,友達だと思え！,Teman-temanmu!
+select,,野菜だと思え！,Sayuran!
+select,,俺だと思え！,Aku!
+4003001000120020,めぐる,"なるほど！　そうだね、審査員の人とも、
+友達になれるかもしれないよね！","Benar juga! Mungkin aku bisa berteman bahkan dengan
+para jurinya!"
+0000000000000,プロデューサー,"（うん！　めぐるは楽しそうに
+ステージに向かって行ったぞ）","(Iya! Meguru menuju panggung dengan wajah yang kelihatan
+sedang bersenang-senang.)"
+4003001000120030,めぐる,"うーん……ちょっとイメージしにくいかなぁ
+でも、とにかくやってみるね！","Hmmm... itu agak susah dibayangkan.
+Yah, tetap bakal kucoba!"
+0000000000000,プロデューサー,"（どうやらピンとこなかったらしい……
+あまり乗り気じゃないな）","(Kayaknya dia nggak langsung paham maksudnya...
+Dia kelihatan nggak semangat sama sekali.)"
+4003001000120040,めぐる,"あはは、あんなにたくさんプロデューサーがいたら、
+ちょっと怖いよー！　でも、ありがとー！","Ahaha, kalau Produsernya sebanyak itu sih agak
+seram! Tapi makasih, ya!"
+0000000000000,プロデューサー,"（まだちょっと表情が固いが、
+少しは緊張が取れたみたいだ）","(Ekspresi wajahnya masih agak kaku, tapi
+kayaknya gugupnya udah agak berkurang.)"
+info,produce_communication_cheers/400300100012.json,
+Translator,,

@@ -1,0 +1,30 @@
+id,name,text,trans
+4003001000210010,めぐる,"前に出すぎないように気をつけて、音を聴いて……
+あっ、マイクももっとしっかり持たなくちゃ！","Berhati-hati jangan terlalu maju ke depan, dengarkan suaranya...
+ah, aku harus memegang mikrofon lebih erat!"
+0000000000000,プロデューサー,（色々なことを気にしすぎているな……）,(Dia mengkhawatirkan terlalu banyak hal...)
+select,,"ひとつのことに
+集中しよう！","Fokus pada
+satu hal saja!"
+select,,楽しむことを忘れるな！,"Jangan lupa
+bersenang-senang!"
+select,,笑顔を忘れてるぞ！,"Jangan lupa
+tersenyum!"
+4003001000210020,めぐる,"そっか、たくさんのこと考えすぎちゃったらダメだよね！
+……でも、ひとつって……どれにすればいいの……？","Oh iya, nggak akan berhasil kalau aku memikirkan terlalu
+banyak hal...! Tapi, satu hal... yang mana
+yang bagus...?"
+0000000000000,プロデューサー,（結局、何に集中するか、迷ってしまったようだ……）,"(Akhirnya, dia malah bingung harus fokus pada apa...)"
+4003001000210030,めぐる,"確かに！　そうだよね！
+マイク持つの楽しいなー！",Betul! Kamu benar! Memegang mikrofon itu seru—!
+0000000000000,プロデューサー,"（そうじゃないんだが……
+調子を取り戻したみたいだし黙っておこう）","(Bukan begitu maksudnya... yah, aku diam saja
+karena sepertinya dia sudah kembali tenang.)"
+4003001000210040,めぐる,"……あっ、そうだよね！　楽しまなくちゃ、だよね！
+えへへ、ありがとうプロデューサー！","...Ah, iya juga! Harus bersenang-senang, ya!
+Ehehe, terima kasih, Produser!"
+0000000000000,プロデューサー,"（めぐるは元気にステージに向かった
+楽しむ気持ちを思い出せたみたいだ）","(Meguru pergi ke panggung dengan bersemangat.
+Sepertinya dia mengingat kembali rasa senang itu.)"
+info,produce_communication_cheers/400300100021.json,
+Translator,Batsu,

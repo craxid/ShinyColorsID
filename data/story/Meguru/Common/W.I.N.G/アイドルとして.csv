@@ -1,0 +1,129 @@
+id,name,text,trans
+1003001020010,めぐる,"すっご～い！
+今日はこの舞台で踊れるんだね！","Waaah!
+Hari ini aku bakal menari di panggung ini, ya?!"
+0000000000000,プロデューサー,"ああ。バックダンサーとしてステージを盛り上げるのが
+今日のめぐるの仕事だ",Iya. Pekerjaanmu hari ini adalah memeriahkan panggung sebagai penari latar.
+0000000000000,プロデューサー,……真乃や灯織はいないが、大丈夫か？,"...Mano dan Hiori nggak ada di sini, kamu nggak apa-apa?"
+1003001020020,めぐる,"うんっ、大丈夫だよっ！
+一人のお仕事も頑張らなきゃだもんね！","Iya, aku nggak apa-apa!
+Aku juga harus berusaha sekuat tenaga untuk pekerjaan solo, kan!"
+1003001020030,めぐる,"ねぇ、プロデューサー
+今日は、あのおっきなカメラで撮ってもらえるんでしょ？","Eh, Produser.
+Hari ini, kamera besar itu akan merekamku, kan?"
+0000000000000,プロデューサー,そうだ、今日のステージは中継もあるからな,"Betul, karena penampilan hari ini disiarkan."
+1003001020040,めぐる,"本物、初めて見たよー！
+あんなに大きいんだねー！","Ini pertama kalinya aku melihatnya langsung!
+Ternyata memang sebesar itu!"
+1003001020050,めぐる,"あっ！　あの機械、音響のヤツだ！
+学校で見たのより複雑そう……やっぱ本格的って感じ！","Ah! Mesin itu dipakai untuk suara! Yang ini kelihatan
+lebih rumit dari yang ada di sekolah kami...
+ini memang yang asli!"
+0000000000000,プロデューサー,"……めぐる、珍しいのは分かるけど、
+もう少し静かに――","...Meguru, aku paham kamu penasaran, tapi cobalah sedikit lebih tenang."
+1003001020060,めぐる,"……あっ！　スタッフさんたちが来た！
+ちょっと質問してくるね！","...Ah! Para staf sudah datang!
+Aku akan pergi bertanya-tanya pada mereka!"
+0000000000000,プロデューサー,"あっ、おい！　……行っちゃったか
+まぁ、スタッフさんと話すのはいいことだしな……","Ah, hei! ...Dia pergi.
+Yah, kurasa bicara dengan staf itu hal yang baik..."
+0000000000000,プロデューサー,でももう少し落ち着いてくれるといいんだが……,Tapi akan lebih baik kalau dia bisa tenang sedikit...
+1003001020070,めぐる,ただいま、プロデューサー！,"Aku kembali, Produser!"
+0000000000000,プロデューサー,"おかえり、めぐる
+聞きたかったことは聞けたか？","Selamat datang kembali, Meguru.
+Sudah menanyakan semua yang ingin kamu tanyakan?"
+1003001020080,めぐる,"うん！　知らないこといろいろ教えてもらっちゃった！
+えへへ、いい人たちばっかりだったなぁ","Iya! Mereka mengajariku banyak hal yang belum kuketahui!
+Ehehe, mereka semua orang baik."
+0000000000000,プロデューサー,そうか。それは良かったな,"Oh, baguslah."
+0000000000000,プロデューサー,"さて、そろそろ本番だけど、
+そっちの準備は大丈夫か？","Nah, sebentar lagi waktunya penampilan.
+Kamu sudah siap?"
+1003001020090,めぐる,"う、うん。緊張とかはしてないし
+大丈夫だと思うんだけど……","I-Iya, aku nggak gugup atau semacamnya.
+Kurasa aku akan baik-baik saja, tapi..."
+0000000000000,プロデューサー,"……？
+何か気になることでも？","Hmm...?
+Ada yang mengganggumu?"
+1003001020100,めぐる,"あはは……こんなこと言うと
+不真面目だーって怒られるかもしれないんだけどね","Ahaha... kalau kubilang, kurasa kamu akan marah dan menganggapku nggak serius."
+1003001020110,めぐる,"心構え、って言うのかな？
+どういう気持ちでお仕事をすればいいのかわかんなくて……","Mungkin bisa dibilang soal kesiapan mental, ya?
+Aku nggak yakin perasaan seperti apa yang harus kubawa ke pekerjaanku..."
+1003001020120,めぐる,"ねえ、プロデューサー
+ステージに立ったらどんなことを考えればいいかな？","Eh, Produser.
+Apa yang harus kupikirkan selagi aku di panggung ini?"
+0000000000000,プロデューサー,そうだな……,Hmm...
+select,,"まわりのみんなを
+支えるつもりでいこう","Jalani dengan niat
+mendukung semua orang di sekitarmu."
+select,,とにかく気合いだ！,"Pokoknya
+semangat juang!"
+select,,"アイドルを
+楽しんでこい！","Nikmati jadi
+idol!"
+0000000000000,プロデューサー,"友達を助けるのと同じだよ
+一緒に仕事をする人の手伝いをするつもりで頑張るんだ",Ini sama seperti saat kamu mendukung teman-temanmu. Kamu bisa berusaha sekuat tenaga untuk mendukung orang-orang yang bekerja bersamamu hari ini.
+1003001020130,めぐる,"そっかぁ、友達にするのとおんなじでいいんだ？
+うん！　それならできそう！","Oh, jadi harus sama seperti saat aku membantu teman-temanku?
+Oke! Kalau itu aku bisa!"
+1003001020140,めぐる,……あっ、もう本番がはじまるみたい！,"...Ah, sepertinya penampilannya akan segera dimulai!"
+1003001020150,めぐる,"ありがとうプロデューサー
+じゃあ、行ってくるね！","Terima kasih, Produser.
+Kalau begitu, aku berangkat!"
+1003001020160,めぐる,"ただいま、プロデューサー！
+わたしのダンス、どうだった！？","Aku kembali, Produser!
+Bagaimana tarianku!?"
+0000000000000,プロデューサー,"最高だったよ
+スタッフたちもみんな感心してたぞ","Itu yang terbaik.
+Semua staf juga terkesan."
+1003001020170,めぐる,ホント！？　よかったー！,Beneran!? Yeay!
+1003001020180,めぐる,"わたしもこんなに思いっきり踊れたのはじめてかも
+まわりのみんなと一緒なんだって思えたからかな","Mungkin itu tarianku yang paling kuat sejauh ini!
+Karena aku berpikir bahwa aku bersama semua orang."
+1003001020190,めぐる,"これもプロデューサーのアドバイスのおかげだね！
+ありがとう、プロデューサー！","Dan itu berkat saranmu!
+Terima kasih, Produser!"
+0000000000000,プロデューサー,"（めぐるはアドバイスを活かして一つ成長したみたいだ
+俺も負けていられないな！）",(Sepertinya Meguru memanfaatkan saranku dan melangkah maju. Aku juga harus berusaha sekuat tenaga!)
+1003001020200,めぐる,"……！　なるほど、気合いだね！
+わたし、なんだか燃えてきたよ！","...Oh! Oke, jadi semangat juang, ya!
+Aku jadi bersemangat, nih!"
+1003001020210,めぐる,よーし、全力で踊ってくるね！,"Oke, aku akan memberikan yang terbaik untuk tarian ini!"
+1003001020220,めぐる,"ただいま、プロデューサー！
+どうだった？　わたしの踊り、気合い入ってたかな？","Aku kembali, Produser!
+Bagaimana aku tadi? Apa tarianku menunjukkan semangat juang?"
+0000000000000,プロデューサー,"あぁ。他のダンサーにも負けない、
+迫力あるダンスだったよ",Iya. Tariamu tak terkalahkan dan penuh intensitas.
+1003001020230,めぐる,えへへ、頑張った甲斐があったよ～！,"Ehehe, kerja kerasku sepadan!"
+1003001020240,めぐる,"プロデューサー、
+ステージの上ってすごいんだね！","Produser, berada di atas panggung itu luar biasa!"
+1003001020250,めぐる,"部活とも全然違うドキドキがあって……
+なんだかすっごくワクワクしたんだ！",Sensasinya berbeda dari kegiatan klub sekolah... aku merasa sangat bersemangat!
+1003001020260,めぐる,"わたし、もっといろんなアイドルのお仕事が
+したくなってきちゃった！",Aku jadi ingin melakukan lebih banyak jenis pekerjaan sebagai idol!
+0000000000000,プロデューサー,（この調子で、次の仕事でもめぐるを引っ張っていこう）,"(Dengan laju ini, aku akan membawanya ke pekerjaan berikutnya.)"
+1003001020270,めぐる,えっ……？,Eh...?
+1003001020280,めぐる,"い、いいの？
+お仕事なのに、そんな気持ちで……","B-Boleh, ya...?
+Merasakan hal seperti itu, padahal sedang bekerja..."
+0000000000000,プロデューサー,"もちろん。自分が楽しんでないのに、
+他の人を楽しませることなんて、できないからな",Tentu saja. Nggak mungkin kamu bisa membuat orang lain bersenang-senang kalau kamu sendiri nggak.
+1003001020290,めぐる,"そっか……そうなんだね！！
+わたしがみんなに「楽しい」を伝えなきゃなんだ！","Oh... iya juga, ya!!
+Aku harus menyampaikan rasa senang kepada semua orang!"
+1003001020300,めぐる,"ありがとうプロデューサー
+わたし、楽しんでくる！","Terima kasih, Produser.
+Aku akan pergi bersenang-senang!"
+1003001020310,めぐる,"ただいま、プロデューサー！
+すっごく楽しかったよー！","Aku kembali, Produser!
+Itu seru sekali!"
+0000000000000,プロデューサー,（よし！　いいアドバイスをできたみたいだ）,(Oke! Sepertinya aku berhasil memberinya saran yang baik.)
+1003001020320,めぐる,ステージに立つのって最高だね！,Berdiri di atas panggung adalah yang terbaik!
+1003001020330,めぐる,"わたし、またあそこで踊りたい！
+何度でも、何回でも。これから先、ずっと！","Aku ingin menari di sana lagi!
+Berkali-kali, selamanya!"
+0000000000000,プロデューサー,"（めぐるはステージの興奮が冷めやらない……
+アイドルとして、いいスタートを切ることができたな）",(Meguru nggak bisa tenang dari kegembiraan panggung... Dia berhasil memulai langkahnya sebagai idol dengan baik.)
+info,produce_events/100300102.json,
+Translator,,

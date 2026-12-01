@@ -1,0 +1,41 @@
+id,name,text,trans
+0000000000000,プロデューサー,"めぐる、おめでとう！
+一次審査を通過したぞ！","Meguru, selamat!
+Kamu lolos seleksi tahap pertama!"
+7003001010010,めぐる,ほんとに！？,Beneran!?
+0000000000000,プロデューサー,本当だ！　めぐるの努力が実ったんだ！,Beneran! Semua kerja kerasmu membuahkan hasil!
+7003001010020,めぐる,わーい！　やったー！,Hore! Aku berhasil!
+0000000000000,プロデューサー,よくやったな！,Kerja bagus!
+7003001010030,めぐる,"えへへー！　でも、通過できたのは
+プロデューサーのおかげだよ！","Ehehe! Tapi, aku bisa lolos berkat kamu!"
+7003001010040,めぐる,"なんにもわからないわたしと一緒に、
+一から頑張ってくれたんだもん！","Soalnya kamu udah berjuang bareng aku yang nggak tahu apa-apa, dari nol!"
+0000000000000,プロデューサー,いや、俺は大したことしてないよ,"Nggak, aku nggak melakukan hal yang istimewa kok."
+0000000000000,プロデューサー,"めぐるの持っている魅力が周りに伝わったからこその
+結果だろう",Kamu menang karena pesonamu tersampaikan ke semua orang.
+7003001010050,めぐる,魅力なんて大げさだよー！,"Pesona tuh berlebihan banget, deh!"
+0000000000000,プロデューサー,"大げさなことを言ってるつもりはない
+めぐるはきっと、すごいアイドルになれるはずだ！","Aku nggak bermaksud berlebihan.
+Aku yakin kamu bisa jadi idol yang luar biasa!"
+7003001010060,めぐる,"ほんとうに？
+そんなに褒められると照れちゃうなぁ……！","Beneran?
+Kalau dipuji segitunya, aku jadi malu...!"
+0000000000000,プロデューサー,"めぐるをずっと近くで見てる
+俺が言うんだから、間違いないさ！","Aku selalu memperhatikanmu dari dekat.
+Kalau aku yang bilang, pasti nggak salah!"
+7003001010070,めぐる,"えへへ……
+熱いね、プロデューサー！","Ehehe...
+Produser semangat banget, deh!"
+7003001010080,めぐる,"こんなに応援してもらえて、
+わたしすっごく嬉しいよ！",Aku senang banget kamu mendukungku segini banyaknya!
+7003001010090,めぐる,"プロデューサーが言うみたいな、
+すごいアイドルになれるのかはまだわからないけど……","Aku belum yakin bisa jadi idol luar biasa seperti kata kamu, tapi..."
+7003001010100,めぐる,"プロデューサーがわたしに、
+いっぱい期待してくれてるってことはわかったから",Aku tahu kamu punya banyak harapan buatku.
+7003001010110,めぐる,"全力で頑張るよ！
+期待には応えたいしね！","Jadi aku bakal berusaha sekuat tenaga!
+Aku mau memenuhi harapan itu!"
+7003001010120,めぐる,だからこれからもよろしく、プロデューサー！,"Jadi, mohon bimbingannya terus, Produser!"
+0000000000000,プロデューサー,ああ、こちらこそよろしく頼む！,"Iya, aku juga mohon bimbingannya!"
+info,produce_events/700300101.json,
+Translator,,

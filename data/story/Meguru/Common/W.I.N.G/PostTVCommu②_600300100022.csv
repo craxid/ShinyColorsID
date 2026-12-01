@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,"テレビ出演、お疲れ様
+よく頑張ったな","Kerja bagus buat penampilanmu di TV.
+Kamu hebat."
+6003001000210010,めぐる,"ありがとう、すっごく楽しかったよー！
+でもね、まだまだできることがあると思うんだ","Makasih, aku senang banget!
+Tapi tahu nggak, kayaknya aku masih bisa lebih dari ini."
+6003001000210020,めぐる,"カメラばっかり意識しちゃうと固まっちゃうし、
+次はもっと自然に動けるようになりたくって……","Kalau terlalu sadar kamera, gerakku jadi kaku banget,
+jadi lain kali aku pengen bisa tampil lebih natural..."
+6003001000210030,めぐる,"カメラより、見ててくれる人のことを考えればいいのかな？
+それともカメラを人だと思って……","Mungkin aku harus lebih fokus ke penonton daripada
+ke kamera? Atau mungkin aku anggap aja
+kameranya juga orang..."
+0000000000000,プロデューサー,（もう次に向けての反省をしてるのか）,(Dia udah mikirin buat penampilan berikutnya?)
+6003001000210040,めぐる,"あっ、そうだ！　連絡……は、あんまりしないって……
+……でも、今回は大きいお仕事だったし……いっか！","Ah, iya! Biasanya aku berusaha nggak terlalu sering menghubungi mereka...
+Tapi kali ini pekerjaan besar, jadi... kayaknya nggak apa-apa deh!"
+0000000000000,プロデューサー,"（……と思ったそばから友達に連絡をし始めるのは、
+本当にめぐるらしい）","(...Dan dia langsung menghubungi teman-temannya...
+Itu Meguru banget.)"
+6003001000210050,めぐる,"うん！　じゃあまた！　……あれ？　プロデューサー
+笑ってるけどどうかしたの？","Oke! Dadah!
+...Eh? Produser, kok ketawa?"
+0000000000000,プロデューサー,いや、めぐるも成長したなと思って,"Nggak apa-apa, aku cuma mikir Meguru udah banyak berkembang."
+6003001000210060,めぐる,"プロデューサーもそう思ってくれてるの？
+最近友達にも言われて嬉しかったんだ！","Produser juga mikir gitu?
+Belakangan ini teman-temanku bilang begitu dan itu bikin aku
+senang banget!"
+6003001000210070,めぐる,"……そうやって応援してくれる人たちのために、
+もっともっと頑張らなきゃいけないよね！","...Mikirin semua orang yang mendukungku bikin aku
+ingin berusaha lebih keras lagi!"
+info,produce_communication_televisions/600300100022.json,
+Translator,Hitomi,

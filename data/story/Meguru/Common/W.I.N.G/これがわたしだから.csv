@@ -1,0 +1,127 @@
+id,name,text,trans
+0000000000000,プロデューサー,めぐる、今日も調子よさそうだな,"Meguru, kamu kelihatan bersemangat lagi hari ini."
+1003001050010,めぐる,"もちろん！　絶好調だよ！
+はやくステージに立ちたいな！","Tentu dong! Kondisiku lagi perfect banget!
+Aku pengen cepat-cepat naik panggung!"
+0000000000000,プロデューサー,"やっぱり、昨日友達と遊んだおかげか？
+久々の息抜きだったからな","Apa karena kemarin kamu main bareng teman-teman,
+ya? Udah lama banget kamu nggak bisa
+bersantai."
+1003001050020,めぐる,"うんっ、おかげで今日のライブも
+全力で頑張れそう！","Iya, berkat itu, aku bisa tampil habis-habisan di live
+hari ini!"
+1003001050030,めぐる,……あとね、プロデューサー,"...Terus, Produser."
+0000000000000,プロデューサー,ん？,Hm?
+1003001050040,めぐる,"えっとね
+その……えへへ。ありがとうね","Anu, ehm... Ehehe. Makasih, ya."
+0000000000000,プロデューサー,なんだ、どうしたんだ急に,Kenapa tiba-tiba bilang begitu?
+1003001050050,めぐる,"だって、プロデューサーがスケジュールを
+調整してくれるおかげで、みんなと遊んでこれたんだもん！","Soalnya kamu yang ngatur ulang jadwalku, makanya
+aku bisa main bareng teman-temanku, tau!"
+1003001050060,めぐる,"うまく休みを合わせたり、疲れが溜まらないように
+仕事の順番を変えたりしてくれて……","Kamu nyiapin waktu istirahat biar aku nggak
+kelelahan, dan kamu ngubah urutan kapan
+aku harus bekerja..."
+1003001050070,めぐる,"……本当にありがとう
+ここまで来れたのも、プロデューサーのおかげだよ！","...Makasih banyak.
+Aku bisa sampai sejauh ini berkat kamu!"
+0000000000000,プロデューサー,"そうか
+めぐるが喜んでくれてるなら何よりだよ","Beneran?
+Kamu senang itu yang paling penting buatku."
+1003001050080,めぐる,"えへへ。それとね、あと一個報告！
+実は昨日、みんなと遊んだ時にね、嬉しいことがあったの","Ehehe. Terus, ada satu laporan lagi!
+Sebenarnya, waktu aku main bareng semuanya,
+ada hal bagus yang terjadi."
+1003001050090,めぐる,"わたしね、昨日みんなに謝ってきたんだ。最近遊んだり、
+助っ人で参加する日が減ってごめんね、って","Kemarin aku minta maaf ke semuanya. Aku bilang maaf
+karena belakangan ini jarang punya waktu buat main dan bantu
+mereka."
+1003001050100,めぐる,"……もしかしたら嫌われちゃうかもって
+心配だったんだけど、全然、そんなことなくって……","...Aku bilang mungkin mereka bakal membenciku. Aku khawatir,
+tapi mereka bilang sama sekali nggak begitu..."
+1003001050110,めぐる,"むしろ、わたしのアイドルとしての活動を
+応援するって言ってくれたんだ！","Sebaliknya, mereka bilang mereka mendukungku dalam
+pekerjaanku sebagai idol!"
+1003001050120,めぐる,"「いままで助けてくれた分、めぐるのライブの時には
+私たちが応援に行くから」って……","Kata mereka, buat setiap kali aku bantu mereka, mereka bakal
+datang ke salah satu live-ku dan mendukungku..."
+1003001050130,めぐる,今日のライブにだって、来てくれてるんだよ！,Mereka bakal datang ke live hari ini juga!
+0000000000000,プロデューサー,そうか。それでそんなに張り切ってたんだな,"Oh, begitu. Makanya kamu semangat banget."
+1003001050140,めぐる,"うん！　だって、友達のためにアイドルを頑張れるなんて
+こんな最高なこと他にないもん！","Iya! Soalnya, nggak ada yang lebih baik daripada berusaha
+sekuat tenaga sebagai idol demi teman-temanmu!"
+1003001050150,めぐる,"……プロデューサーが力を貸してくれたから、
+わたし、今日みたいに最高の舞台に立てるんだよ","...Kamu membantuku biar aku bisa tampil di
+tempat sekeren hari ini."
+1003001050160,めぐる,"応援してくれるみんなのためにも、
+もっともっと頑張るからっ！","Aku harus berusaha lebih dan lebih keras lagi buat semua orang
+yang mendukungku!"
+0000000000000,プロデューサー,めぐる……,Meguru...
+select,,"行けるとこまで
+進もう","Ayo melangkah sejauh
+yang kita bisa."
+select,,"今以上にアイドルの
+仕事を頑張らなくちゃな","Kamu harus berusaha
+lebih keras dari
+sekarang sebagai idol."
+select,,"これからは
+もっと大変になるぞ","Mulai dari sini bakal
+jadi lebih berat
+ke depannya."
+1003001050170,めぐる,"うん、プロデューサーがいてくれるから、
+どこまででも進めるよ！","Iya. Karena ada kamu bersamaku, aku bisa melangkah ke mana pun!"
+1003001050180,めぐる,"それに、さっきは友達のために
+頑張るって言ったけど……","Terus, meski tadi aku bilang bakal berusaha keras
+demi teman-temanku..."
+1003001050190,めぐる,プロデューサーのためでもあるからね！,Aku juga bakal berusaha keras demi Produser!
+1003001050200,めぐる,"アイドルも友達も、全力で付き合うって決めたから
+これからもよろしく、プロデューサー！","Aku udah memutuskan bakal menjalani jadi idol dan
+bersama teman-temanku. Mohon bimbingannya, Produser!"
+1003001050210,めぐる,"……あっ、そろそろ本番だ
+それじゃ、行ってくるね！","...Ah, udah hampir waktunya aku tampil.
+Kalau gitu, aku pergi dulu!"
+0000000000000,プロデューサー,"（まわりの人がいるからこそ、めぐるはより一層
+輝くんだろうな……）","(Karena dikelilingi orang-orang, Meguru
+bersinar lebih terang dari sebelumnya...)"
+0000000000000,プロデューサー,（俺も、めぐるがもっと輝けるように協力をしていこう！）,"(Aku juga harus memberikan dukunganku, biar dia bisa
+bersinar lebih terang lagi!)"
+0000000000000,プロデューサー,"半端なことをしたら、友達にかまけて
+アイドル活動をおろそかにしたと思われる","Kalau kamu melakukan sesuatu setengah hati, teman-temanmu bakal
+mengira kamu lagi sibuk dan itu bakal kelihatan kayak kamu
+mengabaikan pekerjaan idolmu."
+0000000000000,プロデューサー,"めぐるがそんなことを言われてたら、
+友達だって悲しむぞ","Kalau hal kayak gitu sampai dikatakan, teman-temanmu bakal sedih."
+1003001050220,めぐる,……もちろん、分かってる！,...Tentu. Aku tahu!
+1003001050230,めぐる,"友達のみんなや……２８３のみんな……
+それにプロデューサー！","Semua temanku... Semua orang di 283 Production...
+dan Produser!"
+1003001050240,めぐる,みんなのためにも、わたし、もっともっと輝くから！,"Aku harus bersinar lebih dan lebih terang lagi, demi semua orang!"
+0000000000000,プロデューサー,"ああ、その意気だ
+……よし、それじゃあそろそろ本番だぞ","Iya, benar.
+...Baiklah, udah hampir waktunya kamu tampil."
+1003001050250,めぐる,うん、行ってくるね、プロデューサー！,"Iya. Aku pergi dulu, Produser!"
+0000000000000,プロデューサー,"（めぐるはまた一歩成長した……。でも、まだもっと
+高みへと登らせてあげなくちゃな……！）","(Meguru maju selangkah lagi...
+Tapi aku harus membuatnya naik lebih tinggi lagi...!)"
+1003001050260,めぐる,"うん……そうだね
+でも大丈夫だよ！","Iya... kamu benar.
+Tapi nggak apa-apa!"
+1003001050270,めぐる,"全部分かった上で決めたことだからね
+わたしはこの方法で、行けるとこまで行ってみる！","Aku memutuskannya sambil tahu semua itu.
+Bahwa aku bakal melangkah sejauh mungkin dengan cara ini!"
+1003001050280,めぐる,"それに、プロデューサーも
+そばについててくれるんでしょ？","Terus kamu juga bakal ada di sisiku, kan?"
+0000000000000,プロデューサー,ああ。もちろんそのつもりだ,Iya. Tentu aja itu rencanaku.
+1003001050290,めぐる,"なら、絶対大丈夫！
+安心だよ！","Kalau gitu, pasti nggak apa-apa!
+Lega rasanya!"
+1003001050300,めぐる,"あ、そろそろ本番の時間だ
+それじゃあ、行ってくるね、プロデューサー！","Ah, udah hampir waktunya aku tampil.
+Kalau gitu, aku pergi dulu!"
+0000000000000,プロデューサー,……まったく、人の話も聞かずに……,...Ya ampun. Tanpa mendengarkan siapa pun...
+0000000000000,プロデューサー,まぁ、そんなところもめぐるらしさだよな,"Yah, hal kayak gitu memang cocok buat dia."
+0000000000000,プロデューサー,"（俺がしっかりサポートをして、
+必ずめぐるを『W.I.N.G.』の舞台に上げるぞ！）","(Aku bakal memastikan mendukungnya dan membawanya ke
+panggung W.I.N.G., pasti!)"
+info,produce_events/100300105.json,
+Translator,,

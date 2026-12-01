@@ -1,0 +1,33 @@
+id,name,text,trans
+6003001060010,めぐる,"プロデューサー！　見ててくれた！？
+わたしのパフォーマンス、どうだった！？","Produser! Kamu menonton, kan?!
+Bagaimana penampilanku?!"
+0000000000000,プロデューサー,"もちろん。ちゃんと見ていたよ
+最高だった！","Tentu saja, aku menonton sepanjang waktu.
+Itu yang terbaik!"
+6003001060020,めぐる,"そっかぁ
+よかったー……！","Oh, begitu, ya?
+Syukurlah...!"
+6003001060030,めぐる,"あのね、決勝のステージすごかったんだよ！
+スポットライトがキラキラでねっ！","Tahu nggak, panggung finalnya luar biasa!
+Lampu sorotnya berkilauan!"
+6003001060040,めぐる,"でねでねっ、友達が見えたんだっ、客席にいた！
+あ、もちろんパフォーマンスは集中してやったよっ！","Dan, dan, aku melihat teman-temanku, mereka ada di antara penonton!
+Ah, tapi tentu saja aku fokus pada penampilanku!"
+6003001060050,めぐる,"それでねっ！　お客さんがステージで……！
+……あれっ、えーと、上手く言えない～！","Dan! Dari atas panggung, para penonton...!
+...Eh, ehm, aku nggak bisa mengatakannya dengan baik~!"
+0000000000000,プロデューサー,"ははは。いろいろあったのはわかるけど、
+焦って話そうとしなくても大丈夫だ","Hahaha. Aku tahu banyak hal terjadi, tapi kamu nggak perlu
+menceritakannya terburu-buru."
+0000000000000,プロデューサー,"続きの話は事務所に帰ってから、
+ゆっくり聞かせてくれ","Kamu bisa menceritakan sisanya saat kita dalam perjalanan pulang
+ke kantor, jadi kamu bisa bicara pelan-pelan."
+6003001060060,めぐる,"待って、最後にひとつだけ……
+あのね！","Tunggu, ada satu hal lagi...
+Ehm!"
+6003001060070,めぐる,"プロデューサー、本当に……
+本当にありがとう！","Terima kasih...
+Terima kasih banyak, Produser!"
+info,produce_events/600300106.json,
+Translator,,

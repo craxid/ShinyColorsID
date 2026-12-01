@@ -1,0 +1,29 @@
+id,name,text,trans
+4003001000130010,めぐる,"ねえ、プロデューサー！　わたしの衣装、
+変なところはないかな？","Eh, Produser! Ada yang aneh nggak sama
+kostumku?"
+0000000000000,プロデューサー,（めぐるの衣装は……）,(Kostum Meguru...)
+select,,問題ないぞ！,Nggak ada yang salah!
+select,,大丈夫だ！,Udah bagus!
+select,,ちゃんとしてるぞ！,Udah rapi kok!
+4003001000130020,めぐる,"良かったぁ！
+……あれ？　でも、それって褒めるほどじゃないってこと？","Syukurlah!
+...Eh? Tapi, cuma itu aja hal baik yang bisa
+kamu bilang?"
+0000000000000,プロデューサー,"（ちょっと戸惑わせてしまった……
+しっかり褒めた方が良かったかもしれない）","(Aku bikin dia bingung...
+Mungkin harusnya aku lebih memujinya.)"
+4003001000130030,めぐる,"ありがとう！　プロデューサーが見てくれたなら安心だよ
+よーしっ、頑張るぞー！","Makasih! Kalau Produser yang bilang begitu, aku jadi
+tenang. Baiklah, aku bakal berusaha keras!"
+0000000000000,プロデューサー,"（オーディションに向けて張り切っている
+どうやらしっかり自信を持てたようだ）","(Dia masuk ke audisi dengan penuh semangat.
+Kayaknya dia lagi percaya diri banget.)"
+4003001000130040,めぐる,"そっか！　ありがとー！
+それじゃ、行ってくるねー！","Beneran? Makasih!
+Kalau gitu, aku berangkat!"
+0000000000000,プロデューサー,"（元気にライブへ出ていった
+まあまあ調子が出たみたいだな）","(Dia pergi ke live dengan penuh semangat.
+Kondisinya kelihatan baik.)"
+info,produce_communication_cheers/400300100013.json,
+Translator,,

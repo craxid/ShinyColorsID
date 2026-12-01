@@ -1,0 +1,51 @@
+id,name,text,trans
+0000000000000,プロデューサー,"（よしっ、とうとうめぐるの
+『W.I.N.G.』への参加が決まったぞ……！）","(Baiklah, akhirnya diputuskan juga kalau Meguru bakal
+ikut serta di W.I.N.G...!)"
+0000000000000,プロデューサー,"めぐる！
+聞いてくれ！","Meguru!
+Dengerin ini!"
+7003001070010,めぐる,"プロデューサー！　……わたし、
+『W.I.N.G.』に出られるんだね！？","Produser! ...Aku bisa ikut W.I.N.G., kan?!"
+0000000000000,プロデューサー,……え？,...Eh?
+0000000000000,プロデューサー,"なんだ
+もしかして、知ってたのか？","Loh, jangan-jangan kamu udah tahu?"
+7003001070020,めぐる,"まだ知らないけど……
+プロデューサーの顔を見ればわかるよ！","Belum tahu, sih...
+Tapi kelihatan dari wajahmu!"
+0000000000000,プロデューサー,"……俺って、
+そんなに考えてることが顔に出やすいのか……？",...Apa wajahku segampang itu dibaca...?
+7003001070030,めぐる,えへへ、どうだろうね？,"Ehehe, mungkin?"
+0000000000000,プロデューサー,"……ごほん！
+ま、まあそれはさておき……","...Ehem!
+Y-yah, lupakan soal itu..."
+0000000000000,プロデューサー,めぐる、あらためて合格おめでとう！,"Meguru, sekali lagi selamat atas kelulusannya!"
+7003001070040,めぐる,……うんっ,...Iya.
+7003001070050,めぐる,"プロデューサーに言われて、
+やっと実感できたよ……","Setelah kamu bilang begitu, aku baru benar-benar menyadarinya..."
+7003001070060,めぐる,わたし……『W.I.N.G.』に出られるんだよね！,"Aku... bisa ikut W.I.N.G., kan!"
+0000000000000,プロデューサー,"ああ
+間違いなく、出られるぞ！","Iya.
+Pasti bisa, nggak usah ragu!"
+7003001070070,めぐる,えへへ……！,Ehehe...!
+0000000000000,プロデューサー,……めぐるは本当に良くやってきたと思う,...Kurasa kamu benar-benar udah berjuang dengan baik.
+0000000000000,プロデューサー,"アイドルの仕事と友達付き合いの両立は、
+そう簡単にできることじゃない","Menyeimbangkan pekerjaan idol dan pergaulan dengan teman
+itu bukan hal yang mudah."
+0000000000000,プロデューサー,"でも、めぐるはそれをやり遂げたんだ
+これは、めぐるだからできたことだと思うぞ！","Tapi kamu berhasil melakukannya.
+Kurasa kamu bisa karena itu memang kamu!"
+7003001070080,めぐる,それはプロデューサーが……,Itu karena Produser...
+7003001070090,めぐる,"……ううん！　やっぱりこの気持ちは、
+全部のライブが終わってから伝えるね！","...Nggak! Perasaan ini bakal kusampaikan semuanya setelah
+live-nya selesai!"
+7003001070100,めぐる,"最後のライブをちゃんとやりきるまで、
+どっちもできたなんて、言えないから！","Sampai aku menyelesaikan live terakhir dengan tuntas, aku nggak bisa bilang aku berhasil melakukan keduanya!"
+0000000000000,プロデューサー,"（……めぐるはもう、次に向かっている
+俺も、立ち止まってはいられないな）","(...Meguru udah menatap ke depan.
+Aku juga nggak boleh berdiam diri!)"
+0000000000000,プロデューサー,"（ここまで来たら、最後まで気を抜かず、
+めぐると一緒に進み続けるぞ！）","(Kami udah sampai sejauh ini, dan tanpa lengah sampai
+akhir, aku bakal terus maju bersama Meguru!)"
+info,produce_events/700300107.json,
+Translator,,

@@ -1,0 +1,170 @@
+id,name,text,trans
+0000000000000,プロデューサー,"（２８３プロダクションに入社して数か月……
+いよいよ俺が、アイドルをプロデュースする時が来た）","(Beberapa bulan telah berlalu sejak aku mulai bekerja di sini,
+di 283 Production... Sekarang akhirnya tiba saatnya
+aku memproduseri seorang idol sendiri.)"
+0000000000000,プロデューサー,"（ずっと憧れていた仕事をようやく任されたんだ、
+これから精一杯頑張るぞ！）","(Akhirnya aku bisa melakukan pekerjaan yang sudah lama kuimpikan,
+jadi aku ingin berusaha sebaik mungkin!)"
+0000000000000,プロデューサー,"おはようございます！
+って、天井社長……？","Selamat pagi!
+Ah! Direktur Amai...?"
+1902001010010,社長,おはよう、お前を待っていたぞ,Selamat pagi. Aku sudah menunggumu.
+0000000000000,プロデューサー,"（この２８３プロダクションを束ねる
+天井社長……あいかわらずダンディな雰囲気だ）","(Direktur Amai adalah bos di sini, di 283 Production...
+Dia terkesan agak dandy.)"
+1902001010020,社長,"お前には今日から、アイドルを
+プロデュースしてもらうと伝えていたが……","Aku di sini untuk memberitahumu bahwa mulai hari ini,
+kamu akan mulai memproduseri seorang idol sendiri..."
+1902001010030,社長,"素晴らしい結果を期待させてもらう
+私は甘くないぞ","Aku mengharapkan hasil yang spektakuler.
+Aku bukan orang yang lunak."
+0000000000000,プロデューサー,は、はい！　よろしくお願いします！,S-Siap! Aku akan melakukan semua yang kubisa!
+1902001010040,社長,よろしい。では、仕事の説明ははづきに任せて……,Bagus sekali. Sisanya biar Hazuki yang menjelaskan...
+0000000000000,プロデューサー,？　はづきさんはどこにも……あっ！？,Hmm? Hazuki di mana? Sebenarnya... Wah!?
+0000000000000,プロデューサー,（そ、ソファの裏で誰かが倒れてる！？）,(A-Ada seseorang pingsan di belakang sofa!?)
+1901001010010,はづき,"……ふわぁ～？
+なんですか～急に大きな声出して～……","...Mhmhm?
+Ada apa... Kenapa semua orang berisik sekali?"
+1902001010050,社長,は、はづき……なぜ床で寝ているんだ,H-Hazuki... Kenapa kamu tidur di lantai?
+1901001010020,はづき,"すみません、ソファへ着く前に
+眠気に負けてしまいまして～……","Maafkan aku, aku sangat mengantuk,
+aku nggak sempat mencapai sofa~"
+1902001010060,社長,せっかくまじめな雰囲気を出したというのに……,"Kita sedang berusaha terlihat profesional di sini, tahu..."
+1902001010070,社長,"……ともかく！
+彼に仕事の説明をしてくれ","...Sudahlah!
+Tolong berikan padanya rincian pekerjaan barunya."
+1901001010030,はづき,"はい、もちろんです
+プロデューサーさん、どうぞ～","Iya, tentu saja.
+Produser, silakan dokumen ini~!"
+0000000000000,プロデューサー,"ありがとうございます
+……あいかわらず、わかりやすくまとまってますね、資料","Terima kasih. Seperti biasa, kamu membuat semuanya sangat mudah
+dipahami."
+0000000000000,プロデューサー,（はづきさん、こういうところは頼れるんだよな……）,"(Kalau soal pekerjaannya, Hazuki sebenarnya
+cukup bisa diandalkan...)"
+1901001010040,はづき,"ありがとうございます
+それじゃあ、さっそくお仕事の説明に入りますね～","Oh, terima kasih.
+Baiklah, biar kujelaskan..."
+1901001010050,はづき,まず、今回のプロデュースの目標についてですが……,"Untuk memulai, mari kita bahas tujuan utamamu..."
+1901001010060,はづき,"ワンダーアイドルノヴァ・グランプリ……
+通称『W.I.N.G.』への出場を目指してください","Kamu akan membidik agar idolmu berpartisipasi dalam
+""Wonder Idol Nova Grand Prix"", yang biasa dikenal
+sebagai ""W.I.N.G.""."
+0000000000000,プロデューサー,『W.I.N.G.』……ですか,"""W.I.N.G.""... katamu?"
+1901001010070,はづき,"はい
+新人アイドルの祭典とも言われる、すごいライブなんです","Betul. Itu live istimewa yang merayakan
+idol pendatang baru terbaik."
+1901001010080,はづき,"祭典と言われるだけあって、この『W.I.N.G.』は
+出場資格を手に入れるまでが厳しいんです……","Meski W.I.N.G. sendiri adalah perayaan, kualifikasi
+yang harus dipenuhi untuk berpartisipasi
+cukup ketat..."
+1901001010090,はづき,"エントリーしたアイドルは開催前まで、
+全４回のシーズンごとに審査を受けます","Idol yang ingin berpartisipasi dalam W.I.N.G. harus memenuhi
+target tertentu selama empat musim berturut-turut, dan standarnya
+naik setiap kali."
+1901001010100,はづき,"その時、一定のランクに達していないと、
+出場資格を失ってしまうんです","Kalau target itu nggak tercapai pada akhir musim, idol tersebut
+nggak akan lagi memenuhi kualifikasi untuk
+berpartisipasi dalam W.I.N.G.."
+1901001010110,はづき,"ですので、精一杯頑張っていきましょ～！
+私もたくさんサポートさせていただきますね～","Karena itu, ayo kita berusaha sebaik mungkin!
+Aku akan melakukan semua yang kubisa untuk mendukungmu."
+1902001010080,社長,"……少しアドバイスをしておくが、
+お前は、２８３プロダクションのプロデューサーだ","...Ini sedikit nasihat.
+Kamu sekarang adalah produser di sini, di 283 Production."
+1902001010090,社長,"担当アイドルと他のアイドルたちを
+交流させることも重要になってくる","Sangatlah penting membiarkan idol
+yang akan kamu produseri berjejaring dengan idol-idol lain di sini."
+1902001010100,社長,互いに影響しあうことで目指せる高みもあるだろう,"Dengan pengaruh satu sama lain, idol-idol kita
+akan bisa melesat ke ketinggian yang lebih tinggi lagi."
+1902001010110,社長,"まあ、まずは思うようにやってみるといい
+結果がついてくるかは、お前とアイドルの頑張り次第だ","Aku menyarankanmu mulai dengan melakukan apa yang menurutmu tepat. Apakah hasil yang baik
+akan mengikuti tergantung pada usaha kamu dan idol
+yang kamu produseri."
+1901001010120,はづき,"では、そろそろお仕事に移ってもらいましょうか
+今回プロデュースするアイドルは──","Baiklah, saatnya pekerjaanmu resmi dimulai.
+Idol yang akan kamu produseri──"
+1901001010150,はづき,"プロデューサーさんが書類で合格にしていましたね
+今の時間は公園にいるみたいですよ","Dokumenmu sudah lolos.
+Sepertinya dia ada di taman sekarang."
+0000000000000,プロデューサー,"わかりました
+じゃあ、会いに行ってきます","Dimengerti.
+Kalau begitu, aku akan pergi menemuinya sekarang."
+0000000000000,プロデューサー,"（直接会うのは初めてだけど、
+俺の担当はいったいどんな子なんだろう……）","(Ini akan menjadi pertama kalinya aku bertemu langsung dengannya.
+Aku penasaran idol seperti apa yang akan kudukung...)"
+1003001010010,めぐる,"行っくよーっ！
+それ……ッ！","Aku datang!
+Nah...!"
+0000000000000,めぐるの友達,ナイスシュート、めぐるー！,"Tendangan yang bagus, Meguru!"
+1003001010020,めぐる,えへへ、みんなのアシストのおかげだよ,"Ehehe, itu karena kalian semua membantuku."
+0000000000000,プロデューサー,（あの子が……八宮めぐるさんか）,(Jadi gadis itu... adalah Meguru Hachimiya.)
+0000000000000,プロデューサー,"（……動きにすごくキレがあるな
+それに、なんて楽しそうにプレーをするんだろう）","(...Caranya bergerak itu indah.
+Lagipula, dia sangat menikmati permainannya.)"
+1003001010030,めぐる,！！,!!
+0000000000000,プロデューサー,"（あれ、今目が合ったか……？
+友達と何か話してるけど……）","(Oh, apa mata kami baru saja bertemu...?
+Dia sedang membicarakan sesuatu dengan temannya...)"
+0000000000000,プロデューサー,（もしかして、不審者だと思われた……！？）,(Mungkinkah dia mengira aku orang yang mencurigakan...!?)
+1003001010040,めぐる,……ねえねえ！,"...Hei, hei!"
+0000000000000,プロデューサー,"あ、怪しいものじゃないよ……
+俺は君の……","A-Aku nggak bermaksud mencurigakan...
+Aku adalah..."
+1003001010050,めぐる,もしかして、プロデューサー！？,"Kamu produserku, ya!?"
+0000000000000,プロデューサー,"え？
+えっと、そうだけど……","Eh?
+Ehm, iya, benar..."
+1003001010060,めぐる,"えへへ、やっぱり合ってた！
+そうじゃないかなって思ったんだ～","Ehehe, ternyata memang kamu!
+Aku tadi berpikir mungkin itu kamu!"
+1003001010070,めぐる,"きっとこの人がプロデューサーなんだって、
+さっき見た時にビビッと来たんだよ！","Aku tahu sejak pertama melihatmu bahwa kamu pasti
+produserku!"
+1003001010080,めぐる,"今日までずっと、お話できるのを
+楽しみにしてたの！","Aku sudah lama menantikan saat aku bisa
+bicara denganmu!"
+0000000000000,プロデューサー,八宮めぐるさん……でいいのかな,Meguru Hachimiya... boleh aku memanggilmu begitu?
+1003001010090,めぐる,"うん！　……あ、でもめぐるさんだと
+恥ずかしいから、めぐるでいいよ！","Iya! ...Ah, tapi memalukan kalau kamu memanggilku dengan ""-san"",
+jadi panggil saja aku Meguru!"
+1003001010100,めぐる,これからよろしくね、プロデューサー！,"Aku senang bisa bekerja sama denganmu, Produser!"
+0000000000000,プロデューサー,あ、ああ……こちらこそよろしく,I-Iya... sama-sama.
+0000000000000,プロデューサー,"（積極的な子だな。俺が押されてるようじゃダメだ
+この子のプロデューサーなんだから、しっかりしないと）","(Gadis yang sangat tegas. Aku nggak boleh membiarkan diriku
+kalah. Aku produsernya, jadi aku harus
+kuat.)"
+0000000000000,プロデューサー,"バスケ、すごい上手かったけど、
+めぐるはバスケ部なのか？","Kamu sangat pandai bermain basket.
+Kamu anggota tim, ya?"
+1003001010110,めぐる,"ううん。そういうわけじゃないよ
+今日は友達の練習にちょっと付き合ってただけなんだ","Nggak. Bukan begitu.
+Aku hanya ikut menemani temanku ke latihannya."
+0000000000000,プロデューサー,悪い、邪魔しちゃったか,Maaf mengganggumu.
+1003001010120,めぐる,"ううん！　友達には、もともと仕事の時間までねって
+伝えてたから、大丈夫！","Nggak apa-apa! Aku sudah memberitahunya bahwa aku hanya bisa
+ikut sampai aku ada pekerjaan."
+0000000000000,プロデューサー,"そうか、ならいいんだけど……
+めぐるはよく友達の練習に付き合ってるのか？","Oh, begitu. Senang mendengarnya...
+Apa kamu sering ikut latihan teman-temanmu?"
+1003001010130,めぐる,"うんっ。バスケ部にバレー部に、水泳部と陸上部でしょ？
+他にもスポーツなら、頼まれたらなんでも手伝ってるよ！","Iya. Untuk basket, voli, renang, dan
+atletik, kan? Kalau itu olahraga dan ada yang meminta, aku bisa membantu!"
+0000000000000,プロデューサー,"そ、そんなに……
+助っ人に引っ張りだこなんだな","I-Itu banyak sekali... Sepertinya kamu adalah seseorang yang
+sering diminta membantu orang lain."
+0000000000000,プロデューサー,"（この子は、身体能力と天性の人懐っこさを
+兼ね揃えた、すごいアイドルの卵なのかもしれない……）","(Kalau kita gabungkan kemampuan fisik dan
+keramahan alaminya, dia mungkin punya bakat untuk menjadi
+idol yang luar biasa...)"
+0000000000000,プロデューサー,"って、おわっ！
+急に引っ張らないでくれ、めぐる……！","Ah, wah!
+Tolong jangan menarikku tiba-tiba begitu, Meguru...!"
+1003001010140,めぐる,"ごめんっ、びっくりさせちゃった？
+でも、どうしても早く事務所に行きたくって！","Maaf, apa aku mengejutkanmu?
+Tapi, aku ingin segera pergi ke kantor, apa pun yang terjadi!"
+1003001010150,めぐる,"だって楽しいことが待ってるんでしょっ？
+ほらほら、プロデューサー、早く行こ！","Maksudku, ada hal-hal seru yang menungguku di sana,
+kan? Ayo, ayo, Produser! Cepat!"
+info,produce_events/100300101.json,
+Translator,,

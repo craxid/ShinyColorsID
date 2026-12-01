@@ -1,0 +1,24 @@
+id,name,text,trans
+4003001000220010,めぐる,プロデューサーのためにも、絶対受かってくるよ！,"Demi Produser juga, aku pasti lolos audisi ini!"
+0000000000000,プロデューサー,（かなり気合いが入っているようだ）,(Semangat juangnya lagi tinggi banget.)
+select,,期待してるぞ！,Kutaruh harapan besar padamu!
+select,,約束だぞ！,"Ini janji, ya!"
+select,,結果なんか気にするな！,"Nggak usah mikirin
+hasilnya!"
+4003001000220020,めぐる,"うんっ、任せてプロデューサー！
+期待に応えられるように頑張るよー！","Iya, serahkan padaku, Produser! Aku bakal berusaha sekuat tenaga memenuhi
+harapanmu!"
+0000000000000,プロデューサー,（信頼していることが伝わり、喜んでくれたみたいだ）,(Kelihatannya dia senang karena tahu aku mengandalkannya.)
+4003001000220030,めぐる,"うん、指切りげんまんしよう！
+えへへ、これで約束もバッチリだね！","Iya, ayo janji kelingking!
+Ehehe, kalau gitu janjinya pasti ditepati!"
+0000000000000,プロデューサー,（めぐるは楽しそうだ\nでも、ちょっとはしゃぎすぎたかもしれない）,"(Meguru lagi semangat banget. Tapi, mungkin dia agak
+terlalu senang.)"
+4003001000220040,めぐる,"え～っ、それって……
+信頼してないってこと……？","Ehh～, itu sih...
+Kamu nggak percaya sama aku...?"
+0000000000000,プロデューサー,"（フォローのつもりだったが、
+めぐるのテンションが下がってしまったようだ……）","(Niatku mendukungnya, tapi semangat Meguru
+malah turun...)"
+info,produce_communication_cheers/400300100022.json,
+Translator,Batsu,

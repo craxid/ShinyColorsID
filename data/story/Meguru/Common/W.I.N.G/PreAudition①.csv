@@ -1,0 +1,28 @@
+id,name,text,trans
+4003001000110010,めぐる,"そ、そろそろ時間だねっ！
+よーしっ、い、行ってくるよー！","U-udah waktunya!
+B-baiklah, aku berangkat!"
+0000000000000,プロデューサー,"（明るく振る舞っているが、
+少し緊張してるみたいだな……）","(Meguru berusaha tetap ceria,
+meski kelihatannya dia agak gugup...)"
+select,,考えすぎるな,Nggak usah terlalu dipikirin.
+select,,落ち着いていこう,Tenang aja.
+select,,楽しんでこい！,Bersenang-senanglah!
+4003001000110020,めぐる,"……それでいいのかな？
+でも、プロデューサーが言うなら、そうしてみるね！","...Boleh gitu, ya?
+Tapi kalau Produser bilang begitu, bakal kulakukan!"
+0000000000000,プロデューサー,"（戸惑ってはいるけど、
+少しは緊張がほぐれたみたいだ）","(Mungkin aku bikin dia bingung,
+tapi setidaknya gugupnya agak berkurang.)"
+4003001000110030,めぐる,"そ、そうだね！　落ち着いて……
+あれ？　どうすれば落ち着けるのかな……","B-benar! Tenang...
+Eh? Gimana caranya biar tenang...?"
+0000000000000,プロデューサー,"（そわそわしている……
+うまく励ませなかったようだ）","(Sekarang dia malah gelisah...
+Kayaknya aku kurang bisa menyemangatinya.)"
+4003001000110040,めぐる,"……そっか！　そうだよね！
+楽しまないと損だよね！　よーしっ！","...Benar juga! Ngerti!
+Rugi kalau nggak bersenang-senang! Okaaay!"
+0000000000000,プロデューサー,（いつもの調子を取り戻したみたいだ）,(Dia udah balik seperti biasanya.)
+info,produce_communication_cheers/400300100011.json,
+Translator,,

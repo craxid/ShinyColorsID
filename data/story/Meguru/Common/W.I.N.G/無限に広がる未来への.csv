@@ -1,0 +1,113 @@
+id,name,text,trans
+1003001030010,めぐる,プロデューサー、おはよう！,"Produser, selamat pagi!"
+0000000000000,プロデューサー,"おはよう、めぐる
+今日はいいニュースがあるぞ","Selamat pagi, Meguru.
+Hari ini aku punya kabar baik untukmu."
+1003001030020,めぐる,"えっ、いいニュース！？
+なになに？","Eh, kabar baik?!
+Apa itu, apa itu?"
+0000000000000,プロデューサー,"ぜひめぐるを呼んでほしいって、
+また新しいオファーが入ったんだ","Mereka bilang sangat ingin mengundangmu, jadi kamu dapat tawaran baru lagi!"
+1003001030030,めぐる,"ほんと？　やったー！
+最近、いろんなお仕事ができて楽しいなー！","Beneran? Yeay!
+Akhir-akhir ini aku senang melakukan berbagai macam pekerjaan!"
+0000000000000,プロデューサー,"この間のバックダンサーの仕事で
+めぐるの評判がかなり広まったみたいだぞ",Sepertinya kamu jadi jauh lebih populer sejak saat kamu bekerja sebagai penari latar itu.
+0000000000000,プロデューサー,"いい機会だ、そろそろアイドルとしての
+方向性を決めていこうか","Ini kesempatan bagus, jadi bagaimana kalau kita segera menentukan arahmu sebagai idol?"
+1003001030040,めぐる,"方向性かぁ……
+どうやって決めるの？","Arah, ya...
+Apa yang harus kulakukan?"
+0000000000000,プロデューサー,そうだな、まずは、めぐるがやりたい仕事を選ぶといい,"Hmm. Pertama, kamu sebaiknya memilih pekerjaan yang ingin kamu lakukan."
+1003001030050,めぐる,"え？
+それって、わたしが自由に決めてもいいの？","Eh?
+Apa benar nggak apa-apa aku yang memilih?"
+0000000000000,プロデューサー,"もちろんだ
+めぐる自身がやる仕事なんだから","Tentu saja.
+Lagipula kamu yang akan melakukannya."
+1003001030060,めぐる,そっか！　えぇっと、それじゃあねぇ……,"Oh, begitu! Ehm, kalau begitu aku mau..."
+1003001030070,めぐる,"ミニライブでしょ、ダンスでしょ！
+あとは握手会とか一日署長とか！　それと他には……","Mini live, dan tari!
+Lalu acara jabat tangan dan jadi kepala kantor sehari! Juga..."
+0000000000000,プロデューサー,待て待て！,"Tunggu, tunggu!"
+1003001030080,めぐる,え、どうしたの？,"Eh, ada apa?"
+0000000000000,プロデューサー,"そんなにあったら方向性が決まらないだろ
+せめてもう少し絞れないか？","Kalau kamu ingin melakukan sebanyak itu, kita nggak akan bisa fokus pada hal yang spesifik.
+Bisakah kamu mempersempitnya sedikit?"
+1003001030090,めぐる,"絞る、か……
+そうだなぁ、ダンスは大好きだからやりたいし……","Mempersempitnya...
+Yah, aku suka menari, jadi aku ingin melakukan itu..."
+1003001030100,めぐる,"握手会も一日署長もアイドルっぽいから
+どっちもやってみたいし……","Dan idol melakukan hal-hal seperti acara jabat tangan dan jadi kepala sehari, jadi aku ingin mencoba dua-duanya..."
+1003001030110,めぐる,"うぅ……ごめんプロデューサー……！
+ワクワクする仕事が多すぎて選べないよぉ……","Uh... maaf, Produser...!
+Ada begitu banyak pekerjaan yang membuatku bersemangat sampai aku nggak bisa memilih..."
+0000000000000,プロデューサー,"でも時間にも限りがあるからな……
+さすがに全部は選べないぞ","Tapi waktu kita terbatas...
+Jadi kita benar-benar nggak bisa memilih semuanya."
+1003001030120,めぐる,んんー……そうだよねぇ……,Hmm... kamu benar...
+1003001030130,めぐる,"ねえ、プロデューサーは
+わたしに向いてるお仕事ってなんだと思う？","Eh, pekerjaan seperti apa yang menurutmu cocok untukku?"
+0000000000000,プロデューサー,うーん。めぐるに向いてる仕事は……,Hmm. Pekerjaan yang cocok untuk Meguru...
+select,,ダンスだな,Tari.
+select,,モデルはどうだ？,"Bagaimana kalau
+jadi model?"
+select,,あえて、インテリで,"Sesuatu yang
+berbau intelek"
+0000000000000,プロデューサー,やっぱり得意なものを伸ばすのが一番いいだろう,Mengembangkan kelebihanmu adalah yang terbaik.
+1003001030140,めぐる,得意なものかぁ……なるほどー！,Kelebihanku... oke!
+1003001030150,めぐる,"わたしも、自分が一番向いてるのは
+ダンスかなって思うんだ！　ほら！",Aku juga berpikir tari adalah yang terbaik untukku! Lihat!
+1003001030160,めぐる,ね？　ね？　どうかなっ！,Kan? Kan? Bagaimana!
+0000000000000,プロデューサー,うん、やっぱりめぐるのダンスには華がある,"Iya, tarimu memang benar-benar hebat."
+1003001030170,めぐる,"えへへ！　プロデューサーや２８３のみんなの
+役に立てるように、これからもっともっと頑張るよ！","Ehehe! Aku akan terus bekerja lebih keras lagi supaya aku bisa
+berguna bagimu dan semua orang di 283 Production!"
+0000000000000,プロデューサー,"（みんなのため、か……
+俺ももっといい仕事を取ってこなくちゃな……！）","(Demi semua orang, ya...
+Aku juga harus mencarikan pekerjaan yang lebih baik untuknya...!)"
+1003001030180,めぐる,"モデル？
+わたしが？","Jadi model?
+Aku?"
+0000000000000,プロデューサー,ああ。めぐるの身のこなしはモデル向きだと思うしな,"Iya. Caramu membawa diri cocok untuk seorang model, menurutku."
+1003001030190,めぐる,……えぇと、モデルのポーズってたしかこんな……,"...Ehm, kalau aku ingat dengan benar, pose model itu seperti..."
+1003001030200,めぐる,どうどう？　モデルっぽい？,Bagaimana? Apa itu mirip model?
+0000000000000,プロデューサー,……えーと。その格好は……？,...Ehm. Pose macam apa itu tadi...?
+1003001030210,めぐる,モデルのポーズだよ！,Pose model!
+0000000000000,プロデューサー,"……もうちょっとカッコいいポーズとか
+ないのか？",...Bagaimana dengan pose yang lebih keren?
+1003001030220,めぐる,"あれ？　今のじゃカッコよくない？
+……うーん、どんなポーズならいいんだっけ……？","Eh? Jadi yang kulakukan tadi nggak keren, ya?
+...Hmm, pose seperti apa yang harus kulakukan...?"
+0000000000000,プロデューサー,"（ただ、今の微妙なポーズでも、
+めぐるなら絵になるんだよな……）","(Meski pose tadi agak meragukan, kalau itu Meguru, dia akan membuatnya tampak sempurna...)"
+0000000000000,プロデューサー,"……やっぱり、めぐるにはモデルの才能があるよ
+間違いない",...Aku nggak ragu kamu punya bakat untuk jadi model.
+1003001030230,めぐる,"そ、そうかな？　……えへへ
+プロデューサーはよく見ててくれるよね！","B-Beneran? ...Ehehe.
+Pastikan kamu memperhatikanku baik-baik, ya?"
+1003001030240,めぐる,"こういうポーズを考えるのも楽しいし、
+モデルの仕事をやってみるのもいいかなー！","Memikirkan pose seperti itu seru, jadi mungkin bekerja sebagai model juga akan seru!"
+0000000000000,プロデューサー,賢いアイドルを目指してみるのもアリなんじゃないか？,"Menurutmu membidik jadi idol yang pintar itu nggak apa-apa, kan?"
+1003001030250,めぐる,"えぇー！　でもわたし、勉強あんまり得意じゃないけど
+大丈夫かなぁ……？","Ehhh! Tapi aku nggak pandai belajar sama sekali, apa akan baik-baik saja...?"
+0000000000000,プロデューサー,"苦手なことにチャレンジしてみるってのも
+いい経験だよ",Menantang dirimu melakukan sesuatu yang nggak kamu kuasai adalah pengalaman yang bagus.
+1003001030260,めぐる,"そっか、チャレンジかー……たしかに
+クイズ番組で難しい問題に答えられたら格好いいかも！","Oke, jadi sebuah tantangan... mungkin akan terlihat keren kalau aku bisa menjawab pertanyaan sulit di acara kuis!"
+0000000000000,プロデューサー,"よし！
+それじゃあ、これからクイズの特訓をやってみるか！","Baiklah!
+Kalau begitu, ayo latihan kilat soal-soal kuis!"
+1003001030270,めぐる,うん、任せて！,"Iya, serahkan padaku!"
+1003001030280,めぐる,"だ、だめだー！
+全然答えられないよー！","N-Nggak bisa!
+Aku nggak bisa menjawab satu pun!"
+0000000000000,プロデューサー,早押しのスピードはあがったんだけどな……,Padahal kamu sudah lebih cepat menekan belnya...
+0000000000000,プロデューサー,"だけど、一生懸命問題に答えようとする姿勢は
+なかなか良かったぞ",Tapi cukup bagus bahwa kamu berusaha sekuat tenaga untuk menjawab setiap pertanyaan.
+0000000000000,プロデューサー,やっぱりクイズ番組はハマると思うんだ,Aku benar-benar berpikir kamu bisa cocok untuk acara kuis.
+1003001030290,めぐる,……そういうことなら、まだまだ頑張っちゃおうかな！,"...Kalau kamu bilang begitu, aku akan terus berusaha sekuat tenaga!"
+0000000000000,プロデューサー,じゃあもう一問か？,"Kalau begitu, mau coba lagi?"
+1003001030300,めぐる,よろしくプロデューサー！,"Serahkan padaku, Produser!"
+info,produce_events/100300103.json,
+Translator,,

@@ -1,0 +1,43 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,Begitu ya... jadi kami nggak bisa ikut serta.
+7901001080010,はづき,"……不参加って連絡が来たとき、
+聞き間違いかと思いました","...Waktu aku dikabari soal ketidakikutsertaan itu,
+kurasa aku salah dengar."
+7901001080020,はづき,"私には、どうして彼女が参加できないのか
+ちっともわかりません……！","Ini nggak masuk akal buatku.
+Kenapa mereka nggak mengizinkannya ikut...!?"
+7902001080010,社長,"その気持ちはわかるが……これが結果なんだ
+受け入れるより他にあるまい","Aku paham perasaanmu... tapi inilah hasilnya.
+Nggak ada yang bisa kita lakukan selain menerimanya."
+7901001080030,はづき,"……私、きっとあの子のファンだったんですね
+だからこの結果が、悔しくてたまらないんです……","...Aku pasti penggemarnya.
+Makanya aku nggak bisa nggak merasa kesal dengan hasil ini."
+0000000000000,プロデューサー,"俺もです。彼女のプロデューサーである俺自身が、
+誰よりも彼女のファンでしたから","Aku juga. Sebagai produsernya, akulah penggemar terbesarnya."
+0000000000000,プロデューサー,"……社長
+俺、彼女に会いに行ってきます","...Bapak.
+Aku pergi menemuinya sekarang."
+7902001080020,社長,ああ、そうするといい,"Iya, sebaiknya begitu."
+0000000000000,プロデューサー,……『W.I.N.G.』に参加できないことが決まった,...Sudah diputuskan kamu nggak bisa ikut W.I.N.G.
+7003001080010,めぐる,プロデューサー、ごめんっ！,"Produser, maaf!"
+7003001080020,めぐる,"せっかく、プロデューサーが頑張って
+わたしをここまで連れてきてくれたのに……","Padahal kamu udah berusaha keras banget dan terus
+ada di sisiku sampai sekarang..."
+7003001080030,めぐる,わたしがわがままを言ったから……,Aku malah bilang hal yang egois...
+0000000000000,プロデューサー,"わがままなんかじゃないぞ
+友達を大事にする、めぐるの気持ちは間違ってないよ","Itu nggak egois sama sekali.
+Nggak salah kok menyayangi teman-temanmu seperti itu."
+7003001080040,めぐる,プロデューサー……,Produser...
+7003001080050,めぐる,"……プロデューサーが
+わたしのプロデューサーで、本当に良かった！",...Aku senang banget Produser adalah produserku!
+0000000000000,プロデューサー,"俺もめぐると一緒に頑張れるのはうれしいよ
+これからも、頑張っていこうな！","Aku senang bisa berjuang bersama kamu.
+Mulai sekarang, ayo terus berusaha keras!"
+7003001080060,めぐる,"うんっ！
+これからもプロデュース、よろしくね！","Iya!
+Mohon bimbingannya terus, Produser!"
+0000000000000,プロデューサー,"（今度こそ必ず……
+めぐるを、最高の舞台に連れて行くぞ！）","(Kali ini pasti...
+Aku bakal membawa Meguru ke panggung paling luar biasa!)"
+info,produce_events/700300108.json,
+Translator,,

@@ -1,0 +1,39 @@
+id,name,text,trans
+7902001060010,社長,"やはりここまで来ると、
+乗り越えるべき壁も高かったな……",Tembok yang harus dilewati setelah sampai sejauh ini memang tinggi...
+7901001060010,はづき,"結果は残念でしたけど……
+おふたりは立派にやってましたよ！","Hasilnya memang mengecewakan, tapi...
+Kalian berdua udah berjuang dengan hebat!"
+7901001060020,はづき,"ここまで来れただけでも、
+胸を張って誇れることだと私は思います","Kalian memang cuma bisa sampai sejauh ini, tapi kurasa kalian
+bisa berjalan dengan kepala tegak."
+7902001060020,社長,"ああ、良い活躍だった
+それはたしかだ","Iya, itu memang perjuangan yang hebat."
+0000000000000,プロデューサー,"……俺もそう思います
+彼女はよくやってくれました","...Aku juga berpikir begitu.
+Dia udah berjuang dengan baik."
+7901001060030,はづき,"その言葉を、彼女に直接
+言ってあげましょう？",Gimana kalau kamu sampaikan itu langsung ke dia?
+0000000000000,プロデューサー,……はい,...Akan kusampaikan.
+0000000000000,プロデューサー,……三次審査、落ちてしまったな,...Kamu akhirnya gagal di seleksi tahap ketiga.
+7003001060010,めぐる,"……うん
+まだまだわたしの実力が足りてなかったんだよね……","...Iya.
+Kemampuanku memang masih kurang, ya..."
+0000000000000,プロデューサー,めぐる……,Meguru...
+7003001060020,めぐる,やっぱり、アイドルの世界はそんなに甘くないよねっ！,"Ternyata jadi idol memang nggak semudah itu, ya!"
+0000000000000,プロデューサー,"だ、大丈夫なのか？
+落ち込んでるんじゃ……？","K-kamu nggak apa-apa?
+Kamu nggak lagi sedih...?"
+7003001060030,めぐる,もちろん、審査を通らなかったのは悔しいよ！,"Jelas aku kesal karena nggak lolos
+seleksinya!"
+7003001060040,めぐる,"でも、もうアイドルのお仕事が大好きになっちゃったから
+一度や二度の失敗じゃ諦められないよ！","Tapi, aku udah terlanjur suka sama pekerjaan idol ini,
+jadi aku nggak bakal menyerah berapa kali pun aku kalah!"
+0000000000000,プロデューサー,"……そうか！　なら俺もめぐるが立派なアイドルに
+なるまで、まだまだ協力していくぞ！","...Begitu ya! Kalau gitu, aku bakal terus bekerja sama
+denganmu sampai kamu jadi idol yang hebat!"
+7003001060050,めぐる,"うんっ
+これからもよろしく、プロデューサー！","Iya.
+Mohon bimbingannya terus, Produser!"
+info,produce_events/700300106.json,
+Translator,,

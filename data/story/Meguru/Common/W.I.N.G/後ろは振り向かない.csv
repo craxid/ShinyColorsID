@@ -1,0 +1,42 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,"Jadi, apa pendapatmu tentang idol yang menjadi tanggung jawabmu?"
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","...Yah, kami memang gagal, tapi menurutku dia adalah idol paling luar biasa yang bisa dia jadi."
+6902001070020,社長,……！　そうか……,"...! Oh, begitu..."
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね",Fufu. Kamu mengatakan persis apa yang ingin didengar Direktur.
+6901001070020,はづき,"もし違う言葉が出てきたら、
+説教してやるって言って聞かなかったのに","Padahal kalau kamu mengatakan hal lain, dia sudah menyiapkan ceramah panjang untukmu."
+6902001070030,社長,"……うるさいぞ。とにかく、
+そういうことなら私から言うことはない","...Diam. Pokoknya, kalau memang begitu, nggak ada yang perlu kukatakan padamu."
+6902001070040,社長,"さあ、早くその最高のアイドルに
+会いに行ってこい",Yang perlu kamu lakukan sekarang adalah pergi menemui idol luar biasamu itu.
+0000000000000,プロデューサー,……はい！,...Siap!
+6003001070010,めぐる,"違う……
+もっとこう……","Itu nggak benar...
+Lebih seperti ini..."
+0000000000000,プロデューサー,……めぐる,...Meguru.
+6003001070020,めぐる,"……あ、プロデューサー
+えへへ。負けちゃったねー","...Ah, Produser.
+Ehehe. Aku akhirnya kalah."
+6003001070030,めぐる,"……ごめんね
+期待に応えられなくて……","...Maaf.
+Aku nggak memenuhi harapanmu..."
+0000000000000,プロデューサー,"俺のほうこそ、すまない
+もっとめぐるの力になってやれたら……","Justru aku yang seharusnya minta maaf.
+Andai aku bisa lebih membantumu..."
+6003001070040,めぐる,……お互い、謝るのは禁止にしよっか,...Ayo kita berhenti saling meminta maaf.
+6003001070050,めぐる,……ダメだったんだよね……やっぱり、悔しいな,...Itu memang nggak bagus... ini benar-benar frustrasi.
+6003001070060,めぐる,"でもね
+わたし……それ以上に、すっごく楽しかったんだ","Tapi, tahu nggak, aku... lebih dari apa pun, aku bersenang-senang sekali."
+0000000000000,プロデューサー,"だったらもう一度チャレンジしよう！
+次のステージでも、めぐるならやれるはずだ！","Kalau begitu, ayo kita tantang sekali lagi!
+Kalau itu kamu, kamu pasti bisa melakukannya di panggung berikutnya!"
+6003001070070,めぐる,"プロデューサー……
+ありがとう！　約束だよっ！","Produser...
+Terima kasih! Itu janji, ya!"
+6003001070080,めぐる,"次は負けられないから……
+一緒に頑張ろうね！","Aku nggak akan kalah lain kali, jadi...
+Ayo berjuang bersama!"
+info,produce_events/600300107.json,
+Translator,,

@@ -1,0 +1,63 @@
+id,name,text,trans
+7003001030010,めぐる,あっ、プロデューサー！,"Ah, Produser!"
+7003001030020,めぐる,"審査の結果が出たんだよね！
+どうだったのっ！？","Hasil seleksinya udah keluar!
+Gimana hasilnya?!"
+0000000000000,プロデューサー,おめでとう、二次審査も無事突破したぞ！,"Selamat, kamu lolos seleksi tahap kedua
+tanpa masalah!"
+7003001030030,めぐる,"わーい！
+えっへへー、やったー！","Hore!
+Ehehe, aku berhasil!"
+0000000000000,プロデューサー,"最近は、かなり頑張ってたもんなぁ
+レッスンも仕事も……","Belakangan ini kamu lagi berusaha keras banget.
+Baik di Latihan maupun di Pekerjaan..."
+7003001030040,めぐる,"でもどれも楽しかったから
+「努力」って感じはしなかったよ！","Tapi semuanya seru, jadi sama sekali nggak terasa
+kayak kerja keras!"
+0000000000000,プロデューサー,"はは、さすがはめぐるだな
+……そうだ、ご褒美に今度休みでも取ろうか？","Haha, itu Meguru banget.
+...Oh iya, gimana kalau kuberi hadiah libur sehari?"
+7003001030050,めぐる,ううん、大丈夫！,"Nggak usah, aku nggak apa-apa!"
+0000000000000,プロデューサー,"そうか？
+無理はしなくてもいいんだぞ","Beneran?
+Kamu nggak perlu memaksakan diri segitunya."
+7003001030060,めぐる,"心配してくれてありがとう
+……でも、本当に無理してるわけじゃないんだ","Makasih udah mengkhawatirkanku.
+...Tapi, ini bukan aku yang memaksakan diri."
+7003001030070,めぐる,"わたしね、もっとレッスンとかいっぱい頑張って、
+早くすごいアイドルになりたいの！","Aku mau lebih banyak Latihan dan berusaha lebih keras,
+biar cepat jadi idol yang luar biasa!"
+7003001030080,めぐる,だから今はお休みはいらないよ！,Jadi sekarang aku nggak butuh libur!
+7003001030090,めぐる,"あっ、そうだ！　ご褒美だったらわたしじゃなくて、
+プロデューサーがお休みをとってほしいな！","Ah, aku tahu! Daripada ngasih hadiah ke aku, aku mau kamu
+yang ambil libur!"
+0000000000000,プロデューサー,"俺が？
+そんなことしても、めぐるは休めないじゃないか","Aku?
+Kalau aku yang libur, kamu jadi nggak bisa
+istirahat, kan?"
+7003001030100,めぐる,"違う違う、プロデューサーとお休みを合わせて、
+一緒に遊びに行きたいの！","Bukan gitu. Aku mau kita sama-sama libur
+dan pergi main bareng!"
+0000000000000,プロデューサー,プロデューサーがアイドルと遊ぶのはなぁ……,Produser dan idol main bareng itu...
+7003001030110,めぐる,ねっ、ねっ！　お願い！,"Ayolah, ayolah! Please!"
+0000000000000,プロデューサー,うーん……,Hmmm...
+7003001030120,めぐる,"あ、じゃあ、目立たない場所だったらどう？
+映画館とか！","Ah, kalau gitu, gimana kalau ke tempat
+yang nggak mencolok? Kayak bioskop
+gitu, misalnya!"
+7003001030130,めぐる,事務所の中でもいいからっ！　ねっ！,Di dalam kantor pun nggak apa-apa! Ayolah!
+0000000000000,プロデューサー,（……俺の休みが、めぐるのためになるならいいか）,"(...Kalau liburku bisa bermanfaat buat Meguru, ya nggak apa-apa.)"
+0000000000000,プロデューサー,よし、じゃあ休みをとるよ,"Baiklah, kalau gitu aku ambil liburnya."
+7003001030140,めぐる,"わー！　ありがとう！
+えへへー、なにして遊ぼうかなー！","Hore! Makasih!
+Ehehe, enaknya main apa, ya!"
+0000000000000,プロデューサー,"（はは……。こういうところは、まだまだ
+アイドルとしての自覚が足りてないみたいだけど）","(Haha... di saat kayak gini, dia kelihatan belum
+sadar diri sebagai idol.)"
+0000000000000,プロデューサー,"（……でも、
+こういう無邪気さが、めぐるの魅力でもある）","(...Tapi, justru kepolosan kayak gini pesonanya Meguru.)"
+0000000000000,プロデューサー,"（めぐるのためになることだったら、
+どんなことでもとことん付き合ってやらなくちゃな！）","(Kalau demi dia, aku harus mendampinginya sampai
+akhir, apa pun yang terjadi!)"
+info,produce_events/700300103.json,
+Translator,,

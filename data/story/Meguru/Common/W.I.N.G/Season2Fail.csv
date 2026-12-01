@@ -1,0 +1,38 @@
+id,name,text,trans
+7901001040010,はづき,"残念ですね……。一次審査を突破できたんですし、
+この調子で、と思ったんですけど","Sayang sekali.... Kupikir karena kamu lolos
+seleksi pertama, kamu bakal terus melaju."
+7901001040020,はづき,現実は、なかなか厳しいですね……,Tapi kenyataan memang cukup kejam...
+7902001040010,社長,"しかし、新人アイドルと新人プロデューサーにしては、
+悪くない結果だった","Buat idol baru dan produser baru, hasilnya nggak
+terlalu buruk."
+0000000000000,プロデューサー,"でも、まだまだ先にも行けたと思うんです
+俺にもっと力があれば……！","Kupikir kami masih bisa melangkah lebih jauh.
+Andai aku punya kemampuan lebih...!"
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Aku memujimu, tapi bukan berarti aku mau dengar keluhan."
+7902001040030,社長,"力が足りないのなら、彼女とともに
+これから成長していけばいいだけのことだ","Artinya cuma satu: kalau kemampuanmu kurang, kamu perlu
+terus berkembang bersama dia."
+0000000000000,プロデューサー,"……そうですね
+彼女に、会いに行ってきます","...Bapak benar.
+Aku pergi menemuinya sekarang."
+7902001040040,社長,ああ、行ってこい,"Baik, pergilah."
+0000000000000,プロデューサー,"めぐる、残念だが……
+二次審査は突破できなかった","Meguru, sayang sekali...
+Kamu nggak lolos seleksi tahap kedua."
+7003001040010,めぐる,え……,Eh...
+7003001040020,めぐる,"そっかー……
+もうちょっと行けると思ったんだけどなぁ","Oh, begitu...
+Padahal kupikir aku bisa melangkah sedikit lebih jauh."
+0000000000000,プロデューサー,……すまない。俺の力不足だ,...Maaf. Ini kekuranganku.
+7003001040030,めぐる,プ、プロデューサーは、悪くないよっ！,P-Produser nggak salah apa-apa!
+7003001040040,めぐる,"わたしがもっとレッスンをしてれば、
+結果も変わってたんだと思う","Kayaknya kalau aku lebih banyak Latihan, hasilnya
+bisa aja berbeda."
+7003001040050,めぐる,"……今回はうまくいかなかったけど、
+次はもっと頑張るよ！","...Kali ini aku kurang berhasil, tapi lain kali
+aku bakal berusaha lebih keras!"
+7003001040060,めぐる,だから、またプロデュースよろしくね！,"Jadi, mohon bimbingannya lagi buat
+memproduseriku!"
+info,produce_events/700300104.json,
+Translator,,
