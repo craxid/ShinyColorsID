@@ -1,0 +1,18 @@
+id,name,text,trans
+0000000000000,プロデューサー,（もうすぐ、決勝が始まるんだな）,(Sebentar lagi dimulai.)
+0000000000000,プロデューサー,霧子……,Kiriko...
+6008001040010,霧子,……,...
+0000000000000,プロデューサー,（もう心配いらないみたいだな）,(Sepertinya aku tidak perlu terlalu khawatir lagi.)
+6008001040020,霧子,"わたし……すごく緊張しています
+でも……","Aku... sangat, sangat gugup.
+Tapi..."
+6008001040030,霧子,"でも、プロデューサーさんに教えてもらったことが
+たくさん……たくさんあって……","Tapi... Produser-san, kau sudah mengajariku begitu...
+begitu, begitu banyak...."
+6008001040040,霧子,わたし、とっても楽しみなんです……！,Aku... sangat menantikan... untuk naik ke panggung...!
+0000000000000,プロデューサー,"そうか……
+俺も楽しみだよ","Begitu ya... Aku juga menantikannya, Kiriko."
+6008001040050,霧子,はい……行ってきます,Ya... Aku pergi dulu.
+0000000000000,プロデューサー,（ああ、思いきりやってこい、霧子）,"(Berusahalah sebaik mungkin, Kiriko.)"
+info,produce_events/600800104.json,,
+Translator,萌え豚,,

@@ -1,0 +1,14 @@
+id,name,text,trans
+0000000000000,プロデューサー,──恋鐘、今日は休みにしようか,"──Kogane, bagaimana kalau kita libur hari ini?"
+1004003080010,恋鐘,"ふぇ……？
+うちなら大丈夫！　心配せんでも……──","Hah......?
+Aku baik-baik saja! Jangan khawatir tentang aku......──"
+0000000000000,プロデューサー,"今日は、好きなことをして、好きなものを食べて
+……そういう時間が、あってもいいんじゃないか","Kamu sebaiknya melakukan hal yang kamu sukai atau makan
+makanan kesukaanmu hari ini... Bukankah itu terdengar
+menyenangkan?"
+1004003080020,恋鐘,"……プロデューサー、うちね
+うまかもんと……アイドルするとが、ば～り好きとよ","......Produser, kau tahu. 
+Aku sangat suka makanan enak...... dan menjadi idol."
+info,produce_events/100400308.json,,
+Translator,laynie,,
