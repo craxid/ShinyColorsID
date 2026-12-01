@@ -1,0 +1,21 @@
+id,name,text,trans
+0000000000000,プロデューサー,"円香、現場まで少し長旅になりそうだから
+何かつまめるものでも買っていかないか？","Madoka, perjalanan ke lokasi hari ini agak jauh.
+Mau kubelikan sesuatu buat camilan?"
+4901200620010,円香,大丈夫です、私は,Aku tidak perlu.
+0000000000000,プロデューサー,"そうか
+それじゃあ俺だけでも何か買ってこようかな","Begitu ya.
+Kalau gitu kubeli buatku saja."
+4901200620020,円香,チョコでよければどうぞ,"Kalau cokelat, silakan."
+0000000000000,プロデューサー,え,Eh.
+0000000000000,プロデューサー,"……そうか
+ありがとう、円香","……Begitu ya.
+Terima kasih, Madoka."
+4901200620030,円香,いえ,Iya.
+0000000000000,プロデューサー,"それじゃあ、そこの自販機でコーヒーだけ買ってくるよ
+円香はどうする？","Kalau gitu aku beli kopi saja di mesin penjual di sana.
+Madoka mau apa?"
+4901200620040,円香,温かいミルクティーで,Teh susu hangat.
+0000000000000,プロデューサー,おう,Oke.
+info,special_communications/490120062.json,,
+Translator,Mycstea,,

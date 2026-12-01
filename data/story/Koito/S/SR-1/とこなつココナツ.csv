@@ -1,0 +1,91 @@
+id,name,text,trans
+3022003010010,小糸,"透ちゃん
+お、お邪魔します……！","Toru-chan
+T-Terima kasih sudah mengundang kami...!"
+3022003010020,雛菜,──あは～,──Aha～
+3022003010030,雛菜,この部屋涼しい～～～～～♡,Ruangan ini sejuk sekali～♡
+3022003010040,透,うそ,Tidak mungkin.
+3022003010050,雛菜,お邪魔します～～～！,Terima kasih sudah mengundang kami～!
+3022003010060,小糸,ぴぇ……！,Pyeh...!
+3022003010070,小糸,"こ、この部屋、
+ちょっと涼しすぎない……！？",B-Bukankah ruangan ini sedikit TERLALU dingin...!?
+3022003010080,透,え？,Eh?
+3022003010090,透,──20度？,──Dua puluh derajat?
+3022003010100,小糸,さ、寒すぎるよ！,I-Itu terlalu dingin!
+3022003010110,小糸,"28度にしましょうって
+習わなかった！？","Tidak ada yang mengajarimu bahwa 28 derajat adalah suhu 
+ruangan yang ideal?!"
+3022003010120,小糸,"円香ちゃんなんて
+お布団かぶってるじゃん……！","L-Lihat! Bahkan Madoka-chan
+terbungkus di bawah selimut!"
+3022003010130,円香,"…………
+私は快適だけど","......
+Aku nyaman di sini, kok."
+3022003010140,小糸,それはそうだよ……！,Tentu saja kamu akan begitu...!
+3022003010150,雛菜,"あ、雛菜
+アイス買ってきたよ～～～♡","Ah!
+Hinana membawa es krim～♡"
+3022003010160,雛菜,透先輩もいる～？,"Mau juga, Toru-senpai～?"
+3022003010170,透,ありがと,Terima kasih.
+3022003010180,透,でも、いいや,"Tapi, tidak, terima kasih."
+3022003010190,透,寒いし,Aku kedinginan.
+3022003010200,小糸,"ほ、ほら……！
+寒いって！","L-Lihat...!
+Jadi memang terlalu dingin!"
+3022003010210,小糸,今、自分で言ったよ……！,Sudah kubilang...!
+3022003010220,透,え,Eh.
+3022003010230,小糸,せ、せめて25度くらいにしようよ！,S-Setidaknya biarkan aku menaikkannya ke 25 derajat!
+3022003010240,小糸,"そしたら円香ちゃんも
+出てこられるし……！","Lalu Madoka-chan bisa keluar dari 
+bawah selimut...!"
+3022003010250,円香,……私は別にいいけど,"...Aku benar-benar baik-baik saja di sini, kok."
+3022003010260,小糸,アイスも食べられるし……！,Tapi lalu kita bisa makan es krim kita...!
+3022003010270,雛菜,"みんな食べないなら
+冷凍庫入れてくる～～～！","Jika kita tidak makan sekarang, 
+akan kusimpan ini di freezer～"
+3022003010280,小糸,"透ちゃん、
+エアコンのリモコンは？","Toru-chan...
+Di mana remot AC-nya?"
+3022003010290,透,あー……,Uh...
+3022003010300,透,"ふふっ
+わかんなくて","Fufu
+Tidak tahu."
+3022003010310,小糸,え……！,Hah...!
+3022003010320,透,だから……っくしゅん,Jadi... *hachoo*
+3022003010330,透,寒いよね,"Dingin, ya."
+3022003010340,小糸,"も、もう！
+くしゃみしてるじゃん……！","A-Ayolah!
+Sekarang kamu bersin...!"
+3022003010350,小糸,風邪引いちゃうよ！,Kamu akan masuk angin!
+3022003010360,透,"ふふっ
+ごめん","Fufu... 
+Maaf."
+3022003010370,小糸,"ま、円香ちゃん！
+そっちには無い！？","M-Madoka-chan!
+Tidak ada di dekatmu!?"
+3022003010380,円香,……無い,...Tidak.
+3022003010390,円香,"ちょ……
+布団めくらないでよ","Tunggu...
+Hei, jangan ambil selimutnya seperti itu. "
+3022003010400,円香,寒い,Dingin.
+3022003010410,小糸,"でも、お布団の中に
+あるかもしれないし……！",Tapi remotnya mungkin ada di dalam sana...!
+3022003010420,透,"……小糸ちゃんも、なんか着る？
+上着","...Kamu mau pakai sesuatu, Koito-chan?
+Jaket?"
+3022003010430,小糸,ちょ、ちょっと……！,T-Tunggu sebentar...!
+3022003010440,小糸,"透ちゃんも探そう！？
+リモコン！",Lupakan itu dan bantu kami mencari remotnya!
+3022003010450,小糸,"せめてどこに置いたか
+思い出してみて……！","Setidaknya cobalah mengingat di mana kamu
+terakhir melihatnya...!"
+3022003010460,透,"え？
+んー……","Eh?
+Mm..."
+3022003010470,雛菜,ね～～～,Heeei～
+3022003010480,雛菜,"これ、キッチンにあったから
+持ってきたんだけど",Ini tergeletak di dapur tapi...
+3022003010490,雛菜,どこの部屋のやつ～？,Untuk ruangan mana ini～?
+3022003010500,雛菜,──エアコンのリモコン！,──Remot AC ini!
+info,produce_events/302200301.json,,
+Translator,,,
