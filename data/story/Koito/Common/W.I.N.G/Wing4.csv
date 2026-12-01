@@ -1,0 +1,76 @@
+id,name,text,trans
+0000000000000,プロデューサー,──小糸、そろそろ上がろう\nだいぶ疲れも溜まってるだろ……？,"──Koito, ayo segera berhenti.
+Bukankah kamu sudah sangat lelah sekarang...?"
+1022001050010,小糸,いえ、今日はもう少しだけ……\n帰り、遅くなるって言ってあるので,"Tidak, hari ini aku akan latihan sedikit lagi...
+Aku sudah bilang akan pulang terlambat."
+0000000000000,プロデューサー,……じゃあ、\n終わるまでここにいていいか,"...Kalau begitu, bolehkah aku tetap di sini sampai kamu selesai?"
+1022001050020,小糸,はい、もちろん\nいいですよー！,"Iya, tentu saja tidak apa-apa!"
+1022001050030,小糸,……見てても退屈かもしれないですけ──,"...Menontonnya mungkin membosankan, si──"
+1022001050040,小糸,わっ……！,Wah...!
+0000000000000,プロデューサー,小糸！　だ、大丈夫か！？,Koito! K-Kamu tidak apa-apa!?
+1022001050050,小糸,えへへ……転んだだけですから！\nわたしは平気ですよー,"Ehehe... Aku hanya jatuh, itu saja! Aku baik-baik saja."
+0000000000000,プロデューサー,けど──,Tapi──
+1022001050060,小糸,止めないでくださいね、プロデューサーさん,"Jangan hentikan aku, ya, Produser-san."
+0000000000000,プロデューサー,…………,......
+1022001050070,小糸,──『努力ができるってことも、\n特別な才能のひとつだ』,"──『Bisa berusaha keras juga adalah
+salah satu bakat yang istimewa.』"
+1022001050080,小糸,プロデューサーさんがそう言ってくれて\nわたし……嬉しかったです,"Saat Anda mengatakan itu padaku, aku... sangat bahagia."
+0000000000000,プロデューサー,……うん,...Iya.
+1022001050090,小糸,もしプロデューサーさんが\n言ってくれたとおりなら……,Kalau benar seperti yang Anda katakan...
+1022001050100,小糸,わたし、できるところまでやってみたいです,Aku ingin melakukan semua yang kubisa.
+1022001050110,小糸,……本当に、わたしまだ、頑張れます\nお願いします,"...Sungguh, aku masih bisa berusaha lebih keras. Kumohon."
+0000000000000,プロデューサー,…………わかった\nだけど、無理だけはしないように,"...Baiklah. Tapi, pastikan kamu tidak memaksakan dirimu
+terlalu keras."
+1022001050120,小糸,はい……！\nえへへ、ありがとうございます,"Iya...! Ehehe, terima kasih."
+0000000000000,プロデューサー,…………やっぱり、小糸はすごいな,...Kamu memang luar biasa.
+1022001050130,小糸,ぴぇ……！？\nな、何がですか……,Pyeh...!? A-Apa maksudnya...
+0000000000000,プロデューサー,そこまで頑張れるのが、だよ,Fakta bahwa kamu bisa bekerja sekeras itu.
+1022001050140,小糸,………………,......
+1022001050150,小糸,プロデューサーさんも知ってのとおり……\nわたし、勉強ばっかりしてきました,Seperti yang Anda tahu... yang kulakukan hanyalah belajar.
+1022001050160,小糸,昔……もっと小さい頃は、みんなが遊んでる時\nどうして自分だけって思ったりもしたんですけど,"Dulu... saat aku lebih muda, ada saat-saat ketika
+aku bertanya-tanya kenapa hanya aku, saat semua orang lain
+sedang bermain."
+1022001050170,小糸,でももしかしたらそれは、今こうやって\n誰よりも頑張るための練習だったのかもしれないなって,"Tapi mungkin itu adalah latihan untuk apa yang kulakukan sekarang,
+bekerja lebih keras dari siapa pun."
+0000000000000,プロデューサー,…………うん,...Iya.
+1022001050180,小糸,レッスン室に来る時とか、帰りのバスとか\n夜寝る前とか……考えて……,"Saat aku datang ke ruang latihan, naik bus pulang,
+dan sebelum tidur di malam hari... aku berpikir..."
+1022001050190,小糸,きっと無駄なことなんてなかったんだって……\n──えへ……そう思いたいだけなんですけど,"Aku yakin semua itu tidak sia-sia...
+──Ehe... aku hanya ingin memercayai itu."
+0000000000000,プロデューサー,いや、きっと\n小糸の言うとおりだよ,"Tidak, pasti seperti yang kamu katakan."
+0000000000000,プロデューサー,今までのことも、こうして練習してることも\nこうやって話してくれたことも,"Segala hal sampai sekarang, saat kamu berlatih seperti
+ini, dan saat kita bicara seperti ini."
+0000000000000,プロデューサー,無駄なことなんてひとつも無い,Tidak ada satu pun dari itu yang sia-sia.
+1022001050200,小糸,……そうですよね,...Anda benar.
+select,,ああ、\n間違いないよ,"Iya, tidak ada
+keraguan soal itu."
+select,,さあ、レッスン\n再開しよう,"Sekarang ayo lanjutkan
+latihannya."
+select,,小糸は\n大丈夫だよ,Kamu baik-baik saja.
+0000000000000,プロデューサー,プロデューサーの保証付きだ,Ini jaminan dari Produser.
+1022001050210,小糸,……えへへ、なんですかそれ……,"...Ehehe, apa maksudnya itu..."
+0000000000000,プロデューサー,そうだな……小糸が迷ったり、\n不安に思った時があったらさ,"Begini... Kalau kamu merasa kehilangan arah
+atau khawatir."
+0000000000000,プロデューサー,いつでも『無駄なことなんてひとつも無い』\nって、小糸に伝えるよ,"Aku akan memberitahumu bahwa 『tidak ada satu pun hal yang sia-sia』,
+setiap saat."
+1022001050220,小糸,それは……,Itu...
+1022001050230,小糸,それは、とっても素敵ですね……！,"Itu sangat indah, ya...!"
+0000000000000,プロデューサー,小糸が頑張れるところまで\n付き合うからさ,"Aku akan berjalan di sisimu, ke tempat di mana kamu bisa melakukan
+yang terbaik."
+1022001050240,小糸,……はい,...Baik.
+0000000000000,プロデューサー,それで、小糸が納得できる……\n一番いい姿を披露できたら、嬉しいよ,"Selain itu, kalau aku bisa memahamimu... dan kamu bisa
+menunjukkan dirimu yang terbaik, itu akan membuatku bahagia."
+1022001050250,小糸,はい、わたしも……\nそうなったら、とっても嬉しいなって……,"Iya, aku juga... itu akan membuatku sangat bahagia..."
+1022001050260,小糸,あ、……いえ！\nよゆーですよ、任せてください！,"Ah... tidak! Ini bukan apa-apa, serahkan padaku!"
+0000000000000,プロデューサー,はは、そうだったな,"Haha, benar juga."
+1022001050270,小糸,ちょっとー！　笑いましたね！？\nプロデューサーさんってばー！,"Hei! Anda tertawa, kan!? Ayo dong, Produser-san!"
+0000000000000,プロデューサー,でも、もし小糸がそう思えない時は\nいつでも相談してくれ,"Tapi kalau ada saat di mana kamu merasa tidak bisa,
+tolong bincangkan denganku."
+1022001050280,小糸,プロデューサーさん\nわたし……頑張ってるって思いますか？,Produser-san. Apa... menurut Anda aku bekerja keras?
+0000000000000,プロデューサー,ああ、もちろん,"Iya, tentu saja."
+1022001050290,小糸,わたしも、ちょっとだけ……,"Aku juga berpikir begitu, sedikit saja..."
+1022001050300,小糸,いつもより、ちょっとだけ\n……すごく、頑張ってるなって思います,"Aku mulai bekerja sangat keras... lebih dari biasanya, kurasa."
+0000000000000,プロデューサー,……ああ,...Iya.
+1022001050310,小糸,ま、まあ！\nこのくらいなんてことないんですけどね！,"Y-Yah! Segini sih bukan apa-apa, kok!"
+info,produce_events/102200105.json,,
+Translator,,,

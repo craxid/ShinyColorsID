@@ -1,0 +1,45 @@
+id,name,text,trans
+0000000000000,プロデューサー,"そういえば、小糸は
+透と円香のことも『ちゃん』付けだよな","Ngomong-ngomong, kamu memanggil Toru dan Madoka
+pakai -chan juga, kan."
+1022001001310010,小糸,"え、は、はい……！
+だ、だめですかね……！？","Eh, i, iya……!
+A-Apa itu tidak boleh……!?"
+0000000000000,プロデューサー,"いや、だめじゃないけど
+雛菜は『先輩』呼びだからどうしてかと思って","Tidak, bukan begitu.
+Hanya saja Hinana memanggil mereka senpai, jadi aku bertanya-tanya kenapa."
+1022001001310020,小糸,"わ、わたしだけ……別の中学校だったので
+『先輩』にするタイミングを逃してて……","H-Hanya aku…… yang beda SMP, jadi
+aku melewatkan momen untuk memanggil mereka senpai……"
+select,,"小糸の好きな
+呼び方でいい","Panggil saja dengan
+cara yang kamu
+suka."
+select,,"小糸は
+変えたいのか？","Apa kamu mau
+mengubahnya?"
+select,,"呼び方なんて
+なんでもいい","Cara memanggil itu
+apa pun
+boleh, kok."
+1022001001310030,小糸,"そ、そうですよね……！
+わたし、このままがいいなって、思ってて……","B-Benar juga, ya……!
+Aku merasa lebih suka seperti ini……"
+1022001001310040,小糸,"よ、よかった……
+あ、ありがとうございます……！","Sy-Syukurlah……
+T-Terima kasih……!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1022001001310050,小糸,"い、いえ……わたしは……
+このままで……！","T-Tidak…… aku……
+lebih suka seperti ini……!"
+1022001001310060,小糸,"透ちゃん、円香ちゃん、雛菜ちゃん……
+や、やっぱりこれですよね……！","Toru-chan, Madoka-chan, Hinana-chan……
+Y-Ya, memang ini yang paling pas……!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya berjalan cukup baik.)"
+1022001001310070,小糸,あ……そう、ですかね……？,"Ah…… be-begitu, ya……?"
+1022001001310080,小糸,"だけど、わ、わたしには……
+けっこう重要だったんです……","Tapi, b-bagiku……
+ini cukup penting, tahu……"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya tadi aku bilang hal lain saja……)
+info,produce_communications/102200100131.json,,
+Translator,,,

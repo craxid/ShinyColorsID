@@ -1,0 +1,29 @@
+id,name,text,trans
+7901001040010,はづき,残念ですね……。一次審査を突破できたんですし、\nこの調子で、と思ったんですけど,"Sayang sekali... Saya pikir karena dia bisa
+lolos seleksi pertama, dia akan bisa
+mempertahankannya."
+7901001040020,はづき,現実は、なかなか厳しいですね……,"Kenyataan memang sangat kejam, ya..."
+7902001040010,社長,しかし、新人アイドルと新人プロデューサーにしては、\n悪くない結果だった,"Namun, hasil ini tidak buruk untuk seorang idol baru dan
+Produser baru."
+0000000000000,プロデューサー,でも、まだまだ先にも行けたと思うんです\n俺にもっと力があれば……！,"Tapi kupikir kami bisa melangkah lebih jauh lagi.
+Andai aku punya lebih banyak kekuatan...!"
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Aku memujimu, tapi aku tidak mau mendengar keluhan."
+7902001040030,社長,力が足りないのなら、彼女とともに\nこれから成長していけばいいだけのことだ,"Kalau kekuatanmu kurang, itu artinya
+kamu harus terus bertumbuh bersamanya."
+0000000000000,プロデューサー,……そうですね\n彼女に、会いに行ってきます,"...Anda benar.
+Saya akan pergi menemuinya sekarang."
+7902001040040,社長,ああ、行ってこい,"Baik, pergilah."
+0000000000000,プロデューサー,小糸、今いいか？,"Koito, boleh minta waktumu?"
+7022001040010,小糸,ぴゃ……！？,Pyah...!?
+7022001040020,小糸,プロデューサーさん……\nわたし、また何か……,Produser-san... apa aku melakukan sesuatu lagi...
+0000000000000,プロデューサー,いや、その……\n二次審査、残念だけど突破できなかったんだ,"Tidak, ini... Sayangnya kamu tidak bisa lolos
+seleksi kedua."
+7022001040030,小糸,あ…………\nそ、そうですか……,Ah... B-Begitu...
+7022001040040,小糸,えへへ……やっぱり\nわたしには無理だったのかな……,Ehehe... mungkin ini memang mustahil bagiku...
+7022001040050,小糸,『アイドルなんてできるわけない』って、\nお母さんも言ってましたもんね……,Ibu bilang 『Tidak mungkin kamu bisa menjadi idol』...
+0000000000000,プロデューサー,…………小糸,...Koito.
+7022001040060,小糸,──だけど、それでもやっぱりわたし、\nアイドル、やりたいって言っても……いいですか……？,"──Tapi, apakah boleh... 
+kalau aku sebenarnya masih ingin menjadi idol...?"
+0000000000000,プロデューサー,…………！\nああ、もちろんだ,"...! Iya, tentu saja."
+info,produce_events/702200104.json,,
+Translator,,,

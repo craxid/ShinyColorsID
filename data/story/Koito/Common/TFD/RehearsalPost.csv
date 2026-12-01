@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000,プロデューサー,──小糸、お疲れ様！,"──Kerja bagus hari ini, Koito!"
+0000000000000,プロデューサー,"始まる前は不安そうにしてたけど
+リハーサル、よかったぞ！","Kamu kelihatan cemas sebelum mulai,
+tapi gladimu bagus sekali!"
+6022002020010,小糸,"あ、ありがとうございます
+でも……","A, terima kasih……
+tapi……"
+6022002020020,小糸,"まだ、完璧ってわけじゃ
+なかったですよね……","Masih……
+belum sempurna, ya……"
+0000000000000,プロデューサー,"……そうか
+小糸は自分で、そう思ったんだな","……Begitu, ya.
+Kamu sendiri yang menyimpulkan begitu, ya, Koito?"
+6022002020030,小糸,は、はい……,"I, iya……"
+0000000000000,プロデューサー,"それなら、本番までに
+修正していこう！","Kalau begitu, ayo kita sempurnakan
+sebelum penampilan!"
+0000000000000,プロデューサー,"そうすれば、きっと
+もっといいステージになるだろ？","Dengan begitu, pasti panggungnya akan jadi lebih baik lagi.
+Benar, kan?"
+6022002020040,小糸,そ、そうですよね……,B-Benar juga……
+6022002020050,小糸,"まだ、時間……
+ありますよね……？","Masih ada waktu……
+kan……?"
+0000000000000,プロデューサー,ああ、大丈夫だよ,"Ah, masih ada, tenang saja."
+0000000000000,プロデューサー,"本番は小糸も、小糸のファンも
+満足できるステージにしよう","Ayo jadikan penampilan ini panggung
+yang memuaskan untukmu dan para penggemarmu, Koito."
+6022002020060,小糸,……はい,……Iya.
+6022002020070,小糸,"ありがとうございます
+プロデューサーさん","Terima kasih,
+Produser-san!"
+info,produce_events/602200202.json,,
+Translator,pyon,,

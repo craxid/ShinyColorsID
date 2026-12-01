@@ -1,0 +1,36 @@
+id,name,text,trans
+0000000000000,プロデューサー,"小糸、わざわざ来てもらって悪いな
+これ、渡したくてさ","Koito, maaf sudah menyuruhmu datang sejauh ini.
+Ini, aku ingin memberikan ini padamu."
+1022002010010,小糸,"…………？
+こ、これって──","…………?
+I, Ini kan──"
+0000000000000,プロデューサー,小糸宛のファンレターだよ,Itu semua surat penggemar yang ditujukan untukmu.
+1022002010020,小糸,ぴぇ……！,Pyeh……!
+1022002010030,小糸,"こ、これ、全部
+本当にわたしに……！？","I, Ini semua,
+benar-benar untukku……!?"
+1022002010040,小糸,"他のみんなに
+じゃなくてですか……？","Kamu yakin ini bukan untuk
+semua orang yang lain……?"
+0000000000000,プロデューサー,"はは
+宛名、ちゃんと小糸宛になってるだろ？","Haha,
+alamat tujuannya jelas-jelas tertulis untuk Koito, kan?"
+1022002010050,小糸,えっと……,Ehm……
+1022002010060,小糸,──『福丸小糸様』,──『Yth. Koito Fukumaru』
+1022002010070,小糸,"は、はじめて貰いました……
+ファンレター……！","A-Aku benar-benar menerimanya……
+Surat penggemar pertamaku……!"
+0000000000000,プロデューサー,ああ、よかったな,"Ah, baguslah."
+0000000000000,プロデューサー,"小糸が頑張ってるところ
+ちゃんと見てくれてる人がいるってことだ","Itu artinya ada banyak orang di luar sana
+yang mengakui kerja kerasmu, Koito."
+1022002010080,小糸,…………！,…………!
+0000000000000,プロデューサー,早速読んでみたらどうだ？,Bagaimana kalau langsung kamu baca?
+1022002010090,小糸,はい……！,I-Iya……!
+1022002010100,小糸,………………,………………
+1022002010110,小糸,"や、やっぱり、
+あとで家でひとりで読みます……！","Y-Yah, kupikir lagi……
+Aku ingin membacanya sendiri di rumah nanti……!"
+info,produce_events/102200201.json,,
+Translator,pyon,,

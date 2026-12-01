@@ -1,0 +1,42 @@
+id,name,text,trans
+1022001001410010,小糸,"プロデューサーさん……！
+こ、これを見てください……！","Produser-san……!
+I-Ini, tolong lihat……!"
+0000000000000,プロデューサー,そ、それは……アルバムか！,I-Itu…… album foto!
+1022001001410020,小糸,"はい！
+透ちゃんも円香ちゃんも雛菜ちゃんも写ってますよ！","Iya!
+Ada foto Toru-chan, Madoka-chan, dan Hinana-chan juga, lho!"
+0000000000000,プロデューサー,"おお、すごいな……
+はは、これ小さい頃の小糸か","Wah, hebat……
+Haha, ini Koito waktu kecil, ya."
+select,,"大切に育て
+られたんだな","Kamu dibesarkan
+dengan penuh kasih sayang, ya."
+select,,"小糸、
+いい笑顔だな","Koito,
+senyummu bagus."
+select,,"今と
+変わらないな","Kamu tidak
+berubah dari
+dulu, ya."
+1022001001410030,小糸,"……！
+……はい……","……!
+……Iya……"
+1022001001410040,小糸,"わたしも、そうかもって……
+これを見て、思いました","Aku juga merasa mungkin begitu……
+saat melihat ini, aku berpikir begitu."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1022001001410050,小糸,"え、えへ……
+そうですかね……","E, ehe……
+Begitukah……"
+1022001001410060,小糸,"で、でも、今もこの頃と同じくらい
+毎日、笑ってる気がします……！","T-Tapi, sekarang pun rasanya aku tersenyum setiap hari,
+sama seperti waktu itu……!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya berjalan cukup baik.)"
+1022001001410070,小糸,え、そ、そんなことないですよ……！,"Eh, t-tidak seperti itu, kok……!"
+1022001001410080,小糸,"ほ、ほら……！
+すごく成長してるじゃないですか……！","L-Lihat ini……!
+Aku sudah tumbuh besar sekali, kan……!"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya tadi aku bilang hal lain saja……)
+info,produce_communications/102200100141.json,,
+Translator,,,

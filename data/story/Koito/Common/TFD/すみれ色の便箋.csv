@@ -1,0 +1,87 @@
+id,name,text,trans
+1022002020010,小糸,…………よ、よし,…………B-Baiklah!
+1022002020020,小糸,"で、出来ました
+プロデューサーさん……！","S-Semuanya sudah selesai,
+Produser-san……!"
+0000000000000,プロデューサー,"おお、そうか
+じゃあ預かるよ","Oh, begitu.
+Kalau begitu, biar kusimpan."
+1022002020030,小糸,よ、よろしくお願いしますね……！,"M-Mohon bantuannya, ya……!"
+0000000000000,プロデューサー,"一通一通、結構分厚いな……
+小糸、一体何枚書いたんだ……？","Setiap surat ini cukup tebal……
+Memangnya kamu menulis berapa halaman, Koito?"
+1022002020040,小糸,"え、えっと…………
+す、すみません","E, ehm…………
+M-Maaf……"
+1022002020050,小糸,"あれもこれもって書いてたら
+長くなっちゃって……","Aku menulis ini dan itu,
+tahu-tahu jadi panjang……"
+0000000000000,プロデューサー,"はは、そうか
+それなら仕方ないな","Haha, begitu, ya?
+Yah, mau bagaimana lagi sekarang."
+0000000000000,プロデューサー,"返事が届いたらきっと
+みんな喜んでくれるだろうな","Aku yakin semua orang akan senang sekali
+menerima balasan sepanjang itu darimu."
+1022002020060,小糸,"え、えへへ……
+そうだといいんですけど……","E, ehehe……
+Semoga Anda benar soal itu……"
+0000000000000,プロデューサー,"この後郵便局に行くから
+その時に持っていくな","Nanti aku akan pergi ke kantor pos,
+sekalian kubawa surat-surat ini."
+0000000000000,プロデューサー,"小糸のファンレター返信
+しっかり出してくるからさ","Balasan surat penggemar darimu
+akan kukirimkan dengan benar, kok."
+1022002020070,小糸,"そ、そうですか……！
+ありがとうございます……！","B-Begitu, ya……!
+Terima kasih banyak……!"
+1022002020080,小糸,………………,………………
+0000000000000,プロデューサー,"……小糸？
+何か他にもまだ、用事あったか？","……Koito?
+Masih ada hal lain yang kamu perlukan dariku?"
+1022002020090,小糸,"ぴゃ……
+そ、そういうわけでは……","Pyah……
+B-Bukan begitu……"
+0000000000000,プロデューサー,"そうか？
+それならいいけど……","Kamu yakin?
+Kalau tidak ada, ya sudah, tidak apa-apa……"
+1022002020100,小糸,………………,………………
+0000000000000,プロデューサー,"……やっぱり小糸
+何かあるんじゃないか？","……Tetap saja, Koito,
+sepertinya memang ada sesuatu, kan?"
+1022002020110,小糸,"…………！
+あ、え、えっと……","…………!
+Ah, e, ehm……"
+1022002020120,小糸,"プロデューサーさん
+この後……郵便局、ですよね……？","Produser-san,
+sebentar lagi…… ke kantor pos, kan……?"
+0000000000000,プロデューサー,"ああ、うん
+この書類整理がおわったらな","Aku harus membereskan dokumen ini dulu,
+baru pergi."
+1022002020130,小糸,"そ、その……
+わたしもそれ、ついていってもいいですか……？","A, anu……
+bolehkah aku ikut dengan Anda……?"
+0000000000000,プロデューサー,"…………はは、
+なんだ、そういうことか","…………Haha,
+oh, jadi itu maksudnya."
+0000000000000,プロデューサー,──よし、行くぞ！　小糸,"──Yosh, ayo berangkat! Koito."
+1022002020140,小糸,"あ、え、しょ、書類……
+いいんですか……！？","Ah, eh, do-dokumennya……
+apa benar tidak apa-apa……!?"
+0000000000000,プロデューサー,ああ、先に郵便局に行くことにしたよ,"Ah, kita ke kantor pos dulu saja."
+0000000000000,プロデューサー,"それと帰りに封筒と便箋、
+買ってこよう","Sekalian dalam perjalanan pulang
+kita beli amplop dan kertas surat."
+0000000000000,プロデューサー,小糸、好きなデザインを選んでくれ！,"Kamu boleh memilih desain yang kamu suka, Koito!"
+1022002020150,小糸,わ、わたしが選んでいいんですか……？,A-Apa benar aku boleh memilihnya……?
+0000000000000,プロデューサー,"ああ、小糸は一回の返信にも
+何枚も便箋が必要みたいだし","Ah, tentu. Satu balasan Koito saja sepertinya
+butuh beberapa lembar kertas surat, jadi"
+0000000000000,プロデューサー,"それに、これからもっと
+たくさんの手紙に返事、書くことになるだろうから","Karena aku yakin mulai sekarang kamu akan menerima
+dan membalas jauh lebih banyak surat."
+1022002020160,小糸,"…………！
+はい！","…………!
+Iya!"
+1022002020170,小糸,行きますよ、プロデューサーさん！,"Ayo pergi, Produser-san!"
+info,produce_events/102200202.json,,
+Translator,pyon,,

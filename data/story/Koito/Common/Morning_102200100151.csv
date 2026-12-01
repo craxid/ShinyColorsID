@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,"小糸！
+おはよう！","Koito!
+Selamat pagi!"
+1022001001510010,小糸,"は、はい！
+おはようございます、プロデューサーさん……！","I, iya!
+Selamat pagi, Produser-san……!"
+0000000000000,プロデューサー,"…………！
+小糸も随分慣れてくれたな……","…………!
+Kamu sudah mulai terbiasa juga, ya……"
+1022001001510020,小糸,"な、なんですか……も、もしかして
+わたしと挨拶できて嬉しいんですか……！","A-Apa…… a-apakah
+senang bisa saling menyapa denganku……!?"
+select,,"すごく
+嬉しいよ",Senang sekali.
+select,,当たり前だろ,Tentu saja.
+select,,"はは、
+どうかな","Haha, entahlah."
+1022001001510030,小糸,"な……なんですか
+ほ、ほんとにもう……！","A…… apa sih
+B-Benar-benar, deh……!"
+1022001001510040,小糸,"わ、わたしがいないと
+だめだめプロデューサーさんですね……！","K-Kalau tidak ada aku,
+Produser-san jadi serba tidak bisa, ya……!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1022001001510050,小糸,そ、そうですか……！,"B-Begitu, ya……!"
+1022001001510060,小糸,"よ、よかったですね……！
+明日も明後日も挨拶できます、よ……！","Sy-Syukurlah……!
+Besok, lusa, aku bisa menyapa lagi, kok……!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya berjalan cukup baik.)"
+1022001001510070,小糸,"え……！
+ち、違うんですか……！","Eh……!
+A-Apa aku salah……!?"
+1022001001510080,小糸,"そ、そうですか……！
+べ、別にいいですけど……！","B-Begitu, ya……!
+Y-Ya sudah, tidak apa-apa, kok……!"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya tadi aku bilang hal lain saja……)
+info,produce_communications/102200100151.json,,
+Translator,,,

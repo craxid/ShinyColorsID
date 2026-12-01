@@ -1,0 +1,41 @@
+id,name,text,trans
+1022001001210010,小糸,"あ……！
+ど、どうしよう……","Ah……!
+B-Bagaimana ini……"
+0000000000000,プロデューサー,"小糸？
+どうかしたか？","Koito?
+Ada apa?"
+1022001001210020,小糸,"あ、いえあの……お弁当、
+妹のと間違えて持ってきちゃったみたいで……","Ah, bukan, anu…… sepertinya bekal yang kubawa ini
+punya adikku, tertukar……"
+0000000000000,プロデューサー,"小糸、そういえば妹がいたんだったな 
+うーん、弁当か……","Oh iya, kamu punya adik, kan, Koito.
+Hmm, bekalnya, ya……"
+select,,"連絡して
+みたらどうだ？","Bagaimana kalau
+menghubunginya?"
+select,,"取りに
+戻るか？","Mau kembali
+mengambilnya?"
+select,,"中身が一緒なら
+大丈夫だろ","Kalau isinya sama saja,
+pasti tidak
+masalah."
+1022001001210030,小糸,"あ……そ、そうですよね……！
+そうします！","Ah…… b-benar juga, ya……!
+Akan kulakukan!"
+1022001001210040,小糸,ちょっと電話してきますね！,"Aku meneleponnya sebentar, ya!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1022001001210050,小糸,"い、いえ……！
+大丈夫です……！","T-Tidak……!
+Tidak apa-apa……!"
+1022001001210060,小糸,"あ、ありがとうございます
+連絡だけ、してみますね……！","T-Terima kasih.
+Akan kucoba menghubunginya saja……!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya berjalan cukup baik.)"
+1022001001210070,小糸,あ……そうですよね……,"Ah…… benar juga, ya……"
+1022001001210080,小糸,"い、一応、連絡して
+聞いてみます……","U-Untuk jaga-jaga, akan kuhubungi dan kutanyakan padanya……"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya tadi aku bilang hal lain saja……)
+info,produce_communications/102200100121.json,,
+Translator,,,

@@ -1,0 +1,36 @@
+id,name,text,trans
+1022001000910010,小糸,"ま、円香ちゃんが
+どういう子なのか、ですか……","M-Madoka-chan itu anak seperti apa, ya..."
+0000000000000,プロデューサー,"仲がいい小糸には
+どんなふうなのかと思ってさ","Aku penasaran bagaimana dia menurut Koito
+yang berteman baik dengannya."
+1022001000910020,小糸,"そ、そうですね……！
+な、仲のいいわたしとして……ですよね……","B-begitu ya...!
+S-sebagai temannya yang dekat... ya..."
+0000000000000,プロデューサー,"ああ、
+小糸から見たら、例えば……","Ah, dari sudut pandang Koito, misalnya..."
+select,,優しいとか,Baik?
+select,,厳しいとか,Serius?
+select,,怖いとか,Menakutkan?
+1022001000910030,小糸,"そ、そうなんです……
+いつもお菓子くれて……","B-begitu memang...!
+Dia selalu memberiku camilan..."
+1022001000910040,小糸,"あ、別にお菓子くれるから
+優しいって言ってるわけじゃ……！","Ah, bukan berarti kubilang dia baik
+hanya karena memberiku camilan...!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1022001000910050,小糸,"あ……そうですね……
+そういうところも……ありますけど","Ah... benar juga...
+Dia mungkin punya sisi seperti itu juga."
+1022001000910060,小糸,"それも、円香ちゃんの
+優しいところのひとつです……たぶん",Itu juga salah satu sisi baik Madoka-chan... mungkin.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1022001000910070,小糸,"は、はい……え、いえ！
+そ、そんなことないです……！","I-iya... eh, tidak!
+T-tidak benar...!"
+1022001000910080,小糸,"怖くなんてないですよ……！
+仲よしですから……！","Dia tidak menakutkan sama sekali...!
+Kami berteman baik...!"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... gagal. Coba kalau tadi kubilang hal lain...)
+info,produce_communications/102200100091.json,,
+Translator,,,
