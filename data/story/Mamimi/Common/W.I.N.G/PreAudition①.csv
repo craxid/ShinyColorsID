@@ -1,0 +1,33 @@
+id,name,text,trans
+4005001000110010,摩美々,"オーディション会場、着いちゃいましたねー……
+仕方がないのでー、ほどほどに受けてくることにしまぁす","Kita sudah sampai di tempat audisinya...
+Mau bagaimana lagi, jadi akan kucoba sedikit saja supaya
+lolos."
+0000000000000,プロデューサー,"（このままじゃだめだ
+摩美々のやる気を引き出さないと……！）","(Ini nggak bagus.
+Mamimi harus lebih termotivasi!)"
+select,,"真面目に
+やらないとダメだ","Kalau nggak dilakukan
+dengan serius, itu
+nggak bagus."
+select,,頑張ってこい！,"Pergi dan lakukan
+yang terbaik!"
+select,,絶対に受かる,"Kamu pasti
+akan lolos."
+4005001000110020,摩美々,"……。怒られちゃうならぁ、仕方ないですねー
+頑張ってきますー","...Kalau kamu sampai semarah itu, aku nggak punya
+pilihan. Aku akan berusaha sebaik mungkin."
+0000000000000,プロデューサー,（真剣になってくれたようだな。よかった）,(Sepertinya dia menanggapiku dengan serius. Baguslah.)
+4005001000110030,摩美々,"私に、そんなこと言うんですかぁ……
+ふーん……それなら、やってみてもいいですかねー","Bilang hal seperti itu padaku...
+Hmmm... Kalau begitu, mungkin akan kucoba lakukan."
+0000000000000,プロデューサー,（よし。少しはやる気になってくれたようだ）,(Bagus. Sepertinya dia jadi sedikit termotivasi.)
+4005001000110040,摩美々,"どこからそんな自信、くるんですかぁ？
+絶対に受かるならぁ、もう頑張らなくていいですよねー","Dari mana datangnya kepercayaan diri ituuu?
+Kalau aku pasti lolos, berarti aku nggak perlu
+berusaha lagi dong."
+0000000000000,プロデューサー,"（しまった……
+やる気を引き出すことはできなかったか……）","(Sial...
+Aku nggak berhasil memotivasinya...)"
+info,produce_communication_cheers/400500100011.json,,
+Translator,,,

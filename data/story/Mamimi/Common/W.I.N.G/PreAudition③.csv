@@ -1,0 +1,29 @@
+id,name,text,trans
+4005001000130010,摩美々,"これからオーディションですケドー
+なんかもう、疲れちゃいましたぁ……","Audisinya mulai sekarang, tapiii...
+Entah kenapa, aku sudah capek..."
+0000000000000,プロデューサー,"（冗談ではなさそうだ
+気負っているのか……？）",(Kedengarannya bukan bercanda. Apa dia cemas...?)
+select,,大丈夫。信じてるぞ,"Nggak apa-apa. Aku percaya
+padamu."
+select,,できることをすればいい,Lakukan yang kamu bisa.
+select,,休むにはまだ早いぞ,"Masih terlalu dini
+buat istirahat."
+4005001000130020,摩美々,"なんですかぁ、突然
+真顔でそれは……ちょっと恥ずかしくないですかぁ？","Kenapa tiba-tiba begitu?
+Bilang begitu dengan wajah seserius itu... nggak
+malu?"
+0000000000000,プロデューサー,"（少し戸惑っているようだが、
+表情が明るくなったな）","(Dia kelihatan agak bingung,
+tapi ekspresinya jadi lebih cerah.)"
+4005001000130030,摩美々,"当たり前ですよー
+何言ってるんですかぁ？","Ya tentu saja akan kulakukan.
+Kamu ini ngomong apa sih?"
+0000000000000,プロデューサー,（肩の力がちょっとは抜けたみたいだ）,(Sepertinya bahunya sedikit lebih rileks.)
+4005001000130040,摩美々,"そーですかぁ？
+休むのに、早いも遅いもないと思いますケド","Begitu ya?
+Kalau soal istirahat, kurasa nggak ada kata
+terlalu cepat atau terlalu lambat."
+0000000000000,プロデューサー,（気持ちを軽くすることはできなかったか……）,(Aku nggak berhasil mencairkan suasana hatinya...)
+info,produce_communication_cheers/400500100013.json,,
+Translator,,,

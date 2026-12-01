@@ -1,0 +1,146 @@
+id,name,text,trans
+0000000000000,プロデューサー,"（摩美々にとって、今までで最も大きな規模の
+ファッションショー、そしてミニライブ……）","(Ini fashion show terbesar Mamimi sejauh ini,
+dan dia juga punya mini-live...)"
+0000000000000,プロデューサー,"（そろそろ始まるが……
+なんだかプロデューサーの俺が緊張してきたな）","(Sudah hampir mulai... sebagai produsernya, aku
+agak gugup.)"
+0000000000000,プロデューサー,"摩美々、もうすぐ本番だけど
+大丈夫か？","Mamimi, sudah hampir waktunya.
+Bagaimana perasaanmu?"
+1005001050010,摩美々,えー、なにがですかぁ？,"Hmmmm, perasaan soal apa?"
+0000000000000,プロデューサー,"お、いつも通りだな
+緊張してるんじゃないかと思っていたが","Oh, seperti biasa ya? Kukira kamu akan
+lebih gugup."
+1005001050020,摩美々,まぁ、リハも大丈夫でしたからねー,"Yaa, gladi bersihnya berjalan sangaaat lancar."
+0000000000000,プロデューサー,"リハがうまくいったからといって、本番前に
+落ち着いていられるとは限らない。摩美々はさすがだな","Orang lain akan gugup sebelum acara utama
+meski gladi bersihnya berjalan baik. Tapi sepertinya tidak
+masalah untukmu."
+1005001050030,摩美々,"……こーんなに余裕を持ててるのはぁ、誰かさんに、
+レッスンしろしろ言われ続けたからかも、しれませんねー","Hmm, kenapa ya... Jangan-jangan karena seseorang
+membuatku melakukan sejuta Latihan selama iniii..."
+0000000000000,プロデューサー,"ははっ。日々のレッスンは、
+思いがけないところで役に立つだろ？","Haha, sepertinya Latihan itu terbukti berguna dengan cara
+yang tidak terduga kali ini."
+1005001050040,摩美々,今回はぁ、役に立ったと思いますケドー,Memang tidak terlalu tidak terduga itu sih.
+0000000000000,プロデューサー,"役に立たないはずがないさ。摩美々がアイドルとして
+輝くため、必要なことを選んできたつもりだからな","Tentu saja terbukti berguna. Latihan itu adalah
+sesuatu yang kamu pilih sendiri, demi menjadi
+idol yang hebat."
+1005001050050,摩美々,"そうですねー。アイドルになってからの私は、
+らしくないこといっぱいしてきましたぁ","Memang benaaar. Sejak aku menjadi idol, aku sudah
+melakukan banyaaak hal yang tidak seperti diriku."
+1005001050060,摩美々,"笑顔も、レッスンも、握手会も、
+アイドルらしくて、私らしくなかったはずなのに……","Senyuman, Latihan, acara jabat tangan,
+semuanya adalah hal yang dilakukan idol. Meski itu bukan
+sesuatu yang biasanya kupedulikan..."
+1005001050070,摩美々,"今じゃすっかり、
+私になくてはならないものになっちゃいました","Sekarang, semuanya sudah menjadi penting bagiku."
+1005001050080,摩美々,これも、誰かさんのおかげですかねー……？,"Jangan-jangan ini juga kesalahan seseorang
+tertentu yaaa?"
+0000000000000,プロデューサー,……摩美々,...Mamimi.
+1005001050090,摩美々,べっ、別にー、感謝したわけじゃないですからぁ……,"J-Jangan menatapku seperti itu, aku tidak berterima
+kasih kepadamu kok."
+1005001050100,摩美々,"プロデューサーがあんまり厳しいからぁ
+無理やり変えられちゃっただけですよー","Kamu terlalu kakUUU, kamu memaksaku berubah
+menjadi seperti sekarang ini."
+0000000000000,プロデューサー,でも、まんざらでもないって顔だな,Sepertinya kamu tidak terlalu keberatan sih.
+1005001050110,摩美々,"そうですねー
+アイドルになる前よりは、退屈してないかもしれませんー","Mungkin iyaaa, yang jelas sekarang tidak semembosankan dulu sejak aku
+menjadi idol."
+1005001050120,摩美々,"……まぁ、私の実力が高いからぁ
+プロデューサーの要望にこたえられただけですけどー","...Ini semua berkat kemampuanku, aku hanya memenuhi
+keinginan Produser kok."
+0000000000000,プロデューサー,"ははっ、それもそうだな
+これからも期待してるぞっ","Haha, kamu benar soal itu. Aku akan menantikan
+hal-hal hebat lainnya yang akan datang."
+1005001050130,摩美々,"……プロデューサー
+こんな悪い子に期待し続けてくれて……","...Produser, karena selalu percaya pada gadis nakal ini..."
+1005001050140,摩美々,あ…………ぅ,Te.........ma.
+0000000000000,プロデューサー,"ん、どうした？
+言いづらいことか？","Hm, ada apa? Apa ada sesuatu yang
+sulit diucapkan dengan lantang?"
+1005001050150,摩美々,な、なんでもありませんよー,B-Bukan apa-apaaa.
+1005001050160,摩美々,"あー、もーすぐ本番ですねー
+なんだかぁ、急に緊張してきちゃった気がしますー","Oh tidaaak, sudah hampir waktunya tampil sungguhan. Tiba-tiba
+aku mulai merasa gugup."
+1005001050170,摩美々,"プロデューサー、こんな私に、いつもみたいに
+何か言っておきたいこととかありますー？","Produser, apa tidak ada yang ingin kamu katakan
+kepadaku di saat seperti iniii?"
+0000000000000,プロデューサー,そうだな……,Hmm...
+select,,今日の摩美々は最高だ！,"Kamu yang
+terbaik!"
+select,,思いっきり楽しめ！,Bersenang-senanglah!
+select,,すべて出し切ってこい！,Kerahkan semuanya!
+1005001050180,摩美々,えー、大げさじゃないですかぁ？,"Apaaa, itu jelas berlebihan."
+0000000000000,プロデューサー,本当のことだぞ？,Aku serius sekali.
+1005001050190,摩美々,"そうなんですかぁ……不思議ですねー、
+褒められるのってあんまり好きじゃないんですケドー","Begitukaaah. Aneh ya, biasanya aku tidak terlalu suka
+menerima pujian tapi..."
+1005001050200,摩美々,"プロデューサーに褒められると、
+悪い気しないんですよねー","Saat aku dipuji olehmu, rasanya tidak terlalu
+buruk."
+1005001050210,摩美々,"こんなふうに思うってことはぁ、
+プロデューサーがヘンな人ってことですかねー？","Kira-kira, apa karena Produser itu orang aneh yaaa?"
+0000000000000,プロデューサー,"俺は普通に褒めただけだから
+変ではないと思うんだが……","Aku hanya memujimu dengan normal, jangan pikir
+ada yang aneh soal itu."
+0000000000000,プロデューサー,"褒められるのが好きじゃないって、
+摩美々こそ変わってないか？","Faktanya, bukankah kamu yang aneh karena tidak mau
+dipuji?"
+1005001050220,摩美々,そうかもしれないですねー,Mungkin benaaar.
+0000000000000,プロデューサー,"さ、そうこうしているうちに、
+本番が始まるみたいだぞ","Dan dengan itu, sepertinya pertunjukannya dimulai."
+1005001050230,摩美々,ふふー、私はいつも通りにやってきますねー,"Fufuu, aku akan melakukan seperti yang selalu kulakukan."
+1005001050240,摩美々,それがプロデューサーの求めていること……ですよね？,Itulah yang kamu ingin aku lakukan... kan?
+0000000000000,プロデューサー,"ああ、もちろんだ
+行ってこい！",Tentu saja! Pergilah!
+1005001050250,摩美々,"えー、そういうのってー、
+私っぽくないと思いませんかぁ？","Apaaa, itu tidak benar-benar gayaku, tahu?"
+0000000000000,プロデューサー,"摩美々なりに、楽しかったと思える
+ライブになればいいんだ","Asalkan kamu menjadikannya Live yang kamu nikmati,
+itu sudah cukup."
+0000000000000,プロデューサー,"それに、こんな大きなステージ、
+きっと楽しめるぞ！","Maksudku, lihat ukuran panggung ini, tidak mungkin
+itu tidak menyenangkan!"
+1005001050260,摩美々,……本当に楽しめるんですかぁ？,...Apa kamu beneeeran berpikir aku akan bisa bersenang-senang?
+0000000000000,プロデューサー,"もちろんだ！　それに、摩美々がステージに立つことで、
+幸せな気持ちになれるファンがたくさん集まってる","Tentu saja! Lagipula, ada banyak penggemar yang akan
+sangat senang melihatmu naik ke panggung itu."
+0000000000000,プロデューサー,"摩美々はたくさんの人を幸せにできるんだ
+それはきっと楽しさに繋がると思うぞ","Kamu akan bisa membawa kebahagiaan bagi semua orang itu. Bukankah
+itu sesuatu yang patut disyukuri?"
+1005001050270,摩美々,"……人を幸せにする楽しさ、ですかぁ
+それは、私も少し気になる世界ですケド","...Kebahagiaan dari membawa kebahagiaan, huuuh. Itu memang terdengar agak
+seperti dunia yang akan menarik minatku."
+0000000000000,プロデューサー,"なら、その世界が見える景色を、
+ステージの上からしっかり目に焼き付けてこい！","Kalau begitu, saat kamu melihat dunia itu dari atas panggung,
+pastikan membakar gambarnya ke dalam ingatanmu!"
+1005001050280,摩美々,"……まぁ、そこまで言うならー
+眺めてきまぁす","...Baiklah kalau kamu sampai segitunyaaa, aku akan pergi melihatnya
+sendiri."
+0000000000000,プロデューサー,ああ、いっぱい楽しんでくるんだぞ！,"Kedengarannya bagus, bersenang-senanglah di sana!"
+0000000000000,プロデューサー,"これがアイドル・摩美々の伝説のステージになるくらい
+全力でやってくるんだ！","Panggung ini akan menjadi awal dari legenda
+Mamimi sang Idol!"
+1005001050290,摩美々,"えー、プロデューサー
+今日も熱すぎますよー",Apaaaat... Kamu bersemangat seperti biasanyaaa.
+0000000000000,プロデューサー,"熱くもなるだろ！
+今日まで、摩美々がどれだけ頑張ったか見てきたんだからな","Tentu saja! Aku sudah melihat seberapa keras kamu
+bekerja untuk sampai ke titik ini."
+0000000000000,プロデューサー,その成果を、ファンのみんなにも知ってもらいたいだろ,"Apa kamu tidak ingin penggemar melihat hasil dari semua
+usaha itu?"
+1005001050300,摩美々,そうですかねー……,Itu poin yang bagusss...
+1005001050310,摩美々,"まぁ、ほどほどに頑張ってみますねー
+でも、期待しないでくださいよー？","Kurasa aku akan berusaha sedikiiit, tapi jangan terlalu
+berharap, yaaa?"
+0000000000000,プロデューサー,そうは言っても、ステージでは本気をだすんだろ？,"Kamu bilang begitu, tapi aku tahu kamu akan menjalaninya dengan serius
+di atas panggung."
+1005001050320,摩美々,"ふふー。それは見てのお楽しみ、ですかねー
+じゃあ、行ってきますねー","Fufuu, kalau begitu kamu bisa menantikan ituuu.
+Baiklah, sampai nanti yaaa."
+0000000000000,プロデューサー,ああ、行ってこい！,"Yup, pergilah!"
+0000000000000,プロデューサー,（摩美々なら、全力でやってくれるはずだ）,(Mamimi yang kukenal pasti akan melakukan yang terbaik.)
+info,produce_events/100500105.json,,
+Translator,Cheez,,

@@ -1,0 +1,153 @@
+id,name,text,trans
+0000000000000,プロデューサー,"（仕事で近くまで来たし、
+せっかくだから摩美々のレッスンを見てみよう）","(Karena kebetulan dekat kantor,
+aku memutuskan mampir untuk melihat bagaimana Latihan Mamimi.)"
+0000000000000,プロデューサー,（摩美々は……お、いたいた）,"(Mamimi... oh, itu dia.)"
+1005001030010,摩美々,"もう一回同じところですかぁ？
+わかりましたぁ","Bagian yang sama sekali lagi?
+Baaiklah."
+0000000000000,プロデューサー,"（すごく激しいダンスを踊ってるな……普段とは大違いだ、
+えらいぞ摩美々……！）","(Dia menari dengan begitu energik... Sangat berbeda dari biasanya,
+kerja bagus, Mamimi!)"
+0000000000000,プロデューサー,（…………お、そろそろ休憩のようだ）,"(...Ah, sepertinya sebentar lagi waktu istirahat.)"
+1005001030020,摩美々,"あ、プロデューサーじゃないですかぁ
+どーしたんですかぁ？","Oh, bukankah itu Produser?
+Sedang apa di sini?"
+0000000000000,プロデューサー,"仕事で近くまで来たから、
+摩美々が頑張ってる姿を見に寄ったんだ","Aku kebetulan dekat sini karena Pekerjaan,
+jadi aku datang untuk melihat Mamimi bekerja keras."
+0000000000000,プロデューサー,ちゃんとレッスンを受けててえらいじゃないか,"Mengikuti Latihanmu dengan begitu serius, rajin sekali kamu?"
+1005001030030,摩美々,"別にー、これくらいなら
+普通にできますよー","Biasa saja, segini sih bisa kulakukan tanpa kesulitan."
+0000000000000,プロデューサー,"そういえば、前にレッスントレーナーさんが
+摩美々は覚えが早いと褒めてたぞ","Ngomong-ngomong, tempo hari pelatih Latihan
+memujimu soal betapa cepatnya kamu belajar."
+0000000000000,プロデューサー,"姿勢もいいし、
+昔、楽器を習っていたからか、音感もいいって","Posturmu bagus, dan karena kamu punya pengalaman dengan alat musik, rasa nadamu juga bagus sekali."
+0000000000000,プロデューサー,"それに、前より撮影も上達しているしな
+少しずつ、笑顔がよくなっているって評判だ","Selain itu, hasil fotomu jauh lebih bagus dari sebelumnya. Sedikit demi sedikit, senyummu mulai terlihat!"
+1005001030040,摩美々,…………,......
+0000000000000,プロデューサー,ん？　急に黙って、どうした？,Hm? Kamu tiba-tiba diam. Ada apa?
+1005001030050,摩美々,"……もう帰りますねー
+さよーならぁ","...Aku pulang saja sekarang.
+Dadah."
+0000000000000,プロデューサー,"え……本当にどうしたんだ
+どこか体調でも悪いのか？","Eh... Sebenarnya ada apa?
+Kamu merasa tidak enak badan?"
+1005001030060,摩美々,なんだか、めんどーになったんですー,"Entah kenapa, tiba-tiba jadi merepotkan."
+0000000000000,プロデューサー,"……面倒って──
+最近、少しずつやる気を見せていたのに、どうしたんだ？","...Merepotkan?
+Belakangan ini kamu mulai termotivasi sedikit demi sedikit, sekarang kenapa?"
+1005001030070,摩美々,"別に、どうもしてませんケド？
+本当にめんどーなだけですー","Tidak terjadi apa-apa kok?
+Memang tiba-tiba saja jadi merepotkan."
+0000000000000,プロデューサー,"そう言っても、まだレッスンは終わってないぞ
+最後まで真面目にやらないと駄目だ、摩美々","Meski begitu, Latihannya masih belum selesai.
+Kamu harus melakukannya dengan serius sampai akhir, Mamimi."
+1005001030080,摩美々,"今日のレッスンは完璧ですからぁ、
+別に、同じところ繰り返さなくても大丈夫ですよー？","Latihan hari ini berjalan sempurna,
+jadi tidak ada gunanya mengulang hal yang sama
+berkali-kali, kan?"
+1005001030090,摩美々,それとも、やらないと駄目な理由があるんですかぁ？,Atau ada alasan lain untuk terus melakukannya?
+select,,"摩美々なら
+もっと上を目指せる","Karena ini Mamimi,
+kamu bisa membidik lebih tinggi."
+select,,毎日の積み重ねが大事だ,"Pengulangan setiap hari
+itu penting."
+select,,"日々、
+成長を実感できるからだ","Dengan begitu, kamu
+bisa merasakan
+pertumbuhanmu setiap hari."
+0000000000000,,★選択肢①【摩美々ならもっと上を目指せる】,★Pilihan①
+0000000000000,プロデューサー,摩美々ならもっと上を目指せる,"Karena ini Mamimi, kamu bisa membidik lebih tinggi."
+0000000000000,プロデューサー,だから、これくらいで満足しちゃ駄目だ,Itulah kenapa kamu tidak boleh puas hanya dengan ini.
+1005001030100,摩美々,"今でもちゃんと踊れてますしー、
+これ以上やっても、意味ないんじゃないですかぁ？","Tapi aku baru saja menari dengan sempurna,
+bahkan kalau aku terus melakukannya pun tidak akan ada yang berubah, kan?"
+0000000000000,プロデューサー,"アイドルの成長に終わりなんてない
+そして、成長し続けるアイドルがみんなを魅了するんだ","Pertumbuhan idol tidak ada akhirnya.
+Lagipula, idol yang terus meningkatkan dirinya memukau semua orang."
+1005001030110,摩美々,"でもー、別に私には、
+高い目標とかもありませんしー","Tapaai...
+Aku tidak punya tujuan tinggi seperti itu atau apa pun."
+1005001030120,摩美々,"だからぁ、成長を続けるとか、上を目指すとかぁ、
+ピンとこないんですよねー","Itulah kenapa hal seperti 'terus meningkatkan diri' atau
+'membidik puncak' rasanya tidak cocok untukku."
+0000000000000,プロデューサー,"なら、トレーナーさんに相談してみるよ。次から、
+更にレベルが高くてハードなレッスンをするように、って","Kalau begitu, bicaralah dengan pelatihmu.
+Suruh mereka menaikkan level Latihanmu agar lebih sulit."
+0000000000000,プロデューサー,"より良いパフォーマンスをしているうちに、
+目標も見つかってくるかもしれないからな","Dengan menampilkan pertunjukan yang lebih baik lagi,
+kamu mungkin akan menemukan tujuan baru."
+1005001030130,摩美々,"あー、……そーいえばぁ、さっきのレッスンで、
+うまくできないところ、あったかもしれませんー","Ahh... Ngomong-ngomong soal itu,
+kurasa ada satu langkah di Latihan sebelumnya yang tidak bisa kulakukan dengan baik."
+1005001030140,摩美々,"こういうのってー
+できないままにするの、よくないんですよねー？","Hal seperti itu,
+tidak boleh kita biarkan saja, iya kaaan?"
+0000000000000,プロデューサー,"ああ、そうだ
+じゃあ、今日はまだ帰らず、レッスンの続きをするな？","Oh, benar juga.
+Nah, bagaimana kalau kamu tetap di sini dan melanjutkan Latihanmu?"
+1005001030150,摩美々,"ふふー、丸め込まれちゃいましたぁ
+プロデューサーの言うこと、今日は聞いてあげますねー","Fufu~, aku berhasil dibujuk.
+Untuk hari ini, akan kudengarkan kata Produser."
+0000000000000,,★選択肢②【毎日の積み重ねが大事だ】,★Pilihan②
+0000000000000,プロデューサー,"確かに摩美々が、
+レッスンを上手くこなしてるのは認める",Aku akui kamu sudah mengikuti Latihanmu dengan cukup baik.
+0000000000000,プロデューサー,"でも、毎日ちゃんとやってないと、
+いつか他のメンバーに、置いていかれる日がくるぞ","Tapi, kalau kamu tidak melakukannya dengan benar setiap hari,
+hari ketika kamu tertinggal dari anggota unit lain pasti akan tiba."
+1005001030160,摩美々,"そうしたらぁ
+その時に頑張ればいいじゃないですかぁ？","Kalau itu terjadi...
+Bukankah aku tinggal berusaha saat waktunya tiba?"
+0000000000000,プロデューサー,"一度ついた差は、そう簡単には埋まらない
+こっちが助走している間に、あっちは全速力だ","Sekali seseorang memimpin, sulit untuk mengejarnya.
+Selagi kamu berusaha mencapai level mereka, mereka akan melangkah lebih jauh lagi."
+0000000000000,プロデューサー,そうなると大変な思いをするのは、摩美々自身だぞ？,"Kalau itu terjadi, bukankah Mamimi sendiri yang akan kesulitan?"
+0000000000000,プロデューサー,"もし大きな差ができてしまったら……ひとりで
+居残り練習の日々、なんてこともありえるんだからな",Kalau selisihnya sebesar itu... Mungkin berlatih lembur sendirian adalah satu-satunya hal yang bisa kamu lakukan.
+1005001030170,摩美々,"……ひとりで居残りはぁ、絶対したくないですねー
+別に歌もダンスも苦手なわけじゃないですしー","...Aku tidak mau melakukan itu, berlatih lembur sendirian.
+Lagipula aku tidak kesulitan dengan menyanyi atau menari."
+0000000000000,プロデューサー,なら、どうすべきかは、わかるな？,"Kalau begitu, kamu tahu apa yang harus dilakukan sekarang?"
+1005001030180,摩美々,"レッスンはめんどーですけどー、
+居残りはもっとめんどーかもしれませんねー","Latihan memang merepotkan, tapi...
+Berlatih lembur akan lebih merepotkan lagi."
+1005001030190,摩美々,"今日はもうちょっとだけ頑張りますけどー、私が
+逃げないように、見張っておくべきかもしれませんよー？","Hari ini aku akan berusaha sedikit lagi, tapi kamu mungkin harus terus mengawasiku supaya aku tidak kabur, tahu?"
+0000000000000,,★選択肢③【日々、成長を実感できるからだ】,★Pilihan③
+0000000000000,プロデューサー,日々、成長を実感できるからだ,"Dengan begitu, kamu bisa merasakan pertumbuhanmu setiap hari."
+1005001030200,摩美々,"私だってー、成長は感じてますよぉ
+でも、もう、できるんですよねー","Aku memang merasakan pertumbuhanku.
+Tapi, aku sudah bisa melakukannya dengan baik."
+1005001030210,摩美々,"ちゃんと歌って踊れる曲を、何度も繰り返し練習する必要
+あるんですかぁ？　意味なくないですかぁ？","Apa perlu berlatih lagu yang sudah bisa kunyanyikan dan kutarikan dengan baik berulang-ulang?
+Bukankah itu agak sia-sia?"
+0000000000000,プロデューサー,"同じ内容でも、練習を重ねる毎に練度が高まるし、
+自分に足りない部分がわかってきたりするんだ","Meski isinya sama, semakin sering kamu berlatih, level kemampuanmu akan semakin tinggi, dan kamu akan memahami hal-hal yang kurang darimu."
+0000000000000,プロデューサー,"そうなれば自然と、
+自分がやるべきことが見えてくるはずだぞ","Dan kemudian secara alami,
+kamu akan bisa melihat apa yang perlu kamu lakukan."
+1005001030220,摩美々,"本当ですかぁ？
+私にも……見つかるんですか？","Begitukaaah?
+Apa aku akan bisa melihatnya sendiri?"
+0000000000000,プロデューサー,"ああ、見つかる
+しっかりレッスンしていれば、必ずな","Iya, tidak diragukan lagi.
+Kalau kamu mengikuti Latihanmu dengan benar, pasti bisa."
+1005001030230,摩美々,"……ふふー。ちょっとなら、騙されてあげても
+いい気がしてきたかもしれませんねー","...Fufu. Kedengarannya agak menyenangkan.
+Meski aku sedang ditipu di sini."
+1005001030240,摩美々,"でもー、やっぱり同じ曲ばかりだと、
+飽きちゃうんですよねー","Tapaai, kalau selalu lagu yang sama.
+Lagipula, aku akan bosan."
+0000000000000,プロデューサー,"それなら、曲数を増やすために
+レッスンの数も増やすようトレーナーさんに頼んでくるよ","Kalau begitu, supaya jumlah lagu yang bisa kamu tampilkan bertambah, aku akan meminta pelatih menambah jumlah Latihan juga."
+1005001030250,摩美々,あー……、やっぱりまだ飽きてないかもしれませんー,"Ahh... Sebenarnya, kurasa aku belum sebosan itu."
+0000000000000,プロデューサー,"本当だな？
+途中で投げ出さず、続けるな？","Benarkah?
+Kita batalkan saja ide itu dan lanjut seperti sekarang?"
+1005001030260,摩美々,"はーい。これからも飽きないよーに工夫して、
+繰り返しやってみますねー","Iyaaa. Mulai sekarang, aku akan mencari cara supaya tidak bosan,
+dan mencobanya lagi dari awal."
+info,produce_events/100500103.json,,
+Translator,,,

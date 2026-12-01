@@ -1,0 +1,60 @@
+id,name,text,trans
+0000000000000,プロデューサー,"一次審査、通ったぞ
+よかったな、摩美々","Kita lolos seleksi pertama. Bagus, Mamimi."
+7005001010010,摩美々,──へぇー、そーなんですかぁ,"──Hee, gitu yaa?"
+0000000000000,プロデューサー,"……うれしくないのか？
+摩美々の頑張りが認められたんだぞ？","...Kamu tidak senang?
+Padahal kerja kerasmu diakui, lho?"
+7005001010020,摩美々,"うーん、どうですかねー？
+まだ、アイドルって感じはないのでー……","Hmm, gimana yaa?
+Aku masih belum merasa seperti idolー..."
+0000000000000,プロデューサー,"（……まぁ、まだ一次審査を突破しただけだからな
+二次審査、三次審査だってある）","(...Yah, kita baru saja lolos seleksi pertama.
+Masih ada seleksi kedua, dan ketiga.)"
+0000000000000,プロデューサー,"摩美々の素質なら、まだまだ、もっと上へ行けるだろうし
+こんなところでは喜んでいられないか","Dengan bakat Mamimi, kamu masih bisa melangkah
+jauh lebih tinggi dari ini.
+Bukankah kamu akan senang kalau begitu?"
+7005001010030,摩美々,えー、別にそういうんじゃないですケドー,"Ehー tidak juga sih, kayaknyaー"
+7005001010040,摩美々,ていうかぁ実際、マジうれしいですしー,"Jujur saja, aku senang banget kokー"
+0000000000000,プロデューサー,"まったく、本当にうれしいと思っているのか？
+もっと素直に喜んでもいいんだぞ","Yang benar, kamu memang senang?
+Aku ingin kamu lebih jujur mengekspresikannya."
+7005001010050,摩美々,"さぁ、どうでしょうねー？
+まぁでもー、少なくとも、嫌な気分ではないですよー","Yaa, gimana yaa? Yah, tapiー setidaknya,
+perasaanku tidak buruk kokー"
+7005001010060,摩美々,"もしかしたらぁ、プロデューサーの助言もー
+ちょーっと、役に立ったかもですねー","Mungkin saja, saranmu ituu sedikit saja
+bergunaー"
+0000000000000,プロデューサー,"……摩美々に足りないものがあるって話か
+言っておくけど、まだまだあるからな","...Soal aku bilang ada yang kurang darimu?
+Meski begitu, itu memang benar."
+7005001010070,摩美々,えー……まだなにかあるんですかぁ？,Ehー... Masih ada yang lain?
+0000000000000,プロデューサー,"あぁ、沢山ある
+けどそれは、それだけ摩美々が成長できるってことだ","Iya, banyak sekali. Tapi justru karena itu,
+artinya kamu masih bisa bertumbuh sebanyak itu."
+0000000000000,プロデューサー,"二次審査や三次審査を突破するためにも
+一つずつ足りないものを埋めていこう","Supaya bisa lolos seleksi kedua dan ketiga,
+ayo kita lengkapi kekuranganmu sedikit demi sedikit."
+0000000000000,プロデューサー,摩美々もここまで来たんだ,"Kamu sudah sampai sejauh ini, Mamimi."
+0000000000000,プロデューサー,"そろそろアイドルとしての
+自覚を持つようになっていってくれるとうれしい","Aku akan senang kalau kamu perlahan mulai menyadari
+dirimu sebagai seorang idol."
+7005001010080,摩美々,"そんなものなくても、仕事だってちゃんとしてますしー
+私は大丈夫だと思いますけどー","Walau aku tidak sadar pun, aku tetap bisa bekerja dengan baikー
+Kurasa itu tidak masalahー"
+7005001010090,摩美々,頑張るのも、めんどーですしー,Berusaha sekuat tenaga itu merepotkan sekaliー
+0000000000000,プロデューサー,"（まったく……これじゃあ、先が不安だな
+……けど、このモチベーションで審査を突破したんだな）","(Astaga... Kalau begini terus, aku khawatir soal masa depan...
+Tapi kita berhasil lolos seleksi pertama dengan
+motivasi seperti ini.)"
+0000000000000,プロデューサー,"（摩美々はどう思ってるか知らないけど
+それだけ、ポテンシャルが高いってことなんだろう）","(Aku tidak tahu apa yang Mamimi pikirkan.
+Hanya saja potensinya memang tinggi.)"
+7005001010100,摩美々,どうかしたんですかぁ、プロデューサー,"Ada apa, Produser?"
+0000000000000,プロデューサー,"ちょっと、摩美々の今後を考えていたんだ
+摩美々が更に上を目指すには、どうすればいいかってな",Cuma... memikirkan masa depanmu. Bagaimana caranya agar kamu bisa membidik tempat yang lebih tinggi lagi?
+7005001010110,摩美々,"……めんどーなことじゃなければ、
+まぁ、頑張ってみますよー","...Kalau bukan hal yang merepotkan, yah, akan kucoba berusahaー"
+info,produce_events/700500101.json,,
+Translator,Batsu,,

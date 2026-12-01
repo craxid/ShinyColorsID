@@ -1,0 +1,26 @@
+id,name,text,trans
+6005001060010,摩美々,勝っ……ちゃった……？,Aku menang... semuanya...?
+0000000000000,プロデューサー,摩美々、おめでとう！,"Mamimi, selamat!"
+6005001060020,摩美々,"あれ？　プロデューサー？
+これ……夢じゃないですよねー？","Hah? Produser?
+Ini... aku tidak sedang bermimpi, kan?"
+0000000000000,プロデューサー,ああ、夢じゃない、現実だ,"Iya, ini bukan mimpi. Ini nyata."
+6005001060030,摩美々,まぁ、まみみなら？　これくらいフツーですけどねー,"Yaa... ini benar-benar Mamimi?
+Padahal aku hanya berjalan seperti biasa～"
+0000000000000,プロデューサー,"そんなことはないぞ
+普通にしていたら、ここまでは決して届かなかった","Tidak begitu. Kalau kamu berjalan seperti biasa,
+kamu tidak akan pernah sampai ke titik ini."
+0000000000000,プロデューサー,本当によく頑張ったな、摩美々,"Kamu benar-benar sudah berusaha sebaik mungkin, Mamimi."
+6005001060040,摩美々,……そ、そんなに、褒めないでくださいよー,...J-Jangan... terlalu memujikuー
+6005001060050,摩美々,"……もー、最低です、プロデューサー……
+まみみ、褒められて泣くなんて初めてですよー……？","...Astaga, kamu benar-benar yang terburuk, Produser...
+Apa ini pertama kalinya Mamimi dipuji sambil
+menangisー...?"
+0000000000000,プロデューサー,"（摩美々……
+口ぶりは変わらないけど、本当に嬉しそうだ）","(Mamimi... Meski cara bicaramu tidak
+berubah, kamu benar-benar senang.)"
+0000000000000,プロデューサー,"（いろいろあったけど、
+やっと本当の摩美々を見れた気がするな……）","(Karena berbagai alasan, aku merasa akhirnya melihat
+Mamimi yang sebenarnya...)"
+info,produce_events/600500106.json,,
+Translator,Batsu,,

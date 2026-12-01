@@ -1,0 +1,30 @@
+id,name,text,trans
+4005001000120010,摩美々,うーん……あんまり、気分が乗らないんですよねー,Hmmm... Rasanya aku lagi nggak mood.
+0000000000000,プロデューサー,"（集中できてないな
+気分を盛り上げるには……）","(Aku harus menaikkan mood-nya
+supaya dia bisa berkonsentrasi, jadi...)"
+select,,ずっと見てるからな,"Aku akan menonton
+semuanya."
+select,,"案外楽しいかも
+しれないぞ？","Bisa jadi ini
+ternyata menyenangkan."
+select,,摩美々のためになる,"Ini demi
+kebaikanmu sendiri."
+4005001000120020,摩美々,"プロデューサーが見てるなら、サボれないですねー
+ふふー。悪い気はしないですー","Kalau Produser menonton, aku nggak bisa bermalas-malasan.
+Fufu. Rasanya juga nggak buruk, sih."
+0000000000000,プロデューサー,"（リラックスしているが……
+やる気も出てきたようだ）","(Dia terdengar santai...
+Sepertinya dia dapat sedikit motivasi.)"
+4005001000120030,摩美々,"えー……本当ですかぁ？
+まぁ、試してみるのも悪くないですかねー","Eeh... Benarkah?
+Yah, nggak ada salahnya mencoba."
+0000000000000,プロデューサー,"（ちょっとは乗り気になってくれたみたいだ
+一安心だな）","(Sepertinya dia mulai tertarik.
+Aku lega.)"
+4005001000120040,摩美々,"……そうなんですかぁ？
+いまいちピンときませんー","Begitu ya?
+Aku nggak terlalu merasa begitu..."
+0000000000000,プロデューサー,（言葉に説得力がなかったか……）,(Apa kata-kataku kurang meyakinkan...?)
+info,produce_communication_cheers/400500100012.json,,
+Translator,,,
