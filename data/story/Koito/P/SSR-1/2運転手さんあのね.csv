@@ -1,0 +1,60 @@
+id,name,text,trans
+2022004020010,小糸,…………！,…………!
+2022004020020,小糸,あ……,Ah……
+2022004020030,小糸,鍵、閉まってる……\nどどどどうしよう……,Pintunya terkunci…… g-g-gimana ini……
+0000000000000,プロデューサー,……あれ、小糸？,"……Eh, Koito?"
+2022004020040,小糸,ぴゃ！？,Pya!?
+0000000000000,プロデューサー,どうしたんだ\nこんな朝早くに,Kenapa kamu di sini pagi-pagi sekali?
+2022004020050,小糸,あ……,Ah……
+2022004020060,小糸,な、なんだ……\nプロデューサーさん……,O-Oh…… ternyata cuma Produser-san……
+2022004020070,小糸,──はっ\nあ、そ、そうだ……！,"──Ah, o-oh, benar juga……!"
+2022004020080,小糸,あの、えっとですね……！,"Um, begini……!"
+2022004020090,小糸,わたし、事務所に\nノートを置いてきてしまったみたいで……！,Sepertinya buku catatanku tertinggal di kantor……!
+0000000000000,プロデューサー,なるほど、それで\n学校に行く前に取りに来たのか,"Oh, begitu. Jadi kamu datang mengambilnya sebelum berangkat sekolah?"
+2022004020100,小糸,は、はい……,I-Iya……
+0000000000000,プロデューサー,よし、すぐに鍵を開けるよ,"Baiklah, kubukakan kuncinya sekarang."
+2022004020110,小糸,あ……\nお、お願いします……！,Ah…… t-tolong dibukakan……!
+2022004020120,小糸,あ……あった……！\nありました！,Ah…… ada……! Ketemu!
+0000000000000,プロデューサー,おお、よかった！,"Oh, syukurlah!"
+0000000000000,プロデューサー,よし\n……それじゃ、急ぐぞ！,"Baiklah.
+……Kalau begitu, ayo buruan!"
+2022004020130,小糸,え……！？,Eh……!?
+0000000000000,プロデューサー,学校まで送っていくよ\nほら、遅刻するぞ！,"Akan kuantar ke sekolah. Ayo, nanti terlambat!"
+2022004020140,小糸,ええ……！,Eeh……!
+2022004020150,小糸,い、いいですいいです！\nだ、大丈夫です！,"T-Tidak usah, tidak usah! A-Aku bisa sendiri, kok!"
+0000000000000,プロデューサー,そんなに遠慮しなくても\nいいんだぞ？,"Tidak perlu sungkan seperti itu.
+Santai saja, ya?"
+2022004020160,小糸,べ、別に遠慮してる\nわけじゃないですけど……！,"B-Bukannya aku sungkan, kok……!"
+0000000000000,プロデューサー,小糸、いつも遅刻しないように\n早く行ってるんだろ,"Kamu selalu berangkat pagi-pagi supaya tidak terlambat, kan."
+0000000000000,プロデューサー,今から電車やバスで行くより\nきっと早い,"Kalau sekarang naik kereta atau bus,
+pasti lebih lama."
+2022004020170,小糸,で、でも…………,T-Tapi…………
+0000000000000,プロデューサー,車ならここから校門前直通だしさ,"Kalau naik mobil, dari sini langsung
+ke depan gerbang sekolah, lho."
+0000000000000,プロデューサー,だからほら、行こう！,"Makanya, ayo pergi!"
+2022004020180,小糸,そ、そんな……,M-Masa……
+2022004020190,小糸,そ、そんな芸能人みたいな登校の仕方……！,B-Berangkat sekolah seperti artis begitu……!
+select,,悪くないだろ？,"Tidak buruk,
+kan?"
+select,,決まりだな！,Sudah diputuskan!
+select,,みたい、じゃ\nないだろ？,"Kamu bukan sekadar
+mirip, kan?"
+2022004020200,小糸,わ、悪くは…………,B-Bukannya buruk…………
+2022004020210,小糸,ない、ですね…………！,"Tidak buruk, sih…………!"
+0000000000000,プロデューサー,はは、よかった\nそれじゃあ行こう！,"Haha, baguslah. Kalau begitu ayo berangkat!"
+2022004020220,小糸,……あ、ありがとうございます\nプロデューサーさん……！,"……T-Terima kasih, Produser-san……!"
+2022004020230,小糸,え、ええ……！,E-Eeh……!
+2022004020240,小糸,が、学校に怒られないですかね……！,"A-Apa kita tidak akan dimarahi sekolah, ya……!"
+0000000000000,プロデューサー,怒られないと思うけど……\nじゃあこっそり、お忍びで行くしかないな！,"Kurasa tidak akan dimarahi, sih……
+kalau begitu, kita pergi diam-diam saja, menyamar!"
+2022004020250,小糸,お、お忍び……！,M-Menyamar……!
+2022004020260,小糸,げ、芸能人っぽい……！,B-Benar-benar seperti artis……!
+0000000000000,プロデューサー,小糸はアイドルなんだし\nみたいじゃなくて芸能人だ,"Kamu itu idol, jadi bukan cuma mirip artis,
+memang sudah artis."
+2022004020270,小糸,ぴぇ…………！,Pye…………!
+0000000000000,プロデューサー,さぁ、行こう！\n芸能人登校だ！,"Nah, ayo pergi!
+Berangkat sekolah ala artis!"
+2022004020280,小糸,ちょ、ちょっと……！,T-Tunggu……!
+2022004020290,小糸,待ってくださいよ、プロデューサーさん……！,"Tunggu dulu, Produser-san……!"
+info,produce_events/202200402.json,,
+Translator,,,
