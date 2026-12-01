@@ -1,0 +1,20 @@
+id,name,text,trans
+6023001040010,雛菜,決勝か～～～……,Final ya～～～......
+0000000000000,プロデューサー,……雛菜、\n何かあったか？,"Hinana...
+Apa ada sesuatu yang terjadi?"
+6023001040020,雛菜,ん～～～？\nなんにもないけど、なんで～？,"Hmm～?
+Tidak ada apa-apa kok, kenapa～?"
+0000000000000,プロデューサー,いや、いつもと少し……\n様子が違うような気がしてさ,"Tidak, dibandingkan biasanya...
+Kurasakan ada yang berbeda."
+6023001040030,雛菜,あは～、そうだった～？\nん～～～、なんか～,"Aha～ kau pikir begitu?
+Hmm～ begini～"
+6023001040040,雛菜,終わっちゃうな～って思って,Aku berpikir～ ini akan berakhir～
+6023001040050,雛菜,勝っても、負けても終わっちゃうから\n楽しかった分ちょっと～、残念？,"Menang atau kalah, ini akan berakhir juga
+Semua kesenangannya, agak disayangkan?"
+0000000000000,プロデューサー,それは違うぞ、雛菜,"Kau salah, Hinana."
+0000000000000,プロデューサー,勝っても、負けても終わらない\n──始まるんだよ,"Menang atau kalah, ini bukan akhir
+Ini adalah awal."
+6023001040060,雛菜,……あ～、そっか～～～\nうん、そうかもね～,"...Ah～ begitu ya～
+Iya, mungkin kau benar～"
+info,produce_events/602300104.json,,
+Translator,Realta,,
