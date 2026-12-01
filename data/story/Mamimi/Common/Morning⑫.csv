@@ -1,0 +1,25 @@
+id,name,text,trans
+1005001001210010,摩美々,プロデューサー、最近すごく忙しそうですねー,"Produser, akhir-akhir ini kamu kelihatan sibuk bangetー"
+0000000000000,プロデューサー,ん、そうか？,"Hmm, masa?"
+1005001001210020,摩美々,"そーですよー。私、今日はいつもと違うんですケド……
+何も言ってきませんねー","Iyaaー. Hari ini ada yang beda dariku, tapi...
+Aku nggak akan memberitahumu apaー"
+0000000000000,プロデューサー,（いつもと違うところ、か……）,"(Ada yang beda dari biasanya, ya...?)"
+select,,ヘアゴムが違う？,Ikat rambutmu beda?
+select,,爪が違う？,Kukumu baru?
+select,,髪型が違う？,Gaya rambutmu baru?
+1005001001210030,摩美々,へー……,Ohー...
+1005001001210040,摩美々,"このヘアゴム、初めてつけてきたんですよー
+よく気づきましたねー。ふふー","Ini pertama kalinya aku pakai ikat rambut iniー
+Kamu langsung menyadarinyaー Hehe."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1005001001210050,摩美々,"はずれー……
+でも、爪まで見てるんですねー。意外ですー","Meleset... Tapi kamu sampai memperhatikan kukukuー
+Nggak nyangkaー"
+1005001001210060,摩美々,それじゃー、今度はネイルを変えてみますねー,"Kalau begituー, lain kali aku ganti kukukuー"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan baik.)"
+1005001001210070,摩美々,髪型ですかぁ？……ふーん,Gaya rambutku...? Hmph.
+1005001001210080,摩美々,そーですかぁ……,Begitu ya...
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……),(Ah... harusnya tadi aku bilang hal lain saja...)
+info,produce_communications/100500100121.json,,
+Translator,Batsu,,

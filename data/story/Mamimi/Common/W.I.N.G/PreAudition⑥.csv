@@ -1,0 +1,27 @@
+id,name,text,trans
+4005001000230010,摩美々,"今日のオーディションってー、結構規模が大きいですねー
+……まぁ、なんとかなるとは思いますケド","Soal audisi hari ini～ skalanya cukup besar,
+ya...～ Yah, setidaknya begitu menurutku."
+0000000000000,プロデューサー,"（……少し不安そうだな
+摩美々を元気づけるには……）",(...Dia kelihatan agak khawatir. Aku harus menyemangatinya...)
+select,,摩美々を信じてる,Aku percaya padamu.
+select,,油断は禁物だ！,"Jangan sampai
+lengah!"
+select,,何事も経験だ,"Semuanya adalah
+pengalaman."
+4005001000230020,摩美々,"ストレートすぎませんかぁ。でもー……
+そんな顔で言われちゃったら、しょうがないですねー","Kamu terlalu blak-blakan. Tapi～...
+kalau kamu bilang begitu dengan wajah seperti itu, kurasa mau bagaimana
+lagi～"
+0000000000000,プロデューサー,（心からそう思ってる……！　頑張れ摩美々！）,"(Aku percaya dari lubuk hatiku...!
+Semangat, Mamimi!)"
+4005001000230030,摩美々,"ふふー、プロデューサーはいつまでも心配性ですねー
+わかりましたぁ",Fufu～ kamu memang selalu khawatir yaー Aku mengerti.
+0000000000000,プロデューサー,"（いい顔で返事をしてくれたな
+大丈夫そうだ）",(Dia membalas dengan ekspresi yang bagus. Dia akan baik-baik saja.)
+4005001000230040,摩美々,"そうですかぁ……
+プロデューサーって、なんだか学校の先生みたいですねー","Oh ya...?
+Produser, kamu agak mirip guru sekolah～"
+0000000000000,プロデューサー,（しまった……説教っぽくなったか……）,(Aduh... apa aku terdengar menceramahinya...?)
+info,produce_communication_cheers/400500100023.json,,
+Translator,Batsu,,

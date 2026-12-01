@@ -1,0 +1,24 @@
+id,name,text,trans
+0000000000000,プロデューサー,"合格おめでとう、摩美々
+やったな！","Selamat atas kelulusannya, Mamimi.
+Kamu berhasil!"
+5005001000110010,摩美々,まぁ、これくらいはフツーなんじゃないですかぁ？,"Yaa, hal seperti ini biasa saja, kan?"
+0000000000000,プロデューサー,"……よし
+それなら、もっと大きい仕事を取ってこよう","...Baiklah.
+Kalau begitu ayo ambil Pekerjaan yang lebih besar mulai sekarang."
+5005001000110020,摩美々,えー、それはめんどーですねー,"Ehh, tapi itu kedengarannya merepotkan..."
+0000000000000,プロデューサー,"そんなこと言ってても、
+摩美々はまだ余裕に見えるけどな？","Meski kamu bilang begitu,
+Mamimi masih punya banyak bakat tersisa, kan?"
+5005001000110030,摩美々,"違いますよー
+本当にめんどーなんですケド","Nggak, aku serius.
+Itu memang kedengarannya merepotkan..."
+0000000000000,プロデューサー,"大丈夫だ。どんどんこなしていけば、面倒じゃなくなるぞ
+これからも頑張っていこうな！","Jangan khawatir. Semakin banyak kamu bekerja, semakin tidak
+merepotkan rasanya. Ayo kita lakukan yang terbaik mulai
+sekarang!"
+5005001000110040,摩美々,"なんですかぁ、その理論……。まぁでも……
+そこまで言うなら、少しくらいはやってもいいですかねー？","Teori apa itu...? Tapi yaa...
+Kalau kamu sangat memaksa, mungkin akan kucoba?"
+info,produce_communication_auditions/500500100011.json,,
+Translator,,,

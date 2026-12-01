@@ -1,0 +1,28 @@
+id,name,text,trans
+0000000000000,プロデューサー,どうしたんだ、摩美々,"Ada apa, Mamimi?"
+1005001001310010,摩美々,ファンの子からもらった、入浴剤を見てましたぁ,Aku lagi melihat garam mandi pemberian penggemar.
+1005001001310020,摩美々,プロデューサーは、どれが一番いいと思いますかぁ？,"Produser, menurutmu yang mana yang paling bagus?"
+0000000000000,プロデューサー,そうだな……,Hmm...
+select,,紫色になる入浴剤,Yang ungu.
+select,,美肌になる入浴剤,"Yang buat
+kulit cantik."
+select,,形のかわいい入浴剤,"Yang bentuknya
+lucu."
+1005001001310030,摩美々,"これいいですよねー。色からして私、って感じでー
+さっそく使ってみますー","Itu bagus, yaー Dari warnanya saja sudah terasa aku banget.
+Aku akan langsung memakainyaー"
+1005001001310040,摩美々,プロデューサー、私の好みわかってますねー,"Produser, kamu tahu seleraku."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1005001001310050,摩美々,これは……なんか女子人気高そうですよねー,"Yang itu... sepertinya populer banget di kalangan cewek,
+yaー"
+1005001001310060,摩美々,"美肌になったら触ります？
+……ふふー冗談ですー","Nanti kalau kulitku sudah cantik, kamu mau menyentuhnya...?
+Fufuー Bercandaー"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan baik.)"
+1005001001310070,摩美々,"形はかわいいんですけどねー、
+溶けたら一緒ですしー","Bentuknya memang lucu, tapi setelah meleleh
+semuanya sama sajaー"
+1005001001310080,摩美々,まぁ、今度使ってみますー,"Yah, kali ini kupakai saja dehー"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……),(Ah... harusnya tadi aku bilang hal lain saja...)
+info,produce_communications/100500100131.json,,
+Translator,Batsu,,

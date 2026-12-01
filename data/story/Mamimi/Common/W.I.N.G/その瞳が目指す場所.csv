@@ -1,0 +1,50 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,"Kau, apa pendapatmu tentang idolmu?"
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","...Kami memang kalah, tapi meski begitu,
+saya tetap berpikir dia adalah idol terbaik."
+6902001070020,社長,……！　そうか……,...! Begitukah...?
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね","Fufu~
+Itu persis yang ingin didengar Pak Presiden."
+6901001070020,はづき,"もし違う言葉が出てきたら、
+説教してやるって言って聞かなかったのに","Seandainya kamu mengatakan hal yang salah, beliau akan memarahimu."
+6902001070030,社長,"……うるさいぞ。とにかく、
+そういうことなら私から言うことはない","...Kau menyebalkan. Bagaimanapun,
+kalau itu yang kau pikirkan, aku tidak punya hal lain untuk dikatakan."
+6902001070040,社長,"さあ、早くその最高のアイドルに
+会いに行ってこい","Sekarang, cepat pergi temui idol terbaikmu itu!"
+0000000000000,プロデューサー,……はい！,...Baik!
+0000000000000,プロデューサー,"大丈夫か、摩美々
+少しは心の整理ができたか？","Kamu baik-baik saja, Mamimi?
+Sudahkah kamu menata pikiranmu?"
+6005001070010,摩美々,"……まみみ、小さい頃から甘やかされて育って
+何をやっても褒められてきたんですよねー","...Sejak kecil, orang-orang di sekitarku selalu memanjakanku.
+Apa pun yang kulakukan, aku selalu dipuji."
+6005001070020,摩美々,"失敗しても怒られなくて、
+イタズラしても見て見ぬフリされてて","Meski aku gagal, mereka tidak akan marah.
+Meski aku menjahili mereka, mereka akan pura-pura tidak melihat."
+6005001070030,摩美々,"生きている意味がわからない、は大げさですけどー
+なにかをやりたいって思ったことがなかったんですー","Mengatakan aku tidak tahu arti hidup memang berlebihan, tapi... aku tidak pernah benar-benar merasa ingin melakukan sesuatu secara khusus."
+0000000000000,プロデューサー,"摩美々……
+それでアイドルに……？","Mamimi...
+Lalu bagaimana dengan menjadi idol...?"
+6005001070040,摩美々,"プロデューサーに興味があったから
+なんとなくで始めただけなんですよー","Karena aku tertarik pada Produser,
+aku memulainya begitu saja karena iseng."
+6005001070050,摩美々,"でも、ファンから応援して貰ったら、純粋にうれしくてー
+ずっと続けたらぁ、やりたいことが見つかるかもなんてー","Tapi, menerima dukungan dari para penggemar, aku merasa benar-benar senang. Kalau terus berlanjut seperti itu, mungkin aku akan menemukan sesuatu yang ingin kulakukan."
+6005001070060,摩美々,"思ってたんですけどー、……ライブで負けちゃったらぁ
+なんか、頑張りたくなくなっちゃったぁ……","Itulah yang kupikirkan... Tapi setelah kalah di Live,
+entah kenapa aku jadi menyesal sudah berusaha sekeras itu..."
+0000000000000,プロデューサー,"……今は悔しくてやる気がなくなったのかもしれない
+けど、これからもアイドルは続けられるんだ","...Kamu mungkin kecewa dan menyesali banyak hal sekarang,
+tapi faktanya, kamu tetaplah seorang idol."
+0000000000000,プロデューサー,"ファンに応援して貰って嬉しかったなら
+もっと頑張ってみれば、目標が見つかるかもしれないぞ？","Kalau kamu senang didukung oleh penggemarmu,
+teruslah berusaha sebaik mungkin, dan mungkin kamu akan menemukan tujuan."
+6005001070070,摩美々,"……わかりましたぁ、まみみ、プロデューサーの言う通り
+もう少しだけ頑張ってみます……！","...Baaiklah, Mamimi akan mengikuti kata Produser.
+Sedikit lagi, aku akan berusaha...!"
+info,produce_events/600500107.json,,
+Translator,,,

@@ -1,0 +1,24 @@
+id,name,text,trans
+0000000000000,プロデューサー,摩美々、もうすぐ決勝だな,"Mamimi, finalnya sudah dekat."
+6005001040010,摩美々,えっ？　……あ、そうですねー,"Ehh...? Ah, benar jugaー"
+0000000000000,プロデューサー,もしかして緊張しているのか？,Apa kamu gugup sama sekali?
+6005001040020,摩美々,えー、違いますよー,Ehー nggak kokー
+0000000000000,プロデューサー,"隠しても仕方ないだろ……そうだな、摩美々
+これまでの練習を思い出してみるんだ","Tidak ada gunanya menyembunyikannya... baiklah, Mamimi.
+Ingat saja latihan yang sudah kamu lakukan."
+6005001040030,摩美々,"練習ですかぁ……
+毎日たくさんさせられて、とっても大変でしたねー","Latihanku...? Aku dipaksa melakukannya setiap hari,
+dan itu sangat sulit, tahuー"
+0000000000000,プロデューサー,"そのたくさんの練習の結果、ここまでこれたんだ
+これまでの頑張りが、今の摩美々を作ってるんだぞ","Hasil dari latihan sebanyak itu membawamu
+ke sini. Semua kerja keras sampai saat ini membentuk
+Mamimi yang sekarang."
+6005001040040,摩美々,"そーかも、しれないですねー
+そう思ったら……まあ、悪くはなかったかもですー","Mungkinー bisa jadiー Kalau kamu berpikir begitu...
+Yah, mungkin itu bukan hal yang burukー"
+0000000000000,プロデューサー,"それがみんなに伝わるよう、
+とにかく全て出し切ってこい……！","Sudah waktunya menunjukkan itu kepada semua orang, kerahkan saja
+semuanya...!"
+6005001040050,摩美々,……はい、行ってきます,"...Baik, aku berangkat."
+info,produce_events/600500104.json,,
+Translator,Batsu,,

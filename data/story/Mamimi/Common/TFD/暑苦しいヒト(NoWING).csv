@@ -1,0 +1,42 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──摩美々！
+すまん、待たせたな……！","──Mamimi!
+Maaf membuatmu menunggu...!"
+1005002010010,摩美々,"……終わったんですかぁ？
+先に私だけ戻るでもいいですよー","...Sudah selesai? Aku pulang duluan
+sendirian juga boleh, kokー"
+1005002010020,摩美々,大事な相手みたいですしー,"Sepertinya orang penting, sihー"
+0000000000000,プロデューサー,"ああ、駆け出しの時にとても世話になった人なんだ
+だから挨拶だけしたくて……でも、もう大丈夫","Ahh, dia orang yang sangat membantuku saat aku
+baru mulai dulu. Aku cuma mau menyapa saja,
+tapi... yah, sudah nggak apa-apa."
+1005002010030,摩美々,別に聞いてないですケド……,"Padahal aku nggak nanya, sih..."
+1005002010040,摩美々,"でも、ふーん……
+プロデューサーにも、そういう時期があったんですねー","Tapi, hmm...
+Produser juga pernah mengalami masa seperti itu, yaー"
+0000000000000,プロデューサー,ん？　まぁ、今でも似たようなもんだけどな,"Hmm? Yah, sekarang pun masih mirip-mirip saja, sih."
+0000000000000,プロデューサー,"……昔はたくさん失敗して
+あの人に山のように雷を落とされたもんだよ","...Dulu aku banyak membuat kesalahan,
+dan orang itu memarahiku habis-habisan..."
+0000000000000,プロデューサー,"厳しかったけど……
+今思うと、ちゃんと育ててもらったんだなって……","Dia memang keras, tapi...
+Kalau kuingat sekarang, dia sebenarnya membimbingku dengan baik."
+1005002010050,摩美々,"そうですかぁ
+…………ふふー","Begitu ya?
+...Fufu～"
+0000000000000,プロデューサー,……どこに連絡しようとしてるんだ,...Kamu mau menghubungi siapa?
+1005002010060,摩美々,"プロデューサーの若気の至り、
+みんなに教えてあげようかなぁってー","Masa muda Produser yang ceroboh,
+kuberi tahu semua orang nggak ya～"
+0000000000000,プロデューサー,"若気の……って、そんな話してないだろ……！
+あることないこと広める気か……！？","Masa muda... Tunggu, aku nggak cerita begitu, kan...!
+Kamu mau menyebarkan hal yang ada dan yang nggak ada...!?"
+1005002010070,摩美々,"えー？
+私、そんなことするように見えますかぁ？","Ehh?
+Memangnya aku kelihatan seperti orang yang akan melakukan itu?"
+1005002010080,摩美々,でも……ふふっ,Tapi... Fufu～
+1005002010110,摩美々,"……他にもいるんですねー
+暑苦しい人っていうのは","...Ada orang lain juga yaー
+Orang yang semangatnya menggebu-gebu itu."
+info,produce_events/100500211.json,,
+Translator,Peach,,

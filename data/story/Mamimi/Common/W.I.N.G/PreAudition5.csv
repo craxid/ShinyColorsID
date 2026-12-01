@@ -1,0 +1,28 @@
+id,name,text,trans
+4005001000220010,摩美々,テキトーに、ぱぱっと済ませてきちゃいますねー,Aku akan santai saja dan menyelesaikannya dengan cepat～
+0000000000000,プロデューサー,（いつもの調子だが……なんて声をかけよう？）,(Sikapnya seperti biasa... harus kubilang apa?)
+select,,"摩美々はそれで
+後悔しないんだな？","Kamu nggak akan menyesal
+soal itu, Mamimi?"
+select,,真剣に挑むべきだ,"Kamu harus
+menyikapinya dengan serius."
+select,,"摩美々がいいなら、
+そうすればいい","Kalau kamu baik-baik saja,
+semuanya akan baik-baik saja."
+4005001000220020,摩美々,"……それは……確かに言葉の綾にしても、
+もう少し言い方がありましたねー……","...Itu... ungkapanku tadi memang kurang tepat,
+ada cara yang lebih baik untuk mengatakannya～..."
+0000000000000,プロデューサー,"（言いたいことはちゃんと伝わったようだ
+応援しているぞ、摩美々！）","(Sepertinya dia paham apa yang ingin kusampaikan.
+Aku mendukungmu, Mamimi!)"
+4005001000220030,摩美々,"……まぁ、少しは頑張ってきますよー
+そういう気持ちもわかりますしー","...Yah, aku akan berusaha sedikit～
+Aku juga paham perasaan itu～"
+0000000000000,プロデューサー,（ちょっとは気を引き締めることができたかな……？）,(Apa aku berhasil membuatnya sedikit lebih fokus...?)
+4005001000220040,摩美々,"……はぁい
+それじゃー、私の好きにしますねー",...Iyaaa. Baiklah... akan kunikmati saja～
+0000000000000,プロデューサー,"（怒ったつもりだったが……
+上手く伝えることができなかったな……）","(Dia mengira aku marah... Aku nggak berhasil
+menyampaikannya dengan baik...)"
+info,produce_communication_cheers/400500100022.json,,
+Translator,Batsu,,

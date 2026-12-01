@@ -1,0 +1,33 @@
+id,name,text,trans
+0000000000000,プロデューサー,（あれ……？　窓際に、花瓶が置いてある）,"(Eh? Di dekat jendela, ada vas bunga.)"
+1005001000310010,摩美々,"プロデューサー、気づきましたねー
+その花瓶、私が置いたんですよー","Produser, kamu menyadarinya.
+Aku yang menaruh vas bunga itu di sana."
+1005001000310020,摩美々,花の香りをかいで、リフレッシュしてくださいねー,"Silakan cium aroma bunganya
+biar kamu segar lagi."
+0000000000000,プロデューサー,ああ……ん？,Ah... Hmm?
+select,,造花じゃないか！,"Itu bukannya
+bunga
+palsu?!"
+select,,摩美々もかいでみて,"Coba cium juga
+deh, Mamimi."
+select,,いい香りだな,Harum sekali.
+1005001000310030,摩美々,"ふふー。ツッコミが鋭いですー
+プロデューサーは、朝から元気ですねー","Fufu～ Balasanmu tajam juga.
+Produser, pagi-pagi kamu kelihatan bersemangat, ya."
+1005001000310040,摩美々,"香りがなくてもー、
+ある意味リフレッシュできたんじゃないですかぁ？","Meski nggak ada baunya,
+bukankah kamu jadi segar juga dengan caranya sendiri?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1005001000310050,摩美々,……そーきますかぁ,"...Oh, begitu caramu, yaa."
+1005001000310060,摩美々,"んー、いい香りですねー……バラの香りがしますねー……
+なんですかぁ、その顔","Hmm, baunya enak... Aroma mawar...
+Kenapa ekspresimu begitu?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan baik.)"
+1005001000310070,摩美々,"……プロデューサー、疲れてるんですねー
+今日はもう、帰った方がいいですよー","...Produser, kamu pasti capek.
+Lebih baik hari ini pulang saja."
+1005001000310080,摩美々,……そうしたらぁ、私もサボれますしー,"...Kalau kamu pulang, aku juga bisa bolos."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……),(Ah... harusnya tadi aku bilang hal lain saja...)
+info,produce_communications/100500100031.json,,
+Translator,,,

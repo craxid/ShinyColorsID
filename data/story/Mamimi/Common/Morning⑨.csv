@@ -1,0 +1,26 @@
+id,name,text,trans
+1005001000910010,摩美々,んー。なんだか、喉が渇きましたぁ,Hmmー. Tenggorokanku agak kering.
+0000000000000,プロデューサー,そうか。何か飲むか？,Oh ya? Mau minum sesuatu?
+1005001000910020,摩美々,"そうですねー
+プロデューサーに選んでもらいたいですー",Hmmー Aku mau kamu yang memilihー
+0000000000000,プロデューサー,（それなら……）,(Kalau begitu...)
+select,,紅茶は？,Teh?
+select,,オレンジジュース,Jus jeruk.
+select,,ホットミルクは？,Susu hangat?
+1005001000910030,摩美々,ふーん……紅茶に自信あり、ですかぁ？,Hmmm... kamu pede sama teh buatanmu?
+1005001000910040,摩美々,"楽しみにしてますねー
+淹れるの頑張ってくださいー","Aku menantikannya.
+Tolong buat dengan sungguh-sungguh yaー"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1005001000910050,摩美々,オレンジジュースって……子ども扱いですかぁ？,"Jus jeruk... Kamu menganggapku anak kecil, ya?"
+1005001000910060,摩美々,"まぁ、美味しいジュースなら飲みますケド
+……美味しいんですよね？","Yah, kalau jusnya enak sih akan kuminum...
+Enak banget, kan?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan baik.)"
+1005001000910070,摩美々,"ホットミルクを飲むとー、あったかくなってー
+眠くなっちゃいそうです―","Kalau minum susu hangat, badanku jadi hangat sampai
+aku ngantuk―"
+1005001000910080,摩美々,朝より、夜に飲みたいですねー,Aku lebih mau minum itu malam hari daripada pagi-pagi.
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……),(Ah... harusnya tadi aku bilang hal lain saja...)
+info,produce_communications/100500100091.json,,
+Translator,Batsu,,

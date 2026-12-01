@@ -1,0 +1,66 @@
+id,name,text,trans
+0000000000000,プロデューサー,"三次審査、受かったぞ！
+やったな、摩美々","Kamu lolos tiga seleksi! Kerja bagus, Mamimi."
+7005001050010,摩美々,あー、通ったんですねー,"Ahh, aku lolos ya?"
+0000000000000,プロデューサー,"とか言いつつ、本当は嬉しいんだろ？
+なんたって三次審査通過だからな","Kamu bicara begitu, tapi sebenarnya kamu senang,
+kan? Kamu baru saja lolos seleksi ketiga
+bagaimanapun juga."
+7005001050020,摩美々,"このくらいまでなら、誰でも行けるのかなぁって思ってー
+あんまり頑張ってない私でも、通るくらいだからぁ","Dengan keadaan selama ini, bukankah siapa pun
+bisa melakukannya? Aku tidak banyak berusaha, tapi
+itu sudah cukup."
+0000000000000,プロデューサー,"……摩美々、そういう態度はあまり良くないぞ
+言い方には気をつけないと","... Mamimi, sikap seperti itu tidak baik!
+Mengatakan hal seperti itu sembarangan saja."
+7005001050030,摩美々,"えー、どうしてですかぁ？
+私が言ってるのは本当のことですよー","Ehh, kenapa memangnya...?
+Aku cuma mengatakan yang sebenarnya."
+0000000000000,プロデューサー,"確かに、審査は通ったが……
+でもそれは、摩美々が頑張ったからなのは間違いない","Memang kamu lolos seleksi ini, tapi...
+Itu karena kamu sudah berusaha sebaik mungkin, tidak diragukan lagi."
+0000000000000,プロデューサー,誰でも通るなんてことは、絶対にないからな,"Yang kamu katakan, bahwa siapa pun bisa melakukannya,
+itu tidak mungkin."
+7005001050040,摩美々,……そうなんですかぁ？,... Kamu benar-benar berpikir begitu?
+0000000000000,プロデューサー,"まったく……いろいろとあったけど
+摩美々はなんだかんだで相変わらずだな","Jujur saja... Apa pun yang terjadi, kamu tetap
+seperti ini, ya?"
+0000000000000,プロデューサー,"（本当はやる気も出てきてるんだろうけど
+口ではいつもやる気なさげに言うからな）","(Sebenarnya, aku bisa melihat dia termotivasi,
+meski dia bilang tidak.)"
+7005001050050,摩美々,"まぁ、私、悪い子ですからぁ
+簡単に、良い子になったりしませんよー","Yaa, aku kan gadis nakal, membuatku jadi gadis baik
+tidak akan mudah."
+7005001050060,摩美々,こういう性格は、なかなか変わらないものですー,"Sikapku ini memang bukan sesuatu
+yang mudah berubah."
+0000000000000,プロデューサー,"……そういう態度を続けて、
+次の時も上手くいくとは限らないぞ","...Dengan sikap seperti itu, lain kali segalanya tidak akan berjalan
+semulus ini."
+0000000000000,プロデューサー,"今までは良い結果が出たけど、ここで油断してたら
+後でしっぺ返し食らうかもしれないぞ？","Selama ini hasil kita bagus, tapi kalau kamu lengah,
+bukankah itu bisa berbalik
+menyerangmu?"
+7005001050070,摩美々,"そうなんですかー？
+まぁ、次も普段通りやると思いますよー","Kamu pikir begitu? Yah, kurasa lain kali aku akan tetap seperti
+biasanya."
+0000000000000,プロデューサー,"……他のアイドルは、必死にレッスンを受け続けて
+本気で仕事をこなしてきているんだ","...Idol lain tidak akan pernah berhenti berlatih,
+melakukan semua yang mereka bisa untuk jadi yang terbaik."
+0000000000000,プロデューサー,"たとえ摩美々でも、本気でアイドル活動しないと
+勝てるとは思えない","Bahkan untukmu, Mamimi, kalau kamu tidak menyamai
+tekad mereka dan berusaha sekuat tenaga sebagai idol,
+kurasa kamu tidak bisa menang."
+7005001050080,摩美々,"……心配のしすぎじゃないですかー？
+今まで大丈夫なら、これからも大丈夫……かもですよー","...Bukankah kamu terlalu khawatir? Selama ini baik-baik saja,
+jadi seterusnya juga akan baik-baik saja... tahu?"
+0000000000000,プロデューサー,"そうならいいけどな。でも、
+俺は摩美々のプロデューサーとして全力でサポートする","Kalau itu benar, baguslah. Tapi, sebagai produser,
+Produser-mu, aku akan melakukan semua yang kubisa untuk mendukungmu."
+0000000000000,プロデューサー,"悩みがあるなら聞くし、どうすればいいかを考える
+摩美々が次の審査も突破したいなら、もっと頑張ろう","Kalau kamu punya masalah, aku akan ada dan kita akan
+memikirkannya bersama. Kalau kamu mau lolos seleksi
+berikutnya, kita berdua harus berusaha sekuat tenaga."
+7005001050090,摩美々,"プロデューサーがそこまで言うならぁ、
+少しだけ考えておきますねー","Kalau Produser sampai bilang begitu, mungkin akan kupertimbangkan."
+info,produce_events/700500105.json,,
+Translator,,,

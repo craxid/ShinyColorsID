@@ -1,0 +1,18 @@
+id,name,text,trans
+6005001020010,摩美々,……どうして初めから頑張らなかったのかな……私,...Kenapa aku nggak berusaha dari awal... Aku...
+0000000000000,プロデューサー,……摩美々,...Mamimi.
+6005001020020,摩美々,……あっ、プロデューサー……,"...Ah, Produser..."
+6005001020030,摩美々,すいませーん、私ダメでしたー,"Maaf yaa, aku memang nggak becusー"
+6005001020040,摩美々,"まぁ、私はー、アイドルを舐めてる悪い子ですから？
+仕方ないですよねー","Yah, akuー aku ini anak nakal yang meremehkan jadi idol, kan? Mau bagaimana lagi, yaー"
+6005001020050,摩美々,"……プロデューサーやみんなの期待を裏切りましたしー
+ほんと、ダメですねー……","...Aku mengkhianati harapan Produser dan semua orangー
+Aku benar-benar nggak becusー..."
+0000000000000,プロデューサー,"……いいか
+今はひとつだけ言っておくぞ","...Dengar, untuk sekarang ada satu hal yang mau kukatakan."
+0000000000000,プロデューサー,"摩美々はまだ、本当には誰の期待も裏切っていない
+そのことだけは、心に留めておいてくれ","Mamimi sebenarnya belum benar-benar mengkhianati harapan siapa pun.
+Camkan satu hal itu saja di hatimu."
+6005001020060,摩美々,……わかりました……,...Baik...
+info,produce_events/600500102.json,,
+Translator,Batsu,,

@@ -1,0 +1,38 @@
+id,name,text,trans
+0000000000000,プロデューサー,"（ん……？　なんでこんなところに落書きが……？
+けしゴムで消えそうだが……）","(Hmm? Kenapa ada coretan di sini...?
+Padahal kelihatannya bisa dihapus pakai penghapus...)"
+1005001000410010,摩美々,"プロデューサー
+デスクとにらめっこしてー、何かあったんですかぁ？","Produser, kamu menatap meja serius sekali,
+ada apa?"
+1005001000410020,摩美々,"ふふー
+変な顔ですねー","Fufu～
+Ekspresimu aneh."
+0000000000000,プロデューサー,（摩美々……）,(Mamimi...)
+select,,消しなさい,Hapus itu.
+select,,紙に描きなさい,"Gambarlah di kertas
+saja."
+select,,自分で消すか……,Biar kuhapus sendiri...
+1005001000410030,摩美々,"なんでその落書き、私の仕業ってすぐわかるんですかぁ？
+……ふふー","Kok kamu langsung tahu coretan itu
+perbuatanku? ...Fufu～"
+1005001000410040,摩美々,"まぁ、怒られたら仕方ないですねー
+ちゃんと消しまぁす","Yah, kalau kamu marah, mau bagaimana lagi.
+Akan kuhapus baik-baik."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1005001000410050,摩美々,"リクエストですかぁ？
+私の絵、気に入ってくれたんですねー","Itu permintaan?
+Berarti kamu suka sekali gambarku, ya."
+1005001000410060,摩美々,"じゃあ……
+今度は、絵を描いた紙をどこかに貼り付けておきますー","Kalau begitu...
+Mulai sekarang aku gambar di kertas dan menempelnya di mana-mana."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan baik.)"
+1005001000410070,摩美々,"…………
+……その反応、何ですかぁ？","......
+...Kenapa reaksimu begitu?"
+1005001000410080,摩美々,"さらっと流すんですねー
+つまんない人ー……","Kamu mengabaikannya begitu sajaー
+Dasar orang membosankan..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……),(Ah... harusnya tadi aku bilang hal lain saja...)
+info,produce_communications/100500100041.json,,
+Translator,,,

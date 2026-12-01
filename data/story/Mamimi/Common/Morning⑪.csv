@@ -1,0 +1,28 @@
+id,name,text,trans
+0000000000000,プロデューサー,摩美々、何を見てるんだ？,"Mamimi, kamu lagi lihat apa?"
+1005001001110010,摩美々,雑誌のー、パンクファッション特集ですー,"Majalahー, edisi khusus fesyen punkー"
+1005001001110020,摩美々,"プロデューサーはこの中で、
+１番どれが私に似合うと思いますー？","Produser, menurutmu yang mana di sini yang paling
+cocok buatkuー?"
+0000000000000,プロデューサー,（そうだな……）,"(Hmm, yang mana ya...)"
+select,,"タータンチェックの
+ブーツ",Sepatu bot tartan.
+select,,黒のジャケット,Jaket hitam.
+select,,ピンクのパーカー,Hoodie pink.
+1005001001110030,摩美々,"このデザイン、私も好きですねー
+へー、プロデューサーもこれですかぁ","Aku juga suka banget desain iniー Hmmー
+Produser juga suka, ya?"
+1005001001110040,摩美々,結構ファッションのこと、わかってるんですねー,"Kamu tahu banyak soal fesyen, yaー"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1005001001110050,摩美々,"定番な感じですよねー
+コーディネートが引き締まりますー","Nuansanya klasik yaー Membuat padu padan
+bajumu jadi lebih rapiー"
+1005001001110060,摩美々,これなら、そんなに外すことはないですかねー,"Kalau pakai ini,
+kurasa nggak akan melesetー"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan baik.)"
+1005001001110070,摩美々,あー色はいいんですけどねー色は……,"Ahー warnanya bagus sih, tapi warnanya..."
+1005001001110080,摩美々,"デザインがなんだか……
+もうちょっと、なんですケド……","Desainnya, eh... agak berlebihan..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……),(Ah... harusnya tadi aku bilang hal lain saja...)
+info,produce_communications/100500100111.json,,
+Translator,Batsu,,
