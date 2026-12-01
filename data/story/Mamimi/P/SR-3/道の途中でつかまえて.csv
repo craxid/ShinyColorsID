@@ -1,0 +1,134 @@
+id,name,text,trans
+0000000000000,プロデューサー,──すまん、摩美々！,"Maafkan aku, Mamimi!"
+2005006020010,摩美々,……,......
+0000000000000,プロデューサー,"せっかく……
+珍しく朝からスタジオ入りしてもらったのに！！","Padahal ini salah satu kesempatan langka aku memintamu
+datang ke studio pagi-pagi!!"
+2005006020020,摩美々,…………別に―,"Tidak apa-apa kok,"
+2005006020030,摩美々,……それに、『珍しく』は余計ですよー,"Lagipula, bagian ""langka"" itu tidak perlu disebut."
+0000000000000,プロデューサー,"は、はは……
+そうだよな……すまん","Hahaha...
+Iya, maaf soal itu."
+2005006020040,摩美々,"それに、機材のトラブルは
+プロデューサーのせいじゃないですからぁ……","Lagipula, masalah peralatan ini bukan salahmu."
+0000000000000,プロデューサー,"……！
+ま、摩美──",Eh!? M-Mami―
+2005006020050,摩美々,"プロデューサーが謝ったところで
+どうにかなるわけじゃないですし……",Kamu meminta maaf pun tidak akan menyelesaikan ini.
+0000000000000,プロデューサー,"うっ……
+……だ、だよな……",Uuh... I-Iya juga...
+2005006020060,摩美々,…………,......
+0000000000000,プロデューサー,ええっと……,Ehm...
+0000000000000,プロデューサー,"摩美々……
+待ち時間のうちに、何か食べるか？","Mamimi, bagaimana kalau makan sesuatu sambil
+menunggu?"
+0000000000000,プロデューサー,食べたいものがあれば買ってくるし……,"Kalau ada yang kamu mau, bisa kubelikan."
+2005006020070,摩美々,……特に、何もー,Tidak ada yang kumauー
+0000000000000,プロデューサー,"そ、そうか……
+じゃあ、このファッション誌を読むとか！　どうだ？","O-Oh begitu... Bagaimana kalau membaca majalah fashion ini?
+Bagaimana menurutmu?"
+2005006020080,摩美々,…………なんですかぁ？,Maksudnya apa itu?
+0000000000000,プロデューサー,……え？,Eh?
+2005006020090,摩美々,……なんでそんなに、気を遣うんですかって,"Aku bertanya kenapa kamu bersikap sebegitu
+perhatiannya sekarang."
+0000000000000,プロデューサー,あ……いや,Oh... itu...
+0000000000000,プロデューサー,"……少しでも摩美々のサポートに
+なればと思って、な","Aku hanya berpikir bagaimana caranya mendukungmu
+meski hanya sedikit."
+2005006020100,摩美々,はぁ……,Haa...
+2005006020110,摩美々,プロデューサーって、いつもやる気満々ですよねー,"Produser, kamu selalu penuh semangat yaー"
+0000000000000,プロデューサー,"えっ……？
+そうだろうか……？","Eh?
+Kamu merasa begitu...?"
+2005006020120,摩美々,……じゃー、例えばぁ……,"Jadi, misalnya..."
+2005006020130,摩美々,"例えば、なんですケド……
+急に仕事がなくなってー","Misalnya nih, ini cuma misalnya, kamu tiba-tiba kehilangan pekerjaan?"
+2005006020140,摩美々,"そのやる気が空回っちゃったら……
+どうしますかぁ？","Kalau semangatmu itu berputar di tempat saja...
+Kamu akan bagaimana?"
+0000000000000,プロデューサー,……！,Erm...
+0000000000000,プロデューサー,俺だったら……そうだな,Aku akan bagaimana? Hmm...
+select,,他の仕事を頑張る,"Berusaha sebaik mungkin di
+pekerjaan lain."
+select,,食事休憩を取るかな,"Mungkin istirahat dulu
+lalu makan."
+select,,レッスン……かな,"Mungkin latihan
+satu atau dua kali."
+2005006020150,摩美々,"……でもー、それとこれとは……
+違うじゃないですかぁ……","Tapi, bukankah itu dan ini dua hal yang berbeda?"
+0000000000000,プロデューサー,いや、そんなことはないぞ,"Tidak, bukan begitu,"
+0000000000000,プロデューサー,"意外と、前は行き詰っていたことが
+スムーズにこなせたりなんかするんだ","Ternyata itu cukup membantu melancarkan hal
+yang sedang buntu."
+2005006020160,摩美々,……プロデューサーはそうかもですケド……,Mungkin itu berlaku untukmu...
+0000000000000,プロデューサー,"……いや、俺は信じてるよ
+摩美々だって、きっと──","Tidak, aku yakin untukmu juga sama."
+2005006020170,摩美々,……いつの間にか、私の話になってますケド,Tapi kenapa tiba-tiba ini jadi soal aku?
+0000000000000,プロデューサー,"あ……
+いや、えっと……！","Ah...
+Tidak, ehm...!"
+2005006020180,摩美々,ふふー,Fufu...
+2005006020190,摩美々,"…………
+……プロデューサー、次の仕事の資料、ありますか？","......
+Oh iya, Produser, ada bahan untuk pekerjaan berikutnya?"
+0000000000000,プロデューサー,"……ああ！
+試してみてくれるんだな、嬉しいよ","Ada!
+Aku senang sekali kamu mau mencobanya."
+2005006020200,摩美々,"……まぁ、今あまってるやる気くらいは
+ちゃんと使ってあげますねー","Yah, aku hanya memakai
+sisa semangatku yang sedang menganggur."
+2005006020210,摩美々,"……？
+なんでご飯なんですかぁ？","Eh...
+Kenapa malah makanan?"
+0000000000000,プロデューサー,気持ちを切り替えるためだよ,Untuk mengganti suasana hati.
+2005006020220,摩美々,……そんな簡単に、変わるものですかねー,Memangnya semudah itu berubahnya?
+0000000000000,プロデューサー,"ああ。美味しいご飯は幸せのもとだしな！
+摩美々も、騙されたと思って、今試してみるのはどうだ？","Iya. Lagipula, makanan enak adalah sumber
+kebahagiaan! Kalau kamu merasa aku membual,
+bagaimana kalau kamu buktikan sendiri sekarang?"
+0000000000000,プロデューサー,"……って、さっき食べたいものはないって
+言ってたよな……はは","Tunggu, bukankah tadi kamu bilang
+tidak mau makan apa-apa... Haha."
+2005006020230,摩美々,……,......
+2005006020240,摩美々,メロンソーダ……,Soda melon.
+0000000000000,プロデューサー,え？,Eh?
+2005006020250,摩美々,"メロンソーダなら……
+ちょっと今の気分かもしれませんー","Kurasa sekarang aku sedang ingin
+minum soda melon."
+0000000000000,プロデューサー,"……！
+そうか……！　今すぐ買ってくるから、待っててくれ！","Oh! Begitu!
+Akan kubelikan sekarang, tunggu ya!"
+2005006020260,摩美々,"……ふふ
+よろしくお願いしまぁす","Fufuー,
+terima kasih."
+2005006020270,摩美々,"……プロデューサーが、レッスンするんですかぁ？
+なんか不気味ですねー","Produser yang latihan?
+Agak menyeramkan yaー"
+0000000000000,プロデューサー,"あ、いや……
+今のは言葉の綾というか……！","Ehm, bukan...
+Itu cuma ungkapan saja!"
+0000000000000,プロデューサー,とにかく、体を動かすのが良いと思ってな,"Pokoknya, kupikir ada baiknya kamu
+menggerakkan badan."
+2005006020280,摩美々,……ふーん……？,Hmm...?
+0000000000000,プロデューサー,考えても仕方のない時は、いっそもう考えない,"Kalau sudah dipikir keras pun tidak ada
+yang bisa dilakukan..."
+0000000000000,プロデューサー,"そして、思いっきり運動して
+気持ちをリフレッシュさせるんだ","Lebih baik tidak usah dipikirkan sama sekali.
+Lalu, setelah berkeringat, perasaanmu akan segar kembali."
+0000000000000,プロデューサー,"そうすれば、摩美々だってきっと──
+……あ","Kalau kamu melakukannya, aku yakin kamu juga akan...
+Ah."
+2005006020290,摩美々,"……例えば、って言ったじゃないですかぁ
+私の話だなんて一言も……","Aku bertanya pakai andaikata,
+dan tidak bilang apa-apa soal diriku."
+0000000000000,プロデューサー,す、すまん……,M-Maaf...
+2005006020300,摩美々,まぁ……いいですケド,"Yah, aku tidak keberatan kok."
+0000000000000,プロデューサー,"だけどな、やる気があるっていうのは
+恥ずかしいことじゃないぞ！","Meski begitu, kamu tidak perlu malu
+karena punya semangat."
+2005006020310,摩美々,……プロデューサーって、ほんと野暮ですよねー,"Produser, kamu memang tidak peka yaー"
+2005006020320,摩美々,"まぁでも……プロデューサーがそう言うなら、
+試してみないこともないですかねー","Tapi, kalau kamu bilang begitu,
+mungkin tidak ada salahnya dicoba."
+info,produce_events/200500602.json,,
+Translator,,,
