@@ -1,0 +1,31 @@
+id,name,text,trans
+0000000000000,プロデューサー,"どうした、咲耶
+なにか悩みごとか？","Ada apa, Sakuya? Ada yang mengganggumu?"
+1006001000610010,咲耶,"ねえ、プロデューサー
+私は、みんなにどんな印象を与えていると思う？","Hei, Produser. Menurutmu, kesan seperti apa
+yang kuberikan pada orang lain?"
+1006001000610020,咲耶,"自分の中のイメージと外からのイメージは一致しているのか
+アナタの意見も聞いてみたくてね","Apakah citraku tentang diriku sama dengan citra
+orang lain tentangku? Aku ingin mendengar pendapatmu juga."
+0000000000000,プロデューサー,（咲耶の印象か……）,(Citra Sakuya...?)
+select,,可愛いお姫様,Putri yang imut.
+select,,かっこいい王子様,Pangeran yang keren.
+select,,謎の美女,"Wanita cantik
+yang misterius."
+1006001000610030,咲耶,"フフ、
+まさかそういう返しが出るとは思っていなかったよ","Fufu, tidak kusangka jawaban seperti itu yang keluar."
+1006001000610040,咲耶,"可愛いなんて、言われたこともなかったな……
+クス、でも、案外悪くないね","Imut, ya. Aku belum pernah dibilang begitu...
+Fufu, yah, ternyata tidak buruk juga."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi menyenangkan.)"
+1006001000610050,咲耶,フフ、やはりそう思うかい？,"Fufu, kamu juga berpikir begitu?"
+1006001000610060,咲耶,アナタがきちんと私のことを見ていてくれて、嬉しいよ,Kamu memperhatikanku dengan sungguh-sungguh. Aku senang.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1006001000610070,咲耶,"フフ。謎の美女か……
+言葉の響きは、悪くないね","Fufu. Wanita cantik yang misterius, ya...
+Kedengarannya tidak buruk juga."
+1006001000610080,咲耶,私の持っていたイメージとは、随分違ったけれど……,"Tapi itu cukup berbeda dari citra yang kubayangkan
+tentang diriku..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... sial. Seharusnya tadi kubilang hal lain...)
+info,produce_communications/100600100061.json,,
+Translator,Batsu,,

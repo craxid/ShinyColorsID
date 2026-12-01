@@ -1,0 +1,42 @@
+id,name,text,trans
+0000000000000,プロデューサー,"咲耶、次の仕事で使う資料だ
+時間があるときに目を通しておいてくれ","Sakuya, ini materi untuk pekerjaanmu berikutnya.
+Tolong periksa kalau kamu ada waktu
+luang hari ini."
+1006001001410010,咲耶,"ありがとう、プロデューサー
+……なんだか、疲れている様子に見えるね","Terima kasih, Produser... Kamu kelihatan agak lelah."
+0000000000000,プロデューサー,ははは。この位大丈夫だよ,Hahaha. Segini sih aku masih kuat.
+1006001001410020,咲耶,"アナタにはいつも世話になってばかりだね。何かお礼を……
+そうだ、今度手料理を振る舞わせてくれないか？","Kamu selalu membantuku selama ini. Aku ingin membalasnya...
+Ah, benar. Lain kali, maukah kamu membiarkanku
+menyajikan masakan buatanku?"
+select,,楽しみだ,Dengan senang hati.
+select,,その気持ちで充分,"Niatmu saja
+sudah cukup."
+select,,"一生懸命な姿だけで
+充分だ","Kerja kerasmu saja
+sudah cukup."
+1006001001410030,咲耶,"ああ。アナタのために、
+腕によりをかけようじゃないか","Iya.
+Demi kamu, aku akan memasak dengan seluruh kemampuanku."
+1006001001410040,咲耶,"リクエストにも応えるから、
+食べたい料理を考えておいてくれないかい？","Aku juga menerima permintaan, jadi pikirkanlah
+makanan yang ingin kamu makan, ya?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi menyenangkan.)"
+1006001001410050,咲耶,"謙虚なんだね
+もっと甘えてくれてもいいのに","Kamu rendah hati sekali.
+Padahal tidak apa-apa kalau kamu lebih manja padaku."
+1006001001410060,咲耶,"少し寂しいが、
+その清廉さは好ましいよ","Sedikit terasa sepi, tapi aku menyukai
+ketulusanmu itu."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1006001001410070,咲耶,"アイドルとして上を目指す……
+フフ、言われるまでもないさ","Berusaha lebih tinggi sebagai idol...
+Fufu, itu tidak perlu dikatakan lagi."
+1006001001410080,咲耶,"何か他のことができればと思ったが、
+そういわれてしまったら、レッスンに励むしかないな","Kupikir mungkin ada hal lain yang bisa kulakukan, tapi
+kalau kamu bilang begitu, tidak ada pilihan selain
+bersungguh-sungguh dalam latihan."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... sial. Seharusnya tadi kubilang hal lain...)
+info,produce_communications/100600100141.json,,
+Translator,Batsu,,

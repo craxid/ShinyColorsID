@@ -1,0 +1,41 @@
+id,name,text,trans
+0000000000000,プロデューサー,"咲耶、何を見てるんだ？
+……その動画、今話題になってるアイドルのだな","Sakuya, kamu sedang menonton apa...?
+...Video itu, idol yang lagi ramai dibicarakan itu, ya."
+1006001001510010,咲耶,"ああ、プロデューサーか
+うん。彼女の姿には、とても惹かれるものがあるね","Oh, Produser? Iya. Ada sesuatu pada dirinya
+yang sangat menarik perhatian."
+1006001001510020,咲耶,"……ねえ、プロデューサー
+アイドルの魅力とは、一体なんだろうか","...Hei, Produser. Sebenarnya, apa sih daya tarik
+seorang idol?"
+0000000000000,プロデューサー,そうだな、アイドルの魅力はやっぱり……,"Begini, daya tarik idol itu..."
+select,,本人の楽しそうな姿,"Penampilan mereka
+yang ceria."
+select,,いいパフォーマンス,"Performa
+yang bagus."
+select,,見た目,Penampilan luar mereka.
+1006001001510030,咲耶,"楽しむこと、か……
+自分が楽しければ相手も楽しい","Menikmati diri sendiri, ya...? Kalau mereka menikmatinya,
+penonton pun ikut menikmatinya."
+1006001001510040,咲耶,"なるほど。アイドルも、人との仲も
+同じようなものかもしれないね","Paham. Ternyata idol dan hubungan antarmanusia
+punya kesamaan dalam hal itu."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi menyenangkan.)"
+1006001001510050,咲耶,"ファンが求めるさらに上のパフォーマンス、か
+フフ。気が引き締まるね","Penggemar mencari performa yang lebih baik lagi,
+ya? Fufu. Aku jadi merasa tertekan."
+1006001001510060,咲耶,"プロデューサー、早速レッスンをお願いしたい
+共に高みを目指そうじゃないか","Produser, aku ingin segera latihan.
+Ayo kita menuju puncak yang lebih tinggi bersama."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1006001001510070,咲耶,"そうだね。外見の美しさだけじゃなく、
+動きや言葉なんかも重要だ","Begitu ya. Bukan hanya penampilan luar dan
+kecantikannya, tapi juga gerak-gerik dan cara bicara
+mereka penting."
+1006001001510080,咲耶,"人に見られているという自覚を常に持たないといけない
+……私も、もっと気を付けないといけないかな","Kita harus selalu sadar bahwa orang lain
+memperhatikan kita... Aku pun harus lebih
+memperhatikan hal itu."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... sial. Seharusnya tadi kubilang hal lain...)
+info,produce_communications/100600100151.json,,
+Translator,Batsu,,

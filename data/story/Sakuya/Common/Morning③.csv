@@ -1,0 +1,28 @@
+id,name,text,trans
+0000000000000,プロデューサー,"咲耶はなんというか、神秘的な感じだよな
+あまり生活感がないというか……","Sakuya itu, gimana ya, auranya misterius sekali.
+Rasanya kehidupan sehari-harimu tidak terbaca..."
+1006001000310010,咲耶,"クス、
+私の生活が気になるのかい？","Fufu, kamu penasaran dengan kehidupanku?"
+0000000000000,プロデューサー,そうだな。プロデューサーとして、気になるところだ,"Betul. Sebagai Produser, aku memang penasaran."
+1006001000310020,咲耶,"じゃあ、
+アナタは私がどういう生活をしていると思う？","Kalau begitu, menurutmu kehidupanku seperti apa?"
+select,,うーん……,Hmm...
+select,,意外と普通,Ternyata biasa saja.
+select,,かなり派手,Cukup mewah dan glamor.
+1006001000310030,咲耶,フフ、そこまで真剣に考えてくれてうれしいよ,"Fufu, aku senang kamu memikirkannya seserius itu."
+1006001000310040,咲耶,"その想像が当たっているか……
+これからじっくりと確かめてほしいな","Apakah bayanganmu itu benar...
+Mulai sekarang, kuharap kamu membuktikannya sendiri."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi menyenangkan.)"
+1006001000310050,咲耶,"フフ、実はそうなんだ
+家事なんかも自分でやるしね","Fufu, memang begitulah. Pekerjaan rumah pun kulakukan sendiri."
+1006001000310060,咲耶,ファンの子たちが知ったら、意外だと思うだろうね,"Kalau para penggemarku tahu, mereka pasti terkejut."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1006001000310070,咲耶,どうして私の生活が派手だなんて思うんだい？,Kenapa kamu berpikir kehidupanku mewah?
+1006001000310080,咲耶,"私は、プロデューサーに
+そういう印象を与えてしまっているのかな……","Jangan-jangan kesan seperti itulah yang selama ini
+kuberikan padamu..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... sial. Seharusnya tadi kubilang hal lain...)
+info,produce_communications/100600100031.json,,
+Translator,Batsu,,

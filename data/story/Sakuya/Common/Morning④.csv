@@ -1,0 +1,36 @@
+id,name,text,trans
+0000000000000,プロデューサー,咲耶、ユニットのみんなとは楽しくやれているか？,"Sakuya, kamu bersenang-senang dengan semua orang di
+unitmu?"
+1006001000410010,咲耶,"ああ、誰かと一緒にいることは元々好きだけど、
+ユニットのみんなといるのは、特別楽しいね","Iya, aku memang suka bersama orang lain,
+tapi bersama semua orang di unit itu sangat menyenangkan."
+1006001000410020,咲耶,"レッスンや仕事だけでなく、
+プライベートでも一緒にいることが増えてきたよ","Tidak hanya saat latihan dan pekerjaan, kami juga
+semakin sering bersama di waktu pribadi."
+0000000000000,プロデューサー,（ユニットの仲がいいのは良いことだな……）,(Senang rasanya unit ini akrab satu sama lain...)
+select,,"俺もみんなと一緒に
+遊びたくなるな","Aku juga mau
+bermain bersama
+semua orang."
+select,,"楽しさを
+ファンにも届けよう","Sampaikan keseruan itu
+juga ke penggemar."
+select,,疲れ知らずだろうな,Kamu tidak ada capeknya.
+1006001000410030,咲耶,"プロデューサーも一緒にか……うん
+みんなとの絆も深くなっていいかもしれないね","Bersama Produser... Iya. Mungkin baik juga untuk mempererat
+ikatanmu dengan semua orang."
+1006001000410040,咲耶,"今度みんなで集まる時は、
+プロデューサーにも声をかけるよ","Nanti kalau semua berkumpul lagi, aku akan mengajakmu."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi menyenangkan.)"
+1006001000410050,咲耶,"もちろん伝えてみせるさ
+それが私の使命だからね","Tentu akan kusampaikan, itu memang misiku."
+1006001000410060,咲耶,プロデューサーにはもう、届いているかい？,"Apakah sudah sampai padamu, Produser?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1006001000410070,咲耶,"確かに私はあまり疲れないが、
+ほかのみんなはどうだろうね？","Aku memang tidak mudah lelah, tapi bagaimana dengan yang lain?"
+1006001000410080,咲耶,"あまりはしゃぎすぎるのも、良くなかったかな
+今度からもっとみんなを気遣うよ","Mungkin tidak baik kalau terlalu bersenang-senang.
+Lain kali aku akan lebih memperhatikan semuanya."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... sial. Seharusnya tadi kubilang hal lain...)
+info,produce_communications/100600100041.json,,
+Translator,Batsu,,

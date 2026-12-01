@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000,プロデューサー,"（咲耶が鏡の前で何か悩んでるようだな……
+どうしたんだろうか？）","(Sakuya tampak bingung di depan cermin...
+Ada apa ya?)"
+1006001000910010,咲耶,"ねえ、プロデューサー。どんな衣装を着れば、
+みんなは喜んでくれるんだろうか","Hei, Produser. Kostum seperti apa yang harus kupakai
+agar semua orang senang?"
+1006001000910020,咲耶,アナタの意見を聞かせてくれないかい？,Maukah kamu memberiku pendapatmu?
+0000000000000,プロデューサー,ファンが喜ぶ衣装か……,Kostum yang menyenangkan penggemar...?
+select,,華やかで可愛い系,Mewah dan imut.
+select,,クールでかっこいい衣装,"Kostum keren
+dan bergaya."
+select,,パンクな衣装,Kostum punk.
+1006001000910030,咲耶,"フフ。考えたこともなかったな
+モデル時代も、可愛い服を着る機会はなかったし……","Fufu. Aku tidak pernah memikirkan itu.
+Waktu jadi model pun, aku tidak pernah berkesempatan
+memakai pakaian seperti itu..."
+1006001000910040,咲耶,"面白そうだ。アナタが言うなら、
+どんな衣装でも着こなしてみせようじゃないか","Menarik. Kalau kamu yang bilang, kostum apa pun akan kukenakan dengan sempurna."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi menyenangkan.)"
+1006001000910050,咲耶,"ふむ、やはり今の路線のままが、
+みんなに求められている姿かもしれないな……","Hmm, jadi tetap pada jalur yang sekarang.
+Mungkin memang itu yang diinginkan semua orang..."
+1006001000910060,咲耶,"ありがとう、
+やはりアナタに意見を聞くのが一番だね",Terima kasih. Ternyata memang paling baik bertanya pendapatmu.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1006001000910070,咲耶,"派手なメイクにトゲのついた衣装か……
+うーん、なかなか挑戦的な衣装だね","Kostum berduri dengan riasan mencolok...?
+Hmm, itu kostum yang cukup menantang."
+1006001000910080,咲耶,"どうなるか想像ができないが……
+きっと、そうだからこそ挑戦する価値があるんだろう？","Aku bahkan tidak bisa membayangkannya... Justru karena itulah
+ini layak dicoba, kan?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... sial. Seharusnya tadi kubilang hal lain...)
+info,produce_communications/100600100091.json,,
+Translator,Batsu,,

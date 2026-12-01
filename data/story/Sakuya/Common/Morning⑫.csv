@@ -1,0 +1,35 @@
+id,name,text,trans
+1006001001210010,咲耶,…………,......
+1006001001210020,咲耶,"……ああ、プロデューサー。アナタも人が悪い
+いたなら声をかけてくれたらいいのに","...Ah, Produser. Kamu jahat ya.
+Kalau ada di situ, seharusnya kamu menyapaku."
+0000000000000,プロデューサー,"ああ、すまない
+何か考えごとをしてるようだったから……","Ah, maaf. Kamu seperti sedang memikirkan sesuatu, jadi..."
+1006001001210030,咲耶,"考えごと、か……
+……ねえ、アナタは寂しさを感じることはあるかい？","Memikirkan sesuatu, ya...?
+Hei, kamu pernah merasa kesepian?"
+select,,"みんながいるから、
+寂しさは感じないな","Aku tidak kesepian
+karena ada
+semua orang di sini."
+select,,たまに思う,Kadang-kadang.
+select,,感じてる暇はない,"Tidak ada waktu
+untuk merasa begitu."
+1006001001210040,咲耶,"フフ……そうだね
+この場所にはみんながいる……","Fufu... Benar, ya.
+Semua orang ada di tempat ini..."
+1006001001210050,咲耶,"少し騒がしいくらいで……
+でも、それがとても、好ましい……","Memang bisa sedikit ramai...
+Tapi, itu hal yang sangat menyenangkan..."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi menyenangkan.)"
+1006001001210060,咲耶,"そうか……
+プロデューサーもそう感じることがあるんだね","Begitu ya... Produser pun kadang merasa begitu, ya."
+1006001001210070,咲耶,アナタも私と同じだと知って、少し安心したよ,"Mengetahui kita merasakan hal yang sama, aku sedikit lega."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1006001001210080,咲耶,"クス、アナタはすごいね
+きっとアナタは、どんな時でも強くいられるんだろう","Fufu, kamu hebat ya.
+Aku yakin kamu bisa tetap kuat dalam situasi apa pun."
+1006001001210090,咲耶,その強さが、羨ましいよ……,"Kekuatan seperti itu, aku iri..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... sial. Seharusnya tadi kubilang hal lain...)
+info,produce_communications/100600100121.json,,
+Translator,Batsu,,
