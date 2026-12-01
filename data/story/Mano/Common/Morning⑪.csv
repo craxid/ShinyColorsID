@@ -1,11 +1,11 @@
 id,name,text,trans
-1001001001110010,真乃,おはようございます、プロデューサーさんっ,"Selamat pagi, Produser!"
+1001001001110010,真乃,おはようございます、プロデューサーさんっ,"Selamat pagi, Produser-san!"
 0000000000000,プロデューサー,"おはよう、
 何か報告したそうな顔してるぞ？","Pagi. Dari wajahmu saja kelihatan ada sesuatu
 yang ingin sekali kamu ceritakan."
 1001001001110020,真乃,"実は昨日……灯織ちゃんとめぐるちゃんと、
 ご飯を食べに行ってきましたっ！","Sebenarnya kemarin... aku pergi makan bersama
-Hiori dan Meguru!"
+Hiori-chan dan Meguru-chan!"
 0000000000000,プロデューサー,（ユニットの三人でご飯に行ったのか）,"(Jadi mereka pergi makan bertiga sebagai satu unit, ya.)"
 select,,仲良くなれたか？,"Kamu jadi
 lebih dekat
@@ -27,7 +27,7 @@ Kira-kira berikutnya ke mana, ya... tidak sabar!"
 私、あまりカフェには詳しくないんですけど……","Kami pergi ke kafe.
 Aku sendiri jarang pergi ke kafe, sih..."
 1001001001110060,真乃,"灯織ちゃんとめぐるちゃんが色々教えてくれました
-とっても楽しかったですっ","Tapi Hiori dan Meguru mengajariku banyak hal yang
+とっても楽しかったですっ","Tapi Hiori-chan dan Meguru-chan mengajariku banyak hal yang
 perlu kuketahui. Seru sekali!"
 0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan lancar lah.)"
 1001001001110070,真乃,はい、頑張ってお仕事しますっ,"Iya, aku akan bekerja dengan sepenuh hati."
