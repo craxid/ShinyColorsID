@@ -1,0 +1,116 @@
+id,name,text,trans
+0000000000000,プロデューサー,──真乃,──Mano.
+0000000000000,プロデューサー,"スタッフさんに状況を聞いてきたよ
+……撮影再開までは、まだ少しかかるらしい","Baru dapat kabar dari kru...
+Sepertinya akan butuh waktu lebih lama sebelum kita bisa melanjutkan pemotretan."
+0000000000000,プロデューサー,待たせてばかりですまない……,Maaf membuatmu terus menunggu...
+2001011010010,真乃,"……いえ
+全然平気です","......Oh, tidak, aku tidak keberatan sama sekali."
+2001011010020,真乃,"お仕事中なので、
+本当はいけないのかもしれないんですけれど……","Aku tahu ini seharusnya pekerjaan, jadi mungkin aku tidak seharusnya mengatakan ini, tapi..."
+2001011010030,真乃,"……こうした時間も、なんだか
+うれしいなって思っちゃうんです……",......Entah kenapa aku senang dengan waktu seperti ini.
+2001011010040,真乃,"……お日様が沈んだ後の森は、 
+ちょっぴり怖くて、でも静かでやさしい場所で……","......Hutan setelah matahari terbenam bisa sedikit menakutkan, tapi menyenangkan dan damai."
+2001011010050,真乃,"普段はなかなか来られないので
+みなさんと、特別なところに来てるなって……","Tidak sering aku punya kesempatan datang ke sini di malam hari. Jadi aku berpikir, kita beruntung bisa mengunjungi tempat istimewa ini..."
+0000000000000,プロデューサー,"はは、そうか
+……うん、わかる気がするよ","Haha, begitu ya.
+......Iya, kurasa aku mengerti maksudmu."
+0000000000000,プロデューサー,"……なんとなくワクワクして楽しくて
+もっと続けばいいのにって気持ち──","......Itu memicu percikan kegembiraan yang tak bisa dijelaskan, perasaan ingin tinggal sedikit lebih lama──"
+2001011010060,真乃,……はい……っ,......Iya...!
+2001011010061,真乃＆プロデューサー,はは,Haha...
+2001011010070,真乃,"……それに
+見てくださいプロデューサーさん","......Dan bukan hanya itu.
+Lihat ke atas, Produser."
+0000000000000,プロデューサー,ん……？,Hmm...?
+0000000000000,プロデューサー,"──おお……！
+すごい星空……！","──Oooh...!
+Banyak sekali bintang di sini...!"
+0000000000000,プロデューサー,"気付かなかった……すごく綺麗だな──……
+って……なんか、もっとこううまいこと言えたらいいんだが","Aku bahkan tidak menyadarinya... sangat indah, ya...
+Ehm... Aku berharap aku punya kosakata untuk menggambarkannya dengan lebih fasih..."
+2001011010080,真乃,"……ふふ、いえ……
+私も、とっても綺麗な星空だなって言っちゃいます……っ","......Hehe... tidak apa-apa.
+Aku juga akan mengatakan hal yang sama...
+Bintang-bintangnya benar-benar, sangat indah...!"
+0000000000000,プロデューサー,"はは……──それにしても、
+こうしてるだけで時間が経つのも忘れそうだ……","Haha...
+──Sejujurnya, kamu bisa dimaafkan karena lupa waktu menatap langit seperti ini..."
+2001011010090,真乃,……はい,......Iya.
+2001011010100,真乃,──あ……,──Ah...
+0000000000000,プロデューサー,ん、どうした真乃？,"Hm? Ada apa, Mano?"
+2001011010110,真乃,……あっ、すみません……,"......Ah, maafkan aku..."
+2001011010120,真乃,えっと、あそこにアオバズクさんがいて……,Anu... ada burung hantu cokelat di sana...
+0000000000000,プロデューサー,"んん…………おお……
+あのフクロウ……かな？","Mmh... Oh...
+Burung hantu itu... maksudmu?"
+2001011010130,真乃,……はい……っ,......Iya...!
+2001011010140,真乃,"アオバズクさん、こんばんは……
+……見守ってくれているんですか……？","Selamat malam, burung hantu cokelat yang manis...
+......Apakah kamu menjaga kami...?"
+0000000000000,プロデューサー,"……はは、まばたきしてる
+なんだか返事してくれてるみたいだなぁ","......Haha, dia berkedip. Seolah-olah dia menanggapi apa yang kamu katakan."
+2001011010150,真乃,"……時間ができたおかげでしょうか
+ご挨拶ができちゃいました",".....Kalau bukan karena istirahat tak terencana ini, kita mungkin tidak punya kesempatan untuk menyapanya."
+0000000000000,プロデューサー,"そうか……よかったよ
+こういう時間も、確かに悪くないな","Kurasa begitu... Dan aku senang kita melakukannya.
+Kamu tahu, aku setuju. Momen seperti ini tidak buruk."
+2001011010160,真乃,……はいっ,......Iya!
+2001011010170,真乃,"……こんなふうに、時間ができたとき
+この間は、お散歩へも出かけたんです……","......Beberapa hari yang lalu, aku tiba-tiba punya waktu luang, jadi aku pergi jalan-jalan..."
+2001011010180,真乃,"朝早い時間だったんですけれど、その時も
+新しい鳥さんに出会えたり、うれしいことがありました","Saat itu masih pagi-pagi sekali. Dan sama seperti hari ini, itu membawaku pada kejutan yang menyenangkan, seperti burung yang belum pernah kulihat sebelumnya."
+select,,"思わぬ出会いって
+嬉しいよな","Pertemuan tak terduga
+benar-benar bisa membuat
+harimu menyenangkan, kan?"
+select,,"……俺も
+真乃を見習おうかな","......Mungkin aku 
+harus mengikuti 
+contohmu."
+select,,うん、なるほどなぁ,"Iya, sekarang aku mengerti
+apa maksudmu."
+0000000000000,プロデューサー,"……思いがけないところで会えると
+すごく印象に残るというか……","......Pertemuan yang paling tidak kamu duga adalah yang benar-benar membekas di hatimu, entah kenapa..."
+2001011010190,真乃,"はい
+私も、そう思います……","Iya, aku merasakan hal yang sama..."
+2001011010200,真乃,"……なんでもないようなことでも
+それだけで、特別に思えて……","......Itu bahkan tidak harus sesuatu yang luar biasa. Jika itu terjadi tanpa diduga, itu sudah cukup untuk membuatnya terasa istimewa..."
+0000000000000,プロデューサー,"はは……うん。──そう考えると、
+真乃との出会いも、思わぬ出会いだったな","Haha... iya.
+──Kalau dipikir-pikir, pertemuan pertama kita juga tidak terduga."
+2001011010210,真乃,ほわ……,Howa...
+2001011010220,真乃,……確かに、そうかもしれません……,"......Iya, kurasa bisa dibilang begitu..."
+2001011010230,真乃,"プロデューサーさんとの出会いは、私にとって
+とっても特別でうれしいものになりました……","Bagiku, itu tentu menjadi pertemuan yang sangat istimewa dan menyenangkan..."
+2001011010240,真乃,ほわ……え、えっと……,Howa... anu...
+0000000000000,プロデューサー,"真乃の時間の過ごし方すごくいいなって思ってな
+──俺も、まずは朝の散歩でもしてみようかなって","Aku iri dengan caramu menghabiskan waktu.
+──Kurasa aku bisa mulai dengan memasukkan jalan pagi ke rutinitas harianku."
+2001011010250,真乃,"わ……本当ですか……っ
+よかったら、ぜひです……","Wah... kamu benar-benar serius...?
+Yah, aku sangat merekomendasikannya...!"
+2001011010260,真乃,"のぼり始めたやさしいお日様に、鳥さんも
+咲いているお花も、とってもきらきらしていて……","Dalam cahaya lembut matahari pagi yang terbit, semuanya tampak berkilau. Burung-burung, bunga-bunga yang bermekaran..."
+2001011010270,真乃,なんだかぽかぽかした気持ちになれるんです……,"Rasanya sangat hangat dan nyaman, entah kenapa..."
+0000000000000,プロデューサー,"はは……！
+うん、それはすごく気持ちよさそうだ……！","Haha...!
+Iya, itu kedengarannya sangat menyenangkan...!"
+0000000000000,プロデューサー,"確かに、そういうときこそ
+色んな発見ができていいよな","Bagus sekali bagaimana momen seperti itu mengarah pada segala macam penemuan baru, ya."
+0000000000000,プロデューサー,"いつもと違う道を行ってみると
+新しい喫茶店を見つけて嬉しかったり……！",Seperti saat aku mengambil rute yang berbeda dari biasanya dan menemukan kedai kopi baru. Itu membuatku cukup bersemangat...!
+2001011010280,真乃,"……私も、時間があるときは
+行ったことのない道を選んでみたりします……っ","......Saat aku punya waktu luang, aku juga suka mencoba jalan yang tidak biasa kuambil...!"
+2001011010290,真乃,どこに繋がってるのかなって、ちょっと冒険みたいで……,"Rasanya seperti petualangan kecil, mencoba mencari tahu ke mana jalan itu mengarah."
+2001011010300,真乃,……道に迷っちゃうこともあるんですけれど……,......Aku kadang tersesat sih...
+0000000000000,プロデューサー,"はは、そうか
+俺も似たような経験あるよ","Haha, benarkah? 
+Hal serupa juga pernah terjadi padaku, sebenarnya."
+0000000000000,プロデューサー,"──今日の帰りは、気を付けながら
+いつもと違う道を選んでみようか","──Ayo coba rute yang berbeda dalam perjalanan pulang hari ini. Sambil berhati-hati agar tidak tersesat, tentu saja."
+2001011010310,真乃,……はいっ,......Iya!
+info,produce_events/200101101.json,
+Translator,"Pluie, Emelia",

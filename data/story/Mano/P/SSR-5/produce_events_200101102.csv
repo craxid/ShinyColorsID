@@ -1,0 +1,117 @@
+id,name,text,trans
+2001011020010,真乃,"……プロデューサーさん、
+あったかいお茶、淹れてきました……","......Produser, aku sudah menyeduh teh hangat untukmu."
+0000000000000,プロデューサー,"ああ、レッスン前にすまない真乃
+ありがとう",Terima kasih. Semoga aku tidak mengganggumu yang mau bersiap latihan.
+2001011020020,真乃,"い、いえっ
+あっ……え、エアコン寒かったりしませんか……？","B-Bukan begitu.
+Ehm... A-AC-nya tidak terlalu dingin, kan...?"
+0000000000000,プロデューサー,うん、平気だ、ちょうどいいよ,"Tidak, tidak apa-apa. Justru pas sekali."
+0000000000000,プロデューサー,"真乃がすぐタオルを貸してくれたおかげで
+だいぶ乾いたんじゃないかな？","Kurasa aku sudah hampir kering, kok.
+Itu berkat kamu yang langsung memberiku handuk tadi."
+2001011020030,真乃,……そ、それならよかったです……,......S-Syukurlah kalau begitu...
+0000000000000,プロデューサー,"……心配してくれてありがとう
+でも、本当に大丈夫だからさ","......Makasih sudah khawatir, tapi aku benar-benar tidak apa-apa."
+2001011020040,真乃,"は、はい……
+……すみません","I-Iya...
+...Maaf."
+2001011020050,真乃,"……プロデューサーさんが、
+びしょ濡れになって帰ってきて、びっくりしてしまって……",......Aku kaget sekali waktu kamu pulang dalam keadaan basah kuyup...
+0000000000000,プロデューサー,"はは……あともうちょっとで事務所ってところで
+急に降られちゃってな──","Haha...
+Kantornya sudah kelihatan, eh tiba-tiba hujan turun deras."
+0000000000000,プロデューサー,……最近は急な雨が多くて困るよ,"......Belakangan ini sering sekali hujan deras mendadak, merepotkan."
+0000000000000,プロデューサー,"俺も、真乃みたいに
+タオルを持ち歩くかな……","Mungkin aku juga harus mulai membawa handuk, seperti kamu..."
+0000000000000,プロデューサー,いざという時に備えられるように……！,Supaya siap kalau kejadian lagi...!
+2001011020060,真乃,"……通り雨も多いので
+それもいいかもしれません……",......Itu mungkin ide bagus. Hujan lewat juga sering turun belakangan ini.
+0000000000000,プロデューサー,はは、うん,"Haha, iya."
+0000000000000,プロデューサー,"──ああ、でも
+今日のは通り雨ってわけでもなさそうだな","──Ah, tapi yang kali ini sepertinya bukan sekadar hujan lewat."
+0000000000000,プロデューサー,"さっきより勢いが強くなってきた……
+帰りまでには止んでくれればいいんだが……","Hujannya malah makin deras...
+Semoga berhenti sebelum waktunya pulang..."
+2001011020070,真乃,そうですね……,Iya...
+0000000000000,プロデューサー,…………,......
+2001011020080,真乃,…………,......
+2001011020090,真乃,"……私、こういう雨を見ると
+ちょっとだけワクワクする気持ちもあるんです","......Kalau hujan seperti ini, ada bagian dari diriku yang merasa sedikit bersemangat."
+0000000000000,プロデューサー,……そうなのか？,......Oh ya?
+2001011020100,真乃,"はい……その……雨が降ってるときにしか
+できないことがある気がして……","Iya...
+Anu... rasanya ada hal-hal yang hanya bisa dialami saat hujan..."
+2001011020110,真乃,"……小さい頃、たくさん雨が降った次の日に、
+大きな水たまりを探すのが好きでした","......Waktu kecil, setiap habis hujan deras, keesokan harinya aku suka mencari genangan air yang paling besar. Aku suka sekali itu."
+2001011020120,真乃,"晴れた日は、水たまりに空が映って
+そこに飛び込んだら鳥さんになれた気がして……","Di hari cerah, genangan airnya memantulkan langit, dan aku melompat masuk sambil berpura-pura jadi burung..."
+2001011020130,真乃,"……両親が心配するのも気にしないで、
+びしょ濡れになって遊んでいました……","......Aku sampai basah kuyup bermain seperti itu. Orang tuaku khawatir, tapi itu tidak menghentikanku..."
+0000000000000,プロデューサー,はは、真乃もやんちゃに遊ぶときがあったんだな,"Haha, ternyata kamu juga pernah nakal waktu bermain, ya."
+2001011020140,真乃,ふふ……はい……っ,"Fufu...
+Iya....!"
+2001011020150,真乃,"……今ではもう、水たまりで遊ぶなんて
+しなくなっちゃいましたけれど……","......Sekarang aku sudah tidak bermain genangan air lagi, sih..."
+0000000000000,プロデューサー,…………そうか,"......Begitu, ya."
+0000000000000,プロデューサー,"うん、でも、雨の日にしかできないことか……
+そういうふうに考えると雨もいいかもしれないな","Meski begitu...
+Hal yang hanya bisa dialami saat hujan, ya? Kalau dipikir begitu, hujan tidak seburuk itu."
+select,,"……今度、水たまり
+遊びをしてみるか","......Mungkin kapan-kapan
+aku akan coba bermain
+genangan air."
+select,,"傘を選ぶのが
+楽しいとか……","Memilih payung
+yang bagus itu
+menyenangkan, lho..."
+select,,"片付けが
+捗ったり……","Beres-beres
+biasanya jadi
+lebih cepat..."
+2001011020160,真乃,"ほわ……
+ぷ、プロデューサーさんがですか……？","Howa...
+P-Produser...?"
+0000000000000,プロデューサー,"ああ……！　真乃の話を聞いてたら、
+久しぶりにやってみたくなってさ","Iya...! Sudah lama tidak melakukannya, tapi mendengar ceritamu barusan membuatku ingin mencobanya lagi."
+2001011020170,真乃,ほわ……,Howa...
+2001011020180,真乃,"……プロデューサーさんが水たまりで……
+なんだかちょっと意外で、想像ができないです……","......Produser bermain genangan air...
+Rasanya agak aneh membayangkannya. Aku tidak bisa membayangkan seperti apa..."
+0000000000000,プロデューサー,はは……！　確かにそうか,Haha...! Benar juga.
+0000000000000,プロデューサー,"まあ、子どもの頃みたいにはできないけどさ
+たまにはそうしてはしゃぐのもいいだろう","Memang sih, aku mungkin tidak bisa bermain seperti waktu kecil lagi. Meski begitu, sesekali bermain seru-seruan seperti itu tidak ada salahnya, kan?"
+2001011020190,真乃,"……ふふ、そうですね
+そうかもしれません……","....Fufu, iya. Mungkin kamu benar..."
+2001011020200,真乃,……はい,......Iya.
+2001011020210,真乃,"それと…… 
+お気に入りの傘を差して歩くのも楽しかったり……","Bukan cuma memilihnya...
+Jalan-jalan memakai payung favoritku juga menyenangkan..."
+0000000000000,プロデューサー,"ああ、確かに……テンションが上がるって聞くし
+最近はそういう気持ちも、わかるようになってきたよ","Iya, benar... Kudengar ada orang yang jadi bersemangat saat hujan karena itu, dan belakangan ini aku mulai memahaminya."
+0000000000000,プロデューサー,"俺も、気に入った傘があって
+それを持っている日は、雨でも少し遠回りしたりしてさ","Sebenarnya aku juga punya payung favorit. Kalau membawa yang itu, kadang aku sengaja memutar jalan sedikit meski sedang hujan."
+2001011020220,真乃,……ふふ,......Fufu.
+2001011020230,真乃,"私も、雨だからちょっとだけって思ったお散歩が
+楽しくなって、遠回りしちゃうことがあります……",Aku juga. Jalan-jalan sebentar saat hujan kadang malah jadi jalan panjang karena aku terlalu menikmatinya.
+2001011020240,真乃,"……はい
+いつもより、念入りにやってしまったりします……","......Iya.
+Aku sering jadi beres-beres lebih teliti dari biasanya..."
+0000000000000,プロデューサー,"──よし！
+今日は、思い切って事務所の整理でもするかな！",──Baiklah! Hari ini hari yang pas untuk memberanikan diri beres-beres kantor!
+2001011020250,真乃,"……ふふっ
+私も、お手伝いしてもいいですか……っ","......Fufu!
+Boleh aku membantumu...?"
+0000000000000,プロデューサー,"はは、ありがとう。気持ちだけもらっておくよ
+真乃はこれからレッスンだろ？","Haha, makasih. Aku menghargai tawarannya, tapi bukankah kamu ada latihan?"
+2001011020260,真乃,"……お片付け、結構好きなんです
+レッスンの時間まで、お手伝いできたらなって……","......Aku sebenarnya cukup suka beres-beres.
+Aku ingin membantu sampai latihanku mulai..."
+0000000000000,プロデューサー,"……そうか、じゃあお言葉に甘えて──
+アイドル系の資料整理を手伝ってもらおうかな","......Kalau begitu, baiklah, aku terima tawaranmu.
+Bisakah kamu membantuku membereskan berkas-berkas idol?"
+2001011020270,真乃,"はい……っ
+ありがとうございます、プロデューサーさん……っ","Iya...!
+Terima kasih, Produser...!"
+info,produce_events/200101102.json,
+Translator,"Pluie, Emelia",
