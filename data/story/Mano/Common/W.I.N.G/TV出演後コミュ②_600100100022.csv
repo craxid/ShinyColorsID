@@ -1,0 +1,30 @@
+id,name,text,trans
+6001001000210010,真乃,"プロデューサーさん、いいお知らせがありますよ、
+前よりもいっぱいお話できました","Produser, ada kabar baik.
+Aku bisa bicara lebih banyak dari sebelumnya."
+0000000000000,プロデューサー,"うん、成長が感じられてとても良かった
+今回の放送の真乃を見て、全国の人が癒されるだろうな","Iya, senang sekali melihat perkembanganmu.
+Kurasa orang-orang di seluruh negeri akan merasa tenang
+melihatmu di siaran ini, Mano."
+6001001000210020,真乃,"ほわっ！
+そ、それは……プレッシャーです……","Howa!
+I-Itu... membuatku tertekan..."
+0000000000000,プロデューサー,"まぁ、気にしても仕方ないから、
+今日はゆっくりするといいよ","Yah, tidak ada gunanya mengkhawatirkannya sekarang.
+Hari ini santai saja dulu."
+6001001000210030,真乃,"あの……私、次のテレビ出演に備えて、
+もっと上手くしゃべれるようになりたいです","Ehm... Aku ingin bisa bicara lebih baik untuk
+persiapan tampil di TV berikutnya."
+6001001000210040,真乃,"だからアドリブの練習ということで、
+変な話題を振ってみてくださいっ","Jadi, sebagai latihan improvisasi, coba lemparkan
+topik yang aneh padaku."
+0000000000000,プロデューサー,"え、ええ？
+急にそんな話、振られても……","Eh, apa?
+Meski disuruh melempar topik mendadak begitu..."
+6001001000210050,真乃,"プロデューサーさんっ、パッと何か思い浮かびませんか？
+私、頑張ってお応えしますっ","Produser, nggak kepikiran sesuatu?
+Aku akan berusaha menjawabnya sebaik mungkin."
+0000000000000,プロデューサー,なんか……俺のアドリブの練習になってないか？,"Ini malah jadi latihan improvisasi buat aku, nggak sih?"
+6001001000210060,真乃,ほわ？,Howa?
+info,produce_communication_televisions/600100100022.json,
+Translator,anonymous (edited by meri/Burbur),

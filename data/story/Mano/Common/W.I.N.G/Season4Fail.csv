@@ -1,0 +1,50 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,Begitu ya... Jadi kita tidak bisa ikut serta.
+7901001080010,はづき,"……不参加って連絡が来たとき、
+聞き間違いかと思いました","...Waktu pesannya datang, kukira aku salah dengar."
+7901001080020,はづき,"私には、どうして彼女が参加できないのか
+ちっともわかりません……！","Aku tidak bisa memahaminya.
+Kenapa mereka tidak membiarkan dia ikut...!?"
+7902001080010,社長,"その気持ちはわかるが……これが結果なんだ
+受け入れるより他にあるまい","Aku paham perasaanmu, tapi... inilah
+hasilnya. Kita hanya bisa menerimanya."
+7901001080030,はづき,"……私、きっとあの子のファンだったんですね
+だからこの結果が、悔しくてたまらないんです……","Hanya saja... Kurasa aku memang penggemarnya. Karena itu
+aku sangat frustrasi dengan hasil ini..."
+0000000000000,プロデューサー,"俺もです。彼女のプロデューサーである俺自身が、
+誰よりも彼女のファンでしたから","Aku juga. Sebagai produsernya, aku adalah penggemarnya
+yang paling besar dibanding siapa pun."
+0000000000000,プロデューサー,"……社長
+俺、彼女に会いに行ってきます",...Presiden. Aku akan pergi menemuinya.
+7902001080020,社長,ああ、そうするといい,"Iya, sebaiknya begitu."
+0000000000000,プロデューサー,"真乃……最終審査の結果だが、
+『W.I.N.G.』の本選には出られなかった……","Mano... hasil seleksi final sudah
+keluar. Kita tidak berhasil maju ke babak utama."
+7001001080010,真乃,"そう、ですか……
+私、今すごく悔しいです……","Kita... tidak lolos...?
+Aku... aku sangat kecewa sekarang..."
+7001001080020,真乃,"ここまできて……ようやくわかりました
+私が、アイドルを続けたいと思う理由……","Setelah semua yang terjadi... akhirnya aku
+menyadarinya. Alasan yang membuatku ingin
+terus menjadi idol..."
+7001001080030,真乃,"ファンのみなさんの応援に応えたかったんです……
+『W.I.N.G.』に出場して笑顔で恩返ししたかったっ……","Aku ingin membalas semua dukungan penggemarku...
+Aku ingin membalas budi, membalas mereka dengan
+senyum lebar dari atas panggung W.I.N.G...."
+0000000000000,プロデューサー,（……すっかりアイドルらしくなったな……真乃）,(...Mano... Kamu sudah jadi idol sejati...)
+7001001080040,真乃,"でも……ちょっと遅かったかもしれないです……
+この気持ちにもっと早く気づいていれば……もしかして……","Tapi mungkin... mungkin semua ini sedikit terlambat...
+Andai aku menyadari perasaan ini lebih awal...
+mungkin saja aku bisa..."
+0000000000000,プロデューサー,"いいや、遅いなんてことはないぞ
+アイドルとしての真乃はまだこれからなんだからな！","Tidak, ini sama sekali belum terlambat.
+Karier idolmu baru saja dimulai!"
+7001001080050,真乃,"……はいっ！　応援してくれるみなさんの声援に応えるのが
+アイドルですもんねっ","....Iya! Lagipula, membalas sorakan
+penggemarnya... itulah yang dilakukan seorang idol, kan?"
+7001001080060,真乃,"プロデューサーさん
+私……これからもアイドル、頑張っていきますっ","Produser, aku...
+Aku akan terus jadi idol!"
+0000000000000,プロデューサー,ああ、これからも一緒に頑張ろう！,"Iya, ayo terus berjuang bersama!"
+info,produce_events/700100108.json,
+Translator,"Pluie, Emelia",

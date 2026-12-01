@@ -1,0 +1,29 @@
+id,name,text,trans
+6001001040010,真乃,～～～♪♪,～～～♪♪
+0000000000000,プロデューサー,"（あれは真乃……小声で歌ってるのか
+決勝前なのに、どこか楽しそうだな……）","(Itu Mano di sana... dia sedang bernyanyi? Sepertinya
+dia menikmatinya, padahal final sudah
+di depan mata.)"
+0000000000000,プロデューサー,……真乃、本当に歌がうまくなったな,"...Mano, nyanyianmu sekarang sudah bagus sekali."
+6001001040020,真乃,"ほわっ……聴かれちゃいました
+なんだか恥ずかしいですね……ふふっ","Hwa... kamu mendengarku?
+Malu juga ya... hehe..."
+6001001040030,真乃,"そういえば、プロデューサーさんと初めてあったときも、
+私、歌っていましたね……","Ngomong-ngomong, waktu kita pertama bertemu pun aku sedang
+bernyanyi..."
+0000000000000,プロデューサー,"ああ、懐かしいな
+あのとき、真乃の歌声に何か光るものを感じたんだ","Jadi nostalgia ya.
+Dulu aku merasakan ada sesuatu yang berbinar di suaramu
+waktu itu."
+0000000000000,プロデューサー,"その直感は間違いじゃなかったな
+真乃はこうして光り輝いてくれた","Dan lihat kamu sekarang. Intuisiku nggak salah.
+Kamu bersinar terang sekali!"
+6001001040040,真乃,私を輝かせてくれたのは、プロデューサーさんです,"Kamulah yang membuatku bersinar, Produser."
+0000000000000,プロデューサー,"真乃が光る努力をしてくれた
+だから、ここまで輝けたんだと、俺は思ってるぞ","Kerja kerasmu sendirilah yang membuatmu bercahaya, dan itulah
+kenapa kamu bisa bersinar seterang ini. Setidaknya begitu
+menurutku."
+6001001040050,真乃,"ふふ……それじゃあステージで、
+もっともっと、きらきらしてきます！","Hehe... Kalau begitu, aku akan pergi bersinar lebih terang dari sebelumnya di panggung!"
+info,produce_events/600100104.json,
+Translator,Pluie,

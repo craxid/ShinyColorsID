@@ -1,0 +1,133 @@
+id,name,text,trans
+1001001030010,真乃,ふぅ、一段落です……,"Fuh, bagian pertama selesai..."
+0000000000000,プロデューサー,"真乃、リハーサルよかったぞ
+グルメ番組に出るのは初めてだけど、この調子なら……","Mano, gladi bersihnya bagus. Ini pertama kalinya kamu
+tampil di acara kuliner, tapi dengan laju seperti ini..."
+0000000000000,プロデューサー,ってどうした、表情が暗いぞ？,"Eh, kenapa? Wajahmu kok murung?"
+1001001030020,真乃,"その……よくわからなくって……
+どうして私が番組のオーディションに受かったんでしょう？","Ehm... Aku nggak begitu paham...
+Kenapa aku bisa lolos audisi acara ini?"
+1001001030030,真乃,食レポ、上手くできたって思えませんでした……,Rasanya laporan kulinerku tadi kurang bagus...
+0000000000000,プロデューサー,真乃には、見ている人を癒す力があるからじゃないかな,"Mungkin karena kamu punya kemampuan menenangkan
+para penonton?"
+1001001030040,真乃,人を癒す力……ですか？,Kemampuan menenangkan orang...?
+0000000000000,プロデューサー,"うん、番組ディレクターからも、
+ちまちま食べてるところが可愛かったって言われたしね","Iya, sutradaranya juga bilang caramu makan
+sedikit demi sedikit itu menggemaskan."
+1001001030050,真乃,ほわ……？,Hah...?
+0000000000000,プロデューサー,"ディレクターの評価も高いってことだよ
+今の調子でみんなを癒していこう","Maksudku, penilaian sutradaranya juga bagus.
+Teruslah menenangkan semua orang seperti ini."
+1001001030060,真乃,"でも……私、人の癒し方なんて全然わからないです
+どうすればいいんでしょうか？","Tapi... aku sama sekali nggak tahu cara menenangkan orang.
+Aku harus bagaimana?"
+1001001030070,真乃,"ちゃんと人を癒やせないと、
+番組ディレクターさんの期待にも応えられないですよねっ","Kalau aku tidak bisa menenangkan orang dengan benar,
+aku juga nggak bisa memenuhi harapan sutradara."
+0000000000000,プロデューサー,"自然体だからこそ、できることもあるんだ
+人を癒すなんて考えなくていいんだよ","Justru karena kamu apa adanya, kamu bisa
+melakukannya. Kamu nggak perlu terlalu memikirkannya."
+1001001030080,真乃,"自然体に、考えない……
+ほわっ、よけいに意識しちゃいますっ","Apa adanya... nggak usah dipikirkan...
+Ah, aku malah jadi kepikiran terus."
+select,,"鳥に話しかける
+つもりで……","Anggap saja kamu
+lagi bicara
+sama burung..."
+select,,まずは深呼吸を,"Mulai dengan
+tarik napas dalam-dalam."
+select,,料理を楽しもう,"Nikmati saja
+makanannya."
+0000000000000,プロデューサー,"ほら、ピーちゃんに話すみたいに食レポしてみたらどうかな
+それなら普通に話をしてる気持ちになれるんじゃないか？","Bagaimana kalau kamu coba seperti lagi bicara sama Pii-chan?
+Kalau begitu, kamu pasti bisa merasa seperti
+bicara biasa saja, kan?"
+1001001030090,真乃,"普通に話す……
+本当にそれだけでいいんでしょうか？","Bicara biasa...
+Apa benar cuma itu saja?"
+0000000000000,プロデューサー,"ああ、そういう自然体な真乃の何気ない日常会話にこそ
+癒されたりするんだよ","Iya, orang merasa tenang saat kamu berbincang biasa dengan apa adanya begitu."
+1001001030100,真乃,そうだったんですね……,Jadi begitu ceritanya...
+1001001030110,真乃,"全然意識していませんでした
+なんてことのない会話に癒される人も……","Aku sama sekali nggak menyadarinya.
+Orang bisa merasa tenang dari percakapan biasa..."
+1001001030120,真乃,"もし本当に誰かを癒やせてるなら
+私、うれしいですっ","Kalau aku benar-benar bisa menenangkan seseorang, aku senang."
+0000000000000,プロデューサー,うん、いつもの自然体でみんなを癒してくれ,"Iya, tenangkan saja semua orang dengan dirimu yang apa adanya."
+1001001030130,真乃,"やってみます
+ピーちゃんに話しかけるつもりで","Akan kucoba.
+Anggap saja lagi bicara sama Pii-chan."
+1001001030140,真乃,"あ、そうだっ
+ピーちゃんもいいですけど……","Ah, benar juga.
+Menganggap Pii-chan memang bagus, tapi..."
+0000000000000,プロデューサー,ん、どうした？,"Hm, kenapa?"
+1001001030150,真乃,"鳥さんだけじゃなくて、他の人とも気負わず
+自然体で話せるようにならないとですよねっ","Aku juga harus bisa bicara dengan orang lain secara wajar
+tanpa gugup, bukan cuma sama burung."
+1001001030160,真乃,"だから、プロデューサーさんに話しかけるつもりで
+やってみますっ","Jadi, akan kucoba seolah lagi bicara sama Produser."
+1001001030170,真乃,"自然体になるよう、頑張りますね
+むんっ","Aku akan berusaha tampil apa adanya.
+Mun!"
+0000000000000,プロデューサー,"（力んだら意味ないんだけど……
+ま、あの調子なら大丈夫かな）","(Kalau dipaksakan malah nggak jadi apa adanya, sih...
+Yah, dengan semangatnya itu harusnya baik-baik saja.)"
+1001001030180,真乃,"そ、そうですね
+大きく息を吸って吐いて","B-Benar juga.
+Tarik napas, hembuskan."
+1001001030190,真乃,すぅ～はぁ～すぅ～はぁ～,Suuu～ haaa～
+1001001030200,真乃,"ほわ？　どうしてプロデューサーさん、
+ニコニコしてるんでしょうか？","Eh? Produser, kenapa kamu tersenyum-senyum?"
+0000000000000,プロデューサー,深呼吸する真乃の仕草がよかったから,"Gerakanmu saat menarik napas dalam-dalam
+itu bagus."
+1001001030210,真乃,"ほわっ？　でも深呼吸の時しませんか？
+両手を広げて～すぅ～はぁ～すぅ～はぁ～こんなふうに","Hah? Bukannya wajar saat tarik napas dalam?
+Menggerakkan tangan seperti ini. Suuu～ haaa～"
+0000000000000,プロデューサー,"真乃だから可愛く見えたんだね
+癒されたよ","Karena itu kamu, jadi terlihat lucu.
+Aku jadi merasa tenang."
+1001001030220,真乃,そ、そう言われたら恥ずかしいです～,K-Kalau dibilang begitu aku jadi malu～
+0000000000000,プロデューサー,"今みたいに何気ないことで
+みんな癒されるんだよ、真乃の場合","Orang-orang merasa tenang melihatmu melakukan hal biasa seperti
+ini, Mano."
+1001001030230,真乃,ほわ、そうなんですか……？,"Howa, beneran?"
+0000000000000,プロデューサー,だから癒さなくっちゃって気負う必要はないんだ,"Makanya kamu nggak perlu memaksakan diri
+soal menenangkan orang lain."
+0000000000000,プロデューサー,"いつもどおりいつもどおり
+それが真乃の場合はいい","Seperti biasa saja, itu yang paling cocok untukmu."
+1001001030240,真乃,"はい、わかりましたっ
+ありがとうございます、プロデューサーさん","Aku mengerti. Terima kasih, Produser."
+0000000000000,プロデューサー,じゃあ、本番の前にもう一回深呼吸しておこうか,"Baiklah, ayo tarik napas dalam sekali lagi sebelum
+siaran sebenarnya."
+1001001030250,真乃,"はいっ
+すぅ～はぁ～すぅ～はぁ～",Siap! Suuu～ haaa～
+1001001030260,真乃,でも……食レポが大変で楽しむ余裕なんて……,"Tapi... laporan kulinernya susah sekali, aku hampir nggak punya
+waktu untuk menikmatinya..."
+0000000000000,プロデューサー,"美味しそうに食べてるように見えたけど
+料理の味もよくわからなかったかな？","Kamu kelihatan menikmatinya, tapi apa kamu
+kurang bisa merasakan rasa makanannya?"
+1001001030270,真乃,いいえ、すごーく美味しかったですっ,"Nggak kok, enak sekali rasanya."
+1001001030280,真乃,"海老は大きくてプリプリでしたし、
+サラダの野菜は新鮮シャキシャキでしたっ","Udangnya besar dan kenyal, dan sayur
+saladnya segar dan renyah."
+0000000000000,プロデューサー,"良かったよ、楽しめてて
+その調子で食レポもすればいいんだよ","Senang kamu menikmatinya.
+Lakukan saja laporan kulinernya seperti itu."
+1001001030290,真乃,"今みたいなのでいいんでしょうか？
+普通に感想を言っただけです……","Apa benar boleh seperti ini saja?
+Padahal aku cuma menyampaikan kesan seperti biasa..."
+0000000000000,プロデューサー,"大丈夫だよ
+真乃の素直な反応は見てて癒されるからね","Nggak apa-apa.
+Melihat reaksimu yang jujur itu menenangkan."
+1001001030300,真乃,ほわ……そうだったんですね,Ah... Jadi begitu ya.
+1001001030310,真乃,"じゃあ、素直に料理を楽しみますっ
+プロデューサーさんのおかげでホッとしました","Baik, aku akan menikmati makanannya dengan wajar.
+Berkat Produser, aku merasa lega."
+0000000000000,プロデューサー,よし、その調子で気楽に行けばいい,"Iya, lanjutkan saja dengan santai seperti itu."
+1001001030320,真乃,"ふふ……気が楽になったら
+早くお料理を食べたいなぁ、って思えてきました","Hehe... Sekarang setelah merasa nyaman, rasanya aku ingin
+segera makan makanannya."
+1001001030330,真乃,"食レポ、頑張りますね
+むんっ",Aku akan berusaha sebaik mungkin untuk laporan kulinernya. Mun!
+info,produce_events/100100103.json,
+Translator,,

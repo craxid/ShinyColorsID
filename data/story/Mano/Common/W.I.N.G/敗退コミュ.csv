@@ -1,0 +1,23 @@
+id,name,text,trans
+6001001020010,真乃,"すみません、プロデューサーさん
+私……負けちゃいました……","Maafkan aku, Produser.
+Aku... aku kalah..."
+6001001020020,真乃,"本当は……負けたくなかったです
+優勝……したかったです……","Sejujurnya... aku benar-benar nggak mau kalah...
+Aku ingin... jadi juara..."
+0000000000000,プロデューサー,無理するな、真乃は頑張ってたと思うぞ,"Santai saja, Mano, menurutku kamu sudah hebat."
+6001001020030,真乃,プロデューサーさん……,Produser...
+0000000000000,プロデューサー,"だけど、ここであきらめないで欲しい
+真乃を応援しているみんなのためにも……","Tapi, aku nggak mau kamu menyerah di sini.
+Demi semua orang di luar sana yang mendukungmu..."
+6001001020040,真乃,……はい、私あきらめないです,"...Iya, aku nggak akan menyerah."
+6001001020050,真乃,"だって……
+みなさんの喜ぶ顔が、見たいですからっ……","Karena aku... aku ingin melihat ekspresi bahagia di wajah
+mereka."
+0000000000000,プロデューサー,（……真乃、強くなったな）,"(...Mano, kamu sudah jadi jauh lebih kuat.)"
+0000000000000,プロデューサー,よし、これからもアイドルとして頑張っていこうな！,"Baiklah, ayo kita terus berjuang!"
+6001001020060,真乃,"はいっ
+私、頑張ります……","Iya!
+Aku... akan berusaha sebaik mungkin..."
+info,produce_events/600100102.json,
+Translator,Pluie,

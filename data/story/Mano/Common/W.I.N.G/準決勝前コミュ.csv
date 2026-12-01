@@ -1,0 +1,27 @@
+id,name,text,trans
+6001001010010,真乃,"ほわわ……プロデューサーさん、
+これから準決勝ですね……","Hwawa... Produser,
+semifinalnya sebentar lagi mulai..."
+6001001010020,真乃,わ、私ちゃんと歌えるでしょうか……,"A-Apa menurutmu aku bisa bernyanyi tanpa
+kacau...?"
+0000000000000,プロデューサー,"大丈夫だ
+真乃なら問題ない","Nggak usah khawatir, kamu pasti bisa."
+0000000000000,プロデューサー,"胸を張ってもいいステージまで来てるんだ
+もっと自信を持っていいんだよ","Fakta bahwa kamu bisa sampai di sini saja sudah sesuatu
+yang bisa dibanggakan. Percayalah pada dirimu sendiri."
+6001001010030,真乃,"……そうですよね
+もっと自信を持たなくちゃだめですよねっ",...Kamu benar. Aku harus lebih percaya diri.
+6001001010040,真乃,"みんなに、見て良かったって思える
+最高のステージにしなくちゃ……！","Aku harus menjadikan ini penampilan terbaikku, yang
+membuat semua orang senang sudah menontonnya...!"
+6001001010050,真乃,"私やります
+むんっ","Aku akan melakukannya.
+Mun!"
+0000000000000,プロデューサー,"その心意気だ
+頑張れよ、真乃","Nah, begitu semangatnya.
+Semoga berhasil, Mano!"
+6001001010060,真乃,"はいっ
+プロデューサーさん、見守っていてください！","Terima kasih!
+Produser, tolong awasi aku ya!"
+info,produce_events/600100101.json,
+Translator,Pluie,

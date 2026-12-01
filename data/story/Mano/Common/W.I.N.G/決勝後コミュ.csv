@@ -1,0 +1,24 @@
+id,name,text,trans
+6001001060010,真乃,ほわわ…………,Hwawa...
+0000000000000,プロデューサー,おい真乃、大丈夫か,"Hei, Mano, kamu nggak apa-apa?"
+6001001060020,真乃,"ぷ、プロデューサーさんっ……
+あのっ、わ、私、本当にっ、あのっ！","P-Produser...!
+A-Aku... ehm... Apa aku benar-benar... Aku...!"
+0000000000000,プロデューサー,お、落ち着け！　深呼吸だ！,"T-Tenang dulu, ya? Tarik napas dalam-dalam."
+6001001060030,真乃,"は、はいっ
+すーはー……すーはー……","B-Baik...
+......"
+6001001060040,真乃,プロデューサーさん……,Produser...
+6001001060050,真乃,"……ゆ、優勝、したんですねっ
+ほ、本当に優勝したんですね……っ！",...Jadi... aku benar-benar menang? Aku benar-benar menang...!
+0000000000000,プロデューサー,"……ああ、そうだ
+夢なんかじゃないぞ","...Iya, kamu menang!
+Ini bukan mimpi!"
+6001001060060,真乃,"う、嬉しすぎて、なんて言ったら……
+ほわわわ……","A-Aku senang sekali, sampai nggak tahu harus bilang apa...
+Hwawawa..."
+6001001060070,真乃,"……プロデューサーさんっ
+いま……今まで、本当に……ありがとうございましたっ！","...Produser!
+T-Terima kasih... banyak... untuk semuanya!"
+info,produce_events/600100106.json,
+Translator,Pluie,

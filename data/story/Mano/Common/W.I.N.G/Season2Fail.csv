@@ -1,0 +1,47 @@
+id,name,text,trans
+7901001040010,はづき,"残念ですね……。一次審査を突破できたんですし、
+この調子で、と思ったんですけど","Sayang sekali ya... Kukira karena sudah lolos
+seleksi pertama, kalian bisa melanjutkannya."
+7901001040020,はづき,現実は、なかなか厳しいですね……,Tapi kenyataan memang cukup kejam...
+7902001040010,社長,"しかし、新人アイドルと新人プロデューサーにしては、
+悪くない結果だった","Untuk idol baru dan produser baru, hasilnya
+tidak terlalu buruk."
+0000000000000,プロデューサー,"でも、まだまだ先にも行けたと思うんです
+俺にもっと力があれば……！","Kurasa kami masih bisa melangkah lebih jauh lagi.
+Seandainya saja aku lebih mampu...!"
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Aku memang memujimu, tapi aku tidak mau mendengar keluhan."
+7902001040030,社長,"力が足りないのなら、彼女とともに
+これから成長していけばいいだけのことだ","Kalau kemampuanmu kurang, artinya kamu tinggal
+terus berkembang bersama dia."
+0000000000000,プロデューサー,"……そうですね
+彼女に、会いに行ってきます",...Benar. Aku akan pergi menemuinya.
+7902001040040,社長,ああ、行ってこい,"Baik, pergilah temui dia."
+0000000000000,プロデューサー,"真乃……『W.I.N.G.』の二次審査の結果が出た
+残念だけど……","Mano... Hasil seleksi tahap kedua W.I.N.G.
+sudah keluar. Sayang sekali..."
+7001001040010,真乃,"そう、ですか……アイドルってやっぱり厳しいですね……
+私の力はまだまだ足りてないんだってよくわかりました……","Begitu ya... Jadi idol itu memang sulit...
+Aku sadar kemampuanku masih belum cukup untuk
+berhasil..."
+7001001040020,真乃,"私、自分がアイドルに向いてるのか、
+まだよくわかっていません……",Aku masih belum yakin apa aku cocok jadi idol...
+7001001040030,真乃,"でも、ちょっとずつ歌やダンスが上手くなって、
+いろんなお仕事も頂いて……毎日が楽しく思えてきたんです","Tapi sedikit demi sedikit tarian dan nyanyianku makin bagus!
+Aku juga dapat berbagai macam pekerjaan... Rasanya
+setiap hari jadi makin menyenangkan."
+7001001040040,真乃,"アイドルとしてやっていけるのか、
+それほど自信はありません。けど……","Aku nggak yakin bisa berhasil sebagai idol,
+tapi..."
+7001001040050,真乃,まだ、アイドルを続けていきたいですっ,Aku ingin terus jadi idol.
+7001001040060,真乃,"だから……プロデューサーさんさえ良ければ……
+これからも私のこと応援してくれませんか……？","Karena itu... kalau boleh...
+Maukah Produser terus mendukungku?"
+0000000000000,プロデューサー,"もちろんだ、真乃！　
+こちちこそ、これからもよろしく頼むよ","Tentu saja!
+Mulai sekarang, aku juga mengandalkanmu."
+7001001040070,真乃,"プロデューサーさん……ありがとうございますっ
+私、頑張りますね","Produser... Terima kasih.
+Aku akan terus berusaha sekuat tenaga."
+7001001040080,真乃,むんっ,Mun!
+info,produce_events/700100104.json,
+Translator,kobster#1446,

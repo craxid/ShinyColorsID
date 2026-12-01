@@ -1,0 +1,155 @@
+id,name,text,trans
+0000000000000,off,off,off
+0000000000000,プロデューサー,（ん……？　あそこにいるのは真乃じゃないか？）,(Hm...? Bukankah itu Mano di kejauhan sana?)
+1001001020010,真乃,"ピーちゃんとお出かけするの、久し振りだね
+ほわ～いいお天気できもちいいね～","Sudah lama ya aku nggak jalan-jalan sama
+Pii. Hwaa～ Cuacanya enak banget～"
+0000000000000,プロデューサー,"（真乃、鳥に話しかけてるな
+声をかけていいものかどうか……）","(Mano sedang bicara dengan burung itu.
+Kusapa nggak ya...)"
+1001001020020,真乃,"私ね、最近忙しくなってきたんだよ
+レッスンに、オーディション。それから……","Kamu tahu, akhir-akhir ini aku sibuk banget.
+Ada latihan, audisi, dan sebagainya..."
+1001001020030,真乃,"ユニットを組んで活動することになって……
+私、本当にアイドルになっちゃったんだよ","Aku juga mulai beraktivitas dalam unit...
+Aku benar-benar sudah jadi idol ya..."
+1001001020040,真乃,"気が付けば進みだしてて……
+私、本当にライブに出ていいのかな？","Tanpa kusadari, semuanya mulai bergerak...
+Apa benar nggak apa-apa aku tampil di live?"
+1001001020050,真乃,"ピーちゃんはどう思う？
+…………","Menurutmu gimana, Pii?"
+0000000000000,プロデューサー,"（黙り込んでしまった
+そろそろ声をかけた方がよさそうだ）","(Aku diam saja dari tadi, sebaiknya
+segera kusapa dia.)"
+0000000000000,プロデューサー,えーっと……真乃？,Ehm... Mano?
+1001001020060,真乃,"ほわっ、プロデューサーさん？
+どうしてここに？","Hwa, Produser?
+Sejak kapan kamu di sini?"
+0000000000000,プロデューサー,"たまたま真乃を見かけてね
+真乃が連れてる……その鳥は？","Aku kebetulan melihatmu.
+Burung yang kamu bawa itu... siapa?"
+1001001020070,真乃,"この子は家で飼っているピーちゃんですっ
+今日は一緒にお散歩をしていました。お話もしたり——","Ini Pii, burung yang kupelihara di rumah.
+Hari ini kami jalan-jalan bersama. Kami juga ngobrol──"
+0000000000000,プロデューサー,"あー……真乃。実はさっきの話、聞こえてたんだ
+盗み聞きみたいになって……悪いな","Ah... Mano, sebenarnya aku mendengar
+pembicaraanmu tadi. Maaf ya sudah menguping."
+1001001020080,真乃,"ほわ～、ピーちゃんに相談してたの、
+聞かれちゃったんですか？","Ehm... Waktu aku sedang konsultasi sama Pii,
+kamu mendengar kami?"
+0000000000000,プロデューサー,"まぁ、聞いてた
+アイドルをやる自信がないのかな？","Yah, aku memang mendengarnya.
+Kamu nggak percaya diri jadi idol ya?"
+1001001020090,真乃,"……こんなこと言ってていいのかなぁって思うんですけど
+でも……自信が持てないんです","Aku nggak yakin boleh nggak bilang begini,
+tapi... aku memang nggak terlalu percaya diri..."
+0000000000000,プロデューサー,"真乃は今までアイドルとしての活動を
+頑張ってきたじゃないか","Kamu sudah bekerja keras selama ini dengan
+aktivitas idol, kan?"
+0000000000000,プロデューサー,苦手なダンス練習も一生懸命やってきただろ？,"Kamu juga sudah berlatih keras untuk jadi lebih baik dalam
+menari, yang dulu nggak kamu kuasai, kan?"
+1001001020100,真乃,"私はただ、アイドルになるのに必要だって言われたことを
+やってただけなんです……","Aku cuma melakukan apa yang katanya perlu dilakukan untuk
+jadi idol..."
+1001001020110,真乃,"灯織ちゃんはいつも一生懸命
+めぐるちゃんは楽しそうにやってる","Hiori selalu berusaha sebaik mungkin, dan
+Meguru juga menikmatinya."
+1001001020120,真乃,"イルミネーションスターズのユニットの中で、
+私はちゃんとできてるかなって……思ってしまうんです","""Apa aku benar-benar bisa melakukannya dengan baik di unit illumination STARS?""
+...itulah yang akhirnya kupikirkan."
+select,,"レッスンは
+つらいだけだったのか？","Apa
+latihannya
+susah?"
+select,,もっと自信持っていいよ,"Nggak apa-apa kok
+lebih percaya
+diri."
+select,,真乃はこれから伸びるよ,"Kamu akan berkembang
+mulai dari sini."
+1001001020130,真乃,つらい？　つらい……,Susah? Susah...
+1001001020131,真乃,いいえ、楽しかったです,"Nggak, latihannya menyenangkan kok."
+1001001020140,真乃,"それにレッスンが終わった後、
+胸の中までポカポカしてきて……","Dan setelah latihannya selesai,
+ada rasa hangat di dadaku..."
+0000000000000,プロデューサー,ポカポカ？,Hangat?
+1001001020150,真乃,"あ、ええっと、なんて言うんだろう？
+うーんうーん……","Ah, ehm, gimana ya bilangnya?
+Rasanya seperti..."
+1001001020151,真乃,……その、ポカポカなんです,"...Pokoknya, hangat!"
+0000000000000,プロデューサー,なんとなく……わかった気がする,Aku agak... paham maksudmu.
+0000000000000,プロデューサー,"真乃がそう思えるのは、真乃の心がアイドルになりたいって
+思ってるからじゃないかな？","Kalau kamu bisa merasa begitu, bukankah itu karena kamu
+merasa ingin menjadi idol?"
+1001001020160,真乃,"ほわ……
+私はアイドルになりたいんですか……？","Ehm...
+Aku ingin menjadi idol...?"
+0000000000000,プロデューサー,"真乃にはアイドルの資質があるんだ、俺が保証するよ
+後は、真乃が俺を信じてくれるかどうかだけだ","Kamu punya kualitas seorang idol, aku jamin
+itu. Sisanya tinggal apakah kamu percaya padaku atau tidak."
+1001001020170,真乃,私はプロデューサーさんを信じてます,Aku percaya padamu.
+1001001020180,真乃,……まだ自分がアイドルでいいのか分かりませんけど,"...Aku belum tahu apa nggak apa-apa aku jadi idol, tapi..."
+1001001020190,真乃,"プロデューサーさんを信じてますから、
+これからもユニットの活動を頑張っていきます","Karena aku percaya padamu,
+aku akan berusaha sebaik mungkin dalam aktivitas unit mulai sekarang."
+1001001020200,真乃,むんっ,Mun!
+0000000000000,off,off,off
+1001001020211,真乃,"ほわ……そうなんでしょうか？
+……自信を持つ","Hmm... Begitu ya?
+Percaya diri..."
+0000000000000,プロデューサー,"うん、それだけのことを真乃はしっかりやってる
+言われたからってだけじゃないはずだよ？","Iya, kamu nggak melakukan semua itu cuma karena
+disuruh, kan?"
+1001001020220,真乃,"はい、私なりにやれることをやってるつもりです……
+レッスンも、オーディションも","Iya, aku akan melakukan apa yang kubisa...
+di latihan, juga audisi."
+1001001020230,真乃,"でも全然足りてない気がしているんです
+私は本当にしっかりできてるんでしょうか？","Tapi rasanya masih jauh dari cukup.
+Apa aku benar-benar bisa melakukannya dengan benar?"
+0000000000000,プロデューサー,心配しなくてもできてるよ,"Nggak usah khawatir, kamu sudah baik kok."
+0000000000000,プロデューサー,"今のペースで頑張れば、
+ちょっと足りない自信も、すぐに身に付くはずだ","Kalau kamu terus berusaha dengan kecepatan seperti ini, kamu pasti bisa
+dengan mudah mendapatkan sedikit kepercayaan diri yang kamu butuhkan."
+1001001020240,真乃,"ほわ……そうだったんですね……
+私、自信を持ってライブに出たいです","Ah... Begitu ya...
+Aku ingin tampil live dengan percaya diri."
+1001001020250,真乃,"まだまだ不安でいっぱいですけど、
+プロデューサーさんの言うことを信じて頑張ります","Aku masih punya banyak kekhawatiran,
+tapi aku akan percaya kata-katamu dan berusaha sebaik mungkin."
+0000000000000,プロデューサー,うん、そうしよう,"Iya, ayo lakukan itu."
+1001001020260,真乃,"私……なんだかレッスンがしたくなってきました
+身体を動かしたいですっ","Aku... entah kenapa jadi ingin latihan.
+Aku ingin menggerakkan badanku."
+1001001020270,真乃,"ピーちゃんを家に連れて帰りますね
+その後、レッスンさせてくださいっ","Aku akan mengantar Pii pulang ke rumah.
+Setelah itu, tolong izinkan aku latihan ya."
+1001001020280,真乃,"ピーちゃん、また一緒に遊ぼうね
+その時は愚痴を聞かせたりはしないから、むんっ","Pii, ayo main lagi kapan-kapan. Lain kali aku nggak akan
+curhat soal keluhanku, mun!"
+0000000000000,off,off,off
+1001001020290,真乃,ほわ……これから……？,Benarkah...? Mulai dari sini...?
+0000000000000,プロデューサー,"今はまだ少し自信がないのかもしれない
+でも真乃は充分頑張ってるし、絶対に伸びるから","Saat ini kamu mungkin masih kurang sedikit
+percaya diri, tapi kamu sudah berusaha cukup keras, jadi kamu pasti
+akan berkembang."
+1001001020300,真乃,"……私は私なりに頑張ろうって思っています
+だけど私には素質がないのかも、って気がしていました","...Aku berniat berusaha sebaik mungkin dengan caraku sendiri, tapi aku merasa
+mungkin aku nggak punya kualitas yang dibutuhkan."
+0000000000000,プロデューサー,"そんなことはないよ
+初めて会ったときから、真乃にはアイドルの素質を感じた","Itu sama sekali nggak benar. Sejak pertama kali bertemu denganmu,
+aku merasa kamu punya bakat jadi idol."
+0000000000000,プロデューサー,多くの人を笑顔にできる、素敵なアイドルになれるよ,"Kamu bisa membuat banyak orang tersenyum, kamu akan jadi
+idol yang luar biasa."
+1001001020310,真乃,"私が多くの人を笑顔に……ほわぁ
+今までそんなこと、考えたこともなかったです","Aku, membuat banyak orang tersenyum... Benarkah?
+Selama ini aku nggak pernah memikirkan hal
+seperti itu."
+1001001020320,真乃,"私、プロデューサーさんの言葉を信じたい……
+だって誰かを笑顔にできるなんて素敵ですっ","Aku ingin percaya kata-katamu...
+Karena bisa membuat seseorang tersenyum itu hal yang
+luar biasa."
+0000000000000,プロデューサー,"うん、信じてよ
+俺の言葉を、真乃自身を","Iya, percayalah pada kata-kataku dan pada dirimu sendiri."
+1001001020330,真乃,はい……私、もっと頑張れる気がしてきました,Iya... Aku akan bekerja lebih keras.
+1001001020340,真乃,ありがとうございます、プロデューサーさんっ,"Terima kasih, Produser!"
+info,produce_events/100100102.json,
+Translator,,

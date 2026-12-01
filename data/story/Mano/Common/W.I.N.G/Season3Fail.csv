@@ -1,0 +1,47 @@
+id,name,text,trans
+7902001060010,社長,"やはりここまで来ると、
+乗り越えるべき壁も高かったな……","Setelah sampai sejauh ini, dinding yang harus dilewati
+memang tinggi..."
+7901001060010,はづき,"結果は残念でしたけど……
+おふたりは立派にやってましたよ！","Memang disayangkan hasilnya...
+Tapi kalian berdua sudah berjuang dengan hebat!"
+7901001060020,はづき,"ここまで来れただけでも、
+胸を張って誇れることだと私は思います","Menurutku, bisa sampai sejauh ini saja sudah
+pantas dibanggakan."
+7902001060020,社長,"ああ、良い活躍だった
+それはたしかだ","Iya, itu memang perjuangan yang hebat."
+0000000000000,プロデューサー,"……俺もそう思います
+彼女はよくやってくれました",...Aku juga berpikir begitu. Dia sudah berjuang dengan baik.
+7901001060030,はづき,"その言葉を、彼女に直接
+言ってあげましょう？",Bagaimana kalau kamu sampaikan itu langsung padanya?
+0000000000000,プロデューサー,……はい,...Baik.
+7001001060010,真乃,"あ、あの、プロデューサーさん……
+……結果は、どうでしたか？","E-Ehm... Produser.
+Hasil... seleksinya bagaimana?"
+0000000000000,プロデューサー,"真乃……残念だけど……
+三次審査には合格できなかった……","Mano... Maaf harus kukatakan ini...
+Kita tidak berhasil lolos seleksi tahap ketiga..."
+7001001060020,真乃,"ほわ……
+そう、ですか……だめだったんですね……","Howa...
+Begitu ya... Kita gagal, ya..."
+7001001060030,真乃,"せっかく……プロデューサーさんや
+いろいろな人が応援してくれたのに……悔しいです","Padahal Produser dan banyak orang lain
+sudah repot-repot mendukungku...
+Rasanya frustrasi sekali..."
+0000000000000,プロデューサー,"……真乃が悔しがるなんて
+それほど強い想いがあったんだな？","Sampai kamu merasa frustrasi begitu...
+Perasaanmu memang sekuat itu, ya?"
+7001001060040,真乃,"はい……私、もっともっと先へ行って……
+そこにあるものを見てみたいです","Iya... Aku ingin pergi lebih jauh dan lebih jauh lagi....
+Aku ingin melihat apa yang ada di sana."
+0000000000000,プロデューサー,"うん、頼もしい言葉だ
+真乃は立派に成長してるな","Tentu, kata-katamu itu meyakinkan. Kamu benar-benar
+sudah tumbuh dengan hebat, Mano."
+0000000000000,プロデューサー,"ここで終わらせはしないぞ
+ファンのみんなも真乃を待ってるからな！","Ini tidak berakhir di sini, karena semua penggemarmu sedang
+menunggumu!"
+7001001060050,真乃,"はいっ、これからも私を支えてくださいね
+プロデューサーさんっ","Iya! Mulai sekarang, tolong terus dukung
+aku ya, Produser."
+info,produce_events/700100106.json,
+Translator,kobster#1446,

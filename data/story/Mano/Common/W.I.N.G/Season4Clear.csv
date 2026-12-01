@@ -1,0 +1,62 @@
+id,name,text,trans
+0000000000000,プロデューサー,"すごいぞ、真乃！　『W.I.N.G.』出場決定だ！
+あの大舞台に立てるんだぞ！","Luar biasa, Mano! Kamu resmi tampil di W.I.N.G.!
+Kamu akan berdiri di panggung besar itu!"
+7001001070010,真乃,"ほ、本当に……
+あの『W.I.N.G.』に、出られるんですか……？","B-Beneran...?
+Aku akan tampil di W.I.N.G....?"
+0000000000000,プロデューサー,"真乃が積み重ねた努力の結果だ
+ここまでよくがんばったな！","Iya, ini hasil dari kerja kerasmu selama ini.
+Kamu sudah berjuang dengan sangat baik!"
+7001001070020,真乃,はいっ、ありがとうございますっ,T-Terima kasih!
+7001001070030,真乃,"ここまでくるのに
+本当にいろいろなことがありました……本当に……","Banyak sekali... Banyak sekali hal yang terjadi
+sampai aku tiba di sini..."
+7001001070040,真乃,"私ってアイドルになる前は、お友達とか少なくて……
+このままでいいのかなって思っていたり……","Dulu, sebelum jadi idol... temanku tidak banyak...
+Aku sempat bertanya-tanya, apa aku baik-baik saja
+dengan keadaanku yang seperti itu?"
+7001001070050,真乃,"そんなときアイドルをやってみないかって、
+プロデューサーさんが誘ってくれたんです","Lalu kamu datang dan mengajakku jadi
+idol."
+0000000000000,プロデューサー,ああ、最初は断られたけど、粘ったんだよな,"Iya. Awalnya aku ditolak, tapi aku terus memaksa..."
+7001001070060,真乃,"真剣に誘ってくれたので、やってみようって思いました
+アイドルになれば何か変わるかもしれない……","Kamu terlihat sangat serius mengajakku, jadi kupikir nggak ada salahnya
+mencoba. Mungkin ada yang berubah kalau
+aku jadi idol... begitu pikirku waktu itu."
+7001001070070,真乃,"でも……どこか流されたみたいにアイドルを始めたから、
+自信なんか全然なくて……何も変わらないままで……","Tapi... karena debutku sebagai idol terasa seperti... cuma
+terjadi begitu saja, aku sama sekali nggak percaya diri...
+Aku merasa belum berubah sedikit pun..."
+7001001070080,真乃,"それでもプロデューサーさんは励ましてくれたから、
+ああ、この人を信じていこうって、頑張ってきましたっ","Tapi kamu tetap menyemangatiku, jadi aku
+memutuskan untuk percaya padamu dan berusaha sebaik mungkin!"
+0000000000000,プロデューサー,"うん、真乃が努力してるところは、
+ちゃんと見てたからな","Tentu saja. Aku selalu memperhatikanmu yang
+berjuang keras itu, kok."
+7001001070090,真乃,"応援してくれる人がたくさん増えました
+事務所のみんなとは仲良くなれましたし","Sejak itu, makin banyak orang yang mulai
+mendukungku. Aku juga jadi akrab dengan semua orang di
+kantor."
+7001001070100,真乃,"今の私があるのは、プロデューサーさんや
+応援してくれるみなさんのおかげです","Aku tidak akan bisa sampai di titik ini kalau bukan
+karena kamu dan semua orang yang mendukungku."
+7001001070110,真乃,"みなさんが私を信じてくれたから、
+私はここまで頑張れました……","Karena semua orang percaya padaku, aku bisa terus
+melangkah maju..."
+7001001070120,真乃,けど、今日からは自分のことを……,"Tapi mulai sekarang, aku..."
+7001001070130,真乃,"みんなが応援してくれる私のことを……
+ちょっとだけ信じてみようと思いますっ","Mano Sakuragi yang selama ini didukung semua orang...
+Rasanya aku juga bisa percaya padanya, walau hanya sedikit
+saja."
+0000000000000,プロデューサー,"そうか……自分を信じる、か……
+真乃も立派なアイドルになったんだな……","Percaya pada diri sendiri, ya...
+Kamu benar-benar sudah jadi idol seutuhnya..."
+0000000000000,プロデューサー,"よし、もう俺が言うことは何もないな
+後は『W.I.N.G.』の本選に向けて調整するだけだ！","Kalau begitu, tidak ada lagi yang perlu kukatakan.
+Sekarang kita tinggal bersiap menuju W.I.N.G.!"
+7001001070140,真乃,"はい、見ててくださいね、プロデューサーさん
+むんっ","Iya, lihat saja aku ya, Produser!
+Mun!"
+info,produce_events/700100107.json,
+Translator,"Pluie, Emelia",

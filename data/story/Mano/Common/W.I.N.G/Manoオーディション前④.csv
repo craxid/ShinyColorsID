@@ -1,0 +1,23 @@
+id,name,text,trans
+4001001000210010,真乃,他のオーディション参加者さんたち、みんな上手そうです,Peserta audisi lainnya kelihatan berbakat semua.
+0000000000000,プロデューサー,（他の参加者に気圧されているようだ……）,(Dia kelihatan tertekan oleh peserta lain...)
+select,,真乃が一番だぞ,"Kamu yang
+terbaik."
+select,,まわりなんか気にするな,"Jangan pedulikan
+orang lain."
+select,,今は集中しろ,"Sekarang
+fokus saja."
+4001001000210020,真乃,"あっ、ありがとうございます……
+そう言ってくれてうれしいです、ふふっ……","A-Ah, terima kasih banyak...
+Aku senang mendengarnya, hehe..."
+0000000000000,プロデューサー,（よし。これならオーディションも問題無いだろう）,(Baiklah. Audisinya seharusnya tidak masalah buat dia.)
+4001001000210030,真乃,"はい、そうですよね。自分の力を出せばいいって、
+プロデューサーさんが教えてくれたの、覚えてますっ","Iya, kamu benar. Aku masih ingat yang kamu bilang,
+Produser! Aku cuma perlu melakukan yang terbaik dariku, kan?"
+0000000000000,プロデューサー,（この様子ならなんとかなるだろう）,(Kayaknya semua bakal berjalan lancar.)
+4001001000210040,真乃,"し、集中ですね。とりあえず目をつむって……むむっ
+……なんだか、集中できたような気も？","F-Fokus ya. Aku coba memejamkan mata dulu... Mmu...!
+...Kayaknya aku berhasil fokus... sedikit?"
+0000000000000,プロデューサー,（少し、落ち着いた……のか？）,(Dia sedikit lebih tenang... atau tidak ya?)
+info,produce_communication_cheers/400100100021.json,
+Translator,"Pluie, Emelia",

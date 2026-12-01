@@ -1,0 +1,23 @@
+id,name,text,trans
+4001001000220010,真乃,プロデューサーさん……何かアドバイスを……,Produser... Ada saran buatku...?
+0000000000000,プロデューサー,（俺にアドバイスできることは……）,(Saran apa yang bisa kuberikan padanya...?)
+select,,今の真乃なら大丈夫だ,"Kamu pasti
+bisa, Mano."
+select,,レッスンを思い出せ,"Ingat-ingat
+latihanmu."
+select,,元気よく頑張ろう！,"Ayo kerahkan
+segalanya!"
+4001001000220020,真乃,"ほわぁ、本当ですか！
+そう言ってもらえるとうれしいです","Howa, benarkah?!
+Aku senang kamu bilang begitu."
+0000000000000,プロデューサー,（緊張がほどけたみたいだ）,(Kayaknya gugupnya hilang.)
+4001001000220030,真乃,"はいっ、
+ここまで頑張ってきましたもんねっ",Oke! Kita sudah berusaha keras buat ini.
+0000000000000,プロデューサー,（練習の成果が出せれば大丈夫なはずだ）,"(Kalau dia bisa menunjukkan hasil latihannya, dia
+pasti bisa.)"
+4001001000220040,真乃,"は、はい！
+そうですよねっ、げ、元気に頑張りますっ","I-Iya!
+Kamu benar... a-ayo... kerahkan segalanya!"
+0000000000000,プロデューサー,（しまった……逆に、落ち着きがなくなったか……）,(Waduh... dia malah makin gugup.)
+info,produce_communication_cheers/400100100022.json,
+Translator,"Pluie, Emelia",

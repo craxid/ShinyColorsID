@@ -1,0 +1,25 @@
+id,name,text,trans
+4001001000230010,真乃,もう少しで本番……だ、台本は……衣装も大丈夫かな……,"Sebentar lagi mulai... N-Naskahnya sudah kubawa...?
+Kostumku baik-baik saja nggak ya...?"
+0000000000000,プロデューサー,"（事前にレッスンしているからバッチリだけど、
+少し緊張しているな）","(Dia sudah latihan sebelumnya, jadi dia
+sudah siap, tapi dia benar-benar gugup.)"
+select,,座ったらどうだ,"Bagaimana kalau kamu
+duduk dulu?"
+select,,甘いものでもどうだ？,"Mau makan
+yang manis-manis?"
+select,,頑張ってこい！,Semoga berhasil!
+4001001000230020,真乃,"そ、そうですよね……ふう
+少し、落ち着きました。ありがとうございます","B-Baiklah... Fuuuh...
+Aku merasa sedikit lebih tenang sekarang. Terima kasih."
+0000000000000,プロデューサー,（よし！　調子を取り戻したようだ）,(Bagus! Sepertinya dia sudah menenangkan diri.)
+4001001000230030,真乃,"ふふ……プロデューサーさんがアメをくれる姿、
+なんだかかわいいです","Hehe... kelihatannya lucu waktu kamu mengeluarkan
+permen itu."
+0000000000000,プロデューサー,（少しは真乃の力になれたかな？）,"(Kurasa itu membantunya, setidaknya sedikit?)"
+4001001000230040,真乃,"は、はい！
+が、頑張りますっ","S-Siap!
+A-Aku akan berusaha sebaik mungkin!"
+0000000000000,プロデューサー,（さらに緊張させてしまったようだ……）,(Kurasa aku malah membuatnya makin tegang...)
+info,produce_communication_cheers/400100100023.json,
+Translator,"Pluie, Emelia",

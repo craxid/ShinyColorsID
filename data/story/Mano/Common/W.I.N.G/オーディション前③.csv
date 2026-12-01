@@ -1,0 +1,28 @@
+id,name,text,trans
+4001001000130010,真乃,"プ、プロデューサーさんっ
+私の衣装……おかしなところはありませんか？","P-Produser!
+Apa ada yang aneh dengan kostumku...?"
+0000000000000,プロデューサー,（衣装か。問題無いように見えるが……）,"(Kostumnya? Sepertinya tidak ada yang
+salah dengan itu...)"
+select,,"どこから見ても
+アイドルだぞ","Kamu terlihat
+seperti idol dari
+ujung kepala sampai kaki!"
+select,,"どこに出しても
+恥ずかしくないぞ","Tidak ada yang perlu
+kamu malukan!"
+select,,大事なのは中身だ,"Yang penting itu
+isinya."
+4001001000130020,真乃,ありがとうございますっ……精一杯アイドルしてきます！,"Terima kasih!
+...Aku akan berusaha sebaik mungkin memerankannya!"
+0000000000000,プロデューサー,（よし。この様子なら問題無いだろう）,(Baiklah. Sepertinya dia akan baik-baik saja.)
+4001001000130030,真乃,"ほわっ……
+あ、どこも問題ないって意味、なんですね","Hwa--...
+Ehm... maksudmu tidak ada masalah, kan?"
+0000000000000,プロデューサー,（少しは安心して貰えただろうか）,(Semoga itu sedikit menenangkannya.)
+4001001000130040,真乃,ほわ……でも、せっかくの衣装ですし……,"Hwa... t-tapi... kalau aku akan memakai kostum,
+aku ingin terlihat bagus..."
+0000000000000,プロデューサー,（もう少し、言葉を選んだほうが良かったか……）,"(Mungkin seharusnya aku memilih kata-kataku sedikit lebih
+hati-hati...)"
+info,produce_communication_cheers/400100100013.json,
+Translator,"Pluie, Emelia, Chou",

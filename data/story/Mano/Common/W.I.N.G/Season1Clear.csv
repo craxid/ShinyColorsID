@@ -1,0 +1,57 @@
+id,name,text,trans
+0000000000000,プロデューサー,"やったぞ、真乃
+一次審査通過の知らせがきた！","Kamu berhasil, Mano.
+Kabarnya sudah datang,
+kamu lolos seleksi tahap pertama!"
+7001001010010,真乃,"ほわぁ……私が『W.I.N.G.』の一次審査を通過？
+本当に私が、ですかっ","Howaa... Aku lolos seleksi tahap pertama
+W.I.N.G.? Beneran aku?"
+0000000000000,プロデューサー,"そうだよ、真乃が審査を通過したんだ！
+もっと喜んでいいんだぞ","Betul, kamu lolos!
+Kamu boleh lebih senang dari itu, kok."
+7001001010020,真乃,"なんだかすぐには実感が湧かなくて……ほわわ
+頭がふわふわしてます","Entah kenapa perasaanku tiba-tiba meluap
+di dalam dada... Howawa. Rasanya kayak melayang..."
+7001001010030,真乃,"私、ついこの間アイドルになったばかりで、
+まだまだだって思ってました","Aku baru saja jadi idol beberapa waktu lalu, jadi rasanya
+perjalananku masih panjang."
+7001001010040,真乃,"審査を通過するなんて
+うれしい以上に、びっくりですっ","Nggak nyangka aku bisa lolos...
+Aku senang, tapi lebih kaget lagi."
+0000000000000,プロデューサー,"はは、そうか
+でもそんなに驚くことじゃないんだぞ","Haha, gitu ya.
+Tapi itu nggak terlalu mengejutkan, kok."
+0000000000000,プロデューサー,"俺は、絶対に真乃は審査を通過するって思ってた
+毎日あんなにレッスンを頑張ってきたんだからな","Soalnya kamu latihan dengan giat setiap hari,
+jadi aku yakin banget kamu pasti lolos."
+7001001010050,真乃,はい、私なりに頑張っていたつもりですっ,Oh gitu... jadi selama ini aku sudah berusaha dengan caraku sendiri.
+7001001010060,真乃,"それでも私はまだまだだなって、
+思うこともありました……",Tapi aku masih merasa banyak kurangnya...
+7001001010070,真乃,"審査を通過できるくらい頑張れたのは、
+プロデューサーさんが側にいてくれたからです",Aku bisa berjuang sekuat ini karena Produser selalu ada di sisiku.
+7001001010080,真乃,"本当にありがとうございますっ
+プロデューサーさん！","Terima kasih banyak dari lubuk hatiku,
+Produser!"
+0000000000000,プロデューサー,"そう言ってもらえると、プロデューサー冥利に尽きるかな
+けど、俺は大したことはしてないよ","Dibilang begitu, rasanya jadi produser itu
+nggak sia-sia. Padahal aku nggak melakukan banyak hal."
+0000000000000,プロデューサー,"真乃が一生懸命努力したから結果がついてきたんだ
+俺はそれをほんの少しサポートしただけだよ","Kamu bisa sampai di titik ini karena kamu
+sudah berjuang sekuat tenaga. Aku cuma
+memberi sedikit dorongan saja."
+7001001010090,真乃,そうなんですね、プロデューサーさん,"Begitu ya, Produser."
+0000000000000,プロデューサー,"この調子で、次の審査も通過しよう
+『W.I.N.G.』の審査はまだまだ続くんだからな","Seleksi W.I.N.G. belum selesai, jadi ayo lolos
+seleksi berikutnya dengan cara kita sendiri."
+7001001010100,真乃,"ほわわっ、そうでした
+まだまだ審査は始まったばかりなんですよねっ","Howawa, benar juga.
+Seleksinya baru saja dimulai."
+0000000000000,プロデューサー,"そうだよ。けど、真乃なら次の審査も突破できる
+俺はそう信じてるから","Betul, tapi aku yakin kamu pasti bisa."
+7001001010110,真乃,"はいっ、どうなるかわからないですけど……
+いい結果が見せられるよう、もっともっと頑張りますっ","Baik. Aku nggak tahu apa yang akan terjadi...
+Tapi supaya bisa menunjukkan hasil yang baik, aku akan berusaha
+lebih keras lagi."
+7001001010120,真乃,むんっ,Mun!
+info,produce_events/700100101.json,
+Translator,kobster#1446,

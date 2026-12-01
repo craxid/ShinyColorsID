@@ -1,0 +1,63 @@
+id,name,text,trans
+0000000000000,プロデューサー,"真乃、やったぞ！
+二次審査も突破だ！","Kamu berhasil, Mano!
+Kamu lolos seleksi tahap kedua!"
+7001001030010,真乃,ほわわ……本当ですか、プロデューサーさんっ,"Howawa... Aku beneran lolos, Produser?"
+0000000000000,プロデューサー,"ああ、間違いない
+正真正銘、櫻木真乃が二次審査通過だ！","Iya, nggak salah lagi.
+Kamu benar-benar lolos!"
+7001001030020,真乃,"……うれしいですっ
+二次審査まで通過するなんて……","...Aku senang.
+Nggak nyangka aku bisa lolos sampai tahap kedua..."
+7001001030030,真乃,"お母さんとお父さんに受かったって話さないと
+それとピーちゃんにも？　あとは……ええっと……","Aku harus kasih tahu Ayah dan Ibu kalau aku lolos...
+Pii-chan juga, kali ya? Terus... eee..."
+0000000000000,プロデューサー,"はは、うれしそうで何よりだ
+本当におめでとう。よくやったな！","Haha, yang penting kamu kelihatan senang.
+Selamat, Mano. Kamu benar-benar berhasil!"
+7001001030040,真乃,ありがとうございます、プロデューサーさんっ,"Terima kasih banyak, Produser!"
+7001001030050,真乃,"あ、でもすみません……
+ちょっと舞い上がりすぎました","Ah, tapi maaf ya...
+Aku agak terlalu bersemangat."
+0000000000000,プロデューサー,"いいや、通過を素直に喜べるのはいいことだ
+アイドルとして成長してるってことだよ","Nggak apa-apa. Bagus kok kamu bisa dengan jujur
+merayakan pencapaianmu. Itu tandanya kamu sudah berkembang
+sebagai idol."
+7001001030060,真乃,そうだったんですねっ,Begitu ya...
+0000000000000,プロデューサー,"ああ、真乃はどんどんアイドルらしくなってる
+実力がついて、ファンも着実に増えてるしな","Tentu saja. Kamu makin hari makin terlihat seperti
+idol. Kemampuanmu naik, penggemarmu pun terus
+bertambah."
+7001001030070,真乃,"ほわぁ……プロデューサーさんにそう言ってもらえると
+すごくうれしいですっ","Howaa... Dibilang begitu olehmu, Produser...
+Aku senang sekali."
+0000000000000,プロデューサー,"ああ、真乃はもっと自信を持っていいよ
+この調子なら、次の審査も必ず通過できるからな","Makanya, lebih percayalah pada dirimu sendiri.
+Dengan laju seperti ini, kita pasti bisa lolos seleksi
+berikutnya!"
+7001001030080,真乃,"三次選考……審査はどんどん厳しくなるんですよね？
+私、通過できるのかな……","Tahap ketiga... Seleksinya makin lama makin
+sulit, ya? Apa aku bisa lolos
+kali ini..."
+7001001030090,真乃,"ほわっ、だめだめっ
+私が今からこんなに弱気じゃいけませんね","Howa, aku nggak boleh berpikir begitu.
+Mulai sekarang, aku nggak boleh lemah semangat."
+7001001030100,真乃,"せっかくプロデューサーさんやファンのみなさんが
+応援してくれてるんですから","Apalagi Produser dan semua penggemar
+sedang menyemangatiku."
+7001001030110,真乃,……私、いつも多くの方から勇気をもらってます,"...Bagiku, banyak orang yang selalu memberiku keberanian."
+7001001030120,真乃,"いつも勇気をくれるみなさんに
+私からも何かを届けたいです","Untuk semua orang yang selalu memberiku keberanian, aku juga ingin
+membalas kebaikan mereka."
+7001001030130,真乃,"私、もっともっと頑張りますねっ
+支えてくれるみなさんのためにも",Aku akan terus berusaha sekuat tenaga demi orang-orang yang mendukungku.
+7001001030140,真乃,それが……恩返しになると思いますから,"Kurasa itu akan jadi... cara membalas semua yang sudah mereka
+lakukan untukku."
+0000000000000,プロデューサー,"ああ、その気持ちは、俺にもファンのみんなにも
+伝わってる","Tentu saja. Perasaan itu sampai kok, ke aku dan juga ke semua
+penggemar."
+0000000000000,プロデューサー,これからも一緒に頑張ろう、真乃,"Mulai sekarang dan seterusnya, ayo berjuang bersama sekuat tenaga,
+Mano."
+7001001030150,真乃,はいっ　プロデューサーさんっ,"Siap, Produser!"
+info,produce_events/700100103.json,
+Translator,kobster#1446,
