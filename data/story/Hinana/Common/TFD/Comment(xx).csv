@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,雛菜、何してるんだ？,"Apa yang kau lakukan, Hinana?"
+1023002010010,雛菜,"へ～、
+今～？","Heh～
+Sekarang～?"
+1023002010020,雛菜,ツイスタに来たコメント返してる～,Hinana sedang membalas komentar yang dia dapat di Twesta～
+1023002010030,雛菜,"あ、ほら見て～
+『雛菜ちゃんと同じリップ買ったよ』だって～","Ah, lihat ini～ Seseorang bilang
+""Aku membeli lipstik yang sama dengan yang Hinana pakai""～"
+1023002010040,雛菜,これ返そ～,Hinana mau membalas yang ini～
+0000000000000,プロデューサー,"……そうやって直接返事をもらえたら
+ファンは嬉しいだろうな","...Aku yakin para penggemar senang saat
+kau memberi mereka balasan langsung seperti itu."
+1023002010050,雛菜,"ん～、そう～？
+ま、全部に返してるわけじゃないけどね～","Hmm～ Benarkah～?
+Tapi, bukan berarti Hinana akan
+membalas semuanya sih～"
+1023002010060,雛菜,"雛菜がいいな～
+返したいな～ってやつだけ！","Hanya saat Hinana berpikir ""itu bagus""～
+Atau saat Hinana merasa ingin membalas salah satunya～!"
+1023002010070,雛菜,……それだけでいいの～,...Dan Hinana pikir itu tidak apa-apa～
+0000000000000,プロデューサー,"たしかに、雛菜のツイスタ
+いつも結構な数のコメントがついてるからな","Hinana selalu mendapat banyak komentar
+di Twesta-nya sih."
+1023002010080,雛菜,全部返すのは大変だもん～,Membalas semuanya akan sulit～
+0000000000000,プロデューサー,……うん、そうだよな,"...Iya, itu benar."
+1023002010090,雛菜,"あ、プロデューサーも
+雛菜のツイスタにコメントしていいよ～？","Ah, kau juga boleh meninggalkan komentar
+di Twesta Hinana, tahu～?"
+1023002010100,雛菜,そしたら見つけて、ちゃんと返事する！,Lalu Hinana akan menemukannya dan memberimu balasan!
+0000000000000,プロデューサー,"いやいや、
+そういうわけにはいかないだろ","Tidak tidak,
+Aku tidak mungkin melakukan itu."
+1023002010110,雛菜,え、なんで～？,"Eh, tapi kenapa～?"
+1023002010120,雛菜,"だって、
+プロデューサーも雛菜のファンでしょ～？","Soalnya, bukankah Produser
+juga salah satu penggemar Hinana～?"
+info,produce_events/102300201.json,,
+Translator,OrangeKabocha,,

@@ -1,0 +1,27 @@
+id,name,text,trans
+7902001020010,社長,結果は聞いた\n……ここまでだったようだな,"Aku mendengar hasilnya.
+...Sepertinya ini akhirnya."
+0000000000000,プロデューサー,……はい。目標には、届きませんでした,...Iya. Kami tidak mencapai target.
+7901001020010,はづき,『W.I.N.G.』はあらゆるアイドルが\n憧れるステージですからね,W.I.N.G. adalah panggung yang diimpikan semua idol.
+7901001020020,はづき,道はとっても険しかった、\nということなのでしょう……,Sepertinya jalan menuju ke sana terlalu terjal...
+0000000000000,プロデューサー,結果を出せず、申し訳ありませんでした……,Aku minta maaf karena tidak menghasilkan hasil...
+7902001020020,社長,……私たちに謝っている場合じゃない\n彼女が、お前を待っているだろう？,"...Ini bukan waktunya untuk meminta maaf kepada kami.
+Gadis itu sedang menunggumu, bukan?"
+7902001020030,社長,つらいだろうが、これもプロデューサーの仕事だ,"Mungkin menyakitkan, tapi ini juga bagian dari pekerjaan produser."
+0000000000000,プロデューサー,……行ってきます,...Aku pergi.
+0000000000000,プロデューサー,……雛菜\n一次審査、突破できなかった,"Hinana...
+Kami tidak bisa melewati putaran pertama."
+7023001020010,雛菜,へ～～～～～？\nあ、そうなんだ～,"Ehh～?
+Ah, begitu ya～?"
+0000000000000,プロデューサー,ああ、すまない……,"Iya, maafkan aku..."
+7023001020020,雛菜,え～～～？\nなんで謝るの～～～？,"Eh～?
+Kenapa kau minta maaf～?"
+0000000000000,プロデューサー,もっと、プロデューサーとして\n上手くやれていたら、と思ってな……,Andai saja aku bisa melakukannya lebih baik sebagai produserimu...
+7023001020030,雛菜,やめてよ～\n雛菜、すっごい楽しかったんだから,"Hentikan itu～
+Hinana sangat bersenang-senang, tahu?"
+7023001020040,雛菜,だから、それがなくなっちゃうようなこと\n言わないで～～～？,"Jadi jangan katakan hal yang menyedihkan seperti itu, oke～?"
+0000000000000,プロデューサー,……そうか,...Kau benar.
+7023001020050,雛菜,どんな時でも、楽し～く、しあわせ～にいよ～？\nね、プロデューサーも,"Apa pun situasinya, ayo bahagia dan bersenang-senang sebanyak-banyaknya～
+Kau juga Produser, oke?"
+info,produce_events/702300102.json,,
+Translator,,,

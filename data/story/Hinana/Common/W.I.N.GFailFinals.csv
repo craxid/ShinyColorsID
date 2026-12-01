@@ -1,0 +1,28 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,"Jadi, apa pendapatmu tentang idol yang menjadi tanggung jawabmu?"
+0000000000000,プロデューサー,……たしかに負けてしまいましたけど、\n彼女こそが最高のアイドルだと思っています,"...Yah, kami memang gagal, tapi aku pikir dia adalah idol paling luar biasa yang dia bisa."
+6902001070020,社長,……！　そうか……,...! Begitu ya...
+6901001070010,はづき,ふふ\n社長が聞きたかった言葉、そのまま出てきましたね,Fufu. Kau mengatakan persis apa yang ingin didengar Presiden.
+6901001070020,はづき,もし違う言葉が出てきたら、\n説教してやるって言って聞かなかったのに,"Kalau kau mengatakan hal lain, dia sudah menyiapkan ceramah panjang untukmu."
+6902001070030,社長,……うるさいぞ。とにかく、\nそういうことなら私から言うことはない,"...Diamlah. Bagaimanapun, kalau begitu tidak ada yang perlu kukatakan padamu."
+6902001070040,社長,さあ、早くその最高のアイドルに\n会いに行ってこい,Yang perlu kau lakukan sekarang adalah pergi dan temui idol luar biasamu itu.
+0000000000000,プロデューサー,……はい！,...Tentu saja!
+6023001070010,雛菜,あは～\nプロデューサー！　雛菜、だめだった～～～,"Aha～
+Produser! Hinana tidak bisa melakukannya～!"
+0000000000000,プロデューサー,うん、見てたよ\n……お疲れ様、雛菜,"Iya, aku melihatnya...
+...Kerja bagus, Hinana."
+6023001070020,雛菜,……じゃあ、\nは～い♡　お願いします～！,"...Kalau begitu,
+Ini♡ Kalau kau berkenan～!"
+0000000000000,プロデューサー,……え？　なんだ……？,...Hah? Apa maksudnya itu...?
+6023001070030,雛菜,え～～～……\nプロデューサー、忘れちゃったの～？,"Eh...
+Produser, jangan bilang kau lupa～?"
+0000000000000,プロデューサー,いや、だから何を──,"Tidak, sungguh, apa yang kau bicarakan──"
+6023001070040,雛菜,頑張ったら、雛菜のこといちばん褒めて、\n撫でてくれるって言った～～～！,"Kau bilang kalau Hinana berusaha,
+kau akan memujinya banyak-banyak, dan mengusap kepalanya～!"
+0000000000000,プロデューサー,それは雛菜が──……\nいや……ううん、そうだな,"Tapi Hinana yang bilang...
+Tidak... Sudahlah, kau benar."
+0000000000000,プロデューサー,……雛菜、よく頑張ったよ,"...Hinana, kau sudah bekerja sangat keras."
+6023001070050,雛菜,うん……だから\nぎゅ～って、してくれる約束でしょ？,"Iya... Makanya,
+jangan lupakan janjimu untuk memeluk Hinana juga, oke?"
+info,produce_events/602300107.json,,
+Translator,,,

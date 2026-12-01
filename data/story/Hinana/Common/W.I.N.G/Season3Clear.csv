@@ -1,0 +1,33 @@
+id,name,text,trans
+0000000000000,プロデューサー,……三次審査も突破したよ,...Kamu juga lolos seleksi ketiga.
+0000000000000,プロデューサー,おめでとう、雛菜,"Selamat, Hinana."
+7023001050010,雛菜,あ～～～\nそうなんだ～～～,"Ah～
+Begitu ya～?"
+7023001050020,雛菜,あは～、よかった～～～,"Aha, Hinana senang～!"
+0000000000000,プロデューサー,……珍しいな、\n雛菜がそんなふうに言うなんて,"...Jarang sekali,
+Hinana mengatakan hal seperti itu."
+0000000000000,プロデューサー,あまり自信、なかったのか？,Apa kamu kurang percaya diri?
+7023001050030,雛菜,ん～～～、\nそうじゃなくて～～～,"Hmm～?
+Bukan begitu～!"
+7023001050040,雛菜,……プロデューサーが\nおめでとうって言ってくれたから,"...Itu karena Produser mengucapkan ""selamat"" pada Hinana."
+7023001050050,雛菜,だから、\nよかった～って思ったの～～～！,"Karena itu Hinana berpikir ""senang sekali""～!"
+0000000000000,プロデューサー,そうか\n……うん、おめでとう、雛菜,"Begitu ya...
+...Ya, selamat, Hinana."
+7023001050060,雛菜,やは～♡\nありがと～、プロデューサー,"Yaha～♡
+Terima kasih～, Produser."
+0000000000000,プロデューサー,ああ、どういたしまして,"Ah, sama-sama."
+7023001050070,雛菜,……雛菜はね～\nプロデューサーといて、アイドルしてて……,"...Hinana ini～,
+bersama Produser, dan menjadi idol..."
+7023001050080,雛菜,しあわせ～って思うよ,"Rasanya bahagia sekali～
+Begitu pikir Hinana～!"
+0000000000000,プロデューサー,……うん,...Ya.
+7023001050090,雛菜,……プロデューサーも\nそうだったらいいのに,...Andai Produser juga merasakan hal yang sama.
+0000000000000,プロデューサー,そんなの──……,Itu...
+7023001050100,雛菜,あ、これ～\n質問じゃないから大丈夫～～～！,"Ah, sudah～
+Itu bukan pertanyaan, jadi tidak apa-apa～!"
+0000000000000,プロデューサー,えっ、いや……雛菜……,"Eh, bukan... Hinana..."
+7023001050110,雛菜,雛菜はね、\n雛菜がしあわせ～って思えることだけでいいの,"Soal Hinana, Produser cukup berpikir
+""Hinana bahagia sekali""～!"
+7023001050120,雛菜,……それ以外は、知らなくてもいいの,...Produser tidak perlu tahu apa pun selain itu.
+info,produce_events/702300105.json,,
+Translator,,,

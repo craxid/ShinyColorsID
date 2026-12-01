@@ -1,0 +1,25 @@
+id,name,text,trans
+6023002030010,雛菜,──あ、プロデューサーいた～！,"──Ah, itu dia, Produser～!"
+0000000000000,プロデューサー,おう、雛菜,"Oh, itu Hinana."
+0000000000000,プロデューサー,どうした？　もうすぐ出番だろ？,Ada apa? Bukankah kau harus segera naik panggung?
+6023002030020,雛菜,"うん～
+これ、預けようと思って！","Iya～
+Ini. Hinana berpikir untuk menyerahkan ini padamu!"
+0000000000000,プロデューサー,"……雛菜のスマホ？
+これ、持ってればいいのか？","...Ponsel pintarmu?
+Kau tidak keberatan aku yang memegangnya?"
+6023002030030,雛菜,"ううん、プロデューサーに
+写真撮っておいてもらおうと思って","Tidak. Hinana berpikir Produser bisa
+membantu kami mengambil beberapa foto."
+6023002030040,雛菜,雛菜たちが、ステージに出てるとこ！,Saat kami naik ke panggung!
+0000000000000,プロデューサー,袖からの撮影になるけど、いいのか？,"Itu akan dari sisi panggung sih,
+kau tidak apa-apa dengan itu?"
+6023002030050,雛菜,"いいよ～！
+そのほうがレアだしね～？","Iyaa～!
+Lebih jarang dapat pemandangan seperti itu, kan～?"
+0000000000000,プロデューサー,……はは、そうだな,"...Haha, itu benar."
+6023002030060,雛菜,"それに、プロデューサーに雛菜が
+どんなふうに見えたか、わかるでしょ？","Lagipula, Hinana akan tahu bagaimana Hinana terlihat dari
+sudut pandang Produser, kan?"
+info,produce_events/602300203.json,,
+Translator,OrangeKabocha,,

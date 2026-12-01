@@ -1,0 +1,205 @@
+id,name,text,trans
+2023005010010,雛菜,──プロデューサー、準備できた～？,"──Produser, sudah siap～?"
+0,プロデューサー,"お、おう！
+ちょっと待ってくれ……！","I-iya!
+Tunggu sebentar……!"
+0,プロデューサー,"えーっと、
+……普通に撮ればいいんだもんな？","Emm……,
+Aku cuma perlu merekam kamu biasa saja dengan kamera, kan?"
+2023005010020,雛菜,"うん～！
+玄関から入ってリビングとキッチン！","Iya～! Mulai dari pintu masuk,
+lewat ruang tamu, lalu dapur!"
+2023005010030,雛菜,"雛菜が紹介していくから追いかけて撮ってもらって～
+あ、映したらだめなのあったら避けてね～？","Hinana yang akan memperkenalkannya,
+jadi ikuti saja langkah Hinana～
+Ah, kalau ada tempat yang tidak boleh ditampilkan, hindari ya～?"
+0,プロデューサー,"そうだな……まあ
+リビングとキッチンなら問題ないよ","Baiklah…… Yah, asal kita tetap di
+ruang tamu dan dapur, tidak masalah."
+2023005010040,雛菜,"そう～？
+じゃあはじめるよ～？","Benarkah～?
+Kalau begitu kita mulai ya～?"
+2023005010050,雛菜,"やは～、はじまった～？
+雛菜だよ～、見えてる～？","Yaha～! Kameranya sudah jalan?
+Hinana di sini～! Semuanya bisa melihat Hinana～?"
+2023005010060,雛菜,"前にルームツアーしてほしいって
+コメント来てたから、今日は事務所探検するね～？","Ada komentar yang bilang ingin
+melihat Hinana melakukan room
+tour, jadi hari ini kita akan menjelajahi kantor kita, ya～?"
+0,コメント,"『今バイト休憩中！　見れて嬉しい！』
+『ばっちり見えてるよ！』","『Lagi istirahat kerja! Senang bisa nonton sekarang!』
+/ 『Kelihatan jelas di sini!』"
+2023005010070,雛菜,"あとコメントも適当に読むかも～！
+じゃあ早速行くね～、まずは事務所の玄関～！","Hinana mungkin juga akan membaca satu-dua
+komentar di perjalanan! Oke, langsung saja～!
+Ini pintu masuk kantornya～!"
+0,コメント,"『はじめて見た！』
+『２８３プロって綺麗なんだな、なんか安心したわ』","『Baru pertama kali melihatnya!』 /
+『283Pro ternyata cukup rapi ya,
+semua kekhawatiranku hilang.』"
+2023005010080,雛菜,……,……
+2023005010090,コメント,『こんな所映して大丈夫？　雛菜怒られない？』,"『Apa tidak apa-apa menayangkan ini ke publik?
+Hinana tidak akan dimarahi?』"
+2023005010100,雛菜,"大丈夫、プロデューサーが撮ってるから～
+ね、プロデューサー？","Tidak apa-apa, Produser yang memegang kameranya!
+Iya kan, Produser～?"
+0,プロデューサー,…………！,…………!
+2023005010110,雛菜,"あは～、頷いてるから大丈夫そう～！
+じゃあもっと中に進んでいくね～？","Aha～ Dia mengangguk jadi sepertinya tidak apa-apa～!
+Kita lanjut ke dalam sekarang, ya～"
+2023005010120,雛菜,"ここがリビング～！
+ここでおやつ食べたり～、打ち合わせしたりします～","Ini ruang tamunya～!
+Di sini tempat makan camilan,
+dan rapat dilakukan～!"
+2023005010130,雛菜,"今日は誰もいないけど～
+いつもは結構色んなアイドルの人がいる！","Sekarang tidak ada siapa-siapa, tapi biasanya
+ada banyak idol yang nongkrong di sini～!"
+0,コメント,"『じゃあアンティーカとかもここにいるってこと！？』
+『ここの部屋は前にもなんかで見たことあるな』","『Maksudmu L'Antica dan idol lain juga ke sini!?』
+/ 『Rasanya aku pernah melihat tata
+ruang yang sama di suatu tempat.』"
+0,コメント,"『雛菜ちゃんはノクチル以外で仲いい子いる？』
+『この子って２８３プロのアイドルだったんだー』","『Hinana-chan punya teman
+idol lain selain anak-anak
+noctchill?』/ 『Jadi gadis ini juga idol 283Pro ya……』"
+2023005010140,雛菜,……,……
+2023005010150,コメント,『ソファに雛菜ちゃんの好きなキャラのクッションある！』,"『Ada bantal karakter
+kesukaan Hinana-chan di sofa!』"
+2023005010160,雛菜,"そう～！　ユアクマちゃんのクッションいいでしょ～
+寝る時用に雛菜が持ってきたやつ！","Iya～! Bantal YourKuma-chan
+itu bagus banget, kan～?
+Hinana membawanya ke sini buat tidur!"
+0,コメント,"『そこで寝てるのかよ！』
+『そのキャラあんま可愛くなくない？　笑』","『Kamu tidur di sofa itu?!』 /
+『Cuma aku atau karakternya
+memang tidak begitu lucu? wkwk』"
+2023005010170,コメント,『今来た！　これアーカイブ残す？』,"『Baru buka streaming-nya sekarang!
+Apa akan ada VOD-nya?』"
+2023005010180,雛菜,"ん～、わかんない！
+じゃあ次キッチンに行きます～","Hmm, tidak tahu!
+Kita ke dapur berikutnya～!"
+2023005010190,雛菜,"──これがいつもおやつの入ってる冷蔵庫！
+ここでたまに料理してる人とかもいるかな～","──Ini kulkas yang biasanya ada camilannya!
+Hinana rasa ada juga orang yang
+memasak di sini～!"
+0,コメント,"『え、アイドルがってこと？　誰がやってるの？』
+『今日他のアイドル居たらよかったのになー』","『Eh, maksudmu idol yang
+memasak di sana? Siapa?』 /
+『Andai ada idol lain di sana hari ini……』"
+0,コメント,"『雛菜は料理できるの？』
+『今度料理してるところ撮ってよ！』","『Hinana bisa masak?』 /
+『Lain kali tunjukkan dia memasak!』"
+2023005010200,雛菜,"は～い、じゃあ今日はここまでで終わりね～？
+他にも見せていいとこあったらまたやる！","Baikaaah, kita akhiri di sini untuk hari ini, ya～?
+Hinana akan melakukannya lagi kalau ada tempat
+lain yang ingin Hinana tunjukkan ke semua orang!"
+0,コメント,"『他ユニのファンだけど事務所見られてよかった』
+『初見だった！　フォローしたからまたやって！』","『Aku penggemar unit lain, tapi senang bisa melihat kantor
+kalian hari ini.』 / 『Baru pertama kali ke sini! Sudah ku-follow,
+jadi tolong streaming lagi!』"
+0,コメント,"『ルームツアー、雛菜ちゃんのお部屋が見たかった……』
+『雛菜ちゃんの部屋見たい！　今度やってくれる？』","『Andai Hinana melakukan tur kamarnya sendiri……』
+/ 『Aku mau lihat kamar Hinana-chan!
+Kamu akan ke sana berikutnya?』"
+0,コメント,"『いっぱい質問したのに読んでもらえなかったー泣』
+『バイト戻る！　バイバイ！』","『Aku mengirim banyak pertanyaan tapi tidak ada yang
+dibaca ;_;』 / 『Aku kembali kerja sekarang, dadah!』"
+2023005010210,コメント,『いつもどおりゆるくて面白かった！』,『Santai dan menarik seperti biasa!』
+2023005010220,雛菜,"あは～、よかったね～！
+じゃあ今日はこれで終わり！　ばいばい～！","Aha, senang mendengarnya～!
+Kita akhiri untuk hari ini! Dadah～!"
+0,プロデューサー,"……お疲れ、雛菜
+急に思い立ってやったにしては、盛り上がったな！","……Kerja bagus, Hinana.
+Itu cukup bagus untuk ide yang
+muncul tiba-tiba begitu saja!"
+0,プロデューサー,"見てくれてる人も多かったし、
+新しくフォローしてくれた人もいたみたいだ","Penontonmu banyak, dan sepertinya
+kamu juga mendapat pengikut baru."
+0,プロデューサー,"質問とかリクエストのコメントもあって……
+そういうの、また応えていけるといいよな！","Ada juga pertanyaan, permintaan, dan komentar lain
+yang masuk…… Akan bagus kalau bisa segera membalasnya!"
+2023005010230,雛菜,うん～、そうだね～！,"Iya, setuju～!"
+0,プロデューサー,"それじゃあ、
+今度は雛菜の部屋の紹介をやるのか？","Kalau begitu, apa lain kali kamu
+akan melakukan tur kamarmu sendiri?"
+2023005010240,雛菜,"…………？
+なんで～？　やらないよ～","…………?
+Buat apa～? Hinana tidak mau～"
+0,プロデューサー,"えっ、でもコメントに来てただろ？
+雛菜の部屋のルームツアーが見たかったって","Eh? Tapi itu yang dibilang komentar, kan?
+Mereka ingin menonton tur kamar Hinana."
+2023005010250,雛菜,"あ～……
+でも、雛菜それはやるって言ってないでしょ？","Ahh……
+Tapi Hinana tidak bilang akan melakukannya, kan～?"
+0,プロデューサー,"…………！
+あれ、わざと読まなかったのか","…………!
+Kamu sengaja melewatkan membacanya?"
+2023005010260,雛菜,"うん～
+お願いされたからってなんでもはやらないよ～","Iya～
+Hinana tidak akan melakukan apa pun hanya karena diminta～"
+2023005010270,雛菜,雛菜ができることで～、やりたいことだけ！,"Hinana hanya akan melakukan apa yang bisa Hinana lakukan,
+dan apa yang ingin Hinana lakukan～!"
+0,プロデューサー,そうか……,Begitu ya……
+0,プロデューサー,"雛菜もさっき質問とか
+リクエストに応えたいって言ってたからさ──……","Kukira begitu karena tadi kamu bilang
+setuju menanggapi permintaan mereka──……"
+2023005010280,雛菜,ね、プロデューサー,"Hei, Produser～"
+2023005010290,雛菜,"言いたいことが言えて
+やりたいことができるのとおんなじくらい","Sama seperti kamu bisa mengatakan hal yang ingin kamu
+katakan dan melakukan hal yang ingin kamu lakukan……"
+2023005010300,雛菜,"言いたくないことを言わなくてよくて
+やりたくないことをやらなくていいのも、大事でしょ？","……bukankah sama pentingnya untuk
+tidak mengatakan hal yang tidak ingin
+kamu katakan dan tidak melakukan hal yang tidak ingin kamu lakukan?"
+0,プロデューサー,…………そうだよな,…………Kamu benar.
+0,プロデューサー,"こういう配信のコメントも
+ちゃんと選んで読んでるんだもんな","Kamu memang harus bijak memilih komentar mana yang
+dibacakan keras-keras di streaming seperti ini."
+2023005010310,雛菜,"それはそうでしょ～？
+プロデューサー、変なの～","Bukankah itu jelas～?
+Kamu aneh, Produser～"
+select,,すごいな,Kamu luar biasa.
+select,,"よく考えて
+いるんだな","Kamu benar-benar
+memikirkannya
+dengan matang."
+select,,"そうかも
+しれないな","Itu mungkin
+benar."
+0,プロデューサー,"あれだけコメントが流れてくる中から、
+すぐに取捨選択できるなんて","Komentar mengalir seperti sungai, tapi kamu
+menyaring yang bagus dengan begitu cepat."
+2023005010320,雛菜,"ん～……？
+雛菜はすきなように話してるだけだよ","Hmm……? Hinana cuma memilih apa yang
+ingin Hinana bicarakan, itu saja～"
+2023005010330,雛菜,"こうやってプロデューサーと話してるときも
+それは変わらないけど","Itu berlaku bahkan saat Hinana mengobrol
+dengan Produser sekarang, tapi……"
+2023005010340,雛菜,……でも、それがすごいってことになるのか～,"……Hinana tetap tidak paham apakah itu
+sebenarnya hal yang patut dikagumi～"
+2023005010350,雛菜,"考えてるっていうか……
+すっごい当たり前のことじゃない？","Memikirkannya dengan matang……?
+Bukankah itu hal yang suuuper jelas?"
+2023005010360,雛菜,"だから、大事だな～って
+思ったんだけど","Meski begitu, justru karena itu
+Hinana berpikir hal-hal itu penting～"
+0,プロデューサー,……ああ、そうだな,"……Ah, iya, benar."
+0,プロデューサー,"でも、当たり前のことだからこそ
+難しいのかもしれない","Meski begitu, karena hal itu sangat jelas,
+mungkin justru itu yang membuatnya sulit diingat."
+2023005010370,雛菜,"ん～、そっか～
+プロデューサーがそう言うなら、そうなのかも","Hmm, mungkin～
+Kalau Produser bilang begitu, berarti memang begitu～"
+0,プロデューサー,"でも、それを実践するのって
+すごく難しいことだとも思うよ","Meski begitu, aku juga merasa menerapkannya
+dalam praktik itu sangat sulit."
+2023005010380,雛菜,"……そうかな～
+でも、もったいないでしょ？","……Menurutmu begitu～?
+Bukankah sayang kalau tidak?"
+0,プロデューサー,え……？,Eh……?
+2023005010390,雛菜,"せっかく何かするなら、
+全部、楽しいことにしないと","Kalau kamu diberi kesempatan melakukan sesuatu,
+kamu harus membuat semuanya menyenangkan!"
+2023005010400,雛菜,……もったいないよ,"……Kalau tidak, sayang sekali～!"
+info,produce_events/202300501.json,,
+Translator,pygoscelis,,

@@ -1,0 +1,86 @@
+id,name,text,trans
+1023001030010,雛菜,あ～♡\nプロデューサーいた～～～！,"Ah～♡
+Itu Produser～!"
+0000000000000,プロデューサー,おう、雛菜\n……ひとりか？,"Oh, Hinana...
+Sendirian saja?"
+1023001030020,雛菜,そう～♡\nプロデューサーいるかな～って、寄ったの,Iya～♡ Hinana mampir karena mengira Produser mungkin ada di sini～!
+0000000000000,プロデューサー,今日は他のみんなと一緒に\nレッスンだったよな？,"Hari ini kamu latihan bersama yang lain, kan?"
+1023001030030,雛菜,うん！　もう終わったよ～\n今日も楽しかったけど疲れちゃった～～～,"Iya! Sudah selesai～
+Hari ini juga menyenangkan, tapi Hinana lelah～!"
+0000000000000,プロデューサー,そうか、お疲れ様,"Begitu ya, kerja bagus."
+1023001030040,雛菜,あは～♡\nありがとうございます～,"Aha～♡
+Terima kasih banyak～!"
+1023001030050,雛菜,あ、そうだプロデューサー\n雛菜ここのソファ気に入っちゃった～,"Ah, benar juga, Produser.
+Hinana suka sekali sofa di sini～!"
+1023001030060,雛菜,ごろ～んてしててもいいよね？\n雛菜の特等席～～～♡,"Boleh Hinana berguling-guling di atasnya?
+Itu tempat duduk istimewa Hinana～♡"
+0000000000000,プロデューサー,いや、他のみんなも使うし\nいつ来客があるかわからない,"...Tidak, sofa itu dipakai semua orang.
+Kita tidak tahu kapan ada tamu yang datang."
+0000000000000,プロデューサー,ちゃんとまわりの状況を見て使ってくれ,Perhatikan keadaan sekitar saat memakainya.
+1023001030070,雛菜,え～～～……,Ehh～...
+1023001030080,雛菜,じゃあ雛菜がごろ～んてしてる時は\nプロデューサーが見張ってて～？,"Kalau begitu, Hinana boleh berguling-guling
+asal Produser yang mengawasi～?"
+1023001030090,雛菜,はい、ごろ～ん♡,"Kalau begitu, guling-guling～♡"
+0000000000000,プロデューサー,…………\nそれで、雛菜以外のみんなはもう帰ったのか？,"......
+Jadi, yang lain selain kamu sudah pulang semua?"
+1023001030100,雛菜,ん～～～～～？,Hmm～?
+1023001030110,雛菜,みんなは自主練するって言ってたかな～？\n知らないけど～、たぶんまだレッスン室～？,"Katanya mereka mau latihan mandiri, atau
+entahlah～? Hinana tidak tahu, mungkin mereka masih di ruang latihan～?"
+1023001030120,雛菜,あ、何か用事あった？\n連絡してみたほうがいい～？,"Ah, apa ada perlu dengan mereka?
+Mau Hinana panggilkan～?"
+0000000000000,プロデューサー,いや、特に用事は無いんだけど\n……雛菜はやらないのかと思って,Bukan begitu... Aku hanya heran kenapa Hinana tidak ikut seperti mereka.
+1023001030130,雛菜,え～～～？,Ehh～?
+1023001030140,雛菜,あ～……\nそういう感じか～～～,"Ahh...
+Soal itu, ya～"
+1023001030150,雛菜,今日のダンスレッスンは終わったよ？\nばっちり完璧にやった～～～,"Latihan tari hari ini sudah selesai, kan?
+Hinana melakukannya dengan sangat sempurna～!"
+1023001030160,雛菜,雛菜、歌はまあまあって感じだけど\nダンスは上手だね～って言われるから楽しい～♡,"Nyanyian Hinana biasa saja, tapi tariannya sangat bagus, kata mereka begitu～♡"
+1023001030170,雛菜,今日もすっごくいいよって\n褒められちゃった～～～♡,"Hari ini Hinana juga hebat sekali.
+Hinana banyak dipuji～♡"
+0000000000000,プロデューサー,そうなのか\nだったら──……,"Begitu?
+Kalau begitu..."
+1023001030180,雛菜,ん～、あ！\nプロデューサーのコーヒーいい匂い～♡,"Hmm～, Ah!
+Kopi Produser baunya enak～♡"
+1023001030190,雛菜,一口、ちょうだい～～～？,Boleh Hinana cicipi sedikit～?
+0000000000000,プロデューサー,え──……,Eh...
+1023001030200,雛菜,…………\nん～～～……？,...Hmm...～?
+1023001030210,雛菜,うあ～、これ苦っ！\nきらい～～～～～……,"Uwah, pahit! Hinana tidak suka～..."
+1023001030220,雛菜,雛菜、甘いの食べて帰らなきゃいけなくなった～！\n……もう帰るね？,Hinana harus makan yang manis-manis lalu pulang～! ...Produser juga pulang～?
+0000000000000,プロデューサー,え、いや……,"Eh, belum..."
+1023001030230,雛菜,じゃね～～～\nプロデューサー、お疲れ様です～♡,"Kalau begitu, dadah～!
+Produser, kerja bagus hari ini～♡"
+0000000000000,プロデューサー,なあ、雛菜──……,"Hei, Hinana..."
+select,,みんなと一緒に\nやったらどうだ,"Bagaimana kalau
+ikut bersama
+anak-anak lain?"
+select,,練習、\n嫌いなのか？,"Apa kamu benci
+latihan?"
+select,,気をつけて\n帰るんだぞ,"Hati-hati
+di jalan pulang."
+1023001030240,雛菜,ん～？　\nだからみんなと一緒にレッスンしてきましたよ？,"Hmm～?
+Tapi Hinana sudah latihan bersama semua orang, kan?"
+1023001030250,雛菜,あれ～、これさっきも話しましたよね～……,"Lho, bukankah ini yang kita bicarakan tadi～...?"
+1023001030260,雛菜,……もう行ってもいい～？\n雛菜、早く口の中甘くしなきゃだから～……,...Hinana boleh pergi sekarang～? Hinana harus segera memakan sesuatu yang manis～...
+1023001030270,雛菜,あ、プロデューサーも一緒に食べに行く～？\n雛菜はね～、プリンかな～,"Ah, Produser mau ikut makan bersama Hinana～?
+Kalau Hinana, puding sepertinya enak～"
+0000000000000,プロデューサー,いや……遠慮しておくよ,Tidak... Kurasa aku tidak ikut.
+1023001030280,雛菜,そ～？　残念～\nじゃあ、またね～～～,"Yakin～? Sayang sekali～
+Kalau begitu, sampai jumpa～!"
+0000000000000,プロデューサー,（このままで、いいんだろうか……）,(Apa tidak apa-apa kalau terus seperti ini...)
+1023001030290,雛菜,へ～～～？\nなんで～、好きだよ～？,"Heh～?
+Kenapa? Hinana suka, lho～?"
+1023001030300,雛菜,じゃなきゃやらないよ～、雛菜,"Kalau tidak suka, Hinana tidak akan melakukannya～"
+0000000000000,プロデューサー,そうか……\nじゃあ──……,"Begitu ya...
+Kalau begitu..."
+1023001030310,雛菜,それじゃ、また会いに来るね～？\nプロデューサー、ばいばい～～～,"Kalau begitu, Hinana akan datang lagi nanti, ya～?
+Produser, dadah～!"
+0000000000000,プロデューサー,（このままじゃ、だめだよな……）,"(Kalau terus begini, bisa jadi masalah...)"
+1023001030320,雛菜,うん～、了解です～～～,"Oke, siap～!"
+1023001030330,雛菜,あ、プロデューサーも一緒だったら\nもっと安全なんだけどな～？,"Oh, tapi Hinana akan merasa lebih aman kalau Produser ikut～!"
+0000000000000,プロデューサー,……見てくれたらわかるけど\nまだ仕事中なんだ,"...Seperti yang kamu lihat, aku masih bekerja."
+1023001030340,雛菜,そっか～、じゃあいいや～\nまたね～～～！,"Begitu ya, ya sudah～!
+Sampai jumpa lagi～!"
+1023001030350,雛菜,雛菜はプリン～、プリン～～～♡,"Hinana akan makan puding～, puding～♡"
+0000000000000,プロデューサー,（う～ん、どうしたら……）,"(Hmm, bagaimana ini...)"
+info,produce_events/102300103.json,,
+Translator,,,

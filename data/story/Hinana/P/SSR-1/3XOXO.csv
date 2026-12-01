@@ -1,0 +1,107 @@
+id,name,text,trans
+2023004030010,雛菜,…………ん～……？,…………Hmm～……?
+0000000000000,プロデューサー,"…………ん？
+チェイン……雛菜か","…………Hm?
+Pesan…… dari Hinana."
+2023004030020,雛菜,『プロデューサーいま何してる？』,『Produser lagi apa?』
+0000000000000,プロデューサー,……何かあったのか……？,Ada apa……?
+0000000000000,プロデューサー,"『事務所で資料をまとめてるけど
+何かあったのか？』","『Aku lagi membereskan dokumen di kantor,
+ada apa?』"
+0000000000000,プロデューサー,…………,…………
+0000000000000,プロデューサー,"というか、この時間
+雛菜は授業中のはずじゃ……","Ngomong-ngomong, jam segini
+Hinana seharusnya lagi di kelas……"
+0000000000000,プロデューサー,……返信早いな……！,……Balasnya cepat sekali……!
+2023004030030,雛菜,"『雛菜がこの間持ってたプリント
+事務所にない？』","『Lembaran yang waktu itu Hinana bawa,
+apa masih ada di kantor?』"
+0000000000000,プロデューサー,"……この間……って
+進路のやつか！","……Waktu itu……
+Ah, yang survei rencana masa depan itu!"
+0000000000000,プロデューサー,雛菜、まだ出してなかったのか……！,"Hinana, dia belum mengumpulkannya……!"
+0000000000000,プロデューサー,"『ちょっと待っててくれ
+探してみる』","『Tunggu sebentar, akan kucari.』"
+0000000000000,プロデューサー,"──お、よかった
+あった……！","──Oh, syukurlah.
+Ketemu……!"
+0000000000000,プロデューサー,"あー……
+折り目きっちり付いてるな……",Ahh…… Lipatan-lipatannya rapi sekali……
+0000000000000,プロデューサー,…………,…………
+0000000000000,プロデューサー,『プリント、あったよ』,『Lembarannya ketemu.』
+2023004030040,雛菜,『ほんと？　よかった』,『Benarkah? Syukurlah.』
+2023004030050,雛菜,"『じゃあ今日取りに行くね♡
+はやく出せって怒られちゃった♡』","『Kalau begitu hari ini kuambil, ya♡
+Aku disuruh cepat-cepat mengumpulkannya♡』"
+0000000000000,プロデューサー,はぁ…………,Haaa…………
+0000000000000,プロデューサー,"………………
+まだ、書いてなかったんだな","………………
+Dia masih belum menulis apa-apa ya"
+0000000000000,プロデューサー,───雛菜,───Hinana.
+select,,"なんて書くか
+考えたのか？","Sudah kepikiran
+mau menulis apa?"
+select,,"期限を
+守らないとだめだ","Kamu harus
+memenuhi batas waktumu."
+select,,"もう
+無くさないようにな","Jangan
+hilangkan lagi."
+2023004030060,雛菜,"ん～～～……
+まだ考え中～？","Hmm～～～……
+Masih kupikirkan～?"
+0000000000000,プロデューサー,そうか……,Begitu ya……
+2023004030070,雛菜,"でもなんか、何書いても
+怒られそうな気がするからな～","Tapi entah kenapa, Hinana merasa bakal dimarahi apa pun yang ditulis～"
+2023004030080,雛菜,"雛菜の思うとおりに書いたら
+きっと","Kalau Hinana menulis apa yang Hinana mau,
+pasti itu terjadi."
+0000000000000,プロデューサー,"……なんだ、雛菜
+書きたいこと、あるのか？","……Oh, jadi memang ada yang ingin kamu tulis?"
+2023004030090,雛菜,"ん～？
+でもどうせ書き直し～って言われるよ？","Hmm～?
+Bukankah Hinana akan disuruh menulis ulang jawabannya?"
+0000000000000,プロデューサー,"それでも、雛菜が
+ちゃんと考えた結果ならいいんじゃないか","Meski begitu, Hinana. Kalau kamu sudah memikirkannya dengan serius,
+bukankah itu sudah cukup bagus?"
+2023004030100,雛菜,……そう～？,……Benarkah～?
+2023004030110,雛菜,…………そっか～,…………Oh begitu～
+2023004030120,雛菜,あ～……,Ah～……
+2023004030130,雛菜,そうかもね～……,Mungkin kamu benar～……
+0000000000000,プロデューサー,"もし雛菜が何も浮かばないって言うなら
+それを書いて出したっていいんじゃないか","Kalau kamu benar-benar tidak kepikiran apa-apa,
+tulis saja itu dan kumpulkan."
+2023004030140,雛菜,え～！　いいの～……？,Eee～! Boleh begitu～……?
+0000000000000,プロデューサー,"ああ、それも含めて
+相談するためにあるんだよ、こういうのは","Iya. Para guru ada di sana untuk
+membicarakan hal seperti itu denganmu."
+2023004030150,雛菜,ふ～ん……,Hmm～……
+2023004030160,雛菜,"じゃあ、雛菜が思うとおりに書いても
+いいってことか～","Kalau begitu, Hinana boleh menulis apa yang Hinana mau, ya～"
+0000000000000,プロデューサー,"それは、もちろんそうだよ
+雛菜のことなんだから","Tentu saja boleh,
+karena ini semua tentang kamu."
+2023004030170,雛菜,……なんだ、そっか～,"……Oh, begitu ya～"
+2023004030180,雛菜,"無くしてないよ～？
+事務所に置いてあっただけ！","Hinana tidak menghilangkannya～?
+Cuma ditinggal di kantor saja!"
+0000000000000,プロデューサー,"……大事なものなんだから
+ちゃんと管理しないと","……Itu formulir penting.
+Kamu harus menjaganya baik-baik."
+2023004030190,雛菜,"でも、プロデューサーが
+見つけてくれたでしょ？","Tapi Produser yang menemukannya untukku, kan?"
+0000000000000,プロデューサー,"……今回は、な
+毎回そういうわけには……","……Kali ini memang.
+Tapi tidak selalu bisa begitu……"
+2023004030200,雛菜,"だけど、見つからなかったら
+毎回、一緒に探してくれるでしょ？","Tapi kalaupun kamu tidak menemukannya sendiri,
+kamu akan tetap mencarinya bersamaku setiap kali, kan?"
+0000000000000,プロデューサー,"…………
+まぁ、そうだな","…………
+Yah, memang sih."
+2023004030210,雛菜,"あは～！
+やっぱりそうだよね～","Aha～!
+Sudah kuduga～"
+2023004030220,雛菜,雛菜の思ったとおり～！,Hinana benar kan～!
+info,produce_events/202300403.json,,
+Translator,@imasloid/kjkj#1446,,

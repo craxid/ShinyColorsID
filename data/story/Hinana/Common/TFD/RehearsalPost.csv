@@ -1,0 +1,30 @@
+id,name,text,trans
+6023002020010,雛菜,"プロデューサー！
+リハーサル終わったよ～","Produser!
+Gladinya baru saja selesai～"
+0000000000000,プロデューサー,見てたよ、お疲れ様,Aku melihatmu di sana. Kerja bagus.
+6023002020020,雛菜,"あは～
+雛菜、どうだった～？","Aha～
+Bagaimana Hinana tadi～?"
+0000000000000,プロデューサー,"よかったぞ！
+ステージに合わせてよく動けていたと思う","Kau sangat bagus!
+Kau bergerak dengan memperhatikan ruang panggung."
+6023002020030,雛菜,"やは～！
+そうだよね～","Yaha～!
+Benar kan～"
+6023002020040,雛菜,"ステージすっごい広いから
+すっごい走った！","Panggungnya sangaaat luas,
+jadi Hinana banyak berlari!"
+0000000000000,プロデューサー,ああ、頑張ってたな,"Iya, kau melakukannya dengan sangat baik."
+0000000000000,プロデューサー,"この調子でしっかり準備していけば
+きっといいステージになる","Teruskan dan aku yakin kau akan
+memberikan penampilan yang bagus."
+0000000000000,プロデューサー,"本番がますます
+楽しみになってきたな","Aku sangat menantikan
+penampilan sebenarnya sekarang."
+6023002020050,雛菜,うん～！,Iya～!
+6023002020060,雛菜,"歌もダンスも、セットも衣装も
+全部楽しみだな～！","Dari lagunya sampai tariannya, set dan kostumnya,
+Hinana bersemangat untuk semuanya～!"
+info,produce_events/602300202.json,,
+Translator,OrangeKabocha,,
