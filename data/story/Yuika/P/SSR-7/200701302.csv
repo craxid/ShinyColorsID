@@ -1,0 +1,115 @@
+id,name,text,trans
+0000000000000,店長,"三峰さーん
+こっちのノートも一緒に出してもらえますかー？","Mitsumine-san, bisa tolong kirimkan slip ini
+bersama yang lain?"
+2007013020010,結華,はい、わかりました！,"Ya, akan kuselesaikan!"
+2007013020020,結華,"（補充やったら向こうの整理して、
+レジが大変そうだったら──）","(Setelah persediaan selesai, rapikan sisi
+lain. Lalu pindah ke bagian kasir
+kalau kelihatannya sibuk──)"
+2007013020030,結華,──、いらっしゃいませ！,"──Ah, selamat datang!"
+0000000000000,客,"あの、すみません
+探しているものがあるんですけど──","Permisi, Nona...
+Aku butuh bantuan mencari sesuatu──"
+2007013020040,結華,はい、お伺いします！,"Ya, akan kulihat apa yang bisa kubantu!"
+2007013020050,結華,（────『バイト募集』か）,"(────""Dicari Pekerja Paruh Waktu"", ya...)"
+2007013020060,結華,（こんな未来もあったのかなぁ）,(Aku penasaran apakah masa depan seperti itu pernah ada.)
+2007013020070,結華,"（学校行ってレポート書いて……
+バイトして、遊んで、欲しいもの買って──……）","(Pergi ke sekolah, menulis makalah, dapat pekerjaan,
+bermain-main, membeli apa pun yang kumau──......)"
+2007013020080,結華,（…………仲のいい同僚とか、頼れる先輩とか）,"(Ada juga akrab dengan rekan kerja
+dan mengandalkan senpai...)"
+2007013020090,結華,（…………）,(…………)
+2007013020100,結華,（……多分、なんとかしてはいるんだろうな）,"(……Kurasa, mereka akan baik-baik saja.)"
+2007013020110,結華,（──でも）,(──Tapi...)
+2007013020120,結華,（──……もう考えらんないや）,(──Hidup seperti itu sekarang tak terbayangkan.)
+2007013020130,結華,（当たり前だったのに、違うんだもん）,"(Meski terasa begitu biasa,
+tetap saja terasa begitu tak nyata...)"
+2007013020140,結華,──ああ、怖い怖い,"──Aduh, menakutkan sekali..."
+2007013020150,結華,この場所の味、知っちゃったせいだ,……setelah merasakan indahnya semua itu.
+2007013020160,結華,（……ほんとに）,(Sejujurnya...)
+2007013020170,結華,厄介じゃない？,……bukankah itu meresahkan?
+2007013020180,結華,"当たり前だからって、
+なくならないわけじゃないのに","Hanya karena sekarang ini terasa biasa saja,
+bukan berarti tidak akan hilang."
+2007013020190,結華,……,……
+2007013020200,結華,"……あーあ、残念
+ここのケーキ美味しかったのになぁ","……Aduh, sayang banget!
+Kue mereka enak banget juga..."
+2007013020210,結華,（…………ほんとに）,(Tetap saja...)
+2007013020220,結華,（──いつかの幸運が、今の当たり前なんて）,"(Menakutkan membayangkan semua keberuntungan yang kumiliki
+sejak hari itu akan...)"
+2007013020230,結華,（本当に恐ろしい話────）,(……akhirnya habis───)
+0000000000000,店員,お次でお待ちのお客様──,Pelanggan berikutnya!
+2007013020240,結華,あっ、はい,"Ah, segera...!"
+0000000000000,プロデューサー,"──お、結華
+目当てのものは買えたか？","──Oh, Yuika.
+Sudah beli yang kamu mau?"
+2007013020250,結華,（……慣れって困っちゃうなぁ）,(……masih susah membiasakan diri.)
+2007013020260,結華,"うん！
+お待たせプロデューサー、バッチリ！","Iya! Sudah di kantong!
+Makasih sudah menunggu, Produser."
+0000000000000,プロデューサー,"ならよかった
+──じゃあ行くか！","Baguslah.
+──Kalau begitu, ayo berangkat!"
+2007013020270,結華,はーい,Okaaay!
+0000000000000,プロデューサー,……？,……?
+2007013020280,結華,ありゃ,Aduh!
+select,,……どうした？,"……Ada apa
+sih?"
+select,,俺、今何か変か？,"Apa aku... 
+barusan berbuat sesuatu yang
+aneh?"
+select,,結華？,Yuika?
+2007013020290,結華,"んー？
+んふふっ、なんでもないよー？","Hmmm?
+Fufu, mungkin nggak ada apa-apa?"
+0000000000000,プロデューサー,……,……
+2007013020300,結華,"なぁに？
+納得してない？","Apaaah?
+Nggak percaya?"
+0000000000000,プロデューサー,"……いや
+何もないにしては上機嫌そうだな、と","……Yah, kamu kelihatan ceria banget
+untuk ""mungkin nggak ada apa-apa""."
+2007013020310,結華,あは、よく見てるじゃん,Aha! Kamu memang jeli ya.
+2007013020320,結華,"Ｐたん見てたのは三峰の方なのにね
+怖い怖ーい","P-tan sudah memperhatikan Mitsumine baik-baik, ya?
+Serem banget～"
+2007013020330,結華,ええ？　なんで？,Hah? Kenapa?
+0000000000000,プロデューサー,"にこにこしてるから……！
+何かやらかしてるのかと……！","Soalnya kamu tersenyum padaku! Itu membuatku bertanya-tanya
+apa aku sudah berbuat salah...!"
+2007013020340,結華,あははっ、ちょっとぉ,"Ahaha, santai dong...!"
+2007013020350,結華,"それ、三峰がＰたんの失敗をこっそり笑ってる
+性悪だって言ってるー？","Hei, apa kamu menyindir kalau Mitsumine
+menertawakan kesalahanmu seperti penjahat?"
+0000000000000,プロデューサー,そこまでではないけど、近い感じではある……！,"Aku nggak akan sejauh itu...
+Tapi aku juga nggak menyangkalnya!"
+2007013020360,結華,"うーん、もう
+言ってくれるじゃーん","Heh... Astaga.
+Kamu memang pandai berkata..."
+2007013020370,結華,変に律儀なくせに！,……padahal kamu kaku banget.
+2007013020380,結華,"やだーっ
+目が合っちゃった、これもう恋では？","Aduh, mata kita bertemu!
+Mungkinkah ini cinta?"
+0000000000000,プロデューサー,"ええ……？
+日に何回恋始めるつもりなんだ","Huuuh...? Jadi berapa kali kamu
+berencana jatuh cinta hari ini?"
+2007013020390,結華,わ、Ｐたんってばそんなに三峰見てるの？,"Eh, P-tan, kamu memperhatikan
+Mitsumine sebegitu banyaknya?"
+0000000000000,プロデューサー,"いや俺っていうか、
+他の人も含めてのカウントだろ？","Yah, bukan cuma aku.
+Kamu juga menghitung orang lain, kan?"
+2007013020400,結華,えええー……,Woooow...
+2007013020410,結華,"こらこらＰたぁん
+それは三峰の評価を改めてもらわないと","Dengar, P-tan. Pendapatmu tentang
+Mitsumine benar-benar perlu ditinjau lagi."
+2007013020420,結華,"あなた自慢のアイドルが、
+そんなにチョロいとお思いで？","Apa kamu menganggapku, idol bintanganmu,
+begitu mudah ditaklukkan?"
+0000000000000,プロデューサー,"だとしたら、そもそも最初から冗談だろ？
+俺自慢のアイドルさん","Kalau begitu, idol bintanganmu pasti
+bercanda sejak awal.
+Benar begitu, kan?"
+info,produce_events/200701302.json,,
+Translator,Lewdacriz,,
