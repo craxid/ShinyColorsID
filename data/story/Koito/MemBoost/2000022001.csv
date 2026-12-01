@@ -1,0 +1,69 @@
+id,name,text,trans
+20000220010010,小糸,お、送ってくれてありがとうございます,T-Terima kasih banyak sudah mengirimkan itu untukku.
+00000000000000,プロデューサー,どういたしまして,Sama-sama.
+00000000000000,プロデューサー,それじゃあまた明日、事務所で──……,"Kalau begitu, sampai jumpa besok di kantor──..."
+00000000000000,プロデューサー,っと、ちょっとごめん,"Oh, tunggu. Sebentar..."
+20000220010020,小糸,な、何かトラブルですか……？,A-Apa ada masalah...?
+00000000000000,プロデューサー,"ああ、いや
+トラブルってわけではないよ","Ah, bukan...
+Tidak juga."
+00000000000000,プロデューサー,"この間もらった書類の期日が変わったって
+連絡が来たんだ","Aku baru menerima pesan tentang tenggat waktu
+beberapa dokumen penting yang berubah."
+20000220010030,小糸,"……あれ、この間も
+そんなお話がありませんでした……？","...Oh, yang sebelumnya itu?
+Bukankah Anda menyebutkannya beberapa hari lalu?"
+00000000000000,プロデューサー,"あはは、まぁな
+こういうのって不思議とタイミングが重なるから……","Aha, benar. Anehnya semua hal sepertinya
+terjadi sekaligus..."
+00000000000000,プロデューサー,"っと、それじゃあ俺は事務所に戻るよ
+慌ただしくてごめんな","Kalau begitu aku akan segera kembali ke kantor.
+Maaf harus pergi terburu-buru seperti ini!"
+20000220010040,小糸,"は、はい
+お疲れ様でした","B-Bukan masalah.
+Kerja bagus hari ini."
+00000000000000,プロデューサー,うん、お疲れ様,Kerja bagus hari ini!
+20000220010050,小糸,"……プロデューサーさん
+ちょっと、疲れてそうだったな……","...Produser-san...
+Hari ini kelihatan agak lelah, ya..."
+20000220010060,小糸,…………,......
+20000220010070,小糸,お、おはようございます,S-Selamat pagi.
+00000000000000,プロデューサー,"ああ
+おはよう、小糸","Oh?
+Pagi, Koito."
+20000220010080,小糸,"あ、あの、プロデューサーさん
+これ……！","A, anu, Produser-san...
+I-Ini, tolong terima...!"
+00000000000000,プロデューサー,"？　えっと……
+ああ、事務所への差し入れかな","Hmm? Coba kulihat...
+Ah, apa ini paket untuk kantor?"
+20000220010090,小糸,"い、いえ
+プロデューサーさんに、です！","B-Bukan,
+ini sebenarnya untuk Anda, Produser-san!"
+00000000000000,プロデューサー,えっ、俺に？,Eh? Untukku?
+20000220010100,小糸,"は、はい
+そのために持ってきたので……！","I-Iya,
+Aku membelinya khusus untuk Anda...!"
+20000220010110,小糸,"な、中身は冷やすタイプのアイマスクなので
+好きな時に使ってもらえたら……","I-Isinya masker mata pendingin...
+Silakan pakai kapan pun Anda mau..."
+00000000000000,プロデューサー,冷やす……,Pendingin...
+20000220010120,小糸,"つ、疲れた時って目を温めるといいって
+よく聞くんですけど","B-Biasanya lebih baik menghangatkan mata
+saat lelah, tapi tergantung situasinya..."
+20000220010130,小糸,場合によっては冷やすのもいいみたいなんです,Kudengar mendinginkannya juga bisa bagus...!
+20000220010140,小糸,"プロデューサーさん、
+最近大変みたいなので","Aku melihat Anda akhir-akhir ini sedang kesulitan,
+Produser-san... jadi aku..."
+20000220010150,小糸,これで少しでも疲れがとれたらいいなって……,Kuharap ini membantu saat Anda merasa lelah...
+00000000000000,プロデューサー,"……そうか
+ありがとう、小糸","...Begitu.
+Terima kasih banyak, Koito."
+00000000000000,プロデューサー,"さっそく、今日の休憩か
+仕事終わりに使ってみるよ","Akan kucoba nanti, entah saat istirahat
+atau saat aku selesai bekerja hari ini."
+20000220010160,小糸,"は、はい！
+ぜひ、そうしてください……！","S-Silakan!
+Kapan pun yang cocok untuk Anda...!"
+info,produce_events/2000022001.json,,
+Translator,pyon,,
