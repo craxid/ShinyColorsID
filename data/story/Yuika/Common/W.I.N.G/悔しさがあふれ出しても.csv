@@ -1,0 +1,51 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,"Jadi, apa pendapatmu tentang idol yang
+jadi tanggung jawabmu?"
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","……Yah, kami memang kalah, tapi menurutku dia adalah
+idol paling luar biasa yang dia bisa jadi."
+6902001070020,社長,……！　そうか……,……Oh! Benarkah...
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね","Eheh. Kamu bilang ke presiden persis apa yang
+dia harapkan."
+6901001070020,はづき,"もし違う言葉が出てきたら、
+説教してやるって言って聞かなかったのに","Kalau kamu bilang hal lain, dia sudah menyiapkan
+ceramah panjang buatmu."
+6902001070030,社長,"……うるさいぞ。とにかく、
+そういうことなら私から言うことはない","……Diam. Pokoknya, kalau begitu tidak ada lagi
+yang perlu kukatakan padamu."
+6902001070040,社長,"さあ、早くその最高のアイドルに
+会いに行ってこい","Yang perlu kamu lakukan sekarang adalah pergi menemui
+idol luar biasa milikmu itu."
+0000000000000,プロデューサー,……はい！,……Tentu saja!
+6007001070010,結華,だぁーっ！　悔しい！　ほんっとーに悔しい！！,Aaaargh! Menyebalkan banget! Ini bener-bener nyebelin!
+0000000000000,プロデューサー,ゆ、結華……？！,Y-Yuika......?!
+6007001070020,結華,こんなに悔しいの生まれて初めてだよっ、プロデューサー！,"Ini pertama kalinya seumur hidupku aku merasa
+sefrustrasi ini, Produser!"
+0000000000000,プロデューサー,"そうだな……俺だって悔しい
+結華が頑張ってたのは知ってるから","Aku mengerti... Ini juga membuatku frustrasi.
+Karena aku tahu betapa kerasnya kamu sudah berusaha,
+Yuika."
+0000000000000,プロデューサー,でも、次がある,"Tapi, kita masih punya kesempatan lain."
+6007001070030,結華,"……わかってるよ。ここで止まってなんかいられない
+次に向けて頑張らないといけないって","Aku tahu itu. Nggak mungkin aku membiarkan ini menghentikanku...
+Yang bisa kulakukan hanyalah mulai bersiap untuk lain kali."
+6007001070040,結華,"でもね、『W.I.N.G.』で応援してくれたファンの期待を、
+三峰は裏切っちゃったんだよ。それがすごく悔しい","Tapi, yang paling menyakitkan adalah tahu kalau
+Mitsumine telah menghancurkan harapan semua penggemarnya
+yang selama ini mendukungnya."
+0000000000000,プロデューサー,"ならなおさら、今回応えられなかった分、
+次こそ応えられるように頑張ろう","Kalau begitu, lain kali kita harus berusaha sebaik mungkin
+untuk memenuhi harapan mereka yang belum bisa kita penuhi."
+0000000000000,プロデューサー,結華は、今の悔しさを成長に繋げられる人だ,"Aku percaya orang sepertimu bisa membiarkan rasa
+frustrasi ini membantumu tumbuh, Yuika."
+6007001070050,結華,"そこまでできた人間かはわからないけど……
+……そうだよね、いつまでも引きずってはいられないよね","Aku nggak tahu apakah aku sekuat yang kamu pikir...
+Tapi, kamu benar. Aku nggak boleh membiarkan kegagalan ini
+menyeretku ke bawah selamanya."
+6007001070060,結華,"……早く良い結果出せるように頑張るからさ
+これからもプロデュース、よろしくね","Aku ingin langsung tancap gas kali ini supaya
+hasilnya bisa lebih baik. Jadi, tolong terus
+jadi produserku!"
+info,produce_events/600700107.json,,
+Translator,Belvera,,

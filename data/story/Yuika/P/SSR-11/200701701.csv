@@ -1,0 +1,164 @@
+id,name,text,trans
+0000000000000,プロデューサー,──えっ！？　一部屋、ですか……！？,"──Hah!? Maksudnya ""satu kamar"" itu apa!?"
+2007017010010,結華,……？,......?
+0000000000000,プロデューサー,二名二部屋で用意したと聞いているのですが……,Kukira sudah disiapkan dua kamar untuk dua orang...
+0000000000000,スタッフ,"申し訳ございません……！
+２８３プロダクション様のご予約は、お一部屋しか──","Mohon maaf sebesar-besarnya...! Tapi yang tercatat hanya satu kamar
+untuk reservasi 283 Production──"
+0000000000000,プロデューサー,"なるほど……？
+すみません、予約をした者に確認をしてもいいでしょうか","Begitu ya...? Permisi, bolehkah saya menghubungi
+pihak yang memesan kamar ini?"
+0000000000000,スタッフ,"はい……！
+こちらも改めて確認させていただきます……！","Baik...!
+Kami akan memeriksa ulang dari pihak kami juga...!"
+0000000000000,プロデューサー,"──あっ、お忙しいところ恐れ入ります！
+２８３プロダクションの──ええ、はい！　お疲れ様です","──Halo, terima kasih sudah meluangkan waktu untuk menjawab!
+Ya, saya dari 283 Production! Selamat siang."
+0000000000000,プロデューサー,"今お時間よろしいでしょうか？　……ありがとうございます
+えーと、ホテルの件でお伺いしたいことがありまして","Apakah sekarang waktu yang tepat? Terima kasih banyak...
+Um, ada yang ingin saya tanyakan mengenai
+hotel ini..."
+0000000000000,プロデューサー,"お取りいただいた予約なんですが、
+二部屋……でしたよね……？","Mengenai reservasinya... Itu untuk dua
+kamar, benar?"
+0000000000000,スタッフ,──、あ……！,──... Oh...!
+0000000000000,プロデューサー,（これはホテル側の手違いかな……）,(Pasti ini kesalahan dari pihak hotel...)
+0000000000000,プロデューサー,"──そうですよね……！　いえ、恐らく手違いだと
+思うんですが、予約が一部屋になっているそうで……","──Begitu ya...! Tidak, kemungkinan ini kesalahan.
+Sepertinya kamar yang terpesan hanya satu..."
+0000000000000,プロデューサー,"空き部屋がないかは確認してもらいます
+念のため予約完了時のメールも転送をお願いできますか","Saya akan minta mereka memeriksa kamar kosong yang tersedia, ya.
+Bisakah email konfirmasi
+reservasinya dikirim juga?"
+0000000000000,プロデューサー,"──いやいやとんでもないです！
+お手数かけます、失礼します……！","──Tidak, tidak, itu saja!
+Maaf sudah merepotkan, permisi...!"
+0000000000000,スタッフ,"誠に申し訳ございません
+ご予約時にこちらのシステムに不具合があったようで──","Kami mohon maaf sebesar-besarnya. Sepertinya ada gangguan
+di sistem kami saat reservasi dibuat──"
+0000000000000,プロデューサー,"ああ、そうだったんですね
+よかった……！","Oh, begitu ya!
+Syukurlah...!"
+0000000000000,スタッフ,"ご心配をおかけいたしました……！
+代わりのお部屋をご用意させていただきますので──","Kami sangat menyesal atas ketidaknyamanan ini...!
+Dengan senang hati kami akan menyiapkan kamar kedua
+untuk Anda──"
+2007017010020,結華,いいお部屋～……！,Kamarnya bagus banget～...!
+0000000000000,プロデューサー,"トラブルがあった時の定石だよな
+──結華の荷物、こっち置いていいか？","Begitulah cara standar menangani masalah pemesanan
+seperti ini. ──Yuika, koper kamu boleh kutaruh di sini?"
+2007017010030,結華,"うんありがとう！
+……誠実な対応って大事だもんねぇ","Iya, makasih! ...Senang ya lihat mereka menangani
+situasi ini dengan tulus?"
+2007017010040,結華,"っていうか普通に三峰が使わせてもらうことになってるけど
+Ｐたんがこの部屋じゃなくていいの？","Eh P-tan, aku tahu kamar ini buat Mitsumine dan
+semuanya, tapi kamar sebagus ini bukannya lebih cocok
+buat kamu?"
+0000000000000,プロデューサー,"俺じゃせっかくのいい部屋でも持て余しちゃうからなぁ
+結華に使ってもらえると嬉しいよ","Aku nggak bakal bisa memanfaatkan semua yang
+ditawarkan kamar ini, Yuika. Jadi lebih baik
+kamu yang pakai."
+2007017010050,結華,あは、じゃあ遠慮なく～,"Aha, kalau begitu semuanya buatku!"
+0000000000000,プロデューサー,"おう。中、確認だけさせてもらうな
+終わったら出るから","Bagus begitu. Biar aku cek-cek dulu di dalam.
+Aku keluar begitu selesai."
+2007017010060,結華,はーい,Oke～
+2007017010070,結華,"でも残念だなぁ
+『ドキドキ☆Ｐたんと同じ部屋！？』かと思ったのに","Sayang banget, sih... Padahal aku berharap bisa menikmati
+momen ""Deg-degan☆Sekamar sama P-tan?!"""
+2007017010080,結華,"Ｐたん全然動じないし、
+テキパキ確認取って進めちゃってさぁ","P-tan juga sama sekali nggak goyah! Nggak nyangka kamu
+malah langsung ngecek apa ada kesalahan...!"
+0000000000000,プロデューサー,"仕事柄、情報の整理と各所への確認取りは十八番なもんでな
+プロデューサーたる者これくらいできないと","Keahlianku itu mengumpulkan dan memverifikasi informasi
+dari berbagai sumber. Seorang produser harus bisa
+menangani hal sebesar ini untuk pekerjaannya."
+2007017010090,結華,少女漫画だったら絶対代わりの部屋もなかったよ,"Kalau kita ada di manga shoujo, kamar kedua pun
+nggak bakal ada, lho."
+0000000000000,プロデューサー,"そしたら違うホテル探すさ
+大人がこれだけいるのに、漫画みたいな展開にはならないよ","Kalau begitu kita pindah ke hotel lain. Dengan begitu
+banyak orang dewasa di sekitar, adegan seperti di
+manga nggak bakal terjadi."
+2007017010100,結華,"ちぇー
+定番シチュエーション消化のチャンスかと思ったのに","Cih. Padahal kukira kita punya kesempatan memainkan
+salah satu situasi klasik sekamar itu juga."
+0000000000000,プロデューサー,定番？,Klasik?
+2007017010110,結華,"んふふ
+シチュエーションABC、どれが気になる？","Fufufu～ Ada Situasi A, B, dan C.
+Yang mana yang bikin kamu penasaran?"
+select,,じゃあA,A
+select,,Bかな,Mungkin B
+select,,Cで,Pilih C
+2007017010120,結華,"ちょっとー？
+とりあえずAでいいかみたいに思ってなーい？","Jawaban final? Pasti kamu mikir, ""ah sudahlah...
+Pilih A saja,"" kan?"
+2007017010130,off,……ねぇ……起きてる……？,......Hei. Kamu masih bangun?
+0000000000000,off,…………ああ,...........Iya.
+2007017010140,off,"よかった、私だけじゃなかった──
+……全然、眠れないの……","Syukurlah. Bukan cuma aku──
+...Aku sama sekali nggak bisa tidur..."
+2007017010150,off,──隣にいるって思ったら、ドキドキしちゃって……,"──Cuma membayangkan kamu di sebelahku...
+...sudah bikin jantungku berdebar..."
+0000000000000,off,……そっか──……俺も,........Benarkah? Aku juga...
+0000000000000,プロデューサー,まず隣で寝てる時点で事案だと思う……！,"Pertama-tama, fakta bahwa kita bakal tidur bersebelahan
+juga makin memperparah masalahnya!"
+2007017010160,結華,あはっ、事案！,"Haha! ""Masalah""!"
+2007017010170,結華,それは困っちゃうねぇ,"Itu memang situasi yang sulit, aku akui."
+2007017010180,結華,"いいじゃん！
+お目が高いよぉ？","Pilihan bagus!
+Matamu jeli juga."
+2007017010190,off,お熱くないですかー？,Terasa terlalu panaaas?
+0000000000000,off,"大丈夫……
+……ではあるけど、なんで……","Nggak apa-apa...
+...Tapi, eh... Kenapa...?"
+2007017010200,off,"んー？
+聞こえなーい","Hmm?
+Aku nggak bisa dengaaar～"
+0000000000000,off,なんで俺の髪乾かしてるんだー！,Kenapa kamu mengeringkan rambutku?
+2007017010210,off,"びちゃびちゃのままお風呂上がってくるからでしょー？
+……それに","Habisnya kamu keluar dari kamar mandi masih basah kuyup,
+kan? Lagipula..."
+2007017010220,off,…………こんなこと、今日しかできないじゃん？,...Hari ini satu-satunya kesempatan aku bisa melakukan hal seperti ini.
+0000000000000,off,？　なんてー？,? Apa tadiii?
+2007017010230,off,あはっ、なんもー？,"Aha, nggak apa-apa～"
+0000000000000,プロデューサー,"……そういう場合、聞かせたいのか聞かせたくないのか
+どっちなんだ……？","...Dia sebenarnya mau menyampaikan sesuatu atau tidak di adegan
+ini? Yang mana...?"
+0000000000000,プロデューサー,"ちゃんとコミュニケーション取った方が
+すれ違わなくていいと思うんだけど……","Kupikir lebih baik kalau dia berkomunikasi
+dengan baik, supaya tidak ada salah paham..."
+2007017010240,結華,"えーっ、夢がない
+……まぁＰたんはそうだよね","Ehhh, itu nggak seru～
+....Yah, kurasa itu memang khas kamu, P-tan."
+2007017010250,結華,──真面目だもん,────soalnya kamu orang yang serius banget.
+0000000000000,プロデューサー,"早速やるんだな……！
+最後、聞こえなかったんだが……！？","Kita sudah memainkannya...?!
+Soalnya aku sama sekali nggak dengar apa yang kamu bilang di akhir!"
+2007017010260,結華,"選んじゃいましたね、プランC──！
+これは王道！","Jadi kamu memilih Rencana C!
+Ini yang paling umum!"
+2007017010270,off,"この線からこっちは私のエリアだから
+入ってきたら絶対許さないからね、変態って呼ぶから","Area di seberang garis ini adalah wilayahKU, paham?
+Kalau kamu melewatinya, aku tidak akan ampun. Aku akan
+membuat semua orang memanggilmu mesum."
+0000000000000,off,"そっちこそ頼むぞ
+ただでさえ同じ部屋なんてストレス溜まるってのに……","Nah, itu juga berlaku buatmu. Berada di kamar yang sama
+denganmu saja sudah bikin pusing..."
+2007017010280,off,"は！？　こっちの台詞なんですけど！
+自分だけつらいみたいな勘違いやめてもらえます！？","Hah?! Aku juga bisa bilang begitu! Kamu
+satu-satunya yang pusing di sini, oke?!
+Jangan sok tahu!"
+0000000000000,off,"いちいちつっかかってこないでくれ
+本当にうるさい……！","Kamu terus saja ngomong, aku muak!
+Diam saja...!"
+0000000000000,プロデューサー,さすがにこの喧嘩にはならなくないか……？,"...Pertengkaran ini tidak bisa lebih parah dari ini,
+kan?"
+2007017010290,結華,待ってＰたん、まだ続きあるから！,"Tapi tunggu, P-tan! Masih ada lagi!"
+0000000000000,off,（こうやって喧嘩でもしてないと──！）,(Kalau kita tidak terus bertengkar seperti ini──!)
+2007017010300,off,（絶対変に意識する──！）,(Pasti akan jadi canggung──!)
+0000000000000,プロデューサー,……どう考えても消化できないだろ、そのパターンは,...Aku benar-benar tidak bisa membayangkan kita memainkan yang ini.
+2007017010310,結華,"バレたか
+咄嗟にCまで考えられなくってさぁ","Kamu berhasil menebakku.
+Ya, aku agak mendadak memikirkan Rencana C."
+info,produce_events/200701701.json,,
+Translator,Lewdacriz,,

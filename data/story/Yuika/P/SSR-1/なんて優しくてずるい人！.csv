@@ -1,0 +1,151 @@
+id,name,text,trans
+0000000000000,プロデューサー,"（あれ。おかしいな、電気が……
+この時間はもう誰もいないはずじゃ……？）","(Hah, aneh. Lampunya masih nyala...
+Masih ada orang di dalam jam segini...?)"
+0000000000000,プロデューサー,お疲れ様です──,Makasih atas kerja kerasnya hari ini──
+2007004040010,結華,…………,……
+0000000000000,プロデューサー,（ああ、結華だったのか）,"(Ah, ternyata Yuika.)"
+2007004040020,結華,んん…………,ZzzZzz....
+0000000000000,プロデューサー,"（雑誌に音楽プレーヤーにタブレット……
+事務所の資料で勉強してたんだろうなぁ）","(Majalah, pemutar musik, dan tablet...
+Dia mungkin pakai fasilitas kantor
+buat belajar.)"
+0000000000000,プロデューサー,"（それにファンレターも……大事に抱えて……
+新しく届いてたやつ、ひとりで読んでたのか）","(Terus dia meluk surat penggemar... Yang baru
+datang itu... Pasti dia baca sendirian di sini.)"
+0000000000000,プロデューサー,"（……ってことは、これ多分、事務所が空く時間を
+狙って来たんだよな……？　となると……うーん……）","(...Pasti kantornya kosong waktu dia mampir.
+Masuk akal... Hmm...)"
+0000000000000,プロデューサー,……どうするか,Harus gimana ya...
+0000000000000,プロデューサー,"（起こしたら俺に見つかったことがわかっちゃうし……
+かと言って、こんな時間に放って帰るわけにもいかないし）","(Kalau kubangunin, dia bakal sadar kalau aku ngelihat dia
+tidur. Tapi aku nggak bisa ninggalin dia sendirian jam segini...)"
+0000000000000,プロデューサー,（…………）,(………)
+0000000000000,プロデューサー,"（どっちにしても冷えるよな！　何か掛けてから考えよう
+確か向こうにブランケットがあったはず──）","(Bakalan dingin juga! Aku selimutin dulu, urusan
+belakangan... Di mana ya selimutnya?)"
+0000000000000,プロデューサー,あったあった,"Nah, ketemu."
+2007004040030,結華,うん……？,Mmm...?
+0000000000000,プロデューサー,あ,Oh.
+2007004040040,結華,プロデューサー……？,Produser...?
+2007004040050,結華,っ！,Hah?!
+2007004040060,結華,"なんで！？　今日直帰じゃなかったの！？
+えっ、もしかしてもう朝！？","Kenapa!? Kamu nggak langsung pulang!?
+Jangan-jangan... Sudah pagi?!"
+2007004040070,結華,"嘘っ、ごめんなさいっ！
+時間やばかったりとか──","Nggak mungkin... Maaf!
+Aku nggak sadar waktu──"
+0000000000000,プロデューサー,"ああいや、そんなに焦らなくて大丈夫だぞ
+遅いけど、まだ今日だ。朝じゃない","Tenang, jangan buru-buru.
+Memang sudah larut, tapi harinya belum berakhir.
+Dan ini juga bukan pagi."
+2007004040080,結華,そっ……か、良かったぁ……,B-Begitu... Lega rasanya...
+2007004040090,結華,"プロデューサー、夜は来ないって聞いてたから
+もう朝なのかと……","Katanya kamu nggak bakal mampir malam ini,
+makanya kukira sudah pagi."
+0000000000000,プロデューサー,ごめん、勘違いさせたな,Maaf bikin kamu salah paham.
+2007004040100,結華,"いや、もとはと言えば三峰が悪いから！
+ごめんなさい、勝手に事務所に一泊しそうになっちゃって","Bukan! Mitsumine yang salah di sini! Ini salahku
+karena hampir nginep di kantor!"
+2007004040110,結華,"呼び間違いもそうだし、
+Ｐたんには変なとこ見られてばっかだなぁ","Ini salahku! Dan sekarang kamu malah nemuin aku, P-tan..."
+2007004040120,結華,"隠れてお勉強～なんて一番バレちゃダメなやつじゃんね、
+恥ずかしいったら……","Ketahuan belajar diam-diam kayak gini itu
+paling buruk... Malu banget..."
+0000000000000,プロデューサー,結華、それは……,Yuika...
+select,,"恥ずかしがる
+ことじゃない","Nggak ada
+ yang perlu dimaluin."
+select,,"俺こそ、
+気付かせて悪かった","Ini salahku juga,
+karena ketahuan."
+select,,"俺は何も見てないし
+聞いてない！","Aku nggak lihat apa-apa!
+Aku nggak dengar apa-apa!"
+0000000000000,プロデューサー,"どうあれ、結華が一生懸命なことに変わりはないんだ
+隠す必要も、恥ずかしがる必要もないと思うぞ","Kamu terus berusaha keras apa pun yang terjadi, Yuika.
+Kamu nggak perlu nyembunyiin hal kayak gitu."
+2007004040130,結華,まーたＰたんはそうやって真っ正面から褒める～,"Nah kan, P-tan gitu lagi～
+Muji aku seolah itu bukan apa-apa."
+0000000000000,プロデューサー,"そりゃあ褒めるべきことをやってるんだから褒めるだろう
+──今日も遅くまでお疲れ様、結華","Tentu saja. Aku akan memujimu kalau memang
+kamu melakukan sesuatu yang pantas dipuji."
+2007004040140,結華,えー……,Ehhh....
+0000000000000,プロデューサー,えー……って。不満か？,"Apa maksudmu ""ehhh""? Kamu nggak puas?"
+2007004040150,結華,まぁ……不満と言うか、なんと言うか……,Entah itu atau bukan... tapi...
+2007004040160,結華,だってさ、今の三峰、割と格好つかなくない？,"Mitsumine yang sekarang kelihatan payah banget, kan?"
+0000000000000,プロデューサー,んー……俺はそうは思わないけど,"Hmm, aku nggak berpikir begitu."
+0000000000000,プロデューサー,"でも、仮に格好がついてないとしても、別にいいだろ
+本番で格好つけられてれば十分だ","Tapi, nggak masalah kalau kamu berantakan sekarang.
+Yang penting kamu tampil rapi di panggung, itu sudah cukup."
+0000000000000,プロデューサー,"まだ練習中、研究中の時まで完璧でいようとしたら
+大変になっちゃうからな","Mau jadi perfeksionis waktu masih latihan
+dan belajar itu cuma bikin kamu susah sendiri."
+2007004040170,結華,っ！,!
+2007004040180,結華,ふーん……？,Hmm...?
+2007004040190,結華,"プロデューサーがそう言ってくれるんなら、
+まぁいっか……","Yah, kalau itu kata produser, ya sudah."
+2007004040200,結華,"やだなぁさっきからー
+Ｐたんが謝ること、何もないでしょ？","Habis ngomong sepanjang itu...
+Kenapa P-tan merasa perlu minta maaf?"
+0000000000000,プロデューサー,"いや、今起きたら結華は気にするだろうなーって
+わかってたんだ","Hmm, aku merasa kamu bakal keberatan kalau kamu bangun."
+0000000000000,プロデューサー,"だからこう、もっとスマートにブランケットだけ掛けて
+退散できてれば良かったんだけど……","Rencananya sih ninggalin selimut terus
+kabur tanpa ketahuan..."
+2007004040210,結華,プロデューサー、そんなこと思ってたの？,Produser... Itu yang selama ini kamu pikirkan?
+0000000000000,プロデューサー,"？　ああ。結華は、こういうところを見られるの
+好きじゃないんじゃないかと思って……","Hmm? Ya, soalnya aku tahu kamu
+nggak akan suka kalau kamu tahu aku ngelihat kamu
+tidur kayak gitu..."
+2007004040220,結華,"あーららぁ……
+見破られちゃってるとか……","Ya ampun...
+Dan kamu benar-benar nemuin aku."
+0000000000000,プロデューサー,もうちょっと上手く気配でも消せていれば──,Andai saja aku menaruh Skill Point-ku ke Stealth...
+2007004040230,結華,"いいよいいよプロデューサー、
+そんな忍者みたいなスキルゲットしようとしなくても","Oh, nggak perlu, Produser.
+Kamu nggak usah jadi Kelas Ninja."
+2007004040240,結華,"……別にプロデューサーにだったら、
+見つけてもらうのも悪くないかなって感じしてるしね","Pokoknya...
+Nggak buruk juga kalau yang nemuin aku itu kamu."
+0000000000000,プロデューサー,そ、そうか……？,B-Benarkah...?
+2007004040250,結華,そうそう！,Uh-huh!
+2007004040260,結華,"──こんなこと滅多に言わないんだから、
+特別だって自覚は持ってほしいところだけど","──Aku jarang banget ngomong gitu, kalau pun pernah...
+...tapi ketahuilah itu istimewa kalau aku mengatakannya."
+0000000000000,プロデューサー,結華？,"Apa itu, Yuika?"
+2007004040270,結華,ん！　なんでもなーい,Hmm? Bukan apa-apa～
+2007004040280,結華,え,Hah?
+0000000000000,プロデューサー,"だから大丈夫だ！
+結華がきまり悪く思う必要は全然ないぞ！","Makanya nggak apa-apa!
+Kamu sama sekali nggak perlu khawatir!"
+2007004040290,結華,"……っふ、あはは！
+それは無理があるでしょプロデューサー！","Pff..! Ahaha!
+Kamu minta yang mustahil, Produser!"
+2007004040300,結華,"ブランケットまで持ってきてくれてるのに、
+見てないって……！　ふふっ……","Ngasih aku selimut kayak gini terus bilang
+kalau kamu nggak lihat apa-apa? Hehehe...!"
+2007004040310,結華,"Ｐたんたまにすごいこと言うよね？
+ふふっ、はぁ、おっかしー……！","Oh P-tan, kamu memang suka ngomong hal gila, ya?
+Hehehe! Haaaa, kamu lucu banget!"
+0000000000000,プロデューサー,"……いや、まぁ、それはそうなんだけどな？
+でもほら、そういうことにしておこう、みたいな……！","...Yah, aku tahu aku minta yang mustahil tapi...
+Bisa nggak kita pura-pura aja seperti yang kubilang!?"
+2007004040320,結華,三峰のために？,Demi Mitsumine?
+0000000000000,プロデューサー,そ、そのつもりだった,"I-Iya, itu tujuannya."
+2007004040330,結華,"そっかそっか
+……ふふっ、ありがとね","Oke, deal.
+...Hehe, makasih ya."
+2007004040340,結華,"Ｐたんのおかげで、なんかもう見られてもいいじゃんって
+気がしてきたよ","Gara-gara P-tan, aku mungkin nggak keberatan lagi
+kelihatan kayak gini. Aku bisa merasa tenang
+buat nurunin kewaspadaanku."
+0000000000000,プロデューサー,そうか……？　なら良いんだけど……,Benarkah? Baguslah...
+0000000000000,プロデューサー,"いや良くないのか……？
+あんまりマシな策じゃなかったってことだよな……？","Eh tunggu, benarkah nggak apa-apa...? Bukankah itu berarti ini salahku
+karena membangunkanmu seperti itu!?"
+2007004040350,結華,"違う違う
+プロデューサーの優しさが身に沁みたって話だよ！","Kamu salah banget!
+Aku nggak menyalahkan kebaikanmu, Produser!"
+info,produce_events/200700404.json,,
+Translator,Lewdacriz,,
