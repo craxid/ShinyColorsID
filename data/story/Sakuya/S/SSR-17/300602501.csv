@@ -1,0 +1,68 @@
+id,name,text,trans
+3006025010010,咲耶,"『信じた私が、馬鹿だった──なあ！』
+『リーラァ！！』","""Bodohnya aku mempercayaimu... Berani sekali kau!""
+""Lilas!!"""
+3006025010020,咲耶,…………──,……──
+3006025010030,咲耶,"（今のままでは、ただ私が台詞をなぞっているだけだ……
+ディスティールとは言えない────）","(Yang selama ini kulakukan hanya menghafal dialog...
+Thistle tidak akan pernah mengatakannya seperti───)"
+3006025010040,結華,"……──
+──ねぇさくやーん、練習付き合ってー？","……──
+──Hei, Sakuyan. Mau latihan?"
+3006025010050,咲耶,──っ、ああ、もちろん,"──! Oh ya, tentu saja."
+3006025010060,結華,"助かるよぉ
+『まだ、さくやんのお芝居、覚えきれてなくて……』","Asyik! Itu membantu, sebenarnya! Aku sempat berpikir, ""Aduh,
+Aku belum menghafal semua dialog Sakuyan..."""
+3006025010070,咲耶,フフ、結華はもうすっかりイーリスだね,"Hehe, kamu sudah sepenuhnya menyatu dengan Iris sekarang."
+3006025010080,結華,"いやいや全然！　イーリスさん、『三峰だったら
+絶対それはやらないけど！？』みたいなこともするしねー","Oh tidak! Sama sekali tidak! Bahkan Iris-san melakukan hal-hal
+yang tidak akan pernah TERPIKIR dilakukan Mitsumine!"
+3006025010090,咲耶,"ッ……！
+そういう時はどうやって──！","…!
+Jadi apa yang kamu lakukan untuk──"
+3006025010100,咲耶,"……ぁ
+すまない、その…………","Ah...
+Maaf... Um..."
+3006025010110,結華,──どうやって気持ちに折り合いつけてる？　的な？,"──untuk cara menghadapinya, gitu?"
+3006025010120,咲耶,…………、うん──……,………Ya.
+3006025010130,結華,"そういう時はねぇ
+……『イーリスはそうなんだなぁ』って思ってるよ","Aku menghadapinya dengan berpikir seperti,
+""Oh, memang begitulah Iris"" ..."
+3006025010140,咲耶,え……,Hah...?
+3006025010150,結華,"もちろん同じ気持ちになれるのが一番いいんだろうけど！
+でも難しい時もあるじゃん、別人だしね……！","Idealnya, akan bagus kalau kita merasakan hal yang sama,
+tapi sulit kan? Karena kita berdua
+orang yang berbeda, kan?"
+3006025010160,結華,"そしたらもう、『同じ気持ちにはなれないけど、
+そう思っちゃうのは理解できる』みたいな──","Jadi kemudian jadi seperti, ""Aku tidak merasakan hal yang sama,
+ tapi aku bisa mengerti kenapa kamu merasa begitu."""
+3006025010170,結華,歩み寄りでなんとかカバーする感じでさ……！,Aku menghadapinya dengan menemuinya di tengah jalan.
+3006025010180,結華,"必要なのはイーリスを100％表現することで、
+100％イーリスと一致することじゃないと思うから","Yang dibutuhkan adalah mengekspresikan Iris 100%
+selama ini, bukan menjadi dirinya 100% selama ini."
+3006025010190,咲耶,…………！,………!
+3006025010200,咲耶,……──、私は焦りすぎていたのかな,…Mungkin saya terlalu terpaku.
+3006025010210,結華,"責任感の人だからねぇ、座長さんは
+リーラとの対決シーン？","Ini adegan konfrontasi dengan Lilas, kan?
+Sebagai kapten ksatria yang setia."
+3006025010220,咲耶,ああ,Ya.
+3006025010230,結華,"まぁ確かに、さくやんだったらで考えると
+あのシーンで刺すところは想像できないもんね","Hm, iya. Kalau aku menempatkan diri di posisimu, aku tidak
+bisa membayangkan diriku menusuk seseorang di adegan itu."
+3006025010240,咲耶,そうだね……けれど、もしかしたら──,Ya... Namun... mungkin sebenarnya kita──
+0000000000000,咲耶,私たちは似た者同士なのかもしれない,Mungkin dia dan saya sebenarnya mirip?
+3006025010250,咲耶,"『私なら刺せない』に固執して視野が狭くなっていた私、
+吸血鬼殲滅以外の可能性に目を向けられないディスティール","Saya terlalu terpaku pada ""tidak ingin menusuknya,"" sampai saya
+kehilangan pandangan akan pilihan lain. Sama seperti Thistle yang
+tidak bisa melihat jalan lain selain membunuh semua vampir."
+3006025010260,咲耶,──ほら、ね？,──bukankah itu sama?
+3006025010270,結華,おっ、さくやん余裕出てきた～？,"Ooo, sudah melihat lebih jelas, Sakuyan~?"
+3006025010280,咲耶,"フフッ……
+……──ねぇ結華","Hehe... Hei, Yuika."
+3006025010290,咲耶,もしかして最初から、心配してくれていた？,"Mungkin kamu mengkhawatirkanku sejak
+awal?"
+3006025010300,結華,"こらー、今話したばっかでしょ
+──三峰にも歩み寄って！","Hei, bukankah kita sudah membicarakan ini? Jangan melompat ke
+kesimpulan itu tentang Mitsumine juga!"
+info,produce_events/300602501.json,,
+Translator,Lewdacriz,,
