@@ -1,0 +1,26 @@
+id,name,text,trans
+4004001000130010,恋鐘,"プロデューサー、今日の衣装、露出が多いというか……
+ちょっと派手じゃなか？","Produser, kostum hari ini memperlihatkan banyak kulit...
+atau lebih tepatnya, bukankah ini agak mencolok?"
+0000000000000,プロデューサー,（恋鐘は衣装の露出が少し気になっているようだな）,"(Sepertinya Kogane sedikit khawatir kostumnya
+memperlihatkan banyak kulit.)"
+select,,"なんでも着こなす
+ところを見てもらおう","Tunjukkan kalau kamu
+kelihatan bagus
+dalam pakaian apa pun."
+select,,良く似合っているぞ,Kostum itu cocok untukmu.
+select,,我慢しよう,Tahan saja.
+4004001000130020,恋鐘,"そうやね！　うちもプロなんやし……
+どんな衣装も着こなせるとこ見せないけんね！","Betul! Aku juga seorang profesional...
+Aku harus menunjukkan pada mereka kalau aku bisa kelihatan bagus dalam pakaian apa pun!"
+0000000000000,プロデューサー,（よし、しっかりと気合が入ったようだな）,"(Bagus, sepertinya dia mulai bersemangat sekarang.)"
+4004001000130030,恋鐘,"えへへ……も～！
+そ、そげんことばっかり言って～","Ehehe... aduh～!
+K-kamu selalu bilang hal seperti itu～."
+0000000000000,プロデューサー,（よし、なんとか気を逸らせたようだな）,"(Bagus, aku berhasil mengalihkan perhatiannya.)"
+4004001000130040,恋鐘,"プロデューサーがそう言うならうち、頑張るばい……
+ばってん……","Kalau kamu bilang begitu, aku akan berusaha sebaik mungkin...
+Tapi tetap saja..."
+0000000000000,プロデューサー,（しまった、もう少し別の言葉をかけるべきだったな）,"(Sial, seharusnya aku mengatakan hal yang berbeda.)"
+info,produce_communication_cheers/400400100013.json,,
+Translator,Toiski,,

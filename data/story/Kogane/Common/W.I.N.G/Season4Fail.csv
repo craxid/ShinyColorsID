@@ -1,0 +1,50 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,Begitu ya... Jadi kita tidak bisa ikut serta.
+7901001080010,はづき,"……不参加って連絡が来たとき、
+聞き間違いかと思いました","...Waktu menerima pemberitahuan diskualifikasi,
+aku sempat berpikir pasti ada kesalahan."
+7901001080020,はづき,"私には、どうして彼女が参加できないのか
+ちっともわかりません……！","Aku sama sekali tidak tahu kenapa dia tidak bisa
+ikut serta!"
+7902001080010,社長,"その気持ちはわかるが……これが結果なんだ
+受け入れるより他にあるまい","Aku mengerti perasaanmu, tapi... itulah hasilnya.
+Kita hanya bisa menerimanya apa adanya."
+7901001080030,はづき,"……私、きっとあの子のファンだったんですね
+だからこの結果が、悔しくてたまらないんです……","...Aku baru sadar kalau aku ternyata penggemar beratnya,
+makanya aku sangat kecewa mendengar hasilnya..."
+0000000000000,プロデューサー,"俺もです。彼女のプロデューサーである俺自身が、
+誰よりも彼女のファンでしたから","Aku merasakan hal yang sama. Sebagai produsernya, aku juga
+penggemar terbesarnya."
+0000000000000,プロデューサー,"……社長
+俺、彼女に会いに行ってきます","...Presiden.
+Aku akan menemuinya sekarang."
+7902001080020,社長,ああ、そうするといい,"Ya, sebaiknya begitu."
+0000000000000,プロデューサー,"残念だが……『W.I.N.G.』には出場できなかった
+せっかくここまで来れたのにな……","Sayang sekali... tapi kamu tidak akan ikut serta di
+W.I.N.G.. Padahal kamu sudah bekerja keras sampai
+di sini..."
+7004001080010,恋鐘,"ちょ、プロデューサー
+そげん落ち込まんとってよ","Hei, Produser.
+Jangan kelihatan sedih begitu. "
+7004001080020,恋鐘,"プロデューサーば先に落ち込まれたら
+うちが落ち込めんばいー","Kalau kamu murung begitu, aku juga jadi ikut
+murung!"
+0000000000000,プロデューサー,"すまない……
+俺よりも恋鐘の方が悔しいはずだもんな","Maaf... Aku tahu kamu pasti lebih frustrasi daripada
+aku sekarang. "
+7004001080030,恋鐘,"だから謝らんとってよ！
+それにさっきのは冗談やけん。うち、落ち込む気はないよ","Jangan minta maaf! Tadi itu cuma bercanda, aku sama sekali
+nggak sedih!"
+7004001080040,恋鐘,確かに、選考落ちたんは残念やし悔しいよ……,Memang sayang aku gagal di babak penyisihan...
+7004001080050,恋鐘,"けど、これで落ち込むんはうちらしくないけん！
+ファンのみんなもそんなうち見たくないばい！","Tapi ini bukan saatnya bersedih soal itu!
+Penggemarku juga nggak mau melihatku seperti itu!"
+0000000000000,プロデューサー,"……そうだな
+恋鐘の言う通りだ","...Ya.
+Kamu benar soal itu."
+7004001080060,恋鐘,やけん、うちは落ち込まんよー,Makanya aku nggak akan murung!
+7004001080070,恋鐘,"だって、もう少しで次の景色が見えるんやもん……
+なら、進むしかないばい！","Karena aku masih ingin melihat apa yang ada di depanku...
+Jadi tidak ada pilihan selain terus maju!"
+info,produce_events/700400108.json,,
+Translator,Tatami+Pluie(Proofread),,

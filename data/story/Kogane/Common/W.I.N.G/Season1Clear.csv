@@ -1,0 +1,58 @@
+id,name,text,trans
+0000000000000,プロデューサー,"一次審査に通ったぞ！
+やったな、恋鐘","Kamu lolos babak pertama!
+Kamu berhasil, Kogane!"
+7004001010010,恋鐘,"おお、そかそか
+ま、うちなら当然やね～","Oh, begitu, begitu.
+Yah, ini aku yang kita bicarakan～"
+0000000000000,プロデューサー,"……意外とあっさりだな
+もっと喜ぶと思ってたけど","Kamu menerima kabar itu dengan santai sekali,
+kupikir kamu akan lebih senang."
+7004001010020,恋鐘,"いやいや、だってまだ一次審査よ？
+序盤も序盤やもん","Tidak tidak, ini baru babak pertama, kan?
+Ini masih awal banget."
+7004001010030,恋鐘,ならうちが通って当たり前やろ？,Jadi bukankah sudah jelas aku akan lolos?
+0000000000000,プロデューサー,通って当たり前って……すごい自信だな……,"""Sudah jelas aku akan lolos.."" 
+Percaya diri sekali kamu..."
+7004001010040,恋鐘,"当然よー
+なにせ、うちは天才やけんね！","Pasti dong!
+""Kenapa?"", katamu. Karena aku seorang jenius!"
+7004001010050,恋鐘,"やから、一次審査に通ったくらいじゃー
+そんな大はしゃぎはせんよー","Makanya, hal seperti lolos babak pertama...
+Bukan masalah besarー"
+0000000000000,プロデューサー,おお、なるほどな……,"Oh, begitu..."
+7004001010060,恋鐘,"それにプロデューサーも
+まだそこまで喜ばんでもいいっちゃよ",Makanya kamu jangan terlalu bersemangat dulu.
+7004001010070,恋鐘,"なにせ
+うちのホントのすごさがわかるのはこれからたい！","Karena kamu baru mulai melihat betapa
+luar biasanya bakatku!"
+7004001010080,恋鐘,"この調子で二次と三次もあっさり通って
+『W.I.N.G.』への出場も決める……","Kalau aku terus begini dan lolos babak kedua dan ketiga dengan
+cepat, lalu lolos kualifikasi W.I.N.G..."
+7004001010090,恋鐘,"そんで、そのまま優勝して
+あっという間に『W.I.N.G.』を制覇しちゃるけんね！","Dan aku akan memenangkannya juga!
+Aku akan menguasai W.I.N.G dalam sekejap!"
+7004001010100,恋鐘,喜ぶならその時に目いっぱい喜ぶといいばい！,Kalau begitu kamu bisa merayakan sepuasnya!
+0000000000000,プロデューサー,"（そう簡単に上手くはいかないと思うが……
+けど、こういうところは恋鐘らしいな）","(Kurasa tidak akan berjalan semulus rencananya...
+tapi, cara berpikir seperti ini sangat khas dirinya)"
+0000000000000,プロデューサー,"はは、それは頼もしいな
+期待してるぞ","Haha, itu menenangkan.
+Kalau begitu aku menaruh harapan besar padamu."
+7004001010110,恋鐘,"んふふ～
+まぁ、うちにまかしとってー","Hmm～
+Yah, serahkan saja semuanya padakuー"
+7004001010120,恋鐘,"すぐにプロデューサーを
+ナンバー１アイドルのプロデューサーにしちゃるけんね！",Aku akan menjadikanmu produser nomor satu dalam waktu singkat!
+0000000000000,プロデューサー,"（まだ未熟なところはあるが
+けど、これからまだまだ恋鐘は輝いていけるはずだ）","(Meski dia masih belum berpengalaman dalam banyak hal, 
+aku yakin Kogane tetap bisa bersinar)"
+0000000000000,プロデューサー,"わかった。その時が来るのを楽しみにしているよ
+そのために俺も恋鐘を精一杯サポートするからな","Oke. Aku menantikan hari itu tiba.
+Itulah kenapa aku akan berusaha sebaik mungkin untuk mendukungmu
+dan mewujudkannya."
+7004001010130,恋鐘,"うん！　よろしゅうねー
+プロデューサー！","Iya! Ayo kita berusaha sebaik mungkin.
+Produser!"
+info,produce_events/700400101.json,,
+Translator,Tatami+Pluie(Proofread),,

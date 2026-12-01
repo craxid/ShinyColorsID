@@ -1,0 +1,49 @@
+id,name,text,trans
+7901001040010,はづき,"残念ですね……。一次審査を突破できたんですし、
+この調子で、と思ったんですけど","Sayang sekali... Dia tampil sangat baik di babak pertama
+sampai-sampai kupikir dia akan terus melaju, tapi..."
+7901001040020,はづき,現実は、なかなか厳しいですね……,Kenyataan lebih keras dari yang diduga...
+7902001040010,社長,"しかし、新人アイドルと新人プロデューサーにしては、
+悪くない結果だった","Tapi, mengingat kamu seorang produser baru yang melatih
+idol baru, kurasa kamu bisa saja berbuat jauh lebih buruk."
+0000000000000,プロデューサー,"でも、まだまだ先にも行けたと思うんです
+俺にもっと力があれば……！","Tapi kukira kita bisa melangkah lebih jauh... 
+Aku tidak bisa berbuat cukup banyak untuknya...!"
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Saya menghargai apa yang kamu capai, tapi saya tidak
+tertarik mendengar keluhan dan alasanmu."
+7902001040030,社長,"力が足りないのなら、彼女とともに
+これから成長していけばいいだけのことだ","Kalau kamu tidak bisa membawanya lebih jauh, itu berarti
+kalian berdua masih harus berkembang."
+0000000000000,プロデューサー,"……そうですね
+彼女に、会いに行ってきます",...Kamu benar. Aku akan pergi berbicara dengannya.
+7902001040040,社長,ああ、行ってこい,Mm. Sampai jumpa lagi.
+0000000000000,プロデューサー,"残念だが、二次審査の結果……
+通過はできなかった……","Sayangnya, hasil babak kedua...
+Berakhir dengan kegagalan kami..."
+7004001040010,恋鐘,"え……？
+うそ、本当に？","Hah...?
+Tidak mungkin, serius?"
+7004001040020,恋鐘,"うちが……そっか……
+絶対受かる思てたばってん……ダメやったんか……","Jadi aku gagal... Begitu ya... 
+Padahal aku kira aku bakal berhasil... Ternyata aku masih kurang..."
+0000000000000,プロデューサー,確かに今回の結果は残念だった……,Memang benar hasil kita mengecewakan...
+0000000000000,プロデューサー,"けど、ステージを見ていてはっきりわかったんだ
+恋鐘は前よりも成長してきてる","Tapi, aku bisa tahu kamu benar-benar sudah berkembang sejak
+kita mulai dengan melihat penampilan panggungmu."
+0000000000000,プロデューサー,"歌や踊りも上手くなってきてるし
+何よりミスしてからのフォローが上手くなった","Kamu makin bagus dalam menyanyi dan menari,
+dan yang lebih penting, kamu bisa pulih dengan cepat
+dari kesalahanmu."
+0000000000000,プロデューサー,だから恋鐘の成長は、俺が保証するよ,"Itulah kenapa aku bisa bilang dengan yakin bahwa kamu
+sudah menempuh perjalanan jauh."
+7004001040030,恋鐘,"そっか
+うち、成長しちょるか……","Begitu ya.
+Jadi aku memang sudah berkembang..."
+7004001040040,恋鐘,"うん、プロデューサーがそういうならきっとそうやんね！
+うち、なんか元気出てきたばい！","Iya, itu pasti benar kalau kamu yang bilang.
+Aku sudah agak bersemangat sekarang."
+7004001040050,恋鐘,"よーし！　もーっと成長して
+プロデューサーを驚かせちゃるばい！","Oke! Aku akan terus berkembang,
+dan membuatmu sangat terkejut!"
+info,produce_events/700400104.json,,
+Translator,Tatami+Pluie(Proofread),,

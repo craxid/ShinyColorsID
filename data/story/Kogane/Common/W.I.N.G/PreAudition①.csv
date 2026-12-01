@@ -1,0 +1,24 @@
+id,name,text,trans
+4004001000110010,恋鐘,"よーっし！
+やるからには全力でやるけんね！","Baiklah!
+Karena aku sudah berangkat, aku akan habis-habisan!"
+0000000000000,プロデューサー,"（今日の恋鐘はやる気に満ちているな……
+よし、プロデューサーとして背中を押すぞ）","(Kogane sedang bersemangat sekali hari ini...
+Oke, sebagai produsernya aku tinggal memberinya sedikit dorongan."
+select,,思いっきりいけ,Kerja habis-habisan.
+select,,落ち着いていこう,Tenang dulu.
+select,,失敗しないようにな,Usahakan jangan gagal.
+4004001000110020,恋鐘,"うん！　うち、ばりばりアピールしてくるけん！
+じゃあ、行ってくるばい！　プロデューサー！","Yup! Aku akan menunjukkan yang terbaik dari diriku!
+Kalau begitu, aku berangkat! Produser!"
+0000000000000,プロデューサー,（よし、この勢いなら大丈夫そうだな）,"(Bagus, momentum ini akan membawanya sampai akhir.)"
+4004001000110030,恋鐘,"うち、そんなに緊張して見えると？
+ちょっとドキドキするけど、大丈夫ばい！","Apa aku kelihatan gugup begitu?
+Jantungku agak berdebar, tapi aku baik-baik saja!"
+0000000000000,プロデューサー,（よし、そこまで気負っていないようだな）,"(Oke, sepertinya dia tidak terlalu gelisah.)"
+4004001000110040,恋鐘,"プロデューサーは心配性やね
+それとも……うちのこと、信用してなかと……？","Produser, kamu khawatiran banget sih.
+Atau kamu tidak percaya padaku...?"
+0000000000000,プロデューサー,（しまった、もう少し信用してあげれば良かったな……）,"(Sial, seharusnya aku lebih percaya padanya...)"
+info,produce_communication_cheers/400400100011.json,,
+Translator,Toiski,,

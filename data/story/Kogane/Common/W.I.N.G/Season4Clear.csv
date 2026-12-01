@@ -1,0 +1,58 @@
+id,name,text,trans
+0000000000000,プロデューサー,"恋鐘！
+『W.I.N.G.』への出場が決まったぞ！","Kogane!
+Kamu terpilih untuk mengikuti W.I.N.G.!"
+7004001070010,恋鐘,"ほ、ホントに！？
+うち、『W.I.N.G.』に出場できるん！？","S-serius!?
+Aku bisa masuk W.I.N.G.!?"
+0000000000000,プロデューサー,"ああ
+間違いない、ちゃんと通知もきてる","Iya.
+Tanpa diragukan lagi, pemberitahuannya sudah datang."
+7004001070020,恋鐘,"本当だ……
+プロデューサー、うち……うち……","Ini benar...
+Produser, aku... aku..."
+7004001070030,恋鐘,やっ……たー！！,H-ASIK BANGETー!!
+0000000000000,プロデューサー,"ああ、やったな！
+俺も恋鐘と一緒にここまでこれて嬉しいよ","Iya, kamu berhasil!
+Aku sangat senang kita sudah sampai sejauh ini."
+0000000000000,プロデューサー,"最初のころはやる気が空回りすることもあったが
+今では逆にそれを武器にできてる","Kamu terlalu banyak mencurahkan usaha pada hal-hal yang salah
+saat kita mulai, tapi sekarang energi itu sudah menjadi
+senjata yang kuat."
+0000000000000,プロデューサー,"何があっても元気で諦めなかった恋鐘だからこそ
+ここまで来れたんだ","Kita berhasil sampai di sini sekarang karena kamu tidak pernah
+goyah, apa pun rintangannya."
+0000000000000,プロデューサー,"おめでとう、恋鐘！
+大したもんだ","Selamat, Kogane!
+Kamu luar biasa."
+7004001070040,恋鐘,えへへ～、ありがとー!,"Ehehe, makasih!"
+7004001070050,恋鐘,けど、大したもんなんはうちだけじゃなかよ,Tapi bukan cuma aku yang luar biasa.
+7004001070060,恋鐘,"プロデューサーがうちの全力に
+全力でついてきてくれたから……","Kamu selalu berusaha sebaik mungkin untuk mendukungku, 
+Produser. Kamu terus mengikutiku bahkan saat aku
+tampil habis-habisan..."
+7004001070070,恋鐘,"ううん……うちの隣でいつも応援してくれたから
+ここまで来れたばい！","Bukan, justru karena kamu tetap di sisiku dengan
+dorongan semangatlah aku bisa mencapai semua ini!"
+7004001070080,恋鐘,"うちと二人三脚でここまできたプロデューサーも
+ばり大したもんたい！","Fakta bahwa kita pasangan yang hebat berarti kamu
+juga luar biasa banget, Produser!"
+0000000000000,プロデューサー,はは、ありがとう、恋鐘,"Terima kasih, Kogane."
+0000000000000,プロデューサー,"だけど、『W.I.N.G.』出場はゴールじゃない
+むしろここからが新しいスタートだ","Tapi, sekadar masuk W.I.N.G. bukanlah tujuan akhir,
+melainkan awal dari titik awal yang baru."
+0000000000000,プロデューサー,ここからは、より一層気を引き締めないとな！,Kita harus membidik lebih tinggi mulai sekarang!
+7004001070090,恋鐘,"わかっとるよー！
+これから『W.I.N.G.』に向けて猛特訓して……","Aku paham!
+Ayo mulai latihan intensif kita untuk W.I.N.G...."
+7004001070100,恋鐘,"そして、目指すはただ一つ……
+優勝あるのみたい！","Dan satu-satunya tujuan kita adalah...
+memenangkan Grand Prix!"
+0000000000000,プロデューサー,"よし、その意気だ！
+一緒に頑張って優勝しような","Semangat yang bagus!
+Ayo kita berusaha sebaik mungkin untuk memenangkannya."
+7004001070110,恋鐘,"うん！　待っとってよ『W.I.N.G.』！
+うちとプロデューサーで絶対に優勝しちゃるけんねー！","Iya! Tunggu saja, W.I.N.G.! Aku dan Produserku
+pasti akan merebut juara pertama!"
+info,produce_events/700400107.json,,
+Translator,Tatami+Pluie(Proofread),,
