@@ -1,0 +1,69 @@
+id,name,text,trans
+0000000000000,プロデューサー,──お、メール来てるな……,"──Oh, ada email masuk……"
+0000000000000,プロデューサー,お……,Oh……
+0000000000000,プロデューサー,この間小糸が受けた\nオーディションの……,Ini soal audisi yang diikuti Koito kemarin……
+0000000000000,プロデューサー,────…………,────......
+2022004030010,小糸,……おはようございます,……Selamat pagi.
+0000000000000,プロデューサー,お、おう小糸！,"O-Oh, Koito!"
+2022004030020,小糸,あ……ぷ、プロデューサーさん\nいたんですね……,"Ah…… P-Produser-san ada di sini, ya……"
+0000000000000,プロデューサー,ああ……,Iya……
+2022004030030,小糸,…………,......
+0000000000000,プロデューサー,小糸、\n元気が無いみたいだな,"Koito, kamu kelihatan tidak bersemangat."
+2022004030040,小糸,……えっ\nあ、す、すみません……,"……Eh? Ah, m-maaf……"
+0000000000000,プロデューサー,いや、謝ることは無いんだ\n……何かあったのか？,"Tidak, bukan hal yang perlu dimaafkan.
+……Ada apa?"
+2022004030050,小糸,…………\nしょ、小テストが返ってきたんです,…………K-Kuis kecilku sudah dikembalikan.
+0000000000000,プロデューサー,……うん,……Hmm.
+2022004030060,小糸,でも、解答欄がひとつ\nずれてたみたいで……,"Tapi, kolom jawabanku sepertinya bergeser satu……"
+0000000000000,プロデューサー,ああ……\nなるほどな,Ah…… pantas saja.
+2022004030070,小糸,わたし……全部、\nちゃんとしなきゃなのに……,Padahal aku…… harus bisa mengerjakan semuanya dengan benar……
+2022004030080,小糸,──そ、それより,──L-Lebih penting lagi.
+2022004030090,小糸,ぷ、プロデューサーさんこそ\nなんだか、元気ないんじゃないですか……！,"P-Produser-san sendiri kelihatannya juga sedang lesu, ya……!"
+0000000000000,プロデューサー,…………\n──小糸、実はさ,"…………
+──Koito, sebenarnya……"
+0000000000000,プロデューサー,この間受けてもらったオーディション\n今日結果が来たんだ,"Hasil audisi yang kamu ikuti kemarin
+sudah datang hari ini."
+2022004030100,小糸,…………！,…………!
+0000000000000,プロデューサー,……今回は、合格できなかった,"……Kali ini, kamu belum berhasil lolos."
+2022004030110,小糸,あ…………\nそう、ですか……,"Ah…………
+B-Begitu, ya……"
+0000000000000,プロデューサー,…………うん,…………Iya.
+2022004030120,小糸,え、えっと……\nごめんなさい、プロデューサーさん,"E-Ehm…… maafkan aku, Produser-san."
+2022004030130,小糸,わ、わたし、なんにも\n上手くできてないですね……,"A-Aku memang tidak bisa apa-apa dengan benar, ya……"
+0000000000000,プロデューサー,いや、小糸は悪くないよ,"Tidak, Koito tidak salah."
+0000000000000,プロデューサー,小糸はまだこの仕事を始めたばかりで\n慣れないことも多いだろうし,"Kamu baru memulai pekerjaan ini,
+jadi wajar masih banyak yang belum terbiasa."
+0000000000000,プロデューサー,仕事だけじゃなくて、学校との両立も大変なのに\n上手くサポートできなくて悪い,"Bukan cuma pekerjaan, menyeimbangkannya dengan sekolah pun berat,
+maaf aku tidak bisa mendukungmu dengan baik."
+0000000000000,プロデューサー,……でも、最初のうちはなかなか\n上手くいかないのが普通だし、当然なんだ,"……Tapi, pada awalnya memang biasa kalau
+semuanya belum berjalan lancar, itu wajar."
+2022004030140,小糸,……じゃあ、そのうち\n上手くいくんでしょうか,"……Kalau begitu, suatu hari nanti aku bisa jadi lebih baik?"
+2022004030150,小糸,わたし、いつになったら……,Kapan aku bisa……
+0000000000000,プロデューサー,…………！,…………!
+2022004030160,小糸,あ……\nご、ごめんなさい、そうじゃ、なくて……,"Ah…… m-maaf, bukan begitu maksudku……"
+2022004030170,小糸,え、えへへ……\nだめだめですね、わたし,"E-Ehehe…… aku memang tidak berguna, ya."
+2022004030180,小糸,──上手くいかないなぁ……,"──Tidak ada yang berjalan lancar, ya……"
+select,,小糸はこれからだ,"Perjalananmu baru
+saja dimulai."
+select,,一緒に乗り越えよう,"Ayo kita hadapi
+bersama-sama."
+select,,上手くいくよ,Kamu pasti bisa.
+0000000000000,プロデューサー,それから俺も\nプロデューサーとしてまだまだだから,Aku pun sebagai Produser masih jauh dari sempurna.
+2022004030190,小糸,プロデューサーさん……,Produser-san……
+0000000000000,プロデューサー,頑張って、それでだめなときはまた\nこうやって話そう,"Berusahalah, dan saat gagal,
+kita bicara lagi seperti ini."
+2022004030200,小糸,…………！\n……はい,"…………!
+……Baik."
+0000000000000,プロデューサー,これからもたぶん\n何も上手くいかない日もある,"Ke depan, mungkin masih akan ada hari
+di mana tidak ada yang berjalan baik."
+2022004030210,小糸,…………はい……,…………Iya……
+0000000000000,プロデューサー,それでもその先で\n全部が上手くいく日が絶対に来るよ,"Meski begitu, suatu hari nanti pasti datang saat
+semuanya berjalan lancar untukmu."
+2022004030220,小糸,ぜ、絶対に……？,P-Pasti……?
+0000000000000,プロデューサー,おう、絶対だ,"Ya, pasti."
+0000000000000,プロデューサー,小糸は上手くいく,"Kamu pasti akan baik-baik saja, Koito."
+2022004030230,小糸,……そうでしょうか……,……Benarkah begitu……?
+0000000000000,プロデューサー,上手くいかなかったことも全部\n無駄にはならない,Hal-hal yang tidak berjalan lancar pun tidak akan sia-sia.
+0000000000000,プロデューサー,上手くいくために、全部必要なんだよ,Semua itu diperlukan agar kamu bisa berhasil.
+info,produce_events/202200403.json,,
+Translator,,,

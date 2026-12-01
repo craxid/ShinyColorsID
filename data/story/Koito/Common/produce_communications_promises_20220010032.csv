@@ -1,0 +1,10 @@
+id,name,text,trans
+202200100320010,小糸,"プロデューサーさん、わ、わたし……！
+もっと上手く踊れるように頑張りたいので……","Produser-san, a-aku……! Aku ingin berusaha supaya bisa menari lebih baik, jadi……"
+202200100320020,小糸,二週間後にダンスレッスンしてもいいですか……！,Bolehkah aku mengikuti Latihan Dance dua minggu lagi……!
+select,,いいよ,Boleh.
+select,,ごめん,Maaf.
+202200100990010,小糸,あ、ありがとうございます……！,"A, terima kasih……!"
+202200100990020,小糸,そ、そうですよね……！,B-Benar juga……!
+info,produce_communications_promises/20220010032.json,,
+Translator,,,

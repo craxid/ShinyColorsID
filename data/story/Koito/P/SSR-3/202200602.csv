@@ -1,0 +1,137 @@
+id,name,text,trans
+0000000000000,プロデューサー,"────これ、
+挑戦してみないか、小糸","──Bagaimana kalau kita coba ini,
+Koito?"
+2022006020010,小糸,……？,...?
+0000000000000,プロデューサー,"小糸の得意なことが、
+活かせるんじゃないかと思うんだ","Kurasa ini sangat cocok dengan
+kelebihanmu."
+0000000000000,プロデューサー,もちろん、無理にとは言わないんだけど……,"Tapi tentu saja, aku tidak akan memaksamu!"
+2022006020020,小糸,……『高校生クエッション』……,...『Pertanyaan Anak SMA』...
+2022006020030,小糸,"これ、クイズ番組ですよね？
+見たことあります、テレビでやってるやつ……","Ini judul acara kuis itu, kan? 
+Aku pernah melihatnya di TV sebelumnya..."
+2022006020040,小糸,……これに出場するってことですか？,"...Maksudmu, aku akan berkompetisi di acara ini?"
+0000000000000,プロデューサー,"ああ、そうだ！　地上波の番組だし
+もしも出られればそれだけですごいことだよ","Benar! Ini acara TV kabel, jadi... kurasa ini akan jadi
+kesempatan bagus untuk membuat namamu dikenal!"
+2022006020050,小糸,…………！,......!
+2022006020060,小糸,"で、でも、これって確か３人くらいで
+チームを組むんじゃなかったですか？","T-Tapi, kalau tidak salah, bukankah seharusnya
+berkompetisi dalam tim bertiga...?"
+2022006020070,小糸,色々な高校の、クイズ部の子とかが……,"Bersama siswa lain, biasanya anggota
+klub kuis...?"
+0000000000000,プロデューサー,"ああ、番組には一般人の現役高校生たちも
+出演するよ","Benar, siswa dari berbagai sekolah umum
+juga akan hadir."
+2022006020080,小糸,"透ちゃんとか円香ちゃんとか
+雛菜ちゃんと出る……ってこと、ですかね……？","Jadi maksudmu... Toru-chan, Madoka-chan,
+atau Hinana-chan akan ikut bersamaku... kan?"
+2022006020090,小糸,チームとして……？,Sebagai satu tim...!
+0000000000000,プロデューサー,"ああ、いや！
+違うよ","Ah, tidak juga!"
+0000000000000,プロデューサー,それは『高校生チーム』の方だろ？,Itu kalau kamu berada di Tim Anak SMA!
+2022006020100,小糸,え……？,Hah...?
+0000000000000,プロデューサー,小糸はこっちの『芸能人チーム』の方だよ,"Kamu akan berada di Tim Selebritas, Koito!"
+2022006020110,小糸,げ、『芸能人チーム』……！,T-Tim Selebritas...!
+0000000000000,プロデューサー,"固定の解答者ゲスト何人かは
+もう決まってるらしいんだけどさ","Beberapa panelis tetap sudah
+terpilih, sepertinya."
+0000000000000,プロデューサー,"毎回、何人かは番組の事前試験で
+上位の人が出られる枠があるらしいんだ","Sebelum setiap acara, calon peserta harus
+mengikuti ujian. Siapa pun yang mendapat skor tertinggi akan merebut
+tempat terakhir!"
+0000000000000,プロデューサー,"ペーパーテスト形式の番組オーディションって
+ところだな！","Audisinya pada dasarnya hanya tes tertulis...
+hanya itu saja!"
+2022006020120,小糸,…………！,......!
+0000000000000,プロデューサー,"試験の範囲は義務教育で習うことの応用と雑学……
+って感じらしい","Ujiannya akan mencakup hal-hal yang sudah kamu pelajari sebagai bagian
+dari kurikulum wajib sekolah... begitu yang kudengar."
+0000000000000,プロデューサー,"一般常識的な知識と、
+ひらめきの力が必要……みたいだな","Sepertinya sebagian besar berbasis pengetahuan umum... 
+dan membutuhkan pemikiran intuitif..."
+0000000000000,プロデューサー,"これに向けて対策するってなると
+学校とか他のレッスンもあるしかなり大変だと思うけど","Aku paham mungkin sulit untuk mempersiapkan ini
+di atas pekerjaan sekolah dan Latihan rutin."
+0000000000000,プロデューサー,それでも──……,"Tapi tetap saja, a─..."
+2022006020130,小糸,やります……！,Akan kulakukan...!
+0000000000000,プロデューサー,…………！,......!
+2022006020140,小糸,"わたし、それ
+やりたいです……！","Aku......
+benar-benar ingin ikut...!"
+0000000000000,プロデューサー,……うん,"...Begitu, ya."
+select,,そう言うと思ったよ,Sudah kuduga.
+select,,"すぐ決めなくて
+いいんだぞ？","Kamu tidak harus
+memutuskan sekarang juga,
+lho?"
+select,,"やるからには
+優勝目指そう！","Kalau kita melakukan ini,
+ayo bidik kemenangan!"
+0000000000000,プロデューサー,だからほら……,Jadi kupikir...
+2022006020150,小糸,ぴぇ…………！,Pyeh...!
+0000000000000,プロデューサー,"参考になりそうなクイズの本
+集めてみたんだ……！","...Nih! Buku-buku kuis ini mungkin bisa membantu. 
+Aku sudah mengumpulkannya...!"
+2022006020160,小糸,す、すごいですね……！,W-Wah...!
+0000000000000,プロデューサー,"好きなもの、持っていってくれ
+俺も一緒に勉強して対策できればと思うんだ","Kalau ada yang kamu suka, silakan bawa
+pulang. Andai saja aku bisa belajar bersamamu..."
+2022006020170,小糸,"あ、ありがとうございます
+プロデューサーさん","T-Terima kasih banyak,
+Produser-san."
+2022006020180,小糸,………………,......
+0000000000000,プロデューサー,"どうだ？
+できそうか？","Bagaimana menurutmu? 
+Bisa dilakukan?"
+2022006020190,小糸,"……うん
+やります、わたし……","...Iya...
+Aku akan melakukan ini...!"
+2022006020200,小糸,出演してみせます……！,Akan kubuktikan aku bisa...!
+0000000000000,プロデューサー,…………！,......!
+2022006020210,小糸,"だから、よろしくお願いします
+プロデューサーさん","Jadi aku berharap bisa bekerja sama denganmu,
+Produser-san."
+0000000000000,プロデューサー,悪い話では無いんだけどさ,"Ini bukan ide yang buruk, tapi..."
+0000000000000,プロデューサー,"もしやるって決めたら
+小糸はすごく一生懸命取り組んでくれると思うから","Aku tahu kalau kamu memilih untuk melakukannya,
+tidak diragukan lagi kamu akan memberikan yang terbaik, Koito."
+0000000000000,プロデューサー,"……だからこそ
+ゆっくり考えてみてほしい","...Karena itu,
+aku ingin kamu meluangkan waktu untuk memutuskan."
+2022006020220,小糸,………………,......
+2022006020230,小糸,"明日になっても、きっと
+気持ちは変わってないと思います","Bahkan saat besok tiba,
+ aku tidak akan berubah pikiran."
+0000000000000,プロデューサー,……そうか,"...Begitu, ya."
+2022006020240,小糸,"だから、また明日も同じ様に
+お返事しにきます……！","Karena itu, aku akan memberikan jawaban yang sama persis
+besok...!"
+2022006020250,小糸,"わたし、それ
+やりたいです……って……！","Untuk menunjukkan padamu
+betapa aku ingin melakukan ini...!"
+2022006020260,小糸,"優勝って、出演して、さらに
+その中で一番……ってことですか……？","Menang itu maksudnya... bukan hanya kuisnya, tapi...
+menjadi yang terbaik di seluruh acara...?"
+0000000000000,プロデューサー,ああ、もちろん！,"Ya, tentu saja!"
+0000000000000,プロデューサー,"そのくらいの気持ちが無いと
+出演だって難しいかもしれない","Kalau kita tidak masuk dengan pola pikir seperti itu,
+keraguan mungkin akan mulai muncul."
+0000000000000,プロデューサー,それでも、できそうか？,"Meski begitu, bisakah kamu melakukannya?"
+2022006020270,小糸,…………！,......!
+2022006020280,小糸,"も、もちろんですよ……！
+当たり前じゃないですか","T-Tentu saja bisa...!
+Bukankah itu sudah jelas?"
+2022006020290,小糸,"そのくらい、全然
+よゆーなんですから……！","Hal seperti ini tidak akan jadi masalah bagiku! 
+Bukan masalah besar...!"
+0000000000000,プロデューサー,"はは、そうか
+余裕か","Hahaha.
+Bukan masalah besar, ya?"
+0000000000000,プロデューサー,"うん、その意気だ！
+頑張ろうな","Nah, itu semangatnya! 
+Ayo lakukan yang terbaik..."
+0000000000000,プロデューサー,一緒に,...bersama-sama!
+info,produce_events/202200602.json,,
+Translator,pyon,,
