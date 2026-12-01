@@ -1,0 +1,104 @@
+id,name,text,trans
+2023012020010,雛菜,"ほんとに？
+ほんとに、同じ……なの？","Benarkah?
+Apa benar-benar......sama?"
+2023012020020,雛菜,始まりと、終わりの数は……,Jumlah awal dan akhir...
+2023012020030,雛菜,同じ……,Sama...
+2023012020040,雛菜,"あれ……
+ここ、図書館……？","Hm......
+Hinana di, perpustakaan......?"
+2023012020050,雛菜,なんで、雛菜────,Kenapa Hinana────
+0000000000000,図書館司書,すみません、間もなく閉館時間になりますー,"Maaf mengganggu belajar Anda, tapi
+perpustakaan sebentar lagi tutup untuk hari iniー"
+2023012020060,雛菜,あ……はい～,Ah...... Baik～
+2023012020070,雛菜,"そうだ
+雛菜、受験勉強しに来たんだった","Oh, benar juga.
+Hinana ke sini untuk belajar buat ujian."
+2023012020080,雛菜,だって、明日は……,"Karena, besok......"
+2023012020090,雛菜,プロデューサーからだ……,"Oh, pesan dari Produser......"
+0000000000000,プロデューサー,"『大事な時にすまんな
+少し、話せるか？』","『Maaf menghubungimu di saat penting seperti ini.
+Bisa bicara sebentar?』"
+2023012020100,雛菜,『うん、わかった』,"『Iya, akan kutelepon』"
+2023012020110,雛菜,……くしゅん,......*bersin*
+2023012020120,雛菜,あ、もしもしプロデューサー？,"Ah, halo, Produser?"
+0000000000000,プロデューサー,"『おお、かけてくれてありがとうな
+明日は大事な日だし、手短に用件だけ言うな』","『Oh, hei, makasih sudah menelepon. Besok
+hari penting, jadi akan kusingkat saja』"
+2023012020130,雛菜,"うん～
+何～？",Iya～ Ada apa～?
+0000000000000,プロデューサー,"『雛菜が前から出たいって言ってた
+ファッションショーのオファーが来た』","『Fashion show yang sejak lama ingin kamu
+ikuti itu telah memberikan tawaran kepada kita』"
+0000000000000,プロデューサー,"『出演する予定だったモデルさんが、
+体調を崩してしまったらしいんだ』","『Katanya seorang model yang dijadwalkan
+tampil kebetulan jatuh sakit』"
+2023012020140,雛菜,それって、いつ～？,Pekerjaannya kapan～?
+0000000000000,プロデューサー,"『……明日だ。でも明日は受験だろ？
+雛菜の人生を決める大切な日だ』","『...Besok. Tapi kamu ujian, kan?
+Itu hari penting yang menentukan masa depan Hinana』"
+2023012020150,雛菜,……うん～、そうだね～,......Iya～ Memang～
+0000000000000,プロデューサー,『伝えようか、迷ったんだが────』,"『Aku sempat bimbang apakah harus
+memberitahumu atau tidak────』"
+0000000000000,プロデューサー,"『雛菜にとって、すごく大事な日だからこそ
+ちゃんと伝えておかないとって、思ったんだ』","『Tapi justru karena ini hari
+yang sangat penting bagimu,
+kupikir sebaiknya kuberitahukan dengan benar kepadamu』"
+2023012020160,雛菜,"あは～
+そうだね～……","Aha～
+Itu benar～......"
+2023012020170,雛菜,"ん～……
+明日、か～……","Hm～......
+Besok, ya～......"
+2023012020180,雛菜,"……
+雛菜、明日は受験する～！","......
+Hinana, akan ikut ujian besok～!"
+0000000000000,プロデューサー,"『そうか
+……後悔しないか？』","『Begitu ya.
+......Kamu tidak akan menyesal?』"
+2023012020190,雛菜,しないよ～,Tidak akan～
+2023012020200,雛菜,"ファッションショーも受験も明日にしかないけど
+楽しいこともしあわせ～なことも、終わらないから～！","Meski ujian dan fashion show sama-sama
+hanya ada besok, mengikuti ujian
+bukan berarti akhir dari hal-hal seru dan bahagia～ yang akan datang～!"
+0000000000000,プロデューサー,"『そうか、わかった
+明日、頑張れよ。応援してるからな』","『Begitu ya. Sekarang aku paham.
+Semoga berhasil besok. Aku mendukungmu』"
+2023012020210,雛菜,"うん～！
+雛菜、頑張る～！","Iya～!
+Hinana akan berusaha sebaik mungkin～!"
+2023012020220,雛菜,……,......*napas*
+2023012020230,雛菜,家帰ったら、もうちょっと頑張ろう～！,"Sampai rumah, Hinana akan belajar sedikit lagi～!"
+2023012020240,雛菜,……まだかな～,"......Dia belum datang, ya～"
+2023012020250,雛菜,あっ……,Ah......
+0000000000000,プロデューサー,"すまん、雛菜
+待たせたな","Maaf membuatmu menunggu, Hinana."
+2023012020260,雛菜,"ううん～
+雛菜もさっき来たとこ～","Tidak apa-apa～
+Hinana juga baru sampai～"
+0000000000000,プロデューサー,それじゃ、行くか,"Kalau begitu, kita berangkat?"
+2023012020270,雛菜,うん～！,Iya～!
+0000000000000,プロデューサー,分かってると思うけど、今日の予定をおさらいしておくな,"Kamu seharusnya sudah tahu, tapi akan
+kuingatkan lagi rencana hari ini......"
+2023012020280,雛菜,"はい～！
+お願いします～！","Siap～!
+Silakan～!"
+0000000000000,プロデューサー,"まずは化粧品メーカーの広告担当さんと顔合わせして……
+その後は、来月行われるファッションショーの打ち合わせだ","Pertama kita mampir dan memperkenalkan diri ke manajer periklanan
+perusahaan kosmetik. Lalu, kita
+rapat soal fashion show bulan depan."
+2023012020290,雛菜,"やは～！
+雛菜、すっごく楽しみ～！","Yaha～!
+Hinana super tidak sabar～!"
+0000000000000,プロデューサー,そうだな、俺も楽しみだ,Iya. Aku juga.
+0000000000000,プロデューサー,"きっと今日も、
+楽しいことと幸せなことばかりの１日になるな","Aku yakin hari ini akan jadi hari lain
+yang penuh hal-hal seru dan bahagia."
+2023012020300,雛菜,"うん～！
+雛菜もそう思う～！","Iya～!
+Hinana juga berpikir begitu～!"
+0000000000000,プロデューサー,"ははっ
+それじゃ、出発だ","Haha.
+Baiklah, ayo berangkat."
+info,produce_events/202301202.json,,
+Translator,Mycstea,,

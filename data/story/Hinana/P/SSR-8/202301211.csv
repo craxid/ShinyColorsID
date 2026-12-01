@@ -1,0 +1,77 @@
+id,name,text,trans
+2023012110010,雛菜,『始まりと終わりの数は同じ』,『Jumlah awal dan akhir itu sama』
+2023012110020,雛菜,……同じかもしれないけど、同じじゃないかもしれない,"......Mungkin sama, tapi mungkin juga tidak"
+2023012110030,雛菜,…………,.........*napas*
+0000000000000,雑誌記者,……それでは、本日もよろしくお願いします,"......Jadi mari kita mulai wawancaranya, ya?"
+2023012110031,雛菜＆プロデューサー,よろしくお願いします……！,Silakan......!
+0000000000000,雑誌記者,"今回はですね……あらかじめ私共の方で
+市川さんへの質問を募集いたしました","Untuk hari ini...... Kami sebenarnya sudah mengumpulkan
+beberapa pertanyaan untuk Ichikawa-san sebelumnya."
+0000000000000,雑誌記者,"それに答えていただく形で、
+取材を進めていけたらと思っています","Kami ingin melakukan wawancara ini dengan
+cara menjawab pertanyaan-pertanyaan tersebut."
+2023012110040,雛菜,はい～、了解です～！,Siap～Paham～!
+0000000000000,雑誌記者,それでは、早速ひとつめの質問なんですが……,Dan untuk pertanyaan pertama......
+0000000000000,雑誌記者,"──次が最後の質問ですね
+最近見た印象的な夢はありますか？","──Dan ini pertanyaan terakhir.
+Apa kamu punya mimpi yang berkesan belakangan ini?"
+2023012110050,雛菜,ん～……,Hm～......
+2023012110060,雛菜,"はい、見ました～！
+雛菜が大学生になってる夢です～！","Iya, ada～!
+Hinana bermimpi jadi mahasiswa～!"
+0000000000000,雑誌記者,"そうですか……！
+少し先の未来を夢でご覧になったんですね","Wah, benarkah......!
+Itu mimpi tentang dirimu beberapa tahun lagi, ya."
+2023012110070,雛菜,"あは～
+そうですね～！","Aha～
+Betul～!"
+0000000000000,雑誌記者,夢の中の市川さんは、どういった様子でしたか？,"Seperti apa penampilanmu, dalam mimpimu itu?"
+2023012110080,雛菜,"なんにも変わってなかったです～
+楽しくお仕事してました～！","Tidak ada yang berubah dariku～
+Aku bersenang-senang sekali bekerja～!"
+0000000000000,雑誌記者,ご覧になったその夢を、現実にしたいと思いますか？,"Apa kamu ingin apa yang kamu lihat
+dalam mimpi itu jadi kenyataan?"
+2023012110090,雛菜,"……ん～
+そうですね～","......Hm～
+Soal itu～"
+2023012110100,雛菜,"夢の中の雛菜、すっごく楽しそうだったので
+そういう未来もいいな～って、思いました～！","Hinana dalam mimpiku, kelihatan bersenang-senang
+sekali. Jadi kupikir masa
+depan seperti itu, juga bagus～!"
+0000000000000,プロデューサー,……なぁ、雛菜,"......Hei, Hinana."
+2023012110110,雛菜,ん～？,Hm～?
+0000000000000,プロデューサー,"夢の中でも雛菜はアイドルで、
+俺は雛菜のプロデューサーだったか？","Kalau Hinana masih jadi idol dalam
+mimpimu, apa aku masih jadi produsermu?"
+2023012110120,雛菜,うん～！,Iya～!
+2023012110130,雛菜,"雛菜はアイドルで
+プロデューサーもプロデューサーだった～！","Hinana idol, dan Produser adalah produsernya～!"
+0000000000000,プロデューサー,そうか……,Begitu ya......
+2023012110140,雛菜,今日見る夢は、また全然違うかもしれないし,"Yah, mimpi yang Hinana lihat hari ini,
+mungkin mimpi yang sama sekali berbeda,"
+2023012110150,雛菜,"今思ってる未来と、
+ほんとの未来は違うかもしれないけど……","Belum lagi masa depan yang kubayangkan sekarang,
+mungkin berbeda dari masa depan yang akan datang..."
+2023012110160,雛菜,雛菜なら、絶対ぜんぶ楽しくできると思う～！,"Tapi kalau itu masa depan Hinana,
+aku yakin semuanya akan seru～!"
+0000000000000,プロデューサー,ははっ、そうだな,"Haha, benar."
+2023012110170,雛菜,"（どっちか選ばないといけないって時が来ても
+……雛菜は、雛菜）","(Bahkan kalau tiba saatnya Hinana harus membuat keputusan
+untuk masa depannya...... Hinana akan selalu jadi Hinana)"
+2023012110180,雛菜,"（楽しいこととしあわせなことは……
+ちゃんと────）","(Hal-hal yang seru, dan hal-hal yang bahagia...... Hinana pasti────)"
+0000000000000,プロデューサー,どうした、雛菜？,"Kamu tidak apa-apa, Hinana?"
+2023012110190,雛菜,へ～？,Hah～?
+0000000000000,プロデューサー,"ああ、いや……
+なんだか、珍しくぼーっとしてるなって、思って────","Ah, bukan......
+Jarang melihatmu melamun, memikirkan────"
+0000000000000,プロデューサー,もしかして、疲れてるか？,"Apa kamu, mungkin, lelah?"
+2023012110200,雛菜,"ううん～！
+次のお仕事も楽しみだな～って、思ってただけ～！","Sama sekali tidak～!
+Hinana hanya super tidak sabar menunggu
+pekerjaan berikutnya～, itu saja!"
+0000000000000,プロデューサー,"そうか……
+ああ、俺も楽しみだ","Begitu ya......
+Iya, aku juga. Aku juga..."
+info,produce_events/202301211.json,,
+Translator,Mycstea,,
