@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,"そういえば、雛菜は
+透も円香のことも『先輩』呼びだよな","Ngomong-ngomong, Hinana memanggil Toru dan
+Madoka 'senpai'."
+0000000000000,プロデューサー,"小糸は『ちゃん』付けなのに
+どうしてかと思ってさ","Tapi kau memakai 'chan' untuk Koito. Aku penasaran
+kenapa."
+1023001001310010,雛菜,"雛菜は中学から『先輩』呼びだけど～
+小糸ちゃんは別の中学校だったから～",Hinana sudah memanggil 'senpai' sejak SMP kok～ Dan Koito-chan bersekolah di SMP yang berbeda～
+1023001001310020,雛菜,"え～、なんかだめだった～？
+変えたほうがいいとか～？","Eh～ Ada yang salah dengan itu～?
+Menurutmu aku harus mengubahnya～?"
+select,,"そのままでも
+いいと思う","Kurasa tidak apa-apa
+seperti itu."
+select,,"雛菜は
+どう思う？","Hinana sendiri
+bagaimana?"
+select,,"呼び方なんて
+なんでもいい","Kau boleh memanggil
+mereka apa saja."
+1023001001310030,雛菜,そうだよね～～～？,Kau berpikir begitu～?
+1023001001310040,雛菜,"透先輩のこと『先輩』って言えるの
+雛菜の特権だもん～♡",Bisa memanggil Toru-senpai 'senpai' itu hak istimewa Hinana～♡
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1023001001310050,雛菜,"ん～……
+今すぐ変えろって言われても無理だしね～？",Hmm～... Mengubah cara bicara Hinana sekarang juga terlalu sulit kan～?
+1023001001310060,雛菜,雛菜は今がいちばんいいな～,Hinana paling baik seperti sekarang～
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya berjalan lumayan.)"
+1023001001310070,雛菜,"え～？
+じゃあプロデューサーちゃん？","Eh～? Kalau begitu, Produser-chan?"
+1023001001310080,雛菜,"プロデューサーくん～？
+プロデューサー先輩～～～？","Produser-kun～?
+Produser-senpai～?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/102300100131.json,,
+Translator,Batsu,,

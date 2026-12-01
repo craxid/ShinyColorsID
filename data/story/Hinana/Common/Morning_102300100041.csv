@@ -1,0 +1,31 @@
+id,name,text,trans
+1023001000410010,雛菜,"……ね、プロデューサー
+しあわせって何色だと思いますか～？","...Hei, Produser, menurutmu apa warna
+kebahagiaan～?"
+0000000000000,プロデューサー,幸せの色か……,"Warna kebahagiaan, ya..."
+1023001000410020,雛菜,やっぱり雛菜みたいな色なのかな～,Pasti warnanya seperti Hinana ya～
+0000000000000,プロデューサー,はは、それじゃあ……,"Haha, kalau begitu..."
+select,,黄色とか,"Mungkin
+kuning"
+select,,白かな,"Mungkin
+putih"
+select,,"意外と
+黒とか","Tidak disangka
+malah hitam"
+1023001000410030,雛菜,"あ～！　それっぽいかも～！
+なんか、あったかい色～？","Ah! Mungkin seperti itu～!
+Seperti, warna yang sangat hangat～?"
+1023001000410040,雛菜,雛菜にぴったり～,Sangat cocok untuk Hinana～
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1023001000410050,雛菜,白か～……,"Putih, ya～..."
+1023001000410060,雛菜,"う～ん、まあ
+白も雛菜に似合わなくもないかな～","Hmm～, yah, putih mungkin juga tidak buruk
+untuk Hinana～"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya berjalan lumayan.)"
+1023001000410070,雛菜,黒～～～？,Hitam～～～?
+1023001000410080,雛菜,"ん～、そっか～……
+なんか、すごいかっこいいしあわせだね～","Hmm, begitu ya...
+Itu akan seperti, kebahagiaan yang sangat keren～"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/102300100041.json,,
+Translator,,,

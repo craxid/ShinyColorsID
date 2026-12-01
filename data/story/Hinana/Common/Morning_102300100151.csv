@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000,プロデューサー,"雛菜！
+おはよう！",Hinana! Pagi!
+1023001001510010,雛菜,"は～い♡
+おはようございます～！",Haai♡ Selamat pagi～!
+1023001001510020,雛菜,"プロデューサー、どうしたの～？
+今日、すっごく楽しそう～","Produser, ada apa～? Kau kelihatan sangat senang
+hari ini～"
+0000000000000,プロデューサー,"はは、今日も一日
+楽しくいこうと思ってさ！","Haha, aku berpikir akan bersenang-senang sepanjang hari ini!"
+select,,"そしたら
+幸せだろ？","Kalau begitu aku akan
+bahagia, ya?"
+select,,"雛菜を
+見習って！","Aku mengikuti
+contohmu!"
+select,,"午後まで
+もつかな……","Entah aku bisa
+mempertahankannya sampai
+sore..."
+1023001001510030,雛菜,"やは～♡
+そうだね～～～？",Yaha～♡ Benarkah～♡?
+1023001001510040,雛菜,"しあわせは、つくれる～～～！
+って感じだね～？","Maksudmu ""Kebahagiaan... bisa dibuat～!"" kan～?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1023001001510050,雛菜,"あは～♡
+じゃあ雛菜お手本しなきゃ～！",Aha～♡ Kalau begitu Hinana akan jadi teladanmu～!
+1023001001510060,雛菜,プロデューサー、見ててね～？,"Produser, perhatikan Hinana ya～?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya berjalan lumayan.)"
+1023001001510070,雛菜,"あは～
+プロデューサー面白い～",Aha～ Produser lucu～
+1023001001510080,雛菜,全然しあわせそうじゃないじゃん～～～,Itu sama sekali tidak terlihat seperti kebahagiaan～
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/102300100151.json,,
+Translator,Batsu,,

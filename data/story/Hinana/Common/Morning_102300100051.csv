@@ -1,0 +1,41 @@
+id,name,text,trans
+1023001000510010,雛菜,"あ～♡
+プロデューサー！","Ah～♡
+Produser!"
+0000000000000,プロデューサー,"おお、雛菜おはよう
+なんだかご機嫌だな","Oh, pagi, Hinana.
+Kau kelihatannya sedang senang."
+1023001000510020,雛菜,"あは～？
+わかりますか～？","Aha～?
+Kau bisa tahu～?"
+0000000000000,プロデューサー,ああ、何かいいことでも……,"Ah, kalau ada hal baik yang terjadi..."
+select,,"さては
+透だな","Pasti ini
+soal Toru"
+select,,"さては
+小糸だな","Pasti ini
+soal Koito"
+select,,"さては
+円香だな","Pasti ini
+soal Madoka"
+1023001000510030,雛菜,"え～！
+なんでわかったの～～～！？","Eh～!
+Bagaimana kau bisa tahu～!?"
+1023001000510040,雛菜,"今日は透先輩のお家に
+行くんだ～～～♡","Hari ini, Hinana akan pergi ke rumah Toru-senpai～♡"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1023001000510050,雛菜,"あは～、昨日小糸ちゃんに
+小テストのヤマ教えてもらったら～","Aha～, kemarin Koito-chan mengajari Hinana
+soal bocoran kuis kecil～"
+1023001000510060,雛菜,"満点だった～！
+すごいよね～？","Nilainya sempurna～!
+Hebat kan～?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya berjalan lumayan.)"
+1023001000510070,雛菜,"ん～……
+円香先輩には会ってないよ～？","Hmm～...
+Tapi Hinana belum bertemu Madoka-senpai lho～?"
+1023001000510080,雛菜,"なんで円香先輩だと
+思ったの～？",Kenapa kau pikir ini soal Madoka-senpai～?
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/102300100051.json,,
+Translator,,,

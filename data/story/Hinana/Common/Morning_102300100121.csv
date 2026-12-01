@@ -1,0 +1,39 @@
+id,name,text,trans
+1023001001210010,雛菜,"……ね、プロデューサー
+しあわせってどんな音だと思う～？","...Hei, Produser.
+Kira-kira suara seperti apa ya suara kebahagiaan itu～?"
+0000000000000,プロデューサー,"幸せの音か……
+難しいな","Suara kebahagiaan...
+Itu sulit."
+1023001001210020,雛菜,"ね～？
+いっぱいありすぎるもん～……","Kan～?
+Pilihannya terlalu banyak～..."
+0000000000000,プロデューサー,はは、それじゃあ……,"Haha, kalau begitu..."
+select,,雛菜の歌かな,"Suara nyanyian
+Hinana"
+select,,"電子レンジが
+鳴る音とか","Bunyi bel
+microwave"
+select,,"目覚ましの
+アラームとか","Bunyi jam
+weker"
+1023001001210030,雛菜,"へ～？
+雛菜、歌はそんなにだけど～……","Eh～?
+Tapi Hinana tidak begitu jago bernyanyi～..."
+1023001001210040,雛菜,"ん～、プロデューサーがそう言うなら
+ちょっと練習するね～？","Hmm～ Tapi kalau Produser bilang begitu, mungkin Hinana akan berlatih sedikit lebih keras～?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1023001001210050,雛菜,"あは～～～
+プロデューサー、すごい～！","Aha～
+Produser, itu luar biasa～!"
+1023001001210060,雛菜,"なんと今～チョコクッキー、チンしてる！
+プロデューサーにもあげるね～？","Hinana merasa ingin memanaskan kue cokelat di microwave sekarang!
+Produser, akan kuberi juga ya～"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya berjalan lumayan.)"
+1023001001210070,雛菜,え～～～！？,Eh～!
+1023001001210080,雛菜,"それは無い～～～
+それだけは無いよ～～～！","Itu bukan～
+Apa pun kecuali itu～!"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/102300100121.json,,
+Translator,,,

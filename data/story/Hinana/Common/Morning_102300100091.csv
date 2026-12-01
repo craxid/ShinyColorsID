@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,"雛菜、おはよう！
+なんだか眠そうだな……","Hinana, selamat pagi!
+Kau kelihatan agak mengantuk..."
+1023001000910010,雛菜,"プロデューサー、おはよう～
+すっごく眠いけど～……","Produser, pagi～
+Hinana sangat mengantuk sih～......"
+0000000000000,プロデューサー,"あ、コーヒーはどうだ？
+俺も今飲んでるけど、目が覚めるぞ","Ah, bagaimana dengan kopi?
+Aku sedang minum sekarang, dan itu membantuku terjaga."
+1023001000910020,雛菜,"ん～？
+じゃあそれ一口ちょうだい～","Hmm～?
+Kalau begitu, beri Hinana seteguk punyamu～"
+select,,"これは
+苦いぞ","Ini pahit
+lho"
+select,,"新しいの
+淹れるよ","Akan kutuangkan
+yang baru untukmu"
+select,,これはだめだ,"Itu tidak
+boleh"
+1023001000910030,雛菜,"ん～……
+じゃあ雛菜飲めないかも～","Hmm～......
+Kalau begitu Hinana mungkin tidak bisa meminumnya～"
+1023001000910040,雛菜,"砂糖と牛乳
+あるかな～？",Kira-kira kita punya gula dan susu tidak ya～?
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1023001000910050,雛菜,え～、いいの～～～？,"Eh～, tidak apa-apa～～～?"
+1023001000910060,雛菜,"じゃあコーヒーと砂糖と牛乳、
+３対３対４でお願いします～～～","Kalau begitu kopi, gula, dan susu,
+dengan perbandingan 3 banding 3 banding 4 ya～～～"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya berjalan lumayan.)"
+1023001000910070,雛菜,ん～、そっか,"Hmm～, begitu ya"
+1023001000910080,雛菜,"じゃあいいや～
+別のやつ飲む～……","Ya sudah deh～
+Aku minum yang lain saja～"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/102300100091.json,,
+Translator,,,

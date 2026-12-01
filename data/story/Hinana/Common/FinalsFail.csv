@@ -1,0 +1,15 @@
+id,name,text,trans
+6023001020010,雛菜,プロデューサー\n雛菜、負けちゃった～,"Produser, Hinana kalah～"
+0000000000000,プロデューサー,うん、そうだな……,"Iya, begitulah..."
+6023001020020,雛菜,ん～、ごめんね？\nプロデューサー,Hmm～ Maaf ya? Produser...
+0000000000000,プロデューサー,……雛菜が謝ることじゃないだろ？,...Kenapa kau yang minta maaf?
+6023001020030,雛菜,ん～、だってプロデューサー\n泣きそうでしょ～？,Hmm～ Soalnya Produser kelihatan seperti mau menangis～?
+0000000000000,プロデューサー,そ、そんなこと無いぞ……！,I-Itu sama sekali tidak benar...!
+6023001020040,雛菜,え～？　泣いてもいいのに～,Eh～? Padahal menangis itu tidak apa-apa lho～
+0000000000000,プロデューサー,雛菜こそ、もっと悔しがったり\n泣いたりしたっていいんだぞ……！,"Hinana-lah yang seharusnya merasa frustrasi sekarang.
+Menangis pun tidak apa-apa...!"
+6023001020050,雛菜,へ～？　なんで～？,Eh～? Kenapa harus begitu～?
+6023001020060,雛菜,楽しかったから、雛菜笑うよ\nまだ、終わったわけじゃないしね～？,"Itu menyenangkan, jadi Hinana akan tertawa saja～
+Ini belum berakhir, kan～?"
+info,produce_events/602300102.json,,
+Translator,,,

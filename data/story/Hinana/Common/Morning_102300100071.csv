@@ -1,0 +1,40 @@
+id,name,text,trans
+1023001000710010,雛菜,"ね～、プロデューサー、
+冷蔵庫のおやつ……","Hei Produser～
+Soal camilan di kulkas itu..."
+0000000000000,プロデューサー,"ああ、好きなのひとつ
+取っていいらしいぞ","Oh, kau boleh ambil satu yang kau suka."
+1023001000710020,雛菜,"雛菜、いちごも食べたいけど……
+チョコも食べたい～……","Hinana mau yang stroberi, tapi......
+yang cokelat juga mau～......"
+0000000000000,プロデューサー,はは、そうか,"Haha, begitu ya."
+select,,"俺の分も
+食べていいぞ","Kau boleh
+makan dua-duanya"
+select,,"半分こに
+するか？","Bagaimana kalau kita
+bagi dua?"
+select,,"ひとり
+ひとつだぞ","Satu orang
+satu ya"
+1023001000710030,雛菜,"やは～♡
+ほんとにいいの～！？","Yaha～♡
+Benar tidak apa-apa～!?"
+1023001000710040,雛菜,"すっごいうれしい～
+雛菜、プロデューサーだいすき～","Aku senang sekali～
+Hinana sangat menyukai Produser～"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1023001000710050,雛菜,"あは～
+ほんと～！？","Aha～
+Benarkah～!?"
+1023001000710060,雛菜,"うれしい～
+雛菜、プロデューサーすき～","Senangnya～
+Produser, Hinana menyukaimu～"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya berjalan lumayan.)"
+1023001000710070,雛菜,"え～～～
+わかってるけど～……","Eh～～～
+Aku tahu, tapi～......"
+1023001000710080,雛菜,じゃあいちごにする～……,Kalau begitu yang stroberi saja～......
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/102300100071.json,,
+Translator,,,

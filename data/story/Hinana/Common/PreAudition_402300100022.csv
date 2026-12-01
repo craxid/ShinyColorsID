@@ -1,0 +1,24 @@
+id,name,text,trans
+4023001000220010,雛菜,"は～い、プロデューサー
+ステージに向かう雛菜に一言どうぞ～♡","Oke, Produser～
+Satu kata untuk Hinana sebelum dia naik panggung～♡"
+0000000000000,プロデューサー,（さて、なんて声をかけようか……）,"(Sekarang, apa yang harus kukatakan...)"
+select,,楽しみにしてるぞ！,"Aku menantikannya
+lho!"
+select,,楽しんでこい！,"Pergilah dan bersenang-senang
+sebanyak-banyaknya!"
+select,,頑張ってこい！,Berjuanglah!
+4023001000220020,雛菜,"やは～♡
+うん、プロデューサーのこと楽し～くしてあげる！","Yaha～♡
+Iya, Hinana akan memastikan Produser
+juga bersenang-senang!"
+0000000000000,プロデューサー,（いい笑顔だ、いけそうだな……！）,(Senyumnya cerah. Dia akan baik-baik saja...!)
+4023001000220030,雛菜,"うん～♡
+楽しく、しあわせ～に、ね？","Iya～♡
+Dengan banyak kesenangan dan kebahagiaan, oke?"
+0000000000000,プロデューサー,（よし、いつもの雛菜だな……！）,"(Baik, dia sudah kembali seperti biasanya...!)"
+4023001000220040,雛菜,うん～、いつも通り頑張る～～～,"Baik～
+Hinana akan berusaha seperti biasa～"
+0000000000000,プロデューサー,（あれ、反応がいまいちだな……）,"(Hm, itu bukan balasan yang kuharapkan...)"
+info,produce_communication_cheers/402300100022.json,,
+Translator,,,
