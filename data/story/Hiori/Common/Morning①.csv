@@ -1,0 +1,30 @@
+id,name,text,trans
+0000000000000,プロデューサー,おはよう。そのメモは……なんだ？,Selamat pagi. Catatan itu... apa itu?
+1002001000110010,灯織,"帰りに洗剤やお米を買うのを忘れないよう、
+メモをしていただけです","Aku cuma mencatat supaya tidak lupa
+membeli detergen dan beras di jalan pulang."
+1002001000110020,灯織,家事は私が担当しているので,Soalnya urusan rumah tangga adalah tanggung jawabku.
+0000000000000,プロデューサー,"（どうりで、いろんな生活用品が
+ずらりと並んでるわけだ）","(Pantas saja, berbagai perlengkapan rumah tangga
+berjajar rapi begitu.)"
+select,,"まるでひとり
+暮らしみたいだ","Rasanya seperti kamu
+tinggal sendirian."
+select,,大変だな,"Pasti
+berat, ya."
+select,,えらいな,Hebat sekali.
+1002001000110030,灯織,"そうかもしれません
+洗濯や掃除もやっていますし……","Mungkin memang begitu.
+Aku juga mencuci dan bersih-bersih..."
+1002001000110040,灯織,ずっとこうなので慣れてしまいました,"Sudah selalu begini, jadi aku terbiasa."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1002001000110050,灯織,……お気遣いありがとうございます,...Terima kasih atas perhatiannya.
+1002001000110060,灯織,"でもただの役割ですから、
+大変だと思ったことはありません","Tapi aku cuma menjalankan tugasku,
+jadi aku tidak merasa ini berat."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan lancar, kurasa.)"
+1002001000110070,灯織,……こんなの全然、えらくなんてありません,...Ini sama sekali bukan hal yang hebat.
+1002001000110080,灯織,いつもやっている……普通のことです,Aku selalu begini... Ini hal biasa.
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/100200100011.json,
+Translator,,

@@ -1,0 +1,35 @@
+id,name,text,trans
+1002001000910010,灯織,プロデューサー、相談させてもらってもいいですか,"Produser, bolehkah aku minta saran?"
+0000000000000,プロデューサー,ああ、どうしたんだ？,"Ya, ada apa?"
+1002001000910020,灯織,"いただいたファンレターに、どう返そうか
+迷っているんです……","Aku bingung bagaimana membalas
+surat penggemar yang kuterima..."
+0000000000000,プロデューサー,（真剣に悩んでいるみたいだな……）,(Dia kelihatan sungguh-sungguh memikirkannya...)
+select,,"レターセットで
+しっかりと！","Balas dengan benar
+pakai set surat!"
+select,,"綺麗なポストカードで
+びっしりと！","Padat dengan kartu pos
+yang indah!"
+select,,"メッセージカードで
+さらっと！","Ringan dengan kartu
+pesan!"
+1002001000910030,灯織,"やっぱり、しっかりと返事をすれば……
+気持ちが伝わりますよね","Memang sebaiknya aku membalas dengan benar...
+Itu akan menyampaikan perasaanku."
+1002001000910040,灯織,"……うん、ちゃんと書けると思います。
+ありがとうございます","...Ya, kurasa aku bisa membalasnya dengan baik.
+Terima kasih banyak."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1002001000910050,灯織,たしかに、いいかもしれません,"Memang, itu mungkin bagus."
+1002001000910060,灯織,"綺麗な景色と一緒なら
+ファンの方も気持ちよく読めますよね","Kalau disertai pemandangan yang indah, penggemarnya pasti
+bisa memahami perasaanku juga."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan lancar, kurasa.)"
+1002001000910070,灯織,"……せっかく応援してくれているのに
+簡単にすませてしまうのは良くないと思います","...Kurasa balasan yang sederhana tidak baik, setelah mereka
+bersusah payah mendukungku."
+1002001000910080,灯織,やはりお返事は、きちんとしておかないと,Bagaimanapun aku harus mengirim balasan yang layak.
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/100200100091.json,
+Translator,,

@@ -1,0 +1,35 @@
+id,name,text,trans
+1002001000810010,灯織,"プロデューサー
+私、もっとマナーについて勉強がしたいです",Produser. Aku ingin belajar lebih banyak tentang tata krama.
+0000000000000,プロデューサー,ん？　どうしたんだ、急に,"Hm? Ada apa, tiba-tiba begini?"
+1002001000810020,灯織,"仕事で目上の方に会って、言葉遣いに
+迷うことがあったんです","Aku bertemu orang yang lebih senior di tempat kerja,
+dan aku bingung harus berkata apa."
+0000000000000,プロデューサー,なるほどな。うーん、マナーか……,"Begitu, ya. Hmm, tata krama..."
+select,,"礼儀を重んじるのは
+いいことだ","Menghormati tata krama
+itu hal yang baik."
+select,,俺が教えてやる,"Nanti kuajari
+kamu."
+select,,"固くなりすぎない
+ようにな","Jangan terlalu
+kaku, ya."
+1002001000810030,灯織,はい。私もそう思います,Ya. Aku juga berpikir begitu.
+1002001000810040,灯織,"人と関わるうえで、最低限のマナーは
+必要ですから","Saat berhubungan dengan orang lain, tata krama dasar
+itu diperlukan."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1002001000810050,灯織,"ありがたいことですけど……
+教えてもらうばかりでは
+いけないと思ってて……","Aku berterima kasih, tapi...
+Kurasa aku tidak boleh selalu
+diajari semuanya..."
+1002001000810060,灯織,"少し、自分で勉強してから、
+プロデューサーに聞くようにします","Aku akan belajar sendiri dulu sebentar, sebelum bertanya
+padamu."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan lancar, kurasa.)"
+1002001000810070,灯織,たしかに、そういう考えもありますが……,"Memang aku juga pernah berpikir begitu, tapi..."
+1002001000810080,灯織,……やはり、私はしっかり勉強しておきたいです,"...Meski begitu, aku ingin belajar dengan sungguh-sungguh."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/100200100081.json,
+Translator,,

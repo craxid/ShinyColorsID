@@ -1,0 +1,30 @@
+id,name,text,trans
+1002001000510010,灯織,……プロデューサー、おはようございます,"...Produser, selamat pagi."
+0000000000000,プロデューサー,おはよう。……なんだか、眠そうだな,Selamat pagi. ...Kamu kelihatan mengantuk.
+1002001000510020,灯織,"昨日、家に帰ってからも振付や曲の
+チェックをしていたので……","Kemarin sesampainya di rumah, aku memeriksa
+lagu dan koreografi tariannya..."
+0000000000000,プロデューサー,（うーん、頑張りすぎだな）,"(Hmm, dia bekerja terlalu keras.)"
+select,,今日は早めに帰ろう,"Pulanglah lebih
+awal hari ini."
+select,,明日はゆっくり休もう,"Besok santai
+saja, ya."
+select,,昼寝でもしよう,Tidur siang saja.
+1002001000510030,灯織,"そうですね
+レッスンにも差し支えてしまいますし",Baiklah. Ini juga mengganggu latihanku.
+1002001000510040,灯織,"休息も大事ですよね……
+ありがとうございます、プロデューサー","Istirahat itu penting juga, kan...
+Terima kasih banyak, Produser."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1002001000510050,灯織,"はい、私の自己管理が甘いせいですので……
+今日はきちんとやります","Ya, ini karena aku kurang disiplin menjaga diri...
+Hari ini akan kukerjakan dengan benar."
+1002001000510060,灯織,ただ、明日は……お言葉に甘えさせていただきます,"Tapi, besok... aku akan menuruti kata-katamu."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan lancar, kurasa.)"
+1002001000510070,灯織,なにを言っているんですか？　そんな暇はありません,Apa yang kamu katakan? Aku tidak punya waktu luang seperti itu.
+1002001000510080,灯織,"私が勝手に寝不足なだけですから……
+サボるわけにはいかないです","Aku saja yang seenaknya kurang tidur...
+Aku tidak boleh bermalas-malasan."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/100200100051.json,
+Translator,,

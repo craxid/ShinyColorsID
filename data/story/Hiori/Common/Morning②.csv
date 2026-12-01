@@ -1,0 +1,30 @@
+id,name,text,trans
+1002001000210010,灯織,"……あ、おはようございます。プロデューサー
+挨拶が遅れてすみません","...Ah, selamat pagi, Produser.
+Maaf sapaanku terlambat."
+0000000000000,プロデューサー,ああ、おはよう。スマホで何か見てたのか？,"Oh, pagi. Kamu sedang melihat sesuatu di
+ponselmu?"
+1002001000210020,灯織,ええ……他のアイドルのライブ映像を、少し,"Ya... aku cuma melihat video live idol lain
+sebentar."
+0000000000000,プロデューサー,"へぇ。俺にもちょっと見せてくれ
+このアイドルは……","Oh. Boleh kulihat juga?
+Idol ini..."
+select,,個性的なアイドルだな,Idol yang unik.
+select,,普通のアイドルだな,Idol yang biasa saja.
+select,,かわいいアイドルだな,Idol yang lucu.
+1002001000210030,灯織,はい、こんなすごいパフォーマンス、そうそうできません,"Ya, aku tidak bisa membayangkan penampilan
+sehebat itu."
+1002001000210040,灯織,だから……とても興味を惹かれるんですよね,Karena itu... hal itu sangat menarik perhatianku.
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1002001000210050,灯織,"そう、なんですか……プロデューサーからだと、
+普通に見えるんですね","Oh, begitu... Jadi dari sudut pandangmu itu terlihat biasa saja."
+1002001000210060,灯織,……私にはそうは思えないのに,...Padahal menurutku tidak begitu.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan lancar, kurasa.)"
+1002001000210070,灯織,見た目のことではなく、ダンスや歌を見てください,"Bukan soal penampilan, lihatlah tariannya dan
+nyanyiannya."
+1002001000210080,灯織,"……しっかり見れば、かわいいだけではないと
+気づけるはずです","...Kurasa kalau kamu melihatnya baik-baik,
+kamu akan sadar itu bukan cuma lucu."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/100200100021.json,
+Translator,,

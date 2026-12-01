@@ -1,0 +1,24 @@
+id,name,text,trans
+4901008020010,灯織,"プロデューサー、お仕事お疲れ様です
+そろそろ休憩しませんか？","Produser, terima kasih atas kerja kerasmu.
+Bagaimana kalau istirahat sebentar?"
+0000000000000,プロデューサー,"おう、そうだな……！
+…………あれ？","Oh, iya juga...!
+...Eh?"
+0000000000000,プロデューサー,"なんか……甘い、いい匂いがしないか？
+──チョコレート……？","Baunya... manis, enak sekali? ...Cokelat...?"
+4901008020020,灯織,……やっぱりすぐ気付きますよね,...Sudah kuduga kamu langsung menyadarinya.
+4901008020030,灯織,"えっと、その……
+バレンタイン、なので……","Em, anu... Karena hari ini Valentine..."
+4901008020040,灯織,……チョコフォンデュを準備してみました,...Aku menyiapkan cokelat fondue.
+4901008020050,灯織,"休憩に甘いもの、いかがですか……？
+果物とか、パンとか、色々あるんです","Bagaimana kalau makan yang manis-manis saat
+istirahat...? Ada buah, roti, dan berbagai macam
+lainnya juga."
+0000000000000,プロデューサー,"本当か！　いただくよ、ありがとうな……！
+灯織も一緒に食べよう","Serius? Aku terima, terima kasih...!
+Hiori juga makan bareng aku, ya."
+4901008020060,灯織,……はいっ！,...Baik!
+4901008020070,灯織,喜んでもらえて、よかった……,Syukurlah kamu menyukainya...
+info,special_communications/490100802.json,
+Translator,,

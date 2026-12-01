@@ -1,0 +1,42 @@
+id,name,text,trans
+0000000000000,プロデューサー,今日はお疲れ様、灯織,"Terima kasih atas kerja kerasnya hari ini, Hiori."
+0000000000000,プロデューサー,"俺は事務所に戻るな
+灯織は帰り、気を付けて","Aku kembali ke kantor.
+Hati-hati di jalan pulang, ya."
+4901007080010,灯織,"はい
+でもその前に……もう少しだけ、お時間いただけませんか？",Baik. Tapi sebelumnya... boleh minta waktunya sebentar lagi?
+0000000000000,プロデューサー,"いいぞ、場所変えようか？
+事務所とか、喫茶店とか","Tentu, kita pindah tempat?
+Kantor atau kedai kopi, misalnya."
+4901007080020,灯織,"いえ
+すぐ終わるので、大丈夫です","Tidak, sebentar saja kok, jadi tidak apa-apa."
+4901007080030,灯織,誰かに会っても気恥ずかしいですし……,Lagipula akan canggung kalau bertemu seseorang...
+0000000000000,プロデューサー,……そうか,...Begitukah?
+0000000000000,プロデューサー,"じゃあ、このまま聞こう
+どうしたんだ？","Kalau begitu, kita bicara di sini saja. Ada apa?"
+4901007080040,灯織,"その、プロデューサーに
+クリスマスプレゼントを渡したくて……","Itu, aku ingin memberikan hadiah Natal untuk Produser..."
+4901007080050,灯織,"すごく悩んだ結果、
+無難なものを選んでしまったのですが……","Setelah berpikir lama sekali,
+ujung-ujungnya aku memilih yang aman..."
+4901007080060,灯織,ど、どうぞ……！,"I-Ini, silakan...!"
+0000000000000,プロデューサー,"おお、ありがとう！
+ここで開けても大丈夫か？","Oh, terima kasih! Boleh kubuka di sini?"
+4901007080070,灯織,"あ、はい
+食品とか、散らばってしまうようなものではないので","Ah, boleh. Ini bukan makanan atau sesuatu yang
+bisa berantakan."
+0000000000000,プロデューサー,……おお、CDだ！,"...Oh, ini CD!"
+4901007080080,灯織,"はい。集中したい時やリラックスしたい時に、
+聴いているものなんです","Ya. Ini yang kudengarkan saat ingin fokus
+atau bersantai."
+0000000000000,プロデューサー,灯織がいつも聴いてるなら、効果はお墨付きだな,"Kalau kamu selalu mendengarkannya, efeknya
+pasti terjamin."
+4901007080090,灯織,"きっ期待しすぎないでください……
+あくまで、私が好んで聴いているものなので……！","T-Tolong jangan berharap terlalu tinggi...
+Ini cuma yang suka kudengarkan saja...!"
+4901007080100,灯織,…………その,......Itu
+4901007080110,灯織,"書類仕事をする時とか、休憩中とかに
+聴いてみてもらえたら、嬉しいです","Kalau kamu mendengarkannya saat mengerjakan dokumen
+atau saat istirahat, aku akan senang."
+info,special_communications/490100708.json,
+Translator,,

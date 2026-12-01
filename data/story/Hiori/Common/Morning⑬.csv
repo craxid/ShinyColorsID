@@ -1,0 +1,35 @@
+id,name,text,trans
+1002001001310010,灯織,"えっと、今年の日付はこれで……
+星座がこれだから……","Eh, tanggal tahun ini ini...
+Zodiaknya ini, jadi..."
+0000000000000,プロデューサー,……そんなに熱心に、何の本を読んでるんだ？,...Kamu membaca buku apa dengan antusias begitu?
+1002001001310020,灯織,"あっ、プロデューサー……その、新しく
+買った占いの本を読んでいたんです","Ah, Produser. ...Eh, aku sedang membaca buku
+ramalan baru yang kubeli."
+0000000000000,プロデューサー,（ちょっと恥ずかしそうだな……）,(Dia kelihatan agak malu...)
+select,,占い、いいよな,"Ramalan itu menyenangkan,
+kan?"
+select,,俺を占ってくれ！,"Ramalkan
+aku!"
+select,,"純情乙女、って
+感じだな","Benar-benar gadis
+yang polos."
+1002001001310030,灯織,"……はい。占いでいいことが書かれていたら
+なんとなく嬉しい気持ちになったりします","...Iya. Kalau ramalannya menuliskan hal baik,
+entah kenapa aku merasa senang."
+1002001001310040,灯織,"……そうだ。すぐ終わるので、
+プロデューサーも占ってみませんか？","...Ah, benar. Karena aku sebentar lagi selesai, mau coba
+ramalan juga?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1002001001310050,灯織,"あ、いえ……私が占えるわけではないので……
+すみません、ちょっと待っててください","Ah, tidak... Aku tidak bisa meramal begitu saja...
+Maaf, tolong tunggu sebentar."
+1002001001310060,灯織,"私の結果、すぐにわかりますから。そのあとで
+この本、プロデューサーに貸しますね","Hasilku akan segera ketahuan. Sesudah itu
+buku ini kupinjamkan ke kamu, ya."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan lancar, kurasa.)"
+1002001001310070,灯織,べ、別に……そんなのじゃありません,B-Bukan... bukan seperti itu.
+1002001001310080,灯織,からかうのはやめてください、プロデューサー,"Tolong jangan menggodaku, Produser."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/100200100131.json,
+Translator,,

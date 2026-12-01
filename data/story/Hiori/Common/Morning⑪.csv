@@ -1,0 +1,32 @@
+id,name,text,trans
+1002001001110010,灯織,おはようございます、プロデューサー,"Selamat pagi, Produser."
+0000000000000,プロデューサー,"ああ、おはよう……ってなんだ？
+その大きな箱は","Ya, selamat pagi... Tunggu, kotak besar apa itu?"
+1002001001110020,灯織,"社長が美味しいアイスを買ってきてくれたそうです
+どれがいいですか？","Katanya Presiden membelikan kita es krim yang enak.
+Kamu suka yang mana?"
+0000000000000,プロデューサー,そうなのか。じゃあ俺は……,"Oh, begitu? Kalau begitu aku pilih..."
+select,,抹茶アイス！,"Es krim
+matcha!"
+select,,バニラアイス！,"Es krim
+vanila!"
+select,,イチゴアイス！,"Es krim
+stroberi!"
+1002001001110030,灯織,"プロデューサーも、抹茶が好きなんですか？
+私も食べようと思っていたんです","Kamu juga suka rasa matcha?
+Aku juga tadi mau makan itu."
+1002001001110040,灯織,"ちょうどふたつありますから、
+一緒にいただきましょう","Kebetulan ada dua, jadi ayo kita makan
+bersama."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1002001001110050,灯織,バニラアイスですか……王道もいいですよね,"Es krim vanila... Yang klasik juga enak, ya."
+1002001001110060,灯織,"それじゃあ、プロデューサーの分のスプーンも
+用意してきますね","Kalau begitu, aku ambilkan sendok untukmu juga, ya."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan lancar, kurasa.)"
+1002001001110070,灯織,イチゴ、ですか……,"Stroberi, ya..."
+1002001001110080,灯織,"それはちょうど社長が欲しいと言っていた味で……
+どうしましょう","Itu rasa yang baru saja dikatakan Presiden ingin dia makan...
+Bagaimana ini?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/100200100111.json,
+Translator,,

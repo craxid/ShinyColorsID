@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000,プロデューサー,"お、アイドル雑誌を読んでるのか
+あいかわらず研究熱心だな","Oh, kamu membaca majalah idol?
+Seperti biasa kamu rajin belajar."
+1002001001010010,灯織,"ええ。インタビュー記事を読んでいたんですが、
+みんな肌や髪のケアをしているようで……","Ya. Aku sedang membaca artikel wawancara, dan semua orang
+membicarakan perawatan kulit dan rambut mereka..."
+1002001001010020,灯織,"私も、もっと美容について気を使ったほうが
+いいでしょうか？",Apa aku juga harus lebih memperhatikan penampilanku?
+0000000000000,プロデューサー,（美容か……そうだな）,"(Penampilannya... Hmm, bagaimana, ya.)"
+select,,"スタイリストに
+相談しよう","Ayo konsultasi ke
+penata gaya."
+select,,一緒に勉強しよう,"Ayo kita pelajari
+bersama."
+select,,必要ないだろう,"Tidak perlu
+kok."
+1002001001010030,灯織,"はい、やるならきちんとケアしないといけませんし……
+トップアイドルを目指す以上、妥協はできません","Benar, kalau mau melakukannya aku harus melakukannya dengan benar...
+Aku tidak boleh kompromi selama mengincar posisi idol top."
+1002001001010040,灯織,プロデューサー、よろしくお願いします,"Produser, aku mengandalkanmu."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1002001001010050,灯織,"ありがたいですが、男性と女性では
+やはり違うと思いますので……","Aku berterima kasih, tapi menurutku pria dan wanita punya
+cara yang berbeda..."
+1002001001010060,灯織,……必要があれば、頼らせてもらいますから,"...Kalau suatu saat perlu, aku akan mengandalkanmu."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan lancar, kurasa.)"
+1002001001010070,灯織,"そうでしょうか
+より綺麗になったほうがいいと思いますが……","Kamu yakin? Kurasa lebih baik menjadi lebih
+menarik..."
+1002001001010080,灯織,"プロデューサーがそう判断するなら、
+控えておきます","Kalau itu keputusanmu, aku akan menahan diri."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/100200100101.json,
+Translator,,

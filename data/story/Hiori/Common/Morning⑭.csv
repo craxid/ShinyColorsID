@@ -1,0 +1,40 @@
+id,name,text,trans
+1002001001410010,灯織,プロデューサー、おはようございま……っ！,"Produser, selamat pag...!"
+0000000000000,プロデューサー,"ん、どうしたんだ灯織
+難しい顔をして","Hm, kenapa, Hiori? Wajahmu serius begitu."
+1002001001410020,灯織,"っこ、これは、ちがいま……
+くしゅんっ！","B-bukan begitu...
+Hatsyi!"
+0000000000000,プロデューサー,（ああ、くしゃみだったのか）,"(Oh, ternyata dia bersin.)"
+select,,誰かが噂してるのかもな,"Mungkin ada yang
+sedang membicarakan
+kamu."
+select,,風邪でも引いたのか？,"Kamu masuk
+angin?"
+select,,体調には気を付けろよ,"Jaga kesehatan
+tubuhmu, ya."
+1002001001410030,灯織,"そうかもしれませんね……
+１回だけならいい噂らしいので、良かったです","Bisa jadi...
+Kalau cuma sekali, katanya itu tandanya dibicarakan baik,
+jadi syukurlah."
+1002001001410040,灯織,"今日はもうくしゃみをしないように
+気をつけないといけませんね","Aku harus hati-hati supaya tidak bersin lagi
+hari ini."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1002001001410050,灯織,"そんなはずはないんですが……お気遣い
+ありがとうございます","Sepertinya tidak begitu, tapi... terima kasih banyak atas
+perhatiannya."
+1002001001410060,灯織,"マスクは持っているので……大事をとって
+外にいる時はつけておきます","Aku punya masker, jadi... untuk berjaga-jaga,
+akan kupakai saat di luar."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1002001001410070,灯織,"すみま……く、くしゅん……っ！
+……す、すみません","Maaf... ha, hatsyi...!
+...M-maaf."
+1002001001410080,灯織,"自己管理もできないようじゃいけませんよね
+体調を崩さないように気をつけます……","Aku harus bisa menjaga diriku sendiri.
+Aku akan berhati-hati supaya kondisiku tidak
+memburuk..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... sial. Harusnya aku bilang yang lain saja...)
+info,produce_communications/100200100141.json,
+Translator,,

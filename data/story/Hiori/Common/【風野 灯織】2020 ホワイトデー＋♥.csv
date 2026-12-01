@@ -1,0 +1,30 @@
+id,name,text,trans
+0000000000000,プロデューサー,"灯織、ケーキがあるんだが、一緒に食べないか？
+ホワイトデーのお返しだ","Hiori, ada kue nih, mau makan
+bareng? Ini balasan untuk White Day."
+4901009040010,灯織,"えっ！　すみません、お気遣いいただいて……
+お返しのためとかではなかったのに……","Eh! Maaf sudah membuatmu repot...
+Padahal aku tidak bermaksud minta balasan..."
+0000000000000,プロデューサー,"灯織の気持ちが嬉しかったからさ、そのお礼
+だから、受け取ってもらえると嬉しいな","Aku senang dengan ketulusanmu, jadi ini tanda terima kasihku.
+Aku akan senang kalau kamu menerimanya."
+4901009040020,灯織,"じゃあ……遠慮なくいただきますね
+ありがとうございます、プロデューサー","Kalau begitu... aku terima, ya.
+Terima kasih banyak, Produser."
+0000000000000,プロデューサー,"おう
+好きな方を選んでくれ","Oh, pilih saja yang kamu suka."
+4901009040030,灯織,……えっ,...Eh?
+4901009040040,灯織,"ぷ、プロデューサー
+このケーキ、おやつにするには高級すぎませんか？","P-Produser, bukankah kue ini terlalu mewah
+untuk camilan?"
+4901009040050,灯織,"それに、私が差し上げたチョコ、本当に簡単なもので……！
+全然見合わないのに……！","Lagipula, cokelat yang kuberikan sangat sederhana...!
+Jauh sekali bandingannya...!"
+0000000000000,プロデューサー,"そんなことないよ、灯織がくれたってことが大事なんだ
+だから、遠慮しないでくれ","Tidak begitu, yang penting kamu sudah memberikannya.
+Jadi, jangan sungkan."
+4901009040060,灯織,"その……ありがとうございます、プロデューサー
+コーヒー、ふたり分淹れてきますね","Anu... Terima kasih banyak, Produser.
+Akan kuseduh kopi untuk kita berdua."
+info,special_communications/490100904.json,
+Translator,,

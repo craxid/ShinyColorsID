@@ -1,0 +1,32 @@
+id,name,text,trans
+1002001000610010,灯織,うーん……,Hmm...
+0000000000000,プロデューサー,灯織、何に悩んでるんだ？,"Hiori, apa yang kamu khawatirkan?"
+1002001000610020,灯織,"あ……いえ。仕事やレッスンの反省点を
+まとめていただけです。他に何かないかと考えていて","Ah... tidak. Aku cuma mengumpulkan hal-hal yang perlu kuintrospeksi
+dari pekerjaan dan latihan. Aku sedang memikirkan
+apakah masih ada lagi."
+0000000000000,プロデューサー,"（おお、ノートに反省点が
+びっしり書いてあるな……）","(Wah, buku catatannya penuh sesak
+dengan poin-poin refleksi...)"
+select,,良かった点も書こう,"Tulis juga
+poin baiknya."
+select,,手伝おうか,"Biar aku
+membantumu."
+select,,"まだまだ
+反省点はあるぞ！","Masih banyak lagi
+yang harus direfleksikan!"
+1002001000610030,灯織,あっ……そうですね。私、悪いところばっかり……,Ah... kamu benar. Aku cuma menulis poin buruknya...
+1002001000610040,灯織,"次に生かすために、いいところも書くようにします
+ありがとうございます、プロデューサー","Akan kutulis juga poin baiknya, supaya bisa kupakai
+lain kali. Terima kasih banyak, Produser."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1002001000610050,灯織,"そうしてもらえると助かります。ひとりだけだと、
+どうしても偏ってしまうので……","Itu akan sangat membantuku.
+Kalau menilai sendiri saja, aku pasti bias..."
+1002001000610060,灯織,プロデューサーの意見もあると嬉しいです,Aku akan senang kalau dapat pendapatmu juga.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan lancar, kurasa.)"
+1002001000610070,灯織,そんなこと、言われなくてもわかってます,Aku tahu itu tanpa perlu kamu katakan.
+1002001000610080,灯織,……もっとレッスンの量、増やさないと……,...Aku harus menambah jumlah latihanku...
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/100200100061.json,
+Translator,,

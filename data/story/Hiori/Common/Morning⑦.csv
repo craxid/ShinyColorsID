@@ -1,0 +1,32 @@
+id,name,text,trans
+1002001000710010,灯織,……これ、いいな……,...Ini bagus...
+0000000000000,プロデューサー,何かいいものでも見つけたのか？,Kamu menemukan sesuatu yang bagus?
+1002001000710020,灯織,"……いえ、大したことではないです。ただ……
+海外の観光地の紹介サイトを見ていただけです","...Tidak, bukan hal penting. Aku cuma...
+sedang melihat situs perkenalan tempat wisata
+luar negeri."
+0000000000000,プロデューサー,（たしかに……心がひかれるな）,(Memang... ini memikat hati.)
+select,,綺麗な景色だな,"Pemandangan yang
+indah sekali."
+select,,"よし、ここで
+撮影しよう！","Baiklah, ayo kita
+pemotretan di sini!"
+select,,"ここなら
+行ったことがあるぞ","Aku pernah ke
+sini sebelumnya."
+1002001000710030,灯織,"プロデューサーもそう思いますか？
+本当に、すごく素敵ですよね","Kamu juga berpikir begitu?
+Ini benar-benar menakjubkan."
+1002001000710040,灯織,……１度ぐらい、行ってみたいな,"...Suatu hari nanti, aku ingin pergi ke sana."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1002001000710050,灯織,いえ、私の実力ではそんなこと無理だってわかってます,"Tidak apa-apa, aku tahu itu mustahil dengan
+kemampuanku sekarang."
+1002001000710060,灯織,"……でも、プロデューサーがそう言ってくれるなら、
+実現できるように頑張ります","...Tapi, kalau kamu berkata begitu,
+akan kuusahakan sebaik mungkin untuk mewujudkannya."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan lancar, kurasa.)"
+1002001000710070,灯織,……そんな自慢げに言わないでください,...Tolong jangan katakan itu seperti membanggakan diri.
+1002001000710080,灯織,ますます、ここに行きたくなってしまいますから……,Itu malah membuatku semakin ingin pergi ke sana...
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/100200100071.json,
+Translator,,

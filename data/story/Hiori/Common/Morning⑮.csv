@@ -1,0 +1,32 @@
+id,name,text,trans
+1002001001510010,灯織,いただきます……,Selamat makan...
+0000000000000,プロデューサー,おっ、その弁当はもしかして……灯織の手作りか？,"Oh, bekal itu... buatanmu sendiri?"
+1002001001510020,灯織,はい。今日は家で食べる時間がなかったので,Iya. Hari ini aku tidak sempat makan di rumah.
+0000000000000,プロデューサー,"そうか、しっかりしてるなぁ……栄養バランスも
+いろどりもバッチリだし","Begitu ya, kamu memang bisa diandalkan...
+Gizi seimbang dan warnanya juga sempurna."
+select,,俺も見習わないとな,"Aku juga harus
+mencontoh
+kamu."
+select,,俺も料理しようかな,"Kupikir aku juga
+perlu masak."
+select,,俺にも分けてくれ,"Bagi aku
+juga, dong."
+1002001001510030,灯織,"そ、そこまで言ってもらうようなことでは
+ありません。",I-itu bukan hal yang pantas dipuji sebesar itu.
+1002001001510040,灯織,普通のことだと思いますけど……,"Kupikir ini hal biasa, tapi..."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1002001001510050,灯織,"いいことだと思います。プロデューサーも
+食生活が乱れているときがありますし","Menurutku itu hal yang bagus. Produser juga
+kadang pola makannya berantakan, kan."
+1002001001510060,灯織,体調には気をつけてくださいね,"Jaga kesehatanmu, ya."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1002001001510070,灯織,"すみません……急いでつめてきたので
+ひとり分しかないんです","Maaf... karena kubuat buru-buru,
+isinya cuma cukup untukku sendiri."
+1002001001510080,灯織,"朝ごはんはしっかり食べないと、レッスンに
+集中できなくなってしまいますので……","Kalau tidak sarapan dengan benar, aku tidak bisa
+fokus selama Latihan..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... sial. Harusnya aku bilang yang lain saja...)
+info,produce_communications/100200100151.json,
+Translator,,

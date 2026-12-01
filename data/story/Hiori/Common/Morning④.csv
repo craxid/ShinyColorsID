@@ -1,0 +1,33 @@
+id,name,text,trans
+1002001000410010,灯織,……えっと、この日はダンスレッスンに……,"...Eh, hari ini kita adakan latihan tari..."
+0000000000000,プロデューサー,おはよう。その手帳は……スケジュール帳か,"Pagi. Buku catatan itu...
+buku jadwal, ya."
+1002001000410020,灯織,"はい
+今、レッスンの予定を組んでいるところです",Ya. Aku sedang menyusun jadwal latihan.
+0000000000000,プロデューサー,（なるほど、よくやってるんだな）,"(Begitu, dia mengerjakannya dengan baik.)"
+select,,俺も後で確認しよう,"Nanti aku periksa
+juga."
+select,,この調子で頑張ろう,"Teruslah berusaha
+seperti ini."
+select,,しっかりしてるな,"Kamu benar-benar
+menganggapnya
+serius."
+1002001000410030,灯織,ぜひお願いします,"Tentu, silakan."
+1002001000410040,灯織,"プロデューサーとは二人三脚で、
+足並みを乱さないようにやっていきたいので","Aku ingin kita bekerja sama bak lomba kaki tiga,
+menjaga langkah tetap selaras."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1002001000410050,灯織,"もちろんです。ただ……今のレッスンだけでは
+不安が残ります","Tentu saja. Hanya saja...
+Aku masih cemas dengan latihan yang sekarang."
+1002001000410060,灯織,"ですからプロデューサー、
+もう少し時間を増やしたいです","Karena itu Produser,
+bolehkah waktunya ditambah sedikit?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan lancar, kurasa.)"
+1002001000410070,灯織,自分のことを自分で管理するのは当たり前でしょう,"Mengatur diri sendiri itu hal yang wajar, kan?"
+1002001000410080,灯織,"プロデューサーにも、
+そういうところはしっかりしていただきたいです","Aku juga ingin kamu menganggap ini serius,
+Produser."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/100200100041.json,
+Translator,,

@@ -1,0 +1,39 @@
+id,name,text,trans
+1002001000310010,灯織,おはようございます、プロデューサー,"Selamat pagi, Produser."
+0000000000000,プロデューサー,"おはよう
+ん、それは……音楽プレイヤーか？","Selamat pagi.
+Hm, itu... pemutar musik?"
+1002001000310020,灯織,はい、ちょっと聴いていたんです,"Ya, aku cuma mendengarkan sebentar."
+0000000000000,プロデューサー,"（灯織のイヤホンから、すこし音楽が
+漏れて聞こえてくるな……）","(Sedikit musik terdengar bocor
+dari earphone Hiori...)"
+select,,"俺のオススメを
+教えよう","Akan kuberitahu
+rekomendasiku."
+select,,"俺もそのアーティスト、
+好きだぞ","Aku juga suka
+artis itu."
+select,,"音楽聴くのが
+好きなんだな","Jadi kamu suka
+dengar musik, ya?"
+1002001000310030,灯織,"最近、同じアーティストばかり
+聴いていたので……ありがたいです","Akhir-akhir ini aku mendengarkan artis yang itu-itu saja
+berulang-ulang... Terima kasih."
+1002001000310040,灯織,それで、どんな曲がオススメなんですか？,"Jadi, lagu apa yang kamu rekomendasikan?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1002001000310050,灯織,"そうなんですか
+いいですよね、落ち着いた曲が多くて……","Oh, begitu?
+Mereka bagus, banyak lagu yang menenangkan..."
+1002001000310060,灯織,"プロデューサーと趣味が合うなんて、
+意外でした","Aku tidak menyangka selera musik kita sama,
+Produser."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan lancar, kurasa.)"
+1002001000310070,灯織,"好き、というよりは趣味なだけです
+何かしながらでも聴けるので……","Bukan suka, lebih ke hobi saja.
+Aku mendengarkannya sambil melakukan hal lain juga..."
+1002001000310080,灯織,"それにイヤホンをしていれば、
+誰も話しかけてきませんから","Lagipula kalau aku pakai earphone,
+tidak akan ada yang mengajakku bicara."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/100200100031.json,
+Translator,,
