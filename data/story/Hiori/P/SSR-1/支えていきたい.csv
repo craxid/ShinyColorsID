@@ -1,0 +1,79 @@
+id,name,text,trans
+0000000000000,プロデューサー,"よぉ～し！
+ようやく仕事がひと段落ついたぞ……！","Akhirnya! Pekerjaanku beres satu tahap, bisa istirahat dulu!"
+0000000000000,プロデューサー,とりあえず、今日はここまでにして帰ろう,"Hari ini cukup sampai di sini, aku pulang dulu."
+0000000000000,プロデューサー,……と、その前に戸締り確認しておかなくちゃな,"...Oh, sebelum itu aku harus memastikan semua sudah terkunci dulu."
+0000000000000,プロデューサー,（ん？　レッスン場のほうにまだ明かりが……？）,(Hm? Ruang Latihan kok masih terang...?)
+0000000000000,灯織,はぁ……はぁ……,Haa... Haa...
+0000000000000,プロデューサー,"灯織……？
+こんな時間までお疲れ様",Hiori...? Kamu masih kerja keras sampai selarut ini.
+0000000000000,灯織,"あ、プロデューサー……
+お疲れ様です","Ah, Produser... Terima kasih atas kerja kerasnya."
+0000000000000,プロデューサー,この前、苦手だって言ってたステップの練習をしていたのか,Jadi kamu sedang latihan step yang katamu masih belum kamu kuasai itu.
+0000000000000,灯織,"はい
+まだ、少し不安があったので……",Iya. Saya masih agak khawatir soal itu...
+0000000000000,プロデューサー,"そうか
+でも今日はもう遅いし、帰らないと","Begitu ya. Tapi hari ini sudah larut, kamu harus pulang."
+0000000000000,灯織,いえ……まだ時間はあります,Tidak... Saya masih punya waktu.
+0000000000000,プロデューサー,"やる気があるのはいいことだけど
+体を壊したら元も子もないぞ","Semangat itu bagus, tapi kalau sampai badanmu rusak, semua jadi sia-sia."
+0000000000000,プロデューサー,休むことだってアイドルの仕事なんだからな,"Istirahat juga bagian dari pekerjaan seorang idol, tahu."
+0000000000000,灯織,……わかりました,...Baiklah.
+0000000000000,プロデューサー,よし。それじゃあもう夜も遅いし、送っていくよ,"Baik. Sudah malam begini, kuantar kamu pulang."
+0000000000000,灯織,……はい。ありがとうございます,...Baik. Terima kasih banyak.
+0000000000000,プロデューサー,"しかし、こんなに夜遅くまで残って練習なんて、
+本当にえらいな","Tapi, latihan sampai selarut ini, kamu memang hebat."
+0000000000000,灯織,いえ、必要なことですから,"Tidak, ini memang harus saya lakukan."
+0000000000000,灯織,"……プロデューサーこそ
+そんな時間まで働いて疲れてないんですか？","...Produser sendiri, bekerja sampai jam segini, tidak capek?"
+0000000000000,プロデューサー,"これくらい、全然大したことないよ
+仕事が楽しいっていうのもあるけどな","Segini sih bukan apa-apa. Lagipula, pekerjaanku ini menyenangkan."
+0000000000000,灯織,楽しい……ですか？,Menyenangkan...?
+0000000000000,プロデューサー,"ああ
+……どうした？　そんな不思議そうな顔をして",Iya....Kenapa? Wajahmu seperti heran begitu.
+0000000000000,灯織,"あ、いえ……
+仕事が楽しい、というのがよくわからなかったので……","Ah, bukan... Saya kurang paham maksudnya pekerjaan itu menyenangkan..."
+0000000000000,プロデューサー,そうか？,Masa?
+0000000000000,プロデューサー,"まぁ、たしかに楽しいことばかりってわけじゃないけど
+俺の仕事は……","Yah, memang tidak semuanya menyenangkan, tapi pekerjaanku itu..."
+select,,灯織のためだからな,"Demi
+Hiori"
+select,,"自分で決めた
+ことだからな","Sesuatu yang kuputuskan
+sendiri"
+select,,"やりがいのある
+仕事だからな","Pekerjaan yang
+layak dilakukan"
+0000000000000,灯織,私のため、ですか？,"Demi saya, maksudnya?"
+0000000000000,プロデューサー,"ああ。俺が仕事を頑張ったら
+その分、灯織の結果につながるんだ","Iya. Kalau aku bekerja keras, hasilnya akan terhubung ke kamu juga."
+0000000000000,プロデューサー,"だから楽しく思えるし、
+やめたいとは思わないんだ","Makanya aku bisa merasa ini menyenangkan, dan tidak ingin berhenti."
+0000000000000,灯織,……そう、なんですか,"...Begitu, ya."
+0000000000000,灯織,"じゃあ、私も期待に応えられるように
+しないといけませんね","Kalau begitu, saya juga harus bisa memenuhi harapan itu."
+0000000000000,プロデューサー,"期待してるぞ、灯織
+明日も頑張ろうな！","Aku berharap banyak padamu, Hiori! Besok kita berjuang lagi, ya!"
+0000000000000,灯織,はい、明日もよろしくお願いします,"Baik, besok saya juga mohon bimbingannya."
+0000000000000,プロデューサー,"上手くいかない時もあるけど
+中途半端にはできないんだ","Memang ada kalanya tidak berjalan lancar, tapi aku tidak bisa mengerjakan sesuatu setengah-setengah."
+0000000000000,プロデューサー,"真剣になれるから楽しい……
+って言ったらいいのかな？","Mungkin lebih tepat dibilang, ini menyenangkan karena aku bisa serius menjalaninya?"
+0000000000000,灯織,"……その気持ち、
+私にも少しわかるかもしれません","...Perasaan itu, mungkin saya sedikit paham."
+0000000000000,灯織,中途半端が、１番嫌ですから,Hal yang setengah-setengah itu yang paling saya tidak suka.
+0000000000000,プロデューサー,そうか……灯織はいつだって真剣だもんな,"Begitu ya... Kamu memang selalu serius, Hiori."
+0000000000000,灯織,"当然です
+……私も、自分で決めたことですから",Tentu saja....Ini juga sesuatu yang saya putuskan sendiri.
+0000000000000,プロデューサー,"頑張れば頑張るほど返ってくる
+すごく楽しいよ","Makin keras aku bekerja, makin besar yang kembali. Seru sekali."
+0000000000000,灯織,"……前まではわかりませんでしたが、
+最近は、ちょっとわかります","...Dulu saya tidak paham, tapi akhir-akhir ini saya mulai sedikit mengerti."
+0000000000000,プロデューサー,そうか……それはすごくいいことだな！,Oh ya... Itu hal yang sangat bagus!
+0000000000000,灯織,……どうしてそんなに嬉しそうなんですか？,...Kenapa kamu sebahagia itu?
+0000000000000,プロデューサー,"灯織が仕事を楽しんでくれてるのがわかったから
+すごく嬉しかったんだよ",Karena aku senang sekali tahu kamu bisa menikmati pekerjaanmu.
+0000000000000,灯織,……それは、よくわからないです,"...Itu, saya tidak paham kenapa."
+0000000000000,,//灯織、少し頬を染めて,"//Hiori, pipimu sedikit memerah"
+info,produce_events/200200402.json,
+Translator,,

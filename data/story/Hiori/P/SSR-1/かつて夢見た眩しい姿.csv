@@ -1,0 +1,82 @@
+id,name,text,trans
+0000000000000,プロデューサー,灯織、インタビューお疲れ,"Hiori, kerja bagus di wawancaranya."
+0000000000000,灯織,プロデューサーこそ、お疲れ様でした,Kamu juga.
+0000000000000,プロデューサー,"俺は灯織がしっかりしゃべってるのを
+見守ってただけだよ",Aku cuma mengawasimu bicara.
+0000000000000,プロデューサー,"っと……雑誌のインタビューの事前アンケートも来てたな
+少し休憩してから頼めるか？","...Sepertinya ada survei terkait wawancara itu, mau kita bahas setelah istirahat?"
+0000000000000,灯織,いえ、時間がもったいないので、今すぐ書きます,"Tidak, sayang waktunya, jadi akan kuisi sekarang juga."
+0000000000000,プロデューサー,"そうか。じゃあ、これに記入してくれ
+俺はちょっとスケジュールの調整をしてるから",Begitu ya. Kalau begitu isilah sementara aku menyesuaikan jadwal.
+0000000000000,灯織,"ありがとうございます
+えっと……",Terima kasih banyak. Ehm...
+0000000000000,灯織,"大切なもの……
+プロデューサーから貰った髪飾りと書いてもいいですか？",Sesuatu yang penting bagiku... Boleh kutulis jepit rambut yang kudapat darimu?
+0000000000000,プロデューサー,"あ、ああ。それは構わないんだが……
+ただ、誕生石をあしらった髪飾りとだけ書いてくれ","Ah, iya. Aku tidak keberatan, tapi... Pastikan kamu hanya menulis bahwa itu jepit rambut dengan batu kelahiranmu."
+0000000000000,灯織,"……？
+はい、わかりました","...?
+Baik, aku mengerti."
+0000000000000,灯織,"あとは……趣味は音楽鑑賞
+特技は料理で……","Apalagi ya... Hobiku mengapresiasi musik, keahlianku memasak..."
+0000000000000,灯織,"次は……えっと……
+あっ、この質問は……","Selanjutnya... Ehm... Ah, pertanyaan ini..."
+0000000000000,プロデューサー,"……ん？　どうした？
+答えたくない質問でもあったのか？",...Hm? Ada apa? Ada pertanyaan yang tidak mau kamu jawab?
+0000000000000,灯織,いえ……そういうわけではないんですが……,"Bukan... Bukan begitu, tapi..."
+0000000000000,プロデューサー,"えーっと……アイドルになったきっかけ、か？
+そういえば、俺も詳しくは聞いたことなかったな","Ehm... Alasan kamu menjadi idol? Kalau dipikir-pikir, aku juga belum pernah menanyakan detailnya."
+0000000000000,灯織,そんな、大した話じゃないです,Itu bukan hal yang penting.
+0000000000000,プロデューサー,"でも、興味あるな
+聞かせてくれないか？",Tapi aku penasaran. Boleh aku mendengarnya?
+0000000000000,灯織,……中学生の時、学園祭にアイドルが来たんです,"...Waktu aku SMP, seorang idol datang ke festival sekolah kami."
+0000000000000,灯織,"ステージの上のアイドルはキラキラ輝いていて
+見ている人もみんな笑顔で……","Idol di atas panggung itu berkilau dan bersinar, dan semua yang menonton juga tersenyum..."
+0000000000000,灯織,"あんな風になれれば、自分でさえ嫌いな私でも
+何かを好きになれるんじゃないかって思ったんです","Kupikir kalau aku bisa menjadi seperti orang itu, mungkin meski aku membenci diriku sendiri, aku bisa belajar menyukai sesuatu."
+0000000000000,プロデューサー,へぇ……それが灯織にとってのきっかけだったんだな……,Begitu... Jadi itu alasanmu...
+0000000000000,灯織,……でも、なんだか不思議な気分です,...Meski rasanya agak aneh.
+0000000000000,プロデューサー,ん？　どうしてだ？,Hm? Kenapa?
+0000000000000,灯織,"たったこれだけのことなのに、少し前は
+プロデューサーにも話せなかったと思うんです","Padahal cuma itu saja, kurasa aku tidak akan bisa menceritakannya padamu sedikit waktu lalu."
+0000000000000,プロデューサー,"それだけ、この話が灯織にとって
+大切なものだってことだよ",Itu berarti cerita ini penting bagimu.
+0000000000000,灯織,そう、なのかもしれませんね……,Mungkin begitu...
+0000000000000,プロデューサー,それで灯織は今、何かを好きに――,"Jadi Hiori, apa yang kamu sukai-"
+0000000000000,プロデューサー,"……いや、その答えは
+『W.I.N.G.』で優勝した時に聞かせてもらうよ","...Tunggu, biar kutanyakan itu setelah kamu memenangkan ""W.I.N.G.""."
+0000000000000,灯織,……はい、わかりました,"...Baik, aku mengerti."
+0000000000000,プロデューサー,灯織、『W.I.N.G.』では……,"Hiori, untuk ""W.I.N.G.""..."
+select,,"悔いを残さないように
+しような","Jangan sampai ada
+penyesalan"
+select,,絶対に勝とうな,"Kamu harus
+menang"
+select,,"灯織の思うように
+やってこい","Lakukan
+sesukamu"
+0000000000000,灯織,はい、全力でやってきます,"Baik, aku akan berusaha sekuat tenaga."
+0000000000000,プロデューサー,よしっその意気だ！,"Nah, itu baru semangat!"
+0000000000000,灯織,"はい。……あの、プロデューサー
+今日はすぐに帰ろうと思っていたのですが……","...Ehm, Produser. Tadi aku berpikir untuk langsung pulang, tapi..."
+0000000000000,プロデューサー,"レッスンだろ？
+そう言うと思って、押さえておいたよ","Soal latihan, kan? Sudah kuduga kamu akan bilang begitu, jadi sudah kusiapkan."
+0000000000000,灯織,"なんだか、見透かされてるみたいで恥ずかしいですけど……
+ありがとうございます","Agak memalukan rasanya karena kamu bisa membaca pikiranku, tapi... Terima kasih banyak."
+0000000000000,灯織,"はい、負ける気はありません
+今まで積み重ねてきたものをぶつけてきます","Iya, aku tidak mau kalah. Aku akan sampai ke sana dengan segala usahaku."
+0000000000000,プロデューサー,"ああ、灯織の努力は俺が１番よく知ってる
+だから、絶対に大丈夫だ！","Iya, akulah yang paling tahu kerja kerasmu. Kamu pasti akan baik-baik saja!"
+0000000000000,灯織,"プロデューサーに言われると
+本当にそんな気がしてくるから不思議です","Aneh, saat kamu bilang begitu aku benar-benar merasa bisa."
+0000000000000,灯織,……最後まで、見ていてくださいね,...Tolong awasi aku sampai akhir.
+0000000000000,プロデューサー,ああ、もちろんだ！,"Iya, tentu saja!"
+0000000000000,灯織,私の自由にやれ、ってことですか？,Jadi kamu mau aku melakukan apa pun yang kumau?
+0000000000000,プロデューサー,"ああ。『W.I.N.G.』でのステージは
+灯織にとって、必ず忘れられないものになると思う","Iya. Kamu tidak akan pernah melupakan penampilan ""W.I.N.G.""-mu."
+0000000000000,プロデューサー,"だから、型にはまったようなものじゃなくて
+灯織がやりたいようにやればいい","Jadi daripada yang biasa-biasa saja, kamu harus melakukan apa yang ingin kamu lakukan."
+0000000000000,灯織,……はい、わかりました！,"...Baik, aku mengerti!"
+0000000000000,プロデューサー,俺も、灯織のステージが見られるのを楽しみにしてるよ,Aku menantikan penampilanmu.
+info,produce_events/200200404.json,
+Translator,,

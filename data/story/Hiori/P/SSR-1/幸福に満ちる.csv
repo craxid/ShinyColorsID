@@ -1,0 +1,79 @@
+id,name,text,trans
+2002004030010,灯織,……プロデューサー、こっちです,"...Produser, aku di sini."
+0000000000000,プロデューサー,俺の方から誘ったのに待たせてごめんな,Maaf membuatmu menunggu padahal akulah yang mengajakmu.
+2002004030020,灯織,"いえ、私の衣装に合わせる小物を探す以上、
+お付き合いするのは当然です","Tidak, karena kita mencari aksesori yang cocok dengan kostumku, sudah sewajarnya aku ikut denganmu."
+0000000000000,プロデューサー,"（本当は、灯織の息抜きが目的なんだけど……
+そういうと断られるからな）","(Sebenarnya aku ingin memberi Hiori waktu bernapas... Kalau kubilang begitu, dia pasti menolak.)"
+0000000000000,プロデューサー,じゃあ、さっそく出発するか,"Baiklah, kita berangkat sekarang."
+2002004030030,灯織,はい。では、行きましょう,Baik. Ayo pergi.
+2002004030040,灯織,……ふぅ,...Fuh.
+0000000000000,プロデューサー,"どうだ？　何件か回ってみたけど
+合いそうな物は見つかりそうか？","Bagaimana? Kita sudah melihat banyak barang, apa ada yang cocok?"
+2002004030050,灯織,"……いえ、やはりどれも
+ピンと来なくて……","...Tidak, tidak ada satu pun yang menonjol bagiku..."
+2002004030060,灯織,"アイドルらしい小物って……
+いったいどういうものなんでしょうか？",Sebenarnya aksesori yang terkesan seperti idol itu seperti apa?
+0000000000000,プロデューサー,そうだな……,Coba kupikir...
+0000000000000,プロデューサー,"俺としては、灯織を１番輝かせるのは、
+灯織が好きになった物だと思うんだ","Menurutku pribadi, memilih sesuatu yang kamu sukai adalah yang akan membuatmu paling berkilau."
+2002004030070,灯織,"私が好きなもの、ですか……
+なるほど、そういう考えもあるんですね","Sesuatu yang kusukai... Begitu ya, bisa juga dilihat seperti itu."
+0000000000000,プロデューサー,ああ、少し視点を変えて見てみよう,"Iya, ayo coba mengubah sudut pandang kita."
+2002004030080,灯織,"でも……私の好きなものなんて、
+見つかるでしょうか……？",Tapi... Akankah aku menemukan sesuatu yang kusukai...?
+0000000000000,プロデューサー,そんな顔するな、せっかくだし楽しもう,"Jangan memasang wajah seperti itu, mumpung kita di sini ayo kita nikmati."
+0000000000000,プロデューサー,"あ、向こうに出ている露店も見てみないか？
+今までとは雰囲気の違うものが置いてるかも",Bagaimana kalau kamu coba melihat stan di sebelah sana? Kelihatannya agak berbeda dari yang sudah kita lihat sejauh ini.
+2002004030090,灯織,"はい
+私、ちょっと行ってみます",Baik. Aku akan memeriksanya sebentar.
+0000000000000,プロデューサー,どうだ？　好きなものは見つかりそうか？,Bagaimana? Apa kamu menemukan sesuatu yang kamu sukai?
+2002004030100,灯織,"どれも綺麗ですが、
+好きかと言われると……やっぱり、難しいです","Semuanya cantik, tapi... Sulit menemukan sesuatu yang bisa kubilang kusukai."
+2002004030110,灯織,"……プロデューサーはこの中なら
+どれが好きですか？","...Produser, dari semua ini, mana yang kamu sukai?"
+0000000000000,プロデューサー,"そうだなぁ……このあたりの誕生石を
+あしらったやつなんかいいんじゃないか？",Hm... Hiasan dengan batu kelahiran ini sepertinya bagus.
+2002004030120,灯織,"誕生石……なるほど
+私は3月4日なので……","Batu kelahiran... Aku lahir tanggal 4 Maret, jadi..."
+0000000000000,プロデューサー,この青い石がはめ込まれた髪留めだな,Bagaimana dengan jepit rambut dengan akuamarin ini?
+2002004030130,灯織,わぁ……,Wah...
+0000000000000,プロデューサー,気にいったか？,Kamu menyukainya?
+2002004030140,灯織,……いえ、ちょっと気になっただけです,...Aku hanya sedikit tertarik saja.
+0000000000000,プロデューサー,気になった物を見つけただけでも、充分じゃないか,Sudah cukup bagus meski itu hanya membuatmu tertarik.
+2002004030150,灯織,それは……はい、たしかに,"Itu... Iya, kamu benar."
+0000000000000,プロデューサー,誕生石は、お守りにもなるらしいぞ,Katanya batu kelahiran juga bisa menjadi jimat.
+2002004030160,灯織,……そうなんですね,...Benarkah.
+2002004030170,灯織,"……決めました
+私、これにします","...Sudah kuputuskan, aku pilih yang ini."
+2002004030180,灯織,ありがとうございます、プロデューサー,"Terima kasih banyak, Produser."
+0000000000000,プロデューサー,"（嬉しそうだな……
+連れてきて、正解だったみたいだ）",(Dia kelihatan senang... Sepertinya mengajaknya bersama adalah keputusan yang tepat.)
+0000000000000,プロデューサー,良かったら早速、付けて見せてくれるか？,Bagaimana kalau kamu mencobanya sekarang?
+2002004030190,灯織,……それじゃあ,...Baiklah.
+2002004030200,灯織,"後ろにつけてみましたが……
+どう、ですか？","Aku mencobanya di bagian belakang, tapi... Bagaimana kelihatannya?"
+select,,よく似合ってるぞ,"Cocok
+untukmu"
+select,,"灯織らしくて
+いいと思うぞ！","Itu 'kamu banget',
+kurasa bagus!"
+select,,"衣装にも
+合わせやすそうだ","Sepertinya akan
+cocok dengan
+kostummu"
+2002004030210,灯織,……あ、ありがとうございます,...T-Terima kasih banyak.
+0000000000000,プロデューサー,"これでステージの上の灯織は、
+もっと輝けるな！",Dengan ini kamu akan lebih bersinar di atas panggung!
+2002004030220,灯織,はい、大事にします,"Baik, aku akan merawatnya."
+2002004030230,灯織,私らしい……？　そうでしょうか？,Seperti aku...? Begitukah menurutmu?
+0000000000000,プロデューサー,"ああ。澄んだ青色が綺麗に輝いてて
+灯織のイメージにぴったりだ",Iya. Warna biru jernihnya bersinar indah dan sangat cocok dengan citramu.
+2002004030240,灯織,"そ、そうですか……
+そう言われると、少し気恥ずかしいですね……",B-Benarkah... Agak memalukan kalau kamu bilang begitu...
+2002004030250,灯織,そうですか。じゃあ、これにしてよかったです,Benarkah? Aku senang sudah memilih ini kalau begitu.
+0000000000000,プロデューサー,ああ。ふたりで色々見て回った甲斐があったな,Iya. Berkeliling bersama ternyata ada hasilnya.
+2002004030260,灯織,"そ、そうですね……今日はお付き合いいただいて……
+その……ありがとうございました",B-Benar... Hari ini kamu sudah menemaniku jalan-jalan... Ehm... Terima kasih banyak.
+info,produce_events/200200403.json,
+Translator,,

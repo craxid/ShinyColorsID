@@ -1,0 +1,73 @@
+id,name,text,trans
+2002004010010,灯織,……,......
+0000000000000,プロデューサー,もうすぐオーディション会場だな,Kita akan segera sampai di tempat audisi.
+2002004010020,灯織,……はい、そうですね,"...Iya, benar."
+2002004010030,灯織,……,......
+0000000000000,プロデューサー,……なぁ、もう少しゆっくり歩かないか？,"...Hei, bisakah kita berjalan sedikit lebih lambat?"
+2002004010040,灯織,どうしてですか？,Kenapa?
+0000000000000,プロデューサー,このままだと、かなり早く着いてしまいそうだからな,Kurasa dengan kecepatan ini kita akan sampai terlalu awal.
+2002004010050,灯織,"確かにそうですが……早めに着いて
+ウォーミングアップをしておきたいんです","Memang benar, tapi... Aku ingin sampai lebih awal supaya bisa pemanasan."
+0000000000000,プロデューサー,そ、そうか……,B-Begitu ya...
+2002004010060,灯織,"プロデューサー……？
+どうしました？",Produser...? Ada apa?
+0000000000000,プロデューサー,"あ、いや……
+何かがあるってわけじゃないんだけど……","Ah, bukan... Tidak ada apa-apa khususnya..."
+0000000000000,プロデューサー,"まだ灯織とちゃんと話すタイミングがなかったから
+ちょっとその時間が欲しくてな",Aku belum punya kesempatan yang baik untuk bicara denganmu. Aku ingin bisa bicara bersama lebih lama.
+2002004010070,灯織,話、ですか？,Bicara denganku?
+0000000000000,プロデューサー,"ああ。これからのプロデュースのためにも
+灯織のことが知りたいんだ",Iya. Aku ingin tahu lebih banyak tentangmu supaya bisa memproduserimu dengan lebih baik.
+0000000000000,プロデューサー,"だから、俺のほうから
+少し質問させてもらってもいいか？",Jadi boleh aku mengajukan beberapa pertanyaan?
+2002004010080,灯織,"はい、大丈夫です……その答えによって
+プロデュースの方針が変わったりしますか？","Iya, tidak apa-apa... Apa metodemu akan berubah berdasarkan jawabanku?"
+0000000000000,プロデューサー,"その可能性はゼロじゃないが
+もっと気楽に答えて欲しいかな","Kemungkinannya bukan nol, tapi aku ingin kamu menjawab dengan santai."
+2002004010090,灯織,……わかりました,...Baiklah.
+0000000000000,プロデューサー,"じゃあ……そうだな
+まず、趣味とかはあるか？","Jadi... coba kupikir. Pertama, apa kamu punya hobi?"
+2002004010100,灯織,"趣味……
+音楽鑑賞、でしょうか",Hobi... Mungkin mengapresiasi musik?
+0000000000000,プロデューサー,休日とかは何してる？,Apa yang kamu lakukan di hari liburmu?
+2002004010110,灯織,"料理をしたり
+苦手なステップを反復練習したり……ですかね",Aku memasak dan berlatih langkah-langkah tari yang masih salah kulakukan...
+0000000000000,プロデューサー,"後はそうだな……
+学校生活とかはどうだ？",Apalagi ya... Bagaimana kehidupan sekolahmu?
+2002004010120,灯織,……すみません、少しいいですか？,"...Maaf, boleh aku bicara sesuatu?"
+0000000000000,プロデューサー,ん？　どうした、灯織？,"Hm? Ada apa, Hiori?"
+2002004010130,灯織,"これがアイドル活動に役立つとは思えません
+もっと、建設的な質問をしてほしいです",Kurasa ini tidak akan membantu kegiatan idolku. Aku ingin kamu mengajukan pertanyaan yang lebih konstruktif.
+0000000000000,プロデューサー,そ、そうだよな、悪い……,"B-Benar juga, maaf..."
+2002004010140,灯織,……いえ,...Tidak.
+2002004010150,灯織,"私のほうこそすみません……
+少し、言いすぎました",Maafkan aku... Aku bicara terlalu banyak.
+0000000000000,プロデューサー,"いや、いいんだ
+正直な意見をぶつけてくれて嬉しいよ","Tidak, tidak apa-apa. Aku senang kamu menyampaikan pendapatmu dengan jujur."
+2002004010160,灯織,え……？,Hah...?
+0000000000000,プロデューサー,"これからずっと、一緒にやっていくからな
+本音でぶつかるのが１番だ！","Kita akan terus bekerja bersama, jadi yang terbaik adalah menyampaikan apa yang ada di pikiranmu!"
+2002004010170,灯織,そう、ですか……,Begitu ya...
+2002004010180,灯織,"……私の言葉を、そんなふうに捉えてくれるとは
+思いませんでした",...Aku tidak menyangka kamu akan menanggapi kata-kataku seperti itu.
+0000000000000,プロデューサー,"俺たちはパートナーだからな
+その代わり、俺も直球で聞いてもいいか？","Kita ini partner, bagaimanapun juga. Boleh aku bertanya dengan blak-blakan?"
+2002004010190,灯織,はい。お願いします,"Iya, silakan."
+0000000000000,プロデューサー,灯織は、どんなアイドルになりたいんだ？,"Hiori, idol seperti apa yang ingin kamu jadi?"
+2002004010200,灯織,私は……輝くアイドルになりたい、です,Aku... Aku ingin menjadi idol yang berkilau.
+0000000000000,プロデューサー,輝くアイドル、か……なるほど,"Idol yang berkilau, ya... Begitu."
+2002004010210,灯織,抽象的ですよね……すみません,Itu abstrak ya... Maaf.
+0000000000000,プロデューサー,そんなことない。俺は立派な目標だと思うぞ！,Tidak juga. Kurasa itu tujuan yang bagus!
+2002004010220,灯織,"……ありがとうございます
+他にも質問はありますか？",...Terima kasih banyak. Apa ada pertanyaan lain?
+0000000000000,プロデューサー,いや、大事なことが聞けたからもう充分だ,"Tidak, aku sudah mendengar sesuatu yang penting, jadi itu sudah cukup."
+2002004010230,灯織,そうですか……,Benarkah...
+2002004010240,灯織,"……プロデューサー
+改めて、これからよろしくお願いします",...Produser. Aku akan terus mengandalkanmu.
+0000000000000,プロデューサー,ああ。一緒に頑張っていこうな！,Iya. Ayo kita berjuang bersama!
+0000000000000,プロデューサー,"っと……そろそろ時間か……
+って、灯織！　待ってくれ！","Jadi... Sudah hampir waktunya... Hei, Hiori! Tunggu aku!"
+2002004010250,灯織,"ほら、早くいきますよ
+プロデューサー","Ayo, cepat, Produser."
+info,produce_events/200200401.json,
+Translator,,
