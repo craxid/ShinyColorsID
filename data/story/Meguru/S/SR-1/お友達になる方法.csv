@@ -1,0 +1,76 @@
+id,name,text,trans
+0000000000000,めぐる,……あれ？　あそこにいるの……,...Oh? Bukankah itu...
+0000000000000,真乃,……,......
+0000000000000,めぐる,……だ～れだっ！,...Tebak siapa～!
+0000000000000,真乃,ほわわっ？！,Howawa?!
+0000000000000,真乃,ほわっ、何ですかっ？　誰ですかっ……！？,"Howa, ada apa ini? Siapa ini...!?"
+0000000000000,めぐる,"わわっ、ごめん真乃落ち着いて！
+わたしだよ！　めぐる！","Waa! Maaf Mano, tenang dulu!
+Ini aku! Meguru!"
+0000000000000,真乃,ほわっ……,Howa...
+0000000000000,真乃,……あ、めぐるちゃんだったんだね,"...Ah, ternyata kamu, Meguru."
+0000000000000,めぐる,"ごめん、こんなに驚くとは思わなくて……！
+びっくりさせちゃったよね？","Maaf, aku nggak menyangka kamu akan sekaget itu...!
+Aku benar-benar membuatmu takut ya?"
+0000000000000,真乃,"ううん、私のほうこそ
+なんだか恥ずかしいところ見られちゃった","Nggak apa-apa. Aku sendiri tadi memperlihatkan
+sisi memalukanku padamu."
+0000000000000,真乃,めぐるちゃんも、事務所に行くところだったの？,"Kamu juga mau ke kantor, Meguru?"
+0000000000000,めぐる,そうそう！　それで真乃が見えたから来たんだ,Iya iya! Lalu aku melihatmu jadi aku menghampirimu.
+0000000000000,めぐる,ね、よかったら事務所まで一緒に行こう？,"Hei, mau pergi ke kantor bareng?"
+0000000000000,真乃,えっ、あ、もちろん……！,"Eh, ah, tentu saja...!"
+0000000000000,めぐる,"やった！
+それじゃ、しゅっぱーつ！","Yeay!
+Kalau begitu, ayo berangkat!"
+0000000000000,めぐる,"真乃とこうやって一緒に事務所に行くの、
+初めてだよね","Ini pertama kalinya kita jalan bareng seperti ini ke
+kantor ya, Mano?"
+0000000000000,真乃,うん、そうだね,"Iya, benar."
+0000000000000,めぐる,いつもここから行ってるの？,Kamu selalu lewat jalan ini?
+0000000000000,真乃,うん、だいたいこの道を通るかな,"Iya, biasanya aku lewat jalan ini."
+0000000000000,めぐる,"そうなんだぁ
+じゃあ、もっと会えたらいいのにね！","Oh begitu!
+Senang kalau kita bisa lebih sering ketemu!"
+0000000000000,真乃,ほわっ、うん、そうだね,"Howa, iya, pasti senang."
+0000000000000,めぐる,"もー、真乃ってば、さっきから固すぎだよっ！
+そんなに緊張しなくていいのにー","Duh Mano, kamu kaku banget dari tadi!
+Nggak perlu segugup itu tahuー"
+0000000000000,真乃,う、うん,I-Iya.
+0000000000000,めぐる,"同じユニットの仲間なんだもん、もっと気楽に気楽に！
+ね？","Kita kan sesama anggota unit, santai saja santai!
+Oke?"
+0000000000000,真乃,"そ、そうだよね……！
+気楽に、気楽に……！","B-Benar juga...!
+Santai, santai...!"
+0000000000000,めぐる,ありゃりゃ、逆効果だったかなぁ……？,"Ups, mungkin malah jadi bumerang...?"
+0000000000000,めぐる,"うーん……！
+でも、そうやって緊張してる真乃も可愛い！","Hmm...!
+Tapi Mano yang gugup seperti ini juga lucu!"
+0000000000000,めぐる,えいっ！,Sini!
+0000000000000,真乃,"ほわっ！？　め、めぐるちゃん……！？
+……むぎゅう","Howa!? M-Meguru...!?
+...*peluk erat*"
+0000000000000,めぐる,"あっ、あれっ？　きつく抱きしめすぎた！？
+真乃、大丈夫……？","A-Anu? Aku memelukmu terlalu erat!?
+Kamu nggak apa-apa, Mano...?"
+0000000000000,真乃,……ふふっ。うん、大丈夫だよ,"...Hehe. Iya, aku nggak apa-apa."
+0000000000000,真乃,びっくりしたけど、嬉しかったから,"Kamu membuatku kaget,
+tapi itu karena aku senang."
+0000000000000,めぐる,そっか、それなら良かった！,"Oh begitu, syukurlah!"
+0000000000000,めぐる,"じゃあじゃあ、これもいいかな？
+真乃ともっと仲良くなれるように！","Kalau begitu, ini juga boleh ya, Mano?
+Supaya kita bisa lebih dekat!"
+0000000000000,めぐる,手、出して？,Ulurkan tanganmu?
+0000000000000,真乃,ほわっ,Howa.
+0000000000000,めぐる,"よーしOK！
+さ、行こっか！","Sekarang kita OK!
+Ayo berangkat!"
+0000000000000,真乃,……うん！,...Oke!
+0000000000000,めぐる,"あっ、今度は真乃の学校の話が聞きたいな！
+違う学校の話って面白いよね！","Ah, hei Mano, ceritakan tentang sekolahmu!
+Ngobrol soal sekolah yang berbeda itu seru lho!"
+0000000000000,真乃,"そ、そうかな？
+私の学校はね……","B-Begitu ya?
+Nah, di sekolahku..."
+info,produce_events/300300301.json,
+Translator,Pie,
