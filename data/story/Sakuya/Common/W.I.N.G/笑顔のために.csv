@@ -1,0 +1,43 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,"Jadi, bagaimana pendapatmu tentang idol yang menjadi
+tanggung jawabmu?"
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","Yah, kami mungkin gagal, tapi saya rasa dia adalah idol paling
+luar biasa yang bisa dia jadi."
+6902001070020,社長,……！　そうか……,Oh? Benarkah...?
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね","Eheh. Anda mengatakan kepada presiden tepat apa yang
+beliau harapkan untuk didengar."
+6901001070020,はづき,"もし違う言葉が出てきたら、
+説教してやるって言って聞かなかったのに","Kalau Anda mengatakan hal lain, beliau sudah menyiapkan
+ceramah panjang untuk Anda."
+6902001070030,社長,"……うるさいぞ。とにかく、
+そういうことなら私から言うことはない","……Diam. Pokoknya, kalau begitu tidak ada yang
+perlu saya sampaikan padamu."
+6902001070040,社長,"さあ、早くその最高のアイドルに
+会いに行ってこい","Yang perlu kamu lakukan sekarang adalah pergi dan menemui
+idol luar biasa milikmu itu."
+0000000000000,プロデューサー,……はい！,……Tentu saja!
+6006001070010,咲耶,……ありがとう、プロデューサー,"……Terima kasih, Produser."
+0000000000000,プロデューサー,なんだ、また改まって？,Ada apa lagi?
+6006001070020,咲耶,"改まって、のつもりはないんだけどね
+ずっと思っていたことだよ","Saya tidak bermaksud mengatakannya lagi. Hanya saja saya
+selalu memikirkannya."
+6006001070030,咲耶,"アイドルにスカウトしてくれたこと
+プロデューサーには感謝してるんだ",Saya bersyukur telah direkrut menjadi idol olehmu.
+6006001070040,咲耶,おかげでたくさんの人の笑顔を見ることができたよ,"Berkat bantuanmu saya bisa melihat begitu banyak orang
+tersenyum."
+0000000000000,プロデューサー,"そうか。面と向かっていわれると、なんだかこそばゆいな
+でも、咲耶はまだこれからだろ？","Begitu. Saat kamu mengatakannya langsung di depan saya, saya jadi sedikit
+malu. Tapi kamu masih ingin terus melangkah dari
+sini, kan?"
+6006001070050,咲耶,そうだね、わかっているよ,"Benar, kamu mengerti."
+6006001070060,咲耶,"優勝はできなかったけど、また、一から自分を磨いて
+みんなをもっと笑顔にできるようにがんばるよ！","Meski saya tidak bisa menang, saya akan mengasah diri saya lagi
+dari awal. Saya akan berusaha sebaik mungkin agar bisa membuat semua orang
+tersenyum!"
+0000000000000,プロデューサー,"俺も手伝わせてもらうよ。咲耶が思いっきりできるように
+サポートするからな！","Dan saya juga akan membantumu. Saya akan terus mendukungmu dengan
+segenap kemampuan saya!"
+info,produce_events/600600107.json,,
+Translator,Batsu,,

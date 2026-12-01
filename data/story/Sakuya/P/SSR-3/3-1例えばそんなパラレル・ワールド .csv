@@ -1,0 +1,163 @@
+id,name,text,trans
+2006008010010,咲耶,"……プロデューサー
+フィッティング、終わったよ","...Produser, saya sudah selesai mencoba pakaian."
+0000000000000,プロデューサー,"ああ……
+着た感じはどうだ？",Ah... Bagaimana rasanya dipakai?
+2006008010020,咲耶,"この通り、ピッタリだよ
+どうだい？　この衣装は","Seperti yang Anda lihat, sangat sempurna.
+Apa pendapat Anda?
+Tentang pakaian ini, maksud saya."
+0000000000000,プロデューサー,"うん、よく似合ってるよ
+さすが咲耶、上手く着こなしてるな","Yah, pakaian itu sangat cocok untukmu.
+Kau memakainya dengan baik, seperti biasanya."
+2006008010030,咲耶,アナタにそう言ってもらえてよかったよ、フフ,"Saya senang mendengarnya dari Anda, fufu."
+0000000000000,プロデューサー,"咲耶、なんだか楽しそうだな
+よっぽどその衣装が気に入ったのか？","Sepertinya kau sedang dalam suasana hati yang sangat baik.
+Apakah kau sangat menyukai pakaian itu?"
+2006008010040,咲耶,おや、気付かれてしまったかい？,"Oh, jadi Anda menyadarinya?"
+0000000000000,咲耶,フフ……そうだね。きっと、この衣装のおかげかな,"Fufu... Saya rasa memang begitu.
+Saya bayangkan pakaian itu memainkan peran besar di dalamnya."
+2006008010050,咲耶,"鏡の前に立った瞬間、
+そこにいるのが自分じゃないような錯覚に陥ったよ","Saat saya berdiri di depan cermin,
+saya terjebak dalam ilusi bahwa yang ada di sana bukan diri saya."
+2006008010060,咲耶,"私ではない、違う私を見ている……
+そんな気がするんだ","Yang saya lihat bukanlah saya, melainkan saya yang berbeda...
+Begitulah rasanya."
+0000000000000,プロデューサー,"モデルの時だって、
+色んな衣装を着ていたんじゃないのか？","Bukankah kau sudah mengenakan berbagai macam pakaian, bahkan selama
+masa modelingmu?"
+2006008010070,咲耶,"もちろん、モデルとして様々な衣装に
+袖を通すのは楽しかったよ","Tentu saja, dan selalu menyenangkan
+mengenakan pakaian yang berbeda sebagai seorang model."
+2006008010080,咲耶,"スポーティーな私、エレガントな私……
+色々な自分に変身できたからね","Baik saya yang sporty, maupun saya yang elegan...
+Saya dapat berubah menjadi begitu banyak
+versi dari diri saya."
+2006008010090,咲耶,"けれど……
+この衣装は、少し特別なんだよ","Meski begitu...
+Ada sesuatu yang istimewa tentang pakaian ini."
+0000000000000,プロデューサー,"確かに……
+モデル仕事で着る服とは少し、違うかもしれないけど……","Memang ada...
+Pakaian ini MEMANG sedikit berbeda dari jenis pakaian yang
+biasa kau kenakan untuk pekerjaan modeling..."
+2006008010100,咲耶,フフ、もうわかってるじゃないか,"Fufu, Anda sudah tahu, ya?"
+2006008010110,咲耶,"この衣装を着ていると、なんだか……
+違う世界の住人になったかのような気持ちになれるんだ","Ketika saya mengenakan pakaian ini...
+Saya merasa seperti hidup di dunia yang berbeda."
+2006008010120,咲耶,"アナタがプロデュースする、アンティーカの世界……
+……アナタが生み出した世界の、ね","Dunia L'Antica, dunia yang diproduseri oleh Anda...
+...Dunia yang dibuat oleh tangan Anda, maksud saya."
+0000000000000,プロデューサー,"なるほど……
+咲耶らしいな","Ah, begitu...
+Cara mengungkapkan yang sangat Sakuya."
+2006008010130,咲耶,"フフ、アナタの生み出した世界で
+私はどんなふうに生きているのだろう","Fufu, saya penasaran tentang kehidupan yang akan saya jalani,
+hidup di dunia yang Anda buat itu."
+2006008010140,咲耶,"恋鐘、摩美々、結華、霧子も……きっとそれぞれが、
+アナタの世界で『自分らしく』生きているはずだ","Begitu juga dengan Kogane, Mamimi, Yuika, dan Kiriko...
+Saya tentu membayangkan mereka juga menjalani hidup dengan cara ""mereka 
+sendiri"" di dalam dunia Anda ini."
+0000000000000,プロデューサー,ああ、きっとそうだろうな,"Ya, saya yakin mereka juga begitu."
+2006008010150,咲耶,"そして……その世界で、
+私はどのようにアナタと出会うのだろうね","Dan kemudian... Orang pasti bertanya-tanya bagaimana saya bisa
+bertemu dengan Anda di dunia itu."
+0000000000000,プロデューサー,えっ、俺も居るのか？,"Hah, saya juga ada di sana?"
+2006008010160,咲耶,もちろん。私たちの世界の生みの親だからね,"Tentu saja. Anda lah yang menciptakan 
+dunia kami ini, bagaimanapun juga."
+2006008010170,咲耶,"私とアナタはどんな世界でも出会えるはずだと、
+そう私は信じているよ","Di dunia mana pun, saya percaya Anda dan saya
+akan dapat bertemu."
+2006008010180,咲耶,"あの日出会えたように……
+運命のように、必然のように……","Seperti saat kita bertemu pada hari itu...
+Seolah sudah ditakdirkan, seolah sudah tidak terelakkan..."
+select,,またスカウトするかもな,"Apakah saya akan
+merekrutmu
+sekali lagi?"
+select,,気付けるかな？,"Apakah kau akan
+menyadarinya?"
+select,,今度は違う関係かもな,"Apakah hubungan
+kita akan
+berbeda?"
+0000000000000,,★選択肢①【またスカウトするかもな】,★Pilihan①
+0000000000000,プロデューサー,またスカウトするかもな,Apakah saya akan merekrutmu sekali lagi?
+2006008010190,咲耶,"そうだね……
+それはとても素晴らしい","Mungkin...
+Itu sungguh akan sangat luar biasa."
+2006008010200,咲耶,"アナタは、きっと私を見つけてくれる……
+私の中に眠るものを、呼び覚ましてくれる","Anda pasti akan menemukan saya...
+Dan membangkitkan apa yang tertidur di dalam diri saya."
+0000000000000,プロデューサー,はは、随分期待してくれてるんだな,"Haha, kau mengharapkan banyak dariku, ya?"
+2006008010210,咲耶,期待じゃないよ、信頼さ,"Saya tidak mengharapkan, saya mempercayai."
+2006008010220,咲耶,"そして私は……どこにいても、どんなアナタでも、
+迷わずにその手を取るだろう","Dan karena itu... Di mana pun saya berada, siapa pun Anda,
+saya akan menggenggam tangan Anda tanpa ragu."
+2006008010230,咲耶,"どんな世界でも、何度生まれ変わっても、
+私とアナタはこうやって出会うんだ","Di dunia mana pun, berapa kali pun
+saya terlahir kembali, beginilah cara Anda dan saya akan bertemu."
+2006008010240,咲耶,"そして私は、何度だって
+アナタに連れて行ってもらう","Berkali-kali, saya akan meminta Anda membawa saya pergi."
+2006008010250,咲耶,"それまでと違う、夢のような、幻のような──
+そんな美しい世界へとね","Ke dunia yang berbeda, dunia yang seperti mimpi, seperti ilusi──
+Dunia yang sungguh indah."
+0000000000000,,★選択肢②【気付けるかな？】,★Pilihan②
+0000000000000,プロデューサー,気付けるかな？,Apakah kau akan menyadarinya?
+2006008010260,咲耶,気付いてみせるよ,"Saya pasti akan menyadarinya, lihat saja."
+2006008010270,咲耶,"どこにいても、どんな世界でも
+私はアナタのことを、必ず……","Di mana pun saya berada, di dunia apa pun kita berada,
+saya yakin saya akan menyadari Anda..."
+2006008010280,咲耶,"それに……きっとアナタも、気付いてくれる
+あの日、私に声をかけてくれたように……","Lagipula... Saya yakin Anda juga akan menyadari saya,
+seperti saat Anda memanggil saya pada hari itu..."
+2006008010290,咲耶,"世界が変わっても、アナタは私を
+何度だって見付けてくれる","Meski dunia berubah, Anda tetap akan menemukan saya,
+berkali-kali."
+2006008010300,咲耶,"フフ……
+そう思うのは、私の自惚れかもしれないね","Fufu...
+Mungkin harga diri saya lah yang memunculkan pikiran itu."
+0000000000000,プロデューサー,"いや……そんなことはない
+俺だってきっと、咲耶を探し出してみせるさ","Tidak... Saya tidak akan menyebutnya begitu.
+Saya yakin saya juga akan mencarimu."
+0000000000000,プロデューサー,咲耶の輝きは、特別だからな,"Ada kilau istimewa dalam dirimu, Sakuya."
+2006008010310,咲耶,"フフ。それなら、アナタときちんと出会えるよう
+どんな世界でも励んでおかないとね","Fufu. Kalau begitu, di dunia mana pun saya berada, saya harus berusaha
+sendiri agar kita dapat bertemu sebagaimana mestinya."
+2006008010320,咲耶,"アナタに見つけてもらえるような輝きを放つ
+『私』であるように……","Saya berharap dapat bersinar cukup terang agar Anda dapat
+menemukan ""saya""..."
+0000000000000,,★選択肢③【今度は違う関係かもな】,★Pilihan③
+0000000000000,プロデューサー,今度は違う関係かもな,Apakah hubungan kita akan berbeda?
+2006008010330,咲耶,おや、それは面白い発想だね,"Oh, ide yang sangat menarik, itu."
+2006008010340,咲耶,"アイドルとプロデューサー以外の関係か……
+違う世界ならば、そんなこともあるかもしれない","Hubungan selain hubungan idol dan produser?
+Di dunia lain, hal itu sangat mungkin terjadi."
+2006008010350,咲耶,"フフ、その世界で私たちはどんなふうに出会うのかな
+そして、どんな関係を築いていくのだろう……","Fufu, saya penasaran bagaimana kita bisa bertemu di dunia seperti itu.
+Hubungan seperti apa yang akan kita bentuk..."
+0000000000000,プロデューサー,いろんな可能性があるだろうな,"Akan ada banyak kemungkinan, saya rasa."
+2006008010360,咲耶,そうだね。様々な可能性が秘められているよ,Benar. Kemungkinan yang menanti sangat banyak.
+2006008010370,咲耶,"私がプロデューサーで、プロデューサーがアイドル
+そんなこともあるかもしれないね","Mungkin ada yang menjadikan saya sebagai produser, dan Anda
+sebagai idol."
+0000000000000,プロデューサー,お、俺がアイドルなのか？,"A-aku, seorang idol?"
+2006008010380,咲耶,クス。可能性のひとつだよ,Heh. Itu hanya salah satu kemungkinan.
+2006008010390,咲耶,"それだけじゃない。アナタが教師で私が生徒だったり、
+私がアスリートでアナタがコーチだったり……","Tetapi itu bukan satu-satunya. Bisa saja Anda sebagai
+guru dan saya sebagai murid, atau saya sebagai
+atlet dan Anda sebagai pelatih..."
+2006008010400,咲耶,"フフ、実際にはありえないけれど
+こんなふうに考えてみるのも、楽しいものだね","Fufu, meski mungkin mustahil dalam kenyataan,
+pikiran-pikiran ini layak untuk dinikmati, ya?"
+0000000000000,プロデューサー,"そうだな……でもそんな世界で
+俺と咲耶はどう関わっているんだろうな","Saya rasa begitu... Tetapi di dunia-dunia itu, bagaimana Anda dan
+saya akan saling memengaruhi?"
+2006008010410,咲耶,それを想像するのも楽しみのひとつさ,Membayangkan hal itu hanyalah bagian dari kesenangannya.
+2006008010420,咲耶,"けど……どんな関係でも、
+きっとこれだけは決まっている","Meski... Apa pun hubungan yang mungkin kita miliki,
+saya tahu satu hal akan tetap pasti."
+2006008010430,咲耶,アナタは、私にとっての『特別』だということ……,"Anda adalah ""istimewa""  bagi saya..."
+2006008010440,咲耶,"どんな世界でも、どのような関係でも
+アナタはそんな存在になると、私は確信しているよ","Di dunia mana pun kita berada, apa pun
+hubungan yang mungkin kita miliki, saya yakin bahwa inilah
+Anda bagi saya."
+info,produce_events/200600801.json,,
+Translator,K,,

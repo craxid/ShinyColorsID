@@ -1,0 +1,47 @@
+id,name,text,trans
+0000000000000,プロデューサー,"『W.I.N.G.』の第１審査、無事に通過した
+おめでとう、咲耶！","Kau lolos tahap pertama W.I.N.G.!
+Selamat, Sakuya!"
+7006001010010,咲耶,うん、そうだと思っていたよ,"Hmm, aku sudah menduganya."
+0000000000000,プロデューサー,"（ん？　嬉しそうではあるが
+あまり驚いてないな……）","(Hah? Dia tampak senang, tapi tidak terlalu terkejut...)"
+0000000000000,プロデューサー,"そうだと思っていた、か
+自信があったんだな？","Kau sudah menduganya... 
+Apa kau merasa percaya diri?"
+7006001010020,咲耶,私なりに手応えはあったよ,Aku harus menjawab tantangan itu.
+7006001010030,咲耶,"審査を通過できるだろうと
+自信を持って思える程度にはね","Dan itu berarti aku cukup percaya diri untuk berpikir aku 
+bisa lolos dari babak pertama, ya."
+7006001010040,咲耶,"そう思えたのは、
+プロデューサーがいてくれたおかげかな","Dan itu mungkin berkat dirimu, Produser."
+0000000000000,プロデューサー,俺が？,Aku?
+7006001010050,咲耶,"写真撮影の時にも
+アドバイスをしてくれたからね","Seperti saat kau memberiku saran selama pemotretan 
+itu."
+7006001010060,咲耶,あの時はおかげでいい撮影ができたよ,"Hasilnya bagus, karena kau sudah membantuku."
+7006001010070,咲耶,"プロデューサーがサポートしてくれたおかげで
+私は自分の力を引き出せたんだ","Dengan dukunganmu, Produser, aku merasa bisa mengeluarkan 
+lebih banyak kekuatanku sendiri."
+0000000000000,プロデューサー,"そうなのか。俺はプロデューサーとして
+咲耶の力になれているなら嬉しいよ","Oh, benarkah? Sebagai produser mu, Sakuya, mengetahui aku bisa 
+membantu melakukan itu membuatku sangat senang!"
+7006001010080,咲耶,うん、いつも力になってくれてる,Ya. Kau sudah melakukan lebih dari itu.
+7006001010090,咲耶,"まだまだ先は長い
+これからもサポートをお願いするよ","Jalan di depan masih panjang. Aku mengandalkan dukunganmu 
+untuk itu."
+7006001010100,咲耶,それで、もっと多くの人を笑顔にしよう,"Dan setelah itu, aku bisa membuat lebih banyak orang tersenyum!"
+0000000000000,プロデューサー,"その意気だ
+この調子で、ふたりでがんばろうな","Itu semangatnya! Kita akan terus bekerja sekeras itu, 
+bersama-sama!"
+7006001010110,咲耶,"ああ
+みんなに笑顔を届けていこう","Hmm.
+Ayo, supaya kita bisa menghadirkan senyum di wajah semua orang."
+0000000000000,プロデューサー,"その様子なら安心だ
+期待しているぞ、咲耶","Aku tahu aku bisa mempercayaimu. Aku punya harapan besar untukmu, 
+Sakuya."
+7006001010120,咲耶,"プロデューサーの期待か
+ぜひとも応えたいね","Dan aku akan berusaha sebaik mungkin untuk memenuhinya, Produser."
+7006001010130,咲耶,"それじゃあ
+さっそく次を目指してレッスンするよ",Baiklah! Aku siap untuk latihan berikutnya!
+info,produce_events/700600101.json,,
+Translator,,,

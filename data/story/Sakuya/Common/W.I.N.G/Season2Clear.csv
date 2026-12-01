@@ -1,0 +1,52 @@
+id,name,text,trans
+0000000000000,プロデューサー,"おめでとう、咲耶
+第２審査も突破したぞ","Selamat, Sakuya!
+Kau berhasil melewati musim kedua!"
+7006001030010,咲耶,それは良かった！,Senang mendengarnya!
+0000000000000,プロデューサー,これでまた１歩『W.I.N.G.』に近づいたな！,Dan sekarang kau selangkah lebih dekat ke W.I.N.G.!
+7006001030020,咲耶,"ああ、少しずつ前に進んでいるのが
+実感できるよ","Ya. Sedikit demi sedikit,
+tapi aku benar-benar merasa berkembang."
+7006001030030,咲耶,"……とはいえ
+ここからはもっと厳しくなるだろうね","Meskipun...
+Dari sini ke depan hanya akan semakin sulit."
+0000000000000,プロデューサー,"ああ、そうだな……
+他のアイドル達のレベルも、どんどん上がっていくだろう","Ah, benar...
+Dan semua idol lain yang bersaing denganmu
+juga akan meningkatkan permainan mereka."
+7006001030040,咲耶,"次の審査も通過して、
+ファンに笑顔を届けたいな","Aku ingin lolos tahap berikutnya juga,
+dan aku juga ingin membuat penggemarku tersenyum."
+7006001030050,咲耶,さっそくレッスンをするよ！,Jadi ayo lanjutkan ke lebih banyak latihan!
+0000000000000,プロデューサー,"大丈夫か？
+無理はしないようにするんだぞ？","Apa kau yakin?
+Kau tidak memaksakan diri terlalu keras, kan?"
+7006001030060,咲耶,"フフ。大丈夫だよ
+プロデューサーは心配性だな","Haha, tidak, aku baik-baik saja.
+Kau suka sekali khawatir, bukan begitu, Produser?"
+0000000000000,プロデューサー,"咲耶は誰かのためとなると
+すぐにがんばりすぎてしまうからな","Aku hanya berpikir kau tipe orang yang bekerja terlalu keras kalau
+ada seseorang yang ingin kau perjuangkan, Sakuya."
+0000000000000,プロデューサー,"この間のファンレターの件だって……
+本当に心配したんだぞ","Maksudku, pikirkan surat penggemar yang kau tulis itu...
+Aku khawatir karena ada alasannya!"
+7006001030070,咲耶,"あの件はすまなかったね
+多少無理をしてしまうのは性分のようだ","Yah, aku sudah bilang aku menyesal soal itu.
+Kurasa sudah sifatku untuk bekerja sedikit terlalu keras."
+0000000000000,プロデューサー,そこまで熱心なのはうれしいが……,"Kau tahu aku mengagumi betapa kerasnya usahamu, tapi..."
+7006001030080,咲耶,"特に今は大事な時期だ
+手加減なしでやっていきたいんだ","Dan sekarang, lebih dari sebelumnya, apa yang kulakukan itu penting.
+Aku tidak akan bersikap lunak pada diriku sendiri.
+Bukan seperti itu aku ingin menjadi."
+7006001030090,咲耶,後悔だけはしたくないからね,"Hiduplah tanpa penyesalan, kau tahu?"
+0000000000000,プロデューサー,"そうか……
+咲耶の想いはよくわかったよ","Yah... Aku pasti mengerti, Sakuya."
+0000000000000,プロデューサー,それでも無茶をしすぎてるようなら止めるからな,"Dan kalau sepertinya aku mengomelimu soal itu,
+aku akan berhenti."
+7006001030100,咲耶,"ああ、わかった
+そうやってサポートしてくれるのはありがたいよ","Ya. Aku juga mengerti.
+Dan aku sangat berterima kasih atas semua yang sudah kau lakukan untukku."
+0000000000000,プロデューサー,じゃあ、一緒に頑張って行くぞ！,Kalau begitu ayo terus bekerja sama dan menangkan ini!
+7006001030110,咲耶,よろしく頼むよ、プロデューサー！,"Pastikan kau selalu mendukungku, Produser!"
+info,produce_events/700600103.json,,
+Translator,,,

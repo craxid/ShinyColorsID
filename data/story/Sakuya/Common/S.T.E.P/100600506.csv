@@ -1,0 +1,59 @@
+id,name,text,trans
+produce_events1006005063,咲耶,お疲れ様です──,Selamat pagi──
+produce_events1006005067,咲耶,…………──,......──
+produce_events10060050612,プロデューサー,──お、咲耶！,"──Oh, Sakuya!"
+produce_events10060050613,咲耶,やぁ,Hai.
+produce_events10060050614,プロデューサー,"ごめんな、すぐ出迎えられなくて
+ちょっと奥の部屋に入ってて──","Maaf tidak bisa segera menyambutmu,
+tadi aku di ruangan belakang──"
+produce_events10060050615,プロデューサー,おかえり,Selamat datang.
+produce_events10060050616,咲耶,……,......
+produce_events10060050617,プロデューサー,──いや待ってくれ素で間違えた,"──Tunggu, bukan, aku salah bicara."
+produce_events10060050618,プロデューサー,おはよう、お疲れ様,Selamat pagi juga.
+produce_events10060050619,咲耶,"フフッ
+私は別に『おかえり』でもかまわないのだけれど","Fufu.
+Sebenarnya aku tidak keberatan mendengarmu mengucapkan
+""selamat datang"" juga."
+produce_events10060050620,咲耶,おはよう、お疲れ様,"Tapi sama-sama, selamat pagi juga."
+produce_events10060050621,咲耶,──『ただいま』？,"──Atau, ""Aku pulang""?"
+produce_events10060050622,プロデューサー,ははは……,Hahaha...
+produce_events10060050623,プロデューサー,"今久しぶりに
+先生をお母さんって呼ぶ恥ずかしさを味わってる","Sudah lama aku tidak semalu ini,
+seperti tidak sengaja memanggil guru dengan sebutan ""Ibu""."
+produce_events10060050624,咲耶,恥ずかしがらなくてもいいのに,Tidak perlu malu soal itu.
+produce_events10060050625,プロデューサー,からかってきた人の言うことかー？,Bicara begitu padahal kamu yang menggodaku?
+produce_events10060050626,咲耶,違いない,Memang benar.
+produce_events10060050627,咲耶＆プロデューサー,はははっ,Hahaha!
+produce_events10060050628,プロデューサー,"──ってすまん、ここで引き止めて
+中入ってくれ","──Maaf, cukup bercandanya, masuklah."
+produce_events10060050629,プロデューサー,みんなももう揃ってる,Yang lain sudah berkumpul semua.
+produce_events10060050630,咲耶,"おや、私が最後か
+悪いことをしてしまったね……","Oh, aku yang terakhir?
+Aku benar-benar melakukan kesalahan..."
+produce_events10060050631,プロデューサー,"はは、約束の時間までまだあるよ
+悪いことなんかじゃない","Haha, masih ada waktu sebelum rapatnya
+dimulai. Kamu tidak melakukan kesalahan apa pun."
+produce_events10060050632,プロデューサー,"咲耶はいっつも早いし、
+たまにはみんなから迎えてもらうのもいいだろ","Kamu selalu datang paling awal, jadi sesekali biarlah
+yang lain yang menyambutmu."
+produce_events10060050633,咲耶,フフッ、甘いなぁ,"Fufu, manis sekali."
+produce_events10060050634,プロデューサー,ええ……？,Eh...?
+produce_events10060050638,咲耶,"行きがけにお菓子を買ってきたのだけれど
+これでお詫びの品になるかな","Aku membeli camilan manis dalam perjalanan ke sini,
+semoga ini bisa jadi permintaan maafku."
+produce_events10060050639,咲耶,──と、いけない,"──Ah, tidak jadi."
+produce_events10060050640,咲耶,"これから打ち合わせだというのに、
+みんなで集まれるからとはしゃいでいるのがバレてしまう","Kita akan segera rapat, tapi aku malah di sini,
+membawa oleh-oleh, ketahuan betapa senangnya
+aku bertemu semua orang lagi."
+produce_events10060050641,プロデューサー,"逆に聞くけど、お菓子の件がなければ
+バレてなかったと思ってるのか？","Kalau begitu biar kutanya: menurutmu camilan itu
+benar-benar yang akan membocorkannya?"
+produce_events10060050642,咲耶,これはこれは,"Yah, tentu saja."
+produce_events10060050643,プロデューサー,咲耶のプロデューサーのこと、なめてもらっちゃ困るぞ,Jangan berani-berani meremehkan produsermu!
+produce_events10060050644,咲耶,フフフッ,Fufufu.
+produce_events10060050648,プロデューサー,ほら、どうぞ,"Nah, silakan."
+produce_events10060050649,咲耶,ありがとう,Terima kasih.
+produce_events10060050651,咲耶,────みんな、お待たせ！,"────Semuanya, maaf membuat kalian menunggu!"
+info,produce_events/100600506.json,,
+Translator,K,,

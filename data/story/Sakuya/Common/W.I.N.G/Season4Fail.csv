@@ -1,0 +1,52 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,Begitu ya... Kalau begitu kita tidak akan masuk final.
+7901001080010,はづき,"……不参加って連絡が来たとき、
+聞き間違いかと思いました","Ketika mereka menelepon kami untuk memberi tahu kami kau tidak akan ikut, saya pikir 
+saya tidak mendengar dengan benar."
+7901001080020,はづき,"私には、どうして彼女が参加できないのか
+ちっともわかりません……！","Saya hanya tidak mengerti bagaimana dia bisa tersingkir dari W.I.N.G. 
+setelah semua yang dia lakukan!"
+7902001080010,社長,"その気持ちはわかるが……これが結果なんだ
+受け入れるより他にあるまい","Aku mengerti maksudmu... Tapi apa yang sudah terjadi ya sudah terjadi.
+Kita harus menerimanya."
+7901001080030,はづき,"……私、きっとあの子のファンだったんですね
+だからこの結果が、悔しくてたまらないんです……","...Saya juga penggemarnya, kau tahu. Itu sebabnya saya sangat 
+kesal soal ini..."
+0000000000000,プロデューサー,"俺もです。彼女のプロデューサーである俺自身が、
+誰よりも彼女のファンでしたから","Aku juga. Sebagai produsernya, aku merasa seperti aku adalah 
+penggemar terbesarnya."
+0000000000000,プロデューサー,"……社長
+俺、彼女に会いに行ってきます","...Presiden, aku akan pergi memberi tahu dia."
+7902001080020,社長,ああ、そうするといい,Hmm. Semoga beruntung.
+7006001080010,咲耶,"プロデューサー。どうだったんだい？
+最終審査の結果は……","Produser, apa kau sudah mendengar sesuatu tentang 
+hasilnya...?"
+0000000000000,プロデューサー,最終審査には……残念ながら通過できなかった,"Hasilnya sudah keluar, dan... Maaf sekali, tapi kau tidak 
+lolos."
+7006001080020,咲耶,そうか……,Begitu ya...
+0000000000000,プロデューサー,"咲耶はここまでよくがんばった
+これは……俺の力不足だ","Sakuya, tidak ada lagi yang bisa kau lakukan. 
+Ini... semua salahku."
+7006001080030,咲耶,"プロデューサーのせいじゃないさ
+そんなに自分を責めないでほしい","Tidak, Produser, bukan begitu. Jangan menyalahkan dirimu seperti ini."
+0000000000000,プロデューサー,咲耶……,Sakuya...
+7006001080040,咲耶,"『W.I.N.G.』の舞台に立てなかったことは、すごく悔しい
+でも……","Aku benci tidak bisa tampil di final W.I.N.G. 
+Aku sangat membencinya. Tapi..."
+7006001080050,咲耶,"もう少しで手が届くところまで連れてきてくれた
+プロデューサーには感謝してるんだ","Aku tidak bisa membayangkan aku pernah sedekat ini kalau 
+bukan karenamu. Terima kasih, Produser."
+0000000000000,プロデューサー,"俺も、咲耶と一緒にここまで来られたこと
+誇りに思っている……","Aku juga! Aku sangat bangga padamu karena sudah sampai sejauh ini, 
+Sakuya..."
+0000000000000,プロデューサー,"『W.I.N.G.』には出場できなかったが
+咲耶は十分、魅力的なアイドルだよ","Bahkan kalau kau tersingkir dari W.I.N.G., Sakuya, kau sudah menjadi 
+idol yang luar biasa, menawan, dan berkarisma."
+7006001080060,咲耶,"フフ、ありがとう。プロデューサー
+これからも、よろしく頼むよ！","Haha, terima kasih. Baiklah, Produser, aku akan mengandalkanmu untuk 
+terus melangkah!"
+0000000000000,プロデューサー,"ああ
+これからも一緒に、頑張っていこうな！","Hmm!
+Kita akan terus melangkah, bersama-sama!"
+info,produce_events/700600108.json,,
+Translator,,,

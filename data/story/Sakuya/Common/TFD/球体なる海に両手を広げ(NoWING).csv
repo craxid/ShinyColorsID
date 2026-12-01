@@ -1,0 +1,48 @@
+id,name,text,trans
+0000000000000,プロデューサー,──色紙、ここに置いておくからな,"──Kertas untuk tanda tangan.
+Kutaruh di sini, ya."
+1006002010010,咲耶,"ありがとう、プロデューサー
+すぐに取り掛かるよ……ええと……","Terima kasih, Produser.
+Aku akan segera mulai... Hmm..."
+0000000000000,プロデューサー,"ペンならこれを使ってくれ
+枚数が多いから大変だと思うけど","Penanya pakai ini.
+Jumlahnya banyak, jadi pasti melelahkan,
+ada banyak lembar yang harus diselesaikan."
+1006002010020,咲耶,"構わないさ
+私のサインを望んでくれる人のためならね","Tidak masalah. Lagipula,
+ini untuk penggemar yang menginginkan tanda tanganku."
+1006002010030,咲耶,"あ……
+横に添えるメッセージは変えても構わないかな？","Oh...
+Bolehkah aku menambahkan pesan di sisinya?"
+0000000000000,プロデューサー,"お、そうしてくれるとありがたい
+さすが、咲耶はファンサービスが上手いな","Itu akan sangat membantu. Kamu memang pandai
+memanjakan penggemarmu, Sakuya."
+1006002010040,咲耶,"フフ、サービスというつもりは無いのだけれどね
+思いついたら、止まらなくなってしまうだけで……","Fufu, bukan maksudku memanjakan mereka,
+hanya saja aku tidak bisa berhenti begitu sudah terbawa suasana."
+1006002010050,咲耶,"もし、やりすぎの時があったら、
+言ってもらえると嬉しいよ","Tapi, kalau suatu saat aku berlebihan,
+aku akan senang kalau kamu memberitahuku."
+0000000000000,プロデューサー,"いやいや、大丈夫だ
+その心配りのおかげでいつも助かっている","Tidak, tidak, bukan apa-apa! Justru perhatianmu
+itulah yang selalu membantuku."
+1006002010060,咲耶,本当に？　この間の握手会も……？,"Benarkah? Lalu bagaimana dengan acara jabat tangan
+tempo hari...?"
+0000000000000,プロデューサー,"あー、あの時は確かに……
+予定の時間をだいぶオーバーしたか……","Ah, waktu itu ya...
+Kita memang jauh melewati jadwal, ya..."
+1006002010070,咲耶,そうだよ。思い出したかい？,"Benar. Kamu ingat, kan?"
+1006002010080,咲耶,"私はそういった意味で優等生ではないからね
+放っておくと大変なことになるよ","Aku tidak bisa dibilang patuh sepenuhnya pada
+aturan, tapi aku tidak ingin membuat penggemarku yang lain
+menunggu seperti itu."
+0000000000000,プロデューサー,"はは……しかしそれくらい、
+咲耶にとって心を込めるのは自然なことなんだな","Haha... Berarti memang sudah bakatmu untuk
+mencurahkan hati ke dalam sesuatu, Sakuya."
+1006002010090,咲耶,──ああ、私そのものと言ってもいいかもしれない,"──Iya, mungkin bisa dibilang
+itu memang aku apa adanya."
+1006002010130,咲耶,"──私は世界を愛している……
+世界のあらゆるものを喜びで満たしたいんだよ","──Aku mencintai dunia ini...
+Dan karena itu aku ingin memenuhinya dengan kegembiraan."
+info,produce_events/100600211.json,,
+Translator,Lewdacriz,,

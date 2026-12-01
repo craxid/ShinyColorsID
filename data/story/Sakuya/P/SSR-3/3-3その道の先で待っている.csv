@@ -1,0 +1,135 @@
+id,name,text,trans
+0000000000000,プロデューサー,"……やはり、次の現場入りは
+ギリギリになってしまいそうだな","...Sepertinya kita benar-benar mepet untuk bagian berikutnya
+ini, saya sudah menduga hal ini akan terjadi."
+0000000000000,プロデューサー,"すまん、咲耶
+近くで下ろすから、先に向かってくれるか？","Maaf, Sakuya.
+Saya akan menurunkanmu di dekat sini, bisakah kau melanjutkan dari sana?"
+2006008030010,咲耶,ああ、構わないよ,"Tentu, saya tidak keberatan."
+0000000000000,プロデューサー,"少し走らないと間に合わないかもしれない
+俺も車を駐車場に停めたら、すぐに合流するから──","Kau harus berlari, bila kau berhasil tiba tepat waktu.
+Saya akan bergabung kembali denganmu begitu saya memarkir mobil di tempat parkir."
+0000000000000,プロデューサー,……悪いな、バタバタさせてしまって,...Maaf karena membuat semuanya berantakan.
+2006008030020,咲耶,アナタが謝ることなど何もないさ,Tidak ada yang perlu Anda sesali di sini.
+2006008030030,咲耶,"私のことを待ってくれる人がいるんだ
+本当はいつだって、駆け足で向かいたいくらいだよ","Ada seseorang yang menunggu saya di luar sana.
+Sejujurnya, saya akan berlari menemui mereka kapan pun, setiap hari!"
+0000000000000,プロデューサー,"咲耶らしいな……
+でも、無理はしないでくれよ","Itu memang kalimat khas Sakuya...
+Tetapi tetap, jangan terlalu memaksakan diri."
+2006008030040,咲耶,"クス。心配してくれているのかい？
+ありがとう、プロデューサー","Heh. Masih mengkhawatirkan saya?
+Terima kasih, Produser."
+2006008030050,咲耶,アナタも、急いで事故など起こさないようにね,"Pastikan saja Anda tidak menyebabkan kecelakaan karena
+terburu-buru Anda sendiri juga, ya?"
+0000000000000,プロデューサー,"ありがとう
+俺なら大丈夫だよ、安全運転を心がけてるしな","Terima kasih.
+Saya akan baik-baik saja, saya pengemudi yang aman."
+2006008030060,咲耶,フフ、それなら安心したよ,"Fufu, senang mendengarnya."
+2006008030070,咲耶,"アナタに何かあったら、私はアナタを急がせた
+罪悪感で何をしてしまうかわからないからね……","Seandainya terjadi sesuatu pada Anda, itu karena
+saya yang membuat Anda terburu-buru. Saya tidak tahu bagaimana saya akan menghadapi
+rasa bersalah yang muncul sebagai akibatnya..."
+0000000000000,プロデューサー,ええっ？,Hah?
+2006008030080,咲耶,"私の愚行を見て、
+アナタはどう思うだろうか……",Apa yang akan Anda pikirkan tentang tindakan bodoh saya sendiri...?
+2006008030090,咲耶,"ああ……
+そんなことにならなければいいのだけれど……","Ah...
+Betapa saya berharap hal itu tidak terjadi..."
+0000000000000,プロデューサー,"わ、わかってるって
+そうならないように、充分気を付けるから","B-baiklah, saya mengerti.
+Saya akan berhati-hati agar hal itu tidak terjadi."
+2006008030100,咲耶,フフ……本当かい？,"Fufu, apakah Anda bersungguh-sungguh?"
+select,,心配しすぎだ,"Kau terlalu
+khawatir"
+select,,気を付けて行くよ,"Saya akan
+berhati-hati"
+select,,咲耶を待たせてるからな,"Saya membuatmu
+menunggu"
+0000000000000,,★選択肢①【心配しすぎだ】,★Pilihan①
+0000000000000,プロデューサー,心配しすぎだ,Kau terlalu khawatir.
+2006008030110,咲耶,おや、その言葉は心外だよ,"Oh, kata-kata yang mengejutkan untuk didengar."
+2006008030120,咲耶,"こんなふうに言い合ったのが
+今生の別れになるかもしれないんだ","Ini bisa jadi kata-kata terakhir yang pernah kita
+ucapkan satu sama lain, kata-kata perpisahan kita."
+2006008030130,咲耶,"アナタは私に、『あの時もっと言っておけば』
+なんて後悔をさせたいのかな？","Apakah Anda ingin meninggalkan saya dengan penyesalan
+""Saya seharusnya mengatakan lebih banyak saat masih ada kesempatan""?"
+0000000000000,プロデューサー,……そうだな、言葉が悪かった,"...Baiklah, itu pilihan kata yang buruk dari saya."
+0000000000000,プロデューサー,"すまない、咲耶
+ちゃんと気を付けるよ","Maaf, Sakuya.
+Saya akan berhati-hati."
+2006008030140,咲耶,"……私も、強く言い過ぎたね
+つい意固地になってしまった","...Saya pun terlalu keras dengan kata-kata saya.
+Saya dikuasai oleh keras kepala."
+2006008030150,咲耶,しかし、アナタが私を心配してくれるように……,"Tetapi, sama seperti Anda mengkhawatirkan saya..."
+2006008030160,咲耶,"私も、アナタのことを想ってるんだよ
+……それだけは、理解してほしい","Begitu juga saya memikirkan Anda.
+...Hal ini saya harap Anda pahami."
+0000000000000,プロデューサー,"そうか……
+ありがとう、咲耶","Begitu...
+Terima kasih, Sakuya."
+2006008030170,咲耶,フフ、わかってくれたのならいいんだ,"Fufu, selama Anda mengerti."
+2006008030180,咲耶,"それじゃあ、焦らずに行こう
+お互いのために……今日のよりよい仕事のために、ね","Kalau begitu, mari kita tidak terburu-buru.
+Demi satu sama lain... Agar kita dapat bekerja
+lebih baik dari sebelumnya, ya?"
+0000000000000,,★選択肢②【気を付けて行くよ】,★Pilihan②
+0000000000000,プロデューサー,気を付けて行くよ,Saya akan berhati-hati.
+2006008030190,咲耶,ああ、そうしてくれると嬉しいな,"Ah, saya senang Anda akan begitu."
+2006008030200,咲耶,"私だけ先に行って、アナタが来てくれないなんて
+耐えられないからね","Saya tidak tahan pergi lebih dulu tanpa Anda
+yang tidak pernah muncul."
+0000000000000,プロデューサー,ああ……咲耶のためにも、安全運転を心がけるよ,"Tentu saja... Saya akan mengemudi dengan sangat hati-hati, hanya untukmu."
+0000000000000,プロデューサー,"もちろん、咲耶もだからな
+急ぐとは言っても、焦りすぎるなよ","Tentu saja, hal yang sama berlaku untukmu juga.
+Meski kau sedang terburu-buru, jangan terlalu tergesa-gesa."
+0000000000000,プロデューサー,"走って転んだり、よそ見して車にぶつかったり……
+あ、スタジオの廊下も走るなよ？","Seperti tersandung saat berlari, atau menoleh lalu
+menabrak mobil... Oh, dan jangan berlari di
+lorong studio juga, ya?"
+2006008030210,咲耶,クス。まるで先生に諭されている気分だね,Heh. Rasanya seperti saya sedang dimarahi seorang guru.
+2006008030220,咲耶,アナタにそう言われるのも、悪い気はしないのだけれど……,"Saya tidak merasa buruk mendengar Anda mengatakan semua ini, tetapi..."
+2006008030230,咲耶,小さな子どもじゃないんだ、きちんと自制するよ,"Saya bukan anak kecil, tahu. Saya akan bersikap sebagaimana mestinya."
+0000000000000,プロデューサー,"頼むぞ？　俺が元気に向かったのに
+咲耶がいなかったなんてことになったら、困るからな","Bolehkah saya memegang janji itu? Saya tidak ingin sampai di sana
+dengan suasana hati yang baik, lalu menemukan bahwa kau
+tidak ada di sana, Sakuya."
+2006008030240,咲耶,"ああ……
+私もアナタを困らせたくはないからね","Ah...
+Begitu juga saya, saya tidak menginginkan hal itu menimpa Anda."
+2006008030250,咲耶,"アナタが来てくれるなら
+私は必ず待っているよ","Bila Anda akan ada untuk saya, maka saya akan menunggu Anda,
+tanpa gagal."
+2006008030260,咲耶,"だから、私がどこにいても……
+アナタはまっすぐに、私のもとへ辿り着いて欲しいな","Jadi, di mana pun saya berada...
+Saya harap Anda menemukan jalan langsung kepada saya."
+0000000000000,,★選択肢③【咲耶を待たせてるからな】,★Pilihan③
+0000000000000,プロデューサー,咲耶を待たせてるからな,Saya membuatmu menunggu.
+2006008030270,咲耶,フフ、それは光栄だね,"Fufu, sungguh suatu kehormatan."
+2006008030280,咲耶,"では、アナタが来た時には完璧に仕事を終えている……
+なんてことをして、アナタを驚かせようか","Dan kemudian, saat Anda tiba, Anda akan telah
+menyelesaikan tugas Anda dengan sempurna...
+Kejutan apa yang akan saya berikan kepada Anda?"
+0000000000000,プロデューサー,"ええっ？
+まさか、流石に咲耶でも……","Hah?
+Maksud saya, saya tahu kau memang begitu, tetapi..."
+2006008030290,咲耶,クス。そこまで驚いてくれると言った甲斐があるな,Heh. Kejutan Anda akan menjadi hadiahnya sendiri.
+0000000000000,プロデューサー,じょ、冗談か……,I-ini lelucon...?
+2006008030300,咲耶,"フフ、
+さすがにそれは、私でも実現できそうにないからね","Fufu, dan syukurlah, karena saya ragu saya bisa
+mewujudkan hal seperti itu menjadi kenyataan."
+2006008030310,咲耶,"だけど、アナタが着いた時には
+仕事がスムーズに進むよう、努めておくよ","Bagaimanapun juga, begitu Anda tiba, saya akan melakukan semua yang saya bisa
+untuk memastikan pekerjaan ini berjalan lancar."
+0000000000000,プロデューサー,ああ、助かるよ,"Terima kasih, kau benar-benar penyelamat."
+2006008030320,咲耶,いや、お礼を言うのは私の方さ,"Tidak sama sekali, sayalah yang harus berterima kasih di sini."
+2006008030330,咲耶,"アナタの言葉のおかげで、
+アナタを待つ間も安心して仕事を進めていられそうだ","Berkat kata-kata Anda, saya dapat melaksanakan
+pekerjaan saya dengan tenang sambil menunggu kedatangan Anda."
+2006008030340,咲耶,"私が待っていると言えば
+アナタは必ず来てくれる……","Selama saya bilang saya akan menunggu Anda, Anda pasti
+akan datang kepada saya..."
+2006008030350,咲耶,フフ、なんだかとても、幸せな気分になれたよ,"Fufu, kebahagiaan yang luar biasa telah saya rasakan."
+info,produce_events/200600803.json,,
+Translator,K,,

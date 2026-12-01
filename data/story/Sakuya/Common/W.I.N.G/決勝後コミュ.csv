@@ -1,0 +1,26 @@
+id,name,text,trans
+6006001060010,咲耶,"私が、優勝できるなんて……
+想像以上の喜びが胸からあふれてくるよ……","Aku bisa memenangkan semuanya... Hatiku hampir 
+meledak karena kegembiraan..."
+0000000000000,プロデューサー,咲耶、本当によくがんばったな！,"Sakuya, kau benar-benar berhasil melakukannya!"
+6006001060020,咲耶,"優勝できたのも、プロデューサーのおかげだ
+……ありがとう","Ini juga berkat Produser aku bisa memenangkan 
+kejuaraan... Terima kasih."
+0000000000000,プロデューサー,"いや、俺は何も……
+咲耶ががんばったからだよ","Tidak, aku tidak melakukan apa-apa... Itu karena kau mengerahkan 
+segala kemampuanmu."
+6006001060030,咲耶,"そんなことはないさ
+プロデューサーがいなかったら今の私はなかっただろう",Bukan itu. Aku tidak akan berada di sini kalau bukan karenamu.
+6006001060040,咲耶,"この優勝は私とプロデューサー
+それにファンのみんなで掴んだんだ","Kemenangan ini adalah sesuatu yang kau dan aku, dan semua penggemar,
+raih bersama-sama."
+0000000000000,プロデューサー,ああ……,Ya...
+6006001060050,咲耶,"でも、これで終わりじゃない
+私はもっと多くの人を喜ばせたいんだ！","Tapi, ini bukan akhir. Aku ingin menyenangkan lebih banyak orang
+lagi!"
+6006001060060,咲耶,"だから、これからもよろしく頼むよ
+プロデューサー！","Jadi aku akan meminta kau untuk terus menjagaku, 
+Produser!"
+0000000000000,プロデューサー,ああ！　一緒にがんばっていこうな！,Benar! Ayo berusaha sebaik mungkin bersama-sama!
+info,produce_events/600600106.json,,
+Translator,Batsu,,

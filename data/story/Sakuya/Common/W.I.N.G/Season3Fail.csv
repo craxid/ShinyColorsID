@@ -1,0 +1,44 @@
+id,name,text,trans
+7902001060010,社長,"やはりここまで来ると、
+乗り越えるべき壁も高かったな……","Masuk akal kalau segalanya tidak akan menjadi lebih 
+mudah seiring berjalannya, ya..."
+7901001060010,はづき,"結果は残念でしたけど……
+おふたりは立派にやってましたよ！","Sungguh memalukan dia tidak lolos, tapi... 
+Kalian berdua sudah melakukan yang terbaik!"
+7901001060020,はづき,"ここまで来れただけでも、
+胸を張って誇れることだと私は思います","Kau mungkin kalah, tapi saya pikir bahkan sampai sejauh ini 
+adalah sesuatu yang patut dibanggakan."
+7902001060020,社長,"ああ、良い活躍だった
+それはたしかだ","Hmm, kau benar-benar sudah berusaha keras."
+0000000000000,プロデューサー,"……俺もそう思います
+彼女はよくやってくれました","...Aku juga berpikir begitu. Setidaknya, kurasa dia tampil luar biasa."
+7901001060030,はづき,"その言葉を、彼女に直接
+言ってあげましょう？","Kau tidak perlu mengatakan itu kepada kami. Kenapa tidak pergi dan katakan 
+padanya, saja?"
+0000000000000,プロデューサー,……はい,...Aku akan pergi.
+0000000000000,プロデューサー,咲耶。第３審査の結果が出た,"Sakuya. Hasil penilaian babak ketiga 
+sudah keluar."
+0000000000000,プロデューサー,残念ながら、通過できなかった,"Maaf sekali, tapi kau tidak lolos."
+7006001060010,咲耶,……そうか……,...Begitu ya...
+0000000000000,プロデューサー,"咲耶はよくがんばってくれた
+それは俺が１番わかってる","Aku tahu betapa kerasnya kau bekerja, Sakuya. Aku sudah melihatnya 
+lebih dari siapa pun."
+7006001060020,咲耶,"ありがとう、そうやってプロデューサーが支えてくれるから
+私は今まで頑張ってこれた","Terima kasih. Produser, aku hanya bisa memaksakan diriku 
+sampai sejauh ini karena seberapa baik kau sudah 
+mendukungku."
+7006001060030,咲耶,"いつも一緒にいてくれたプロデューサーのためにも
+『W.I.N.G.』の舞台に行きたかったんだけどね","Aku ingin mencapai final W.I.N.G. hanya untuk menunjukkan 
+bahwa semua usaha yang kau curahkan bersamaku itu sepadan."
+0000000000000,プロデューサー,"そうか……なら、その気持ちをしっかり胸に刻んで
+次に進んでいこう","Begitu ya... Baiklah, Sakuya, aku akan mengingat itu. 
+Dan ayo mulai bersiap untuk lain kali."
+7006001060040,咲耶,うん、そうだね。ここで諦めるわけにはいかないよ,"Hmm, kau benar. Aku tidak berniat menyerah di sini."
+7006001060050,咲耶,"ファンの、そして何よりプロデューサーの笑顔を見るために
+いっそう努力をするつもりだよ","Aku ingin melihat senyum para penggemarku, dan aku ingin melihat 
+senyummu, Produser. Karena itu aku akan bekerja lebih 
+keras dari sebelumnya, lain kali."
+0000000000000,プロデューサー,よし、じゃあ早速レッスンを始めようか！,"Aku tidak mau membuang waktu, Sakuya! Ayo langsung 
+berlatih!"
+info,produce_events/700600106.json,,
+Translator,,,

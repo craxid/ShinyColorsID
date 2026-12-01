@@ -1,0 +1,47 @@
+id,name,text,trans
+7901001040010,はづき,"残念ですね……。一次審査を突破できたんですし、
+この調子で、と思ったんですけど","Sungguh disayangkan... Dia tampil begitu baik di tahap pertama 
+sampai saya pikir dia akan terus melaju, tapi..."
+7901001040020,はづき,現実は、なかなか厳しいですね……,Kenyataan lebih kejam dari yang kau kira...
+7902001040010,社長,"しかし、新人アイドルと新人プロデューサーにしては、
+悪くない結果だった","Tapi, mengingat kau produser baru yang melatih 
+idol baru, kurasa kau bisa saja tampil jauh lebih buruk."
+0000000000000,プロデューサー,"でも、まだまだ先にも行けたと思うんです
+俺にもっと力があれば……！","Tapi kukira kami bisa melaju lebih jauh... 
+Aku hanya tidak bisa berbuat cukup banyak untuknya...!"
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Aku menghargai apa yang kau capai, tapi aku tidak 
+tertarik mendengar keluhan dan alasanmu."
+7902001040030,社長,"力が足りないのなら、彼女とともに
+これから成長していけばいいだけのことだ","Kalau kau tidak bisa membawanya lebih jauh, itu 
+hanya berarti kalian berdua masih harus berkembang."
+0000000000000,プロデューサー,"……そうですね
+彼女に、会いに行ってきます",...Kau benar. Aku akan pergi bicara padanya.
+7902001040040,社長,ああ、行ってこい,Hmm. Sampai jumpa lagi.
+7006001040010,咲耶,"プロデューサー
+第２審査の結果、もう出たのかい？","Produser, apakah hasil babak kedua 
+sudah keluar?"
+0000000000000,プロデューサー,"ああ……
+残念だが、今回は駄目だったよ","Hmm...
+Maaf sekali, tapi kau tidak lolos."
+7006001040020,咲耶,"そうか……
+第１審査を通過して、少し油断していたのかもしれないな","Begitu ya... Mungkin aku terlalu percaya diri setelah betapa mudahnya 
+aku melewati musim pertama."
+0000000000000,プロデューサー,いや、咲耶はよくがんばってくれたよ,"Tidak, Sakuya, aku sudah melihat betapa kerasnya kau bekerja!"
+0000000000000,プロデューサー,"この間の撮影の仕事でも、感じていたんだ
+咲耶は、アイドルとして着実に成長しているぞ","Bahkan hanya dengan melihatmu di pemotretan, aku bisa melihat 
+betapa banyaknya kau berkembang sebagai idol."
+7006001040030,咲耶,クス。ありがとう、プロデューサー,"Heh. Baiklah, Produser, terima kasih."
+7006001040040,咲耶,"私を応援してくれるファンのためにも
+こんなところで落ち込んでいられないね","Kalau kubiarkan ini menghentikanku, aku akan mengecewakan semua 
+penggemarku. Aku harus membuat kepercayaan mereka berarti."
+0000000000000,プロデューサー,"そうだな
+咲耶はまだまだこれからだ","Kau benar. Kau belum selesai, Sakuya."
+7006001040050,咲耶,ああ、私もそのつもりだよ,"Oh, aku tidak berniat untuk selesai."
+7006001040060,咲耶,"ファンのみんなを笑顔にできるように
+レッスンも仕事も、今まで以上にがんばろう！","Aku akan melakukan apa pun yang kubisa untuk membuat penggemarku tersenyum. Latihan, 
+konser, aku akan bekerja lebih keras dari sebelumnya!"
+0000000000000,プロデューサー,"あぁ、それでこそ咲耶だ！
+一緒にがんばっていこうな！","Itulah Sakuya kita!
+Kita tidak akan menyerah!"
+info,produce_events/700600104.json,,
+Translator,,,
