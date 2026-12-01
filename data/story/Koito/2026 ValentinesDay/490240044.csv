@@ -1,0 +1,25 @@
+id,name,text,trans
+0000000000000,プロデューサー,"そういえば、
+この間小糸がくれたキャラメル、おいしかったよ","Ngomong-ngomong,
+karamel yang tempo hari kamu berikan itu enak lho."
+4902400440010,小糸,そ、それならよかったです,"B-begitu ya, syukurlah."
+4902400440020,小糸,……あ、あの,...A-anu.
+0000000000000,プロデューサー,うん？,Hmm?
+4902400440030,小糸,"キャラメル、自分用に別の味もちょっとだけ買ってて
+よかったら、そっちも食べてみますか……？","Karamelnya, kubeli juga rasa lain sedikit untukku sendiri.
+Kalau mau, yang itu juga kamu coba...?"
+0000000000000,プロデューサー,"それは嬉しいけど……
+小糸の分だろう？　いいのか？","Aku senang sih, tapi...
+Itu kan untukmu, tidak apa-apa?"
+4902400440040,小糸,は、はい！,T-tentu saja!
+4902400440050,小糸,"おいしかったから、プロデューサーさんにも
+食べてほしいなって思ってたので","Karena enak, kupikir Produser-san juga
+akan suka memakannya..."
+0000000000000,プロデューサー,"そっか……
+それなら、お言葉に甘えようかな","Begitu ya...
+Kalau begitu, aku terima tawaranmu."
+4902400440060,小糸,"じゃ、じゃあ
+明日、持ってきますね……！","K-kalau begitu,
+besok kubawakan ya...!"
+info,special_communications/490240044.json,,
+Translator,pyon,,
