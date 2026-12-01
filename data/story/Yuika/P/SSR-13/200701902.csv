@@ -1,0 +1,115 @@
+id,name,text,trans
+0000000000000,プロデューサー,"すごいな
+絵に描いたような雪国だ……","Wah!
+Ini persis kayak di kartu pos!"
+0000000000000,プロデューサー,……残りの日程、吹雪かなければいいんだが,Semoga ini bukan pertanda badai salju bakal datang...
+2007019020010,結華,予報は晴れだから、信じるしかないね,"Ramalan bilang cerah, jadi kita percaya saja."
+0000000000000,プロデューサー,だな……,Benar juga...
+0000000000000,プロデューサー,"そうだ、今のうちに
+改めて今回の予定の再確認をしておくな","Oh iya, mumpung di sini, kita cek ulang
+jadwal acaranya."
+2007019020020,結華,はーい,Okaaay~
+0000000000000,プロデューサー,"今日はこれから行くモール内にある広場で
+13時にトークショー、14時からは握手会","Hari ini, kita menuju mal tempat kamu
+akan tampil di talk show jam 1 siang, dilanjutkan
+acara jabat tangan jam 2."
+0000000000000,プロデューサー,"明日は11時からCDショップでサイン会があって
+夜に雪まつりのステージがある","Besok ada sesi tanda tangan
+di toko CD jam 11, dan akhirnya penampilanmu
+di Festival Salju malam harinya."
+0000000000000,プロデューサー,"ただ、天候次第で時間がずれることはあるかもしれない
+っていうのは、気にしといたほうがいいかもな","Waktunya mungkin bergeser tergantung cuaca,
+jadi ingat-ingat ya."
+2007019020030,結華,そればっかりは、だもんね,"Ya, mau gimana lagi."
+0000000000000,プロデューサー,"そんなわけで、事前に説明してあった予定から
+変更は無いんだが……","Sepertinya tidak ada yang berubah dari
+yang sudah kujelaskan tadi..."
+0000000000000,プロデューサー,何か気になることがあれば,Kalau ada yang mau ditanyakan──
+2007019020040,結華,"んー……
+今のところ大丈夫だと思う","Hmm.
+Kayaknya aku baik-baik saja untuk sekarang."
+2007019020050,結華,何かあったらまた聞くね,Nanti kuberi tahu kalau ada apa-apa.
+0000000000000,プロデューサー,ああ、わかった,"Oke, mengerti."
+0000000000000,プロデューサー,……よし、仕事の話はいったんここまでにして,".......Baiklah, cukup dulu soal pekerjaan."
+0000000000000,プロデューサー,"モールに着くまでまだかかるし、
+もうしばらくゆっくりしていて大丈夫だよ","Masih lama sebelum kita sampai
+ke mal, jadi santai saja."
+2007019020060,結華,"はーい
+それじゃあ……","Okaaay~
+Kayaknya sekarang waktu yang pas."
+0000000000000,プロデューサー,"……ん？
+動画撮ってるのか？","Hmm?
+Lagi merekam video?"
+2007019020070,結華,"うん。ツイスタ用に動画や写真を
+いくつか撮っておこうかなって","Iya. Aku kepikiran mengunggah beberapa foto
+dan video ke Twesta."
+2007019020080,結華,もちろん自分で見返す分もあるけど,Aku juga menyimpan beberapa buat dilihat lagi nanti.
+0000000000000,プロデューサー,お、いいな,"Iya, ide bagus."
+2007019020090,結華,Ｐたんも記念に雪景色撮っておく？,P-tan nggak mau ambil satu juga buat kenang-kenangan?
+0000000000000,プロデューサー,"うーん……
+そうだな。せっかくだし、記念に撮っておくか","Hmm... Setelah kamu bilang begitu,
+bolehlah, mumpung kita lewat sini."
+2007019020100,結華,酔わないでね～,Jangan sampai mabuk kendaraan ya~
+0000000000000,プロデューサー,結華もな,Kamu juga.
+0000000000000,プロデューサー,"（モールについたのが早めだったし、
+トークショー前の軽食の時間も問題なさそうかな……）","(Kita berhasil sampai ke mal lebih awal.
+Masih ada waktu buat makan ringan sebelum
+talk show...)"
+2007019020110,結華,"ただいまー
+着替え、終わったよー","Aku kembali!
+Sudah ganti baju dan siap!"
+0000000000000,プロデューサー,ああ、おかえり,Selamat kembali. Coba kulihat.
+2007019020120,結華,じゃん、雪国仕様の三峰、完成です！,"Tadaa!
+Mempersembahkan, Mitsumine: Edisi Negeri Salju!"
+2007019020130,結華,……どう？,...Gimana penampilanku?
+select,,似合ってる,"Kamu kelihatan
+bagus"
+select,,あったかそうだ,"Kelihatannya
+hangat"
+select,,『雪』って感じがする,"Rasanya benar-benar
+kayak ""salju"""
+2007019020140,結華,おっと、直球ストレート……！,"Wah, kena langsung...!"
+0000000000000,プロデューサー,"こういうのは
+思ったことを素直に伝えた方がいいと思って","Yah, menurutku lebih baik menjawab jujur
+kalau ditanya."
+2007019020150,結華,"その通りなんだけどね？
+これは対Ｐたん予測ができてなかった三峰の落ち度かな……","Kamu benar sih. Kayaknya model prediksi
+P-tan versi Mitsumine meleset hari ini."
+0000000000000,プロデューサー,その予測は一体……？,Model prediksi P-tan kamu...?
+2007019020160,結華,"ふふふ……これまで集めた
+Ｐたんデータから導き出される行動予測──","Hehehe... Model itu memprediksi perilaku berdasarkan
+data P-tan yang sudah kukumpulkan..."
+2007019020170,結華,……なんて、冗談は置いといて,Bercandanya sudah dulu...
+2007019020180,結華,"褒めてくれたのは素直に嬉しい
+ありがとう、Ｐたん","Sejujurnya aku senang kamu bilang begitu.
+Jadi makasih, P-tan."
+2007019020190,結華,"でしょ？
+見た目もだけど、あちこち防寒仕様なんだって","Kan? Bukan cuma tampilannya, semuanya ini
+dibuat tahan musim dingin!"
+2007019020200,結華,"裏地もあったかいし、カイロを入れられるように
+内ポケットもあるんだ","Lapisan dalamnya hangat banget, dan mereka menambahkan
+saku dalam yang cukup besar buat penghangat tangan."
+0000000000000,プロデューサー,おお……！,Wah...!
+0000000000000,プロデューサー,……いつもながら、衣装づくりの技術ってすごいな……,"Mungkin aku sudah sering bilang, tapi keterampilan
+yang dituangkan ke kostum-kostum ini luar biasa..."
+2007019020210,結華,"ね！
+まさにプロの仕事……！","Kan?!
+Ini hasil karya seorang profesional!"
+2007019020220,結華,"衣装を作ってくれた人に報いるためにも
+頑張らなきゃね","Aku harus kerja keras, supaya bisa membalas
+orang-orang yang membuat kostumku."
+2007019020230,結華,なんたって、モチーフが『雪』だからねー,"Maksudku, ini kan kostum bertema salju!"
+0000000000000,プロデューサー,"こうして見ると
+モチーフを服のデザインに落としこむって","Semakin kulihat, semakin aku kagum dengan
+cara mereka memasukkan motif ke dalam desainnya."
+0000000000000,プロデューサー,改めてすごい技術だよな……,Pasti butuh keterampilan luar biasa...
+2007019020240,結華,"わかる
+しかもひとめ見てモチーフが伝わるんだもん","Pasti dong.
+Motifnya langsung kelihatan dari sekali lihat."
+0000000000000,プロデューサー,衣装資料の書籍とかが売れるのも納得だな,Sekarang aku paham kenapa buku tentang kostum laku keras.
+2007019020250,結華,だね,Aku juga.
+2007019020260,結華,"素敵な衣装に負けないよう
+三峰も気合い入れてかないとね","Mitsumine juga harus lebih semangat.
+Nggak boleh kalah sama kostum cantik itu!"
+info,produce_events/200701902.json,,
+Translator,Lewdacriz,,
