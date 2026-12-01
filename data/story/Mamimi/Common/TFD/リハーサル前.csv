@@ -1,0 +1,18 @@
+id,name,text,trans
+6005002010010,摩美々,"──っ…………こほっ
+……んん……","ーーUgh... Uhuk uhuk...
+Unnn..."
+0000000000000,プロデューサー,……摩美々、具合は大丈夫か？,"...Mamimi, kamu nggak apa-apa?"
+6005002010020,摩美々,"はいー
+ご心配おかけしましたぁ","Iyaー
+Maaf membuatmu khawatir."
+0000000000000,プロデューサー,喉の方も治ったか？,"Tenggorokanmu bagaimana, sudah lebih baik?"
+6005002010030,摩美々,"ぼちぼちですかねー……
+薬も飲みましたんでー……","Sedikit...
+Aku sudah minum obat...."
+0000000000000,プロデューサー,"そうか……まだ本番が控えてるんだ
+あまり無理しないようにな","Begitu ya... Penampilan utama masih menanti,
+jadi jangan terlalu memaksakan diri, ya."
+6005002010040,摩美々,……はぁい,...Okeeー
+info,produce_events/600500201.json,,
+Translator,Peach,,
