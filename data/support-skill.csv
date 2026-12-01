@@ -1,0 +1,187 @@
+text,trans,type
+プロデュース開始時に絆＋$num,Ikatan awal ＋$1,
+一緒にラジオへ出演すると$noun＋$num,Tampil di Acara Radio bersama untuk $1＋$2,
+「約束」を守れなかった場合に$percentの確率でテンションが下がらない,Peluang $1 tensi tidak turun jika janji tidak ditepati,
+「休む」を選択時に$percentの確率で体力回復量＋$num,Peluang $1 menambah stamina yang didapat saat istirahat sebesar ＋$2,
+レッスンかお仕事を選択する時に$percentの確率でトラブル率－$num,Peluang $1 mengurangi tingkat masalah di ruangan latihan atau pekerjaan sebesar －$2,
+一緒にトークイベントへ出演すると$noun＋$num,Tampil di Talk Show bersama untuk $1＋$2,
+レッスンかお仕事を選択する時に$percentの確率で体力消費量－$percent,Peluang $1 mengurangi konsumsi stamina di ruangan latihan atau pekerjaan sebesar －$2,
+テンション最高時に一緒に行動すると確率で$noun＋$num,Berlatih bersama saat tensi maksimal untuk mendapatkan $1＋$2,
+一緒にボーカルレッスンをすると$noun＋$num,Latihan Vokal bersama untuk $1＋$2,
+スキル発動時に一緒に行動してトラブルが起きなかった場合パーフェクトが発生,"Saat skill ini aktif, ruangan tempat idol pendukung ini berada selalu mendapat Perfect",
+一緒に雑誌の撮影をすると$noun＋$num,Pemotretan majalah bersama untuk $1＋$2,
+一緒に雑誌の撮影をすると体力$num回復,Pemotretan majalah bersama untuk memulihkan $1 Stamina,
+一緒にトークイベントへ出演すると体力$num回復,Tampil di Talk Show bersama untuk memulihkan $1 Stamina,
+一緒にラジオへ出演すると体力$num回復,Tampil di Acara Radio bersama untuk memulihkan $1 Stamina,
+一緒にビジュアルレッスンをすると体力$num回復,Latihan Visual bersama untuk memulihkan $1 Stamina,
+一緒にボーカルレッスンをすると体力$num回復,Latihan Vokal bersama untuk memulihkan $1 Stamina,
+一緒にダンスレッスンをすると体力$num回復,Latihan Dance bersama untuk memulihkan $1 Stamina,
+一緒に行動してエクセレントが発生するとエクセレント効果\+$percent,Berlatih bersama untuk peluang Excellent tambahan ＋$1,
+一緒に行動してエクセレントが発生するとエクセレント効果＋$percent,Berlatih bersama untuk peluang Excellent tambahan ＋$1,
+一緒にビジュアルレッスンをすると$noun＋$num,Latihan Visual bersama untuk $1＋$2,
+一緒にダンスレッスンをすると$noun＋$num,Latihan Dance bersama untuk $1＋$2,
+行動した場所に自分以外のユニットメンバーがいると1人につき$noun＋$num,"Untuk setiap idol Produce atau idol pendukung dari unit yang sama di ruangan ini, dapatkan $1＋$2",
+行動した場所に自分以外のユニットメンバーがいると1人につき体力$num回復,"Untuk setiap idol Produce atau idol pendukung dari unit yang sama di ruangan ini, pulihkan $1 Stamina",
+アイドルイベントとサポートイベントの発生率$num倍,Event Idol dan Event Pendukung terjadi $1x lebih sering,
+オーディションで$num位を取ると$noun＋$num,Raih peringkat $1 di audisi untuk $2＋$3,
+オーディションに成功すると$noun＋$num,Lolos audisi untuk $1＋$2,
+"『say ""Halo""』編でのボーカルアドバイスの抽遇確率がスキルLv.に応じて少し増加","『say ""Halo""』Meningkatkan peluang Advice Vokal muncul, tergantung Lv. Skill.",
+"『say ""Halo""』編でのダンスアドバイスの抽遇確率がスキルLv.に応じて少し増加","『say ""Halo""』Meningkatkan peluang Advice Dance muncul, tergantung Lv. Skill.",
+"『say ""Halo""』編でのビジュアルアドバイスの抽遇確率がスキルLv.に応じて少し増加","『say ""Halo""』Meningkatkan peluang Advice Visual muncul, tergantung Lv. Skill.",
+"『say ""Halo""』編でのメンタルアドバイスの抽遇確率がスキルLv.に応じて少し増加","『say ""Halo""』Meningkatkan peluang Advice Mental muncul, tergantung Lv. Skill.",
+"『say ""Halo""』編でのひらめきアドバイスの抽遇確率がスキルLv.に応じて少し増加","『say ""Halo""』Meningkatkan peluang Advice Inspirasi muncul, tergantung Lv. Skill.",
+"『say ""Halo""』編でのおやすみアドバイスの抽遇確率がスキルLv.に応じて少し増加","『say ""Halo""』Meningkatkan peluang Advice Istirahat muncul, tergantung Lv. Skill.",
+"『say ""Halo""』編でのお仕事アドバイスの抽遇確率がスキルLv.に応じて少し増加","『say ""Halo""』Meningkatkan peluang Advice Pekerjaan muncul, tergantung Lv. Skill.",
+"『say ""Halo""』編での限界突破アドバイスの抽遇確率がスキルLv.に応じて少し増加","『say ""Halo""』Meningkatkan peluang Advice Limit Break muncul, tergantung Lv. Skill.",
+"『say ""Halo""』編でのベストアドバイスの抽遇確率がスキルLv.に応じて少し増加","『say ""Halo""』Meningkatkan peluang Advice Terbaik muncul, tergantung Lv. Skill.",
+体力サポート,Dukungan Stamina,text
+おやすみブースト,Boost Istirahat,text
+アイドルの絆,Ikatan Idol,text
+はづきさんの絆,Ikatan Hazuki-san,text
+エクセレントブースト,Boost Excellent,text
+オーディションマスタリー$noun,Masteri Audisi-$1,text
+ダンスマスタリー$noun,Masteri Dance-$1,text
+テンションマスタリー$noun,Masteri Tensi-$1,text
+トラブルガード,Penjaga Masalah,text
+トークマスタリー$noun,Masteri Talk Show-$1,text
+パーフェクトマスタリー,Masteri Perfect,text
+ビジュアルマスタリー$noun,Masteri Visual-$1,text
+ボーカルマスタリー$noun,Masteri Vokal-$1,text
+ユニットマスタリー$noun,Masteri Unit-$1,text
+ラジオマスタリー$noun,Masteri Radio-$1,text
+撮影マスタリー$noun,Masteri Pemotretan-$1,text
+約束リカバー,Pemulihan Janji,text
+イベントブースト,Boost Event,text
+ボーカルマスタリー,Masteri Vokal,text
+オーディションマスタリー,Masteri Audisi,text
+ダンスマスタリー,Masteri Dance,text
+テンションマスタリー,Masteri Tensi,text
+トラブルガード,Penjaga Masalah,text
+トークマスタリー,Masteri Talk Show,text
+パーフェクトマスタリー,Masteri Perfect,text
+ビジュアルマスタリー,Masteri Visual,text
+ユニットマスタリー,Masteri Unit,text  
+ラジオマスタリー,Masteri Radio,text
+撮影マスタリー,Masteri Pemotretan,text
+施設マスタリー,Masteri Lokasi,text
+ノウハウ発現マスタリー,Masteri Know-How,text
+ボーカル滞在マスタリー,Masteri Bertahan Vokal,text
+ダンス滞在マスタリー,Masteri Bertahan Dance,text
+ビジュアル滞在マスタリー,Masteri Bertahan Visual,text
+ボーカルアドバイスマスタリー,Masteri Advice Vokal,text
+ダンスアドバイスマスタリー,Masteri Advice Dance,text
+ビジュアルアドバイスマスタリー,Masteri Advice Visual,text
+メンタルアドバイスマスタリー,Masteri Advice Mental,text
+ひらめきアドバイスマスタリー,Masteri Advice Inspirasi,text
+おやすみアドバイスマスタリー,Masteri Advice Istirahat,text
+お仕事アドバイスマスタリー,Masteri Advice Pekerjaan,text
+限界突破アドバイスマスタリー,Masteri Advice Limit Break,text
+ベストアドバイスマスタリー,Masteri Advice Terbaik,text
+Vocal,Vocal,noun
+Dance,Dance,noun
+Visual,Visual,noun
+Vo,Vo,noun
+Da,Da,noun
+Vi,Vi,noun
+メンタル,Mental,noun
+Me,Me,noun
+SP,SP,noun
+体力,Stamina,noun
+歌唱力,Vokal,noun
+安定感,Stabilitas,noun
+表現力,Ekspresivitas,noun
+集中力,Fokus,noun
+団結力,Kerja Sama,noun
+Vocal上限,Batas Vokal,noun
+Dance上限,Batas Dance,noun
+Visual上限,Batas Visual,noun
+Vo上限,Batas Vo,noun
+Da上限,Batas Da,noun
+Vi上限,Batas Vi,noun
+Vocal\nアピール,Appeal\nVokal,text
+Dance\nアピール,Appeal\nDance,text
+Visual\nアピール,Appeal\nVisual,text
+Excellent\nアピール,Appeal\nExcellent,text
+興味無視,Abaikan Minat\nJuri,text
+一気に満足\nさせる,Pikat Juri\nInstan,text
+全観客に\nアピール,Appeal Semua\nJuri,text
+メンタルが多い\nほど効果UP,Mental Tinggi\nEfek UP,text
+メンタルが少な\nいほど効果UP,Mental Rendah\nEfek UP,text
+思い出ゲージが\n多いほど効果UP,Gauge Kenangan Tinggi\nEfek UP,text
+注目度が高い\nほど効果UP,Perhatian Tinggi\nEfek UP,text
+注目度が低い\nほど効果UP,Perhatian Rendah\nEfek UP,text
+所属ユニットが\n多いほど効果UP,Unit Sama\nEfek UP,text
+回復回数増加で\n効果UP,Efek UP berdasarkan\njumlah pemulihan,text
+回避率が高い\nほど効果UP,Penghindaran Tinggi\nEfek UP,text
+履歴が多い\nほど効果UP,Riwayat Skill Banyak\nEfek UP,text
+消去,Pembersihan,text
+アピール倍率\nUP,Pengali Appeal\nUP,text
+思い出ゲージ\nUP,Gauge Kenangan\nUP,text
+思い出ゲージ\nDOWN,Gauge Kenangan\nDOWN,text
+メンタル回復,Pemulihan\nMental,text
+自身のメンタ\nルを減らす,Mental\nBerkurang Sendiri,text
+リザレクショ\nン効果付与,Efek\nKebangkitan,text
+リラックス\n効果付与,Efek\nRelaksasi,text
+メランコリー\n効果付与,Efek\nMelankolis,text
+メンタルダメ\nージCUT,Damage Mental\nCUT,text
+メンタル\nダメージUP,Damage Mental\nUP,text
+注目度UP,Perhatian\nUP,text
+注目度\nDOWN,Perhatian\nDOWN,text
+リアクション\n回避率UP,Tingkat Hindar Reaksi\nUP,text
+回避時ステー\nタス効果付与,Efek\nPenghindaran,text
+ダメージ時ステー\nタス効果付与,Efek Saat\nTerkena Damage,text
+興味UP,Minat\nUP,text
+興味DOWN,Minat\nDOWN,text
+興味反転,Minat\nTerbalik,text
+興味限定,Minat\nTerkunci,text
+影響力\nDOWN,Pengaruh\nDOWN,text
+影響力\nUP,Pengaruh\nUP,text
+魅了,Pesona,text
+熱狂,Euforia,text
+パッシブスキル\n発動率UP,Tingkat Skill Pasif\nUP,text
+ライブスキル\n交換数UP,Penukaran Skill Live\nUP,text
+ライブスキル\n生成,Pembuatan\nSkill Live,text
+パッシブスキル\n強化,Penguatan\nSkill Pasif,text
+ランダム効果付与,Efek\nAcak,text
+瞳の輝き,Mata\nBerkilau,text
+ステータス効果\n変換,Ubah Efek\nStatus,text
+ダメージを\n受けるまで,Saat\nTerkena Damage,text
+PERFECT\nなら効果UP,Efek Saat\nPERFECT,text
+必ず最初に\nアピール,Selalu Appeal\nPertama,text
+必ず最後に\nアピール,Selalu Appeal\nTerakhir,text
+Vocal強化,Penguatan\nVokal,text
+Dance強化,Penguatan\nDance,text
+Visual強化,Penguatan\nVisual,text
+魅了強化,Penguatan\nPesona,text
+デュエット,Duet,text
+フレキシブル,Fleksibel,text
+気力UP,Energi UP,text
+キュート,Imut,text
+クール,Keren,text
+ポジティブ,Positif,text
+リラックス,Santai,text
+エモーショナル,Emosional,text
+ハイペース,Tempo Cepat,text
+ミドルペース,Tempo Sedang,text
+スローペース,Tempo Lambat,text
+快晴,Sangat Cerah,text
+晴れ,Cerah,text
+くもり,Berawan,text
+雨,Hujan,text
+キャスティング\nコレクション,Koleksi\nCasting,text
+プレリュード\nコレクション,Koleksi\nPrelude,text
+トワイライツ\nコレクション,Koleksi\nTwilights,text
+マイソングス\nコレクション,Koleksi\nMy Songs,text
+パラレル\nコレクション,Koleksi\nParallel,text
+期間限定\nガシャ,Gacha\nTerbatas,text
+通常ガシャ,Gacha\nReguler,text
+コラボガシャ,Gacha Kolaborasi,text
+各種\nイベント,Event,text
+その他,Lainnya,text
+「約束」を守れなかった場合に$percentの確率でテンションが下がらない　※S.T.E.P.では効果を発揮しません,Peluang $1 tensi tidak turun jika janji tidak ditepati ※Tidak berpengaruh di S.T.E.P.,
+ボーカルレッスン滞在率が大UP,Tingkat bertahan di ruangan Latihan Vokal naik besar,
+ダンスレッスン滞在率が大UP,Tingkat bertahan di ruangan Latihan Dance naik besar,
+ビジュアルレッスン滞在率が大UP,Tingkat bertahan di ruangan Latihan Visual naik besar,
+テンション最高時に一緒に行動すると$noun＋$num,Berlatih bersama saat tensi maksimal untuk mendapatkan $1＋$2,
+スキル発動時に一緒に行動してトラブルが起きなかった場合、行動した場所がレベルアップ,"Jika berlatih bersama selama tidak ada masalah, ruangan naik level",
+ノウハウブック獲得時、ノウハウ発現確率がUP,Peluang munculnya Know-How tambahan naik saat memperoleh Buku Know-How,text

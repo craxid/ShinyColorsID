@@ -1,0 +1,2560 @@
+text,trans,type
+Excellent$num倍アピール,Appeal Excellent $1x,
+全観客の興味$percentDOWN,Minat Semua Juri $1TURUN,
+思い出ゲージ増加量$percentDOWN,Kenaikan Gauge Kenangan $1TURUN,
+[$num回],[$1x],
+メンタルが0になった時$percent回復,$1 Kesempatan Bangkit dari Mental 0,
+自身にメランコリー効果$percent付与,Kamu Menerima $1 Melankoli,
+全ユニットにメランコリー効果$percent付与,Semua Unit Menerima $1 Melankoli,
+ライバルにメランコリー効果$percent付与,Unit Rival Menerima $1 Melankoli,
+$noun$percentUP,$1 $2 NAIK,
+$noun$percent回復,Pemulihan $1 $2,
+$noun$num回復,Pemulihan $1 $2,
+$nounUP,$1 NAIK,
+$noun$num,$1 $2,
+$noun$num～$num倍アピール,$1 $2〜$3x Appeal,
+$noun$num〜$num倍アピール,$1 $2〜$3x Appeal,
+全観客に$noun$num～$num倍アピール,Semua Juri $1 $2〜$3x Appeal,
+全観客に$noun$num〜$num倍アピール,Semua Juri $1 $2〜$3x Appeal,
+アピールフェイズ開始時にメンタル$percent回復,$1 Pemulihan Mental di Awal Giliran,
+アピールフェイズ開始時メンタル$percent回復,$1 Pemulihan Mental di Awal Giliran,
+全ユニットの$noun$percentUP,Semua Unit $1 $2 NAIK,
+[PERFECTなら全ユニットの$noun$percentUP],"[Jika PERFECT, Semua Unit $1 $2 NAIK]",
+[PERFECTなら$num倍アピール],"[Jika PERFECT, $1x Appeal]",
+全ユニットのメンタル$percent回復,Semua Unit Pemulihan Mental $1,
+$noun$num倍アピール,$1 $2x Appeal,
+全観客に$noun$num倍アピール,Semua Juri $1 $2x Appeal,
+$noun最大$num倍アピール,$1 Maks $2x Appeal,
+全観客に$noun最大$num倍アピール,Semua Juri $1 Maks $2x Appeal,
+$noun＆$noun$num倍アピール,$1＆$2 $3x Appeal,
+$noun＆$noun$percentUP,$1＆$2 $3 NAIK,
+[$numターン],[$1 Giliran],
+[条件:$numターン以前],[Syarat: Jumlah Giliran ≤ $1] ,
+[条件:$numターン以降],[Syarat: Jumlah Giliran ≥ $1] ,
+[条件:$name],[Syarat: $1] ,
+[条件:$noun],[Syarat: $1] ,
+[条件:$num位],[Syarat: Peringkat $1] ,
+[条件:$noun担当],[Syarat: Posisi $1] ,
+[条件:$noun$num以上],[Syarat: $1 ≥ $2] ,
+[条件:$noun$num以下],[Syarat: $1 ≤ $2] ,
+[条件:$noun$percent以上],[Syarat: $1 ≥ $2] ,
+[条件:$noun$percent以下],[Syarat: $1 ≤ $2] ,
+[条件:$nounDOWNが付与されている場合],[Syarat: Terkena $1 TURUN] ,
+[条件:$nounUPが付与されている場合],[Syarat: Terkena $1 NAIK] ,
+[条件:$nounCUTが付与されている場合],[Syarat: Terkena $1 CUT] ,
+[条件:メランコリーが付与されている場合],[Syarat: Terkena Melankoli] ,
+[条件:リザレクション効果が付与されている場合],[Syarat: Terkena Efek Kebangkitan] ,
+[条件:観客$num],[Syarat: $1 Juri] ,
+[消去:$nounUP],[Menghabiskan: $1 NAIK] ,
+[消去:$nounDOWN],[Menghabiskan: $1 TURUN] ,
+[確率:$percent],[Peluang: $1] ,
+[確率:$other],[Peluang: $1] ,
+[最大:$num回],[Maksimal: $1x] ,
+[$nounが高いほど効果UP],[Makin Kuat saat $1 Tinggi] ,
+[$nounが多いほど効果UP],[Makin Kuat saat $1 Tinggi] ,
+[$nounが低いほど効果UP],[Makin Kuat saat $1 Rendah] ,
+[$nounが低い程効果UP],[Makin Kuat saat $1 Rendah] ,
+[$nounが少ない程効果UP],[Makin Kuat saat $1 Rendah] ,
+[$nounが少ないほど効果UP],[Makin Kuat saat $1 Rendah] ,
+[$nounが多い程効果UP],[Makin Kuat saat $1 Tinggi] ,
+[超過分は思い出ゲージに変換],[Kelebihan diubah menjadi Gauge Kenangan] ,
+トラブル発生率,Tingkat Masalah,
+必ず最後にアピールを行い,Selalu Appeal Terakhir,
+必ず最初にアピールを行い,Selalu Appeal Pertama,
+$noun滞在率$noun,$1 Tingkat Menginap$2,
+興味$percentUP,Minat $1NAIK,
+興味$percentDOWN,Minat $1TURUN,
+興味DOWN$percent,Minat TURUN $1,
+影響力$percentUP,Pengaruh $1NAIK,
+影響力$percentDOWN,Pengaruh $1TURUN,
+魅了,Pesona,noun
+魅了強化,Penguatan Pesona,noun
+熱狂,Menggila,noun
+自身の$nounを$percent減らす,Kurangi $1 Sendiri Sebesar $2,
+メンタルダメージ$percentCUT,Damage Mental $1 CUT,
+特訓$num回目で解放,Limit Break $1 Kali,
+$noun初期値,Nilai Awal $1,
+$noun上限,Batas Maks $1,
+サポートイベント発生率UP$noun,Peluang Event Pendukung NAIK$1,
+初期テンションUP$noun,Tension Awal NAIK$1,
+初期親愛度,Afeksi Awal,
+初期絆UP,Ikatan Awal NAIK,
+プロデュース開始時に絆,Ikatan di Awal Produksi,
+（極小）,（Sangat Kecil）,noun
+（小）,（Kecil）,noun
+（中）,（Sedang）,noun
+（大）,（Besar）,noun
+朝コミュ発生率UP$noun,Tingkat Komunikasi Pagi NAIK$1,
+約束発生率UP$noun,Tingkat Janji NAIK$1,
+$nounが$percentUPする効果,Efek $1 Meningkat $2,
+受けるメンタルダメージが$percentUPする効果,Damage Mental yang Diterima $1 NAIK,
+$nounが$percentDOWNする効果,Efek $1 Menurun $2 TURUN,
+受ける$nounを$percentCUTする効果,$1 yang Diterima $2 CUT,
+思い出アピール,Appeal Kenangan,
+消費体力$num,Stamina yang Dipakai $1,
+$nounのレベルを$num上昇,Naikkan Level $1 Sebesar $2,
+リハーサルの流行1位を$nounに変更,"Tren Gladi, Juri ke-1 Diatur ke $1",
+本番の流行1位を$nounに変更,"Tren Pentas, Juri ke-1 Diatur ke $1",
+トラブル率$percent,Tingkat Masalah $1,
+パーフェクト発生率増加,Tingkat Perfect Meningkat,
+サポートスキルの発動率が中UP,Tingkat Skill Pendukung NAIK Sedang,
+限定スキルを解放,Skill Terbatas Terbuka,
+全アイドルと七草はづきの絆を中UP,Ikatan Semua Idol dan Hazuki NAIK Sedang,
+ごくごく稀に現在の興味値に関わらず一気に満足させる,Peluang Sangat Langka untuk Langsung Memikat Juri,
+ごく稀に現在の興味値に関わらず一気に満足させる,Peluang Langka untuk Langsung Memikat Juri,
+$noun･$noun･$nounUP,$1･$2･$3 NAIK,
+$noun･$nounUP,$1･$2 NAIK,
+限定スキル[$noun上限$num]を解放,Skill Terbatas [$1 Buka Batas $2],
+興味無視,Abaikan Minat Juri,noun
+Dance,Dance,noun
+Vocal,Vocal,noun
+Visual,Visual,noun
+Vocal&Dance&Visual,Vocal&Dance&Visual,noun
+Da,Da,noun
+Vo,Vo,noun
+Vi,Vi,noun
+Me,Me,noun
+メンタル,Mental,noun
+メンタルダメージ,Damage Mental,noun
+SP,SP,noun
+スター,Bintang,noun
+観客,Juri,noun
+注目度,Tingkat Perhatian,noun
+思い出ゲージ,Gauge Kenangan,noun
+ボーカルレッスン,Latihan Vocal,noun
+ラジオ収録,Acara Radio,noun
+ラジオの収録,Acara Radio,noun
+ビジュアルレッスン,Latihan Visual,noun
+トークイベント,Acara Talk Show,noun
+トークイベントに出演,Tampil di Acara Talk Show,noun
+トーク,Talk,noun
+ラジオ,Radio,noun
+雑誌,Majalah,noun
+雑誌撮影,Pemotretan Majalah,noun
+雑誌の撮影,Pemotretan Majalah,noun
+ダンスレッスン,Latihan Dance,noun
+Voレッスン,Latihan Vo,noun
+Daレッスン,Latihan Da,noun
+Viレッスン,Latihan Vi,noun
+親愛度,Kepercayaan,noun
+初期親愛度,Kepercayaan Awal,noun
+絆,Ikatan,noun
+テンション,Tension,noun
+ラジオ,Radio,noun
+ボーカルアピール,Appeal Vocal,noun
+ダンスアピール,Appeal Dance,noun
+ビジュアルアピール,Appeal Visual,noun
+メンタルキュア,Pemulihan Mental,noun
+エクセレントアピール,Appeal Excellent,noun
+ごくごく稀,Sangat Sangat Langka,other
+ごく稀,Sangat Langka,other
+リンクアピール,Appeal Link,text
+メンタルダメージCUT,Damage Mental CUT,text
+特定のアイドルイベントで解放,Terbuka lewat event Idol tertentu,text
+特定のサポートイベントで解放,Terbuka lewat event Pendukung tertentu,text
+体力回復,Pulihkan Stamina,text
+体力が中回復,Pulihkan Stamina Sedang,text
+テンションが中UP,Tension NAIK Sedang,text
+親愛度が中UP,Kepercayaan NAIK Sedang,text
+体力が大回復,Pulihkan Stamina Besar,text
+テンションが大UP,Tension NAIK Besar,text
+親愛度が大UP,Kepercayaan NAIK Besar,text
+体力が特大回復,Pulihkan Stamina Super,text
+テンションが特大UP,Tension NAIK Super,text
+親愛度が特大UP,Kepercayaan NAIK Super,text
+体力が小回復,Pulihkan Stamina Kecil,text
+テンションが小UP,Tension NAIK Kecil,text
+親愛度が小UP,Kepercayaan NAIK Kecil,text
+リハ流行Vo,Gladi Vo1,text
+リハ流行Da,Gladi Da1,text
+リハ流行Vi,Gladi Vi1,text
+本番流行Vo,Live Vo1,text
+本番流行Da,Live Da1,text
+本番流行Vi,Live Vi1,text
+全アイドルと七草はづきの絆UP,Naikkan Ikatan Semua Idol dan Hazuki,text
+限定スキル解放,Buka Skill Terbatas,text
+審査員スキル,Skill Juri,text
+思い出アピール未習得の状態です,Appeal Kenangan Belum Tersedia,text
+真乃,Mano,name
+灯織,Hiori,name
+めぐる,Meguru,name
+恋鐘,Kogane,name
+摩美々,Mamimi,name
+咲耶,Sakuya,name
+結華,Yuika,name
+霧子,Kiriko,name
+果穂,Kaho,name
+智代子,Chiyoko,name
+樹里,Juri,name
+凛世,Rinze,name
+夏葉,Natsuha,name
+甘奈,Amana,name
+甜花,Tenka,name
+千雪,Chiyuki,name
+あさひ,Asahi,name
+冬優子,Fuyuko,name
+愛依,Mei,name
+透,Toru,name
+円香,Madoka,name
+小糸,Koito,name
+雛菜,Hinana,name
+にちか,Nichika,name
+美琴,Mikoto,name
+ルカ,Luca,name
+羽那,Hana,name
+はるき,Haruki,name
+櫻木 真乃,Mano,name
+風野 灯織,Hiori,name
+八宮 めぐる,Meguru,name
+月岡 恋鐘,Kogane,name
+白瀬 咲耶,Sakuya,name
+田中 摩美々,Mamimi,name
+三峰 結華,Yuika,name
+幽谷 霧子,Kiriko,name
+小宮 果穂,Kaho,name
+園田 智代子,Chiyoko,name
+西城 樹里,Juri,name
+杜野 凛世,Rinze,name
+有栖川 夏葉,Natsuha,name
+大崎 甘奈,Amana,name
+大崎 甜花,Tenka,name
+桑山 千雪,Chiyuki,name
+芹沢 あさひ,Asahi,name
+黛 冬優子,Fuyuko,name
+和泉 愛依,Mei,name
+浅倉 透,Toru,name
+樋口 円香,Madoka,name
+福丸 小糸,Koito,name
+市川 雛菜,Hinana,name
+七草 にちか,Nichika,name
+緋田 美琴,Mikoto,name
+斑鳩 ルカ,Luca,name
+鈴木 羽那,Hana,name
+郁田 はるき,Haruki,name
+イルミネ,Illumine,name
+アンティーカ,L'Antica,name
+放クラ,Hokura,name
+アルスト,Alstro,name
+ストレイ,Straylight,name
+ノクチル,noctchill,name
+シーズ,SHHis,name
+コメティック,CoMETIK,name
+[条件:リラックスが付与されている場合],[Syarat: Terkena Efek Rileks] ,
+リアクション回避率$percentUP,Peluang Reaksi $1NAIK,
+ダメージを受けるまで,Sampai Terkena Damage,
+ライバルに,Semua Rival,
+必ず最初に,Selalu Pertama,
+必ず最後に,Selalu Terakhir,
+リザレクション効果$num％付与,Bangkit dengan $1%,
+[条件:$nameがライブに参加している場合],[Syarat: $1 di Unit],
+[条件:$nameがライブに参加して いる場合],[Syarat: $1 di Unit],
+[条件:$nounポジション担当に編成している場合],[Syarat: Ditempatkan di Posisi $1],
+​リラックス効果$num％付与,Memberi $1% Rileks,text
+全ユニットにリラックス効果$num％付与,Memberi Semua Unit $1% Rileks,text
+興味$num倍,Minat x$1,
+興味反転,Minat Terbalik,text
+興味限定,Minat Terkunci,text
+歌唱力のはばたき,Kepakan Vocal,
+安定感のきらめき,Kilau Kestabilan,
+表現力のひろがり,Luasnya Ekspresi,
+大いなる一歩,Satu Langkah Besar,
+すべてのアピール値を$percentUP,Semua Efek Appeal $1,
+フェスユニット編成時に$nounボーナスを$percent,Bonus $2 $1 saat Menyusun Unit Fes,
+フェスユニット編成時に全基礎能力へのボーナスを$percent,Semua Nilai Dasar $1 saat Menyusun Unit Fes,
+思い出アピール未習得,Appeal Kenangan Belum Tersedia,text
+[条件:履歴に$nameがある場合],[Syarat: $1 dalam riwayat],
+[条件:回復回数$num回以上履歴に$nameがある場合],[Syarat: Pulihkan setidaknya $1 kali dan $2 dalam riwayat],
+[条件:回復回数$num回以上$name全員がライブに参加],[Syarat: Pulihkan setidaknya $1 kali dan $2 dalam unit],
+[発動制限],[Penggunaan Terbatas],
+リラックス効果$percent付与,Meningkatkan efek Rileks sebesar $1,
+[回復回数増加で効果UP],[Efek NAIK berdasarkan jumlah Pemulihan],
+アピールUP,Appeal NAIK,
+すべてのアピール値を$percentUP,Nilai semua Appeal $1 NAIK,
+[超過思い出変換],[Kelebihan diubah menjadi Gauge Kenangan] ,
+[条件:回復回数$num回以上],[Syarat: Pulihkan setidaknya $1 kali],
+$nameアピール,Appeal $1,
+$nounI,$1 I,
+$nounII,$1 II,
+$nounIII,$1 III,
+$nounIV,$1 IV,
+$nounV,$1 V,
+$nounVI,$1 VI,
+$nounVII,$1 VII,
+テンション＋$num,Tension +$1,
+パッシブスキル発動率$num％UP,Tingkat Skill Pasif $1% NAIK,
+最終ポイント値％UP,Nilai Poin Akhir %NAIK,Fight Skill
+"発動タームでの最終ポイント値＋($num,$num,$num)％","Poin akhir dalam giliran ini naik ($1,$2,$3)%",Fight Skill
+最終アピール値％UP,Nilai Appeal Akhir %NAIK,Fight Skill
+"発動タームでの最終アピール値＋($num,$num,$num)％","Appeal akhir dalam giliran ini naik ($1,$2,$3)%",Fight Skill
+PERFECT確率％UP,Tingkat Perfect %NAIK,Fight Skill
+"発動タームでのライブスキルのPERFECT確率を＋($num,$num,$num)％","Tingkat PERFECT Skill Live dalam giliran ini ($1,$2,$3)% NAIK",Fight Skill
+メンタルの減少量％CUT,Damage Mental yang Diterima %CUT,Fight Skill
+" 発動タームでのメンタルの減少量を($num,$num,$num)％CUT","Potong damage Mental dalam giliran ini sebesar ($1,$2,$3)%",Fight Skill
+メンタル％回復,Pemulihan Mental %,Fight Skill
+"発動タームでのメンタルを($num,$num,$num)％回復","Pulihkan ($1,$2,$3)% Mental dalam giliran ini",Fight Skill
+メンタル＋回復,Mental + Pemulihan,Fight Skill
+"発動タームでのメンタルを($num,$num,$num)回復","Pulihkan ($1,$2,$3) Mental dalam giliran ini",Fight Skill
+テンション＋,Tension+,Fight Skill
+"発動タームでのテンションを＋($num,$num,$num)","Naikkan Tension dalam giliran ini sebesar ($1,$2,$3)",Fight Skill
+VocalUP付与,Pemberian Vocal NAIK,Fight Skill
+"発動タームにVocalUP[1ターム][($num,$num,$num)％]を付与","Beri Vocal NAIK [1 giliran][($1,$2,$3)%] dalam giliran ini",Fight Skill
+[条件:履歴に思い出アピールがある場合],[Syarat: Appeal Kenangan dalam riwayat],
+[条件:$numターン以前$name全員がライブに参加している場合],[Syarat: Semua anggota $2 ikut Live sebelum $1 giliran berlalu],
+デュエット[$name],Duet [$1],
+ファンの声援＋,Sorakan Penggemar +,noun
+メンタルUP,Mental NAIK,noun
+メンタル上限UP,Batas Maks Mental NAIK,noun
+Vocal上限UP,Batas Maks Vocal NAIK,noun
+Dance上限UP,Batas Maks Dance NAIK,noun
+Visual上限UP,Batas Maks Visual NAIK,noun
+ロマンチスト,Romantis,noun
+アピールUP(思い出高),Appeal NAIK (Kenangan Tinggi),noun
+アピールUP(思い出低),Appeal NAIK (Kenangan Rendah),noun
+スペシャリスト,Spesialis,noun
+アピールUP(思い出高&低),Appeal NAIK (Kenangan Tinggi&Rendah),noun
+基礎能力値UP(+6%),Stat Dasar NAIK (+6%),noun
+思い出(ノウハウ)＋,Kenangan (Know-How)+,noun
+思い出(ノウハウ)＋＋,Kenangan (Know-How)++,noun
+基礎能力値UP (+3%),Stat Dasar NAIK (+3%),noun
+エキシビションマッチ,Pertandingan Eksibisi,noun
+エキシビションマッチ＋,Pertandingan Eksibisi+,noun
+エキシビションマッチ＋＋,Pertandingan Eksibisi++,noun
+ファン感謝祭クリア,FanFest Selesai,noun
+ファン感謝祭クリア＋,FanFest Selesai+,noun
+ファン感謝祭クリア＋＋,FanFest Selesai++,noun
+ライブスキル交換数,Penukaran Skill Live,noun
+ライブスキル生成,Pembuatan Skill Live,noun
+交換数,Mulligan,noun
+所属ユニットが多いほど効果UP,Efek NAIK berdasarkan Jumlah Unit,
+リアクション回避率,Peluang Reaksi,noun
+[条件:$name、$name、$nameいずれかがライブに参加している場合],"[Syarat: $1, $2, atau $3 di Unit]",
+[$noun],[$1],
+[条件:編成アイドルの所属ユニットが$num種類以上の場合],[Syarat: Idol berasal dari $1 Unit atau lebih],
+[条件:$numターン以降$name全員がライブに参加している場合],[Syarat: Semua anggota $2 ikut serta pada giliran $1 dan seterusnya],
+[条件:回復回数$num回以上履歴に$name全員んがライブに参加],[Syarat: Pulihkan setidaknya $1 kali dengan semua anggota $2 dalam riwayat],
+チャージアピール[Lv$num]:$noun$num倍アピール,Appeal Charge [Lv$1]: $2 $3x Appeal,
+[条件:メンタル$percent以上$numターン以降],[Syarat: Mental ≥ $1 pada giliran $2 dan seterusnya],
+$noun強化,Penguatan $1,
+[条件:パッシブスキル発動率UPが付与されている場合],[Syarat: Terkena Tingkat Skill Pasif NAIK],
+[条件:VoDaViUP全てが付与されている場合],[Syarat: Terkena Semua VoDaVi NAIK],
+メランコリー,Melankoli,noun
+リザレクション効果,Efek Kebangkitan,noun
+フレキシブル,Fleksibel,noun
+ランダム効果$num個付与,Memberi $1 Efek Acak,
+[条件:$name又は$name全員がライブに参加],[Syarat: Semua anggota $1 atau $2 di Live],
+回避率,Tingkat Penghindaran,noun
+瞳の輝き,Mata Berbinar,noun
+$noun $percent 強化,Penguatan $1 $2,
+パッシブスキル,Skill Pasif,noun
+パッシブスキル強化,Penguatan Skill Pasif,noun
+パッシブスキル発動率,Tingkat Skill Pasif NAIK,noun
+[条件:履歴に$nounのアイドルが$num人以上ある場合],[Syarat: ≥ $2 anggota $1 dalam Riwayat],
+発動時に$noun$percentUP,$1 $2 NAIK saat aktif,
+[条件:$numターン以降履歴に$numジャンル以下],[Syarat: $2 genre dalam riwayat pada giliran $1 dan seterusnya],
+このターンのアピールにデュエット[編成アイドル]を追加,Tambahkan duet (idol yang dikumpulkan) untuk Appeal di giliran ini,
+気力,Energi,
+コスト,Biaya,
+色とりどりの羽根,Bulu Warna-Warni,text
+[輝く]色とりどりの羽根,[Bersinar] Bulu Warna-Warni,text
+星が見上げた空,Menatap Langit Berbintang,text
+空は澄み、今を越えて,"Langit Akan Cerah, Kini dan Seterusnya",text
+我儘なまま,Dengan Caraku Sendiri,text
+一人分の空、一枚の羽,"Langit Satu Orang, Satu Bulu",text
+ナチュラルモード,Mode Natural,text
+ウキウキ日和,Hari Ceria,text
+[休息]ウキウキ日和,[Istirahat] Hari Ceria,text
+ぐうぜんBOOKS,BOOKS Kebetulan,text
+恥じらいほっぺ,Pipi Malu-Malu,text
+[もみじ色]恥じらいほっぺ,[Warna Momiji] Pipi Malu-Malu,text
+しじまに華ひととき,Bunga Sesaat,text
+えみやわらか,Senyum Lembut,text
+[ふたつ音]えみやわらか,[Dua Nada] Senyum Lembut,text
+花結びゆくゆく,Roset di Perjalanan,text
+さくように,Mekarlah,text
+[いろづき]さくように,[Berwarna] Mekarlah,text
+一番星の魔法,Sihir Bintang Pertama,text
+お散歩,Jalan-Jalan,text
+[星空の中を]お散歩,[Di Bawah Langit Berbintang] Jalan-Jalan,text
+ピックアップ・スプリング,Musim Semi Pilihan,text
+みっけ,Ketemu!,text
+[ほら、]みっけ,"[Lihat,] Ketemu!",text
+ほわっとスマイル,Senyum Lembut,text
+キラキラふわふわ,Berbinar dan Lembut,text
+[成長]キラキラふわふわ,[Tumbuh] Berbinar dan Lembut,text
+ハ♡トフェルトゥギフト,Hadiah Felt Hati,text
+まろやかコーティング,Lapisan Lembut,text
+[感謝]まろやかコーティング,[Terima Kasih] Lapisan Lembut,text
+はじけてスマイル,Senyum yang Meledak,text
+アツさは加速して,Gairah yang Terus Melaju,text
+[弾むココロ]アツさは加速して,[Hati yang Berdebar] Gairah yang Terus Melaju,text
+深染め、いろみぐさ,Warna yang Meresap Dalam,text
+いろはに響くこえ,Suara yang Bergema,text
+[願い星]いろはに響くこえ,[Bintang Harapan] Suara yang Bergema,text
+ソラを跳ね,Melompat ke Langit,text
+ふりそそぐように,Seperti Tercurah,text
+[輝き]ふりそそぐように,[Bersinar] Seperti Tercurah,text
+花風Smiley,Senyum Angin Bunga,text
+ひらり,Melayang,text
+[くるくる]ひらり,[Berputar] Melayang,text
+ひとつ、はたたく,Satu Kepakan,text
+めくるめく,Memukau,text
+[ふたつ、]めくるめく,"[Dua,] Memukau",text
+識る,Mengetahui,text
+[星のみぞ]識る,[Hanya Bintang yang Tahu] Mengetahui,text
+きみと巡り行く,Berkelana Bersamamu,text
+合わせる,Menyelaraskan,text
+[吹き込む]合わせる,[Meniupkan] Menyelaraskan,text
+私のハルモニア,Harmoniaku,text
+輝く空,Langit yang Bersinar,text
+[虹が]輝く空,[Pelangi] Langit yang Bersinar,text
+あなたと、いただきます,"Bersamamu, Selamat Makan",text
+こころ,Hati,text
+[向き合う]こころ,[Berhadapan] Hati,text
+はるかなる,Ke Kejauhan,text
+夢、ひとつ,Satu Mimpi,text
+[心に灯す]夢、ひとつ,[Nyalakan Hatiku] Satu Mimpi,text
+天然色ピクニック,Piknik Technicolor,text
+音、雨、パシャ、リ,"Suara, Hujan, dan Cipratan",text
+by to illuminate,by to illuminate,text
+まわる音色、君色のかおり,"Nada yang Berputar, Aroma Warnamu",text
+ふわり気持ち、秋かおり,"Perasaan yang Melayang, Aroma Musim Gugur",text
+月へようこそ,Selamat Datang di Bulan,text
+３人だけのフォーメーション,Formasi Bertiga Saja,text
+出会い,Pertemuan,text
+ツバサグラビティ,Gravitasi Tsubasa,text
+やさしい夜に,Di Malam yang Lembut,text
+トリプルイルミネーション,Iluminasi Rangkap Tiga,text
+お揃いスナップ,Foto Serasi,text
+スプラッシュビート,Irama Cipratan,text
+はじまりのエピローグ,Epilog Permulaan,text
+冬街イルミネート,Jalanan Musim Dingin yang Bercahaya,text
+駅線上の日常,Hari-hari Biasa di Jalur Stasiun,text
+つむぎ、まばゆく。星屑たち,"Ditenun, Berkilau: Debu Bintang",text
+こころ、えんにならんで,Hati yang Berbaris Melingkar,text
+泡沫の石たちに乾杯,Bersulang untuk Batu-batu Buih,text
+夏風渡るdiary,Diari yang Dilalui Angin Musim Panas,text
+春日影、さんならび,"Bayangan Hari Musim Semi, Berjejer Tiga",text
+私のレンズの先のこと,Hal di Balik Lensaku,text
+"2,640のきせき",Keajaiban 2.640,text
+お手をどうぞ,Ulurkan Tanganmu,text
+プリズムフレア ,Semburan Prisma,text
+手作りの心遣い,Perhatian Buatan Tangan,text
+身体に気を付けて,Jaga Kesehatanmu,text
+[思いやり]身体に気を付けて,[Perhatian] Jaga Kesehatanmu,text
+マフラー直して、心は解けて,"Betulkan Syalmu, Luluhkan Hatiku",text
+気になる首元,Leher yang Menarik Perhatian,text
+[何故でしょう]気になる首元,[Entah Kenapa] Leher yang Menarik Perhatian,text
+落下予測地点,Titik Jatuh yang Diperkirakan,text
+本番まであと10分,10 Menit Lagi Menuju Penampilan,text
+[点火]本番まであと10分,[Menyala] 10 Menit Lagi Menuju Penampilan,text
+インビジブルタイム,Waktu Tak Terlihat,text
+ひととき,Sejenak,text
+[秋色]ひととき,[Warna Musim Gugur] Sejenak,text
+足りない隙間,Celah yang Kurang,text
+入りきらないもの,Hal yang Tak Muat,text
+[楽しくて]入りきらないもの,[Saking Serunya] Hal yang Tak Muat,text
+柔らかな微笑み,Senyum Lembut,text
+見つけたもの,Hal yang Kutemukan,text
+[蒼い輝き]見つけたもの,[Kilau Biru] Hal yang Kutemukan,text
+淡雪の戯れ,Bermain dengan Salju yang Turun,text
+真っ白になりましたね,"Semuanya Jadi Putih, ya",text
+[雪化粧]真っ白になりましたね,"[Riasan Salju] Semuanya Jadi Putih, ya",text
+伸ばす手に乗せるのは,Apa yang Diletakkan di Tangan yang Terulur,text
+万華鏡ライアー,Pembohong Kaleidoskop,text
+[不器用でも]万華鏡ライアー,[Meski Canggung] Pembohong Kaleidoskop,text
+清閑に息をひそめて,Menahan Napas dalam Keheningan,text
+ふわり,Melayang Lembut,text
+[こころひかり]ふわり,[Cahaya Hati] Melayang Lembut,text
+黒百合前で待ち合わせ,Janji Bertemu di Depan Bunga Lili Hitam,text
+二度目の正直,"Yang Kedua Kalinya, Sungguh-sungguh",text
+[次こそは？]二度目の正直,"[Kali Ini Pasti?] Yang Kedua Kalinya, Sungguh-sungguh",text
+涼,Sejuk,text
+夏の残り香,Sisa Aroma Musim Panas,text
+[贅沢]夏の残り香,[Mewah] Sisa Aroma Musim Panas,text
+洸,Kilauan,text
+切り取って,Potong dan Ambil,text
+[目を開けて]切り取って,[Buka Matamu] Potong dan Ambil,text
+ひとりじゃない夜のこと,Tentang Malam Saat Aku Tak Sendiri,text
+あたたかいので,Karena Hangat,text
+[今、夜は]あたたかいので,[Malam Ini] Karena Hangat,text
+耿耿,Terjaga Terang,text
+追いかけている,Sedang Mengejar,text
+[その背を]追いかけている,[Punggung Itu] Sedang Kukejar,text
+エバー・リメンバー・ネバー,"Selalu Mengingat, Tak Pernah Melupakan",text
+忘れない,Takkan Kulupakan,text
+[忘れられない]忘れない,[Tak Terlupakan] Takkan Kulupakan,text
+ベター・ザン・ベスト,Lebih Baik dari yang Terbaik,text
+精一杯の自分で,Dengan Diriku yang Sebaik-baiknya,text
+[妥協はしない]精一杯の自分で,[Tanpa Kompromi] Dengan Diriku yang Sebaik-baiknya,text
+克服の特訓,Latihan Khusus untuk Mengatasi,text
+遊び疲れて……,Lelah karena Bermain...,text
+魔法の階段を上って……,Menaiki Tangga Ajaib...,text
+RPGのススメ,Rally RPG,text
+クローズ・トゥ・ユー,Dekat denganmu,text
+幾星霜の先に,Di Ujung Tahun-tahun yang Berlalu,text
+混ぜ込む気持ち,Perasaan yang Tercampur,text
+空×虹,Langit × Pelangi,text
+みんなと一緒に,Bersama Semuanya,text
+みんなと結んだもの,Hal yang Kuikat Bersama Semua Orang,text
+風野署長の一日勤務回想録,Memoar Sehari Kerja Kepala Kazano,text
+星合アステリズム,Asterisme Pertemuan Bintang,text
+星掬い藍仰ぐ,Menatap Biru Sambil Menyendok Bintang,text
+宝石色のしおり,Pembatas Buku Berwarna Permata,text
+水面を仰いで海の底,"Menatap Permukaan Air, Dasar Laut",text
+永遠の方程式,Persamaan Abadi,text
+ふたりといる夜のこと,Tentang Malam Berdua,text
+守って！スターリー☆ナイト,Lindungi! Malam Berbintang☆,text
+レンズの先に見えたもの,Hal yang Kulihat di Balik Lensa,text
+キネマ・リリックで夢見て,Lirik yang Dimimpikan di Bioskop,text
+ポップコーンラブ,Cinta Popcorn,text
+[大盛]ポップコーンラブ,[Porsi Besar] Cinta Popcorn,text
+小さな夜のトロイメライ,Malam Kecil Traumerei,text
+凍てつく街に,Di Kota yang Membeku,text
+[白い息]凍てつく街に,[Napas Putih] Di Kota yang Membeku,text
+チエルアルコは流星の,Meteor Ĉielarko,text
+ハロー・ワールド,Halo Dunia,text
+届かない,Tak Tersampaikan,text
+[今はまだ]届かない,[Untuk Saat Ini] Tak Tersampaikan,text
+セツナ/n,Setsuna/n,text
+一日,Satu Hari,text
+[雪なの]一日,[Saljukah?] Satu Hari,text
+金色の元気いっぱいガール,Gadis Ceria Berkilau Emas,text
+ぽかぽか友達想い,Memikirkan Teman dengan Hangat,text
+[お日さま]ぽかぽか友達想い,[Matahari] Memikirkan Teman dengan Hangat,text
+夏に恋するピチカート！,Pizzicato yang Jatuh Cinta pada Musim Panas!,text
+プリズムシャワー,Hujan Prisma,text
+[360度]プリズムシャワー,[360 Derajat] Hujan Prisma,text
+シュカのまにまに,Sesuai Kata Shuka,text
+オーダーはかき氷,Pesananku Es Serut,text
+[追加]オーダーはかき氷,[Tambahan] Pesananku Es Serut,text
+日々を紡ぐインヴェルノ,Inverno yang Menenun Hari-hari,text
+[お任せ！]Do It Yourself,[Serahkan Padaku!] Kerjakan Sendiri,text
+アイの誓い,Sumpah Cinta,text
+ライク スカイ,Seperti Langit,text
+[アイ]ライク スカイ,[Cinta] Seperti Langit,text
+たまゆらフレーミング,Bingkai Sekejap,text
+マジックアワー,Jam Ajaib,text
+[コネクト]マジックアワー,[Terhubung] Jam Ajaib,text
+きゅん♡コメ,Deg-degan♡ Komentar,text
+おまじない,Mantra,text
+[愛情込めて]おまじない,[Dengan Penuh Cinta] Mantra,text
+たそかれスワッグ,Swag Senja,text
+振り返る,Menoleh ke Belakang,text
+[サイダー片手に]振り返る,[Sambil Memegang Cider] Menoleh ke Belakang,text
+ずっと・グッド・ラック,"Selamanya, Semoga Beruntung",text
+応援してるよ！,Aku Mendukungmu!,text
+[いつでも]応援してるよ！,[Kapan Pun] Aku Mendukungmu!,text
+こころレイヤリング,Melapis Hati,text
+重ねづけ,Memakai Berlapis,text
+[毎日]重ねづけ,[Setiap Hari] Memakai Berlapis,text
+ふたり色 クレオール,"Warna Berdua, Kreol",text
+言,Kata,text
+[莫レ]言,[Jangan] Kata,text
+そらあいスウィング,Ayunan Cinta Langit,text
+喜劇,Komedi,text
+[紛れもない]喜劇,[Tak Diragukan Lagi] Komedi,text
+友情の花吹雪,Hujan Bunga Persahabatan,text
+友達という灯り,Cahaya Bernama Teman,text
+アイムカミングスーン,Aku Segera Datang,text
+サンシャインシエスタ！,Siesta Sinar Matahari!,text
+スローリー・メモリー,Kenangan yang Perlahan,text
+今、羽ばたく瞬間――,"Saat Ini, Momen Mengepakkan Sayap――",text
+花火のヒカリ,Cahaya Kembang Api,text
+２８３プロの集大成,Mahakarya 283 Pro,text
+スタァライトショウタイム,Waktu Pertunjukan Cahaya Bintang,text
+キャプテン★パンプキン,Kapten★ Labu,text
+花笑み咲匂う,Senyum Bunga yang Mekar dan Harum,text
+ああひかりよ,"Oh, Cahaya",text
+アップ・トゥ・ユー,Terserah Kamu,text
+ハッピー・バレンタイン？,Valentine yang Bahagia?,text
+ワン・デイ,Satu Hari,text
+オールウェイズ,Selalu,text
+シェア・シェア・ハピネス,"Berbagi, Berbagi Kebahagiaan",text
+青風、駆けていく,"Angin Biru, Berlari Pergi",text
+春待ちララバイ,Lagu Pengantar Tidur Menunggu Musim Semi,text
+王と蚤,Raja dan Kutu,text
+ばってん長崎恋岬,"Bagaimanapun Juga, Tanjung Cinta Nagasaki",text
+ばり好いとーよ,"Aku Suka Banget, Lho",text
+[長崎の大砲]ばり好いとーよ,"[Meriam Besar Nagasaki] Aku Suka Banget, Lho",text
+ビ～バップ海岸,Pantai Be-Bop,text
+今夜はファンキームーン,Malam Ini Bulan Funky,text
+[ヤッ！]今夜はファンキームーン,[Yah!] Malam Ini Bulan Funky,text
+は～と♡に火をつけて,Nyalakan Apiku,text
+高速のって,Naik Jalan Tol,text
+[かもんみゅ～じっ]高速のって,[Ayo Musik] Naik Jalan Tol,text
+猫道カントリー,Country Jalan Kucing,text
+そうやなかとに！,"Memang Begitu, Kan!",text
+[も～っ]そうやなかとに！,"[Ih~] Memang Begitu, Kan!",text
+雪、えとせとら,"Salju, dan Lain-lain",text
+降りつもる,Turun dan Menumpuk,text
+[ずっと] 降りつもる,[Selamanya] Turun dan Menumpuk,text
+ばりうまかブルース,Blues yang Enak Banget,text
+いっぱい食べんね,"Makan yang Banyak, ya",text
+[幸せ]いっぱい食べんね,"[Bahagia] Makan yang Banyak, ya",text
+月の浜辺で待っとって,Tunggu Aku di Pantai Bulan,text
+ひゃくおくえん,Sepuluh Miliar Yen,text
+[大トロ]ひゃくおくえん,[Toro Besar] Sepuluh Miliar Yen,text
+風吹く丘にはよ来んね,Cepat Datang ke Bukit yang Ditiup Angin,text
+追いついちゃった,Aku Berhasil Menyusul,text
+[夏]追いついちゃった,[Musim Panas] Aku Berhasil Menyusul,text
+うちのリボンは恋結び,Pitaku Mengikat Cinta,text
+だめみたい,Sepertinya Tak Bisa,text
+[♥すぎて]だめみたい,[Saking ♥nya] Sepertinya Tak Bisa,text
+心の鐘が鳴っとるけん,Karena Lonceng Hatiku Berbunyi,text
+♡恋日記♡,♡Diari Cinta♡,text
+[月岡恋鐘の]♡恋日記♡,[Tsukiioka Kogane] ♡Diari Cinta♡,text
+秋空ばくちずさんで,Membawa Peta Langit Musim Gugur,text
+つないどって！,"Pegang Terus, ya!",text
+[もうちょっと]つないどって！,"[Sebentar Lagi] Pegang Terus, ya!",text
+あなたと、月の満ちる頃,"Bersamamu, Saat Bulan Purnama",text
+ふたつの月,Dua Bulan,text
+[望]ふたつの月,[Purnama] Dua Bulan,text
+よか匂いのする陽気やけん,Karena Cuacanya Beraroma Enak,text
+春爛漫,Musim Semi yang Mekar,text
+[うららか]春爛漫,[Cerah] Musim Semi yang Mekar,text
+ふりそそぐもの,Hal yang Tercurah,text
+こい,Cinta,text
+[こん]こい,[Sekarang] Cinta,text
+駆けていく,Berlari Pergi,text
+[あなたと]駆けていく,[Bersamamu] Berlari Pergi,text
+いつか帰りたか場所,Tempat yang Ingin Kukunjungi Lagi,text
+観光大使,Duta Wisata,text
+[ばりすごか]観光大使,[Hebat Banget] Duta Wisata,text
+やけん、なんの話～！？,"Jadi, Ngomongin Apa Sih~!?",text
+と～りゃんせ！,Toryanse!,text
+秋、どがんね～？,"Musim Gugur, Apa Kabar?",text
+冬、どがんね～？,"Musim Dingin, Gimana~?",text
+ばら色ハーモニー,Harmoni Warna Mawar,text
+夏空商店街,Kawasan Pertokoan Langit Musim Panas,text
+最初の勇気,Keberanian Pertama,text
+ふっふ～ん、ふふ～ん♪,"Huh~hn, Huh~hn♪",text
+これ、なんの話～？,"Ini, Ngomongin Apa~?",text
+夏、どがんね～？,"Musim Panas, Gimana~?",text
+晴れ、よかばい～！,"Cerah, Bagus Banget~!",text
+会いに行かんば～！,Aku Harus Pergi Menemuimu~!,text
+ビコーズ・ラブ,Karena Cinta,text
+あけまして、大吉～！,"Selamat Tahun Baru, Keberuntungan Besar~!",text
+にゃんにゃんにゃ～ん♡,Meong Meong Meong〜♡,text
+春風来たりて,Angin Musim Semi pun Datang,text
+いんすたんとバケーション！,Liburan Instan!,text
+ばってん乙女♡ラブ・ムーン,Tapi Gadis♡ Bulan Cinta,text
+裏腹あまのじゃく,Iblis yang Bertentangan,text
+まみみをみつけて,Menemukan Mamimi,text
+[悪い子]まみみをみつけて,[Anak Nakal] Menemukan Mamimi,text
+夕つ方まみみチック,Senja yang Mamimi-romantis,text
+絢爛夏祭り,Festival Musim Panas yang Gemerlap,text
+[摩美々流]絢爛夏祭り,[Gaya Mamimi] Festival Musim Panas yang Gemerlap,text
+そのまみみ無気力につき,Tentang Kemalasan Mamimi,text
+そんでジ・エンド,"Lalu, Tamat",text
+[anyway]そんでジ・エンド,"[Ngomong-ngomong] Lalu, Tamat",text
+irodori-corridor,Koridor Berwarna-warni,text
+静かなおしゃべり,Obrolan yang Tenang,text
+[騒がしいほど]静かなおしゃべり,[Saking Ramainya] Obrolan yang Tenang,text
+トリッキーナイト,Malam yang Licik ,text
+気まぐれクリーミィ,Creamy yang Semaunya,text
+[絶対的]気まぐれクリーミィ,[Mutlak] Creamy yang Semaunya,text
+摩的・アンチテーゼ,Antitesis Ala Mamimi,text
+パープル・ミラージュ,Fatamorgana Ungu,text
+ミスティサマー,Musim Panas Berkabut,text
+[パラノーマル]ミスティサマー,[Paranormal] Musim Panas Berkabut,text
+フィドル・ファドル,Omong Kosong,text
+冬って嫌なんですよ,Aku Benci Musim Dingin,text
+[だから]冬って嫌なんですよ,[Makanya] Aku Benci Musim Dingin,text
+真・TRAVELER,TRAVELER Sejati,text
+摩心,Hati Mamimi,text
+[真]摩心,[Sejati] Hati Mamimi,text
+アバウト-ナイト-ライト,Tentang Cahaya Malam,text
+トカゲ,Kadal,text
+[ヒカリ]トカゲ,[Cahaya] Kadal,text
+リバーシブル・トースト,Roti Panggang Bolak-balik,text
+つかんだ,Kugenggam,text
+[ハズレ]つかんだ,[Zonk] Kugenggam,text
+キレイ,Cantik,text
+[フクザツデ]キレイ,[Rumit Sih] Cantik,text
+まみみスイッチ,Sakelar Mamimi,text
+オフ,Mati,text
+[スイッチ]オフ,[Sakelar] Mati,text
+ここに,Di Sini,text
+[念じれば]ここに,[Kalau Kau Berharap] Di Sini,text
+カラフルポップMIX,MIX Pop Berwarna-warni,text
+アーリー・ナチュラリィ,Alami Sejak Dini,text
+イン・ザ・ピンク,Dalam Warna Pink,text
+コミケ102,Comiket 102,text
+ひまな白銀,Perak Putih yang Senggang,text
+みんなと一緒に,Bersama Semuanya,text
+レイニーじゃんじゃん,Hujan Deras Sekali,text
+ゴシックデコレーション,Dekorasi Gotik,text
+闇鍋上等,Hot Pot Potluck Kelas Satu,text
+夜夜中ワンダーラスト,Wanderlust Tengah Malam,text
+きまぐれのめぐみ,Anugerah yang Semaunya,text
+デタラメハッシュタグ,Hashtag Ngawur,text
+スプリング・フィッシュ,Ikan Musim Semi,text
+ソバニアル・サマー,Musim Panas Sobanial,text
+パッチ・リコレクション,Koleksi Tambalan,text
+メモラブル・シングス,Hal-hal yang Berkesan,text
+秘めやかファンサービス,Layanan Penggemar yang Tersembunyi,text
+王子様とのひと時,Sesaat Bersama Pangeran,text
+[彼女の素顔]王子様とのひと時,[Wajah Aslinya] Sesaat Bersama Pangeran,text
+ふれあい、おもいあい,"Bersentuhan, Saling Memikirkan",text
+だってウサギは,Soalnya Kelinci Itu,text
+[ぴょんっ]だってウサギは,[Lompat!] Soalnya Kelinci Itu,text
+雪染めロマンティカ,Romantica yang Diwarnai Salju,text
+だって世界が白いから,Soalnya Dunia Ini Putih,text
+[全て]だって世界が白いから,[Semuanya] Soalnya Dunia Ini Putih,text
+真紅一輪,Setangkai Bunga Merah Tua,text
+ピンク・カーネーション,Anyelir Pink,text
+[無垢の]ピンク・カーネーション,[Polos] Anyelir Pink,text
+紺碧のボーダーライン,Garis Batas Biru Langit,text
+ここが私の好きな場所,Di Sini Tempat Favoritku,text
+[願い]ここが私の好きな場所,[Harapan] Di Sini Tempat Favoritku,text
+心を閉じこめて,Menutup Hati,text
+[今は]心を閉じこめて,[Untuk Sekarang] Menutup Hati,text
+幸福のリズム,Ritme Kegembiraan,text
+コツンコツン,Tok Tok,text
+[……コツン]コツンコツン,[……Tok] Tok Tok,text
+海と太陽のプロメッサ,Janji Matahari dan Laut,text
+──ッタッタ,──Tatta,text
+[タラッ]──ッタッタ,[Tara] ──Tatta,text
+乙女と交わすTrick,Gadis dan Triknya yang Saling Terjalin,text
+渦と淵,Pusaran dan Jurang,text
+迷,Tersesat,text
+[明]迷,[Terang] Tersesat,text
+はらりひらり結ぶ,Mengikat dengan Lembut dan Ringan,text
+彩,Warna-warni,text
+[重ねる]彩,[Bertumpuk] Warna-warni,text
+私をときめかせて,Buat Hatiku Berdebar,text
+魔法,Sihir,text
+[クローゼットからの]魔法,[Dari Lemari] Sihir,text
+落ちる音がする,Terdengar Suara Jatuh,text
+夜が来ても,Meski Malam Tiba,text
+[連れて]行くよ,[Ajak] Aku Pergi,text
+[連れて]行くよ,[Ajak] Aku Pergi,text
+記憶が降る街,Kota Tempat Kenangan Berjatuhan,text
+いたい,Sakit,text
+[浴びて]いたい,[Sambil Bermandikan] Sakit,text
+雲間のモーメント,Momen di Antara Awan,text
+マジカル＊スカイレース,Balapan Langit Ajaib,text
+咲耶と摩美々のぶらり旅,Perjalanan Tanpa Tujuan Sakuya & Mamimi,text
+当日じゃない日,Hari yang Bukan Hari-H,text
+スイッチ・デイズ,Hari-hari Berganti,text
+指先の煌めき,Ujung Jari yang Berkilau,text
+街角フラワーガーデン,Taman Bunga di Sudut Jalan,text
+月映えのソワレ,Soirée di Bawah Cahaya Bulan,text
+シー・イズ,Dialah Dia,text
+あのねが言える場所,"Tempat Aku Bisa Berkata ""Hai""",text
+それは途中の１ページ,Itu Satu Halaman di Tengah Jalan,text
+かわいいひと,Orang yang Imut,text
+冬の隙間,Celah-celah Musim Dingin,text
+純粋・fall into a trap,"Murni, Jatuh ke Perangkap",text
+カラフルメタモルフォーゼ,Metamorfosis Berwarna-warni,text
+ナイショの好きなもの,Hal Favorit Rahasiaku,text
+[気まぐれ]ナイショの好きなもの,[Bisa Berubah] Hal Favorit Rahasiaku,text
+雨色、上機嫌,Suasana Hati yang Baik di Hari Hujan,text
+傘デート,Kencan Payung,text
+[雨待ち]傘デート,[Menunggu Hujan] Kencan Payung,text
+お願い、ただの少女がいい,"Kumohon, Biarkan Aku Jadi Gadis Biasa",text
+あなたにわがまま,Bermanja-manja Bersamamu,text
+[心明かして]あなたにわがまま,[Membuka Hatiku] Bermanja-manja Bersamamu,text
+Hakoni□a,Kota Kecil□,text
+知らないだけ,Jadi Kamu Memang Tak Tahu,text
+[見てないだけ]知らないだけ,[Kamu Belum Melihatnya] Jadi Kamu Memang Tak Tahu,text
+お試し/みつゴコロ,Uji Coba/Hati Tersembunyi,text
+ごっこ遊びにご用心,Waspadalah pada Permainan Pura-pura,text
+[♡を奪え]ごっこ遊びにご用心,[Curi ♡-mu] Waspadalah pada Permainan Pura-pura,text
+それなら目をつぶりましょう,"Kalau Begitu, Pejamkan Matamu",text
+心に映して,Cerminkan di Hatimu,text
+[瞳に留めて]心に映して,[Proyeksikan dengan Matamu] Cerminkan di Hatimu,text
+NOT≠EQUAL,TIDAK≠SAMA,text
+夜が煽るから,Karena Malam Membangkitkan Sesuatu,text
+[secret]夜が煽るから,Karena Malam Membangkitkan Sesuatu [dalam Diriku],text
+く　ら　く　ら,P u s i n g P u s i n g,text
+蝶が羽ばたく,Kupu-kupu Mengepakkan Sayapnya,text
+[後と先]蝶が羽ばたく,[Sebelum dan Sesudah] Kupu-kupu Mengepakkan Sayapnya,text
+雨に祝福,Diberkati oleh Hujan,text
+喝采あるいは信頼を,Tepuk Tangan atau Kepercayaan,text
+[しとしと]喝采あるいは信頼を,[Rintik-rintik] Tepuk Tangan atau Kepercayaan,text
+♡コメディ,♡Komedi,text
+一夜,satu malam,text
+[灯って]一夜,[Nyalakan] satu malam,text
+浮かんでは消える,Datang dan Pergi,text
+[本物]浮かんでは消える ,[Hal yang Asli] Datang dan Pergi,text
+ノー・ライフ,Tak Ada Kehidupan,text
+回帰,Isi Ulang,text
+[　　]回帰,[　　] Isi Ulang,text
+鏡界フィクションレイン,"Alam Cermin, Hujan Fiksi",text
+向こう,Di Seberang,text
+[透明の]向こう,Di Seberang [Tabir Transparansi],text
+Good-bye ラブレター,Surat Cinta Perpisahan,text
+なって,Menjadi,text
+[私のものに]なって,Menjadi [Milikku],text
+待ちぼうけ次回予告,Tetap Menantikan Apa yang Berikutnya,text
+背を押す,Terbawa,text
+[憧れが]背を押す,Terbawa [oleh Kekaguman],text
+輪になって,Membentuk Lingkaran,text
+メロウビート・スローダウン,Slowdown dengan Beat yang Mellow,text
+翻弄by♡time,Dipermainkan oleh♡ Waktu,text
+こんな顔して実は,"Dengan Wajah Seperti Ini, Sebenarnya",text
+ウタという炎,Api Bernama Uta,text
+IN THE MOOD VOL.3,Sedang Dalam Mood VOL.3,text
+等身大のレイニーデイ,Hari Hujan yang Realistis,text
+ハロー、私の「いつも通り」,"Halo, ""Biasaku"" yang Seperti Biasa",text
+賑やか四畳半,Ruangan Tatami 4 ½ yang Meriah,text
+プレゼントなら両手いっぱい,Banyak Hadiah di Tanganku,text
+おはようと日向に手を振る,"""Selamat Pagi"", Kulambaikan Tangan ke Sinar Matahari",text
+リ・リフレクション,Refleksi Ulang,text
+ヒトトキ／トワ,Abadi/Sesaat,text
+心に住む人,Mereka yang Tinggal di Hatiku,text
+焦,Gelisah,text
+一夏・泡沫・ギフテッド,Satu Musim Panas・Sesaat・Berbakat,text
+宝鈿玉釵,Hiasan Rambut Berhiaskan Permata,text
+包・帯・組・曲,Band・Usia・Bungkus・Melodi,text
+救急少女,Gadis Penyelamat,text
+[献身]救急少女,[Pengabdian] Gadis Penyelamat,text
+伝・伝・心・音,Sampaikan・Sampaikan・Hati・Suara,text
+草ニ寄スル想,Perasaan yang Bersandar pada Rumput,text
+[純情]草ニ寄スル想,[Tulus] Perasaan yang Bersandar pada Rumput,text
+白・白・白・祈,Murni・Putih・Cahaya・Doa,text
+来てくれました、雪,Salju pun Datang,text
+[敬慕]来てくれました、雪,[Kagum] Salju pun Datang,text
+天・天・白・布,Langit・Langit・Putih・Kain,text
+ばたばた……,Gaduh……,text
+[はたはた……]ばたばた……,[Berkibar……] Gaduh……,text
+雨・雨・電・電,Hujan・Hujan・Dering・Dering,text
+しとしと,Rintik-rintik,text
+[ぽそぽそ]しとしと,[Pelan-pelan] Rintik-rintik,text
+霧・音・燦・燦,Kiri・Terang・Suara,text
+光が鳴るから,Karena Cahaya Berbunyi,text
+[ラ・セ・ラ]光が鳴るから,[La Se Ra] Karena Cahaya Berbunyi,text
+夕・音・鳴・鳴,Senja・Suara・Bunyi・Bunyi,text
+しろいとこ,Tempat Putih,text
+[あかいとこ]しろいとこ,[Tempat Merah] Tempat Putih,text
+菜・菜・輪・舞,Sayur・Sayur・Lingkaran・Tarian,text
+真っ白食パン,Roti Tawar Putih Bersih,text
+[ダンスホールは]真っ白食パン,[Ruang Dansa Adalah] Roti Tawar Putih Bersih,text
+鱗・鱗・謹・賀,Sisik・Sisik・Hormat・Ucapan Selamat,text
+いこうね,"Ayo Pergi, ya",text
+[またね] いこうね,"[Sampai Jumpa] Ayo Pergi, ya",text
+琴・禽・空・華,Koto・Burung・Langit・Bunga,text
+土,Tanah,text
+[空]土,[Langit] Tanah,text
+かぜかんむりのこどもたち,Anak-anak Bermahkota Angin,text
+風、飛行機,"Angin, Pesawat",text
+[お日さま]風、飛行機,"[Matahari] Angin, Pesawat",text
+縷・縷・屡・来,Benang・Benang・Berkali-kali・Datang,text
+くる,Datang,text
+[ゆく]くる,[Pergi] Datang,text
+空・風・明・鳴,Langit・Angin・Terang・Bunyi,text
+風の通る道,Jalan yang Dilalui Angin,text
+[雲と]風の通る道,[Bersama Awan] Jalan yang Dilalui Angin,text
+窓・送・巡・歌,Jendela・Kirim・Keliling・Lagu,text
+きたの？,Sudah Datang?,text
+[かえって]きたの？,[Malah] Sudah Datang?,text
+唯・唯・寧・詠,Hanya・Hanya・Tenang・Syair,text
+おりなす,Menenun,text
+[うたい]おりなす,[Menyanyi] Menenun,text
+白・架・祝・幻,Putih・Jembatan・Perayaan・Ilusi,text
+ふたりには,Untuk Kita Berdua,text
+[へだてるものなど]ふたりには,[Tak Ada yang Memisahkan] Untuk Berdua,text
+綿毛ノ想,Angan Bulu Halus,text
+娘・娘・金・魚,Gadis・Gadis・Emas・Ikan,text
+我・思・君・思,Pikiranku・Pikiranmu,text
+君・空・我・空,Langitmu・Langitku,text
+犬・猿・雉・霧,Anjing・Monyet・Burung・Kabut,text
+赤・巾・狼・娘,Merah・Kain・Serigala・Gadis,text
+ライブ前,Sebelum Live,text
+霧・霧・奇・譚,Kabut・Kabut・Aneh・Kisah,text
+娘・娘・謹・賀,Gadis・Gadis・Hormat・Ucapan,text
+潜・潜・夏・娘,Menyelam・Menyelam・Musim Panas・Gadis,text
+奇・綺・甘・甘,Aneh・Indah・Manis・Manis,text
+数・数・娘・娘,Angka・Angka・Gadis・Gadis,text
+午・燦・娘・娘,Siang・Cemerlang・Gadis・Gadis,text
+奏・奏・綺・羅,Mainkan・Mainkan・Indah・Kain,text
+吼・吼・熱・々,Raungan・Raungan・Panas・Panas,text
+煌・煌・星・娘,Kilau・Kilau・Bintang・Gadis,text
+楓・風・娘・娘,Maple・Angin・Gadis・Gadis,text
+廻・廻・娩・淘,Putar・Putar・Lahir・Saring,text
+巡・巡・花・風,Berkeliling・Berkeliling・Bunga・Angin,text
+サマーキャンペーン2024,Kampanye Musim Panas 2024,text
+マメ丸と一緒！,Bersama Mamemaru!,text
+小学生の日常,Keseharian Anak SD,text
+[元気いっぱい]小学生の日常,[Penuh Semangat] Keseharian Anak SD,text
+デコって！ハッピークッキー,Hiasan! Kue Bahagia,text
+幸せカウントダウン,Hitung Mundur Kebahagiaan,text
+[あと３秒]幸せカウントダウン,[3 Detik Lagi] Hitung Mundur Kebahagiaan,text
+キャッチ・ザ・フォール！,Tangkap Jatuhnya!,text
+トリック・★・トリート,Trik・★・Permen,text
+[どっち]トリック・★・トリート,[Yang Mana] Trik・★・Permen,text
+窓辺・サイレントタイム,Waktu Sunyi di Tepi Jendela,text
+夢見たこと,Hal yang Kumimpikan,text
+[叶いました！]夢見たこと,[Terkabul!] Hal yang Kumimpikan,text
+ソー・ディフィカルト！,Sangat Sulit!,text
+なやみごと,Hal yang Mengkhawatirkan,text
+[どうしよう？]なやみごと,[Bagaimana ya?] Hal yang Mengkhawatirkan,text
+第２形態アーマードタイプ,Bentuk ke-2 Tipe Berzirah,text
+ランドセルは元気の証,Ransel Ini Bukti Semangat,text
+[変身！]ランドセルは元気の証,[Berubah!] Ransel Ini Bukti Semangat,text
+新装備・バブルバスター！,"Peralatan Baru, Bubble Buster!",text
+シャボン玉は高く,Gelembung Sabun Melayang Tinggi,text
+[どこまでも]シャボン玉は高く,[Ke Mana Saja] Gelembung Sabun Melayang Tinggi,text
+潮騒のシーショア,Suara Debur Ombak,text
+静かな海の記憶,Kenangan Laut yang Tenang,text
+[シー]静かな海の記憶,[Laut] Kenangan Laut yang Tenang,text
+エクストリーム・ブレイク！,Istirahat Ekstrem!,text
+上手にできました！,Aku Berhasil!,text
+[結晶]上手にできました！,[Kristal] Aku Berhasil!,text
+日刊ウィズ・ユー！,Harian With You!,text
+昨日今日明日明後日,Kemarin Hari Ini Besok Lusa,text
+[共有]昨日今日明日明後日,[Berbagi] Kemarin Hari Ini Besok Lusa,text
+フルスロットルエイジ！,Usia Full Throttle!,text
+はんぶんこ,Bagi Dua,text
+[ほくほく]はんぶんこ,[Hangat-Hangat] Bagi Dua,text
+ギア・アップ！ゴー・オン！,Naikkan Gigi! Maju Terus!,text
+前へ,Maju ke Depan,text
+[速度上げて]前へ,[Tambah Kecepatan] Maju ke Depan,text
+スノードーム・シンドローム,Sindrom Bola Salju,text
+一緒に,Bersama,text
+[行こうよ]一緒に,[Ayo Pergi] Bersama,text
+両手に兄！,Kakak di Kedua Tangan!,text
+ブラザー！,Saudara!,text
+[大中小]ブラザー！,[Besar Sedang Kecil] Saudara!,text
+カラーズキャッチ！,Tangkap Warna!,text
+見つけよう,Ayo Cari,text
+[探そう]見つけよう,[Mari Mencari] Ayo Temukan,text
+きみだけ！,Hanya Kamu!,text
+ぜんぶ！,Semuanya!,text
+[チョコパイで]ぜんぶ！,[Dengan Choco Pie] Semuanya!,text
+ななひゃくさんじゅう えん,Tujuh Ratus Tiga Puluh Yen,text
+放課後スノーガールズ！,Gadis Salju HO-KA-GO!,text
+無敵の証！五紋章！,Bukti Tak Terkalahkan! Lima Lambang!,text
+ホーカゴ・ア・ゴーゴー！,Houkago A Go-Go!,text
+キング・アンド・ヒーロー,Raja dan Pahlawan,text
+『大天使カホエル』,『Malaikat Agung Kahoel』,text
+みんなと一緒に,Bersama Semua Orang,text
+ヒーローインザパーク,Pahlawan di Taman,text
+鉄板★絶品★海の家,Warung Pantai Lezat★Istimewa★,text
+雨のち、マイヒーロー,"Setelah Hujan, Pahlawanku",text
+ナツイロ☆アフタースクール,Warna Musim Panas☆Sepulang Sekolah,text
+続！（完全）燃焼,Lanjutan! (Sempurna) Terbakar,text
+反撃の狼煙をあげよ！,Kobarkan Api Serangan Balik!,text
+チルドレンモード！,Mode Anak-Anak!,text
+ロング・ショート・タイム！,Waktu yang Panjang dan Singkat!,text
+グロウン・メイク・アップ！,Grown Make Up!,text
+オルター！,Alter!,text
+友情BURNING！,Persahabatan BURNING!,text
+ワン・フォー・オール！,Satu untuk Semua!,text
+純真チョコレート,Cokelat Murni,text
+セルフプロデュース,Produksi Sendiri,text
+[真剣！]セルフプロデュース,[Serius!] Produksi Sendiri,text
+よろしく♡めしませっ,Salam Kenal♡ Silakan Makan,text
+私のスイート,Manisku,text
+[チョコづくし]私のスイート,[Serba Cokelat] Manisku,text
+錯覚・Darling,Ilusi・Darling,text
+フロイラインに心酔,Tergila-gila pada Fräulein,text
+おいしいmagie,Magie yang Lezat,text
+[かけてよ]おいしいmagie,[Tolong Taburkan] Magie yang Lezat,text
+ちょこ色×きらきらロマン,Romansa Cokelat×Berkilau,text
+お好きなチョコをどうぞ,Silakan Pilih Cokelat Favoritmu,text
+[新作！]お好きなチョコをどうぞ,[Baru!] Silakan Pilih Cokelat Favoritmu,text
+あそ→と♡ちよこれいと,Aso→to♡Cokelat,text
+おひとつお味見,"Cicip Satu, Yuk",text
+[内緒でどうぞ]おひとつお味見,"[Diam-Diam Saja] Cicip Satu, Yuk",text
+かきまぜたら＊ミルク,Kalau Diaduk＊Susu,text
+チョコで狙い撃ち,Membidik dengan Cokelat,text
+[せーのっ]チョコで狙い撃ち,"[Satu, Dua!] Membidik dengan Cokelat",text
+プリティ・スイート,Pretty Sweet,text
+砂糖づけ・ビターエンド,"Manis, Akhir yang Pahit",text
+[あまさず]taste,[Tanpa Sisa] Rasa,text
+トコハレ☀コメディ,Komedi Tokohare☀,text
+瞳に宿す,Bersemayam di Mata,text
+[宝石]瞳に宿す,[Permata] Bersemayam di Mata,text
+うつくしいあした,Esok yang Indah,text
+チョコ for Y♡U,Cokelat for Y♡U,text
+わからないと思ったのに,Padahal Kukira Tak Tahu,text
+[あーん]わからないと思ったのに,[Aah] Padahal Kukira Tak Tahu,text
+掴まれたまま,Tetap Tergenggam,text
+[心なら]掴まれたまま,[Jika Hati] Tetap Tergenggam,text
+はじめましてラストダンス,"Senang Bertemu, Tarian Terakhir",text
+甘いアイドル,Idol yang Manis,text
+[あなたの隣に]甘いアイドル,[Di Sampingmu] Idol yang Manis,text
+迷走チョコロード,Tersesat dari Jalan Cokelat,text
+Best☆Great☆サマー！,Best☆Great☆Musim Panas!,text
+ぐるもこ・まふ×２,Syal Lembut dan Halus x2,text
+茜色セレンディピティ,Serendipitas Warna Musim Gugur,text
+ラフ？ガール,Rough? Girl,text
+照らしあう景色,Pemandangan yang Saling Menerangi,text
+サマーアイドル2022,Idol Musim Panas 2022,text
+放課後★肝試しパニック,Sepulang Sekolah★Panik Uji Nyali,text
+桜餅マスター……？,Master Mochi Sakura...?,text
+紅蘭偉魔空珠に挑め！,Tantang Kouran Imakuu!,text
+おあがり←くらいまっくす,Silakan Makan←Climax,text
+kimagure全力ビート！,Beat Sepenuh Hati yang Semaunya!,text
+生彩トラベリング,Traveling Penuh Warna,text
+◎もちもちよこ◎,◎Mochi Mochi Choco◎,text
+歪-twst-罅割-brk,Distorsi-twst-Retak-brk,text
+ちょこほりっく♡注意報,Peringatan Chocoholic♡,text
+ねぇ、ねぇ、ねぇ,"Nee, Nee, Nee",text
+リアルラックにお願い☆★,Mohon Keberuntungan Nyata☆★,text
+バッドガールの羽ばたき,Gadis Nakal Mengepakkan Sayap,text
+いろんなアタシ,Berbagai Macam Diriku,text
+[変化]いろんなアタシ,[Berubah] Berbagai Macam Diriku,text
+オフデーゲーム,Game Hari Libur,text
+休息曜日,Hari Istirahat,text
+[想い事]休息曜日,[Melamun] Hari Istirahat,text
+マイ・マインド,Pikiranku,text
+[未来ゆき]マイ・マインド,[Menuju Masa Depan] Pikiranku,text
+夏服にWIND YOU！,Seragam Musim Panas WIND YOU!,text
+元気になれる言葉,Kata-Kata yang Memberi Semangat,text
+[今日の]元気になれる言葉,[Hari Ini] Kata-Kata yang Memberi Semangat,text
+ラムネ色の覚悟,Tekad Sejernih Ramune,text
+波打ち際コンプレックス,Kompleks di Tepi Ombak,text
+[ガラス玉]波打ち際コンプレックス,[Kelereng] Kompleks di Tepi Ombak,text
+とびっきりジンジャー,Jahe yang Istimewa,text
+ライトアップ・タウン,Kota yang Diterangi,text
+[今こそ]ライトアップ・タウン,[Sekaranglah] Kota yang Diterangi,text
+曲がり角のランウェイ,Runway di Tikungan,text
+標識無し,Tanpa Rambu,text
+[この先]標識無し,[Di Depan] Tanpa Rambu,text
+誰が為シンパシー,Simpati untuk Siapa,text
+進む先で待つ人へ,Untuk Orang yang Menunggu di Depan,text
+[誰か]進む先で待つ人へ,[Seseorang] Untuk Orang yang Menunggu di Depan,text
+秋陽のスケッチ,Sketsa Matahari Musim Gugur,text
+放課後,Sepulang Sekolah,text
+[シャープ]放課後,[Tajam] Sepulang Sekolah,text
+花染む街で、君と,Bersamamu di Kota yang Diwarnai Bunga,text
+聞かせて,Perdengarkan,text
+[声を]聞かせて,[Suaramu] Perdengarkan,text
+瞬きもせず,Tanpa Berkedip,text
+[この瞬間]瞬きもせず,[Saat Ini] Tanpa Berkedip,text
+陽の光、透かせば,Jika Cahaya Mentari Menembus,text
+風が吹く,Angin Bertiup,text
+[背中押す]風が吹く,[Mendorong Punggung] Angin Bertiup,text
+ぶつかりながら,Sambil Bertabrakan,text
+[揺れる]ぶつかりながら,[Bergoyang] Sambil Bertabrakan,text
+意地っ張りサンセット,Matahari Terbenam yang Keras Kepala,text
+３名様極楽旅行記,Perjalanan ke Surga untuk 3 Orang,text
+グッド・ラック・ボール,Bola Keberuntungan,text
+晴れ待ちのひと時,Menanti Matahari Bersinar,text
+ゆらりゆられて,Bergoyang Perlahan,text
+祈って、分け合って,"Berdoa, Berbagi",text
+本当のヒーロー！,Pahlawan Sejati!,text
+混ざりあえば新しい光,"Bila Bercampur, Cahaya Baru",text
+未知なるFROZEN,FROZEN yang Belum Dikenal,text
+スリープオーバーベイビー,Bayi Menginap,text
+坂道だらけのこの街で,Di Kota yang Penuh Tanjakan Ini,text
+SPACE WHAT？,SPACE WHAT?,text
+モーニング・グロウリー？,Morning Glory?,text
+日々の灯り,Cahaya Sehari-hari,text
+はずむ息、夜を縫って,"Napas yang Melompat, Menjahit Malam",text
+心に浮かぶもの,Hal yang Terlintas di Hati,text
+宝物はこの手の中に,Harta Karun Ada di Tangan Ini,text
+紡ぐ黄昏,Senja yang Dijalin,text
+想ひいろは,Iroha Perasaan,text
+想ひ一葉,Sehelai Daun Perasaan,text
+[らうたし、凛世]想ひ一葉,"[Rautashi, Rinze] Sehelai Daun Perasaan",text
+凛凛、凛世,"Rinrin, Rinze",text
+雨恋ひ歌,Lagu Cinta Hujan,text
+[隣隣、凛世]雨恋ひ歌,"[Rinrin, Rinze] Lagu Cinta Hujan",text
+微熱風鈴,Lonceng Angin Demam Ringan,text
+ちりん、ちりん,"Ciling, Ciling",text
+[わが純情]ちりん、ちりん,"[Kemurnianku] Ciling, Ciling",text
+ふらここのうた,Lagu Furakoko,text
+空に落つ,Jatuh ke Langit,text
+[空へのぼる]空に落つ,[Naik ke Langit] Jatuh ke Langit,text
+階段式純情昇降機,Lift Kemurnian Bertingkat,text
+春告窓,Jendela Pengumuman Musim Semi,text
+もどりました,Aku Kembali,text
+[春]もどりました,[Musim Semi] Aku Kembali,text
+杜野凛世の印象派,Impresionisme Morino Rinze,text
+朱、朱、きりもなや,"Merah, Merah, Kirimonaya",text
+[幻]朱、朱、きりもなや,"[Ilusi] Merah, Merah, Kirimonaya",text
+凛世花伝,Kisah Bunga Rinze,text
+あゆめるこころ,Hati yang Melangkah,text
+[人恋はば人]あゆめるこころ,[Rindu Manusia] Hati yang Melangkah,text
+水色感情,Perasaan Biru Muda,text
+十二月短篇,Cerpen Desember,text
+よい年になりますよう,Semoga Tahun yang Baik,text
+[ともに]よい年になりますよう,[Bersama] Semoga Tahun yang Baik,text
+われにかへれ,Kembalilah Padaku,text
+青い,Biru,text
+[赤い]青い,[Merah] Biru,text
+ロー・ポジション,Posisi Rendah,text
+映るもの,Hal yang Terpantul,text
+[映すもの]映るもの,[Hal yang Memantulkan] Hal yang Terpantul,text
+さよならごつこ,Permainan Selamat Tinggal,text
+ひかりさす,Cahaya Menyinar,text
+[510]ひかりさす,[510] Cahaya Menyinar,text
+晩秋ろまんす,Romansa Akhir Musim Gugur,text
+秋のみぎり,Saat Musim Gugur,text
+[慕]秋のみぎり,[Rindu] Saat Musim Gugur,text
+花は,Bunga Adalah,text
+花,Bunga,text
+[今宵]花,[Malam Ini] Bunga,text
+染光満月,Bulan Purnama Berwarna Cahaya,text
+光り,Cahaya,text
+[染まり]光り,[Terwarnai] Cahaya,text
+硝子少女,Gadis Kaca,text
+ない,Tidak Ada,text
+[わから]ない,[Tidak Tahu] Tidak Ada,text
+ラヴ・レター,Surat Cinta,text
+時間,Waktu,text
+[溶けない]時間,[Tak Meleleh] Waktu,text
+百色ふぉとぐらふ,Foto Seratus Warna,text
+をとめ大学,Universitas Gadis,text
+をとめ辞典,Kamus Gadis,text
+別冊をとめ,Volume Ekstra Gadis,text
+竜想譚,Kisah Naga,text
+超純情和菓子専科,Jurusan Wagashi Super Murni,text
+今のすべてを,Segala yang Ada Sekarang,text
+なつおもひ,Kenangan Musim Panas,text
+ふれんど日和,Cuaca Persahabatan,text
+凛世夕町物語,Kisah Kota Senja Rinze,text
+常夏CLIMAX,CLIMAX Abadi Musim Panas,text
+夜明けの晩に,Di Malam Fajar,text
+日を食んで、夜を啜って,"Makan Siang, Menyeruput Malam",text
+祝唄-hogiuta-,Lagu Perayaan -hogiuta-,text
+をとめ条約,Perjanjian Gadis,text
+牛的情感盛り、一丁,Seporsi Penuh Perasaan Sapi,text
+珈琲の牛乳いれたん,Kopi yang Dituangi Susu,text
+夏彩フレア,Flare Warna Musim Panas,text
+白木槿,Hibiscus Putih,text
+三恋符のソナタ,Sonata Tiga Tanda Cinta,text
+ストイックトレーニング,Latihan Stoik,text
+それだけじゃないわよ,Bukan Cuma Itu Saja,text
+[息抜き]それだけじゃないわよ,[Istirahat Sejenak] Bukan Cuma Itu Saja,text
+カトレアの花言葉,Bahasa Bunga Cattleya,text
+大人の魅力,Pesona Dewasa,text
+[mature]大人の魅力,[Dewasa] Pesona Dewasa,text
+鳥籠をひらいて,Bukalah Sangkar Burung,text
+必要ないの,Tak Perlu,text
+[key]必要ないの,[Kunci] Tak Perlu,text
+風がかけていくように,Seperti Angin yang Berlari,text
+いつだって,Kapan Saja,text
+[call me]いつだって,[Panggil Aku] Kapan Saja,text
+アルティメットマーメイド,Putri Duyung Terkuat,text
+煌めきの魔法,Sihir Berkelip,text
+[虹色チャーム]煌めきの魔法,[Pesona Warna Pelangi] Sihir Berkelip,text
+メイドインナツハ,Maid In Natsuha,text
+シュガー&スパイス,Gula & Rempah,text
+[原材料名]シュガー＆スパイス,[Bahan-Bahan] Gula & Rempah,text
+夏は来ぬ,Musim Panas Tiba,text
+スクリーン13,Layar 13,text
+[15：30～]スクリーン13,[15:30~] Layar 13,text
+マイバレンタイン,Valentineku,text
+カー,Mobil,text
+[ワー]カー,[Wah] Mobil,text
+ビューティ/フル,Cantik/Penuh,text
+かには,Kepiting,text
+[せな]かには,[Punggung] Kepiting,text
+虹待ちレインドロップ,Tetes Hujan Menanti Pelangi,text
+紅いろは、白,"Merah Iroha, Putih",text
+スタンド・バイ,Siaga,text
+夢追いランナバウト,Lari Mengejar Mimpi,text
+ナチュラルデイズ,Hari-Hari Alami,text
+アオハルランナーズ,Pelari Aoharu,text
+夢境カスタマイズ,Kustomisasi Alam Mimpi,text
+色とりどりのイメージ,Imajinasi Berwarna-warni,text
+七色を知っている,Mengenal Tujuh Warna,text
+熱血指導！,Bimbingan Penuh Semangat!,text
+遊びも本気で,Bermain pun dengan Serius,text
+#ナッツ・チョコジェリー,#Kacang・Jeli Cokelat,text
+月刊CLIMAX,CLIMAX Bulanan,text
+ビードロの翳,Bayangan Kaca Vidro,text
+明日の思い出で笑って,Tertawalah dengan Kenangan Esok,text
+ベリー・ストロベリー,Beri Stroberi,text
+コンビ・コンビニエンス,Kombi Kenyamanan,text
+ヒイラギの窓辺に,Di Tepi Jendela Holly,text
+似合うかな？,Cocok Nggak Ya?,text
+ファッションメモリーズ,Kenangan Fashion,text
+[どう？]ファッションメモリーズ,[Bagaimana?] Kenangan Fashion,text
+甜花ちゃんといっしょ☆,Bersama Tenka☆,text
+上手に撮れたね☆,Fotonya Bagus☆,text
+[いつも二人で]上手に撮れたね☆,[Selalu Berdua] Fotonya Bagus☆,text
+ふたつの雨,Dua Hujan,text
+レイニーデイズハート,Hati di Hari Hujan,text
+[ブルー]レイニーデイズハート,[Biru] Hati di Hari Hujan,text
+見つけたい、だけど……,"Ingin Menemukan, Tapi……",text
+猫ちゃんと,Bersama Kucing,text
+[あと少し]猫ちゃんと,[Sedikit Lagi] Bersama Kucing,text
+竜宮城へご招待☆,Undangan ke Istana Naga☆,text
+忘れられぬであろう？,"Takkan Terlupakan, Bukan?",text
+[当然]忘れられぬであろう？,"[Tentu Saja] Takkan Terlupakan, Bukan?",text
+スタンバイオッケー,Siaga OK,text
+ちょっとのおまじない,Sedikit Mantra,text
+[セレクト]ちょっとのおまじない,[Pilih] Sedikit Mantra,text
+ゆらゆらアクアリウム,Akuarium yang Bergoyang,text
+サイレントスノウ,Salju Sunyi,text
+[止まる時間]サイレントスノウ,[Waktu Berhenti] Salju Sunyi,text
+ないしょのスイーツ,Permen Rahasia,text
+とっておき☆,Yang Paling Istimewa☆,text
+[ふたりで]とっておき☆,[Berdua] Yang Paling Istimewa☆,text
+お散歩サンライト,Sinar Matahari Saat Berjalan,text
+宜しくお願いします,Mohon Bantuannya,text
+[これからも]宜しくお願いします,[Mulai Sekarang] Mohon Bantuannya,text
+叶えて☆ゴールドフィッシュ,Wujudkan☆Ikan Mas,text
+おいしさデコレート☆,Hiasan Kelezatan☆,text
+[記念]おいしさデコレート☆,[Kenangan] Hiasan Kelezatan☆,text
+約束ペタル,Kelopak Janji,text
+花は咲く,Bunga Mekar,text
+[きっと]花は咲く,[Pasti] Bunga Mekar,text
+雪空セパレート,Langit Salju Terpisah,text
+手が冷える前に,Sebelum Tangan Dingin,text
+[見つけて]手が冷える前に,[Temukan] Sebelum Tangan Dingin,text
+そばにいたい,Ingin Berada di Sampingmu,text
+[ちゃんと]そばにいたい,[Sungguh-Sungguh] Ingin Berada di Sampingmu,text
+聞いてマイハート,Dengarkan Hatiku,text
+想いよ届け,Sampaikanlah Perasaan Ini,text
+[感じる全て]想いよ届け,[Segala yang Kurasakan] Sampaikanlah Perasaan Ini,text
+すれちがいシアター,Teater Berpapasan,text
+続けたい日々,Hari-Hari yang Ingin Kulanjutkan,text
+[ずっと]続けたい日々,[Selamanya] Hari-Hari yang Ingin Kulanjutkan,text
+憧憬リキュールー,Liqueur Kerinduan,text
+味わいたい,Ingin Menikmati,text
+[ゆっくりと]味わいたい,[Perlahan] Ingin Menikmati,text
+輝いてアンドロメダ,Bersinarlah Andromeda,text
+本当の心,Hati yang Sebenarnya,text
+[解き放って]本当の心,[Lepaskan] Hati yang Sebenarnya,text
+秘密のがんばり,Ketabahan Rahasia,text
+光の想い出,Kenangan Cahaya,text
+冬の日の『贈り物』,『Hadiah』 di Hari Musim Dingin,text
+初風Nostalgia,Nostalgia Angin Pertama,text
+バトンをつないで,Meneruskan Tongkat Estafet,text
+みんなと一緒に,Bersama Semua Orang,text
+幸せのりんご飴,Apel Manisan Kebahagiaan,text
+まだ……寝ないから……,Belum Mau Bangun... Sebentar Lagi...,text
+お菓子なティータイム,Waktu Teh yang Manis,text
+ハッピーの答えはどこに？,Di Mana Balasan untuk Happy?,text
+スペンサー家の日常,Keseharian Keluarga Spencer,text
+レッツ☆忍び足！,Ayo☆Melangkah Pelan!,text
+デビルたちの夜会☆,Pesta Malam Para Iblis☆,text
+走るっ！！！！,Berlari!!!!,text
+マジック☆ガーディアンズ,Penjaga Sihir☆,text
+おそろしいかぐ！,Kagu yang Menakutkan!,text
+OT♡NAメイクヘンシン☆,OT♡NA Make Henshin☆,text
+ウォーターパーク☆リポート,Laporan Water Park☆,text
+つづいていくものがたり,Sebuah Kisah yang Berlanjut,text
+秘密のだらだらタイム,Waktu Santai Rahasia,text
+努力とご褒美,Kerja Keras dan Hadiah,text
+[よくできました]努力とご褒美,[Kerja Bagus] Kerja Keras dan Hadiah,text
+シンメトリー・プールサイド,Simetri di Tepi Kolam,text
+とびきり笑顔,Senyum yang Luar Biasa,text
+[はい、チーズ]とびきり笑顔,[Katakan Cheese!] Senyum yang Luar Biasa,text
+氷上バンビーナ,Bambina di Atas Es,text
+この手を離さないで,Jangan Lepaskan Tanganku,text
+[ぷるぷる]この手を離さないで,[Gemetar] Jangan Lepaskan Tanganku,text
+お日様染めのマリーナ,Marina yang Diwarnai Matahari,text
+ビターココア,Kakao Pahit,text
+[ほろにが]ビターココア,[Agak] Kakao Pahit,text
+ストライク狙って,Bidik Strike,text
+お迎えに来たよ,Aku Datang Menjemputmu,text
+[無事ゲット]お迎えに来たよ,[Aman Terkendali] Aku Datang Menjemputmu,text
+事務所。静寂。大輪の華,Kantor. Sunyi. Bunga yang Mekar Dahsyat,text
+ふたりで叫ぶ合言葉,Kata yang Kita Teriakkan,text
+[風物詩]ふたりで叫ぶ合言葉,[Khas Musim] Kata yang Kita Teriakkan,text
+好きなものはなんですか？,Apa yang Kamu Suka?,text
+アンサー！,Jawabannya!,text
+[思い出]アンサー！,[Kenangan adalah] Jawabannya!,text
+魔法使いさんたち,Kami Para Penyihir,text
+[Be Magical]魔法使いさんたち,[Jadilah Ajaib] Kami Para Penyihir,text
+四夜一夜物語,Empat dan Satu Malam,text
+この手を離さない,Takkan Melepaskan Tanganmu,text
+[いつまでも]この手を離さない,[Takkan Pernah] Takkan Melepaskan Tanganmu,text
+[しょこらてぃ]YELL,[Rasa Cokelat] YELL,text
+バス・タイムの気分で,Suasana Waktu Mandi,text
+できるよ！,BerKreasilah!,text
+[工夫次第]できるよ！,[Kamu Bisa] BerKreasilah!,text
+団子より,Fungsi,text
+[花より]団子より,[Bentuk di Atas] Fungsi,text
+甜ing Room,Ruang Ten-ing,text
+エフェクト,Efek,text
+[テンカ]エフェクト,[Tenka] Efek,text
+少し前,Hari Itu,text
+[いつか　の]少し前,[Tepat Sebelum] Hari Itu,text
+きみは相棒,Kamu Rekanku,text
+歌,Lagu,text
+[甜花の]歌,[Milik Tenka] Lagu,text
+甜der Dream Show,Pertunjukan Mimpi Ten-der,text
+甜,Ten,text
+[ぐ～]甜,[Gu~] Ten,text
+ちょっとだけ,Sedikit Lagi,text
+[もう]ちょっとだけ,[Hanya] Sedikit Lagi,text
+アイ・セーブ・ユー,Aku Menyelamatkanmu,text
+楽園に背く,Menentang Surga,text
+余白のページ,Halaman Kosong,text
+未来への憧れ,Kerinduan akan Masa Depan,text
+化けストロメリア,Hantu Stroemeria,text
+彩りファッションドール,Boneka Fashion Penuh Warna,text
+身支度はお任せ☆,Serahkan Berdandan padaku☆,text
+かしまし、みっつの願いごと,Tiga Harapan yang Bersatu,text
+トゥインクル・トゥインクル,Berkelip-kelip,text
+見果てぬ先のアヴァロン,Avalon yang Belum Terwujud,text
+リトル・スターズ,Bintang-Bintang Kecil,text
+キュン！とwith us,Kyun! Bersama Kami,text
+エンドレス・ゲーム,Permainan Tanpa Akhir,text
+満開、うまストロメリア,"Mekar Penuh, Delishtromeria",text
+楽しいがたくさん,Banyak Keseruan,text
+甜花の恩返し,Rasa Syukur Tenka,text
+相談ならおまかせ？,Serahkan Nasihatnya padaku?,text
+マイフェイバリット,Favoritku,text
+私だけの夢,Mimpiku Sendiri,text
+[白く清く]私だけの夢,[Putih dan Suci] Mimpiku Sendiri,text
+一夏一刻物語,Kisah Satu Musim Panas,text
+夏のいたずら,Kenakalan Musim Panas,text
+[ハチブンノイチ]夏のいたずら,[Seperdelapan] Kenakalan Musim Panas,text
+よそゆき顔のセレナーデ,Serenade Penampilan Formal,text
+大人色ブルーミング,Mekar Warna Dewasa,text
+[や・が・て]大人色ブルーミング,[Kelak] Mekar Warna Dewasa,text
+ワン・モア・フラワリング,Sekali Lagi Mekar,text
+金色の街,Kota Emas,text
+[約束の時間]金色の街,[Waktu yang Dijanjikan] Kota Emas,text
+夏、イエー,"Musim Panas, Yay",text
+始めますから,Aku Akan Memulai,text
+[！]始めますから,[！] Aku Akan Memulai,text
+マイ・ピュア・ロマンス,Romansa Murniku,text
+星降れば今夜,Bila Bintang Jatuh Malam Ini,text
+[雨夜行船]星降れば今夜,[Kapal Malam Hujan] Bila Bintang Jatuh Malam Ini,text
+シークレット・ヒロイン,Heroine Rahasia,text
+いつかのdawn,Fajar Suatu Hari,text
+[幸せの花]いつかのdawn,[Bunga Kebahagiaan] Fajar Suatu Hari,text
+サマーハニー・シーズン,Musim Madu Musim Panas,text
+伝える言葉,Kata-kata yang Ingin Kusampaikan,text
+[もしも]伝える言葉,[Andai Saja] Kata-kata yang Ingin Kusampaikan,text
+はるかぜまち、1番地,"Jalan Angin Musim Semi, No. 1",text
+遠回り,Jalan Memutar,text
+[キーワード]遠回り,[Kata Kunci] Jalan Memutar,text
+秋空と紅葉,Langit Musim Gugur dan Dedaunan,text
+紅葉模様,Corak Daun Momiji,text
+[悠久の]紅葉模様,[Abadi] Corak Daun Momiji,text
+ハッピー・アイ・スクリーム,Happy Es Krim,text
+つよがりのためのララバイ,Lagu Tidur untuk Keberanian,text
+そっと、エールを,"Pelan-pelan, Sebuah Sorakan",text
+[あなたに、]そっと、エールを,"[Untukmu,] Pelan-pelan, Sebuah Sorakan",text
+ひとひらで紡ぐ世界,Dunia yang Ditenun dari Satu Kelopak,text
+あつめて,Kumpulkan,text
+[千、]あつめて,"[Seribu,] Kumpulkan",text
+ネームレス・ヘヴンに憧れて,Merindukan Surga Tanpa Nama,text
+ぬぎすてて,Lepaskan Saja,text
+[蛹殻]ぬぎすてて,[Kulit Kepompong] Lepaskan Saja,text
+剥がされて、虚ろ,"Terkelupas, Hampa",text
+メッキ,Sepuhan,text
+[キラ]メッキ,[Kila] Sepuhan,text
+やわらかくうけとめて,Terimalah dengan Lembut,text
+好き,Suka,text
+[大]好き,[Sangat] Suka,text
+切り拓いて・茨,Menerobos Duri,text
+道,Jalan,text
+[進むのは自分の]道,[Jalan yang Kutempuh Sendiri] Jalan,text
+ブルーミングハート,Hati yang Mekar,text
+こころに恋,Cinta di Dalam Hati,text
+好き、っていうのはね,"Yang Kumaksud dengan ""Cinta"" adalah...",text
+世界はこの、腕の中,Dunia Ada di Dalam Pelukan Ini,text
+W.I.N.G.への軌跡,Jejak Menuju W.I.N.G.,text
+先生のお時間,Waktunya Guru,text
+永遠のCaro,Caro Abadi,text
+トキ・メキ・タコさん,Toki-Meki Si Gurita,text
+ウォーム・スノウ,Salju Hangat,text
+ドゥワッチャラブ！,Lakukan yang Kamu Suka!,text
+夏空への挑戦,Tantangan untuk Langit Musim Panas,text
+黄昏時に会いましょう,Mari Bertemu di Senja Hari,text
+そらカラフル、幾千の,"Langit Penuh Warna, Beribu-ribu",text
+一瞬を閉じ込め、あなたに,"Mengabadikan Sekejap, untukmu",text
+私たちらしく,Jadi Diri Kami,text
+さかさま世界,Dunia Terbalik,text
+わかったっすよ！,Paham kok!,text
+[こうすれば]わかったっすよ！,[Begini Caranya] Paham kok!,text
+かしゃーんとがらがら,Bunyi Berdentang,text
+入れないっすかねぇ,Nggak Bisa Masuk Ya?,text
+[何とかして]入れないっすかねぇ,[Bagaimana pun Caranya] Nggak Bisa Masuk Ya?,text
+はり・はり,Kubah Kaca,text
+覗き見る世界,Dunia yang Diintip,text
+[深層まで]覗き見る世界,[Sampai ke Dalam] Dunia yang Diintip,text
+黄葉の冠,Mahkota Daun Kuning,text
+いろどりサークル,Lingkaran Penuh Warna,text
+[さぁおいで]いろどりサークル,"[Ayo, Kemari] Lingkaran Penuh Warna",text
+ちぐはぐ姫,Putri yang Tak Serasi,text
+ジャンプ！スタッグ！！！,Lompat! Kumbang Tanduk!!!,text
+捕まえるっす！,Akan Kutangkap!,text
+[翔ぶ！]捕まえるっす！,[Terbang!] Akan Kutangkap!,text
+空と青とアイツ,"Langit, Biru, dan Kamu",text
+パシャッ,Jepret,text
+[パシャッ]パシャッ,[Jepret] Jepret,text
+不機嫌なテーマパーク,Taman Hiburan yang Pemarah,text
+動く？もこもこ,Bergerak? Mengembang,text
+[百年で]動く？もこもこ,[Dalam Seratus Tahun] Bergerak? Mengembang,text
+シングアソング！,Nyanyikan Sebuah Lagu!,text
+[Shine!]シングアソング！,[Bersinar!] Nyanyikan Sebuah Lagu!,text
+呼んでる,Memanggil,text
+[彼方から]呼んでる,[Dari Kejauhan] Memanggil,text
+光は光へ,Cahaya Menuju Cahaya,text
+あの向こうへ,Menuju ke Seberang Sana,text
+[もつれながらも]あの向こうへ,[Meski Terbelit] Menuju ke Seberang Sana,text
+手を伸ばして,Ulurkan Tanganmu,text
+[さあ]手を伸ばして,[Ayo] Ulurkan Tanganmu,text
+みえる,Terlihat,text
+[とまって]みえる,[Berhenti] Terlihat,text
+ムーンライト・ガーデン,Taman Cahaya Bulan,text
+木のぼり名人,Ahli Panjat Pohon,text
+[月と戯れ]木のぼり名人,[Bermain dengan Bulan] Ahli Panjat Pohon,text
+腹が減っては遊びはできぬ,Jangan Bermain dengan Perut Kosong,text
+花火の夜に……,Di Malam Kembang Api……,text
+頬を照らすのは,Kilau di Pipimu,text
+月に向かって吠えろ,Melolonglah ke Arah Bulan,text
+プレゼン・バトン！,Tongkat Estafet Hadiah!,text
+あめ、ゆき、はれ,"Hujan, Salju, Cerah",text
+今日の手は空を切らない,Tangan Hari Ini Takkan Melenceng,text
+ゴースト・サイド！,Sisi Hantu!,text
+秋の実りの配達係,Kurir Panen Musim Gugur,text
+とても、とても静かな雨,"Hujan yang Sangat, Sangat Tenang",text
+ひかりしめすは,Yang Ditunjukkan Cahaya,text
+真空の庭,Taman Hampa Udara,text
+吹雪舞う地でのひと時,Sejenak di Negeri Badai Salju,text
+夕日に照らされ光るもの,Yang Berkilau di Bawah Sinar Senja,text
+路地裏のRhyme,Rima di Gang Sempit,text
+ザ・冬優子イズム,Fuyukoisme,text
+ふゆらしく,Seperti Fuyu,text
+[いつだって]ふゆらしく,[Kapan pun] Seperti Fuyu,text
+水×天カイヤナイト,Langit Air×Kyanite,text
+この手の中に,Di Dalam Genggaman Tangan Ini,text
+[地球さえも]この手の中に,[Bahkan Bumi] Di Dalam Genggaman Tangan Ini,text
+はるさき可憐花,Bunga Cantik Awal Musim Semi,text
+花を閉ざして,Menutup Bunga,text
+花に隠して]花を閉ざして,Bersembunyi di Balik Bunga] Menutup Bunga,text
+アンコンシャス35→80,Tak Sadar 35→80,text
+オ♡フ♡レ♡コ,Di Luar♡Catatan♡,text
+聞いてほしい言葉がある,Ada yang Ingin Kukatakan padamu,text
+[ばーか]聞いてほしい言葉がある,[Begooo] Ada yang Ingin Kukatakan padamu,text
+アンシーン・ダブルキャスト,Pemeran Ganda Tak Terlihat,text
+ヒロイック,Heroik,text
+[一閃]ヒロイック,[Kilat] Heroik,text
+ふゆとかくれんぼ,Petak Umpet dengan Fuyu,text
+[猫と]ふゆとかくれんぼ,[Dengan Kucing] Petak Umpet dengan Fuyu,text
+……好き,……Suka,text
+[なんて]……好き,[Betapa]……Suka,text
+舞う、夢見草,"Menari, Rumput Mimpi",text
+[風花]舞う、夢見草,"[Bunga Angin] Menari, Rumput Mimpi",text
+幕間、沸々と高温,"Jeda, Suhu Tinggi yang Menggelegak",text
+かえる,Katak,text
+[煮え]かえる,[Rebus] Katak,text
+名モナキ夜ノ標ニ,Tanda di Malam Tanpa Nama,text
+こんにちは,Halo,text
+[夜よ]こんにちは,[Wahai Malam] Halo,text
+三文ノワール,Noir Tiga Sen,text
+つぼみ,Kuncup,text
+[ばらの]つぼみ,[Mawar] Kuncup,text
+ノンセンス・プロンプ,Prompt Omong Kosong,text
+波,Ombak,text
+[新しい]波,[Baru] Ombak,text
+紅茶夢現,Teh Hitam antara Mimpi dan Nyata,text
+窓,Jendela,text
+[開いた]窓,[Terbuka] Jendela,text
+ア・冬優子イズム,Sebuah Fuyukoisme,text
+(ノージャンル)グラヴィティ,(Tanpa Genre) Gravitasi,text
+馴染まないで非日常,Jangan Biasakan yang Luar Biasa,text
+三つ数えて,Hitung Sampai Tiga,text
+スパイシーベリィデコレイト,Hiasan Berry Pedas,text
+ノー墨・勝者フェイス,Wajah Pemenang Tanpa Tinta,text
+＠ストーリィズ,@Stories,text
+×トリック／〇＿＿＿＿,×Trik／〇＿＿＿＿,text
+二律背反sweet,Manis yang Bertentangan,text
+とある日の,Di Suatu Hari,text
+浮遊回帰線,Garis Balik yang Melayang,text
+おっきくならなくちゃ,Aku Harus Tumbuh Dewasa,text
+気になる！？染めちゃう！？,Menurutmu!? Haruskah Kuwarnai!?,text
+髪はキレーに♪,Rambutku Cantik♪,text
+[リタッチ]髪はキレーに♪,[Retouch] Rambutku Cantik♪,text
+てへっ♪,Tehe♪,text
+転んじった,Aku Jatuh,text
+[あちゃー]転んじった,[Aduh] Aku Jatuh,text
+ご褒美、いるよね♪,"Kamu Mau Hadiah, Kan♪",text
+ゆったり～,Santai～,text
+[落ち着く～]ゆったり～,[Tenang～] Santai～,text
+見つかっちゃった♪,Ketahuan♪,text
+かくれんぼ～！,Petak Umpet～!,text
+[ひまわり畑で]かくれんぼ～！,[Di Ladang Bunga Matahari] Petak Umpet～!,text
+ちょっとあげる～,Akan Kuberikan Sedikit～,text
+あ～ん♪,Aaah♪,text
+[そっちも]あ～ん♪,[Kamu Juga] Aaah♪,text
+メイ・ビー,Mungkin,text
+シャッターチャンス！？,Momen Jepretan!?,text
+ランプに照らされて,Diterangi Lampu,text
+[月と]ランプに照らされて,[Dengan Bulan] Diterangi Lampu,text
+今のうちは走らない,Untuk Saat Ini Aku Takkan Berlari,text
+見たいです,Aku Ingin Melihat,text
+[外の世界]見たいです,[Dunia Luar] Aku Ingin Melihat,text
+ちょー早い！,Cepat Banget!,text
+ひとっ飛び♪,Sekali Lompat♪,text
+[どこにでも]ひとっ飛び♪,[Ke Mana Saja] Sekali Lompat♪,text
+あたし流・かっこいい,Keren Ala Aku,text
+あたしのしたいこと,Yang Ingin Kulakukan,text
+[もっと]あたしのしたいこと,[Lebih Banyak] Yang Ingin Kulakukan,text
+うちと幸せ,Bahagia Bersamaku,text
+信じてるから,Karena Aku Percaya,text
+[うちは]信じてるから,[Aku] Karena Aku Percaya,text
+何度転んだって,Berapa Kali pun Aku Jatuh,text
+進むから,Karena Aku Akan Terus Maju,text
+[そこに辿り着くまで]進むから,[Sampai Aku Sampai di Sana] Karena Aku Akan Terus Maju,text
+あたし・マスト,Wajib Bagiku,text
+守るんだ,Akan Kulindungi,text
+[友情]守るんだ,[Persahabatan] Akan Kulindungi,text
+和泉流・書道心得,Kaligrafi Gaya Izumi,text
+イケてた！？,"Keren, Kan!?",text
+志道の覚悟,Tekad Shidou,text
+飛んでく先を決めるのは?,Siapa yang Menentukan ke Mana Aku Terbang?,text
+なるんじゃん？,Bukankah Seharusnya Kita?,text
+うち来る～！？,Mampir ke Tempatku～!?,text
+エンジョイ！パーティ,Nikmati! Pesta,text
+いるっしょ！,Di Sini!,text
+よしよし♪,Cup cup♪,text
+左選んで～！,Pilih Kiri～!,text
+本気！餅つき！,Serius! Menumbuk Mochi!,text
+なんでもない～,Bukan Apa-apa～,text
+誓う～！,Aku Bersumpah～!,text
+まわるものについて,Hal-hal yang Berputar-putar,text
+追われる,Dikejar,text
+[追う]追われる,[Mengejar] Dikejar,text
+おかえり、ギター,"Selamat Datang Kembali, Gitar",text
+おまえ、セミ？,"Hei, Kamu Tonggeret?",text
+[ギター]おまえ、セミ？,"[Gitar] Hei, Kamu Tonggeret?",text
+聞こえててよ、babe,"Dengarkan Aku, Sayang",text
+聞こえたんだ,Aku Mendengarnya,text
+[たぶん]聞こえたんだ,[Mungkin] Aku Mendengarnya,text
+10個、光,"10, Cahaya",text
+見つける,Menemukan,text
+[見つける]見つける,[Menemukan] Menemukan,text
+途方もない午後,Sore yang Luar Biasa,text
+透,Tembus Pandang,text
+[とーる]透,[Menembus] Tembus Pandang,text
+つづく、,"Bersambung,",text
+国道沿いに、憶光年,"Di Tepi Jalan Nasional, Bertahun-tahun Cahaya",text
+憶光年,Tahun Cahaya Kenangan,text
+[一瞬]憶光年,[Seketika] Tahun Cahaya Kenangan,text
+夜はなにいろ,Malam Berwarna Apa,text
+さあ？,Nah?,text
+[さあ？]さあ？,[Nah?] Nah?,text
+あてもなく、風,"Tujuan yang Belum Tertulis, Bersama Angin",text
+ばして,Melompat,text
+[飛]ばして,[Terbang] Melompat,text
+雪あたりの季節,Sekitar Musim Dingin,text
+笑って,Tersenyumlah,text
+[泣いて]笑って,[Sambil Menangis] Tersenyumlah,text
+ヘブンリーブルーをつかまえて,Tangkap Biru Langit,text
+消えない,Takkan Hilang,text
+[消えても]消えない,[Meski Hilang] Takkan Hilang,text
+かっとばし党の逆襲,Serangan Balik Knock-Out,text
+殴打、その他の夢について,"Tentang Memukul, Mimpi Orang Lain",text
+みずになりかけ,Menjadi Air,text
+ハウ・アー・UFO,Bagaimana Kabar UFO,text
+がんばれ！ ノロマ号,Semoga Beruntung! Si Lamban,text
+チョコレー党、起立！,"Para Pecinta Cokelat, Berkumpullah!",text
+かっとばし党の長い夏,Musim Panas Panjang Para Pemukul Home Run,text
+裏声であいつら,Mereka dengan Suara Falseto,text
+たすものについて,Tentang Hal-hal yang Ditambahkan,text
+てやんでぇ,Ngomong Apa Sih,text
+ジューンブライド2024,Pengantin Juni 2024,text
+ダウト,Keraguan,text
+オト,Suara,text
+[ミズ]オト,Suara [Air],text
+カラメル,Karamel,text
+カラカラカラ,"Kletak, Kletak, Kletak",text
+クレナイ,Merah Tua,text
+[カラ]クレナイ,Merah Tua [Merah],text
+ギンコ・ビローバ,Ginkgo Biloba,text
+ゲン,Terucap,text
+[フ]ゲン,[Tak] Terucap,text
+ピトス・エルピス,Pithos-Elpis,text
+ナイ,Cukup,text
+[タリ]ナイ,[Tidak] Cukup,text
+オイサラバエル,"Selamat Tinggal, Usia Tua",text
+フィニート,Terbatas,text
+[イン]フィニート,[Tak] Terbatas,text
+[願わくは]...,[Kuharap]...,text
+バグ・ル,Bug-ru,text
+キン・コン,Saat Ini,text
+浮かぶ,Muncul ke Permukaan,text
+[今]浮かぶ,Munculnya [Saat Ini],text
+フリークス・アリー,Gang Orang Aneh,text
+耽る,Menikmati,text
+[美に]耽る,Menikmati [Keindahan],text
+ジャンク・ション,Junk-tion,text
+アマテラス,Amaterasu,text
+かたち,Bentuk,text
+[私の]かたち,[Milikku] Bentuk,text
+閑話,Obrolan,text
+ダ・カラ,Karena,text
+無色,Tak Berwarna,text
+露光,Eksposur,text
+游魚,Ikan Berenang,text
+雨情,Adegan Hujan,text
+射陽,Senja yang Bercahaya,text
+洒落,Permainan Kata yang Apik,text
+ハシルウマ,Kuda Berlari,text
+漠漠,Tanpa Batas,text
+暑熱,Panas Menyengat,text
+水平,Cakrawala,text
+ワーキングスナップ～デート,Jepretan Kerja～Kencan,text
+ナカキヨノ,Malam yang Panjang,text
+湯巡,Tur Pemandian Air Panas,text
+はれのひ喫茶店,Kedai Kopi Hari Cerah,text
+満月ホットケーキ,Hotcake Bulan Purnama,text
+[セット]満月ホットケーキ,[Paket] Hotcake Bulan Purnama,text
+福はうち,Keberuntungan di Dalam,text
+そと,Di Luar,text
+[鬼は]そと,[Oni] Di Luar,text
+ポシェットの中には,Di Dalam Pochette,text
+ばんそうこう,Plester,text
+[夢柄]ばんそうこう,[Motif Mimpi] Plester,text
+おみくじ結びますか,Maukah Kita Mengikat Omikuji?,text
+努力して叶う,Terkabul Berkat Usaha,text
+[願事]努力して叶う,[Harapan] Terkabul Berkat Usaha,text
+てのひらの答え,Jawaban dari Telapak Tangan,text
+つめあとを残す,Meninggalkan Bekas Cakaran,text
+[重要]つめあとを残す,[Penting] Meninggalkan Bekas Cakaran,text
+なつやすみ学校,Sekolah Libur Musim Panas,text
+なりたい自分,Diriku yang Ingin Kujadi,text
+[宿題]なりたい自分,[Pekerjaan Rumah] Diriku yang Ingin Kujadi,text
+セピア色の孤独,Kesepian Berwarna Sepia,text
+これから,Mulai Sekarang,text
+[◎]これから,[◎] Mulai Sekarang,text
+雲のかなたまで,Hingga ke Balik Awan,text
+きこえますか？,Bisakah Kamu Mendengarnya?,text
+[おもい]きこえますか？,[Perasaan] Bisakah Kamu Mendengarnya?,text
+あなた様へ紡ぐ,Menenun untukmu,text
+想い結び,Mengikat Perasaan,text
+[きみ]想い結び,[Kamu] Mengikat Perasaan,text
+窓をあけて,Bukalah Jendela,text
+教えて,Beri Tahu Aku,text
+[君のこと]教えて,[Tentangmu] Beri Tahu Aku,text
+きせつはアイスクリン,Es Krim Musiman,text
+しかえし優等生,Siswa Teladan yang Mengulang,text
+学割キャンペーン,Kampanye Diskon Pelajar,text
+おおきなひと口,Satu Gigitan Besar,text
+翅がみえた,Aku Bisa Melihat Sayapnya,text
+パーティーのやくそく,Pesta yang Kita Janjikan,text
+思い出にもならない,Ini Takkan Jadi Kenangan,text
+傍白のあいだ,Di Antara Kata-kata Sampingan,text
+はるとあめ,Musim Semi dan Hujan,text
+きっと色褪せるけど,"Pasti Akan Memudar, Tapi...",text
+さよならメランコリー,Selamat Tinggal Melankoli,text
+同じじゃない,Tidak Sama,text
+[たぶん]同じじゃない,[Mungkin] Tidak Sama,text
+一億回めくらいの、その夏,"Musim Panas Itu, untuk Keseratus Juta Kalinya",text
+泣けよ洗濯機,"Menangislah, Mesin Cuci",text
+アウト,Keluar,text
+[ちょっとアウト]アウト,[Agak Keluar] Keluar,text
+♡まっクろはムウサぎ♡,♡Hamster Kelinci Hitam Pekat♡,text
+ハムスター,Hamster,text
+[ウサギ]ハムスター,[Kelinci] Hamster,text
+ヴぇりべりいかシたサマー,Musim Panas yang Sangat-sangat Keren,text
+超順調ですよ,Semuanya Berjalan Sangat Lancar,text
+[7/31]超順調ですよ,[7/31] Semuanya Berjalan Sangat Lancar,text
+夜よこノ窓は塗らないデ,Aku Takkan Mengecat Jendela Malam,text
+わる,Memecahkan,text
+[卵]わる,[Telur] Memecahkan,text
+↓ろウTea,↓Teh Rendah,text
+あーーあ,Aaaah,text
+[ふ]あーーあ,[Fu] Aaaah,text
+ふラiとぅTHE,Penerbangan THE,text
+取扱説明書,Buku Panduan,text
+[私の]取扱説明書,[Milikku] Buku Panduan,text
+とキどき間氷期,Interglasial Sesekali,text
+教育,Pendidikan,text
+[感情]教育,[Emosi] Pendidikan,text
+伝えテ niiid U,"Sampaikan, Aku Butuh Kamu",text
+色彩,Warna-warni,text
+[飛翔]色彩,[Terbang] Warna-warni,text
+夏葬灯,Lentera Pemakaman Musim Panas,text
+羽なしたちの長い日,Hari Panjang Mereka yang Tak Bersayap,text
+サマーアイドル2022,Idol Musim Panas 2022,text
+僥倖、色付く,"Keberuntungan, Berwarna",text
+間違いそうだ,Ada Kesalahan,text
+死神リポート,Laporan Dewa Kematian,text
+浪漫キャメラ0号,Kamera Romantis No. 0,text
+あっかい,Merah,text
+こんなのホラーでしょ最悪,"Ini Sih Horor, Parah Banget",text
+短二度、一番線,"Sekon Minor, Jalur Pertama",text
+なけなしホリデー,Liburan Sisa Terakhir,text
+とろけて,Meleleh,text
+[一緒に]とろけて,[Bersama] Meleleh,text
+モノ,Benda,text
+[ワレ]モノ,[Aku] Benda,text
+ねぇ,Hei,text
+[めでたく]ねぇ,[Dengan Bahagia] Hei,text
+なかった,Raih,text
+[届か]なかった,[Tak Bisa] Raih,text
+わいて,Meluber,text
+[か]わいて,[Ka] Meluber,text
+杖たちの足跡,Jejak Tongkat Jalan,text
+夜になって,Saat Malam Tiba,text
+優You,Kamu yang Lembut,text
+ってない,Tidak,text
+[眠]ってない,[Tidur] Tidak,text
+sync,Sinkron,text
+[あい]sync,[Cinta] Sinkron,text
+代表,Perwakilan,text
+[彼女]代表,[Dia] Perwakilan,text
+くれる？,Mau Memberi?,text
+[食べて]くれる？,[Makan] Mau Memberi?,text
+ダブルホワイト,Putih Ganda,text
+黒色彗星,Komet Hitam,text
+未 来世界,Dunia Masa Depan,text
+漂白花火,Kembang Api yang Memutih,text
+とめたくない,Aku Tak Ingin Berhenti,text
+[この時を]とめたくない,[Momen Ini] Aku Tak Ingin Berhenti,text
+きれない,Tak Bisa,text
+[かかえ]きれない,[Memeluk] Tak Bisa,text
+連綿と、桜,Bunga Sakura Abadi,text
+先の先,Jauh di Depan,text
+[追いかけた、]先の先,"[Yang Kukejar,] Jauh di Depan",text
+桜花拾,Memetik Bunga Sakura,text
+なるもの,Yang Menjadi,text
+[永遠]なるもの,[Abadi] Yang Menjadi,text
+流星パレット,Palet Hujan Meteor,text
+降りてきて,Turunlah,text
+[そのままで]降りてきて,[Apa Adanya] Turunlah,text
+花守,Penjaga Bunga,text
+[桜]花守,[Bunga Sakura] Penjaga,text
+猫と犬みたいな雨,Hujan Deras,text
+遠き明滅,Kilau yang Jauh,text
+きせき、辿って,Menuju Keajaiban,text
+２８３プロの日常,Keseharian 283Pro,text
+ケーキブレイク,Jeda Kue,text
+輝きを支える,Menopang Kilau,text
+ほわっとスマイル,Senyum Lembut,text
+ハ♡トフェルトゥギフト,Hadiah dari Hati♡,text
+はじけてスマイル,Senyum Merekah,text
+深染め、いろみぐさ,"Warna Pekat, Iromigusa",text
+ソラを跳ね,Meloncat ke Langit,text
+花風Smiley,Smiley Angin Bunga,text
+ひとつ、はたたく,"Satu, Berkepak",text
+,,text
+きみと巡り行く,Berkeliling Bersamamu,text
+私のハルモニア,Harmoniaku,text
+あなたと、いただきます,Makan Bersamamu,text
+はるかなる,Ke Kejauhan,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+柔らかな微笑み,Senyuman Lembut,text
+淡雪の戯れ,Bermain dengan Salju Ringan,text
+伸ばす手に乗せるのは,Yang Kuletakkan di Tangan Terulur,text
+清閑に息をひそめて,Menahan Napas dalam Keheningan,text
+黒百合前で待ち合わせ,Janji Bertemu di Depan Bunga Lili Hitam,text
+涼,Sejuk,text
+洸,Kilau,text
+ひとりじゃない夜のこと,Malam Saat Aku Tak Sendiri,text
+耿耿,Cahaya Terang,text
+エバー・リメンバー・ネバー,"Selalu Ingat, Tak Pernah",text
+ベター・ザン・ベスト,Lebih Baik dari yang Terbaik,text
+,,text
+キミと今旅立つ,Kini Berangkat Bersamamu,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+金色の元気いっぱいガール,Gadis Emas Penuh Semangat,text
+夏に恋するピチカート！,Pizzicato Jatuh Cinta di Musim Panas!,text
+シュカのまにまに,Sesuai Kehendak Shuka,text
+日々を紡ぐインヴェルノ,Inverno Penenun Hari-hari,text
+アイの誓い,Sumpah Cinta,text
+たまゆらフレーミング,Bingkai Sekejap,text
+きゅん♡コメ,Komentar Bikin Deg-degan♡,text
+たそかれスワッグ,Swag Senja,text
+ずっと・グッド・ラック,Semoga Beruntung Selalu,text
+こころレイヤリング,Lapisan Hati,text
+ふたり色 クレオール,Kreol Dua Warna,text
+そらあいスウィング,Berayun ke Langit,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+ばりうまかブルース,Blues Super Enak,text
+月の浜辺で待っとって,Kutunggu di Pantai Bulan,text
+風吹く丘にはよ来んね,Cepat Datang ke Bukit Berangin,text
+うちのリボンは恋結び,Pitaku Pengikat Cinta,text
+心の鐘が鳴っとるけん,Karena Lonceng Hatiku Berbunyi,text
+秋空ばくちずさんで,Di Bawah Langit Musim Gugur,text
+あなたと、月の満ちる頃,Bersamamu Saat Bulan Purnama,text
+よか匂いのする陽気やけん,Karena Cuacanya Wangi dan Ceria,text
+ふりそそぐもの,Yang Tercurah,text
+,,text
+いつか帰りたか場所,Tempat yang Ingin Kudatangi Lagi,text
+純雪エモーショナル,Emosional Salju Murni,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+トリッキーナイト,Malam Tricky ,text
+摩的・アンチテーゼ,Antitesis Mamimi,text
+パープル・ミラージュ,Fatamorgana Ungu,text
+フィドル・ファドル,Fiddle-Faddle,text
+真・TRAVELER,Traveler Sejati,text
+アバウト-ナイト-ライト,Tentang Cahaya Malam,text
+,,text
+リバーシブル・トースト,Roti Panggang Bolak-Balik,text
+,,text
+まみみスイッチ,Saklar Mamimi,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+紺碧のボーダーライン,Garis Batas Biru Langit,text
+,,text
+幸福のリズム,Ritme Kebahagiaan,text
+海と太陽のプロメッサ,Janji Matahari dan Laut,text
+乙女と交わすTrick,Gadis dan Triknya yang Terjalin,text
+渦と淵,Pusaran dan Jurang,text
+はらりひらり結ぶ,Mengikat dengan Lembut,text
+私をときめかせて,Buat Hatiku Berdebar,text
+落ちる音がする,Terdengar Suara Jatuh,text
+夜が来ても,Meski Malam Tiba,text
+記憶が降る街,Kota Tempat Kenangan Berjatuhan,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+お試し／みつゴコロ,Uji Coba/Hati Tersembunyi,text
+それなら目をつぶりましょう,"Kalau Begitu, Pejamkan Matamu",text
+,,text
+く　ら　く　ら,P u s i n g P u s i n g,text
+雨に祝福,Diberkati Hujan,text
+♡コメディ,♡Komedi,text
+,,text
+ノー・ライフ,Nolep,text
+鏡界フィクションレイン,"Alam Cermin, Hujan Fiksi",text
+Good-bye ラブレター,Surat Cinta Perpisahan,text
+待ちぼうけ次回予告,Menanti Kelanjutan Cerita,text
+眩いステージ,Panggung yang Bersinar,text
+映す光,Cahaya Pantulan,text
+心、知れて,Hati pun Terpahami,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+霧・音・燦・燦,Kabut・Bunyi・Gemilang・Gemilang,text
+夕・音・鳴・鳴,Senja・Bunyi・Berdenting・Berdenting,text
+菜・菜・輪・舞,Sayuran・Sayuran・Roda・Tarian,text
+鱗・鱗・謹・賀,Sisik・Sisik・Hormat・Selamat,text
+琴・禽・空・華,Koto・Burung・Langit・Bunga,text
+かぜかんむりのこどもたち,Anak-anak Bermahkota Angin,text
+縷・縷・屡・来,Benang・Benang・Berkali-kali・Datang,text
+空・風・明・鳴,Langit・Angin・Terang・Bergema,text
+窓・送・巡・歌,Jendela・Kirim・Keliling・Lagu,text
+唯・唯・寧・詠,Hanya・Hanya・Damai・Nyanyian,text
+白・架・祝・幻,Putih・Rangka・Perayaan・Ilusi,text
+海へと還る街,Kota yang Kembali ke Laut,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+第２形態アーマードタイプ,Tipe Berarmor Bentuk ke-2,text
+新装備・バブルバスター！,"Peralatan Baru, Bubble Buster!",text
+潮騒のシーショア,Suara Tepi Laut,text
+エクストリーム・ブレイク！,Jeda Ekstrem!,text
+日刊ウィズ・ユー！,Harian Bersamamu!,text
+フルスロットルエイジ！,Zaman Gas Pol!,text
+ギア・アップ！ゴー・オン！,Siap Tempur! Terus Maju!,text
+スノードーム・シンドローム,Sindrom Bola Salju,text
+両手に兄！,Kakak di Kedua Tangan!,text
+カラーズキャッチ！,Tangkap Warna!,text
+きみだけ！,Hanya Kamu!,text
+ななひゃくさんじゅう えん,Tujuh Ratus Tiga Puluh Yen,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+ちょこ色×きらきらロマン,Romansa Cokelat×Berkilau,text
+あそ→と♡ちよこれいと,Aso→to♡Cokelat,text
+かきまぜたら＊ミルク,Kalau Diaduk＊Susu,text
+,,text
+プリティ・スイート,Manis nan Cantik,text
+砂糖づけ・ビターエンド,"Manis Bergula, Akhir Pahit",text
+トコハレ☀コメディ,Komedi Cerah Tokohare☀,text
+うつくしいあした,Esok yang Indah,text
+チョコ for Y♡U,Cokelat untukmu♡,text
+,,text
+はじめましてラストダンス,"Senang Bertemu, Tarian Terakhir",text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+ラムネ色の覚悟,Tekad Sejernih Ramune,text
+とびっきりジンジャー,Jahe Istimewa,text
+曲がり角のランウェイ,Landasan di Tikungan,text
+誰が為シンパシー,Simpati untuk Siapa,text
+秋陽のスケッチ,Sketsa Mentari Musim Gugur,text
+,,text
+花染む街で、君と,Bersamamu di Kota yang Diwarnai Bunga,text
+,,text
+陽の光、透かせば,Bila Sinar Matahari Menembus,text
+,,text
+あなた色アンダンテ,Andante Warnamu,text
+きらり、足跡,Jejak Berkilau,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+杜野凛世の印象派,Impresionisme Rinze Morino,text
+凛世花伝,Rinze yang Bermekaran,text
+水色感情,Perasaan Biru Muda,text
+十二月短篇,Kisah Desember,text
+われにかへれ,Kembali pada Diriku,text
+ロー・ポジション,Posisi Rendah,text
+さよならごつこ,Permainan Perpisahan,text
+晩秋ろまんす,Romansa Akhir Musim Gugur,text
+花は,Bunga,text
+染光満月,Bulan Purnama Berkilau,text
+硝子少女,Gadis Kaca,text
+ラヴ・レター,Surat Cinta,text
+片恋はあと,Hati Cinta Bertepuk Sebelah Tangan,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+アルティメットマーメイド,Putri Duyung Terkuat,text
+メイドインナツハ,Maid-nya Natsuha,text
+,,text
+,,text
+,,text
+夏は来ぬ,Musim Panas Telah Tiba,text
+マイバレンタイン,Valentine-ku,text
+,,text
+,,text
+ビューティ/フル,Cantik Sepenuhnya,text
+TOTTを誓って,Bersumpah atas Nama TOTT,text
+ユアバレンタイン,Valentine-mu,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+スタンバイオッケー,"Siaga, OK",text
+ゆらゆらアクアリウム,Akuarium Bergoyang,text
+ないしょのスイーツ,Manisan Rahasia,text
+お散歩サンライト,Sinar Matahari Sambil Berjalan-jalan,text
+叶えて☆ゴールドフィッシュ,Kabulkan☆Ikan Mas,text
+約束ペタル,Kelopak Janji,text
+雪空セパレート,Terpisah di Langit Bersalju,text
+,,text
+聞いてマイハート,Dengarkan Hatiku,text
+すれちがいシアター,Teater yang Berpapasan,text
+憧憬リキュールー,Liqueur Kerinduan,text
+輝いてアンドロメダ,Andromeda yang Bersinar,text
+挑戦アトラクティブ,Atraktif yang Menantang,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+事務所。静寂。大輪の華,Kantor. Hening. Bunga Mekar Besar,text
+好きなものはなんですか？,Apa yang Kamu Suka?,text
+,,text
+四夜一夜物語,Empat Malam dan Satu Malam,text
+,,text
+バス・タイムの気分で,Suasana Waktu Mandi,text
+,,text
+甜ing Room,Ruang Manis-ing,text
+,,text
+きみは相棒,Kamu Rekanku,text
+甜der Dream Show,Pertunjukan Mimpi Ten-der,text
+,,text
+花蜜可可,Kakao Madu,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+マイ・ピュア・ロマンス,Romansa Murniku,text
+シークレット・ヒロイン,Heroine Rahasia,text
+サマーハニー・シーズン,Musim Madu Musim Panas,text
+はるかぜまち、1番地,"Jalan Angin Musim Semi, No. 1",text
+秋空と紅葉,Langit Musim Gugur dan Daun Merah,text
+ハッピー・アイ・スクリーム,Es Krim Bahagia,text
+つよがりのためのララバイ,Lagu Pengantar Tidur untuk Keberanian,text
+ひとひらで紡ぐ世界,Dunia yang Dijalin dari Satu Kelopak,text
+ネームレス・ヘヴンに憧れて,Merindukan Surga Tanpa Nama,text
+剥がされて、虚ろ,"Dikelupas, Hampa",text
+やわらかくうけとめて,Terimalah dengan Lembut,text
+切り拓いて・茨,Membuka Jalan・Duri,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+ジャンプ！スタッグ！！！,Lompat! Rusa Jantan!!!,text
+空と青とアイツ,"Langit, Biru, dan Dia",text
+不機嫌なテーマパーク,Taman Hiburan yang Pemarah,text
+,,text
+,,text
+光は光へ,Cahaya Menuju Cahaya,text
+,,text
+,,text
+ムーンライト・ガーデン,Taman Cahaya Bulan,text
+さよならカイト,Selamat Tinggal Layang-Layang,text
+何故、ベルは鳴る,Mengapa Lonceng Berbunyi,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+オ♡フ♡レ♡コ,Di♡Luar♡Catatan,text
+アンシーン・ダブルキャスト,Pemeran Ganda Tak Terlihat,text
+,,text
+,,text
+,,text
+幕間、沸々と高温,"Antar Babak, Mendidih dengan Suhu Tinggi",text
+名モナキ夜ノ標ニ,Menuju Tanda Malam Tanpa Nama,text
+三文ノワール,Noir Tiga Sen,text
+ノンセンス・プロンプ,Prompt Omong Kosong,text
+紅茶夢現,"Teh, Mimpi, dan Kenyataan",text
+ア・冬優子イズム,A・Isme Fuyuko,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+ちょっとあげる～,Kuberikan Sedikit～,text
+メイ・ビー,Mungkin,text
+シャッターチャンス！？,Kesempatan Foto!?,text
+今のうちは走らない,Untuk Sekarang Aku Tak Berlari,text
+ちょー早い！,Cepat Banget!,text
+あたし流・かっこいい,Keren Ala Aku,text
+うちと幸せ,Bahagia Bersamaku,text
+何度転んだって,Berapa Kali pun Aku Terjatuh,text
+あたし・マスト,Aku・Harus,text
+今、できることを全て,Semua yang Bisa Kulakukan Sekarang,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+10個、光,"10, Cahaya",text
+途方もない午後,Sore yang Luar Biasa,text
+つづく、,"Bersambung,",text
+国道沿いに、憶光年,"Di Sepanjang Jalan Nasional, Tahun Cahaya",text
+夜はなにいろ,Malam Berwarna Apa,text
+あてもなく、風,"Tanpa Tujuan, Bersama Angin",text
+雪あたりの季節,Musim di Sekitar Salju,text
+ヘブンリーブルーをつかまえて,Menangkap Biru Surgawi,text
+テープエンドの行き先,Tujuan di Ujung Kaset,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+カラカラカラ,"Kletak, Kletak, Kletak",text
+ギンコ・ビローバ,Ginkgo-Biloba,text
+ピトス・エルピス,Pithos-Elpis,text
+オイサラバエル,Menua Menjadi Reruntuhan,text
+,,text
+バグ・ル,Bug-Ru,text
+キン・コン,Momen Saat Ini,text
+フリークス・アリー,Gang Orang Aneh,text
+ジャンク・ション,Persimpangan Sampah,text
+ダイヤモンド・クラリティ,Kejernihan Berlian,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+ポシェットの中には,Di Dalam Pochette,text
+おみくじ結びますか,Mau Mengikat Omikuji Kita?,text
+てのひらの答え,Jawaban di Telapak Tanganku,text
+なつやすみ学校,Sekolah Liburan Musim Panas,text
+セピア色の孤独,Kesendirian Sepia,text
+雲のかなたまで,Jauh Melampaui Awan,text
+あなた様へ紡ぐ,Dijalin untuk Anda,text
+窓をあけて,Membuka Jendela,text
+羽をやすめて,Mengistirahatkan Sayapku,text
+ちいさな巣立ち,Terbang dari Sarang,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+♡まっクろはムウサぎ♡,♡Kelinci Hamster Hitam Pekat♡,text
+ヴぇりべりいかシたサマ,Musim Panas yang Sangat Keren,text
+夜よこノ窓は塗らないデ,Jendela Sisi Malam Tak Akan Kucat,text
+↓ろウTea,↓ろウTea,text
+ふラiとぅTHE,ふラiとぅTHE,text
+とキどき間氷期,Zaman Es Antara yang Sesekali,text
+伝えテ niiid U,Menyampaikan niiid U,text
+日々、想,"Hari demi Hari, Pikiran",text
+受けトル sun Q,Menerima sun Q,text
+,,text
+花ノ名前,Nama Bunga,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+連綿と、桜,Bunga Sakura yang Abadi,text
+桜花拾,Memetik Bunga Sakura,text
+流星パレット,Palet Hujan Meteor,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
+,,text
