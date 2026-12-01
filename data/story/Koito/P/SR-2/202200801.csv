@@ -1,0 +1,138 @@
+id,name,text,trans
+2022008010010,小糸,"あ……
+あった！","Ah...
+Ketemu!"
+2022008010020,小糸,ありましたよ、プロデューサーさん！,"Ketemu, Produser-san!"
+2022008010030,小糸,"ほら、節分のコーナー
+鬼のお面ついてるのもありますよ！","Lihat, ada 『Sudut Setsubun』!
+Bahkan ada topeng setan yang dijual!"
+0000000000000,プロデューサー,…………,......
+2022008010040,小糸,プロデューサーさん？,Produser-san...?
+0000000000000,プロデューサー,……いい苗字だよなあ,"...Nama keluarga yang bagus, ya."
+2022008010050,小糸,……？,...?
+0000000000000,プロデューサー,『福丸』ってさ,"Maksudku nama keluargamu, 『Fukumaru』."
+2022008010060,小糸,"…………プロデューサーさん
+そのパッケージの文字見て言ってますか？","......Produser-san,
+apa Anda mengatakannya karena melihat tulisan di kemasan itu?"
+0000000000000,プロデューサー,"はは、うん
+大きく『福豆』って書いてあるからさ","Haha, iya. Tertulis besar 『Fukumame』 di sini,
+jadi aku hampir salah baca."
+2022008010070,小糸,"…………
+確かに、似てますけど……","...
+Memang agak mirip, sih..."
+0000000000000,プロデューサー,"『福』も『丸』も良い字だし
+縁起がいいっていうか、幸せなイメージというかさ","Kanji 『Fuku』 dan 『Maru』 sama-sama huruf yang bagus,
+memberi kesan membawa keberuntungan, atau bahagia, begitu."
+0000000000000,プロデューサー,小糸に合ってるよ,"Cocok untukmu, Koito."
+2022008010080,小糸,"……！
+そ、そうですかね……？","...!
+B-Begitu, ya...?"
+2022008010090,小糸,"で、でも『ふくまる』って、音はちょっと
+とぼけた感じがしないかなって……","T-Tapi 『Fukumaru』, bunyinya agak
+terdengar polos, menurutku..."
+0000000000000,プロデューサー,"そうか？
+可愛いじゃないか","Begitu?
+Menurutku lucu, kok."
+2022008010100,小糸,…………！,...!
+2022008010110,小糸,"そ、そんなことより……！
+はづきさんのお使い、終わらせましょう！","L-Lebih penting dari itu...!
+Ayo selesaikan tugas dari Hazuki-san!"
+2022008010120,小糸,"豆まき用の豆って、
+これでいいんですよね？","Kacang untuk lempar kacang ini,
+tidak apa-apa, kan?"
+2022008010130,小糸,お面付きのやつ……！,Yang ada topengnya di kemasan...!
+0000000000000,プロデューサー,うん、それにしようか,"Ya, ambil yang itu saja."
+2022008010140,小糸,ひ、ひと袋でいいですか？,A-Apa satu kantong saja cukup?
+0000000000000,プロデューサー,"そうだな……
+この大きいやつと、小分けになってるのにしようか","Hmm...
+Ambil juga yang besar ini, dan yang kemasan kecil-kecil."
+0000000000000,プロデューサー,小分けの方は、２袋で,"Yang kemasan kecil, dua kantong."
+2022008010150,小糸,"え……
+そ、そんなに要ります……？","Eh...
+A-Apa kita butuh sebanyak itu...?"
+0000000000000,プロデューサー,"ああ、大きい方は撒く用で、小分けのは
+事務所に寄った人が持って帰って食べられるように","Tenang, yang besar untuk dilempar. Yang kecil
+untuk dimakan atau dibawa pulang orang-orang yang mampir ke kantor."
+2022008010160,小糸,あ……そ、そっか,"Oh...! B-Begitu, ya...!"
+2022008010170,小糸,"撒くだけじゃなくて
+歳の数だけ食べるんですもんね","Lagipula bukan hanya untuk dilempar...
+kita harus makan kacang sejumlah usia kita, satu
+untuk setiap tahun."
+2022008010180,小糸,"……事務所のみんな合わせたら
+何歳になるんだろう……","...Kalau usia semua orang di kantor dijumlahkan,
+kira-kira jadi berapa, ya...?"
+0000000000000,プロデューサー,"はは、何歳だろうな
+合計の年齢なんて考えたこともなかったけど","Haha, berapa, ya.
+Aku tidak pernah memikirkan total usia kita."
+0000000000000,プロデューサー,"みんなと、はづきさんと
+社長と──……","Apalagi kalau Hazuki-san dan Pak Presiden
+juga dihitung...!"
+2022008010190,小糸,"……ね、年齢の分食べるのって
+結構大変そうですね……","...Makan kacang sejumlah usia sepertinya
+makin berat saja, ya..."
+0000000000000,プロデューサー,"え、そうか？
+こんな小さい粒だし、そうでもないんじゃないか","Kamu pikir begitu? Kacangnya kecil-kecil,
+harusnya tidak terasa banyak, kan?"
+2022008010200,小糸,"そ、そうですかね……
+……お腹いっぱいになっちゃいそうだけど……","M-Mungkin begitu, tapi...
+Kurasa aku akan cepat kenyang..."
+0000000000000,プロデューサー,"──よし
+じゃあ節分関連はこれでいいかな","──Baiklah!
+Apa ini semua yang kita butuhkan untuk Setsubun?"
+2022008010210,小糸,は、はい……！,I-Iya...!
+0000000000000,プロデューサー,"小糸、当日は事務所に来るか？
+居るメンバーだけで豆まきしようと思うけど","Koito, apa kamu akan datang ke kantor hari itu?
+Aku berencana lempar kacang bersama anggota yang ada saja."
+2022008010220,小糸,"あ……
+み、みんな来るんですかね……","Oh...!
+S-Siapa lagi yang akan datang...?"
+0000000000000,プロデューサー,"どうかな
+まだ聞いてないけど","Aku belum tahu.
+Aku masih menunggu kabar dari semua orang."
+0000000000000,プロデューサー,"終日レッスンのユニットもあったし
+そこまで集まりはよくなさそうかな","Ada beberapa unit yang latihan seharian hari itu,
+jadi kehadirannya mungkin tidak terlalu bagus."
+2022008010230,小糸,"そ、そうですか……
+じゃあ……考えておきます","B-Begitu, ya...
+Kalau begitu... akan kupikirkan dulu."
+0000000000000,プロデューサー,うん,Baiklah.
+select,,無理はしなくていい,"Tidak usah
+memaksakan diri."
+select,,社長も喜ぶぞ,"Pak Presiden
+pasti akan senang."
+select,,鬼役は任せろ！,"Peran setan
+serahkan padaku!"
+0000000000000,プロデューサー,"けど、よかったら来てくれ
+きっと楽しいぞ","Tapi kalau kamu bisa datang,
+aku janji pasti akan sangat menyenangkan."
+2022008010240,小糸,そ、そうですね…………,I-Iya...
+2022008010250,小糸,"……透ちゃんと円香ちゃんと雛菜ちゃんにも
+聞いてみようかな","Mungkin akan kutanyakan juga ke Toru-chan, Madoka-chan, dan Hinana-chan
+apakah mereka mau datang..."
+0000000000000,プロデューサー,"ああ！
+声をかけてみよう！","Ide bagus!
+Ayo tanyakan ke mereka."
+2022008010260,小糸,"……！
+しゃ、社長さんは参加するんですか","...?!
+Pak Presiden akan ikut!?"
+0000000000000,プロデューサー,"ああ、今日のお使いも社長が豆まきするから
+それ用にってな","Iya!
+Sebenarnya... tugas hari ini adalah perintahnya."
+0000000000000,プロデューサー,"頼まれたのは、はづきさんからだけど
+たぶん社長も参加すると思うぞ","Walaupun yang meminta adalah Hazuki-san,
+kurasa Pak Presiden pasti akan ikut serta."
+2022008010270,小糸,そ、そうなんですか……！,"B-Begitu, ya...!"
+2022008010280,小糸,………………,......
+2022008010290,小糸,"行った方がいい……
+の、かな……？","Lebih baik aku datang...
+K-Kurasa begitu...?"
+2022008010300,小糸,プロデューサーさんが、鬼役をしてくれるんですか？,Anda benar-benar akan jadi setannya!?
+0000000000000,プロデューサー,ああ、そのお面使ってな,Tentu. Aku akan memakai topeng ini!
+0000000000000,プロデューサー,"思いっきりぶつけていいぞ！
+こういうのは本気でやらないとな","Jadi silakan,
+coba usir aku sekuat tenaga!"
+2022008010310,小糸,"えへへ
+じゃあわたしは『福』役ですかね","Apa aku yang jadi 『keberuntungan』, ya?
+Hehehe...!"
+info,produce_events/202200801.json,,
+Translator,pyonP,,
