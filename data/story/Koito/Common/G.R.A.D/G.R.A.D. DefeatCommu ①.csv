@@ -1,0 +1,13 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──今日は、休みにしようか
+小糸","──Hari ini, kita istirahat saja, ya,
+Koito."
+1022003080010,小糸,え、あ……休み、ですか……？,"Eh, ah…… istirahat, maksudnya……?"
+0000000000000,プロデューサー,"ああ、リフレッシュしたら
+新しい考えとか、いい案が浮かぶかもしれない","Iya, kalau kamu menyegarkan diri,
+mungkin akan muncul ide atau cara baru untuk menghadapinya."
+1022003080020,小糸,"……そ、そうですね
+それが、いいかもしれないです","……B-Benar juga.
+Itu mungkin memang ide yang bagus."
+info,produce_events/102200308.json,,
+Translator,pyon,,

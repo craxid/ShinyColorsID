@@ -1,0 +1,26 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──やったな小糸！
+これで次は……決勝だ！","──Kamu berhasil, Koito!
+Selanjutnya tinggal…… final!"
+6022003050010,小糸,"ぷ、プロデューサーさん……！
+よ、喜びすぎですよ……！","P-Produser-san……!
+A-Anda terlalu gembira……!"
+0000000000000,プロデューサー,"あ、いや……すまん
+つい……","Ah, maaf.
+Aku terbawa suasana……"
+0000000000000,プロデューサー,"…………
+『次』があるのが、嬉しくてな","…………
+Aku senang karena masih ada 『berikutnya』."
+6022003050020,小糸,……プロデューサーさん……,……Produser-san……
+0000000000000,プロデューサー,"だけど、小糸が進もうとする限り、
+ずっと……次はあるんだよな","Tapi, selama Koito terus melangkah maju,
+akan selalu ada kesempatan berikutnya, kan."
+6022003050030,小糸,"……！
+……そうかもしれないです","……!
+……Mungkin begitu."
+6022003050040,小糸,"わ、わたし……
+優勝して、その、先も──","A-Aku……
+menang, dan setelah itu pun──"
+6022003050050,小糸,もっとずっと、進んでいきますよ……！,"Aku akan terus melangkah maju, lebih dan lebih jauh lagi……!"
+info,produce_events/602200305.json,,
+Translator,pyon,,

@@ -1,0 +1,25 @@
+id,name,text,trans
+0000000000000,プロデューサー,"小糸、おめでとう
+予選通過だぞ……！","Koito, selamat!
+Kamu lolos kualifikasi……!"
+6022003020010,小糸,"え…………
+つ、通過……したんですか……？","Eh…………
+L-Lolos…… benarkah……?"
+0000000000000,プロデューサー,ああ、これで次も──……,"Ah, selanjutnya masih ada──……"
+6022003020020,小糸,………………,………………
+0000000000000,プロデューサー,小糸？,Koito?
+6022003020030,小糸,"……練習よりはましだったって、
+思ってもらえましたかね……？","……Kira-kira, apa penampilanku lebih baik
+dari saat latihan…… ya……?"
+0000000000000,プロデューサー,"え……いや、
+あのさ、小糸──","Eh…… bukan,
+anu, soal itu, Koito──"
+6022003020040,小糸,"あ…………い、いえ
+そうじゃなくて……","Ah………… t-tidak,
+bukan itu maksudku……"
+6022003020050,小糸,"よ、よかったです
+予選……","S-Syukurlah,
+bisa lolos kualifikasi……"
+6022003020060,小糸,……ありがとうございます、プロデューサーさん,"……Terima kasih, Produser-san."
+info,produce_events/602200302.json,,
+Translator,pyon,,

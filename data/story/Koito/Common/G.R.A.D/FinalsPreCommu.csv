@@ -1,0 +1,29 @@
+id,name,text,trans
+6022003070010,小糸,………………,………………
+0000000000000,プロデューサー,"おーい
+小糸、大丈夫か？","Heei,
+Koito, kamu tidak apa-apa?"
+6022003070020,小糸,"あ……はい！
+すみません、プロデューサーさん","Ah…… iya!
+Maaf, Produser-san."
+6022003070030,小糸,"あの、わたし……
+絶対、優勝したいなって、思って……！","Anu, aku……
+berpikir bahwa apa pun yang terjadi, aku ingin menang……!"
+0000000000000,プロデューサー,"はは、うん
+その様子なら、大丈夫そうだ","Haha, iya.
+Melihat keadaanmu, sepertinya akan baik-baik saja."
+6022003070040,小糸,えへへ……大丈夫ですよ,"Ehehe…… aku baik-baik saja, kok."
+6022003070050,小糸,"……優勝したら、何かがすごく
+変わるってわけじゃ、無いかもしれないけど","……Kalau aku menang pun, mungkin tidak akan ada
+perubahan besar, sih, tapi"
+6022003070060,小糸,"で、でも……！
+少しくらいは、目標に、近づけますよね……？","T-Tapi……!
+Sedikit saja pun, aku jadi lebih dekat dengan tujuanku, kan……?"
+0000000000000,プロデューサー,"ああ、もちろん
+……きっと、小糸にとってすごく、大きな一歩になる","Ah, tentu saja.
+……Pasti ini akan jadi langkah besar untukmu, Koito."
+6022003070070,小糸,"……はい……！
+じゃあ、行ってきますね、プロデューサーさん","……Iya……!
+Kalau begitu, aku berangkat, ya, Produser-san."
+info,produce_events/602200307.json,,
+Translator,pyon,,

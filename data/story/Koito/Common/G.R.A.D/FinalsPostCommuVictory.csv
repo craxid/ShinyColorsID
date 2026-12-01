@@ -1,0 +1,32 @@
+id,name,text,trans
+0000000000000,プロデューサー,"小糸、おめでとう
+──宣言通りの、優勝だ","Koito, selamat!
+──Persis seperti katamu, kamu menang!"
+6022003080010,小糸,"え……
+あ、あれ、わたし……","Eh……
+A, eh, aku……"
+6022003080020,小糸,優勝……──,Aku menang……──
+0000000000000,プロデューサー,"はは、うん
+実感、わかないか？","Haha, iya.
+Belum terasa nyata, ya?"
+6022003080030,小糸,い、いえ……あの……,T-Tidak…… anu……
+6022003080040,小糸,"……やっぱり、優勝したからって
+その瞬間に何かが変わることは……無いなって","……Sudah kuduga, menang itu tidak lantas
+mengubah apa pun dalam sekejap, ya……"
+0000000000000,プロデューサー,……うん,……Iya.
+6022003080050,小糸,"だけど、ちゃんと結果を出せたってことは
+……すごく、嬉しいです","Tapi, bisa benar-benar menunjukkan hasil itu
+……sangat membahagiakan."
+0000000000000,プロデューサー,"ああ、そうだな
+ここからまた、頑張っていこう","Ah, benar.
+Dari sini, ayo terus berusaha."
+0000000000000,プロデューサー,"……俺も、もっとちゃんと
+小糸のことプロデュースできるように","……Aku juga ingin berusaha, supaya bisa
+mendukungmu lebih baik sebagai Produsermu."
+0000000000000,プロデューサー,……頑張るからさ,……Aku akan berusaha.
+6022003080060,小糸,……はい……！,……Iya……!
+6022003080070,小糸,"プロデューサーさん
+……ありがとうございました","Produser-san,
+……terima kasih banyak."
+info,produce_events/602200308.json,,
+Translator,pyon,,

@@ -1,0 +1,29 @@
+id,name,text,trans
+0000000000000,プロデューサー,"……お疲れ様、小糸
+頑張ったな","……Kerja bagus, Koito.
+Kamu sudah berusaha keras."
+6022003060010,小糸,"全然、だめでしたね……
+わたし…………","Aku benar-benar gagal, ya……
+aku…………"
+6022003060020,小糸,"あんなこと言っておいて、
+決勝にも、進めないなんて……","Padahal sudah bilang begitu,
+bahkan tidak bisa maju ke final……"
+0000000000000,プロデューサー,"……結果は、残念だったし
+変えることはできないよ","……Hasilnya memang mengecewakan,
+tapi itu tidak bisa diubah lagi."
+0000000000000,プロデューサー,"だからこそ、小糸が……
+次に進もうって思わない限り","Justru karena itu, selama Koito tidak berniat
+melangkah maju sendiri"
+0000000000000,プロデューサー,多分、……次は来ないんだ,Kalau begitu…… mungkin tidak akan ada lagi berikutnya.
+6022003060030,小糸,あ…………,Ah…………
+0000000000000,プロデューサー,"逆に言えば、小糸が進もうとする限り
+ずっと次はあると思うんだ","Sebaliknya, selama Koito mau terus maju,
+akan selalu ada kesempatan berikutnya, menurutku."
+6022003060040,小糸,"そ、そうですね……
+うん、そうでした……","B-Benar juga……
+Iya, memang begitu……"
+6022003060050,小糸,"わたし、ちゃんと考えます
+……この次の……これからのこと","Aku akan memikirkannya dengan benar.
+……Tentang langkah berikutnya…… tentang masa depan."
+info,produce_events/602200306.json,,
+Translator,pyon,,
