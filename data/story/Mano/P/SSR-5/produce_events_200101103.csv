@@ -1,7 +1,7 @@
 id,name,text,trans
 0000000000000,プロデューサー,──ん？,──Hm?
 2001011030010,真乃,"……プロデューサーさん
-どうかされましたか……？","......Ada apa, Produser...?"
+どうかされましたか……？","......Ada apa, Produser-san...?"
 0000000000000,プロデューサー,"あ、いや……
 なんかポツってきたような気がしてな","Oh, bukan apa-apa, tapi...
 Sepertinya barusan ada setetes air yang jatuh mengenai aku."
@@ -29,7 +29,7 @@ Ehm, sebenarnya..."
 Apa benar mau hujan...?"
 2001011030080,真乃,"……あっ、プロデューサーさん
 見てください……","......Ah!
-Produser...
+Produser-san...
 Lihat, di sana..."
 0000000000000,プロデューサー,"ん……お、おお！
 ここ、仕掛け噴水があったんだな","Hm...? Oooh!
@@ -46,7 +46,7 @@ air. Sepertinya mereka senang sekali..."
 Kurasa aku akan ikut bermain sebentar!"
 2001011030110,真乃,"……！　ぷ、プロデューサーさん……
 で、でも──","......!
-P-Produser...
+P-Produser-san...
 T-Tapi──"
 0000000000000,プロデューサー,"この後、急ぎの予定も無いし、
 ちょっとくらい寄り道したって大丈夫","Lagipula setelah ini tidak ada jadwal mendesak untuk
@@ -77,7 +77,7 @@ Itu omong kosong."
 大事にしたっていいって、俺はそう思うよ","Kamu tidak perlu izin siapa pun untuk melakukan
 hal yang KAMU sendiri ingin lakukan. Setidaknya
 begitulah pandanganku."
-2001011030160,真乃,プロデューサーさん……,Produser...
+2001011030160,真乃,プロデューサーさん……,Produser-san...
 0000000000000,プロデューサー,"あ……いや、でもこれは俺の考えだから
 無理に付き合わせたいわけじゃなくて──","Maksudku, itu cuma pendapatku saja, kok.
 Aku tidak akan memaksamu ikut sesuatu yang
@@ -90,7 +90,7 @@ tidak kamu sukai──"
 準備万端です……っ","Aku juga membawa handuk.
 Aku sudah bersiap...!"
 2001011030200,真乃,──ほわぁ,──Howaa!
-2001011030210,真乃,プロデューサーさん、空を飛んでます……っ,"Produser, kamu terbang di langit...!"
+2001011030210,真乃,プロデューサーさん、空を飛んでます……っ,"Produser-san, kamu terbang di langit...!"
 0000000000000,プロデューサー,……え──？,...Eh──?
 2001011030220,真乃,"ふふ……
 プロデューサーさんの足元、空が映っていますっ","Fufu...
@@ -99,6 +99,6 @@ Air di bawah kakimu memantulkan langit!"
 0000000000000,プロデューサー,（……はは、それなら、俺なんかより──）,"(......Haha, padahal yang benar-benar terbang itu bukan aku──)"
 2001011030230,真乃,"ふふふ……っ
 気持ちいいですねっ、プロデューサーさんっ","Fufufu...!
-Enak sekali rasanya! Iya kan, Produser?"
+Enak sekali rasanya! Iya kan, Produser-san?"
 info,produce_events/200101103.json,
 Translator,"Pluie, Emelia",

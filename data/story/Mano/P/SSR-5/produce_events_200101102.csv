@@ -1,6 +1,6 @@
 id,name,text,trans
 2001011020010,真乃,"……プロデューサーさん、
-あったかいお茶、淹れてきました……","......Produser, aku sudah menyeduh teh hangat untukmu."
+あったかいお茶、淹れてきました……","......Produser-san, aku sudah menyeduh teh hangat untukmu."
 0000000000000,プロデューサー,"ああ、レッスン前にすまない真乃
 ありがとう",Terima kasih. Semoga aku tidak mengganggumu yang mau bersiap latihan.
 2001011020020,真乃,"い、いえっ
@@ -71,12 +71,12 @@ biasanya jadi
 lebih cepat..."
 2001011020160,真乃,"ほわ……
 ぷ、プロデューサーさんがですか……？","Howa...
-P-Produser...?"
+P-Produser-san...?"
 0000000000000,プロデューサー,"ああ……！　真乃の話を聞いてたら、
 久しぶりにやってみたくなってさ","Iya...! Sudah lama tidak melakukannya, tapi mendengar ceritamu barusan membuatku ingin mencobanya lagi."
 2001011020170,真乃,ほわ……,Howa...
 2001011020180,真乃,"……プロデューサーさんが水たまりで……
-なんだかちょっと意外で、想像ができないです……","......Produser bermain genangan air...
+なんだかちょっと意外で、想像ができないです……","......Produser-san bermain genangan air...
 Rasanya agak aneh membayangkannya. Aku tidak bisa membayangkan seperti apa..."
 0000000000000,プロデューサー,はは……！　確かにそうか,Haha...! Benar juga.
 0000000000000,プロデューサー,"まあ、子どもの頃みたいにはできないけどさ
@@ -112,6 +112,6 @@ Aku ingin membantu sampai latihanku mulai..."
 Bisakah kamu membantuku membereskan berkas-berkas idol?"
 2001011020270,真乃,"はい……っ
 ありがとうございます、プロデューサーさん……っ","Iya...!
-Terima kasih, Produser...!"
+Terima kasih, Produser-san...!"
 info,produce_events/200101102.json,
 Translator,"Pluie, Emelia",
