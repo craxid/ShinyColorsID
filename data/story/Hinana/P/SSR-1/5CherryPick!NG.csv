@@ -1,0 +1,72 @@
+id,name,text,trans
+2023004110010,雛菜,──ん～……,──Hmm～……
+2023004110020,雛菜,"フランボワーズのマカロンと～
+いちごとシトロンと、……チェリーも！","Hinana mau makaron framboise～
+Dan yang stroberi, dan yang citron, dan…… yang ceri juga!"
+2023004110030,雛菜,"あとは～
+ミルフィーユとイスパハンと……","Lalu～
+Mille-feuille dan ispahan dan……"
+2023004110040,雛菜,"紅茶ふたつ！
+お願いします～","Teh hitam dua!
+Terima kasih～"
+0000000000000,プロデューサー,………………,………………
+2023004110050,雛菜,"やは～♡
+楽しみだね～、プロデューサー！","Yaha～♡
+Tidak sabar ya～, Produser!"
+0000000000000,プロデューサー,……雛菜,……Hinana.
+2023004110060,雛菜,ん～～～？,Hmm～～～?
+0000000000000,プロデューサー,"結構な量頼んでたけど
+そんなに食べ切れるのか……？","Kamu memesan cukup banyak.
+Kamu yakin bisa menghabiskan sebanyak itu?"
+2023004110070,雛菜,"えっ、プロデューサーも
+一緒に食べるでしょ！？","Eh, bukankah kamu juga akan makan bersamaku!?"
+0000000000000,プロデューサー,"えっ
+そういうことだったのか！？",Eh! Jadi karena itu kamu pesan sebanyak itu!?
+2023004110071,雛菜＆プロデューサー,………………,………………
+2023004110080,雛菜,"え～！？　だって雛菜
+一緒に甘いもの食べよ～って言ったでしょ？","Eee～!? Tapi bukankah Hinana bilang
+kita akan makan yang manis-manis bersama～?"
+2023004110090,雛菜,今日も頑張ったから～って！,Hinana sudah berusaha keras hari ini juga～!
+0000000000000,プロデューサー,"いや、確かに
+そう言ってたかもしれないが……","Tidak, kamu benar, kamu mungkin memang bilang begitu……"
+2023004110091,雛菜＆プロデューサー,………………,………………
+2023004110100,雛菜,ん～……,Hmm～……
+2023004110110,雛菜,"えっと～……
+なんだっけ？","Emm～……
+Apa tadi ya?"
+2023004110120,雛菜,"──『いろんなことに挑戦して
+雛菜の可能性を広げていこ～！』","『Mulai sekarang, ayo coba lebih banyak hal
+dan perluas cakrawalamu～!』"
+2023004110130,雛菜,"『俺も一緒に挑戦していくから！』
+……だっけ～？","『Aku juga akan menantang hal-hal itu bersamamu di sisimu!』
+……Begitu kan～?"
+2023004110140,雛菜,"この間、プロデューサーが
+そう言ったでしょ？","Waktu itu kamu bilang begitu, kan?"
+0000000000000,プロデューサー,"え？
+ああ、言ったけど……","Eh?
+Ah, aku memang bilang begitu……"
+2023004110150,雛菜,"だからまずはあんまり食べたことのない
+おやつに挑戦しようかな～って！","Makanya kupikir kita harus mencoba camilan
+yang belum pernah kita coba sebelumnya～!"
+2023004110160,雛菜,これは、そういう試み！,Ini adalah usaha baru!
+0000000000000,プロデューサー,雛菜…………,Hinana…………
+0000000000000,プロデューサー,"あれは
+そういう意味じゃなくて──……",Bukan itu maksudku──……
+2023004110170,雛菜,"でもいろんなのを
+ちょっとずつ食べたいでしょ？","Tapi kita akan makan semua manisan
+ini sedikit demi sedikit, kan?"
+2023004110180,雛菜,そのほうがいろんな味を知れるし～,Supaya kita bisa merasakan banyak rasa yang berbeda～
+2023004110190,雛菜,"ちょっとずつつまみ食いして、
+どれがいちばんしあわせか決めるの","Ayo makan sedikit dari semuanya supaya kita bisa memutuskan
+yang mana yang paling membuat kita bahagia."
+2023004110200,雛菜,甘いものも、お仕事もなんでも！,"Manisan, pekerjaan, semuanya sama saja!"
+0000000000000,プロデューサー,…………！,…………!
+2023004110210,雛菜,"だからね、プロデューサー
+雛菜に付き合ってくれるでしょ？","Makanya, Produser,
+maukah kamu tetap di sisiku?"
+2023004110220,雛菜,この先もず～っと、ね？,Sekarang dan selamanyaaa～ Ya?
+0000000000000,プロデューサー,"……はは
+そうだな","……Haha, aku mau."
+0000000000000,プロデューサー,雛菜に付き合うよ、とことん,"Ayo tetap bersama, sampai akhir."
+info,produce_events/202300411.json,,
+Translator,@imasloid/kjkj#1446,,

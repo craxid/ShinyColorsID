@@ -1,0 +1,111 @@
+id,name,text,trans
+2023004020010,雛菜,……電車、来ないね～？,……Keretanya belum datang ya～?
+0000000000000,プロデューサー,"丁度さっき一本前の電車が
+出たところみたいだから、結構待つな","Sepertinya kereta sebelumnya baru saja berangkat,
+jadi kita harus menunggu cukup lama."
+2023004020020,雛菜,そっか～……,Begitu ya～……
+2023004020030,雛菜,…………,…………
+2023004020040,雛菜,"平日の昼過ぎって
+こんなかんじなんだね～",Ternyata siang hari kerja seperti ini rasanya～
+2023004020050,雛菜,なんかいいな～……,Entah kenapa terasa enak～……
+0000000000000,プロデューサー,"…………
+今日は悪かったな、雛菜","………… Maaf soal hari ini, Hinana."
+0000000000000,プロデューサー,"学校の時間には仕事
+なるべく入れないようにしてるんだけど","Aku berusaha sebisa mungkin tidak menjadwalkan pekerjaan di jam sekolahmu,
+tapi kali ini……"
+2023004020060,雛菜,"ん～？
+いいよ～","Hmm～?
+Tidak apa-apa～"
+2023004020070,雛菜,"今日の体育持久走だもん
+あは～、雛菜だけ得した気分♡","Soalnya hari ini di olahraga ada latihan lari jarak jauh.
+Aha～, cuma Hinana yang merasa untung karena bolos♡"
+0000000000000,プロデューサー,"……こうやって学校を休むこと、
+これからも無いとは言い切れない","……Bolos sekolah seperti ini,
+tidak bisa kubilang tidak akan terjadi lagi nanti."
+0000000000000,プロデューサー,"だから学校に行ける日は
+しっかり授業受けなきゃだめだぞ？","Makanya di hari kamu bisa sekolah,
+pastikan mengikuti pelajaran dengan baik, ya?"
+2023004020080,雛菜,"へ～……？
+ん～……","Eee～……?
+Hmm～……"
+2023004020090,雛菜,"あっ！　プロデューサー
+雛菜ジュース飲みたいな～？","Ah! Produser,
+Hinana mau minum jus～?"
+0000000000000,プロデューサー,こら、話をそらすんじゃない,"Hei, jangan mengalihkan pembicaraan."
+2023004020100,雛菜,"え～、だって雛菜
+学校お休みしてお仕事なんだよ？","Eee～, tapi Hinana kan libur sekolah demi pekerjaan, lho?"
+2023004020110,雛菜,"何かしあわせ～なこと
+あっていいと思うな～！",Bukankah Hinana pantas dapat sedikit kebahagiaan hari ini～!
+0000000000000,プロデューサー,"…………
+まぁ、それもそうか……","………… Yah, ada benarnya juga……"
+2023004020120,雛菜,"やは～♡　決まり！
+雛菜どれにしようかな～……！","Yaha～♡ Sudah diputuskan!
+Hinana pilih yang mana ya～……!"
+2023004020130,雛菜,"白桃、いちご……あっ
+さくらんぼもある～！","Persik putih, stroberi……ah,
+ada ceri juga～!"
+2023004020140,雛菜,"ね、プロデューサーは
+どれがいい～？","Hei, Produser, kamu suka yang mana～?"
+0000000000000,プロデューサー,いや、俺は──……,"Tidak, aku──……"
+2023004020150,雛菜,"じゃあ雛菜が桃で～
+プロデューサーがさくらんぼね？","Kalau begitu Hinana persik～
+Produser ceri, ya?"
+0000000000000,プロデューサー,おい、雛菜……,"Hei, Hinana……"
+2023004020160,雛菜,"すみません～♡
+桃とさくらんぼのひとつずつください～","Permisi～♡
+Minta jus persik dan ceri masing-masing satu～"
+2023004020170,雛菜,あは～～～,Aha～～～
+2023004020180,雛菜,"みんなが持久走してる時間に飲むジュース
+格別だよね～～～♡","Jus yang diminum saat semua orang lagi latihan lari
+rasanya jauh lebih enakkkk～～～♡"
+0000000000000,プロデューサー,"……雛菜、
+遊びに来たわけじゃないんだからな？","……Hinana, kita ke sini bukan untuk main-main, ya?"
+2023004020190,雛菜,"ん～……、でも雛菜
+やっぱりさくらんぼがよかったかも","Hmm～……, tapi mungkin Hinana seharusnya pilih rasa ceri saja"
+0000000000000,プロデューサー,え？,Eh?
+2023004020200,雛菜,桃もおいしいんだけど～～～……,"Persik juga enak, sih～～～……"
+2023004020210,雛菜,"なんかプロデューサーのやつのほうが
+おいしそうに見える～",Tapi jusmu kelihatan lebih enak～
+0000000000000,プロデューサー,……そうか？,……Begitu?
+2023004020220,雛菜,"うん～、だから
+ね？　プロデューサー","Iya～, makanya nih? Produser"
+2023004020230,雛菜,一口、ちょうだい～～～？,Boleh minta seteguk～～～?
+2023004020240,雛菜,"──あ～
+もう終わっちゃった～……",──Ah～ Sudah habis～……
+2023004020250,雛菜,………………,………………
+2023004020260,雛菜,"ね、プロデューサー
+雛菜たちがすっごく人気になったら～","Hei, Produser, kalau Hinana dan noctchill jadi super populer～"
+2023004020270,雛菜,"こうやってジュース飲んだりとか～
+電車乗ったりとかできなくなるかな～？","Hinana jadi kepikiran, apa Hinana masih bisa minum jus seperti ini～
+Atau naik kereta～"
+0000000000000,プロデューサー,"うーん、そうだな……
+そうかもしれないな","Hmm, benar juga……
+Mungkin kamu benar."
+2023004020280,雛菜,学校でも話しかけられたりするもんね～,Soalnya di sekolah juga banyak teman yang menyapa Hinana～
+2023004020290,雛菜,"雛菜、学校の子あんまり知らないし
+『誰～？』ってなるけど……","Hinana tidak begitu kenal anak-anak sekolah,
+jadi Hinana selalu berpikir 『Siapa ya～?』……"
+0000000000000,プロデューサー,…………雛菜,…………Hinana.
+0000000000000,プロデューサー,"これからはもっと
+そういうことが増えるかもしれない",Nanti mungkin akan lebih banyak orang seperti itu.
+0000000000000,プロデューサー,だからそういう時は──……,Makanya pada saat seperti itu──……
+2023004020300,雛菜,"……とか言って、雛菜たち
+全然人気にならないかもしれないよね","……Ngomong-ngomong soal itu, Hinana dan noctchill
+mungkin saja tidak jadi sepopuler itu."
+0000000000000,プロデューサー,"えっ……
+いや、そんなことは……──","Eh……
+Tidak, bukan itu maksudku──"
+2023004020310,雛菜,"あは～
+ま、いいか～",Aha～ Ya sudahlah～
+2023004020320,雛菜,"周りが勝手に変わるだけで
+雛菜が雛菜じゃなくなるわけじゃないし","Meski orang di sekitar berubah, bukan berarti Hinana berhenti jadi Hinana."
+2023004020330,雛菜,"だけどプロデューサーは
+あんまり変わらないといいな～……",Tapi akan bagus kalau Produser tidak berubah sama sekali～……
+0000000000000,プロデューサー,…………,…………
+2023004020340,雛菜,"ね、次にここ来たら
+今度は違う味の、飲もうね～？","Hei, lain kali kita ke sini, coba rasa yang berbeda, ya～?"
+2023004020350,雛菜,"ん～……
+電車、来ないね～……","Hmm～……
+Keretanya belum datang ya～……"
+info,produce_events/202300402.json,,
+Translator,@imasloid/kjkj#1446,,
