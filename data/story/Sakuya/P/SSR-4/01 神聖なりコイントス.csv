@@ -1,0 +1,159 @@
+id,name,text,trans
+2006010010010,咲耶,──ん…………,Hmm...
+0000000000000,プロデューサー,"ははっ
+気持ちいいよなぁ……！","Haha.
+Rasanya menyenangkan sekali, ya?"
+2006010010020,咲耶,──プロデューサー,...Produser.
+0000000000000,プロデューサー,まだこんなに日が高いもんなぁ,"Matahari masih tinggi sekali saat ini, ya?"
+0000000000000,プロデューサー,"──ここまで撮影巻くなんてさ
+さすが、咲耶","Pemotretan ini selesai lebih cepat dari
+jadwal—itulah Sakuya kita."
+2006010010030,咲耶,"フフ、太陽が
+のんびりしているだけかもしれないよ","Haha, mungkin mataharinya saja yang sedang bermalas-malasan."
+2006010010040,咲耶,"すべてはスタッフの方々の力──
+私はやるべきことをやったまでさ",Ini semua berkat para staf—saya hanya melakukan tugas saya.
+0000000000000,プロデューサー,"謙遜するのはいいけど、
+疲れてるのに平気な顔するのはやめてくれよ？","Bersikap rendah hati itu bagus, tapi kenapa kau tidak
+melepaskan ketenanganmu itu saat kau lelah?"
+0000000000000,プロデューサー,"少し車で眠るといい
+時間はあるから、ちょっと遠回りして帰ろう","Sebaiknya kau tidur sebentar di mobil. Kita punya waktu
+senggang, jadi kita bisa memutar sedikit dalam perjalanan pulang."
+2006010010050,咲耶,"──おや
+プロデューサーだけドライブを楽しもうだなんて","Oho. Jadi hanya kau yang akan menikmati perjalanan
+ini, Produser."
+2006010010060,咲耶,それがレディを誘う文句かい？,Apakah itu cara yang pantas untuk mengajak seorang wanita?
+0000000000000,プロデューサー,"いや、そりゃあ他の時なら……
+でも咲耶、睡眠が足りてないんじゃないか","Yah, kalau di waktu lain, mungkin...
+Tapi kau belum cukup tidur, kan, Sakuya?"
+2006010010070,咲耶,どうかな,Entahlah.
+2006010010080,咲耶,"──だったとして
+それは私だけだろうか、プロデューサー？","Maksud saya, apakah hanya saya yang belum cukup tidur, Produser?"
+0000000000000,プロデューサー,"え、俺か？
+俺はいいよ。それに──","Hah, maksudmu aku?
+Aku baik-baik saja. Tapi kau──"
+0000000000000,プロデューサー,"咲耶、早く帰ったって台本読んだりするんだろ
+少し昼寝すると違うぞ？","Kalau kita pulang lebih awal, kau hanya akan membaca naskahmu atau semacamnya. Apakah tidur siang akan membuat banyak perbedaan?"
+2006010010090,咲耶,"──
+やれやれ、レディの心プロデューサー知らず……","...Aduh. Produser, kau benar-benar tidak mengerti
+hati seorang wanita..."
+2006010010100,咲耶,それじゃあ、こうしよう────,"Baiklah, begini caranya────"
+2006010010110,咲耶,さぁ、ここにコインがある,Saya punya koin di tangan saya.
+2006010010120,咲耶,"表ならまっすぐ事務所へ
+裏なら──","Jika gambar, kita langsung kembali ke kantor.
+Jika angka──"
+2006010010130,咲耶,海だ,ke laut.
+0000000000000,プロデューサー,"……ってそれじゃ
+表だったらドライブにもならないぞ？","...Jadi kalau gambar, kita tidak akan jalan-jalan dengan mobil?"
+2006010010140,咲耶,"余興には
+そのくらいの緊張感も必要さ────","Saat membuat pertunjukan seperti ini, perlu ada
+sedikit ketegangan di dalamnya."
+0000000000000,プロデューサー,でも……,Tapi...
+2006010010150,咲耶,"結果は
+────表","Hasilnya adalah──
+gambar."
+select,,……残念！,...Sayang sekali!
+select,,……ははっ,...Haha.
+select,,……もう一回、ダメか,"...Tidak bisakah kita mencoba
+sekali lagi?"
+0000000000000,プロデューサー,……残念！,...Sayang sekali!
+2006010010160,咲耶,"クス……
+残念だと思ってくれるのかい？","Hah...
+Apakah kau merasa kecewa?"
+0000000000000,プロデューサー,"そりゃあな……でも
+そうと決まったら咲耶を早く事務所に送り届けなきゃ","Yah, sedikit, tapi... kalau itu hasilnya, berarti
+aku harus segera mengantarmu kembali ke kantor."
+0000000000000,プロデューサー,乗ってくれ,Silakan naik.
+2006010010170,咲耶,おや────,Ah──
+2006010010180,咲耶,"せっかちな人だ
+空はまだこんなにみずみずしいというのに","Kenapa kau harus buru-buru seperti ini, padahal langit
+masih begitu cerah dan terang?"
+2006010010190,咲耶,"──
+んー……────","...
+Hmm..."
+0000000000000,プロデューサー,おーい、咲耶？,"Kau baik-baik saja, Sakuya?"
+2006010010200,咲耶,"はいはい……
+すぐに行くよ","Ya, ya...
+Kita bisa berangkat sebentar lagi."
+2006010010210,咲耶,"──まるで、
+表でよかったと思ってるみたいじゃないか","...Kau tampak benar-benar senang karena hasilnya gambar, ya."
+2006010010220,咲耶,"まぁ……
+アナタが少しでも早く休めるなら","Yah...
+Kalau itu berarti kau bisa beristirahat sedikit lebih awal, maka──"
+2006010010230,咲耶,いい目だったのかもしれないな────,Kurasa itu bukan hasil yang buruk.
+2006010010240,咲耶,お待たせ,Maaf sudah membuatmu menunggu.
+2006010010250,咲耶,行こうか────,"Ayo pergi, kalau begitu."
+0000000000000,プロデューサー,……ははっ,...Haha.
+0000000000000,プロデューサー,うーん、帰ろうってことみたいだ,"Hmm, jadi, kurasa kita pulang."
+2006010010260,咲耶,"クス
+なんだい、その言いようは","Heh.
+Kenapa kau mengatakannya seperti itu?"
+2006010010270,咲耶,"プロデューサーは表と裏、
+どっちがよかった？","Mana yang lebih kau sukai, gambar atau angka?"
+0000000000000,プロデューサー,"……えっ
+いや────","...Hah?
+Tidak, aku──"
+2006010010280,咲耶,表？,Gambar?
+0000000000000,プロデューサー,う、うん……うーん──,"Uh, um... ummm──"
+2006010010290,咲耶,裏？,Angka?
+0000000000000,プロデューサー,いや、うーん……────,"Tidak, aku, umm──"
+2006010010300,咲耶,"フフフッ……
+すまない……！","Hahaha.
+Maaf!"
+2006010010310,咲耶,"アナタがそんな可愛らしい顔を
+するなんてね","Saya hanya suka melihatmu membuat ekspresi
+lucu seperti itu, tahu?"
+0000000000000,プロデューサー,"さっ、咲耶……
+俺は──","S-Sakuya...
+Aku──"
+2006010010320,咲耶,"いいんだ、悪かったよ
+私だってわからないのさ","Jangan dipikirkan, maaf.
+Saya sendiri pun tidak yakin."
+2006010010330,咲耶,"──さぁ、コインの命令は絶対だ
+乗った乗った","Ayo, tidak ada yang bisa melawan koin.
+Naik, naik."
+0000000000000,プロデューサー,"……お、おう
+じゃあ、帰社だ","...O-Oh.
+Baiklah, kembali ke kantor."
+2006010010340,咲耶,"アナタと海を見たかった
+アナタに早く仕事を終えてもらいたい","Saya ingin pergi melihat laut bersamamu...
+Saya ingin kau menyelesaikan pekerjaanmu lebih awal..."
+2006010010350,咲耶,"わからないというか……
+どちらも、私の願いさ","Ketika saya bilang tidak yakin, maksud saya adalah...
+keduanya adalah keinginan saya."
+0000000000000,プロデューサー,……もう一回、ダメか,...Tidak bisakah kita mencoba sekali lagi?
+2006010010360,咲耶,"……
+おや……","...
+Aduh..."
+2006010010370,咲耶,"そうしたいところだけれど──
+残念ながらコイントスは神聖なものだからね","Saya ingin, tapi sayangnya, lempar koin adalah
+kegiatan yang sakral, tahu?"
+0000000000000,プロデューサー,"……そっか
+それじゃあドライブはまただ。帰ろうな！","...Begitu ya.
+Kita harus jalan-jalan lain kali, kalau begitu. Ayo pergi!"
+2006010010380,咲耶,────,────
+0000000000000,プロデューサー,"（咲耶……寝ちゃったか
+もう高速入っちゃうけど……────）","(Sakuya... sudah tertidur, ya.
+Kita akan segera masuk jalan tol...)"
+0000000000000,プロデューサー,"（──いや、下から行こう
+30分くらいは寝てられるしな）","(...Tidak, mari kita lewat jalan di bawahnya. Itu akan memberinya
+sekitar 30 menit tidur.)"
+2006010010390,咲耶,…………クスッ,...Hehe.
+0000000000000,プロデューサー,"──あれっ、咲耶……！？
+すまん、揺れちゃったか……！","──Ah, Sakuya!
+Maaf, apakah mobilnya terlalu berguncang?"
+2006010010400,咲耶,"あぁ……いいや
+何か気をきかせてくれたんじゃないかと思ってね","Ah... tidak, jangan khawatir.
+Saya hanya merasa mungkin ada seseorang yang
+melakukan sesuatu yang penuh perhatian untuk saya..."
+2006010010410,咲耶,"──私こそすまない
+もう眠るよ","Maaf.
+Saya akan kembali tidur sekarang."
+0000000000000,プロデューサー,"あ、ああ！　静かな運転じゃなくて悪いけど
+ゆっくりな……！","Ah, begitu! Maaf karena tidak menyetir dengan lebih tenang.
+Istirahatlah dengan baik!"
+2006010010420,咲耶,フフ……なんの────,Haha... Tidak perlu begitu.
+2006010010430,咲耶,"私には、
+潮騒のように聞こえるよ────","Bagi saya, suaranya terdengar seperti ombak yang pecah di
+pantai────"
+info,produce_events/200601001.json,,
+Translator,chronos,,
