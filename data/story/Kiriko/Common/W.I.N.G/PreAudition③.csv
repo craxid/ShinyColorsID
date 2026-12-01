@@ -1,0 +1,33 @@
+id,name,text,trans
+4008001000130010,霧子,"プロデューサーさん……わたし……
+笑顔でしょうか……？","Produser-san... um...
+Apakah saya... tersenyum...?"
+0000000000000,プロデューサー,"（頑張って笑おうとしてるけど……
+うまくいかないみたいだな)","(Dia berusaha keras untuk tersenyum padaku,
+tapi... dia tidak begitu berhasil.)"
+select,,"ちょっとだけ
+笑顔が硬いかもな","Sejujurnya itu
+senyum yang agak
+kaku."
+select,,大丈夫、可愛いぞ,"Jangan khawatir, 
+kamu kelihatan cantik."
+select,,"笑顔はいいけど
+無理しなくていい","Tidak apa-apa tersenyum,
+tapi jangan
+memaksakan diri."
+4008001000130020,霧子,"ほ、ほんとですか……
+でも、ステージを楽しめれば……きっと笑えますね……","B-Benarkah... tapi, kalau saya bisa bersenang-senang di atas panggung...
+Saya yakin semuanya akan baik-baik saja..."
+0000000000000,プロデューサー,（よし、自分で気づいてくれたな）,"(Baiklah, sepertinya dia menemukan jawabannya sendiri.)"
+4008001000130030,霧子,"わぁ……
+あ……ありがとうございます……！","Ah...
+T-Terima kasih...!"
+0000000000000,プロデューサー,"（顔は赤くなったけど、
+さっきより自然に笑えてるな）","(Wajahnya sedikit memerah sekarang, tapi dia tersenyum jauh
+lebih alami.)"
+4008001000130040,霧子,"……は、はい……表情より……
+パフォーマンスを……がんばります……","...I-Iya... Daripada tersenyum...
+Saya akan berusaha lebih keras... dalam penampilan saya..."
+0000000000000,プロデューサー,（しまった、落ち込ませたか……）,(Saya salah bicara. Saya membuatnya merasa tertekan...)
+info,produce_communication_cheers/400800100013.json,,
+Translator,萌え豚,,
