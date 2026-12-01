@@ -1,0 +1,75 @@
+id,name,text,trans
+3002003010010,灯織,はぁ……はぁ……,Haa... Haa...
+3002003010020,灯織,（ダメ……このステップがどうしてもできない）,"(Tidak bisa... Aku sepertinya tidak bisa menguasai bagian
+koreografi ini.)"
+3002003010030,灯織,"はぁ……頭冷やしたほうがいいかな……
+少し休憩しよう","Haa... Kurasa aku harus mendinginkan kepala sebentar...
+Aku istirahat dulu sebentar."
+3002003010040,灯織,ふぅ……,Fuh...
+3002003010050,灯織,…………,......
+3002003010060,灯織,"（……もう１回、お手本の動画を確認してみよう
+この後の練習は、もっとできないところを重点的に……）","(...Aku akan melihat video contohnya lagi.
+Sisa latihanku akan kufokuskan pada bagian yang
+belum bisa kulakukan...)"
+3002003010070,めぐる,あれ？　灯織、ダンスの練習してたの？,"Eh? Hiori, kamu lagi latihan menari?"
+3002003010080,灯織,めぐる、来てたんだ……,"Meguru, sejak kapan kamu di situ..."
+3002003010090,めぐる,うん！　今来たところだよ,Iya! Aku baru saja sampai.
+3002003010100,めぐる,"今度のイベントもあるし、
+ダンス練習しとかなくちゃね","Ada event yang akan datang, jadi kupikir aku harus
+latihan koreografinya."
+3002003010110,めぐる,灯織もだよね？,"Kamu juga latihan, Hiori?"
+3002003010120,灯織,そうだけど,Iya.
+3002003010130,めぐる,"わたしも誘ってよー！
+一緒に踊るんだし！","Ah, harusnya kamu bilang dulu～! Kita kan akan
+tampil bersama, lagipula!"
+3002003010140,灯織,暑い、離れて,Gerah. Lepaskan aku.
+3002003010150,めぐる,ちぇー,Cih～
+3002003010160,灯織,"……私、まだ練習するから
+めぐるも始めるなら、勝手に始めて","...Aku masih latihan.
+Kamu baru datang, Meguru, jadi silakan
+latihan sendiri dulu."
+3002003010170,めぐる,"灯織、今までずっと練習してたんじゃないの？
+あんまり無理しちゃだめだよ","Hiori, kamu latihan terus dari tadi?
+Jangan terlalu memaksakan diri."
+3002003010180,灯織,"……本番が来るまでに、
+できるだけのことをしておきたいから","...Aku ingin melakukan sebanyak yang kubisa sebelum
+event-nya tiba."
+3002003010190,灯織,"やれる努力をしないで本番を迎えるなんて
+私は、絶対に嫌","Aku tidak mau tampil tanpa mencurahkan
+seluruh usahaku."
+3002003010200,めぐる,"灯織がすっごく頑張ってるの、
+わたしは知ってるけどな","Aku tahu kamu sudah bekerja keras sekali, Hiori."
+3002003010210,灯織,"努力していたって
+結果が伴わなければ意味ないから","Kalau semua usaha yang kucurahkan ini tidak membuahkan
+hasil, semuanya sia-sia."
+3002003010220,めぐる,灯織は、今のままでもすごいんだけどな,"Padahal menurutku kamu sudah hebat, lho."
+3002003010230,灯織,"（そんなことない……
+むしろ、私がめぐるの足を引っ張ってるのに……）","(Tidak benar...
+Justru aku yang menghambat Meguru dengan keadaanku sekarang...)"
+3002003010240,灯織,"（でも……このままひとりで闇雲に練習していても
+何も変わらない……）","(Tapi... Kalau aku terus latihan sendiri tanpa arah,
+tidak akan ada yang berubah...)"
+3002003010250,灯織,……,......
+3002003010260,めぐる,灯織？,Hiori?
+3002003010270,灯織,"……めぐる
+その、時間があったらでいいんだけど……","...Meguru.
+Kalau kamu ada waktu..."
+3002003010280,めぐる,うん？,Hm?
+3002003010290,灯織,私に、ダンスを教えて……,Aku mau kamu mengajariku koreografinya...
+3002003010300,めぐる,え！？,Eh!?
+3002003010310,灯織,……嫌なら、別にいいけど,...Tidak apa-apa kalau kamu tidak mau.
+3002003010320,めぐる,"ううん！　そんなことない！
+すっごーく嬉しい！","Nggak! Bukan begitu!
+Aku senaaang sekali!"
+3002003010330,灯織,……なんで喜ぶの？,...Kenapa itu membuatmu senang?
+3002003010340,めぐる,"そりゃ、喜ぶよ
+だって、仲間だーって感じがするし！","Ya jelas aku senang.
+Soalnya, rasanya kita ini seperti teman dekat!"
+3002003010350,灯織,そういうものかな……,"Begitu, ya..."
+3002003010360,めぐる,そういうものだよ！,Memang begitu!
+3002003010370,灯織,"……そっか……
+とにかく、しばらくよろしく","......Begitu, ya...
+Pokoknya, aku minta bantuanmu, ya."
+3002003010380,めぐる,うん！　楽しくやろうね！,Oke! Ayo kita bersenang-senang!
+info,produce_events/300200301.json,
+Translator,crazz,

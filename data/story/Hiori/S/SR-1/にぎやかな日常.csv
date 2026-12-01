@@ -1,0 +1,66 @@
+id,name,text,trans
+3002003030010,灯織,……もうすぐ本番、か……,"......Sebentar lagi pertunjukannya mulai, ya..."
+3002003030020,灯織,"（……変だな
+いつもはこんなに緊張しないのに……）","(...Aneh.
+Biasanya aku tidak segugup ini...)"
+3002003030030,めぐる,灯織！,Hiori!
+3002003030040,灯織,めぐる……,Meguru...
+3002003030050,めぐる,緊張してるみたいだね……,Kamu kelihatan gugup...
+3002003030060,灯織,……まぁ、ちょっとだけね,"......Yah, sedikit saja."
+3002003030070,めぐる,"あんまり気負いすぎちゃダメだよ
+手、ぎゅってして……","Jangan terlalu tegang begitu.
+Pegang tanganku..."
+3002003030080,灯織,だからそういうの、別に……,"Sudah kubilang, aku tidak terlalu suka dipegang-pe..."
+3002003030090,灯織,……めぐる？,......Meguru?
+3002003030100,めぐる,"……ねぇ、灯織
+もう少しこうしていよう","...Eh, Hiori.
+Aku mau pegang tanganmu sebentar lagi saja."
+3002003030110,めぐる,"えへへ……実は、わたしも緊張してるんだ
+どうしてだろうね……","Ehehe... Sebenarnya aku juga gugup.
+Kenapa, ya..."
+3002003030120,灯織,……めぐるも、そんな顔するんだ,"......Ternyata kamu juga bisa gugup, ya."
+3002003030130,めぐる,"わたしも驚いてるんだけどね
+ちょっと、今日は特別みたい……","Aku juga kaget, sih.
+Hari ini rasanya agak beda..."
+3002003030140,灯織,そっか……,"Begitu, ya..."
+3002003030150,めぐる,"えへへ……
+ね、一緒に深呼吸しよっか","Ehehe...
+Eh, ayo kita tarik napas dalam-dalam bareng."
+3002003030160,灯織,……うん,......Oke.
+3002003030170,めぐる,"……はぁっ
+うん、これでちょっとは落ち着いたかな？","...Haaaaah.
+Gimana, sudah agak tenang?"
+3002003030180,灯織,……うん、かなり落ち着いたかも,"......Iya, rasanya sudah jauh lebih tenang."
+3002003030190,めぐる,……,......
+3002003030200,灯織,……,......
+3002003030210,めぐる,"えへへ……なんか、こういう雰囲気ってあんまりないから
+ちょっと調子狂っちゃうね","Ehehe... Biasanya aku tidak seperti ini.
+Tadi aku sempat agak melenceng."
+3002003030220,灯織,"それはこっちのセリフ
+めぐるは、にぎやかじゃないと……なんか嫌","Itu harusnya kata-kataku.
+Aku agak tidak suka kalau kamu tidak ceria."
+3002003030230,めぐる,えーいつもは嫌がるのに,"Ehh, padahal kamu juga tidak suka aku ceria."
+3002003030240,めぐる,……って、もうすぐ出番だね,"......Ah, sebentar lagi giliran kita."
+3002003030250,めぐる,"大丈夫だよ
+灯織は、今日まですごく頑張ってきたもん","Kamu pasti bisa.
+Kamu sudah berlatih keras sekali untuk pertunjukan ini."
+3002003030260,灯織,……めぐるもね,"......Kamu juga, Meguru."
+3002003030270,めぐる,えへへ……そっか、じゃあ大丈夫だね,"Ehehe... Kalau begitu, pasti baik-baik saja."
+3002003030280,灯織,……行こう、めぐる,"......Ayo pergi, Meguru."
+3002003030290,めぐる,うん！,Oke!
+3002003030291,めぐる&灯織,ありがとうございました！,Terima kasih banyak!
+3002003030300,灯織,……ふぅ,......Fuh.
+3002003030310,めぐる,灯織～！　すごいね！　完璧だったね！,Hiori～! Keren banget! Kamu sempurna!
+3002003030320,灯織,別に……そこまでじゃないでしょ,Tidak juga... Tidak sampai segitunya.
+3002003030330,灯織,"でも……
+今までで、１番うまくいったのはたしかだと思う","Tapi...
+Kurasa itu memang penampilanku yang paling bagus
+sejauh ini."
+3002003030340,めぐる,……そっか！　おめでとう！,......Begitu ya! Selamat!
+3002003030350,灯織,ちょ、ちょっと……！　抱きつかないでって……！,Be-Berhenti...! Sudah kubilang jangan memelukku!
+3002003030360,めぐる,えへへ,Ehehe.
+3002003030370,灯織,"……にぎやかなほうがいいとは言ったけど、
+やっぱり、もう少し静かにして！","...Aku memang bilang lebih suka kamu yang ceria,
+tapi tolong tenanglah sedikit!"
+info,produce_events/300200303.json,
+Translator,crazz,
