@@ -1,0 +1,29 @@
+id,name,text,trans
+6001002030010,真乃,"私は、プロデューサーさんを信じています
+それは、最初から今まで、ずっと変わりません","Aku... selalu percaya padamu, Produser.
+Dari awal sampai sekarang,
+itu tidak akan berubah..."
+6001002030020,真乃,"だから、プロデューサーさんが信じているものなら、
+信じられるんです","Makanya, kalau itu sesuatu yang kamu percayai,
+aku juga bisa mempercayainya...!"
+6001002030030,真乃,"……たまに、
+自信がなくなっちゃう時もあるんですけど──……","...Kadang ada saatnya aku kehilangan percaya diri
+juga sih, tapi──......"
+6001002030040,真乃,"でも……
+プロデューサーさんが信じてくれる私を、私は信じます",Aku akan percaya pada diriku yang selalu kamu percayai.
+6001002030050,真乃,"──私、頑張りますっ
+頑張ってみせますよ、むんっ","──Aku bakal berusaha...!
+Aku bakal menunjukkan penampilan terbaikku hari ini! Mun!"
+0000000000000,プロデューサー,──ああ、信じてるよ真乃,"──Iya, aku percaya padamu, Mano."
+0000000000000,プロデューサー,"真乃は絶対、
+お客さんがめいっぱい楽しんでくれる感謝祭を作れる","Aku yakin kamu pasti bisa menciptakan
+acara syukuran yang penontonnya bisa menikmati
+sepenuhnya."
+6001002030060,真乃,"──はいっ
+ありがとうございます","──Iya...!
+Terima kasih banyak...!"
+6001002030070,真乃,"プロデューサーさん、私がしっかり飛んでいるところ──
+見守っていてくださいね……っ","Produser, tolong awasi aku saat aku terbang
+dengan mantap, ya...?"
+info,produce_events/600100203.json,
+Translator,bike,

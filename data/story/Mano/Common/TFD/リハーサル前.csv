@@ -1,0 +1,20 @@
+id,name,text,trans
+6001002010010,真乃,たい焼き……,Taiyaki...
+0000000000000,プロデューサー,"真乃、どうした……？
+リハーサルが終わったら、また買ってこようか？","Mano, kenapa...?
+Mau kubelikan satu habis gladi bersih nanti?"
+6001002010020,真乃,"あ、いえっ
+そうじゃないんですっ","Ah, bukan...
+Bukan begitu..."
+6001002010030,真乃,"プロデューサーさんの応援の形だなって、
+思い出していて──……","Aku cuma teringat itu salah satu caramu
+menyemangatiku──......"
+6001002010040,真乃,"……背中を押してもらえた気がしているんです
+だから──","...Aku merasa kamu sudah membantuku melangkah maju sampai sekarang
+dengan hal-hal seperti itu.
+Makanya──"
+6001002010050,真乃,"精一杯、やってみますね
+プロデューサーさん","Aku bakal berusaha sebaik mungkin ya,
+Produser."
+info,produce_events/600100201.json,
+Translator,bike,
