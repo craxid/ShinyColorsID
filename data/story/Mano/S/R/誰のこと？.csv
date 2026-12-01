@@ -1,0 +1,75 @@
+id,name,text,trans
+3001002020010,めぐる,"えへへ……真乃と一緒のオフ
+うれしいな！","Ehehe! Aku senang sekali bisa menghabiskan hari libur
+bersamamu, Mano!"
+3001002020020,真乃,うん、私もめぐるちゃんが誘ってくれて、うれしいっ,"Iya, aku juga senang kamu mengajakku, Meguru."
+3001002020030,めぐる,"さーって、真乃
+どこへ行こうかー？","Baiklah, Mano.
+Kita mau pergi ke mana?"
+3001002020040,真乃,"めぐるちゃんは
+どこか見たいお店とかある？","Meguru, ada toko yang
+kamu ingin kunjungi?"
+3001002020050,めぐる,そうだな～、雑貨屋さんとか見たいかな,"Hmm... Aku ingin melihat toko serba ada,
+sepertinya."
+3001002020060,真乃,"雑貨屋さんなら、この先にかわいいお店があるよ
+格好いいのがよかったら、あのお店とか……","Kalau toko serba ada, di depan sana ada yang lucu.
+Kalau yang keren, mungkin toko yang itu..."
+3001002020070,めぐる,へぇっ、詳しいんだね！,"Hee, kamu tahu banyak, ya!"
+3001002020080,真乃,うん、この辺はよく来るから,"Iya, aku sering datang ke daerah sini."
+3001002020090,めぐる,"真乃って公園が好きってイメージだったけど
+こういうところも来るんだ？","Kesanmu itu seperti orang yang suka taman, tapi
+ternyata kamu juga datang ke tempat seperti ini, ya?"
+3001002020100,真乃,お散歩が好きだから、あちこち見て回るの,"Aku suka jalan-jalan, jadi aku berkeliling melihat
+berbagai tempat."
+3001002020110,真乃,外にいるといろんな風景が見れて、とっても楽しいんだ,"Di luar ada banyak pemandangan yang bisa dilihat,
+jadi sangat menyenangkan."
+3001002020120,真乃,"例えばこんなふうにゆっくり周りを見渡すとね
+……ほわっ","Misalnya, bisa memandang sekeliling dengan santai
+seperti yang kita lakukan sekarang... Howa."
+3001002020130,真乃,あの鳥さんがこんな都心に……,Burung itu ada di tengah kota seperti ini...
+3001002020140,めぐる,"真乃？
+まって、どこ行くの？","Mano?
+Tunggu, kamu mau ke mana?"
+3001002020150,めぐる,"前を見て歩かないと危ないよ
+どうしたの、真乃？","Berbahaya kalau berjalan tanpa melihat ke depan.
+Ada apa denganmu, Mano?"
+3001002020160,真乃,"ほわっ、ごめん
+あそこの電柱に珍しい鳥さんがいたから、つい……","Howa, maaf.
+Di tiang telepon di sana ada burung langka, jadi aku refleks..."
+3001002020170,めぐる,"あ、本当だ、鳥がいるね
+この辺では珍しい鳥なの？","Oh, benar, ada burungnya.
+Burung itu langka di daerah sini?"
+3001002020180,真乃,うん、いつもはね、山のほうに棲んでるんだよっ,"Iya. Biasanya mereka tinggal di pegunungan, lho."
+3001002020190,めぐる,"へえ～！
+……よかったね、珍しい子が見れて！","Hee!
+...Senangnya bisa melihatnya di sini!"
+3001002020200,真乃,"うんっ
+あの羽のモフモフ、かわいいなぁ……","Iya.
+Sayapnya yang mengembang itu lucu sekali..."
+3001002020210,めぐる,うんうん、モッフモフだよね,"Iya iya, mengembang sekali, ya."
+3001002020220,真乃,"……ふふ、そうだよね
+モフモフやわらかそうだなぁ……ほわぁ～","Fufu, iya kan.
+Kelihatannya lembut dan mengembang... Howaa～"
+3001002020230,めぐる,……かっわいい～！,...Lucu sekalii...!
+3001002020240,真乃,"ほわっ！？　ど、どうしたの、めぐるちゃんっ？
+急に抱き付いて？","Howa!? A-Ada apa, Meguru?
+Kamu tiba-tiba memelukku."
+3001002020250,めぐる,ほわほわしてて、ほんっとーにかわいいんだから！,"Kamu lembut dan benar-benar lucu sekali, sih!"
+3001002020260,真乃,"えっ……あ、あれ？
+鳥さんのこと……だよね？","Eh? E-Eh?
+Yang kamu maksud burungnya, kan?"
+3001002020270,めぐる,"鳥もだけど鳥もだけど！
+もうっ、かわいいなあっ！","Burungnya juga, burungnya juga!
+Aduh, lucu sekali!"
+3001002020280,真乃,"ううっ、そんなに強くしたら……
+く、くるしいよぉ～","Uuh... Kalau kamu memelukku sekuat itu...
+S-Sesak rasanya～"
+3001002020290,めぐる,"真乃がかわいいから、仕方ないの！
+もうちょ～っと我慢してね！","Habis kamu lucu sekali, tidak bisa ditahan!
+Tahan sebentar lagi, ya!"
+3001002020300,真乃,"ほわっ
+かわいいって、私のことなの～？","Howa...
+Yang lucu itu maksudnya aku～?"
+3001002020310,めぐる,気が付くのが遅いよ～！,"Kamu baru sadar sekarang, ya～!"
+info,produce_events/300100202.json,
+Translator,https://pastebin.com/0vYsnz1e,
