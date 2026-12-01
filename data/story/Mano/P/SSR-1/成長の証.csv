@@ -3,7 +3,7 @@ id,name,text,trans
 もう遅いぞ？","Hah? Masih di sini, Mano?
 Sudah malam, lho."
 2001004030010,真乃,"あ、プロデューサーさん……
-ほわっ、もうこんな時間だったんですね","Oh, Produser...
+ほわっ、もうこんな時間だったんですね","Oh, Produser-san...
 Howa... sudah semalam ini?"
 0000000000000,プロデューサー,"写真を見てたんだ？
 それは……この間撮った、宣材写真か","Kamu sedang melihat foto-foto itu?
@@ -68,7 +68,7 @@ jenis senyum menular yang akan membuat siapa pun
 yang melihatnya merasa rileks."
 2001004030120,真乃,"ほわ……もしそうなってくれるならすごくうれしいですっ
 ありがとうございます、プロデューサーさん","Howa... kalau memang punya kekuatan itu, itu akan membuatku
-sangat senang. Terima kasih, Produser."
+sangat senang. Terima kasih, Produser-san."
 2001004030130,真乃,"……あの、
 この写真、私がもらっても良いですか？","......Ehm, bolehkah aku memiliki foto ini?"
 0000000000000,プロデューサー,いいよ。写真のデータは残ってるしね,Tentu. Lagipula kita masih punya salinan digitalnya.
@@ -78,7 +78,7 @@ sangat senang. Terima kasih, Produser."
 Kalau tidak keberatan, maukah kamu..."
 0000000000000,プロデューサー,え……俺にくれるのか？,Hah... kamu memberikannya kepadaku?
 2001004030160,真乃,"はい、いつも頑張ってくれて、
-大変そうなプロデューサーさんが……","Iya. Kamu selalu bekerja sangat keras, Produser.
+大変そうなプロデューサーさんが……","Iya. Kamu selalu bekerja sangat keras, Produser-san.
 Sepertinya melelahkan, jadi..."
 2001004030170,真乃,少しでも笑顔になってくれたらって思って……,"Ini tidak seberapa, tapi kalau ini bisa membuat
 wajahmu tersenyum..."
@@ -164,6 +164,6 @@ Karena aku yakin kamu akan terus bertumbuh."
 どこまでも頑張れそうです","Selama ada kamu bersamaku... rasanya tidak ada batas untuk
 ke mana kita bisa pergi."
 2001004030360,真乃,"ありがとうございます
-プロデューサーさんっ","Terima kasih banyak, Produser."
+プロデューサーさんっ","Terima kasih banyak, Produser-san."
 info,produce_events/200100403.json,
 Translator,Pluie,

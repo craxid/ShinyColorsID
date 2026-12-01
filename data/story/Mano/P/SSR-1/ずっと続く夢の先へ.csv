@@ -2,7 +2,7 @@ id,name,text,trans
 2001004110010,真乃,……ん,......Hmm.
 0000000000000,プロデューサー,起きたか、真乃,"Kamu sudah bangun, Mano?"
 2001004110020,真乃,"プロデューサーさん……？
-あれ、私……","Produser...?
+あれ、私……","Produser-san...?
 Hah, sejak kapan aku..."
 2001004110030,真乃,"ほわわっ！
 す、すみません……いつのまにか寝ちゃってて……","Howawa!
@@ -31,8 +31,8 @@ Aku bersenang-senang setiap hari."
 0000000000000,プロデューサー,ん？　どんな夢？,Hm? Mimpi seperti apa?
 2001004110110,真乃,えっと……私が、ライブに出る夢です,Ehm... itu mimpi tentang konser live.
 2001004110120,真乃,"灯織ちゃんやめぐるちゃんと、おっきなステージに立って
-すごく遠くまでお客さんがいて……みんな笑顔でした","Aku berada di panggung besar, bersama Hiori dan
-Meguru. Ada banyak orang yang menonton, sejauh
+すごく遠くまでお客さんがいて……みんな笑顔でした","Aku berada di panggung besar, bersama Hiori-chan dan
+Meguru-chan. Ada banyak orang yang menonton, sejauh
 mata memandang... dan mereka semua tersenyum."
 0000000000000,プロデューサー,"そうか
 いい夢だったんだな",Begitu ya. Itu pasti mimpi yang indah.
@@ -75,7 +75,7 @@ untuk mimpi-mimpi baru?"
 プロデューサーさんがいてくれたからです","Alasan mimpi-mimpi itu terwujud...
 adalah karena kamu ada di sana bersamaku."
 2001004110220,真乃,"プロデューサーさん……
-これからも、私と一緒にいてください","Produser...
+これからも、私と一緒にいてください","Produser-san...
 Tetaplah bersamaku."
 0000000000000,プロデューサー,"うん、当然そのつもりだよ
 一緒に夢を叶えていこう","Tentu saja. Aku tidak akan ke mana-mana.
@@ -84,6 +84,6 @@ Ayo terus mewujudkan mimpi bersama."
 次の夢も、その次の夢も","Iya! Mimpi berikutnya, lalu mimpi sesudahnya!"
 2001004110240,真乃,"ずっとプロデューサーさんと一緒に
 叶えていきたいです……","Aku ingin mewujudkan semuanya bersamamu,
-Produser!"
+Produser-san!"
 info,produce_events/200100411.json,
 Translator,Pluie,
