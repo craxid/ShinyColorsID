@@ -7,7 +7,7 @@ Berdasarkan proyek ShinyColorsEng (https://github.com/snowyivu/ShinyColors) kary
 ## Cara pasang
 
 1. Pasang ekstensi Tampermonkey di browser (di Android bisa pakai Firefox atau Kiwi Browser).
-2. Buka https://craxid.github.io/ShinyColorsID/ShinyColors.user.js dan Tampermonkey akan menawarkan pemasangan script.
+2. Buka https://hxa.my.id/ShinyColorsID/ShinyColors.user.js dan Tampermonkey akan menawarkan pemasangan script.
 3. Muat ulang halaman game. Patch aktif otomatis.
 4. Bila sebelumnya pernah bermain tanpa patch, bersihkan cache dan cookie situs game supaya file Jepang lama hilang. Pastikan akun sudah terikat ke akun enza/Bandai Namco sebelum membersihkan cookie, karena cookie yang terhapus bisa menghilangkan akses akun tamu.
 
