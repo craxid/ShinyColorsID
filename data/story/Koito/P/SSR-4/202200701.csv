@@ -1,0 +1,166 @@
+id,name,text,trans
+0000000000000,教師,"────夏休みに入るわけだが
+みんな気を緩めて羽目を外さないように","──Liburan musim panas hampir tiba. Kuharap kalian
+semua bisa menggunakan waktu ini untuk bersantai dan melepas penat."
+0000000000000,教師,"課題はもちろん自主学習を進めるんだぞ
+今からしっかり将来を見据えて──……","Tapi jangan lupa kalian memiliki tugas musim panas 
+untuk diselesaikan. Mulai sekarang, kalian harus berpikir dengan hati-hati 
+tentang masa depan kalian──!"
+2022007010010,小糸,…………,......
+2022007010020,小糸,…………はぁ……はぁ……,......*teguk*...*teguk*.......
+2022007010030,小糸,…………！,...!
+2022007010040,小糸,……ん……ん……,...*teguk*...*teguk*...
+2022007010050,小糸,──ぷはぁ…………！,─Puah...!
+0000000000000,プロデューサー,"はは、いい飲みっぷりだな
+小糸","Tetap terhidrasi, 
+Koito?"
+2022007010060,小糸,"あ……
+ぷ、プロデューサーさん……！","Ah...
+P-Produser-san...!"
+2022007010070,小糸,"す、すみません
+走ってきたから……","M-Maaf...
+Aku berlari ke sini..."
+0000000000000,プロデューサー,"いいよ、外、暑かっただろ？
+走って来なくてもよかったのに","Tidak apa-apa. Tapi, di luar panas, ya?
+Kamu tidak perlu berlari."
+2022007010080,小糸,は、はい……,I-Iya...
+2022007010090,小糸,"でも……なんだか
+居ても立っても居られなくて","Tapi entah kenapa aku...
+benar-benar tidak bisa diam."
+0000000000000,プロデューサー,……？,...?
+2022007010100,小糸,この夏休みは、色々な挑戦をしようって……,Aku benar-benar ingin menantang diriku sendiri di liburan musim panas ini...
+2022007010110,小糸,"少し前からプロデューサーさんも
+言ってくれたじゃないですか","Bukankah kita sudah membicarakannya sebelumnya, 
+Produser-san?"
+0000000000000,プロデューサー,"ああ
+だから今日はその予定を立てようって話だったろ？","Benar. 
+Kita menyebutkan membuat jadwal semacam itu?"
+2022007010120,小糸,"は、はい……！
+わたしも早く……予定が立てたくて","I-Iya...!
+Aku ingin membuatnya sesegera mungkin."
+2022007010130,小糸,"もう、夏休みも始まっちゃうって
+……そう思ったら…………","Aku tahu liburan musim panas belum tiba tapi...
+aku tidak bisa berhenti memikirkannya..."
+0000000000000,プロデューサー,"はは……そうか
+うん、やる気十分って感じだな","Haha, begitu, ya?
+Ada yang termotivasi, nih."
+2022007010140,小糸,あ、当たり前じゃないですか……！,I-Itu sudah pasti...!
+0000000000000,プロデューサー,"よし、それじゃあ具体的なことを話そう
+小糸たちは夏休み、いつからだっけ？","Baiklah kalau begitu, mari kita bicara rinciannya. 
+Kapan liburan musim panasmu resmi dimulai?"
+2022007010150,小糸,え、えっと……,C-Coba kuingat...
+2022007010160,小糸,"再来週からです
+夏期講習の予定表とかも、持ってきました！","Mulai dua minggu dari sekarang. 
+Aku juga membawa jadwal kelas musim panasku!"
+0000000000000,プロデューサー,"おお、準備がいいな
+助かるよ","Wah, kamu siap sekali!
+Kerja bagus."
+2022007010170,小糸,"お仕事の予定とかが……もしも入ったら
+少しは調整できると思います","Berdasarkan jadwal kerja kita...
+Kurasa kita bisa membuat beberapa penyesuaian!"
+2022007010180,小糸,"お、お母さんとも
+相談しなきゃですけど……","Oh, tapi...
+Aku harus memeriksanya dengan ibuku dulu..."
+0000000000000,プロデューサー,"……うん
+そうだな","Tentu saja,
+seharusnya begitu."
+0000000000000,プロデューサー,しっかり相談して決めよう,Kita akan membicarakannya dengannya sebelum memutuskan apa pun.
+0000000000000,プロデューサー,"かなり忙しい夏休みになりそうだけど
+小糸、大丈夫か？","Namun ini akan menjadi musim panas yang padat...
+Apa benar tidak apa-apa, Koito?"
+2022007010190,小糸,"……！
+あ、当たり前じゃないですか……！","...!
+I-Itu sudah pasti...!"
+2022007010200,小糸,ぜ、全然余裕ですよ……！,"Ini bukan hal yang tidak bisa kuatasi, kok...!"
+0000000000000,プロデューサー,"はは……！
+────それじゃあ","Ahaha...!
+──Baiklah kalau begitu..."
+select,,"どんな挑戦を
+しようか","Hm... tantangan seperti
+apa..."
+select,,"実は番組の
+オファーが来てる","Sebenarnya, tawaran acara TV 
+sudah datang..."
+select,,"オーディションを
+たくさん受けよう","Mungkin beberapa 
+audisi lagi..."
+2022007010210,小糸,"え……えっと……
+どんなっていうのは……","U-Um...
+Yah, coba kupikir..."
+2022007010220,小糸,"れ、レッスンをたくさん受けて
+もっと色々できるようになって……","L-Latihan itu wajib, 
+tapi aku berpikir lebih dari itu saja..."
+2022007010230,小糸,"お、オーディションとかも受けて
+……それで、新しいお仕事もできたら","A-Audisi juga...
+Tapi aku ingin mencoba jenis pekerjaan yang benar-benar baru juga..."
+2022007010240,小糸,一番いいんですけど……,Mungkin itu yang terbaik...
+2022007010250,小糸,"ぷ、プロデューサーさんは
+どう思いますか……？","Apa pendapatmu, 
+Produser-san...?"
+0000000000000,プロデューサー,"うん、小糸の言った通り
+スキルアップをしつつ、オーディションも受けて","Bagus sekali, Koito. Kita pasti bisa meningkatkan kemampuanmu 
+dengan melakukan lebih banyak audisi."
+0000000000000,プロデューサー,"新しい仕事に取り組めるといいな
+やっぱり、経験することで得られる物は多いと思うし","Tapi kamu bisa mendapatkan banyak pengalaman yang dibutuhkan 
+dengan menangani jenis pekerjaan baru."
+0000000000000,プロデューサー,"その中でまた新しいチャンスや発見が
+あるかもしれない","Tidak ada yang tahu, kita mungkin menemukan lebih banyak
+kesempatan dalam prosesnya."
+2022007010260,小糸,"……！
+そ、そうですよね……！","...!
+B-Benar...!"
+2022007010270,小糸,"よーし
+やるぞー……！","Baiklah, 
+Ayo lakukan ini...!"
+2022007010280,小糸,"え……
+そ、そうなんですか……！","Eh...
+B-Benarkah...?!"
+0000000000000,プロデューサー,"夏休みの教育特番でさ
+うちの事務所から誰か……ってことだったんだけど","Ini adalah acara spesial pendidikan bertema liburan musim panas. 
+Mereka ingin seseorang dari kantor kita untuk ambil bagian."
+0000000000000,プロデューサー,"小糸にやってもらえないかと
+思っていたんだ","Aku berharap kamulah yang melakukannya, 
+Koito. "
+2022007010290,小糸,"…………！
+わ、わたしでいいんですか……？","......!
+A-Apa kamu memilihku...?"
+0000000000000,プロデューサー,"ああ、予定がわかってから伝えようと思っていたんだけど
+……このスケジュールなら、大丈夫そうだ","Benar. Aku berencana memberitahumu setelah aku tahu 
+jadwalmu. Setelah melihatnya sekarang, itu akan berjalan
+baik. "
+0000000000000,プロデューサー,"どうだ？
+やってみないか","Bagaimana menurutmu? 
+Mau mencobanya?"
+2022007010300,小糸,"は、はい……！
+やります、わたし……！","I-Iya...!
+Akan kuberikan segalanya...!"
+0000000000000,プロデューサー,"はは、その意気だ！
+まずはひとつめの挑戦、決まりだな！","Ahaha, itu semangatnya! 
+Kalau begitu tantangan pertama kita sudah diputuskan!"
+2022007010310,小糸,はい……！,I-Iya...!
+0000000000000,プロデューサー,"小糸に合いそうなもの、もういくつか
+ピックアップはしてるんだ","Aku sudah memilih beberapa yang mungkin cocok untukmu, 
+Koito."
+2022007010320,小糸,"……！
+そ、そうなんですか","...!
+S-Sudah...?"
+0000000000000,プロデューサー,"ああ、そこから何か仕事に繋がれば
+もちろんいいし、もしそうじゃなくても","Benar, itu mungkin mengarah pada lebih banyak kesempatan 
+di masa depan. Tapi meski tidak..."
+0000000000000,プロデューサー,"オーディションを目標に取り組むことが
+良い経験になると思う","Mengambil bagian akan memberikan pengalaman 
+berharga, kok. "
+2022007010330,小糸,そ、そうですよね……！,B-Benar...!
+2022007010340,小糸,"わ、わたしできるだけたくさん
+受けたいと思います！","A-Aku ingin mengambil sebanyak 
+yang aku bisa!"
+2022007010350,小糸,"ど、どういうのがあるか
+見せてください……！","T-Tidak peduli jenisnya, 
+Aku ingin mencobanya...!"
+0000000000000,プロデューサー,"はは、うん
+わかった","Baiklah,
+dimengerti."
+0000000000000,プロデューサー,資料、プリントしてくるよ,Akan kusiapkan materinya. 
+2022007010360,小糸,はい……！,Baik...!
+info,produce_events/202200701.json,,
+Translator,pyon,,

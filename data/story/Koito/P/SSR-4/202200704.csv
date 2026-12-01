@@ -1,0 +1,146 @@
+id,name,text,trans
+0000000000000,塾講師,いいかー,Begini menurutku──
+0000000000000,塾講師,"この夏休みにしっかりやった人と
+そうでない人は大きな差がつくんだ","Ada kesenjangan yang jelas antara mereka yang melanjutkan
+belajar mereka selama musim panas dan mereka yang tidak."
+0000000000000,塾講師,"志望校が決まっている人もいない人も
+この夏から真剣に取り組めばきっと","Terlepas dari apakah kamu sudah memutuskan tujuan masa depanmu
+atau belum, jika kamu terus bekerja keras selama 
+musim panas..."
+0000000000000,塾講師,どんな高い目標も──……,Tujuan apa pun seharusnya berada dalam jangkauanmu...
+2022007040010,小糸,…………,......
+2022007040020,小糸,……高い、目標……,...Tujuan masa depanku......
+0000000000000,教師,"課題はもちろん自主学習を進めるんだぞ
+今からしっかり将来を見据えて──……","Mulai sekarang, kamu harus berpikir dengan hati-hati tentang
+masa depanmu──...!"
+2022007040030,小糸,この夏休みは、色々な挑戦をしようって……,"Musim panas ini, aku benar-benar ingin memaksakan diriku..."
+0000000000000,子役,"えー、違うよ
+小糸ちゃんはアイドルだもん","Kamu salah!!!
+Karena Koito-chan adalah seorang idol! "
+0000000000000,子役,もうなりたいものになってるんじゃないの？,Bukankah itu berarti kamu sudah menjadi apa yang kamu inginkan?
+2022007040040,小糸,…………,......
+2022007040050,小糸,プロデューサーさん、お待たせしました……！,"Produser-san, terima kasih sudah menunggu...!"
+0000000000000,プロデューサー,"おう、小糸
+夏期講習、お疲れ様","Oh, Koito! 
+Kerja bagus menyelesaikan kelas musim panasmu. "
+2022007040060,小糸,"すみません
+迎えに来てもらっちゃって……","M-Maaf... karena membuatmu datang sejauh ini 
+hanya untuk menjemputku..."
+0000000000000,プロデューサー,"いいんだよ
+この夏休み、小糸はすごく頑張ってくれてるからさ","Tidak apa-apa. Terutama karena kamu sudah
+bekerja sangat keras musim panas ini."
+0000000000000,プロデューサー,"このくらいしかできなくて
+むしろ申し訳ないくらいだ","Aku minta maaf hanya bisa melakukan ini saja, 
+sebenarnya aku ingin melakukan lebih banyak untukmu."
+2022007040070,小糸,そ、そんなこと……！,J-Jangan konyol..
+0000000000000,プロデューサー,"この後オーディションだし
+少しでも移動中に休んでくれ","Karena kamu memiliki audisi sebentar lagi, 
+cobalah untuk beristirahat sebanyak mungkin dalam perjalanan, oke?"
+2022007040080,小糸,"……はい
+ありがとうございます","...B-Baik...
+Terima kasih."
+2022007040090,小糸,"プロデューサーさんのお陰で夏期講習と
+オーディションやレッスンも両立できてるし","Aku hanya bisa menyeimbangkan semua audisi dan
+kelas ini berkatmu, Produser-san. "
+2022007040100,小糸,"お仕事もさせてもらって……
+わたしひとりじゃ、絶対できてないので","Aku bahkan bisa melakukan berbagai pekerjaan...
+Tidak mungkin aku bisa melakukan semua itu sendirian. "
+2022007040110,小糸,すごく、充実した毎日になってると思います,"Setiap hari sibuk, tapi sangat berharga..."
+0000000000000,プロデューサー,"そうか
+よかったよ","Begitu...
+Aku senang mendengarnya.  "
+2022007040120,小糸,"そ、そんなに結果が
+出せてる訳じゃないですけど……","Meski aku... 
+belum melihat hasil dari semua ini..."
+0000000000000,プロデューサー,"はは
+まだまだ夏はこれからだ、小糸","Ahaha yah, 
+masih banyak musim panas yang tersisa, Koito."
+0000000000000,プロデューサー,"俺がしてあげられることはそんなに多くないけど
+でも、できる限りのことはするからさ","Meski aku belum yakin apa,
+aku ingin melakukan semua yang kubisa untuk membantu."
+0000000000000,プロデューサー,一緒に、頑張っていこうな！,Jadi mari kita terus berusaha bersama!
+2022007040130,小糸,…………,......
+2022007040140,小糸,……はい,...Iya...
+0000000000000,プロデューサー,"……？
+……どうした、小糸","...?
+...Ada apa, Koito?"
+select,,"夏期講習で
+疲れたか？","Lelah karena 
+kelas musim panas?"
+select,,"オーディション、
+緊張するか？","Hanya gugup
+soal audisi?"
+select,,"スケジュール
+やっぱりきついか？","Apakah jadwalnya terlalu padat 
+setelah semua?"
+2022007040150,小糸,"あ……え、えっと
+あ、そ、そんなことないですよ！","A-Ah... u-um...
+B-Bukan seperti itu!"
+0000000000000,プロデューサー,"そうか？
+それならいいけど……","Kamu yakin?
+Tidak apa-apa kalau iya, lho..."
+0000000000000,プロデューサー,"まだ時間もあるし、
+ちょっとコンビニでも寄っていこうか","Kita punya waktu ekstra jadi...
+ bagaimana kalau kita mampir ke minimarket?"
+0000000000000,プロデューサー,"暑いし、アイスでも買ってさ
+小糸、何味がいい？","Karena cuaca panas, kita harus membeli es krim. 
+Rasa apa untukmu, Koito?"
+2022007040160,小糸,"え……何味……
+ど、どうしよう……！","U-Um... oh tidak...
+A-Apa yang harus kupilih...?!"
+0000000000000,プロデューサー,はは、まあ着いてから選ぼうか,"Ahaha, bagaimana kalau kita memikirkannya sampai kita tiba di sana?"
+2022007040170,小糸,"そ、そうですね……！
+それがいいかもしれないです","B-Baik...!
+Ide bagus......!"
+0000000000000,プロデューサー,うん、そうしよう,Ayo lakukan itu saja.
+0000000000000,プロデューサー,"大丈夫だよ
+時間はあるんだから","Karena kita punya banyak waktu,
+mari kita santai saja!"
+2022007040180,小糸,"え……
+あ、そ、そうですね","U-Um...
+K-Kurasa bisa dibilang begitu..."
+2022007040190,小糸,"わたしもそろそろ、
+いい結果を出したいですし……","Aku hanya...
+benar-benar ingin melihat hasil yang baik hari ini..."
+0000000000000,プロデューサー,"……うん
+今回のオーディションがいい結果になったら嬉しいよ","...Aku mengerti itu.
+Aku sangat berharap audisi hari ini berjalan baik."
+0000000000000,プロデューサー,"だけど、そうじゃなかったからって
+それが全く意味のないことになるわけじゃない","Namun, kuharap kamu tahu bahwa meski tidak...
+Itu tidak akan menjadi usaha yang sia-sia. "
+0000000000000,プロデューサー,"小糸が挑戦したってこととか
+そこで経験したこと、感じたこと、学んだこと","Ada pelajaran yang bisa dipetik dari setiap tantangan baru. 
+Bahwa kamu memaksakan diri untuk ikut serta adalah hal penting 
+itu sendiri, Koito."
+0000000000000,プロデューサー,全部に意味がある,Aku percaya segalanya memiliki makna.
+2022007040200,小糸,……そうですよね,"...B-Begitu, ya..."
+2022007040210,小糸,そうだったら、いいな……,A-Alangkah baiknya... untuk dipercaya...!
+2022007040220,小糸,え……,Um...
+0000000000000,プロデューサー,"収録もあってオーディションもあってレッスンもあって
+小糸は勉強も頑張ってるし","Kamu telah menyeimbangkan belajarmu di sekolah dengan
+berbagai Latihan, sesi rekaman dan bahkan
+audisi..."
+0000000000000,プロデューサー,"スケジュール、詰め込みすぎちゃったかな
+すまん","Kalau aku membuat jadwalmu terlalu padat, 
+ aku minta maaf dengan tulus. "
+2022007040230,小糸,"い、いえ……！
+そんなこと無いですよ、全然……","T-Tidak, aku...!
+Aku sama sekali tidak berpikir begitu...!"
+2022007040240,小糸,全然、余裕ですし……！,Ini benar-benar bukan masalah...!
+0000000000000,プロデューサー,"そうか？
+それならいいんだけどさ","Kamu yakin?
+Tidak apa-apa jika memang begitu perasaanmu."
+0000000000000,プロデューサー,"ちょっと欲張りすぎたかなって思ってさ
+それが、悪いことだとは思わないけど","Mungkin kali ini aku berlebihan.
+Meski, itu belum tentu hal yang buruk..."
+0000000000000,プロデューサー,"でも、ひとつひとつに
+丁寧に向き合えるようにしたいんだ","Namun, aku tidak bermaksud membebanimu. 
+Setiap pekerjaan dipilih dengan hati-hati dan dengan tujuanmu dalam
+pikiran, Koito."
+0000000000000,プロデューサー,せっかく、小糸に挑戦してもらうんだからさ,Apalagi karena kamu ingin memaksakan dirimu...
+2022007040250,小糸,"……！
+はい","...!
+I-Itu benar."
+2022007040260,小糸,そうですよね,B-Benar!
+info,produce_events/202200704.json,,
+Translator,pyon,,
