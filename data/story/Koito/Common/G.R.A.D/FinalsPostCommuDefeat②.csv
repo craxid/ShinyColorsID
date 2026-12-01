@@ -1,0 +1,31 @@
+id,name,text,trans
+6022003100010,小糸,──プロデューサーさん、ごめんなさい,"──Produser-san, maafkan aku."
+6022003100020,小糸,"や、やっぱりわたし
+だめだったみたいです……","T-Ternyata aku memang
+tidak mampu……"
+0000000000000,プロデューサー,"お疲れ様、小糸
+おしかったな","Kerja bagus, Koito.
+Sedikit lagi tadi."
+6022003100030,小糸,………………,………………
+6022003100040,小糸,"……あの、
+プロデューサーさん","……Anu,
+Produser-san."
+0000000000000,プロデューサー,うん？,Hmm?
+6022003100050,小糸,"か、帰ってから……一緒に、
+考えてもらっても、いいですか……？","S-Setelah pulang nanti…… bolehkah kita
+memikirkannya bersama-sama……?"
+6022003100060,小糸,"なりたいって思った目標に、
+近づいていくために、次は、何をするか……！","Untuk mendekati tujuan yang ingin kuraih,
+apa yang harus dilakukan selanjutnya……!"
+0000000000000,プロデューサー,…………！,…………!
+0000000000000,プロデューサー,"ああ、もちろん
+一緒に考えさせてくれ","Ah, tentu saja.
+Ayo kita pikirkan bersama."
+6022003100070,小糸,……ありがとうございます,……Terima kasih.
+0000000000000,プロデューサー,"次にどうしたらいいか、考えてさ
+……また、頑張っていこう","Sambil memikirkan langkah selanjutnya
+……ayo, terus berusaha."
+6022003100080,小糸,…………はい,…………Iya.
+6022003100090,小糸,……よろしくお願いします、プロデューサーさん,"……Mohon kerja samanya, Produser-san."
+info,produce_events/602200310.json,,
+Translator,pyon,,

@@ -1,0 +1,13 @@
+id,name,text,trans
+6022001020010,小糸,……あ、えっと……,"...Ah, ehm..."
+6022001020020,小糸,わ、わたし…………,A-aku...
+0000000000000,プロデューサー,……小糸、大丈夫か,"...Koito, kamu tidak apa-apa?"
+6022001020030,小糸,あの、わたし、何か……\n何か間違えちゃいました、かね……,"Anu, aku, apa aku... melakukan kesalahan, ya..."
+0000000000000,プロデューサー,小糸は何も間違ってないよ,Kamu tidak melakukan kesalahan.
+6022001020040,小糸,え……あ……\nそ、それなら……,Eh... ah... kalau begitu...
+6022001020050,小糸,どうして…………,Kenapa...
+0000000000000,プロデューサー,小糸は間違ってないし\n本当によく頑張ったよ,"Kamu tidak melakukan kesalahan, dan kamu sudah berusaha dengan sangat baik."
+0000000000000,プロデューサー,それを無かったことになんて\n絶対にさせないからな,Aku tidak akan pernah membiarkan seolah semua itu tidak pernah terjadi.
+6022001020060,小糸,……プロデューサーさん……,...Produser-san...
+info,produce_events/602200102.json,,
+Translator,,,

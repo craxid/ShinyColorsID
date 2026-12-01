@@ -1,0 +1,31 @@
+id,name,text,trans
+0000000000000,プロデューサー,"小糸……お疲れ様
+残念だったな","Koito…… kerja bagus.
+Sayang sekali, ya."
+6022003030010,小糸,"あ……
+ごめんなさい、プロデューサーさん","Ah……
+Maaf, Produser-san."
+6022003030020,小糸,"わ、わたし……
+全然、だめでしたね……","A-Aku……
+benar-benar gagal total, ya……"
+0000000000000,プロデューサー,"いいや、いいんだ
+謝らないでくれ","Tidak, tidak sama sekali.
+Tolong jangan minta maaf."
+0000000000000,プロデューサー,"それに、まだ終わったわけじゃない
+チャンスはある","Lagipula, ini belum berakhir.
+Masih ada kesempatan."
+6022003030030,小糸,"…………
+そう、ですよね……","…………
+Be-benar juga, ya……"
+0000000000000,プロデューサー,"だから、その前に一度
+ちゃんと話をしよう","Karena itu, sebelum mencoba lagi,
+ayo kita bicara baik-baik."
+0000000000000,プロデューサー,"小糸と話さなきゃいけないことが、
+たくさんあるんだ","Ada banyak hal
+yang ingin kubincangkan denganmu."
+6022003030040,小糸,"……！
+……はい…………","……!
+……Baik…………"
+6022003030050,小糸,……よろしくお願いします、プロデューサーさん,"……Mohon kerja samanya, Produser-san."
+info,produce_events/602200303.json,,
+Translator,pyon,,

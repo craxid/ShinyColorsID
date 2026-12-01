@@ -1,0 +1,36 @@
+id,name,text,trans
+0000000000000,プロデューサー,おはよう、小糸！,"Selamat pagi, Koito!"
+1022001000510010,小糸,"ぴぇ！？
+おおおおはようございます……！","Pyeh!?
+S-s-s-selamat pagi...!"
+0000000000000,プロデューサー,"はは、少しは慣れてきたかな
+……最近調子はどうだ？","Haha, sepertinya kamu mulai terbiasa sedikit.
+...Belakangan ini bagaimana kabarmu?"
+1022001000510020,小糸,ちょ、調子、ですか……,"K-kabarku, ya..."
+select,,"レッスンは
+楽しいか？","Apa Latihannya
+menyenangkan?"
+select,,"学校は
+楽しいか？","Apa sekolah
+menyenangkan?"
+select,,"昨日はよく
+眠れたか？","Apa kemarin kamu bisa
+tidur
+nyenyak?"
+1022001000510030,小糸,は、はい……！　えっと……！,I-iya...! Ehm...!
+1022001000510040,小糸,"す、すごく……！
+楽しいです、が、頑張ってますよ……！","S-sangat...!
+Menyenangkan, dan aku berusaha keras...!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1022001000510050,小糸,"あ、えっと……
+は、はい……！","Ah, ehm...
+I-iya...!"
+1022001000510060,小糸,"こ、この間、透ちゃんと円香ちゃんと雛菜ちゃんと
+一緒にお昼食べたんですよ……！","T-tempo hari, aku makan siang bersama Toru-chan, Madoka-chan,
+dan Hinana-chan...!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1022001000510070,小糸,あー……え、えっと……,Ah... e-ehm...
+1022001000510080,小糸,そ、そうですね……はい……,B-benar... iya...
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... gagal. Coba kalau tadi kubilang hal lain...)
+info,produce_communications/102200100051.json,,
+Translator,,,

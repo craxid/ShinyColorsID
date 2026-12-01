@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,"小糸！
+おはよう……！",Koito! Selamat pagi...!
+1022001000210010,小糸,"ぴぇ！？
+あ、え、えっと……おはようございます……","Pyeh!? Ah, e-ehm... selamat pagi..."
+0000000000000,プロデューサー,"レッスン、頑張ってるみたいだな
+トレーナーも褒めてたよ","Sepertinya kamu berusaha keras di Latihan.
+Pelatihmu juga memujimu."
+1022001000210020,小糸,え……！,Eh...!
+select,,"真面目で
+努力家だって","Katanya kamu serius
+dan pekerja
+keras."
+select,,"今度練習、
+見に行こうかな","Kapan-kapan mungkin aku akan
+datang melihatmu
+berlatih."
+select,,"みんなにも
+見習って欲しいって","Katanya dia ingin
+semua orang
+mencontohmu."
+1022001000210030,小糸,"え、えへ……
+そ、そんな……そんなことないですけど……","E-ehe...
+I-itu... tidak benar, tapi..."
+1022001000210040,小糸,こ、このくらい普通です……！,S-segini ini biasa saja...!
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1022001000210050,小糸,"え……！
+ぷ、プロデューサーさん、来るんですか……！","Eh...!
+P-Produser-san, akan datang...!?"
+1022001000210060,小糸,"あ、い、いえ……！
+べべべ別に緊張なんて、しません……！","Ah, t-tidak...!
+A-aku tidak segugup itu, kok...!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1022001000210070,小糸,あ……そ、そうですか……,Ah... b-begitukah...
+1022001000210080,小糸,"で、でも、
+みんなはちゃんと、できてますから……","T-tapi, semua orang juga melakukannya dengan baik, jadi..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... gagal. Coba kalau tadi kubilang hal lain...)
+info,produce_communications/102200100021.json,,
+Translator,,,

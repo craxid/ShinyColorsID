@@ -1,0 +1,38 @@
+id,name,text,trans
+0000000000000,プロデューサー,"小糸は確か成績優秀
+なんだよな",Koito sepertinya nilainya bagus ya.
+1022001000310010,小糸,"え……！
+ま、まあ……それなりに……！","Eh...!
+L-lumayan... segitu saja...!"
+0000000000000,プロデューサー,"新入生総代だった
+らしいじゃないか","Katanya kamu seperti bisa jadi
+perwakilan siswa baru, kan?"
+1022001000310020,小糸,"は、はい……
+い、一応……","I-iya...
+S-seadanya..."
+select,,すごいじゃないか,Hebat sekali.
+select,,"勉強が
+得意なんだな","Sepertinya belajar adalah
+kelebihanmu
+sendiri."
+select,,頑張ったんだな,"Kamu pasti
+berusaha keras."
+1022001000310030,小糸,"え、えへ……あ、いえ
+べ、別にこのくらい普通ですよ……！","E-ehe... ah, tidak.
+S-segini ini bukan hal yang luar biasa...!"
+1022001000310040,小糸,"入試も、
+か、簡単でしたから……！","Ujian masuknya juga m-mudah, jadi...!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1022001000310050,小糸,"え、ええと……
+そ、そうですね……","E-ehm... I-iya, benar..."
+1022001000310060,小糸,す、少しは……！,S-sedikit saja...!
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1022001000310070,小糸,"あ……
+い、いえ、全然……","Ah...
+T-tidak, tidak sama sekali..."
+1022001000310080,小糸,"ほ、本当に普通です……
+このくらい……","S-sungguh ini biasa saja...
+Segini ini..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... gagal. Coba kalau tadi kubilang hal lain...)
+info,produce_communications/102200100031.json,,
+Translator,,,

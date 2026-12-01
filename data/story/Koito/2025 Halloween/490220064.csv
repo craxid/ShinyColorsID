@@ -1,0 +1,33 @@
+id,name,text,trans
+0000000000000,プロデューサー,パンプキンパイの香りがするアロマなぁ──,"Hmm, aroma pai labu itu enak sekali──"
+0000000000000,プロデューサー,"（試供品、つい受け取っちゃったけど……
+いやー……珍しいよな……。季節柄ってやつか……？）","(Sampel gratis, aku terima saja tadi...
+Tapi ya... langka juga ya... Apa karena musimnya...?)"
+0000000000000,プロデューサー,"まぁでもせっかくもらったし、
+ちょっとぐらい試してみるか……！","Yah, tapi sayang kalau tidak dipakai,
+kucoba sedikit saja...!"
+0000000000000,プロデューサー,────────え？,────Eh?
+0000000000000,off,気がつくと、見知らぬ部屋の中にいた,"Saat tersadar, aku berada di sebuah ruangan asing."
+0000000000000,off,"目の前には異世界の小糸
+──どうやらまた迷い込んでしまったらしい","Di hadapanku ada Koito dari dunia lain.
+──Sepertinya aku tersesat masuk lagi."
+0000000000000,off,"脱出しようと調べた唯一の扉には鍵がかかっていて
+開けるためには番号が必要だった","Satu-satunya pintu yang kuperiksa untuk kabur ternyata terkunci,
+dan untuk membukanya diperlukan nomor kode."
+0000000000000,off,"『わたしに勝ったら、番号を教えます……！』と
+小糸は言った────","『Kalau kamu mengalahkanku, akan kuberitahu nomornya...!』
+begitu kata Koito dunia lain────"
+4902200640010,小糸,"あ、あの……ちゃんと公平なルールでの勝負なので、
+安心してもらえたら……","A-anu... ini pertandingan dengan aturan yang adil,
+jadi tenang saja..."
+0000000000000,プロデューサー,"もちろん、それは信じてるよ
+……あれ、そういえば小糸が勝った時はどうなるんだ？","Tentu, aku percaya itu.
+...Ah, ngomong-ngomong, kalau Koito yang menang bagaimana?"
+4902200640020,小糸,"……えっと、
+その時は──……","...Ehm,
+kalau itu terjadi──..."
+4902200640030,小糸,"──わ、わたしが
+ご褒美をもらいます……！",──A-aku yang akan mendapat hadiah...!
+4902200640040,小糸,そ、それじゃあ、始めましょう……！,"K-kalau begitu, ayo kita mulai...!"
+info,special_communications/490220064.json,,
+Translator,pyon,,

@@ -1,0 +1,28 @@
+id,name,text,trans
+6022003040010,小糸,………………,………………
+0000000000000,プロデューサー,小糸、いけそうか？,"Koito, kamu siap?"
+6022003040020,小糸,"え、あ……はい！
+だ、大丈夫です！","Eh, ah…… iya!
+A-Aku siap, kok!"
+6022003040030,小糸,"……優勝するなら、まずは
+ここを突破、しなきゃですから……！","……Kalau ingin menang, pertama-tama
+harus melewati ini dulu……!"
+0000000000000,プロデューサー,"うん、そうだな
+────……小糸","Iya, benar.
+────……Koito."
+6022003040040,小糸,……？,……?
+0000000000000,プロデューサー,"小糸が頑張ってきたこと、
+ちゃんと、知ってるからな","Aku tahu semua usaha kerasmu selama ini, kok.
+Aku menyaksikannya."
+6022003040050,小糸,"…………！
+はい、わ、わたしも……","…………!
+Iya, a-aku juga……"
+6022003040060,小糸,"プロデューサーさんが知ってくれてること、
+ちゃんと……知ってますよ","Aku tahu Produser-san menyadarinya.
+Aku tahu Anda benar-benar melihat usahaku……"
+0000000000000,プロデューサー,……！,……!
+6022003040070,小糸,"あ、え、えっと、じゃあ……
+行ってきますね、プロデューサーさん……！","Ah, e, ehm, kalau begitu……
+Aku berangkat, ya, Produser-san……!"
+info,produce_events/602200304.json,,
+Translator,pyon,,
