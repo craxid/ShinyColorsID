@@ -1,0 +1,101 @@
+id,name,text,trans
+0000000000000,プロデューサー,"（そろそろ握手会の前半が終わる頃か
+……摩美々は……さすがに途中で帰ってはいないよな）","(Paruh pertama acara jabat tangan akan berakhir...? Mamimi... seperti yang diduga, dia tidak pergi di tengah acara.)"
+0000000000000,プロデューサー,"（ちょっと様子を見に行くとするかな
+休憩場所は……こっちだったな）",(Kira-kira bisa kulihat keadaannya. Area istirahat... di sini kan.)
+1005001040010,摩美々,はぁ…………,Hah...
+0000000000000,プロデューサー,"摩美々、握手会お疲れさま。
+なんだか表情が硬いな、疲れてしまったか？","Mamimi, terima kasih untuk acara jabat tangan itu. Wajahmu terlihat agak lelah, apa kamu capek?"
+1005001040020,摩美々,……あ、プロデューサー,"...ah, Produser."
+0000000000000,プロデューサー,どうした。何かあったのか？,Ada apa? Apa terjadi sesuatu?
+1005001040030,摩美々,別にー、なんでもないですー……,"Tidak jugaー, bukan apa-apaー..."
+0000000000000,プロデューサー,"なんでもなかったら、そんな顔しないだろ？
+話してみてくれないか？","Kalau bukan apa-apa, kenapa wajahmu seperti itu? Ada yang ingin kamu bicarakan?"
+1005001040040,摩美々,"……大したことじゃないんですけどー、ファンの人に、
+今後の目標はなんですか、って聞かれたんですー","...ini bukan masalah besar sih, tapi, penggemarku... mereka bertanya apa tujuanku mulai sekarangー"
+1005001040050,摩美々,"でも、何も思い浮かばなかったからぁ、
+答えられなかったんですよー","Tapi tidak ada yang terlintas di pikiranku, jadi aku tidak bisa menjawab merekaー"
+0000000000000,プロデューサー,"なるほどな
+その答えを、考えていたんだな？","Ah, begitu. Apa kamu sudah memikirkan jawabanmu?"
+1005001040060,摩美々,"……目標なんて、私には関係ない話で……
+……別に考えるつもりは、ないんですけどねー","...tujuan, adalah topik yang tidak ada hubungannya denganku... Aku tidak berniat memikirkannyaー"
+1005001040070,摩美々,"でもー、気がつけば
+そのことばっかり、頭のなかにあるんですよねー","Tapiー sebelum aku menyadarinya, ada sesuatu di pikiranku."
+0000000000000,プロデューサー,"ゆっくり考えることで見つかる答えもあるしな
+最初の頃と、なにが変わったんだと思う？",Jawaban kadang ditemukan saat kamu memikirkannya perlahan. Menurutmu apa yang berubah sejak kamu mulai?
+1005001040080,摩美々,"んー、そうですねー。私、プロデューサーと一緒にいたら
+面白そうだなぁ、くらいの気持ちでアイドルを始めただけで",Hmー gimana yaaー Aku mulai menjadi idol bersamamu pada awalnya karena kupikir itu akan menghibur.
+1005001040090,摩美々,"……強い想いなんて
+どこにもなかったんですよねー",...Aku tidak benar-benar punya gambaran kuat akan seperti apa jadinyaー
+0000000000000,プロデューサー,"ああ、そうだったな
+それは、今でも変わらないのか？","Oh begitu, ya. Nah, apa itu tidak berubah bahkan sekarang?"
+1005001040100,摩美々,"……ユニットのメンバーが
+夢とか目標の話してるのを聞いてると","...anggota unitku, aku mendengar mereka membicarakan mimpi dan tujuan mereka."
+1005001040110,摩美々,"私、最近ちょっとだけ、
+落ち着かなくなるんですよねー","Belakangan ini, sedikit saja, aku merasa gelisah, tahuー"
+1005001040120,摩美々,"前はフツーに、聞き流せてたのに……変わっちゃいましたぁ
+今のままでいいのかな？　なぁんて、思っちゃうんです","Biasanya, aku akan mengabaikannya saja... tapi sudah berubah. Apa tidak apa-apa aku terus begini saja? Aku bertanya-tanya."
+0000000000000,プロデューサー,"それは、みんなから
+いい影響を受けてるんじゃないかな","Yah, kedengarannya pengaruh baik semua orang menular kepadamu, kan?"
+1005001040130,摩美々,"どうなんですかねー
+でも、ずっと一緒にレッスンしてきましたしねー","Entahlahー tapi, kami sudah melakukan Latihan bersama selama iniー"
+1005001040140,摩美々,"みんなの真剣な顔も見てきましたし
+悔しさを隠して、明るく振る舞うのも見ちゃいましたしー","Aku sudah melihat wajah semua orang. Saat mereka menyembunyikan frustrasi mereka, dan memasang wajah gembiraー"
+1005001040150,摩美々,……真剣じゃない子なんて、いなかったんです,"...tidak ada satu pun dari mereka, yang tidak serius."
+1005001040160,摩美々,"ねえ、プロデューサー。目標がなくても、
+アイドルとしてやって行けるんですかねー？","Hei, Produser. Meski tidak punya tujuan, apa kamu tetap bisa berhasil sebagai idolー?"
+select,,これから見つけていこう,"Ayo terus melangkah
+dan cari tahu."
+select,,目標がなくてもいい,"Kamu tidak butuh
+tujuan."
+select,,"アイドルとして
+成長したな","Kamu sudah bertumbuh
+sebagai idol."
+0000000000000,プロデューサー,"まだまだたくさんアイドル活動はあるんだ
+その活動を通して見つけていけばいい",Masih banyak yang harus dilakukan sebagai idol. Ayo temukan lewat kegiatan-kegiatan itu.
+1005001040170,摩美々,"それだとー、
+今までと一緒じゃないですかぁ",Itu sajaー? Bukankah itu sama seperti sebelumnya?
+0000000000000,プロデューサー,焦る必要はない,Tidak perlu terburu-buru.
+0000000000000,プロデューサー,"摩美々がやりたいと思えることが見つかれば
+全力でサポートするし","Kalau kamu menemukan apa yang ingin kamu lakukan, aku akan memberikan dukungan penuh."
+0000000000000,プロデューサー,"もし見つからなくても、俺は、
+プロデューサーとしてずっと傍にいるぞ","Meski kamu tidak bisa, sebagai Produser-mu, aku akan berada di sana sepanjang waktu."
+1005001040180,摩美々,別に焦ったりとか、そういうんじゃないんですけどー,"Aku tidak terburu-buru, kok."
+1005001040190,摩美々,"まぁ、プロデューサーといると楽しいですしー、
+今はこのままでいいってことにしておきますー","Yaa, setidaknya menyenangkan bersama Produser. Kita biarkan seperti ini untuk sekarangー"
+0000000000000,プロデューサー,今はただ、目の前の仕事をこなせばいいんだ,"Untuk sekarang, kamu hanya perlu melakukan Pekerjaan yang ada di depanmu."
+1005001040200,摩美々,"それ、今と変わりませんよねー？
+それでいいんですかぁ？","Kalau begitu, itu sama seperti aku sekarang kanー? Apa itu benar-benar tidak apa-apa?"
+1005001040210,摩美々,"私、知ってますよー。目標に向かって頑張ってます、
+なぁんてアイドルの方が、ウケるってことくらい","Aku menyadarinya. Aku bekerja keras menuju tujuanku, jalan seorang idol memang gila."
+0000000000000,プロデューサー,"そんなのは人それぞれだから、
+気にせず摩美々は摩美々らしくいればいいだろ？",Setiap orang berbeda. Bukankah tidak apa-apa jika Mamimi menjadi Mamimi saja?
+1005001040220,摩美々,"じゃあー、私らしく
+今日はもう帰りますねー","Kalau begitu, kalau aku menjadi diriku sendiri, aku akan pulang sekarang hari iniー"
+0000000000000,プロデューサー,"いやいや、そうじゃなくてだな……
+目標がないなら、目の前の仕事を頑張ろうって意味だ","Tidak tidak, bukan itu maksudku... kalau kamu tidak punya tujuan, maksudku tidak apa-apa bekerja keras pada Pekerjaan di depanmu."
+0000000000000,プロデューサー,"まったく。すぐサボろうとする癖は健在だな
+握手会の後半、手を抜かないか見張っておくからな","Astaga. Kebiasaan pemalasmu masih kuat, ya. Di paruh kedua acara jabat tanganmu, aku akan mengawasi agar kamu tidak berleha-leha."
+1005001040230,摩美々,"ふふー。仕方ないですねー
+じゃあ怒られないようにー後半も頑張りますー",Fufuー Kalau begitu mau bagaimana lagiー Aku akan bekerja keras di paruh kedua agar kamu tidak marahー
+0000000000000,プロデューサー,"そんなことを真剣に考えるなんて、
+偉いじゃないか","Memikirkan ini dengan begitu serius, itu benar-benar berbeda, bukan?"
+1005001040240,摩美々,"えー、別にー
+ただぁ、質問にどう応えようかなぁって思っただけですー","Ehー tidak jugaー Aku hanya bertanya-tanya bagaimana aku harus menjawab pertanyaan itu, seperti biasaー"
+1005001040250,摩美々,"アンティーカのみんなは真剣な目標とかありますしー
+私も、ちゃんとした返事をするべきだったんですよねー","Karena semua orang di L'Antica punya tujuan yang seriusー Aku seharusnya punya jawaban yang bagus, kanー"
+0000000000000,プロデューサー,"それで答えを考えていたのなら
+ファン想いの、いいアイドルだと思うぞ","Dan jadi kamu memikirkan jawabannya. Memikirkan penggemarmu, kurasa kamu idol yang baik."
+1005001040260,摩美々,別に、まっすぐに見つめられたから困っただけですし……,"Nggak, itu hanya canggung karena mereka menatapku langsung..."
+0000000000000,プロデューサー,"そうだとしても、きちんと向き合ってるんだ
+ファンのことをきちんと考えているってことだろ？","Meski begitu, kamu menghadapi mereka dengan benar. Itu berarti kamu memikirkan penggemarmu, kan?"
+1005001040270,摩美々,……じゃあもう、それでいいですー,"...ah yaa, kurasa itu tidak apa-apaー"
+0000000000000,プロデューサー,"さぁ、そろそろ握手会の後半が始まるぞ
+摩美々のことを想って並んでくれてるファンがいるんだ","Baiklah, sepertinya paruh kedua akan dimulai. Ada penggemar yang mengantre yang memikirkan Mamimi."
+0000000000000,プロデューサー,アイドルらしく、しっかり頑張ってこい！,"Seperti idol, lakukan yang terbaik!"
+1005001040280,摩美々,……まぁ、仕方ありませんねぇ,"...yaa, mau bagaimana lagi."
+1005001040290,摩美々,"私、プロデューサーに
+アイドルとして成長させられちゃいましたしー","Aku dipaksa bertumbuh sebagai idol, berkat Produser."
+1005001040300,摩美々,それに、ファンと話すのも……ちょっと面白いですし,"Lagipula, berbicara dengan penggemarku... itu sedikit menarik."
+info,produce_events/100500104.json,,
+Translator,Batsu,,
