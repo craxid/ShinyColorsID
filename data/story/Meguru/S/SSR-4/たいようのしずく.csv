@@ -1,0 +1,111 @@
+id,name,text,trans
+0000000000000,校内放送,"『学園祭はあと10分で終了となります』
+『ご来場のみなさま、校門までお急ぎください』","""Festival sekolah akan berakhir dalam 10 menit.""
+""Semuanya, mohon segera menuju gerbang sekolah."""
+0000000000000,生徒会長,（…………）,(......)
+0000000000000,生徒会長,（番組スタッフさんとの打ち合わせ通り──）,(Semuanya berjalan persis seperti yang dibicarakan dengan staf acara──)
+0000000000000,生徒会長,（展開によってこういうシナリオもあるとは聞いていた）,"(Tergantung jalannya acara, kudengar hal seperti ini mungkin saja terjadi.)"
+0000000000000,生徒会長,"（でも、ちゃんと挽回するミッションはあるから大丈夫、
+本当に学園祭が中止になることはないって……）","(Tapi, ada misi yang bisa membatalkannya, jadi tidak apa-apa,
+Festival sekolah tidak akan benar-benar berakhir...)"
+0000000000000,生徒会長,（…………）,(......)
+0000000000000,生徒会長,（本当に大丈夫……だよね……？）,(Ini pasti akan baik-baik saja... kan...?)
+0000000000000,スタッフ,──八宮さん、間もなくステージに到着します！,──Hachimiya akan segera tiba di panggung!
+0000000000000,生徒会長,！,!
+3003011010010,めぐる,はっ……はぁっ…………,*terengah*... *terengah*...
+3003011010020,めぐる,"時間は大丈夫でしょうかっ
+すぐにステージにあがってもいいですかっ──！？","Apakah masih ada waktu?
+Bolehkah aku langsung naik ke panggung sekarang!?"
+0000000000000,生徒会長,八宮さん──！,Hachimiya!
+3003011010030,めぐる,！　生徒会長さん！,! Ketua OSIS!
+0000000000000,生徒会長,"水、飲んでください！
+あとタオルもよかったら……","Silakan minum ini!
+Ambil juga handuk ini kalau mau..."
+3003011010040,めぐる,"あ、ありがとう！
+でも待って、待って……その前に……","Ah, terima kasih!
+Tapi tunggu, tunggu... Sebelum itu..."
+3003011010050,めぐる,"ごめんなさい……
+大切な学園祭をこんなことにしちゃって……","Maafkan aku...
+Karena sudah mengacaukan festival sekolah berhargamu seperti ini..."
+3003011010060,めぐる,本当に……ごめんなさい……！,Sungguh... aku benar-benar minta maaf...!
+0000000000000,生徒会長,！,!
+0000000000000,生徒会長,（番組のシナリオを知らないんだ……）,(Sepertinya dia tidak tahu ini memang seharusnya terjadi...)
+3003011010070,めぐる,"だけど……だけどね……
+生徒会長さん──安心して","Tapi... tapi ya...
+Jangan khawatir, Ketua."
+3003011010080,めぐる,"わたし、絶対中止させないから！
+絶対、絶対、絶対……！　ぜーったい！！","Aku pasti tidak akan membiarkan mereka mengakhiri festival ini!
+Tidak akan, tidak akan, tidak akan...! Tidak akan pernah!!"
+0000000000000,スタッフ,"カメラさん追いつきましたー！
+ステージにあがってもらって大丈夫です！","Kameramen sudah menyusul!
+Kamu boleh naik ke panggung sekarang!"
+3003011010090,めぐる,はーい！,Okee!
+3003011010100,めぐる,……お水とタオルありがとう、使わせてもらうね,"... Terima kasih untuk minuman dan handuknya, akan kupakai."
+0000000000000,生徒会長,う、うん……！ 頑張って……！,I-Iya...! Semangat...!
+0000000000000,生徒会長,"八宮さん……イルミネーションスターズさんが、
+今日の主役なんですから……！","Hachimiya... Illumination Stars,
+adalah pemeran utama hari ini...!"
+3003011010110,めぐる,！,!
+3003011010120,めぐる,主役はこの学校の生徒さんたち……みんなだよ,Pemeran utamanya adalah para siswa di sekolah ini... Semuanya.
+0000000000000,生徒会長,…………！,......!
+3003011010130,めぐる,"『イルミネーションスターズ
+──八宮めぐる……ですっ……！！』","『Dari Illumination Stars
+──Aku Hachimiya Meguru...!!』"
+3003011010140,めぐる,『みんな、ここまでお疲れさまっ────！！』,"『Kerja bagus sampai sejauh ini, semuanya────!!』"
+3003011010150,めぐる,"『今日までたくさん頑張ってきたんでしょ？
+お客さん、楽しんでくれますようにって────』","『Kalian semua sudah bekerja keras sampai hari ini, kan?
+Agar para pengunjung bisa bersenang-senang────』"
+0000000000000,生徒会長,…………,......
+0000000000000,スタッフ,"櫻木さん、風野さんも到着しまーす！
+準備が整い次第──……","Sakuragi dan Kazano juga sudah tiba!
+Mohon segera bersiap──..."
+3003011010160,真乃,はっ……はぁ……っ……,*terengah*... *terengah*...
+3003011010170,灯織,間に……合った…………？,Apakah kita... tiba tepat waktu...?
+0000000000000,生徒会長,"お疲れさまです！
+お水とタオル、よかったら──","Kerja bagus!
+Kalau mau, ambil air dan handuk ini──"
+3003011010180,真乃,生徒会長さん……っ,Ketua OSIS...!
+3003011010190,真乃,"ご、ごめんなさい……っ
+こんなことになってしまって……","Ma-Maafkan kami...
+Karena membuatnya jadi seperti ini..."
+0000000000000,生徒会長,う、ううん！　そんな……,Bu-Bukan begitu! Tidak apa-apa...
+3003011010200,灯織,"ここまで準備することの大変さとか、
+生徒会長さんの想いとか……","Betapa sulitnya mempersiapkan semuanya sampai sejauh ini,
+dan perasaan Ketua OSIS..."
+3003011010210,灯織,私たち、そういうのを……,Kami tidak bermaksud...
+0000000000000,スタッフ,ステージに急いでくださーい！,Mohon segera naik ke panggung!
+3003011010220,灯織,"……っ
+すみません、また後で……","...!
+Maaf, kita bicarakan lagi nanti..."
+3003011010230,灯織,学園祭、中止になんてさせませんから……絶対に,"Festival sekolah ini, kami tidak akan membiarkannya dibatalkan... sama sekali tidak."
+3003011010240,真乃,頑張ります……っ,Kami akan berusaha sebaik mungkin...!
+0000000000000,生徒会長,……,......
+0000000000000,生徒会長,（ああ……なんだろう）,(Ah... Apa ini.)
+0000000000000,生徒会長,（ステージはこれからなのに）,(Padahal penampilan mereka masih sebentar lagi.)
+0000000000000,生徒会長,（もう大丈夫って思える……）,(Mereka yakin semuanya akan baik-baik saja...)
+0000000000000,生徒会長,（彼女たちは……）,(Mereka benar-benar...)
+3003011010250,めぐる,"『──応援してるよ
+心の中でいつもいつも……大声で！』","『──Kami mendukung kalian
+Di dalam hati, selalu, selalu... dengan suara lantang!』"
+0000000000000,生徒会長,（アイドル……）,(Idol...)
+3003011010260,めぐる,『We can go now!』,『We can go now!』
+0000000000000,生徒会長,ただいま、ステージ終わったよ！,Pertunjukannya baru saja selesai!
+0000000000000,副会長,"会長！
+学園祭は──","Ketua!
+Festival sekolahnya──"
+0000000000000,生徒会長,"もちろん続行！
+アナウンス流れたでしょ？","Tentu saja berlanjut!
+Kamu dengar pengumumannya, kan?"
+0000000000000,生徒会長,後夜祭の準備、進めておいてね,"Lanjutkan persiapan untuk festival malamnya, ya."
+0000000000000,副会長,よし、わかった,"Baik, mengerti."
+0000000000000,生徒会長,うふふ……,Ufufu...
+0000000000000,副会長,"そういえばアイドルの子たちはどうだった？
+可愛かった？","Ngomong-ngomong, bagaimana idol-idol itu?
+Lucu tidak?"
+0000000000000,生徒会長,そうね……,Hmm...
+0000000000000,生徒会長,まるで太陽みたい……って伝えた,"Mereka seperti... matahari itu sendiri, begitulah yang kusampaikan."
+0000000000000,副会長,え？,Eh?
+0000000000000,生徒会長,とっても──,Mereka itu──
+0000000000000,生徒会長,とっても、まぶしい子たちだったから,"Mereka itu gadis-gadis yang sangat bersinar, itu saja."
+info,produce_events/300301101.json,
+Translator,pie,
