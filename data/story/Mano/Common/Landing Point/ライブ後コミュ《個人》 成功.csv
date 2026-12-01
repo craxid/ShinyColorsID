@@ -1,0 +1,19 @@
+id,name,text,trans
+0000000000000,プロデューサー,──真乃！,──Mano!
+6001004040010,真乃,プロデューサーさん……っ,Produser...!
+0000000000000,プロデューサー,"どうだった？
+イルミネーションスターズのステージは……！","Bagaimana?
+Panggung Illumination STARS...!"
+6001004040020,真乃,──……,──...
+6001004040030,真乃,とっても……とっても……,Itu sangat... sangat...
+6001004040070,真乃,ふ、ふふ……っ,"Heh, fufu...!"
+6001004040080,真乃,"言葉に……できません……
+──ふふ……っ","Aku... tidak bisa mengungkapkannya dengan kata-kata...!
+──Fufu...!"
+0000000000000,プロデューサー,"ええ、なんだなんだ、
+笑っているだけじゃわからないな","Eh, ayolah, aku jadi penasaran nih.
+Kalau cuma tertawa terus, aku tidak akan paham!"
+6001004040090,真乃,す、すみません、でも……,"Maaf, tapi..."
+6001004040091,真乃＆プロデューサー,──ふふ……っ,──Fufu...!
+info,produce_events/600100414.json,
+Translator,Pluie,
