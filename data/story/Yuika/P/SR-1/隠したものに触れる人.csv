@@ -1,0 +1,90 @@
+id,name,text,trans
+0000000000000,プロデューサー,（……お、結華だ。自主練中かな？）,"(Oh, itu Yuika. Mungkin dia lagi latihan sendiri?)"
+0000000000000,プロデューサー,結華、お疲れ様,"Kerja bagus hari ini, Yuika."
+2007003020010,結華,……ふんふーん……♪,Hmm-hmm-hmm♪
+0000000000000,プロデューサー,？　結華ー,"Oi, Yuikaaa."
+0000000000000,プロデューサー,（気づかないな、どうしたんだ……？）,(Kenapa dia nggak nyadar aku ya...?)
+0000000000000,プロデューサー,……結華？　おーい,...Yuika? Hei!
+2007003020020,結華,……えっ、プロデューサー！？　ビックリした……！,"Eh, Produser!? Kamu bikin aku kaget!"
+2007003020030,結華,"なになに、急にどうしたの？　何か用事だった？
+ごめん、全然聞こえてなくて……","Ada apa, ada apa? Kamu butuh aku buat sesuatu? Maaf, aku sama sekali nggak dengar..."
+0000000000000,プロデューサー,"ああ悪い、音楽聴いてたのか。こっちこそ邪魔しちゃったな
+特に用事はないんだけど、姿が見えたから","Ah, maaf. Aku nggak sadar kamu lagi dengerin musik. Maaf ya ganggu. Nggak ada urusan khusus sih, aku cuma mau nyapa."
+2007003020040,結華,なら良かった,"Oh, syukurlah."
+2007003020050,結華,"サボってないかって、
+抜き打ちチェックでもしに来たのかと思っちゃったよ",Aku kira kamu datang buat inspeksi mendadak buat mergokin aku lagi malas-malasan.
+0000000000000,プロデューサー,はは、そんなんじゃないよ,"Hahah, bukan begitu kok."
+0000000000000,プロデューサー,"……お。そこにあるの、今聴いてたCDか？
+そのアイドル、好きだって言ってたもんな","...Oh, CD di sana itu yang tadi kamu dengerin? Aku ingat kamu bilang suka idol itu."
+2007003020060,結華,え？　あ、うん……今日発売だったから、聴きたくて,"Eh? Oh, iya... Itu rilis hari ini, jadi aku pengen dengerin."
+2007003020070,結華,まぁこの話はいいでしょ,"Yah, udah deh, ganti topik aja."
+0000000000000,プロデューサー,"いや、せっかくだから、結華の好きなアイドルの話を
+聞かせてくれないか","Sebenarnya, aku penasaran apa kamu bisa cerita lebih banyak soal idol favoritmu, Yuika."
+2007003020080,結華,あはは……プロデューサー、別に気を遣わなくていいよ,"Ahahah... Produser, nggak usah pura-pura peduli cuma buat sopan."
+2007003020090,結華,"三峰の好きなものの話聞いても、
+別に面白くもないだろうしさ","Kalaupun Mitsumine cerita soal hal-hal favoritnya, nggak ada yang menarik juga sih."
+select,,そんなことないぞ,Bukan begitu!
+select,,"プロデューサーとして
+知っておきたい","Aku tertarik
+sebagai produser."
+select,,"他のアイドルのことも
+知っておかないと","Aku harus belajar
+lebih banyak soal idol."
+0000000000000,プロデューサー,"誰かが一生懸命になってるものや、
+好きなものの話を聞いて、面白くないとは思わない",Aku nggak merasa ada yang membosankan dari dengerin orang cerita soal hal yang mereka sukai atau yang mereka perjuangkan.
+2007003020100,結華,"直球だなぁ
+そんな真正面から来られたら逆に話しづらいってば","Wah, kamu nggak bertele-tele ya. Kalau kamu setulus itu malah bikin makin susah cerita."
+0000000000000,プロデューサー,そうか、すまん……,Begitu? Ups...
+2007003020110,結華,"……でも、さっきみたいに言ってもらえたら
+嬉しくなっちゃうってこともあるかも","...Tapi, aku juga mikir kalau ngomongin hal kayak gitu secara langsung bisa bikin orang senang banget."
+0000000000000,プロデューサー,え？,Eh?
+2007003020120,結華,あ、三峰がじゃなくて、世間一般的な話ね,"Um, bukan Mitsumine sendiri sih. Cuma secara umum aja."
+2007003020130,結華,"……さてさて、勤勉な三峰は、
+そろそろレッスンに戻ろっと！","...Pokoknya, udah waktunya Mitsumine yang rajin ini balik latihan!"
+0000000000000,プロデューサー,なんだか邪魔しちゃって悪かったな。頑張れよ,Maaf ya udah ganggu latihanmu. Semangat terus!
+2007003020140,結華,うん！,Siap!
+2007003020150,結華,……ありがとね,"...Oh iya, makasih."
+0000000000000,プロデューサー,何がだ？,Buat apa?
+2007003020160,結華,いやいや、なんでもないよ,"Oh, nggak ada apa-apa."
+2007003020170,結華,"あー、他のアイドルのことが気になるんだね？
+ほんと仕事熱心だなぁ、プロデューサーは","Oh, aku ngerti, jadi kamu mau belajar lebih banyak soal idol lain? Kamu semangat banget soal kerjaan ya, Produser."
+0000000000000,プロデューサー,"そうじゃなくてさ。担当アイドルのことを
+ちゃんと知っておきたいと思ったんだ","Bukan itu. Maksudku, aku mau belajar lebih banyak soal idol yang ada tepat di depanku ini, sebagai produsernya."
+0000000000000,プロデューサー,結華が本当に嫌なら、無理にとは言わないけど……,"Tapi kalau kamu beneran nggak mau, aku ngerti kok. Aku nggak akan maksa..."
+2007003020180,結華,…………！,......!
+2007003020190,結華,"……ふむ。プロデューサーにそこまで言われたら、
+話さないのもアイドルが廃るね","...Hmph. Kalau kamu ngomong begitu, nggak cerita malah bikin Mitsumine kehilangan harga dirinya sebagai idol."
+2007003020200,結華,"──Ｐたん、三峰のことが知りたいというその言葉、
+二言はないかな！？","──Kalau kamu beneran mau tahu lebih banyak soal Mitsumine, jangan sampai kamu menarik kata-katamu. Bisa janji, P-tan!?"
+0000000000000,プロデューサー,ない！,Aku janji!
+2007003020210,結華,"よっしわかった！
+じゃ、さっきのCD、聴いてみる？","Oke, beres! Buat mulai, gimana kalau kita dengerin CD yang tadi?"
+0000000000000,プロデューサー,いいのか？,Boleh?
+2007003020220,結華,その方がよくわかるでしょ,Kamu pasti sudah tahu jawabannya.
+0000000000000,プロデューサー,そうか、ありがとう,Hahah. Makasih.
+2007003020230,結華,"いいっていいって……その代わり、
+現役アイドルプロデューサーの感想、しっかり聞かせてね！","Oh, nggak usah makasih... Gantinya, siap-siap kasih tahu aku pendapatmu yang mendalam soal CD ini, sebagai produser idol!"
+2007003020240,結華,"あは、Ｐたんは仕事の鬼だね～
+そんなんじゃ、せっかく立ったフラグも折れちゃうよ？","Ahah, P-tan memang maniak kerja ya~
+Kalau begitu, bendera yang sudah susah payah berdiri bisa patah loh?"
+2007003020250,結華,"こういう時はさ、嘘でも、
+君の好きなものを知りたいんだ、って言っとかないと","Di situasi kayak gini, walaupun kamu nggak beneran maksud begitu, kamu harus tetap bilang ""Aku pengen dengar lebih banyak soal hal-hal favoritmu!"""
+0000000000000,プロデューサー,そ、そうなのか,B-Beneran?
+2007003020260,結華,"そうなのです。……乙女心は案外繊細だよ～？
+三峰は大丈夫でも、他の子たち相手じゃまずいかも","Beneran. Hati cewek itu ternyata rapuh loh, tahu? Mitsumine sih nggak masalah, tapi orang lain bisa jadi hancur hatinya."
+2007003020270,結華,ということで、今のシーン、リテイクいってみる？,"Jadi, gimana kalau kita putar ulang. Biar kamu coba sekali lagi."
+0000000000000,プロデューサー,"あ、いや、その。もちろん、結華の好きなものを
+知っておきたいとも思ってる、んだけど……","Um, enggak, aku, eh. Tentu saja aku pengen tahu lebih banyak soal hal-hal favoritmu, Yuika. Maksudku, tapi..."
+2007003020280,結華,あはは！　慌ててる慌ててる！,"Ahahah! Lihat tuh, kamu jadi panik!"
+2007003020290,結華,"うそうそ。プロデューサーは真面目でこそ
+プロデューサーなんだから、今のままでいいよ","Aku bercanda kok. Kamu fokus sama kerjaan itu justru alasan kenapa kamu jadi produser. Kamu sudah baik apa adanya, Produser."
+0000000000000,プロデューサー,そ、そうか,K-Kalau kamu bilang begitu.
+2007003020300,結華,"Ｐたんがわたわたしてるとこ見れて、
+個人的にはだいぶ満足したし！","Lagi pula, tujuan semua itu tadi biar bisa lihat kamu kelabakan. Jadi sekarang aku puas!"
+0000000000000,プロデューサー,あんまりからかわないでくれ……,Jangan godain aku terus-terusan...
+2007003020310,結華,ごめんごめん、楽しくってつい,"Maaf maaf, soalnya seru banget!"
+2007003020320,結華,"お詫びって言ったらなんだけど、
+三峰が好きなアイドルのこと、教えるからさ","Gimana kalau gini. Sebagai permintaan maaf, Mitsumine bakal cerita semuanya soal idol favoritnya."
+2007003020330,結華,それでトントンってことにしてよ。ね？,Dengan begitu kita impas. Gimana?
+info,produce_events/200700302.json,,
+Translator,,,
