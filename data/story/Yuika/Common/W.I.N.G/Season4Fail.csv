@@ -1,0 +1,51 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,Begitu... Jadi kita tidak bisa lolos kualifikasi...
+7901001080010,はづき,"……不参加って連絡が来たとき、
+聞き間違いかと思いました","……Waktu menerima kabar itu, saya kira saya
+salah dengar..."
+7901001080020,はづき,"私には、どうして彼女が参加できないのか
+ちっともわかりません……！","Ini tidak masuk akal bagi saya.
+Kenapa mereka tidak membiarkannya ikut...!?"
+7902001080010,社長,"その気持ちはわかるが……これが結果なんだ
+受け入れるより他にあるまい","Saya mengerti perasaanmu, tapi... inilah
+hasilnya. Yang bisa kita lakukan hanyalah menerimanya."
+7901001080030,はづき,"……私、きっとあの子のファンだったんですね
+だからこの結果が、悔しくてたまらないんです……","Hanya saja... Saya kira, saya adalah penggemarnya. Karena itulah
+saya sangat frustrasi dengan hasil ini..."
+0000000000000,プロデューサー,"俺もです。彼女のプロデューサーである俺自身が、
+誰よりも彼女のファンでしたから","Saya juga. Dan sebagai produsernya, saya adalah penggemar
+terbesarnya dari semuanya..."
+0000000000000,プロデューサー,"……社長
+俺、彼女に会いに行ってきます",……Presiden. Saya akan menemuinya.
+7902001080020,社長,ああ、そうするといい,"Ya, sebaiknya begitu."
+0000000000000,プロデューサー,"……『W.I.N.G.』には参加できないことになった
+俺の力不足だ。すまない","Aku takut kamu tidak akan bisa ikut W.I.N.G.
+Aku gagal... Maaf."
+7007001080010,結華,そっか……,Begitu ya...
+7007001080020,結華,……でも違うよ、プロデューサー。力不足は三峰の方,"……Tapi kamu salah, Produser.
+Yang gagal adalah Mitsumine..."
+7007001080030,結華,"プロデューサーが三峰のために
+たくさん頑張ってくれたこと、知ってる","Produser, Mitsumine tahu betapa kerasnya kamu
+sudah bekerja demi dia..."
+7007001080040,結華,だから……期待に応えられなくて、ごめんなさい,"Jadi... salahku karena tidak memenuhi harapan...
+Maaf..."
+7007001080050,結華,ねぇプロデューサー……三峰のこと、呆れた？,"Um, Produser... Apa kamu sudah muak dengan Mitsumine?"
+0000000000000,プロデューサー,"そんなことあるわけないだろう
+だから結華が謝る必要なんてない","Nggak mungkin aku begitu, jadi nggak perlu
+minta maaf, Yuika."
+0000000000000,プロデューサー,次の機会を目指して、また頑張っていこう,"Ayo kita arahkan pandangan ke kesempatan berikutnya,
+dan berikan yang terbaik sekali lagi."
+7007001080060,結華,"……なら！　三峰はもっと気張らないとね
+次こそプロデューサーの期待に応えるために！","……Kalau begitu! Mitsumine akan bekerja lebih keras lagi
+lain kali untuk memenuhi harapanmu!"
+7007001080070,結華,"もちろんプロデューサーにも一緒に走ってもらうよ！
+ふたりでもっとたくさん頑張ったらさ……","Jelas, itu artinya kamu juga harus ikut bergerak!
+Dengan kita berdua berlari ke depan..."
+7007001080080,結華,今度はきっと、おっきなステージに立てるよね！,"Lain kali pasti, aku akan bisa berdiri di
+panggung besar!"
+0000000000000,プロデューサー,"ああ、もちろんだ
+だからこれからも、支えさせてくれ","Iya, aku bersamamu!
+Aku akan mendukungmu di setiap langkah!"
+7007001080090,結華,うん……！,Hm...!
+info,produce_events/700700108.json,,
+Translator,Lewdacriz,,

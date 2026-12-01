@@ -1,0 +1,50 @@
+id,name,text,trans
+7901001040010,はづき,"残念ですね……。一次審査を突破できたんですし、
+この調子で、と思ったんですけど","Sayang sekali... Dia tampil sangat baik di tahap pertama
+sampai saya kira dia akan terus melaju, tapi..."
+7901001040020,はづき,現実は、なかなか厳しいですね……,……kenyataan lebih keras dari yang diduga...
+7902001040010,社長,"しかし、新人アイドルと新人プロデューサーにしては、
+悪くない結果だった","Tapi, mengingat kamu produser pemula yang
+membina idol baru, menurutku hasilnya bisa
+jauh lebih buruk."
+0000000000000,プロデューサー,"でも、まだまだ先にも行けたと思うんです
+俺にもっと力があれば……！","Tapi kukira kami bisa melangkah lebih jauh...
+Aku hanya tidak bisa berbuat cukup untuknya...!"
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Saya menghargai apa yang sudah kamu capai, tapi saya
+tidak tertarik mendengar keluhan
+dan alasanmu."
+7902001040030,社長,"力が足りないのなら、彼女とともに
+これから成長していけばいいだけのことだ","Kalau kamu tidak bisa membawanya lebih jauh,
+itu artinya kalian berdua masih harus
+tumbuh."
+0000000000000,プロデューサー,"……そうですね
+彼女に、会いに行ってきます",……Anda benar. Saya akan pergi menemuinya.
+7902001040040,社長,ああ、行ってこい,Hm. Sampai jumpa lagi.
+0000000000000,プロデューサー,二次審査……通らなかったよ……,Maaf... kamu tidak lolos babak kedua...
+7007001040010,結華,"そっかー
+三峰、割と頑張ったつもりだったんだけどねぇ……","Begitu ya...
+Mitsumine... sudah berusaha sebaik mungkin, kok..."
+0000000000000,プロデューサー,結華……その……,Yuika... Kamu...
+7007001040020,結華,"……でもまぁ、くよくよしてても仕方ないよね！
+次行こう、次！","Tapi... menangisi susu yang tumpah tidak mengubah apa-apa!
+Kita harus fokus ke langkah selanjutnya!"
+7007001040030,結華,"ガンガンレッスン頑張って、また違う形で結果出す！
+プロデューサーとなら、無理じゃないでしょ？","Kita pasti dapat hasil yang berbeda kalau aku menjalani
+latihan yang lebih intens! Dengan kamu di sisiku,
+Produser, itu bukan hal yang mustahil buatku, kan?"
+7007001040040,結華,"今回の失敗をバネに成長する予定の三峰と、
+そんな三峰を全力で支えてくれるはずのプロデューサー","Mitsumine berencana memakai kegagalan ini sebagai batu loncatan
+untuk meraih kehebatan, jadi kamu harus mendukungku
+dengan segenap kekuatanmu!"
+7007001040050,結華,"ふたりなら大抵のことはなんとかできるって
+思ってるんだけど──違う？","Sebagai tim, kita bisa mengatasi apa pun!
+────Apakah aku... salah berpikir begitu?"
+0000000000000,プロデューサー,"──結華らしいな、しっかりしてる
+違わないよ。また一緒に頑張ろう！","────Itu Yuika yang kukenal. Selalu bisa diandalkan...
+Ya, kamu tidak salah berpikir begitu. Ayo terus
+bekerja sama sebagai tim!"
+7007001040060,結華,"いい返事だよ、プロデューサー！
+まだまだ三峰と頑張ってもらわなきゃだからね！","Jawaban yang bagus, Produser!
+Masih banyak kerjaan yang harus dilakukan bersama Mitsumine di sini!"
+info,produce_events/700700104.json,,
+Translator,Lewdacriz,,

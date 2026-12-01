@@ -1,0 +1,33 @@
+id,name,text,trans
+4007001000130010,結華,"Ｐたーん。このオーディションが上手くいったら、
+三峰、ご褒美がほしいなぁ？","P-taaan. Kalau Mitsumine lolos audisi ini, dia
+pantas dapat hadiah, kan?"
+0000000000000,プロデューサー,（こんな時でも相変わらずだなぁ、どうしようか……）,"(Bahkan tepat sebelum audisi, Yuika tetap santai
+seperti biasa. Gimana caranya bikin dia fokus...)"
+select,,"まずは目の前の
+オーディションだ","Untuk sekarang,
+fokus aja
+ke audisinya."
+select,,勝ってから話そうか,"Kita bahas itu
+nanti kalau kamu
+menang."
+select,,"希望を聞いてから
+考えたい","Hadiah seperti apa
+yang kamu
+pikirkan?"
+4007001000130020,結華,"ありゃ、これは手厳しい
+でもその緊張感、ちょうどいいかも！","Aduh! Nggak ada waktu buat senang-senang ya.
+Padahal, tekanan itu mungkin justru yang
+aku butuhkan!"
+0000000000000,プロデューサー,（よし、集中してくれたみたいだ）,"(Oke, kayaknya dia lebih fokus sekarang.)"
+4007001000130030,結華,"えー、残念……
+なんてね！　もちろん、勝たないとだもんね","Ih, payah banget... Bercanda kok!
+Bener juga sih, aku harus menang audisinya dulu."
+0000000000000,プロデューサー,（うん、気持ちは切り替えてくれたかな）,"(Oke, kayaknya pikirannya udah balik ke audisi.)"
+4007001000130040,結華,"意外に前向き？　さてはＰたんダメアイドル製造機だな？
+……じゃ、ご褒美楽しみにしてるよ～","Kamu beneran setuju? Manjain Mitsumine segini
+banyak, dia bisa-bisa jadi idol pemalas, P-tan!
+...Aku jadi beneran nggak sabar nunggu hadiahnya～"
+0000000000000,プロデューサー,（まずいな、空気が緩んでしまった……）,"(Waduh, sekarang dia malah makin teralihkan.)"
+info,produce_communication_cheers/400700100013.json,,
+Translator,Belvera,,
