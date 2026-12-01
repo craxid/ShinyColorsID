@@ -1,0 +1,110 @@
+id,name,text,trans
+0000000000000,司会,ただいまより──……,Dengan ini saya umumkan……
+0000000000000,司会,"イースターフェスティバルのメインイベント
+エッグハントを開始いたします！","……dimulainya acara utama Festival Paskah tahunan kami
+── Perburuan Telur Paskah!"
+0000000000000,司会,"今回は特別ゲストとして
+アンティーカの皆さんに来ていただきました！","Tahun ini kami juga kedatangan tamu istimewa.
+Mari beri tepuk tangan untuk L'Antica!"
+3007020010010,恋鐘,よろしくお願いします～！,Makasih udah ngundang kami!
+0000000000000,司会,皆さん、今日はよろしくお願いします！,Senang sekali kalian semua bisa hadir di sini!
+0000000000000,司会,"それでは……
+早速エッグハントの説明に移りましょう！","Sekarang, langsung saja……
+Saya jelaskan aturan Perburuan Telur!"
+0000000000000,司会,"ルールは簡単
+エリア内に隠してある卵を１チーム３つ見つけ……","Aturannya sederhana.
+Setiap tim harus menemukan tiga telur di area ini……"
+0000000000000,司会,終了時間までにゴール地点に持ってくること！,"Dan telur-telur itu harus dibawa ke titik akhir
+sebelum waktu habis!"
+0000000000000,司会,"集めた卵はゲーム終了後に
+ゴール地点の特設エリアに飾り付けますので","Setelah permainan selesai, telur-telur yang sudah kalian kumpulkan
+akan dipajang di area khusus di titik akhir."
+0000000000000,司会,"うっかり落として割らないよう
+気を付けてくださいね！","Jadi hati-hati jangan sampai menjatuhkan dan memecahkannya
+tanpa sengaja!"
+0000000000000,司会,"このあと参加者の皆さんには
+卵を入れる籠とエリアマップをお配りします！","Setelah itu selesai, kami akan membagikan
+keranjang telur dan peta kepada semua peserta!"
+0000000000000,司会,"準備ができた方々は右手の門のところで
+スタートの合図をお待ちいただいて──……","Kalau sudah siap, silakan tunggu di gerbang
+sebelah kanan untuk sinyal mulai──……"
+3007020010020,結華,スタートまでもう少し時間あるってー,"Kayaknya kita masih punya waktu sebelum
+acaranya mulai."
+3007020010030,咲耶,それなら、今のうちにみんなでマップを確認しておこうか,"Kesempatan bagus buat kita memeriksa
+petanya."
+3007020010040,結華,うん！,Setuju!
+3007020010050,恋鐘,"ふぇ～……
+結構広かね～","Wooow～……
+Tempat ini luaaas banget～"
+3007020010060,咲耶,"ああ
+卵を探すのも大変そうだ","Hmm.
+Mencari telur-telur itu tidak akan mudah."
+3007020010070,結華,"やば、一番遠いエリアまで
+20分かかるって書いてある……！","Waduh, butuh 20 menit buat ke
+area terjauh……!"
+3007020010080,恋鐘,20分……！？,20 menit?!
+3007020010090,霧子,"疲れないように……
+しなきゃ……","Kita harus…… memastikan……
+……kita nggak kecapekan……"
+3007020010100,結華,"だねぇ
+エネルギー切れになるわけにはいかないし","Iya sih.
+Kita nggak boleh kehabisan energi."
+3007020010110,結華,──じゃ、まずは近場から攻めてく感じでどう？,Jadi…… kita serang area terdekat dulu aja……
+3007020010120,摩美々,ラジャー,Siap.
+3007020010130,咲耶,近場と言うと──,Ngomong-ngomong soal area terdekat……
+3007020010140,結華,出店エリアの隣のエリアかな？,"Yang di sebelah area kios-kios itu, kan?"
+3007020010150,恋鐘,"！
+出店～！","!
+Oh kios-kios ITU!"
+3007020010160,恋鐘,"かわいかもんの並んどったとこやね～！
+来る時に、気になって少し見てしもうた～","Di sanalah semua barang lucu berjejer～!
+Aku sempat lihat-lihat pas jalan ke sini～"
+3007020010170,恋鐘,"イースターエッグデザインのクッキーとか
+うさぎモチーフのドリンクとか～……","Ada kue bertema Telur Paskah dan
+minuman bertema kelinci!"
+3007020010180,恋鐘,ぜ～んぶ美味しそうやったばい～！,"Dan percaya deh, semuanya kelihatan enaaak banget～!"
+3007020010190,霧子,わ……,Wah……!
+3007020010200,結華,えーっ、出店エリアすご！,"Wah, kedengarannya tempat yang wajib dikunjungi!"
+3007020010210,咲耶,ああ、興味を惹かれるね,"Iya, bikin penasaran pengen lihat semuanya,
+kan?"
+3007020010220,咲耶,その奥には自然公園があるみたいだ,Kayaknya ada taman di depan sana juga.
+3007020010230,霧子,気持ちよさそう……,Suasananya enak……
+3007020010240,恋鐘,ピクニックしたら楽しそうな場所やね～！,Kedengarannya tempat yang pas buat piknik juga～!
+3007020010250,結華,ねー！,Bener banget!
+3007020010260,結華,"エッグハント視点で考えると、
+木とか茂みとかが卵の隠し場所になってそうだし……！","Tapi hei, itu juga kedengarannya tempat yang pas
+buat nyembunyiin telur……!"
+3007020010270,摩美々,"あー
+あとは、変なところにあるかもだよねー","Hah……
+Tapi, bisa jadi ada di tempat aneh lainnya."
+3007020010280,結華,というと？,Kayak di mana?
+3007020010290,摩美々,"んー
+……木の上とかぁ？","Hmm.
+……Mungkin disembunyiin di atas pohon?"
+3007020010300,結華,えー困る！　届かないじゃん！,"Eh, itu keterlaluan! Nggak ada yang bisa ngambil!"
+3007020010310,摩美々,もしくは土の中ぁ？,Atau mungkin dikubur di bawah tanah?
+3007020010320,結華,それも困る～！　スコップないもん！,"Itu juga parah!
+Siapa yang bawa sekop buat ini?!"
+3007020010330,咲耶,フフッ,Hehe!
+3007020010340,咲耶,"土の中にあるかはわからないけれど、
+低い場所に隠されている可能性はありそうだね","Saya tidak tahu soal di bawah tanah, tapi kemungkinan besar
+mereka menyembunyikannya di tempat yang rendah."
+3007020010350,霧子,"小さい子……
+たくさん、いるから……","Buat anak-anak……
+Banyak banget……"
+3007020010360,恋鐘,"そいじゃあ、小さか子と同じ目の高さで探したら
+見つかりやすかかもしれんね～","Oh oke, jadi kalau kita sejajar sama tinggi mata mereka,
+bakal lebih gampang buat kita～!"
+3007020010370,結華,目安は腰くらいかな？,Mungkin sekitar setinggi pinggang?
+3007020010380,霧子,"ふふ……
+低く……ならなきゃ……","Fufu……
+Kita harus…… merendah……"
+0000000000000,アナウンス,"まもなく、エッグハントがスタートいたします
+参加の皆様は──……","Perburuan Telur akan segera dimulai.
+Kepada semua peserta, silakan menuju ke──"
+3007020010390,結華,お、始まる,"Oh, mau mulai."
+3007020010400,恋鐘,"んふふ～
+エッグハント、頑張らんば～！","Hehehe～
+Ayo kita berusaha sebaik mungkin!"
+info,produce_events/300702001.json,,
+Translator,Lewdacriz,,

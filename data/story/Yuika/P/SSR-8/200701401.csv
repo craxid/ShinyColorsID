@@ -1,0 +1,203 @@
+id,name,text,trans
+2007014010010,結華,…………,......
+2007014010020,結華,…………,......
+0000000000000,プロデューサー,（……すごい真剣だな）,(Dia kelihatan serius banget di sana.)
+2007014010030,結華,……？,...?
+2007014010040,結華,どうかした？,Ada apa?
+0000000000000,プロデューサー,"あ、いや、たいしたことじゃ──
+すごい打ってるなと思って","Oh, bukan. Nggak ada apa-apa.
+Cuma kagum melihat betapa fokusnya kamu."
+0000000000000,プロデューサー,邪魔してすまん,Maaf sudah mengganggumu.
+2007014010050,結華,あは、邪魔とかは全然,"Haha, kamu nggak menggangguku kok."
+2007014010060,結華,"ほら、この間もらった企画の台詞
+いい感じにまとまんなくてさぁ","Lihat... Kamu lihat kan yang harus aku kerjakan ini?
+Aku kesulitan membuat kalimat yang pantas."
+0000000000000,プロデューサー,ああ、電話風メッセージか？,"Oh, untuk kampanye pesan suara ini?"
+2007014010070,結華,そうそう,Yup.
+0000000000000,プロデューサー,……,......
+0000000000000,企画書,『販促キャンペーン制作物：電話風メッセージ動画』,Promosi Kampanye: Video Pesan Suara
+0000000000000,企画書,"『疲労回復アイテムであるホットアイマスクにちなみ、
+日々の疲れを癒すような内容』","Untuk membantu menjual gagasan bahwa produk masker mata hangat
+kami berfungsi meredakan stres, isi video juga harus bertujuan
+meredakan stres."
+0000000000000,企画書,"『ファンの満足度を高めるため、
+恋人からの電話のような雰囲気にて』","Untuk menarik penggemar, isi video harus
+seperti panggilan telepon dari pasangan."
+0000000000000,プロデューサー,"……
+最初は、『こんばんは、お仕事お疲れ様』とか……？","Jadi bisakah kamu mengawali dengan sesuatu seperti ""selamat malam""
+atau ""kerja yang bagus""?"
+2007014010080,結華,え？,Hmm?
+0000000000000,プロデューサー,メッセージの内容……のつもりなんだけど……,Sesuatu seperti itu untuk pesanmu...
+2007014010090,結華,"ああ！
+ふふっ、ぶぶー","Ohhh!
+Hehehe, bzzt!"
+0000000000000,プロデューサー,えっ,Hmm?
+0000000000000,プロデューサー,"──って、そりゃそうか
+これくらいは言われなくても思いついてるよな……","──Tapi kamu pun pasti sudah memikirkan sesuatu
+seperti itu, jadi kenapa?"
+2007014010100,結華,ぶぶー,Bzzt!
+0000000000000,プロデューサー,えっ？,Hahhh?
+2007014010110,結華,三峰は内容にダメ出しをしています,Mitsumine punya beberapa kritik.
+2007014010120,結華,"『こんばんは』
+お客さんが夜以外に聞いたらどうする？","Bagaimana kalau mereka mendengar ""selamat malam"" saat bukan
+waktu malam?"
+0000000000000,プロデューサー,あ,Oh.
+2007014010130,結華,"『お仕事お疲れ様』
+バイトがあるかもだけど、弾かれちゃう学生さんもいるよね","Lagipula, tidak semua orang bekerja. Pelajar mungkin
+bekerja paruh waktu, tapi kebanyakan tidak bekerja.
+Jadi ""kerja yang bagus"" tidak cocok."
+2007014010140,結華,"かと言って～？　シチュエーションを限定する文言を
+避けまくると、非常に薄味な仕上がりになる","Lihat apa yang terjadi kalau aku bilang semua itu? Itu hanya akan
+membatasi situasinya. Dan kalau aku mengabaikan frasa-frasa itu
+sama sekali, akhirnya akan terdengar hambar."
+2007014010150,結華,塩梅が難しいわけですよ……,"Itulah masalahku di sini. Sulit menemukan
+keseimbangan yang sempurna..."
+0000000000000,プロデューサー,……なるほど,Begitu ya...
+2007014010160,結華,"もともとはこういうの、聞く側だったじゃん？
+どれだけ元気もらえるかわかってるから、手は抜けないよね","Tahu nggak, aku sudah banyak kali ada di posisi penerima hal-hal
+seperti ini. Aku tahu sendiri betapa itu bisa menghiburmu,
+jadi aku ingin membuatnya dengan benar."
+0000000000000,プロデューサー,……そうだな,...Aku mengerti.
+select,,"そういう経験が
+あるからこそ","Karena kamu tahu
+persis bagaimana
+rasanya..."
+select,,"……それだけ
+考えてくれてたら","Yah kalau kamu
+memikirkannya
+sejauh itu..."
+select,,"どういうのが
+嬉しかった？","Jadi apa yang
+kamu suka dengar?"
+0000000000000,プロデューサー,結華のメッセージは、みんなに刺さりそうだな,"...maka aku yakin pesanmu akan sampai ke
+semua orang."
+2007014010170,結華,はいプレッシャー,"Aduh, itu permintaan yang berat."
+2007014010180,結華,"言われて嬉しいことは……まぁ、想像しやすいかもだけど
+実際それだけじゃないじゃん？","Tapi aku senang mendengarnya dari kamu. Aku bisa membayangkan bagaimana
+jadinya nanti, tapi... Menurutku harus ada sedikit lebih
+dari sekadar itu?"
+2007014010190,結華,"正直こっちサイドに来るまで知らなかったよね
+なんていうかこう……企業側への配慮というか","Sejujurnya, aku baru sadar setelah mengerjakan ini, tapi
+rasanya perusahaan mengharapkan sesuatu yang lebih
+dari ini..."
+2007014010200,結華,"今回は別に言われてないけど……
+商品推した方がいいのかな？　みたいな葛藤","Misalnya, mungkin membantu menyebarluaskan
+produk mereka? Mereka tidak menyebutkannya di arahan,
+si... Jadi aku tidak tahu."
+0000000000000,プロデューサー,……まぁ、そこも塩梅は難しいよな,Iya... Ini situasi yang sulit...
+0000000000000,プロデューサー,それこそ一番冷めるところだろうし,"Dan itu justru bisa jadi hal yang membuatnya kurang
+menyenangkan..."
+2007014010210,結華,それー,Tepat!
+2007014010220,結華,……これはちょっとやりすぎかなぁ？,Aku heran apa ini terlalu berlebihan...?
+2007014010230,結華,"『あーんごめん急に電話して！
+うち寄る前にさ、ホットアイマスク買ってくれない？』","""Eh, maaf menelepon tiba-tiba! Tapi boleh
+mampir beli masker mata hangat di jalan?"""
+2007014010240,結華,"『……うん、そう！　いつも使ってるやつ！
+……助かる～！　あれ使うと安眠度合いが違うんだよねぇ』","""...Iya. Itu dia! Iya, yang selalu
+aku pakai! Bagus! Kamu menyelamatkanku dari malam
+tanpa tidur lagi!"""
+2007014010250,結華,"『んふふ、じゃあ待ってるから！　──違うって、
+アイマスクだけじゃなくてそっちのことも♡』","""Heh! Oke, aku tunggu! ──Hei, maskernya bukan
+satu-satunya yang aku tunggu... Aku juga menunggumu♡"""
+2007014010260,結華,"『忘れちゃった？
+今日は頑張ってご飯作るって言ったじゃん』","""Kamu sudah lupa? Sudah kubilang kalau aku akan
+masak habis-habisan hari ini!"""
+2007014010270,結華,"『おつかいの分と……毎日たーくさん頑張ってる分
+絶品──ではないかもだけど、三峰のご飯で労ったげる』","""Meskipun bukan yang terbaik, kamu pantas mencicipi
+masakan rumahan Mitsumine atas semua
+kerja kerasmu."""
+2007014010280,結華,"『そういうことだから、おつかい後は寄り道なしで
+来てよねー？　……ふふ、またあとで！』","""Jadi langsung ke sini setelah kamu mengambil maskerku,
+mengerti? ...Ehehe, nggak sabar melihat
+ekspresimu!"""
+0000000000000,プロデューサー,メッセージ聞くだけで満足しそうだな,"Menurutku pribadi para penggemar akan senang mendengarkan
+pesan apa pun yang kamu buat."
+2007014010290,結華,それは裏側を知ってるＰたん限定の感想です～,"P-tan, kamu cuma bisa bilang begitu karena kamu tahu
+jauh lebih banyak daripada para penggemar～"
+0000000000000,プロデューサー,はは、確かに,"Haha, kurasa kamu benar."
+2007014010300,結華,"三峰は恋人、三峰は恋人……
+恋人を癒す、恋人を癒す……","Mitsumine... adalah pacar seseorang...
+Seorang pacar... yang menyembuhkan orang yang dicintainya..."
+0000000000000,プロデューサー,いいの浮かびそうか？,Kamu menemukan sesuatu?
+2007014010310,結華,"……なんかこの流れだと
+三峰の思う対恋人モードを晒すみたいでちょっとやだね","Kalau begini terus... Rasanya Mitsumine akan menunjukkan
+sifatnya sebagai pacar. Dan aku tidak suka itu."
+2007014010320,結華,聞いてくれた人もそう思うんだろうなぁ……,"Aku cukup yakin orang-orang akan menyadarinya setelah
+mendengarkan..."
+0000000000000,プロデューサー,"……
+そういう恥ずかしさもあるよな",".......
+Aku bisa membayangkan betapa memalukannya itu..."
+2007014010330,結華,"あくまで作りものですから
+Ｐたんはそこんとこ、肝に銘じて確認するように","Yah, toh ini akan dianggap sebagai akting. Pastikan kamu
+mengingat itu saat memeriksanya, P-tan."
+2007014010340,結華,"『もしもーし？　お疲れお疲れ、今大丈夫？
+……うん、ふふ。ありがと！』","""Halooo? Hei, sekarang waktu yang tepat nggak?
+.....Ooo, hehe! Asyik!"""
+2007014010350,結華,"『特に用事はないんだけどさぁ……
+声が聞きたくなっちゃった的な？』","""Bukan, aku nggak benar-benar punya alasan menelepon...
+selain... Kurasa, aku cuma ingin mendengar
+suaramu?"""
+2007014010360,結華,"『えへへ、珍しいでしょ。知ってる
+たまにはこういう三峰も出てくるわけですよ』","""Hehehe, aku tahu. Jarang-jarang dari aku, ya?
+Yah, Mitsumine pun kadang seperti ini."""
+2007014010370,結華,"『まぁ、当然誰にでもってわけじゃないけど
+──それは知ってくれてるでしょ？』","""Hei, aku nggak akan seperti ini ke sembarang orang, tapi kamu
+sudah tahu itu, kan?"""
+2007014010380,結華,"『……うん。元気出た。そっちも何かあったら──
+や、何もなくても。遠慮なく甘えてくれていいからね』","""...Iya, aku baik-baik saja sekarang, makasih. Tapi hei, kalau ada apa-apa
+terjadi... bahkan kalau itu bukan apa-apa... Aku ingin
+terus mengandalkanmu, oke?"
+2007014010390,結華,"『じゃ、明日も頑張ります！
+そっちもファイトだよ！　ばいばーい！』","""Yah, aku dapat energi yang dibutuhkan untuk besok!
+Kamu juga tetap semangat, ya? Dadah!"""
+2007014010400,結華,"んー……
+やっぱり、その人っぽい内容の、かな","Hmm... Pasti sesuatu yang cocok
+dengan apa yang akan dikatakan orang yang bersangkutan."
+2007014010410,結華,"生身でもキャラクターでも
+こういう企画って結構あるじゃん？","Hal-hal seperti ini pernah dilakukan dengan orang sungguhan
+atau dengan karakter fiksi sebelumnya."
+2007014010420,結華,"二次元三次元問わず、
+推しが関わってる企画は何度も見てきたけど","Aku sudah sering melihat idol dan karakter favoritku
+melakukan hal yang sama persis juga."
+2007014010430,結華,"『これほんとに言うかなー？』みたいな台詞言わされてると
+申し訳なくなったよね……","Meskipun, aku selalu merasa tidak enak saat kampanye-kampanye ini
+membuat mereka mengucapkan kalimat yang mungkin tidak akan
+mereka ucapkan..."
+0000000000000,プロデューサー,"あー……企画の趣旨を優先しすぎて、
+あまりにも本人なら言わない台詞が出てくると","Hmm, aku mengerti. Akhirnya bisa terlihat tidak
+tulus kalau kamu berusaha mengikuti arahannya..."
+2007014010440,結華,"そ！
+萎えるってか冷めるってか、まぁ、うん……","Iya! Memikirkan hal itu terjadi terdengar...
+cukup membuat putus asa... Seperti... Hmm..."
+2007014010450,結華,──ということで,──Pokoknya!
+2007014010460,結華,"普段の三峰っぽいんじゃない？　のテイストで
+先方のオーダーにそってみました！　ご確認ください！","Yang mereka cari hanyalah sedikit rasa Mitsumine yang klasik,
+kan? Jadi sebaiknya penuhi saja apa yang
+mereka harapkan! Pastikan kamu melihatnya!"
+2007014010470,結華,"『もしもーし、こちらお客様の彼女の結華でーす
+お疲れな気配を察知したので、お電話差し上げました』","""Hei, kalau bukan pacar tetangga yang ramah,
+Mitsumine! Aku dengar kamu sudah bekerja
+keras di sana, jadi aku memutuskan untuk meneleponmu."""
+2007014010480,結華,"『──なんで知ってるのかって～？　それは企業秘密♡
+そんなことよりほら、よく聞いて？』","""───Bagaimana aku tahu, katamu? Yah, itu
+rahasia dagang♡ Jadi kenapa kamu tidak fokus
+padaku saja?"""
+2007014010490,結華,"『毎日やらなきゃいけないことと戦ってて
+めちゃめちゃ偉い！　すっごーく頑張ってる！』","""Aku senang mengetahui betapa besar
+usaha yang sudah kamu curahkan setiap hari!
+Aku bangga padamu!"""
+2007014010500,結華,"『……うん？　誰かに褒めてもらいたいタイミングかなって
+それは私の仕事でしょ？』","""...Hmm? Yah, kupikir ini waktu yang tepat untuk
+merayakan apa yang sudah kamu lakukan. Bukankah aku
+melakukannya dengan sangat baik?"""
+0000000000000,スタッフ,"『アンティーカさん
+そろそろスタンバイお願いしまーす！』","""L'Antica, kalian berikutnya. Jadi mohon bersiap!"""
+2007014010510,結華,"『──ああごめんもう休憩終わる……！
+また電話するから、今はこれで何卒……！』","""Oh, sial, kelihatannya waktu istirahat sudah habis!
+Aku harus mengakhirinya sekarang, tapi aku akan meneleponmu lagi nanti!"""
+2007014010520,結華,"『もっとちゃんと話聞くし、なんなら会いに行くからさ
+またあとで。大好きだよ！』","""Kita punya banyak waktu untuk duduk dan mengobrol
+nanti, dan aku bahkan akan menemuimu langsung. Nggak sabar
+bertemu denganmu! Oke, aku cinta kamu! Dadah!"""
+info,produce_events/200701401.json,,
+Translator,Lewdacriz,,
