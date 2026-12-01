@@ -1,0 +1,30 @@
+id,name,text,trans
+4901008040010,恋鐘,"あ、ぷ、プロデューサー……！
+って、わぁ……！？","Ah, P-Produser...!
+Ini, ap...!?"
+0000000000000,プロデューサー,"恋鐘、大丈夫か……？
+何か落ちたみたいだけど","Kogane, kamu baik-baik saja?
+Sepertinya kamu menjatuhkan sesuatu."
+4901008040020,恋鐘,"ふぇ……
+あ、うん～！　だ、大丈夫……！","Hwee...
+Y-Ya! Aku baik-baik saja!"
+0000000000000,プロデューサー,"ああ、これ
+バレンタインか……","Oh, apakah ini... Untuk Hari Valentine?"
+4901008040030,恋鐘,"う、うん
+みんなに配ろうと思っとったばい！","Y-Ya!
+Aku mau pergi memberikan permen ke semua orang!"
+0000000000000,プロデューサー,"はは、そういえば
+何を配ればいいか、悩んでたもんな","Haha, sekarang kamu menyebutkannya.
+Aku khawatir soal apa yang harus kuberikan untuk semua orang."
+4901008040040,恋鐘,"んふふ～
+プロデューサーにもひとつ、おすそ分けせんばね……！","Mhuhu～
+Ini, kamu bisa ambil yang ini, Produser!"
+0000000000000,プロデューサー,えっ、俺もいいのか？,Eh? Kamu yakin?
+4901008040050,恋鐘,"うん、こいは……
+いつもありがと～のやつ！","Ya, cokelat ini untuk mengatakan...
+""Makasih buat semuanya""!"
+4901008040060,恋鐘,"……そうじゃないのは、うち
+まだ……まだ迷っとるけん……","Cokelat lainnya yang mau kukasih ke kamu...
+Aku masih... bingung harus bagaimana..."
+info,special_communications/490100804.json,,
+Translator,,,

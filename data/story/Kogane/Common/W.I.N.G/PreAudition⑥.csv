@@ -1,0 +1,28 @@
+id,name,text,trans
+4004001000230010,恋鐘,"今回はうちのすごいとこをアピールしようと思うんよ！
+どこをアピールすればよか？","Kurasa aku harus tampil dengan sisi terbaikku hari ini!
+Menurutmu apa itu?"
+0000000000000,プロデューサー,（恋鐘のアピールポイントか……）,(Daya tarik Kogane adalah...)
+select,,ポジティブなところ,Sikap positifmu.
+select,,自分の特技,"Keahlian
+khususmu."
+select,,セクシーさ、とか？,"Mungkin
+keseksianmu?"
+4004001000230020,恋鐘,"んふふー！　プロデューサーの言う通りやね
+うち、全力でぶつかってくるばい！","Mhehe! Persis seperti katamu, Produser.
+Aku akan menyerang mereka dengan yang terbaik!"
+0000000000000,プロデューサー,"（うん、恋鐘のこの前のめりな精神なら
+きっと大丈夫だろう）","(Yup, aku yakin mentalitas Kogane yang selalu maju
+akan membantunya."
+4004001000230030,恋鐘,"ええね～！　踊り、演技、歌、料理、似顔絵……
+全部アピールするばい！","Ide bagus～! Menari, akting, menyanyi, memasak,
+menggambar karikatur... Aku akan tampil dengan semua itu!"
+0000000000000,プロデューサー,"（うーん、全部は多すぎるような……
+けど、やる気は十分みたいだな）","(Uh, kurasa semuanya terlalu banyak...
+Tapi dia tidak kekurangan semangat.)"
+4004001000230040,恋鐘,"うんう……って、ええ！？
+ぷ、プロデューサーがそう言うなら……が、頑張るばい","Iya, iya... tunggu, hah!?
+K-kalau kamu bilang begitu... A-aku akan berusaha sebaik mungkin."
+0000000000000,プロデューサー,（動揺させてしまったか……）,(Aku membuatnya kehilangan ketenangan...)
+info,produce_communication_cheers/400400100023.json,,
+Translator,Toiski,,

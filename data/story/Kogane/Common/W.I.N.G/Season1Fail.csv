@@ -1,0 +1,45 @@
+id,name,text,trans
+7902001020010,社長,"結果は聞いた
+……ここまでだったようだな","Aku sudah mendengar hasilnya.
+...Sepertinya ini berakhir di sini."
+0000000000000,プロデューサー,……はい。目標には、届きませんでした,...Ya. Kami gagal mencapai tujuan kami.
+7901001020010,はづき,"『W.I.N.G.』はあらゆるアイドルが
+憧れるステージですからね","W.I.N.G adalah panggung yang diimpikan berbagai idol untuk
+memasukinya."
+7901001020020,はづき,"道はとっても険しかった、
+ということなのでしょう……","Sepertinya jalan yang kalian tempuh terlalu sulit
+kali ini..."
+0000000000000,プロデューサー,結果を出せず、申し訳ありませんでした……,"Saya meminta maaf sebesar-besarnya karena tidak dapat membawa
+hasil apa pun..."
+7902001020020,社長,"……私たちに謝っている場合じゃない
+彼女が、お前を待っているだろう？","...Kamu tidak perlu meminta maaf kepada kami.
+Dia sedang menunggumu, bukan?"
+7902001020030,社長,つらいだろうが、これもプロデューサーの仕事だ,"Mungkin ini menyakitkan, tapi ini juga bagian dari
+pekerjaan seorang produser."
+0000000000000,プロデューサー,……行ってきます,...Aku akan pergi sekarang.
+0000000000000,プロデューサー,"一次審査だが……通らなかった
+残念だったな……恋鐘","Kita tidak bisa lolos babak pertama...
+Sungguh disayangkan... Kogane."
+7004001020010,恋鐘,"そうかぁ……
+ちょこっと残念やね……","Begitu ya...
+Sayang sekali..."
+0000000000000,プロデューサー,……案外落ち着いてるんだな,...Kamu lebih tenang dari yang kukira.
+7004001020020,恋鐘,"まあ、アイドル目指してればこういうこともあるけん
+全部合格できるなんておもっちょらんよ","Yah, itu memang terjadi saat kamu ingin menjadi idol.
+Aku tidak berharap bisa lolos kualifikasi setiap saat."
+7004001020030,恋鐘,"やから、たった一回転んだくらいで泣いてられん！
+それにうじうじするのはうちらしくない！","Makanya, aku tidak akan menangis hanya karena tersandung sekali!
+Bukan gayaku untuk terus terpuruk seperti ini."
+0000000000000,プロデューサー,確かに落ち込んでる恋鐘はあまり想像できないな,"Iya, aku tentu tidak bisa membayangkan kamu
+berkecil hati."
+7004001020040,恋鐘,"そやろ？　うちは失敗してもただでは起きん！
+これを糧にしてまた頑張るばい！","Kan? Aku akan bangkit lagi saat jatuh!
+Dan aku akan memakai kegagalan itu sebagai bahan bakar untuk berusaha lebih keras lagi!"
+0000000000000,プロデューサー,"そうだな。アイドル活動はまだまだこれからなんだ
+また頑張ればいいさ","Kamu benar. Pekerjaan kita baru saja dimulai.
+Kita hanya perlu mencoba lagi."
+7004001020050,恋鐘,"その通り！　そうと決まったら
+さっそくレッスンするばい！　レッツゴー！","Betul banget! Sekarang setelah itu selesai,
+ayo langsung mulai latihan! Ayo!"
+info,produce_events/700400102.json,,
+Translator,Tatami+Pluie(Proofread),,

@@ -1,0 +1,47 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,"Jadi, bagaimana pendapatmu tentang idol yang menjadi
+tanggung jawabmu?"
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","Yah, kita mungkin gagal, tapi kurasa dia adalah idol paling
+luar biasa yang dia bisa."
+6902001070020,社長,……！　そうか……,"Oh? Benarkah, begitu..."
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね","Eheh. Kamu mengatakan pada presiden tepat apa yang
+dia harapkan untuk didengar."
+6901001070020,はづき,"もし違う言葉が出てきたら、
+説教してやるって言って聞かなかったのに","Kalau kamu mengatakan hal lain, dia sudah menyiapkan ceramah
+panjang untukmu. "
+6902001070030,社長,"……うるさいぞ。とにかく、
+そういうことなら私から言うことはない","...Diam. Pokoknya, kalau begitu tidak ada yang perlu
+kukatakan padamu. "
+6902001070040,社長,"さあ、早くその最高のアイドルに
+会いに行ってこい","Yang perlu kamu lakukan sekarang adalah pergi dan bertemu dengan
+idol luar biasa milikmu itu."
+0000000000000,プロデューサー,……はい！,...Tentu saja!
+0000000000000,プロデューサー,恋鐘……『W.I.N.G.』惜しかったな,Kogane... kita sudah begitu dekat dengan W.I.N.G....
+6004001070010,恋鐘,"あと少し……あと少しやったばってん……
+あとほんの少しで優勝やった……","Sedikit lagi... Aku hanya perlu melakukan sedikit lagi...
+Aku sudah sedekat ini untuk memenangkan semuanya..."
+6004001070020,恋鐘,"悔しいなぁ……
+もうちっとうちに実力があれば……","Sangat menyebalkan... kalau saja aku sedikit lebih
+baik..."
+0000000000000,プロデューサー,"……今回は優勝できなかった
+だが、俺は恋鐘がこの敗北を糧にしてくれると信じてるよ","...Kita tidak bisa menang kali ini. Tapi, aku yakin
+kekalahan ini hanya akan mendorongmu maju."
+0000000000000,プロデューサー,"なにせ恋鐘はダメだった時こそ頑張るって知ってるからな
+今回ダメでも恋鐘なら絶対にまた輝ける","Aku tahu justru saat kamu gagal, kamu memberikan yang terbaik.
+Meskipun kamu kalah kali ini, kamu akan bersinar
+terang lagi."
+6004001070030,恋鐘,……ホントにそう思っとると？,...Kamu benar-benar berpikir begitu?
+0000000000000,プロデューサー,ああ、ずっと恋鐘を見てきた俺が保証する,"Ya, aku bersumpah akan terus mengawasimu."
+6004001070040,恋鐘,"……ダメだった時こそ頑張る……
+そうやね。それがうちやね","...Saat aku gagal, aku memberikan yang terbaik... Benar, kan. 
+Itu aku banget."
+6004001070050,恋鐘,"プロデューサーにそこまで言われたら
+挫ける訳にはいかんばい！","Kalau Produser yang mengatakannya, maka aku pasti tidak boleh
+kehilangan semangat!"
+6004001070060,恋鐘,"よし！　うちらしくまた輝いてみせるばい！
+頑張るぞー！　おー！","Baiklah! Saatnya menunjukkan sinarku lagi! Aku akan berusaha
+sekuat tenaga! Oooh!"
+info,produce_events/600400107.json,,
+Translator,Batsu,,

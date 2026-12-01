@@ -1,0 +1,29 @@
+id,name,text,trans
+4004001000120010,恋鐘,"うわー、やっぱりみんな、気合入っとるねー……
+うちも負けられんばい……！","Wah, semua orang bersemangat seperti yang diduga...
+Aku tidak akan ketinggalan...!"
+0000000000000,プロデューサー,"（確かに、空気がピリピリしてるな
+恋鐘も少し緊張しているみたいだ……）","(Memang, ada ketegangan di udara.
+Sepertinya Kogane juga mulai berusaha keras...)"
+select,,必ず合格できるぞ,"Aku yakin
+kamu bisa lolos."
+select,,大丈夫そうか？,"Menurutmu
+ini akan berhasil?"
+select,,"いいアイドルが
+そろってるな","Ini kumpulan
+idol hebat."
+4004001000120020,恋鐘,"そうやね！　プロデューサーの言う通りたい！
+うちにアイドルやらせたら、右に出るもんはおらんもんね！","Betul! Persis seperti katamu! Kalau aku dilepas,
+tidak ada idol yang lebih baik dariku!"
+0000000000000,プロデューサー,（よし、いつも通りの恋鐘の力が出せそうだな）,"(Bagus, sepertinya dia bisa menunjukkan
+energi biasanya.)"
+4004001000120030,恋鐘,"問題なか！　って言いたかけど、少し緊張しとるかも……
+けど、プロデューサーと一緒なら大丈夫たい！","Tidak masalah! Aku bilang begitu, tapi aku agak gugup...
+Tapi aku akan baik-baik saja karena kamu ada di sini bersamaku!"
+0000000000000,プロデューサー,（まだ緊張気味だが、これなら大丈夫そうだな）,"(Dia masih gugup, tapi sepertinya dia akan baik-baik saja.)"
+4004001000120040,恋鐘,"そげんこと分かっとーばい
+ちゃんとうちのこと応援しててよ？","Aku tahu itu.
+Dukung aku saja, oke?"
+0000000000000,プロデューサー,（かける言葉を間違えたかな……？）,(Apa aku memilih kata yang salah...?)
+info,produce_communication_cheers/400400100012.json,,
+Translator,Toiski,,

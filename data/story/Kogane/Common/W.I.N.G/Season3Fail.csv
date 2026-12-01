@@ -1,0 +1,46 @@
+id,name,text,trans
+7902001060010,社長,"やはりここまで来ると、
+乗り越えるべき壁も高かったな……","Jadi temboknya ternyata terlalu tinggi untuk kalian, sekarang
+setelah kalian sampai di sini..."
+7901001060010,はづき,"結果は残念でしたけど……
+おふたりは立派にやってましたよ！","Hasilnya memang disayangkan, tapi...
+Kalian berdua sudah bekerja dengan sangat baik!"
+7901001060020,はづき,"ここまで来れただけでも、
+胸を張って誇れることだと私は思います","Kalian boleh menegakkan kepala dan bangga
+karena sudah sampai sejauh ini."
+7902001060020,社長,"ああ、良い活躍だった
+それはたしかだ","Iya, itu kerja yang bagus.
+Itu bisa kujamin."
+0000000000000,プロデューサー,"……俺もそう思います
+彼女はよくやってくれました","... Aku juga berpikir begitu.
+Dia benar-benar tampil dengan baik."
+7901001060030,はづき,"その言葉を、彼女に直接
+言ってあげましょう？","Tolong sampaikan kata-kata itu langsung padanya, ya?"
+0000000000000,プロデューサー,……はい,...Akan kulakukan.
+0000000000000,プロデューサー,"三次審査の結果だが……通らなかった
+すまない俺の力不足で","Hasil babak ketiga sudah keluar... Kamu tidak lolos.
+Maaf kemampuanku tidak cukup."
+7004001060010,恋鐘,"うんにゃ！
+プロデューサーのせいじゃなかよ","Tidak mungkin!
+Ini sama sekali bukan salahmu!"
+7004001060020,恋鐘,落ちたのはうちの実力不足が原因たい,Aku gagal karena aku kurang kemampuan.
+7004001060030,恋鐘,"ここから上に上がるには
+もっと頑張らんといかんばい……","Aku harus bekerja lebih keras mulai sekarang
+untuk mencapai tempat yang lebih tinggi."
+7004001060040,恋鐘,"それに、うちはもっともっと実力をつけて
+ファンのみんなを楽しませたいけんね！","Lagipula, kalau aku jadi lebih baik dari sekarang, para penggemarku
+juga akan senang!"
+7004001060050,恋鐘,"そやから、うちは諦めんばい！
+これからもアイドル一直線たい！","Makanya aku tidak akan menyerah!
+Aku masih terus melaju lurus ke depan!"
+0000000000000,プロデューサー,"……恋鐘は立派にアイドルとして成長してきてるな
+その心意気で頑張れば、きっと大丈夫だ","...Kamu sudah dewasa dengan baik sebagai idol.
+Dengan tekad seperti itu, aku yakin kamu akan baik-baik saja!"
+7004001060060,恋鐘,"んふふー。そうやろ～？
+うちもアイドルの風格がでてきたやろ？","Hehe. Kamu berpikir begitu juga?
+Aku sudah mengembangkan gayaku sendiri, kan?"
+7004001060070,恋鐘,"そうと決まったらもっとレッスンして
+うちらしいアイドルになっちょるばい！","Setelah diputuskan, ayo berlatih lebih banyak lagi
+dan membuat diriku menjadi idol yang lebih pantas!"
+info,produce_events/700400106.json,,
+Translator,Tatami+Pluie(Proofread),,

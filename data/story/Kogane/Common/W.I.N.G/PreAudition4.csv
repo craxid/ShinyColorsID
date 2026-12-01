@@ -1,0 +1,33 @@
+id,name,text,trans
+4004001000210010,恋鐘,"ここの振付は……よし、タイミングも……よし
+うん！　今日もいい感じたい～","Koreografi ini... oke, timing... oke.
+Yup! Perasaanku bagus banget hari ini～!"
+0000000000000,プロデューサー,"（最後の確認中みたいだな
+しっかりアドバイスして恋鐘らしさをさらに引き出すぞ）","(Sepertinya dia sedang persiapan akhir. Aku akan memancing
+kepribadiannya dengan nasihat terakhir yang mantap."
+select,,"失敗を恐れず
+全力でいこう","Jangan takut salah,
+berikan yang terbaik."
+select,,"気にしすぎるのも
+良くないぞ","Tidak baik kalau
+terlalu khawatir."
+select,,ミスしないようにな,"Pokoknya jangan
+sampai salah."
+4004001000210020,恋鐘,"うん！
+よーし、うちの全力見せるけんねー！","Yup!
+Oke, akan kutunjukkan kemampuanku!"
+0000000000000,プロデューサー,"（よし、さらにやる気を引き出せたな
+この調子なら大丈夫そうだ）","(Bagus, aku berhasil memancing semangatnya.
+Dengan suasana hati seperti ini pasti baik-baik saja.)"
+4004001000210030,恋鐘,"確かにそうかもしれんね！
+ここまで来たら、うちらしくやりきるだけっちゃね！","Kamu mungkin benar soal itu!
+Aku sudah sampai sejauh ini, akan kuselesaikan dengan caraku!"
+0000000000000,プロデューサー,（うまく肩の力が抜けたようだな）,(Sepertinya dia sudah cukup rileks.)
+4004001000210040,恋鐘,"も、もちろん、大丈夫ばい！
+この日のためにレッスンしてきたんやし、大丈夫……！","T-tentu saja aku baik-baik saja!
+Aku baik-baik saja, aku sudah berlatih untuk hari ini...!"
+0000000000000,プロデューサー,"（余計なことを言って
+少し不安にさせてしまったか……？）","(Apa aku mengatakan sesuatu yang tidak perlu
+dan malah membuatnya gelisah...?)"
+info,produce_communication_cheers/400400100021.json,,
+Translator,Toiski,,

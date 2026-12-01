@@ -1,0 +1,59 @@
+id,name,text,trans
+0000000000000,プロデューサー,"やったな、恋鐘
+三次審査合格したぞ！","Kita berhasil, Kogane.
+Kita lolos babak ketiga!"
+7004001050010,恋鐘,"ホントに！？
+いやったー！","Serius!?
+Baiklah!"
+0000000000000,プロデューサー,これも普段から恋鐘が努力している結果だな,Ini hasil dari usahamu.
+0000000000000,プロデューサー,"それに、最近の恋鐘のステージは
+なんだか前と違う気がする","Juga, kurasa ada sesuatu yang berbeda dari
+penampilan panggungmu akhir-akhir ini."
+0000000000000,プロデューサー,"なんというか……
+吹っ切れて恋鐘らしさがさらに出てきたと思う","Bagaimana mengatakannya...? Rasanya kamu punya lebih sedikit
+keraguan dan lebih banyak gayamu sendiri."
+7004001050020,恋鐘,"そうなんよ！
+プロデューサーもわかってくれた？","Betul!
+Kamu juga mengerti, Produser?"
+7004001050030,恋鐘,"うち、今は最初にやってたころと
+ステージに立つ感覚が全然違くてなー","Aku merasa sangat berbeda saat naik panggung
+sekarang dibandingkan saat pertama kali memulai."
+7004001050040,恋鐘,"今までは、歌や踊りを間違えないようにって
+ずーっと気張ってたばってん……","Dulu aku selalu terlalu tegang, memastikan kalau
+aku tidak mengacaukan nyanyian dan tarianku."
+7004001050050,恋鐘,"けど、最近は
+失敗気にせんようにしたんよ！","Tapi, akhir-akhir ini pikiran soal mengacaukan sudah tidak
+menggangguku lagi."
+7004001050060,恋鐘,"失敗することば怖がって
+ちっちゃくなるのは、うちらしくないやん？","Bukan gayaku untuk mengecut dan takut gagal,
+kan?"
+0000000000000,プロデューサー,"ああ、恋鐘の元気で一生懸命な姿を
+ファンは見にきてるからな","Iya, para penggemar datang untuk melihatmu karena kamu
+penuh energi dan selalu memberikan yang terbaik."
+7004001050070,恋鐘,"うん、うち、プロデューサーにアドバイスもらって
+変われたと思う","Iya, kurasa aku berubah setelah menerima nasihat
+darimu, Produser."
+7004001050080,恋鐘,"失敗してもよかけん
+自分の最高の演技をみんなに見せる……","Tidak apa-apa kalau salah, selama aku menampilkan
+penampilan terbaikku untuk semua orang..."
+7004001050090,恋鐘,それが一番大事なんやって！,Itulah bagian terpenting!
+7004001050100,恋鐘,"そしたら、前にも増して
+ライブがばり楽しくなってなー！","Kalau aku melakukan itu, aku bisa menikmati penampilan live-ku lebih
+dari sebelumnya!"
+7004001050110,恋鐘,"うちが楽しんどるとファンのみんなも
+ばり楽しそうにしてくれるとよ！","Saat para penggemarku melihat betapa aku bersenang-senang, sepertinya
+mereka juga menikmatinya!"
+7004001050120,恋鐘,"ほんでまたうちも頑張ろ！　ってなって……
+もう、ホントいいことづくめよ！","Lalu aku berpikir sendiri, ""Aku masih bisa lebih baik!""...
+Aduh, hal baik datang silih berganti!"
+0000000000000,プロデューサー,"そうか、恋鐘は自分のアイドルとしてのスタイルを
+確立できたんだな","Begitu ya, kamu sudah bisa menemukan citramu sendiri sebagai idol
+sekarang."
+7004001050130,恋鐘,"うん！　これもみんなプロデューサーのおかげよ！
+ホントにありがとーね！","Iya! Dan semuanya berkat kamu, Produser!
+Aku sangat bersyukur!"
+7004001050140,恋鐘,"うち、これからもばり頑張るけん
+ずーっとよろしゅうね！　プロデューサー","Aku akan berusaha sebaik mungkin mulai dari sini juga,
+Ayo terus bekerja keras bersama-sama, Produser!"
+info,produce_events/700400105.json,,
+Translator,Tatami+Pluie(Proofread),,
