@@ -1,0 +1,105 @@
+id,name,text,trans
+2006011010010,咲耶,吸血鬼──,Vampir──
+0000000000000,プロデューサー,ああ！,Ya!
+0000000000000,プロデューサー,"ちょうどハロウィン特集号らしくてな、
+そういう衣装を着てほしいってことだった","Program spesial ini bertema Halloween, jadi mereka
+ingin kau memakai sesuatu yang seperti itu."
+0000000000000,プロデューサー,"写真と一緒に、SNSに載せる動画も撮るんだそうだ
+……ここまでで何か気になることはあるか？","Selain pemotretan, mereka juga akan merekam
+video untuk diunggah ke media sosial.
+Apakah itu menarik minatmu sejauh ini?"
+2006011010020,咲耶,そうだね……,Mari kita lihat...
+2006011010030,咲耶,"親愛なる我がプロデューサーが、
+心なしか浮かれているように見えるのはなぜか──","Kenapa tepatnya Produser kesayangan saya tampak
+sangat gembira saat ini──"
+2006011010040,咲耶,こんな質問はアリかい？,...Bolehkah saya bertanya itu?
+0000000000000,プロデューサー,はは、わかっちゃうんだな……,"Haha, kau berhasil menebakku..."
+0000000000000,プロデューサー,似合うと思ったからだよ,Karena aku pikir peran itu cocok untukmu.
+2006011010050,咲耶,え,Eh?
+0000000000000,プロデューサー,"きっと、素晴らしい咲耶が見られる
+いい未来が約束されてるだろ？","Kau pasti akan menampilkan pertunjukan yang luar biasa.
+Aku bisa merasakannya!"
+0000000000000,プロデューサー,だから楽しみでさ,"Jadi ya, aku menantikannya."
+2006011010060,咲耶,──……,──......
+2006011010070,咲耶,──まったく。困った人だね,"──Aduh.
+Kau sungguh orang yang merepotkan."
+2006011010080,咲耶,"『そんなにいじらしいことを言われては
+抑えがきかなくなってしまう』","""Kalau kau mengucapkan hal-hal yang begitu memilukan,
+Saya tidak akan bisa menahan diri lagi."""
+2006011010090,咲耶,"『──私は、アナタの首に牙を突き立てるのを
+我慢しているというのに』","""──Saya mengerahkan seluruh kekuatan saya untuk menghentikan
+diri saya menancapkan taring saya ke lehermu..."""
+2006011010100,咲耶,『──……ねぇ、血を頂いても？』,"""──Hei. Maukah kau memberikan darahmu?"""
+2006011010110,咲耶,──なんて,──Bercanda saja.
+0000000000000,プロデューサー,──！,──!
+2006011010120,咲耶,"さて、プロデューサー
+ぜひとも感想をもらいたいところだ","Baiklah, Produser.
+Dengan senang hati, tolong berikan pendapatmu."
+2006011010130,咲耶,……私は、アナタの期待に応え得る吸血鬼だったかな？,"...Apakah penampilan itu memenuhi
+harapanmu, mungkin?"
+0000000000000,プロデューサー,"そりゃあもう……！
+ドキドキしたよ、咲耶の本気はすごいな","Tentu saja...! Itu sangat mendebarkan!
+Penampilanmu benar-benar mengesankan."
+2006011010140,咲耶,"それを聞いて安心したよ
+やはり、人ではない存在を演じるのは難しいからね","Lega mendengarnya.
+Cukup sulit untuk berperan sebagai makhluk yang tidak ada."
+2006011010150,咲耶,よければ、もっとアドバイスをもらいたいな,"Kalau kau mau, saya ingin mendengar saran apa pun yang
+kau miliki."
+2006011010160,咲耶,"私を待ってくれているファンのみんなが
+一番喜んでくれるパフォーマンスはどれなのか","Saya ingin memberikan penampilan yang akan
+dinikmati para penggemar saya, sebisa mungkin."
+0000000000000,プロデューサー,ああ、一緒に考えよう,Ya! Mari kita kerjakan bersama.
+0000000000000,プロデューサー,そうだな、たとえば──……,"Mari kita lihat, mungkin kau bisa──"
+select,,"もっとクールに
+してみよう","Cobalah menjadi
+sedikit lebih keren."
+select,,最大限優しく、だ,"Tunjukkan kebaikan yang
+melimpah kepada mereka."
+select,,"可愛さを
+強く出すとか","Cobalah menonjolkan
+sisi imutmu."
+0000000000000,プロデューサー,"話が通じないかもしれない、
+わかり合えないのかもしれない──","Percakapanmu mungkin tidak mengalir, kau mungkin tidak
+saling memahami satu sama lain..."
+0000000000000,プロデューサー,そういう、種族が違うからこその恐怖を醸してみるんだ,"Cobalah menekankan perbedaan antara manusia dan
+vampir. Menjelaskannya akan benar-benar menimbulkan ketakutan."
+0000000000000,プロデューサー,いつもの咲耶とは反対のイメージだな,"Sama sekali berbeda dari kepribadianmu, ya,
+Sakuya?"
+2006011010170,咲耶,"ふむ、なるほど……
+企画だからこそ、違ったイメージを届ける……","Hmm, saya mengerti...
+Dan saya bisa menunjukkan citra yang begitu kontras
+melalui proyek ini..."
+2006011010180,咲耶,──わかった。こんな感じかな？,"──Saya mengerti. Seperti ini, mungkin?"
+2006011010190,咲耶,『お前は、私の餌であるということを理解しろ』,"""Kau harus mengerti, kau hanyalah mangsa bagi
+saya."""
+2006011010200,咲耶,"『理解したら、次は──
+……そうだ。大人しく、その血を差し出せ』","""Dan begitu kau mengerti, yah──
+...Tentu saja. Diamlah, dan serahkan darahmu."""
+0000000000000,プロデューサー,"こんなに優しいなんて、何か裏があるんじゃないかって
+思うぐらい","Kalau kau menunjukkan kebaikan yang luar biasa,
+Akan terasa seperti ada motif tersembunyi di baliknya."
+0000000000000,プロデューサー,……要は、胡散くささを出してほしいってことだな,"...Dengan kata lain, cobalah menimbulkan perasaan curiga
+melalui itu."
+2006011010210,咲耶,"フフ
+なかなかやりがいのあるオーダーだね","Hehe.
+Yah, ini tampaknya perintah yang layak dipenuhi."
+2006011010220,咲耶,……よし──！,......Baiklah──!
+2006011010230,咲耶,『──さぁ、正直に』,"""──Baiklah, tolong jujur..."""
+2006011010240,咲耶,"『白状してごらん
+……私に吸われたいんじゃないのかい？』","""Kau tidak bisa menyangkalnya...
+Kau ingin saya menikmati darahmu, bukan?"""
+2006011010250,咲耶,おや、吸血鬼が？,"Aduh, vampir pula?"
+0000000000000,プロデューサー,"ああ
+ファンサービスの一環でもあるし","Ya.
+Menarik perhatian penggemar juga penting, lagipula."
+0000000000000,プロデューサー,おねだりでもするような気持ちでさ,"Cobalah menggambarkan perasaan menginginkan,
+seolah-olah kau memohon pada mereka."
+2006011010260,咲耶,なかなか恥ずかしくなる言い回しをしてくれるじゃないか,"Itu cara yang memalukan untuk mengatakannya,
+harus saya akui."
+2006011010270,咲耶,……やってみるね,...Saya akan mencobanya.
+2006011010280,咲耶,『……アナタが欲しい、と私が言ったら』,"""...Kalau saya bilang bahwa saya menginginkanmu..."""
+2006011010290,咲耶,"『──ねぇ。きっと、喜んで
+その身を捧げてくれるよね……？』","""──Hei. Kau kemudian dengan senang hati akan memberikan darahmu,
+kan...?"""
+info,produce_events/200601101.json,,
+Translator,nkei,,

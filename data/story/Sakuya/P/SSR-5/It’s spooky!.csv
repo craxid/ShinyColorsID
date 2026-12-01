@@ -1,0 +1,74 @@
+id,name,text,trans
+0000000000000,スタッフ,では、本番お願いしまーす,"Baiklah, mari kita mulai merekam."
+0000000000000,スタッフ,スタート,Mulai!
+0000000000000,スタッフ,──カット！,──Potong!
+0000000000000,スタッフ,"お疲れ様でした
+白瀬さんの個人パートはこちらで終了です","Kerja bagus!
+Bagianmu sudah selesai, Shirase-san."
+0000000000000,スタッフ,"月岡さんは一度着替えていただいた後、
+メインの撮影を──","Tsukioka-san, kita akan memulai pemotretan utama
+setelah kau selesai berganti pakaian──"
+0000000000000,プロデューサー,"お疲れ様、咲耶！
+すごくよかったぞ──！","Kerja bagus, Sakuya!
+Kau luar biasa di sana──!"
+2006011030010,咲耶,ああ──ありがとう、プロデューサー,"Ya──Terima kasih, Produser."
+2006011030020,咲耶,アナタの尽力のおかげだね,Ini semua berkat bantuanmu.
+2006011030030,咲耶,"吸血鬼という役を
+迷いなく演じることができたのは──","Alasan saya bisa memerankan peran vampir
+tanpa ragu──"
+2006011030040,咲耶,アナタとの練習があったからだ,Itu karena latihan saya bersamamu.
+0000000000000,プロデューサー,"はは
+なんでもかんでも俺の手柄にされちゃ困るな","Haha.
+Kau tidak bisa membuat kedengarannya seolah aku yang melakukan semua pekerjaan."
+0000000000000,プロデューサー,立派な吸血鬼だったのは、間違いなく咲耶なんだから,"Orang yang memerankan vampir dengan sempurna
+adalah kau, lagipula."
+2006011030050,咲耶,フフ……,Hehe...
+2006011030060,咲耶,"私としては、アナタという乙女の献身が
+吸血鬼の私を形作ったのだと思っているのだけれど","Dari sudut pandang saya, itu adalah dedikasimu yang seperti gadis
+muda yang memberi bentuk pada peran vampir
+saya, bukan?"
+2006011030070,咲耶,"──しかし、アナタからの賛辞という糧もまた
+甘くて味わい深い","──Tapi saya harus bilang, pujianmu selalu
+begitu manis dan mencerahkan."
+2006011030080,咲耶,ありがたく頂戴するとしようか,Mungkin saya akan menerima pujianmu dengan rendah hati.
+0000000000000,プロデューサー,そうしてくれると嬉しいよ,Itu akan membuatku senang.
+0000000000000,プロデューサー,……あと、乙女は勘弁だ,"...Juga, berhentilah dengan sebutan ""seperti gadis muda"" itu."
+2006011030090,咲耶,フフフ……！,Hahaha...!
+0000000000000,プロデューサー,"──それじゃあ、先に控室に戻っててくれ
+インタビューが始まるまで休憩時間になるから──","──Ngomong-ngomong, kau bisa kembali ke ruang tunggu.
+Masih ada waktu sebelum wawancara, jadi kau bisa
+beristirahat sampai saat itu──"
+2006011030100,咲耶,"……ああ
+アナタはもう行ってしまうんだね……？","...Ahh.
+Kau sudah pergi secepat ini...?"
+0000000000000,プロデューサー,え？,Hah?
+2006011030110,咲耶,"ひどい人だ
+プロデューサー、私はアナタを確かに虜にしたと思ったのに","Betapa kejamnya kau...
+Saya yakin saya telah menjadikanmu tawanan saya..."
+2006011030120,咲耶,"アナタは簡単に私のそばを離れると言う
+……やはり私のチャームでは不十分なのだろうか","Kau bisa meninggalkan sisiku dengan begitu
+mudah... Mungkin pesona saya tidak cukup kuat..."
+2006011030130,咲耶,アナタをとどめておけないのだから──……,Karena tampaknya saya tidak bisa menghentikan kepergianmu──...
+0000000000000,プロデューサー,おいおい……！？,"Hei, hei...!!"
+2006011030140,咲耶,"──このまま腕の中に閉じ込めて、
+飽きるほど牙を立てられたらどんなにいいか……","──Oh, betapa saya berharap bisa memelukmu dalam pelukan saya,
+dan menancapkan taring saya padamu sampai saya lelah...
+Berapa kali lagi yang dibutuhkan...?"
+0000000000000,プロデューサー,こら、咲耶……！,"Sakuya, hentikan...!"
+2006011030150,咲耶,──おっと。これは失礼,"──Oh, astaga. Itu sangat tidak sopan dari saya."
+2006011030160,咲耶,"少々悪戯が過ぎてしまったようだね
+すまない、プロデューサー","Sepertinya godaan kecil saya sudah terlalu jauh.
+Maafkan saya, Produser."
+2006011030170,咲耶,"ハロウィンの住人のやったこととして──
+水に流してもらえると嬉しいな？","Mari kita anggap kejadian ini sebagai saya yang ikut
+dalam semangat Halloween, dan lupakan saja,
+setuju?"
+0000000000000,プロデューサー,"はは……
+なかなか心臓にくる悪戯だな……","Haha...
+Hal seperti itu tidak baik untuk jantungku..."
+2006011030180,咲耶,フフ、悪かったよ,"Hehe. Maaf, sungguh."
+2006011030190,咲耶,"許してほしい
+私の親愛なるプロデューサー","Tolong maafkan saya,
+Produser kesayangan saya..."
+info,produce_events/200601103.json,,
+Translator,nkei,,

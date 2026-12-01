@@ -1,0 +1,132 @@
+id,name,text,trans
+2006011040010,咲耶,"はづきさん！
+現場で頂いたお菓子、冷蔵庫に入れておくよ──","Hazuki-san!
+Saya akan menyimpan camilan yang saya dapat dari pemotretan di kulkas──"
+2006011040020,咲耶,"──おや
+今日のキミはこんなところにいたんだね、コウモリくん","──Aduh.
+Sepertinya kau ada di sini kali ini, kelelawar kecil."
+2006011040030,咲耶,"可哀想に、こんなに冷えて……
+キミのご主人様はひどい仕打ちをするものだ","Kasihan, ditempatkan di tempat yang begitu dingin...
+Tuanmu memperlakukanmu dengan sangat kejam."
+2006011040040,咲耶,"──おいで
+私とともに行こう","──Ke sini.
+Ikutlah dengan saya."
+2006011040050,咲耶,"……キミのご主人様には
+反省をしてもらわなきゃ、だな","...Kita harus membuat tuanmu merenungkan apa yang
+telah ia lakukan."
+0000000000000,プロデューサー,ただいま戻りました──,Aku kembali──
+0000000000000,プロデューサー,"……さて
+今日はどこに隠れてるのかな～……？","...Baiklah...
+Di mana dia bersembunyi hari ini～...?"
+0000000000000,プロデューサー,"（昨日は観葉植物の鉢の中だっただろー
+その前は、雑誌の陰で……）","(Kemarin, dia ada di dalam pot tanaman hias,
+kan... Dan sebelumnya, di bawah majalah...)"
+0000000000000,プロデューサー,"（……テレビの裏にいたこともあったよな
+同じ場所には隠さないだろうから……）","(...Dia juga pernah berada di belakang TV...
+Kurasa dia tidak akan berada di tempat yang sama lagi, jadi...)"
+0000000000000,プロデューサー,"（そろそろ倉庫に行ってる可能性も考えるべきか──
+って、お……！）","(Apakah dia di gudang kali ini──
+Tunggu... Oh!)"
+0000000000000,プロデューサー,"窓なんて、今日はずいぶんわかりやすいところにいるんだな
+『星が見たい』とか、おねだりでもしたのか？","Melihat ke luar jendela, ya? Cukup sederhana...
+Apakah kau sangat ingin melihat bintang?"
+0000000000000,プロデューサー,（──あ。メモがついてる……）,"(──Oh, ada catatan yang menempel...)"
+2006011040060,咲耶,『プロデューサー？』,"""Produser?"""
+2006011040070,咲耶,"『冷蔵庫の中に入れるなんて、
+コウモリくんが冷えて可哀想なんじゃないか？』","""Saya tidak percaya kau menempatkan makhluk malang itu di
+kulkas. Tidakkah kau merasa kasihan padanya?"""
+0000000000000,プロデューサー,──おっと,──Ups.
+0000000000000,プロデューサー,"……はは……
+確かにそこには気が回っていなかった……","...Haha...
+Aku memang tidak terlalu memperhatikan saat menempatkannya di sana..."
+0000000000000,プロデューサー,すまん、コウモリくん,"Salahku, kawan kecil."
+0000000000000,プロデューサー,"見つからないようにするのに夢中になりすぎて、
+君の都合を無視しちゃってたな","Aku begitu terobsesi menemukan tempat yang bagus,
+Aku tidak memikirkan kebaikanmu."
+0000000000000,プロデューサー,"……代わりに
+今日はとっておきの場所に連れていくから","...Aku akan menebusnya dengan menempatkanmu di tempat terbaik
+yang kuketahui."
+select,,"おやつのある
+引き出し","Laci
+berisi permen."
+select,,倉庫,"Ruang
+Gudang."
+select,,"ソファの
+クッションの上","Di atas
+sofa."
+0000000000000,プロデューサー,──よし、こっち,"──Oke, di sini."
+0000000000000,プロデューサー,ここのお菓子、この間補充したばっかりなんだ,Baru saja diisi ulang dengan lebih banyak permen.
+0000000000000,プロデューサー,"お詫びと言ったらなんだけど──
+よかったら、食べてくれ","Makanlah sebanyak yang kau mau──
+Anggap saja ini permintaan maafku."
+0000000000000,プロデューサー,遠慮はナシだぞ,Tidak perlu menahan diri.
+2006011040080,咲耶,おはようございます,Selamat pagi.
+2006011040090,咲耶,"フフ
+ここにいたのかい？","Hehe.
+Kau di sini kali ini?"
+2006011040100,咲耶,さながら、キミ専用のパティスリーといった風情だね,"Seolah-olah seluruh laci ini adalah
+toko kue pribadimu sendiri."
+2006011040110,咲耶,"『お菓子は好きかな？
+昨日のお詫びに、色々用意してみたんだ』","""Apakah kau suka manisan?
+Saya menyiapkan ini untuk meminta maaf atas kejadian kemarin."""
+2006011040120,咲耶,"『よかったら、食べてくれ
+遠慮はナシだぞ』","""Makanlah sebanyak yang kau suka.
+Tidak perlu menahan diri."""
+2006011040130,咲耶,"……フフ
+キミのご主人様は、なんて言っていたんだろうか","...Hehe.
+Mungkin tuanmu mengatakan sesuatu seperti itu?"
+0000000000000,プロデューサー,"……決めた
+でも準備がいるんだ、もうちょっと待ってな","...Aku sudah memutuskan.
+Tapi... persiapannya akan memakan waktu, jadi tunggu sebentar."
+0000000000000,プロデューサー,"えっと……？
+確か空き箱がこの辺に──……","Hmm...
+Kalau aku ingat dengan benar, ada kotak kosong
+di suatu tempat di sini──..."
+2006011040140,咲耶,おはようございます,Selamat pagi.
+2006011040150,咲耶,"──ああ……！
+これはまた、素敵な寝室を用意してもらったね……！","──Ooh...!
+Sepertinya kamar tidur yang indah telah disiapkan
+untukmu...!"
+2006011040160,咲耶,"（お菓子の空き箱の部屋……
+綿を敷き詰めたマグカップは、ベッドのつもりかな……？）","(Kamar yang terbuat dari kotak permen kosong...
+Apakah cangkir dengan kain yang terbentang di atasnya adalah tempat tidurmu,
+mungkin?)"
+2006011040170,咲耶,"（……フフ、テーブルや椅子まで……
+器用なんだね、プロデューサー）","(...Hehe, bahkan ada meja dan kursi...
+Betapa detailnya kau, Produser.)"
+2006011040180,咲耶,キミのご主人様は、可愛らしい人だ,Tuanmu adalah orang yang sangat manis.
+2006011040190,咲耶,"……ときどきうっかりすることもあるけれど、
+こうしてキミに多くの愛情を注いでくれている","...Dia punya saat-saat di mana dia sedikit ceroboh,
+tapi dia pasti telah memberimu banyak cinta kali ini,
+Saya yakin kau bisa merasakannya."
+2006011040200,咲耶,"…………ねぇ、コウモリくん
+これは、自慢なのだけれど","...Hei, kelelawar kecilku.
+Ini mungkin terdengar seperti membual, tapi..."
+2006011040210,咲耶,"──キミの可愛らしいご主人様は、
+私の素晴らしいプロデューサーでもあるんだよ？","──Tahukah kau bahwa tuanmu yang manis kebetulan
+juga adalah Produser saya yang luar biasa?"
+2006011040220,咲耶,……フフ……,...Hehe...
+0000000000000,プロデューサー,"……一番居心地がいい場所って言ったら、
+ここだよな","...Kalau kita bicara soal tempat paling nyaman,
+pasti ini."
+0000000000000,プロデューサー,──……あとは、そうだな……,"──....Apa lagi...
+Ah..."
+2006011040230,咲耶,おはようございます,Selamat pagi.
+2006011040240,咲耶,──フフッ,──Hehe.
+2006011040250,咲耶,"昨日の私の隠し場所に負けないくらい、
+わかりやすいところにいるじゃないか","Tempat hari ini begitu mudah ditemukan, seolah dia
+sudah menyerah setelah tempat persembunyiannya kemarin."
+2006011040260,咲耶,"『コウモリくん専用！』とは
+──ずいぶん格上げをしてもらったね？　コウモリくん","""Hanya untuk kelelawar ini!"", begitu tulisannya.
+──Statusmu sudah naik cukup banyak, bukan?"
+2006011040270,咲耶,"……知っているかい？
+それは、あの人のお気に入りのクッションなんだよ","...Tahukah kau?
+Tempat itu adalah bantal favoritnya."
+2006011040280,咲耶,ソファに座る時、彼はよくそれを使っているんだ,"Setiap kali dia duduk di sofa,
+dia selalu memilih tempat itu."
+2006011040290,咲耶,自分の一番を、キミに譲ってくれたんだね,Saya lihat dia menyerahkan tempat favoritnya untukmu.
+2006011040300,咲耶,"──まったく
+うらやましいコウモリくんだ","──Aduh.
+Saya cukup iri padamu, kelelawar kecilku."
+info,produce_events/200601104.json,,
+Translator,nkei,,
