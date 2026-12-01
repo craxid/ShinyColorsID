@@ -1,0 +1,46 @@
+id,name,text,trans
+1001001001010010,真乃,"プロデューサーさん、アイドルって、
+思ったより体をたくさん動かすお仕事なんですね","Tau tidak, Produser...
+ternyata pekerjaan idol itu jauh lebih banyak
+menggerakkan badan dari yang kukira."
+0000000000000,プロデューサー,"歌うのも踊るのも体力がいるからな
+きつく感じるか？","Iya, menyanyi dan Dance sama-sama butuh stamina.
+Terlalu berat buatmu?"
+1001001001010020,真乃,"いえ、体力にはちょっぴり自信があるので大丈夫です
+今週もがんばります！　むんっ！","Tidak apa-apa kok. Soal stamina, aku sedikit
+percaya diri. Minggu ini pun aku akan
+semangat penuh! Mun!"
+0000000000000,プロデューサー,（確かに体力の心配はなさそうだ）,(Sepertinya dia memang sanggup menjalaninya.)
+select,,"前よりも体力
+ついたんじゃないのか","Mungkin staminamu
+sekarang lebih
+kuat dari sebelumnya."
+select,,俺も「むんっ」,"Aku juga!
+""Mun""!"
+select,,"疲れたなら
+休みにしようか","Kalau kamu capek,
+hari ini libur
+saja."
+1001001001010030,真乃,"はいっ、そう思います
+いつもやっているレッスンのおかげですね","Iya, kurasa begitu!
+Itu pasti berkat semua latihan yang selama ini
+kujalani."
+1001001001010040,真乃,"頑張ってる成果が出てきてるんだなって思うと、
+とってもうれしいです","Usahaku selama ini mulai membuahkan hasil,
+dan mengetahui itu membuatku sangat senang!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya lancar sekali.)"
+1001001001010050,真乃,ほわ、プロデューサーさんも元気いっぱいですねっ,"Hwa, ternyata Produser juga
+penuh energi, ya!"
+1001001001010060,真乃,"今週も一緒に頑張りましょう
+むんっ","Mari kita jalani minggu ini bersama dengan semangat.
+Mun!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan lancar lah.)"
+1001001001010070,真乃,"ほわわ……いえ、私は大丈夫ですっ
+心配してくれてありがとうございます","Hwawa...
+Terima kasih sudah khawatir, tapi aku benar-benar tidak apa-apa!"
+1001001001010080,真乃,"プロデューサーさんも、
+疲れたときは言ってくださいね","Produser juga begitu, ya.
+Kalau merasa capek, bilang padaku, oke?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang yang lain saja...)
+info,produce_communications/100100100101.json,
+Translator,Pluie,

@@ -1,0 +1,35 @@
+id,name,text,trans
+1001001001310010,真乃,プロデューサーさんっ……,Produser...
+0000000000000,プロデューサー,ん、どうした？,"Hm, ada apa?"
+1001001001310020,真乃,"この前、ファンの方から『癒される～』って言われたんです
+だけど、なんて返事していいか、わからなくて……","Kemarin, ada penggemar yang bilang dia merasa ""tenang"" karenaku.
+Aku tidak tahu harus menjawab apa..."
+0000000000000,プロデューサー,（ファンの気持ち、よくわかるなぁ）,(Aku sangat paham perasaan penggemarnya...)
+select,,何も言わず、微笑,"Tidak usah berkata apa-apa,
+tersenyum saja."
+select,,「ほわ～」って言おう,"Bilang ""hwaa"""
+select,,"「ありがとう」で
+いいんじゃ","Cukup bilang
+""Terima kasih""
+saja."
+1001001001310030,真乃,"……何も言わずに微笑めばいいんですか？
+えっと……こう、でしょうか？","...Maksudmu aku cukup tersenyum, tanpa berkata apa-apa?
+Emm... maksudmu... seperti ini?"
+1001001001310040,真乃,"ほわ……？
+プロデューサーさんまでにこにこ顔になりました？","Hwa...?
+Produser kok ikut tersenyum juga?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya lancar sekali.)"
+1001001001310050,真乃,"ほわ～って言えばいいんですか……？
+ええと、じゃあ練習してみますね","Maksudmu aku harus bilang ""hwaaa""...?
+Emm... baiklah, akan kucoba."
+1001001001310060,真乃,"ほわ～……違うような気が……？
+ほわ～……こんな感じですか、プロデューサーさん？","Hwaa.... Rasanya bukan begitu...?
+Hwaa... seperti ini, Produser?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan lancar lah.)"
+1001001001310070,真乃,はいっ、次からはそうしてみますねっ,"Baik, lain kali akan kucoba begitu."
+1001001001310080,真乃,"ほわわわ……
+私って、癒されるんですねぇ……？","Hwawawa...
+Jadi orang-orang merasa tenang karenaku, ya..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang yang lain saja...)
+info,produce_communications/100100100131.json,
+Translator,Pluie,

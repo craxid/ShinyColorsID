@@ -1,0 +1,42 @@
+id,name,text,trans
+1001001000610010,真乃,次のお休みは晴れるといいな～,Semoga cuaca cerah di hari liburku berikutnya...
+0000000000000,プロデューサー,"おはよう、真乃
+どうしたんだ、カレンダーをそんなに見つめて？","Pagi, Mano.
+Kenapa, menatap kalender seperti itu?"
+1001001000610020,真乃,"実は、次のお休みにハイキングに行こうと思って
+今から楽しみなんです","Aku berencana pergi mendaki gunung di
+hari liburku berikutnya. Dari sekarang saja aku sudah tidak sabar!"
+0000000000000,プロデューサー,（ハイキングか……）,(Mendaki gunung ya...)
+select,,ヤッホーって言うのか？,"Kamu berteriak
+""ya-ho""
+di atas sana?"
+select,,山へはよく行くのか？,"Kamu sering pergi
+ke gunung ya?"
+select,,"怪我すると危ないし、
+やめておこう","Lebih baik jangan,
+nanti kamu
+bisa cedera."
+1001001000610030,真乃,"はいっ
+やっぱり山へ行ったらヤッホーです","Iya! Mendaki gunung rasanya kurang lengkap tanpa teriakan ya-ho
+satu dua kali!"
+1001001000610040,真乃,"レッスンの成果を活かして、
+おっきなおっきな山びこを響かせてきますね","Akan kupakai hasil latihanku supaya
+teriakannya bergema keras sekali!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1001001000610050,真乃,"山に咲くお花を見たりするのが好きで、
+たまに行くことがありますっ","Aku suka melihat bunga-bunga yang tumbuh di
+gunung, jadi aku kadang pergi ke sana."
+1001001000610060,真乃,"今回はひさしぶりに行くので、
+楽しんでこようって思ってますっ","Sudah lama aku tidak pergi, jadi kali ini aku akan
+menikmatinya."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan baik.)"
+1001001000610070,真乃,"ほわわ……やめた方がいいんでしょうか……？
+アイドルですし、よけいな怪我をしたらいけませんね……","Hwawa... menurutmu lebih baik aku tidak pergi ya...?
+Sekarang aku sudah jadi idol, kurasa aku memang tidak boleh mengambil risiko
+cedera..."
+1001001000610080,真乃,"楽しみにしてましたけど、
+やっぱりやめておきますねっ","Padahal aku sudah sangat menantikannya, tapi kurasa akan
+kubatalkan saja."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya tadi aku bilang hal lain saja...)
+info,produce_communications/100100100061.json,
+Translator,"Pluie, Emelia",

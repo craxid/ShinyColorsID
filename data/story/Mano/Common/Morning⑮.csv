@@ -1,0 +1,44 @@
+id,name,text,trans
+1001001001510010,真乃,"お仕事とはわかっていても、
+ロケでいろんな所へお出かけできるのはうれしいです","Aku tahu ini pekerjaan, tapi aku senang sekali bisa
+pergi ke berbagai tempat untuk syuting luar ruangan."
+1001001001510020,真乃,ほわ、ちょっと不真面目でしょうか？,"Hwa... apa itu artinya aku kurang
+serius?"
+0000000000000,プロデューサー,"そんなことはない
+仕事を楽しんでくれて俺もうれしいよ","Tentu saja tidak.
+Kalau kamu menikmati pekerjaanmu, aku sebagai
+produser ikut senang."
+0000000000000,プロデューサー,（せっかくなんだ、次は……）,"(Mumpung begitu, berikutnya kita coba...)"
+select,,"大自然のロケで
+富士山の頂上だ","Syuting alam
+di puncak
+Gunung Fuji."
+select,,"ホラ―映画の撮影で
+夜の森ロケはどうだ？","Bagaimana kalau syuting
+film horor di
+hutan pada malam hari?"
+select,,屋内撮影でもいい？,"Kalau syuting
+di dalam ruangan,
+boleh?"
+1001001001510030,真乃,"ほわっ、富士山に登るってことですか……？
+それは……その……","Hwa... kita akan mendaki Gunung Fuji...?
+Itu... menurutku itu..."
+1001001001510040,真乃,"とってもいいと思います！
+頑張って登りますね、むんっ","Ide yang bagus sekali!
+Aku akan berusaha sampai ke puncak. Mun!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya lancar sekali.)"
+1001001001510050,真乃,"ほわっ、夜の森ですか？
+それにホラ―撮影って……すごく怖そうです……","Hwa... malam hari... di hutan?
+Ditambah horor pula... kedengarannya menyeramkan sekali..."
+1001001001510060,真乃,"でも、プロデューサーさんが見ていてくれるなら……
+絶対に離れないでくださいねっ","Tapi kalau Produser mengawasiku...
+Jangan jauh-jauh dariku, ya?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan lancar lah.)"
+1001001001510070,真乃,"はいっ、屋内撮影も
+いつものように頑張りますっ","Tentu. Meski di dalam ruangan, aku tetap akan
+berusaha sebaik mungkin."
+1001001001510080,真乃,ロケは……また今度の楽しみに取っておきますね,"Keseruan syuting luar ruangan kusimpan saja
+untuk lain kali..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang yang lain saja...)
+info,produce_communications/100100100151.json,
+Translator,Pluie,

@@ -1,0 +1,25 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──真乃、お疲れ様。よかったらこれ、受け取ってくれ
+いつも頑張ってくれてる真乃に、クリスマスプレゼントだ","──Mano, kerja bagus. Kalau mau, terimalah ini.
+Ini hadiah Natal, karena kamu selalu bekerja
+begitu keras."
+4901007010010,真乃,"ほわ……えっと、その……
+あ、ありがとうございますっプロデューサーさんっ","Ah... Ehm... itu...
+T-Terima kasih banyak, Produser."
+4901007010020,真乃,"──あのっ
+今、開けてもいいでしょうか？","──Ehm,
+Boleh aku membukanya sekarang?"
+0000000000000,プロデューサー,"ああ、構わないよ
+気に入るといいんだけど……","Ah, tentu saja boleh.
+Kurasa kamu akan menyukainya..."
+4901007010030,真乃,"──ほわぁっ、ハンドクリームですっ
+ふたが鳥さんの形になっています……っ","──Hwaa, krim tangan!
+Tutupnya berbentuk burung..."
+4901007010040,真乃,"……ふふっ
+香りもやわらかくっていい匂い……","...Fufu, terasa lembut, dan wanginya juga enak dan
+harum..."
+4901007010050,真乃,"プロデューサーさんっ、今日から大事に使いますねっ
+プレゼント、本当にありがとうございますっ","Produser, aku pasti akan memakainya dengan baik!
+Terima kasih atas hadiahnya!"
+info,special_communications/490100701.json,
+Translator,,

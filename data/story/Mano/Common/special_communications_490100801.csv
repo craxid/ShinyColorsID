@@ -1,0 +1,36 @@
+id,name,text,trans
+4901008010010,真乃,"……プロデューサーさん、あの……
+突然、カフェに寄りたいなんて言って、すみません","Ehm... Produser, maaf...
+Maaf ya tiba-tiba ingin pergi ke kafe."
+0000000000000,プロデューサー,"いやいや！　いいんだ、俺もちょうどさ
+喉乾いたなって思ってたし、休憩できて嬉しいよ","Nggak, nggak apa-apa kok! Justru aku
+juga lagi haus, jadi aku senang bisa istirahat."
+0000000000000,プロデューサー,"……ところで、真乃はさっき何を頼んだんだ？
+レジで『アレ』くださいって言ってたけど……","Ngomong-ngomong, tadi kamu memesan apa?
+Kamu bilang ""yang itu"" di kasir..."
+4901008010020,真乃,"そ、それは……っ、えっと、その……
+……あ、後での、お楽しみなんです……っ","I-Itu... ehm, itu...
+A-Ayo kita jadikan kejutan untuk nanti saja..."
+0000000000000,プロデューサー,"おー、鳥さんのケーキ、はは可愛いなぁ
+お楽しみってこれのことか──って、え？　俺の分も？","Oh... Kue berbentuk burung ini lucu sekali.
+Apa ini kejutannya? Ini untukku?"
+4901008010030,真乃,"は、はいっ、あの……実はこのケーキ、
+この時期限定で頼めるチョコレートケーキで……","I-Iya, ehm... Sebenarnya, kue cokelat ini...
+Kue yang kita pesan ini hanya tersedia dalam waktu
+terbatas..."
+4901008010040,真乃,"プロデューサーさんに、バレンタインのチョコの代わりに
+その……一緒に食べられたらなって思って……","Makanya aku membelikanmu kue sebagai pengganti cokelat
+untuk Hari Valentine. Jadi... kupikir kita bisa memakannya
+bersama hari ini..."
+4901008010050,真乃,あ、あの……本当に、突然すみません……っ,"Oh, ehm... Aku benar-benar minta maaf karena ini
+begitu mendadak..."
+0000000000000,プロデューサー,"……真乃
+そうだったのか……いや、すごく嬉しいよ……！","Mano...
+Jadi begitu rupanya... sebenarnya, aku senang sekali
+dengar itu!"
+0000000000000,プロデューサー,"──うん、それじゃあ、ゆっくり味わって食べないとな
+ありがとう、真乃！","Baiklah, bagaimana kalau kita cicipi bersama?
+Serius, terima kasih banyak ya!"
+4901008010060,真乃,はいっ,Oke!
+info,special_communications/490100801.json,
+Translator,,

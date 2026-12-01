@@ -1,0 +1,42 @@
+id,name,text,trans
+1001001000310010,真乃,"ふぅ……
+おはようございます","Fuh...
+Selamat pagi."
+0000000000000,プロデューサー,"どうしたんだ？
+調子が悪そうだ","Kenapa?
+Kamu kelihatan tidak enak badan."
+1001001000310020,真乃,"実は……事務所に来るまでのバスが混んでて、
+ちょっとだけ大変でした","Sebenarnya... bus menuju kantor tadi
+penuh sesak, jadi perjalanannya agak
+tidak nyaman."
+0000000000000,プロデューサー,（それで疲れた顔をしてるんだな……）,(Pantas dia kelihatan lelah...)
+select,,"公園でリフレッシュ
+するか？","Mau cari
+udara segar
+di taman?"
+select,,満員はつらいよな,"Bus yang penuh sesak
+memang selalu
+menyebalkan."
+select,,真乃優先席が必要だな,"Yang kita butuhkan
+adalah kursi prioritas
+khusus Mano."
+1001001000310030,真乃,"ほわわっ、いいんですか？
+ありがとうございます、プロデューサーさんっ","Hwawa, bolehkah?
+Terima kasih, Produser!"
+1001001000310040,真乃,"公園のきれいな空気を吸えば、
+きっと元気になれます","Aku yakin udara bersih di taman akan membuatku
+segera merasa lebih baik."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1001001000310050,真乃,はい……人ごみはどうしても息が詰まって……,Iya... kalau penuh sesak rasanya sulit bernapas...
+1001001000310060,真乃,"それに満員だと降りる時が大変で……
+毎回決死の覚悟が必要なんです、むんっ","Dan turun dari bus yang penuh juga tidak mudah...
+Setiap kali rasanya seperti pertarungan hidup dan mati.
+Mun!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan baik.)"
+1001001000310070,真乃,私専用の優先席ですか……？,Kursi prioritas khusus untukku...?
+1001001000310080,真乃,"ほわっ……で、でも他のお客さんが座れなくて
+困ってしまわないでしょうか？","Hwa... t-tapi bukankah penumpang lain akan kerepotan
+kalau tidak bisa duduk di sana?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya tadi aku bilang hal lain saja...)
+info,produce_communications/100100100031.json,
+Translator,Pluie,

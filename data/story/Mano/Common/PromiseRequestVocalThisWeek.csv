@@ -1,0 +1,11 @@
+id,name,text,trans
+200100100110010,真乃,"プロデューサーさんっ、私、
+もっと大きな声が出せるようになりたくて……","Produser... aku...
+Aku ingin suaraku bisa keluar lebih lantang... tapi..."
+200100100110020,真乃,今週ボーカルレッスンがしたいです,Aku ingin ikut latihan Vocal minggu ini.
+select,,いいよ,Boleh.
+select,,ごめん,Maaf.
+200100100990010,真乃,ありがとうございますっ,Terima kasih banyak!
+200100100990020,真乃,そうですか……わかりました,"Begitu, ya...? Baiklah."
+info,produce_communications_promises/20010010011.json,
+Translator,,

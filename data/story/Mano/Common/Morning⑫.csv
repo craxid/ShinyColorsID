@@ -1,0 +1,42 @@
+id,name,text,trans
+1001001001210010,真乃,"この前のイベントで、ファンのみなさんが
+送ってくれた声援が忘れられなくて……","Aku masih terus kepikiran sorakan para penggemar
+untukku di acara kemarin..."
+1001001001210020,真乃,"だから今日もアイドル活動を頑張りたいです
+プロデューサーさん、よろしくお願いしますねっ","Itu membuatku ingin bekerja keras hari ini.
+Produser, aku mengandalkanmu, ya!"
+0000000000000,プロデューサー,うん、ファンのみんなの応援に応えたいな,"Aku paham. Kita harus membalas dukungan
+mereka, kan?"
+0000000000000,プロデューサー,（真乃、やる気になってる）,(Dia kelihatan bersemangat untuk mulai.)
+select,,"もっと大きな声援がもら
+えるようになりたいな","Ayo buat mereka
+bersorak lebih
+keras lagi."
+select,,なら、まずは筋トレだ！,"Baik, kita mulai
+dengan latihan
+kekuatan!"
+select,,無理しすぎるなよ,"Jangan terlalu
+memaksakan
+dirimu."
+1001001001210030,真乃,"どうしたら大きな声援がもらえるんでしょうか
+みなさんが喜んでくれるようなステージをすれば……","Kira-kira apa yang bisa kulakukan supaya itu terjadi.
+Kalau penampilanku membuat semua orang senang,
+apakah mereka akan bersorak lebih keras?"
+1001001001210040,真乃,"きっとそうですよね
+私、頑張ります。むんっ","Pasti begitu, kan?
+Aku akan berusaha sekuat tenaga! Mun!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya lancar sekali.)"
+1001001001210050,真乃,"ほわっ、筋トレ……
+はいっ、トレーニングは大切ですっ","Hwa... latihan kekuatan...
+Benar, latihan itu penting!"
+1001001001210060,真乃,基礎が大切ってことですね、プロデューサーさん,"Maksudnya dasar-dasarnya harus kuat dulu, kan,
+Produser?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan lancar lah.)"
+1001001001210070,真乃,"はい、無理をして怪我しちゃったら大変ですよね
+でも……","Iya, percuma saja kalau aku memaksakan diri lalu
+cedera. Tapi tetap saja..."
+1001001001210080,真乃,"私にできることは、
+何でもやっておきたいなって思います……",Aku ingin melakukan semua yang bisa kulakukan...
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang yang lain saja...)
+info,produce_communications/100100100121.json,
+Translator,Pluie,

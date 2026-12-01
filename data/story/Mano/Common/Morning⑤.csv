@@ -1,0 +1,35 @@
+id,name,text,trans
+1001001000510010,真乃,"今日はぽかぽかしてて、
+お外でご飯が食べたくなる気分です","Hari ini hangat dan nyaman sekali. Rasanya jadi ingin
+makan di luar ruangan."
+0000000000000,プロデューサー,確かにそんな気分になるな,"Iya, memang hari yang pas untuk itu."
+1001001000510020,真乃,"プロデューサーさん、
+お外でご飯を食べるなら何がいいですか？","Kalau kamu makan di luar, kamu ingin makan
+apa?"
+0000000000000,プロデューサー,（そうだな、外で食べるご飯と言えば……）,"(Hmm, makanan yang kumakan di luar ruangan ya...)"
+select,,サンドイッチ,Sandwich.
+select,,バーベキュー,Barbeku.
+select,,スナック菓子,Camilan.
+1001001000510030,真乃,"ほわ～、いいですね～
+お野菜があふれそうなくらいパンに挟んであって……","Hwaa, pilihan yang bagus.
+Yang isi sayurnya sampai hampir tumpah
+keluar..."
+1001001000510040,真乃,"お昼ご飯はサンドイッチにしようかな？
+ふふっ、お腹空いてきちゃいました","Mungkin makan siangku hari ini sandwich saja ya?
+Hihi, aku jadi mulai lapar."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1001001000510050,真乃,"ほわっ、お仕事中にですか……？
+さすがはプロデューサーさん、豪快ですっ","Hwa, waktu istirahat makan siang...?
+Wah, memang luar biasa!"
+1001001000510060,真乃,"え？　アウトドアのご飯だと勘違いを……？
+そうだったんですね、ビックリしました……","Eh? Maksudmu makanan luar ruangan apa saja?
+Oh begitu, aku sempat kaget tadi..."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan baik.)"
+1001001000510070,真乃,"お外で食べるお菓子は美味しいですよね
+私もそう思いますっ","Camilan memang lebih enak dimakan di udara terbuka, aku juga berpikir begitu!"
+1001001000510080,真乃,"……でも、できたら
+ご飯もちゃんと食べてくださいね、プロデューサーさんっ","...Tapi, kalau bisa... tolong makan makanan
+berat juga ya, Produser."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya tadi aku bilang hal lain saja...)
+info,produce_communications/100100100051.json,
+Translator,Pluie,

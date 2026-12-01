@@ -1,0 +1,25 @@
+id,name,text,trans
+4901007030010,真乃,"──ほわぁっ、白くてまんまるのケーキ……っ
+とっても美味しそうですっ","Ah, kue putih yang bulat...
+Kelihatannya enak!"
+4901007030020,真乃,"……あの、でも、
+本当に私がいただいてしまっていいんでしょうか？","...Ehm, tapi,
+Apa benar nggak apa-apa aku menerimanya?"
+0000000000000,プロデューサー,"うん、スフレケーキが嫌いじゃなかったらだけど
+よかったら、遠慮せずに貰ってくれ","Mhm, asalkan kamu nggak benci kue souffle.
+Silakan ambil saja kalau kamu mau."
+4901007030030,真乃,"──はい……っ
+ありがとうございます、プロデューサーさん……っ","──Baiklah...
+Terima kasih banyak, Produser..."
+4901007030040,真乃,"……ふふっ、このケーキ、
+ふかっと丸くなってるピーちゃんみたいに見えますっ","...Fufu, kue ini kelihatan bulat dan lembut
+seperti Pii."
+0000000000000,プロデューサー,"はは、実は……俺もちょっとそう思って買ったんだ
+見てたらさ、ピーちゃんみたいで連れて帰らないとなぁって","Haha, benar juga... Aku juga memikirkan itu waktu
+membelinya. Waktu melihatnya di toko, kue itu kelihatan
+seperti Pii dan aku harus membawanya pulang."
+4901007030050,真乃,"──……食べちゃうの、もったいないなって思っちゃいます
+……でも、大事に、大事にいただきますね……っ","─...Sayang rasanya untuk memakannya... tapi, akan kumakan
+dengan sepenuh hati, terima kasih atas kuenya..."
+info,special_communications/490100703.json,
+Translator,Batsu,

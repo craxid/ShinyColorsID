@@ -1,0 +1,37 @@
+id,name,text,trans
+1001001000710010,真乃,"プロデューサーさん、
+私、今日はいい日なんですっ","Produser, hari ini hari yang indah!"
+0000000000000,プロデューサー,"うれしそうだな、真乃
+なんでいい日なんだ？","Kamu kelihatan senang, Mano. Apa yang membuat hari ini
+begitu indah?"
+1001001000710020,真乃,私が育ててるお花が咲いたんですっ,Bunga yang kurawat akhirnya mekar!
+0000000000000,プロデューサー,（花が咲いたのが、よほどうれしいらしい）,(Dia kelihatannya sangat gembira soal itu.)
+select,,ちゃんと世話して偉いぞ,"Kerja bagus,
+kamu merawatnya
+dengan baik."
+select,,綺麗なのが咲いたか？,"Cantikkah
+bunganya?"
+select,,俺は枯らしたことがある,"Aku pernah membuat
+bungaku sendiri
+layu."
+1001001000710030,真乃,"はいっ、毎日水やりして……時々肥料もあげて
+いつ咲くか楽しみにしていたんですっ","Aku menyiramnya setiap hari... dan sesekali kuberi
+pupuk juga. Aku sudah menantikan
+saat mereka mekar!"
+1001001000710040,真乃,"なので今日、咲いてるのを見たときは、
+ほわぁって言っちゃいました！","Jadi waktu kulihat mereka mekar hari ini, aku sampai berseru hwaaaa!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1001001000710050,真乃,"はいっ、
+綺麗に咲いてくれました","Iya, mereka mekar dengan cantik!"
+1001001000710060,真乃,"ほわ、写真を撮ってくればよかったですね
+そしたらプロデューサーさんにも見てもらえたのに","Hwa, harusnya tadi aku memotretnya.
+Kalau begitu aku bisa memperlihatkannya padamu."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan baik.)"
+1001001000710070,真乃,"ほわわっ、そうだったんですか……
+それは悲しかったですよね……","Hwawa, begitu ya...
+Turut sedih mendengarnya..."
+1001001000710080,真乃,"大丈夫ですっ
+次はうまく育てられますから……","Tapi jangan khawatir, aku yakin lain kali kamu bisa merawatnya lebih baik..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya tadi aku bilang hal lain saja...)
+info,produce_communications/100100100071.json,
+Translator,"Pluie, Emelia",

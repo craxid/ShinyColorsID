@@ -1,0 +1,40 @@
+id,name,text,trans
+1001001000810010,真乃,"プロデューサーさん、おはようございます
+ふぅ……","Selamat pagi, Produser.
+Fuh..."
+0000000000000,プロデューサー,"おはよう、真乃
+なんだか暑そうだけどどうかしたか？","Pagi, Mano.
+Kenapa? Kamu kelihatan kepanasan dan berkeringat."
+1001001000810020,真乃,"今日はいいお天気だったので、家から歩いてきましたっ
+ふふ……思ったより遠かったです","Karena cuacanya bagus, aku jalan kaki dari
+rumah. Hehe... ternyata jaraknya lebih jauh
+dari yang kukira."
+0000000000000,プロデューサー,（どうも大変だったみたいだ）,(Sepertinya perjalanannya cukup melelahkan.)
+select,,よく間に合ったな,"Hebat, kamu bisa
+tepat waktu."
+select,,健脚だな,"Kamu jago
+jalan kaki, ya."
+select,,"体力は温存して
+おいたほうがいい","Sebaiknya kamu
+jangan buang-buang
+tenaga."
+1001001000810030,真乃,"実は……途中から走ってきちゃいました
+最初の方、のんびり歩きすぎてしまって……","Sebenarnya... awalnya aku jalan terlalu
+santai, jadi sisanya terpaksa lari sampai sini."
+1001001000810040,真乃,"次は時間に余裕を見て、ゆっくり歩けるようにしますね
+むんっ","Lain kali aku akan berangkat lebih awal, biar bisa
+jalan santai. Mun!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya lancar sekali.)"
+1001001000810050,真乃,"ダンスレッスンのおかげで、
+いつの間にか足が鍛えられてたんですねぇ","Aku baru sadar, sepertinya semua latihan Dance itu
+sudah melatih otot kakiku."
+1001001000810060,真乃,日常でもレッスンの成果がわかるのはうれしいです,"Senang rasanya hasil latihanku mulai terlihat,
+bahkan dalam hal sehari-hari."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan lancar lah.)"
+1001001000810070,真乃,"そ、そうでした、今日もレッスンがありますし、
+体力の使い過ぎは良くないですよね","B-Benar juga... hari ini aku ada latihan,
+jadi tidak baik kalau sampai kelelahan begitu."
+1001001000810080,真乃,そこまで考えていませんでした……,Aku tidak kepikiran sampai ke situ...
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang yang lain saja...)
+info,produce_communications/100100100081.json,
+Translator,Pluie,

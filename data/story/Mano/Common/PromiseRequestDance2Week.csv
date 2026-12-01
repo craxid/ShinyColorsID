@@ -1,0 +1,13 @@
+id,name,text,trans
+200100100320010,真乃,"プロデューサーさん
+私、ダンスの動きにキレがない気がして……","Produser...
+...kurasa gerakan Dance-ku kurang tajam."
+200100100320020,真乃,"もっとダンスレッスンをしたいですっ
+二週間後にレッスンすることはできますか？","Aku benar-benar ingin latihan Dance!
+Bolehkah aku latihan dua minggu lagi?"
+select,,いいよ,Boleh.
+select,,ごめん,Maaf.
+200100100990010,真乃,ありがとうございますっ,Terima kasih banyak!
+200100100990020,真乃,そうですか……わかりました,"Begitu, ya...? Baiklah."
+info,produce_communications_promises/20010010032.json,
+Translator,,

@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,おはよう、真乃,"Pagi, Mano."
+1001001001410010,真乃,"オハヨー！　ボクは、ピーちゃんですゾ～
+ぽっぽる～",Halo! Aku Pii～! Popporu～
+1001001001410020,真乃,ふふっ、なんちゃって,"Hehe, bercanda kok."
+0000000000000,プロデューサー,（ピーちゃんって、真乃が飼ってる鳩のことだよな）,"(Pii... itu nama merpati peliharaannya, kan.)"
+select,,ぽぉっぽるぅ～！,Pooopporuu～!
+select,,ピーちゃんの物真似か？,"Kamu menirukan
+suara
+Pii?"
+select,,"ピーちゃんは留守番中
+じゃないの？","Bukannya Pii
+sedang di rumah?"
+1001001001410030,真乃,"ほわっ、プロデューサーさん、
+鳩さんの物真似、すっごく上手なんですね～っ","Hwa! Produser, tiruan suara merpatimu
+hebat sekali!"
+1001001001410040,真乃,"なんて言ってくれたんですか？
+私は『今日も頑張ります』って言ったんですよ","Tadi kamu bilang apa?
+Kalau aku bilangnya ""Hari ini aku semangat!"""
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya lancar sekali.)"
+1001001001410050,真乃,"はいっ、でもピーちゃんは鳩さんなので、
+人の言葉は喋れないんですけどね","Iya! Tapi Pii tidak bisa bicara seperti manusia.
+Dia kan merpati."
+1001001001410060,真乃,"なので『ぽっぽる～』のところだけが物真似です
+すごく似てるって、家族に好評なんですよっ","Jadi yang kutirukan cuma bagian ""popporu""-nya saja.
+Di rumah tiruanku itu disukai semua orang, lho.
+Katanya mirip sekali dengannya!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan lancar lah.)"
+1001001001410070,真乃,"そうなんです、ピーちゃんは私が帰るまで、
+とってもお利口さんにお留守番しててくれて……","Benar, Pii menjaga rumah sampai
+aku pulang. Dia anak yang sangat penurut..."
+1001001001410080,真乃,"ほわ……ちょっぴり、
+ピーちゃんが恋しくなってきちゃいました……","Hwa... membayangkannya saja membuatku sedikit
+kangen padanya..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang yang lain saja...)
+info,produce_communications/100100100141.json,
+Translator,Pluie,

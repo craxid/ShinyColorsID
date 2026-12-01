@@ -1,0 +1,37 @@
+id,name,text,trans
+1001001000410010,真乃,～～♪,～～♪
+1001001000410020,真乃,ほわ～鳥さんの鳴き声が聞こえますね,Hwa～ terdengar suara burung berkicau.
+0000000000000,プロデューサー,ん～,Hmm?
+0000000000000,プロデューサー,"（あっ……本当だ、聞こえる
+真乃が耳を澄ましているな）","(Oh... benar juga! Aku juga bisa mendengarnya.
+Mano benar-benar mendengarkan dengan saksama.)"
+select,,"可愛らしい
+さえずり声だな","Kicauannya
+indah sekali."
+select,,"真乃のハミング、
+かわいかったぞ","Senandungmu tadi
+lucu sekali lho."
+select,,元気な鳥だな,"Burung itu
+bersemangat sekali ya."
+1001001000410030,真乃,"はいっ、そうですねっ
+まるで歌ってるみたいで、本当にかわいいっ","Iya, kan? Benar-benar terdengar seperti sedang
+menyanyikan lagu. Lucu sekali!"
+1001001000410040,真乃,"鳥さんたちの歌を聞いてると、
+私も一緒に歌いたくなっちゃうんです、ふふっ","Kalau mendengar kicauan burung, aku jadi tidak tahan
+ingin ikut bernyanyi bersama mereka, hihi."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1001001000410050,真乃,"ほわっ……プロデューサーさんに
+聞こえてたんですか？",Hwa... Kamu mendengarnya?
+1001001000410060,真乃,"私、無意識に歌いたくなっちゃうんで……
+ちょっと恥ずかしいです……","Aku sering tanpa sadar mulai bernyanyi...
+jadi agak memalukan..."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya lumayan baik.)"
+1001001000410070,真乃,"ふふっ、あの小さな身体から
+あんなに大きな声が出るのってすごいです","Hihi, luar biasa ya, tubuh sekecil itu bisa mengeluarkan
+suara sebesar itu."
+1001001000410080,真乃,"私も……鳥さんたちに負けないくらい
+大きな声が出せるようになれたらいいんですけど……","Andai aku juga bisa bernyanyi seperti burung-burung itu...
+Dengan suara yang besar dan lantang..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya tadi aku bilang hal lain saja...)
+info,produce_communications/100100100041.json,
+Translator,"Pluie, Emelia",

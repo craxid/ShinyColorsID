@@ -1,0 +1,39 @@
+id,name,text,trans
+1001001000910010,真乃,ふふっ、聞いてください、プロデューサーさんっ,"Hehe... dengar ini, Produser!"
+0000000000000,プロデューサー,ん、なんだ？,"Hm, ada apa?"
+1001001000910020,真乃,"あのですね、今朝、
+ピーちゃんが一緒に歌ってくれたんですよ！","Jadi begini, tadi pagi Pii
+ikut bernyanyi bersamaku!"
+0000000000000,プロデューサー,（ピーちゃんと一緒に歌えたのがうれしかったようだ）,(Dia kelihatan senang bisa bernyanyi bersama Pii)
+select,,"素敵なハーモニーに
+なったか？","Pasti jadi
+harmoni yang
+indah."
+select,,"本当にピーちゃんが
+好きだな","Kamu sayang
+sekali sama
+Pii, ya?"
+select,,"ピーちゃんって
+俺のこと？","Pii?
+Maksudmu aku?"
+1001001000910030,真乃,"はいっ、とっても素敵でした
+灯織ちゃん、めぐるちゃんと歌う時とはまた違って","Iya, indah sekali, sungguh sangat indah!
+Mirip seperti bernyanyi dengan Hiori dan Meguru,
+tapi tetap beda."
+1001001000910040,真乃,"今度はイルミネーションスターズのみんなと
+ピーちゃんとで歌いたいですっ","Aku ingin kapan-kapan bernyanyi bersama Pii
+dan semua anggota illumination STARS, berempat!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya lancar sekali.)"
+1001001000910050,真乃,"はいっ、大好きです！
+私の大切な家族ですから","Iya, aku sayang sekali padanya! Pii sudah seperti keluargaku."
+1001001000910060,真乃,また一緒に歌えたらいいな～,Semoga kami bisa bernyanyi bersama lagi.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan lancar lah.)"
+1001001000910070,真乃,"ほわっ、どういうことですか？
+ピーちゃんは飼っている鳩さんのことで……","Hwa, apa maksudmu?
+Pii itu merpati peliharaanku..."
+1001001000910080,真乃,"…………あっ！
+もしかしてプロデューサーのピーですか？","....Ah!
+Maksudnya ""P"" dari ""Produser""?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang yang lain saja...)
+info,produce_communications/100100100091.json,
+Translator,Pluie,
