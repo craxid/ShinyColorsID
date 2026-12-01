@@ -1,0 +1,37 @@
+id,name,text,trans
+1008001000210010,霧子,"はぁ……はぁ……
+着いた……","Hah... fiuh...
+Aku sampai..."
+0000000000000,プロデューサー,"ど、どうしたんだ？　急いで来たみたいだけど……
+息があがっているようだし、大丈夫か……？","A- Ada apa? Sepertinya kau terburu-buru sampai ke sini...
+Apa kau baik-baik saja? Napasmu terengah-engah..."
+1008001000210020,霧子,"た、体力を……つけようって……走ってきました……
+でもペースを……ま、間違ってしまって……","A- Aku baru saja punya ide... aku berpikir untuk jogging
+langsung... ke kantor... untuk membangun
+stamina... tapi, hmm, aku salah mengatur kecepatan..."
+0000000000000,プロデューサー,(走り込みを始めたのか、なるほど……),"(Dia mulai jogging, ya...)"
+select,,"俺も次からは一緒に
+走っていいか？","Lain kali,
+bolehkah aku ikut?"
+select,,毎日続けよう,"Bagaimana kalau kau
+melakukan ini setiap hari?"
+select,,自宅からか？,Dari rumahmu?
+1008001000210030,霧子,"ほんとですか……？
+ひとりだと……恥ずかしくて……ついペースが……","Benarkah...? Aku sangat malu... melakukannya sendirian,
+aku... hmm... agak kehilangan ritme, dan..."
+1008001000210040,霧子,"だから、プロデューサーさんがいてくださると……
+とても……心強いです……！","Dan, hmm... kalau kau bersamaku, Produser-san...
+itu akan sangat menyemangatiku...!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, itu berjalan sangat baik.)"
+1008001000210050,霧子,……ま、毎日……ですか……？,...S- Setiap hari...?
+1008001000210060,霧子,"は、はい……
+アイドルになったからには……がんばります……！","Y- Ya... aku sekarang seorang idol, jadi... aku akan berusaha...!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa itu berjalan baik.)"
+1008001000210070,霧子,"い、いえ……！　
+そこまで……では……","T- Tidak...!
+Tidak dari... sejauh itu..."
+1008001000210080,霧子,駅から事務所まで、少し遠回りしただけ……です,"Aku hanya mengambil... jalan memutar dari stasiun...
+ke sini..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... seharusnya aku bilang hal lain saja...)
+info,produce_communications/100800100021.json,,
+Translator,萌え豚,,

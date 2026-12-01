@@ -1,0 +1,43 @@
+id,name,text,trans
+0000000000000,プロデューサー,どうした？　悩みでもあるのか,Ada apa? Ada yang mengganggumu?
+1008001000710010,霧子,"みんなで……ごはんに行くんです……
+わたし、お店を決める係になっちゃって……","Um... saya akan makan di luar bersama semuanya, dan...
+Saya yang harus memilih toko yang akan kami datangi..."
+1008001000710020,霧子,"あまり……よく知らなくて……
+ど、どんなところなら……喜んでもらえるでしょうか……？","Tapi... saya tidak begitu tahu tempat yang bagus...
+Jadi... umm... tempat seperti apa... yang bagus, yang
+membuat semua orang senang...?"
+0000000000000,プロデューサー,(みんなでご飯か。それなら……),"(Dia akan pergi makan bersama semuanya, ya. Kalau begitu...)"
+select,,"美味しいそば屋なら
+知ってるぞ","Saya tahu tempat
+soba yang enak."
+select,,"ファミレスなんかが
+いいと思うぞ？","Bagaimana dengan
+restoran keluarga?"
+select,,"家によんで手料理を
+振る舞うのは？","Bagaimana kalau
+membawa mereka ke
+tempatmu?"
+1008001000710030,霧子,"お、おそば……！
+すごく……大人っぽいです……","S-Soba...!
+Kedengarannya... dewasa sekali..."
+1008001000710040,霧子,"落ち着いてお話しできそう……
+みんなに……聞いてみます……！","Kedengarannya tempat yang bagus untuk... bersantai dan mengobrol
+bersama semuanya... Saya akan tanya yang lain bagaimana
+pendapat mereka tentang itu...!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan menyenangkan.)"
+1008001000710050,霧子,"は、はい……ファミレスなら……
+たくさん、おしゃべりできそうです……！","I-Iya... Kalau restoran keluarga...
+Kami mungkin akan mengobrol banyak hal...!"
+1008001000710060,霧子,"でも、よく行っているので……
+今回は……他のところを探してみたいです……！","Tapi... biasanya kami ke sana... jadi...
+Saya akan coba memikirkan tempat lain...!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya berjalan biasa saja.)"
+1008001000710070,霧子,"わ、わたしの料理を……
+みんなに……ですか……？","M-Maksudnya... membuatkan makanan untuk mereka, di rumah saya...?"
+1008001000710080,霧子,"み、みんなに食べてもらえるようなのは……
+まだ……難しいかもです……","Saya rasa... saya tidak bisa membuat makanan yang enak untuk mereka...
+Saya belum bisa membuat apa pun yang enak... untuk saat ini..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... seharusnya saya bilang hal lain saja...)
+info,produce_communications/100800100071.json,,
+Translator,萌え豚,,
