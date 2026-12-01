@@ -1,0 +1,68 @@
+id,name,text,trans
+1001005060010,真乃,"ほわ……っ
+ふふ……","Howa......
+Fufu......"
+1001005060020,真乃,…………,............
+0000000000000,プロデューサー,──……,──......
+0000000000000,プロデューサー,……楽しそうだな？,...Kamu kelihatan senang?
+1001005060030,真乃,"は、はい……っ
+動画を見ていました……","I-Iya...
+Aku tadi lagi nonton video..."
+0000000000000,プロデューサー,"へぇ……！
+なんの動画かって聞いても大丈夫か？","Hee...
+Boleh aku tanya video apa?"
+1001005060040,真乃,はい,"Oh, boleh."
+1001005060050,真乃,"文鳥さんが飛んでいる動画です
+お世話になっている方が卵から育てた子で──","Video burung gelatik yang lagi terbang. Aku mengikutinya
+sejak dia masih telur──"
+0000000000000,プロデューサー,卵から！,Sejak masih telur!
+1001005060060,真乃,"はいっ
+たくさんの鳥さんを飼っていらっしゃるママさんなんです","Iya.
+Dia dipelihara oleh seorang ibu pecinta burung yang kukenal."
+1001005060070,真乃,"……
+ピーちゃんも、ママさんから譲っていただきました","......
+Ibu yang sama yang... mengizinkanku memelihara Pii-chan..."
+0000000000000,プロデューサー,"え、ピーちゃんも……！
+それはすごいな……！","Eh, Pii-chan juga...!
+Luar biasa sekali...!"
+1001005060080,真乃,"よく、一緒に鳥さんのお話をしています
+おうちにお邪魔させていただいて──","Aku sering main ke rumahnya. Dia mengizinkanku
+masuk cuma buat ngobrol sama burung-burungnya──"
+0000000000000,プロデューサー,"なるほどなぁ
+じゃあ、真乃にはお馴染みの鳥さんの動画だったわけだ","Oh begitu...
+Jadi video tadi itu burung yang sudah kamu kenal baik, ya."
+1001005060090,真乃,はいっ,Iya
+1001005060100,真乃,"……──他の子よりも、
+少し、飛べるようになるのが遅かった子なんです","......──Dibanding yang lain...
+Anak ini... agak lambat mulai bisa terbang."
+1001005060110,真乃,"ママさんも心配していたんですけれど、
+ちゃんと飛べるようになって","Si Mama sempat khawatir, karena dia ingin
+anak ini bisa terbang."
+1001005060120,真乃,今では一番元気に遊んでる、って……っ,"Tapi sekarang, katanya dia yang paling lincah pas
+main..."
+0000000000000,プロデューサー,"そうかぁ
+よかったなぁ……！","Oh begitu...
+Syukurlah kalau begitu...!"
+1001005060130,真乃,"……！
+プロデューサーさんも、見ますか……？","......!
+Kamu mau lihat juga, Produser...?"
+0000000000000,プロデューサー,おっ、見てもいいならぜひ,"Oh, tentu, kalau boleh."
+1001005060140,真乃,"は、はいっ
+こちらこそ、ぜひ──","B-Baik, silakan ditonton──"
+1001005060141,真乃＆プロデューサー,！,!
+0000000000000,プロデューサー,はい──,Silakan masuk!
+0000000000000,スタッフ,失礼します──,Permisi──
+0000000000000,スタッフ,櫻木さん、そろそろスタンバイをお願いしまーす！,"Sakuragi, giliranmu bersiap-siap ya!"
+1001005060150,真乃,"は、はいっ
+わかりました……っ","B-Baik, aku segera ke sana..."
+0000000000000,スタッフ,ありがとうございます、失礼しまーす！,Terima kasih. Permisi dulu ya.
+0000000000000,プロデューサー,"──ははっ
+じゃあ動画は戻ってきてから見せてもらってもいいか？","──Haha.
+Baiklah, boleh aku menontonnya nanti setelah kamu kembali?"
+1001005060160,真乃,もちろんです……っ,Tentu saja......!
+0000000000000,プロデューサー,"準備できたら行こう
+──今日も頑張ろうな、真乃","Kalau sudah siap, ayo berangkat.
+──Semangat ya hari ini, Mano."
+1001005060170,真乃,はいっ、プロデューサーさん……っ,"Iya, Produser...!"
+info,produce_events/100100506.json,
+Translator,,,kotonekoto

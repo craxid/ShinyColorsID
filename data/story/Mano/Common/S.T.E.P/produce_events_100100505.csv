@@ -1,0 +1,62 @@
+id,name,text,trans
+1001005050010,真乃,…………,............
+0000000000000,真乃の母,わぁっ、それってスカウトってこと……！？,"Wah, maksudmu dia melakukan yang namanya ""scouting"" itu......?!"
+1001005050020,真乃,うん──,Iya──
+0000000000000,真乃の母,"すごいなぁ……！
+ふふ、真乃は可愛いもんねぇ……！","Keren sekali...!
+Fufu, lagipula Mano memang imut banget sih...!"
+1001005050030,真乃,"ほわ……っ
+え、えっと──でも……","Howa......
+E-Etto── tapi......"
+0000000000000,真乃の母,……？,......?
+1001005050040,真乃,私には……できないって……,Aku bilang... aku tidak bisa......
+0000000000000,真乃の母,あら……？　お断りしたの……？,Oh...? Kamu menolaknya...?
+1001005050050,真乃,……,......
+0000000000000,真乃の母,そうなの……,Begitu ya......
+0000000000000,真乃の母,てっきり、まだお返事考えてるんだと思ってた,Ibu kira kamu masih mikir-mikir cara menjawabnya.
+1001005050060,真乃,"……？
+どうして……？","......?
+Kok bisa......?"
+0000000000000,真乃の母,だって真乃──,"Soalnya, Mano──"
+0000000000000,真乃の母,気になるって顔してるんだもの,"Wajahmu itu wajah penasaran, seperti biasanya."
+1001005050070,真乃,……──！,......──!
+1001005050080,真乃,…………──新しい世界…………,............──Dunia yang benar-benar baru............
+1001005050090,真乃,（もし、見ることができたら──……）,(Kalau dia bisa melihat masa depan itu dalam diriku──......)
+1001005050100,真乃,（……もしかしたら、変われたり……するかな）,(......mungkin saja... mungkin saja... aku bisa... berubah)
+0000000000000,近所の主婦,────きっと、きっかけがあればすぐだよ,"────Ibu yakin... begitu ada kesempatannya, sebentar lagi dia pasti bisa terbang"
+1001005050110,真乃,……！,......!
+0000000000000,近所の主婦,"何かきっかけがあれば飛べるようになる
+今はゆっくりでも、必ずね","Kalau ada kesempatannya, dia pasti bisa terbang.
+Sekarang memang masih lambat, tapi itu pasti."
+1001005050120,真乃,……──,......──
+1001005050130,真乃,きっかけがあれば──……,Kalau ada kesempatannya──......
+1001005050140,真乃,（……できるようになるかな）,(......Kira-kira aku benar-benar bisa tidak ya...)
+1001005050150,真乃,（────もっと、勇気を出せるように……）,(────Aku harus... mengumpulkan keberanian lagi......)
+0000000000000,プロデューサー,"鳩さん……そうか、もうファンがいるんだね
+どうかな、アイドル、やってみないか？","Merpati... Oh, jadi kamu sudah punya penggemar!
+Nah, bagaimana? Mau coba jadi idol?"
+0000000000000,プロデューサー,"新しい世界に
+出会えると思うんだ",Kamu bakal bisa merasakan dunia yang benar-benar baru
+1001005050160,真乃,……,......
+1001005050170,真乃,アイドル……,Idol......
+1001005050180,真乃,私がアイドルなんて……,Aku jadi idol......
+1001005050190,真乃,…………,............
+1001005050200,真乃,（……────でも……）,(......────Tapi......)
+1001005050210,真乃,（新しい世界──…………）,(Dunia yang benar-benar baru──............)
+1001005050220,真乃,（……これが、私のきっかけだったら────）,(......Kalau ini... kesempatanku────)
+1001005050230,真乃,──……きっかけ、だったら…………,──......Kalau ini kesempatanku......
+1001005050240,真乃,……！,......!
+1001005050250,真乃,（もう一度、あの人に……──）,(Aku mau... bicara dengannya lagi......──)
+1001005050260,真乃,……,......
+0000000000000,プロデューサー,やあ、また会えたね,"Hai, kita ketemu lagi."
+1001005050270,真乃,……！,......!
+0000000000000,プロデューサー,アイドルの話、もう一度考えてみてほしいんだ,Aku mau kamu memikirkan lagi tawaran soal idol tadi.
+0000000000000,プロデューサー,"君の中には光り輝くものがある
+アイドルになって、今までとは違う世界を見てみないか？","Aku melihat cahaya bersinar dalam dirimu. Maukah kamu jadi
+idol, dan merasakan dunia yang berbeda dari yang
+selama ini kamu kenal?"
+1001005050280,真乃,今までとは違う……,Dunia yang berbeda dari......
+1001005050290,真乃,…………はい,............Iya
+1001005050300,真乃,私、アイドルやりますっ,Aku akan... jadi idol!
+info,produce_events/100100505.json,
+Translator,,,kotonekoto
