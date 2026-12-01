@@ -1,0 +1,111 @@
+id,name,text,trans
+0000000000000,プロデューサー,顔合わせお疲れ様！　いつもよりリラックスしてたな,Terima kasih sudah datang ke pertemuan tadi! Kamu terlihat lebih santai dari biasanya.
+2002005020010,灯織,"テレビで見た緊張を解す方法を試してみたんです
+そしたら、心なしか楽になって……",Saya mencoba cara menghilangkan gugup yang saya lihat di TV. Lalu entah kenapa saya jadi lebih tenang...
+0000000000000,プロデューサー,"今朝やっていたやつか？
+実は俺もやってみたんだ。結構効果あるかもな","Oh, yang ditayangkan pagi ini? Sebenarnya aku juga mencobanya, sepertinya cukup manjur, ya."
+2002005020020,灯織,"プロデューサーもですか？
+……緊張するなんて、ちょっと意外です",Produser juga?...Kamu terlihat bukan tipe yang gampang gugup...
+0000000000000,プロデューサー,そりゃそうさ、緊張しない人なんて、そんなにいないぞ,"Wajar saja, kurasa tidak ada orang yang tidak pernah merasa gugup."
+2002005020030,灯織,"そうですね……少し、気が楽になりました
+私だけじゃないんだって……","Benar juga... Entah kenapa saya lega, ternyata bukan saya saja..."
+0000000000000,プロデューサー,"はは、それじゃあ俺も
+緊張してる時は灯織に伝えるようにするよ","Haha, kalau begitu nanti kalau aku gugup, aku akan memberitahumu juga."
+2002005020040,灯織,ふふ、それは、ちょっと困ります……,"Fufu, itu mungkin agak merepotkan..."
+2002005020050,灯織,"そうだ……さっきもらった資料
+早速確認したいんですけど、良いですか？",Oh iya... dokumen yang diberikan tadi. Boleh saya periksa sekarang?
+0000000000000,プロデューサー,"ああ、もちろんだ
+リポートする場所はまだ検討中だって言ってたけど……","Iya, tentu. Katanya lokasi laporannya masih dipertimbangkan, tapi..."
+2002005020060,灯織,そうですね……,Benar...
+2002005020070,灯織,あ、候補地の写真が載ってます,"Ah, ada foto lokasi kandidatnya."
+0000000000000,プロデューサー,おぉ、かなりあるんだな,"Oh, ternyata banyak juga."
+2002005020080,灯織,ここ、すごく綺麗ですね……,"Yang ini, cantik sekali..."
+2002005020090,灯織,あ、こんなところもある……！,"Ah, ada tempat seperti ini juga...!"
+2002005020100,灯織,"！
+すいません、私ひとりで盛り上がっちゃって……","Ah...
+Maaf, cuma saya yang bersemangat sendiri..."
+0000000000000,プロデューサー,"気にすることないぞ
+灯織の様子を見てたら、俺も楽しみになってきたし","Tidak perlu dipikirkan. Melihat reaksimu, aku jadi ikut menantikannya."
+2002005020110,灯織,……そう……ですか？,...Benarkah...?
+2002005020120,灯織,……,......
+0000000000000,プロデューサー,どうした？,Kenapa?
+2002005020130,灯織,"いえ、仕事なのに楽しそうにしてたら
+いけないと思って……","Bukan apa-apa, saya hanya berpikir tidak seharusnya bersenang-senang saat bekerja..."
+select,,そんなことはない,"Bukan
+begitu."
+select,,"灯織の好きな場所は
+どこなんだ？","Di mana tempat
+favoritmu, Hiori?"
+select,,そうだな、じゃあ,"Kamu tidak
+salah."
+0000000000000,,★選択肢①【そんなことはない】,★選択肢①
+0000000000000,プロデューサー,そんなことはない,Bukan begitu.
+0000000000000,プロデューサー,好きなことだからこそ楽しむべきだ,"Justru karena kamu menyukainya, kamu harus menikmatinya."
+2002005020140,灯織,それで良いんでしょうか……？,Apa boleh seperti itu...?
+0000000000000,プロデューサー,ああ、こんな機会はあまりないんだ,"Iya, kesempatan seperti ini tidak banyak."
+0000000000000,プロデューサー,"楽しい気持ちをしっかり出した方が
+良い結果に繋がると思うぞ","Menurutku, kalau kamu mengekspresikan rasa senangmu dengan sepenuh hati, hasilnya akan lebih baik."
+2002005020150,灯織,でも、遊びに行くわけじゃないですし……,"Tapi, saya ke sana bukan untuk bermain-main..."
+0000000000000,プロデューサー,"灯織、今までに楽しそうにしている人を見て
+こっちもなんだか元気になったことってないか？","Hiori, pernah tidak, kamu melihat orang yang sedang bersenang-senang, lalu kamu jadi ikut bersemangat karenanya?"
+2002005020160,灯織,……はい、確かにありました,"...Iya, pernah."
+0000000000000,プロデューサー,そうだろ、だから今度のロケは楽しんでいこう,"Nah, makanya syuting lokasi kali ini nikmati saja."
+0000000000000,プロデューサー,"灯織の魅力的な笑顔がきっとみんなを
+笑顔にしてくれるって、俺は信じてるからな",Aku percaya senyum menawanmu pasti akan membuat semua orang ikut tersenyum.
+2002005020170,灯織,私の笑顔が……そんなに……,Senyum saya... Kamu sebegitu memikirkannya...
+2002005020180,灯織,"でも、わかりました……！
+楽しんでやってみます","Tapi, baiklah...! Saya akan mencobanya dengan senang hati."
+2002005020190,灯織,"プロデューサーの期待に応えられるよう
+頑張りますね",Saya akan berjuang agar bisa memenuhi harapanmu.
+0000000000000,,"★選択肢②【灯織の好きな場所は
+どこなんだ？】",★選択肢②
+0000000000000,プロデューサー,灯織の好きな場所はどこなんだ？,"Di mana tempat favoritmu, Hiori?"
+2002005020200,灯織,"えっ……
+なんでですか……？",Eh... Kenapa...?
+0000000000000,プロデューサー,"聞いてみたいんだ
+国内でも、海外でも……教えてくれないか",Aku hanya ingin bertanya. Di dalam negeri atau luar negeri pun boleh... ceritakan padaku.
+2002005020210,灯織,"そうですね……海は、見ていて落ち着きます……
+青い波が砂浜に打ち寄せて……すごく綺麗で……",Hmm... Melihat laut membuat saya tenang... Ombak biru yang menyapu pantai... cantik sekali...
+2002005020220,灯織,"それと、この間見た
+海外の大きなお城が、とても幻想的でした","Dan juga, waktu itu saya melihat kastel besar di luar negeri, sangat memesona."
+2002005020230,灯織,"そこはですね、とても高いところにあって……
+まるで空に浮かんでいるようなんです",Kastel itu berada di tempat yang sangat tinggi... seperti kastel yang mengambang di langit.
+0000000000000,プロデューサー,……うん、やっぱりそうだ,"Hmm, dugaanku benar."
+2002005020240,灯織,え……？,Eh...?
+0000000000000,プロデューサー,俺は、灯織の話を聞いてて、すごく惹きつけられたよ,"Setiap mendengar ceritamu, aku selalu dibuat tertarik."
+2002005020250,灯織,そう、でしょうか……？,...Benarkah...?
+0000000000000,プロデューサー,"ああ、仕事だからと思ってやってる人より
+好きって気持ちを表現している人の方が、魅力的に見える","Iya. Dibanding orang yang hanya terpaku pada pekerjaan, orang yang mengekspresikan hal yang dia sukai terlihat jauh lebih menarik."
+2002005020260,灯織,"そうなんですね……！
+それなら、今の気持ちを忘れずに……やってみます","Begitu ya...!
+Kalau begitu, saya akan mengingat perasaan ini... dan mencobanya."
+0000000000000,プロデューサー,"その意気だ！　いつか、灯織の好きな場所にも
+行けるように、まずはこの仕事を頑張ろう！","Itu baru semangat! Suatu hari nanti, kamu juga bisa syuting di tempat favoritmu. Tapi pertama, ayo berjuang di pekerjaan ini!"
+2002005020270,灯織,"ふふ……
+はい……！","Fufu...
+Baik...!"
+0000000000000,,★選択肢③【そうだな、じゃあ】,★選択肢③
+0000000000000,プロデューサー,そうだな、じゃあ,Kamu tidak salah soal itu.
+0000000000000,プロデューサー,"今から、灯織のことを動画で撮るから
+１回目は淡々と、この写真のことを説明してみてくれ","Kalau begitu, sekarang aku akan merekam videomu. Pertama, ceritakan foto ini dengan datar saja."
+0000000000000,プロデューサー,"それで、２回目は同じ写真を
+自分がここに行きたいと思って説明するんだ","Lalu untuk kedua kalinya, bayangkan kamu ingin pergi ke sana, lalu ceritakan foto itu."
+2002005020280,灯織,え、はい……わかりました,Eh? Baik... Saya mengerti.
+2002005020290,灯織,あの、今ので大丈夫でしたか……？,"Emm, bagaimana tadi?"
+0000000000000,プロデューサー,"ああ、バッチリだぞ
+灯織、今撮ったものを順に見せるから、比べてみてほしい","Iya, sempurna. Aku mau kamu menonton dan membandingkan dua video ini."
+2002005020300,灯織,はい,Baik.
+2002005020310,灯織,……！,...!
+2002005020320,灯織,同じことを話してるのに……なんだか印象が違います……！,"Saya membicarakan hal yang sama, tapi... kesannya entah kenapa berbeda...!"
+0000000000000,プロデューサー,"な、これで楽しみながら話した方が
+良いって、わかっただろ？","Lihat? Kalau kamu membayangkan perasaan berada di sana sendiri, hasilnya lebih baik. Sekarang paham?"
+2002005020330,灯織,はい、ありがとうございます……！,"Iya, terima kasih atas bantuannya!"
+2002005020340,灯織,"……プロデューサーのおかげで、
+大切なことが掴めたような気がします","Berkat Produser,
+saya rasa saya belajar sesuatu yang penting."
+0000000000000,プロデューサー,"疑問が解決して、なによりだ
+本番も頑張っていこう！","Keraguanmu sudah terjawab, itu yang terpenting. Ayo berjuang di syutingnya!"
+2002005020350,灯織,はい、頑張ります,"Baik, saya akan berjuang."
+2002005020360,灯織,ふふ、プロデューサーは、頼りになりますね,"Fufu, saya jadi mengandalkanmu lagi."
+info,produce_events/200200502.json,
+Translator,,

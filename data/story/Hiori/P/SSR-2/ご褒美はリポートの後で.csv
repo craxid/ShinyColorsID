@@ -1,0 +1,104 @@
+id,name,text,trans
+0000000000000,スタッフ,これで、本日分の撮影は終了でーす！,"Dengan ini, syuting hari ini selesai!"
+2002005030010,灯織,ありがとうございました！,Terima kasih banyak!
+0000000000000,プロデューサー,灯織、お疲れ様！,"Hiori, terima kasih atas kerja kerasmu!"
+2002005030020,灯織,"お疲れ様です
+あの、どうでしたか？","Terima kasih atas kerja kerasnya.
+Emm, bagaimana tadi?"
+0000000000000,プロデューサー,全体的に良くできていたよ,"Tidak sama sekali, secara keseluruhan bagus."
+2002005030030,灯織,……なら、良かったです,"...Kalau begitu, syukurlah."
+0000000000000,プロデューサー,少し休んだら、途中まで送っていくよ,"Istirahatlah sebentar, nanti kuantar sampai tengah jalan."
+2002005030040,灯織,いえ、大丈夫です、すぐに出れます,"Tidak, saya baik-baik saja, ayo langsung berangkat."
+0000000000000,プロデューサー,無理はしなくて良いんだぞ,"Tidak usah memaksakan diri, tahu?"
+2002005030050,灯織,……あの、プロデューサー,"......Emm, Produser."
+2002005030060,灯織,"移動中に気になった場所がいくつかあって……
+なので、ちょっと見てみたいんです","Ada beberapa tempat yang menarik perhatian saya
+saat perjalanan ke sini."
+2002005030070,灯織,……少しだけ……大丈夫ですか？,Boleh kita mampir sebentar ke sana? Sebentar saja... boleh?
+0000000000000,プロデューサー,あぁ、好きな場所を言ってくれ,"Tentu, beri tahu saja tempatnya."
+2002005030080,灯織,！　ありがとうございます,! Terima kasih banyak!
+2002005030090,灯織,あ、あの辺り、今日の撮影で行ったところですね,"Ah, daerah ini juga tempat kita syuting hari ini, kan."
+0000000000000,プロデューサー,"おぉ、別の場所から眺めるとまた違うな
+なかなか良い景色だ","Oh, kalau dilihat dari sudut lain, terasa seperti tempat yang berbeda. Pemandangannya bagus."
+2002005030100,灯織,あっちの方も綺麗ですよ、プロデューサー,"Bagian sana juga cantik, Produser."
+2002005030110,灯織,ふふ、なんだか見ていて飽きないですね……,"Fufu, entah kenapa dilihat berkali-kali pun tidak membosankan..."
+0000000000000,プロデューサー,"そうだな！　ところで……ここまで結構歩いたけど
+平気か？　収録でもたくさん移動したし","Benar! Ngomong-ngomong... Kita sudah berjalan cukup jauh, kamu baik-baik saja? Tadi saat syuting kamu juga banyak berjalan, kan?"
+2002005030120,灯織,はい、平気です,"Iya, saya baik-baik saja."
+2002005030130,灯織,これもレッスンの成果なんでしょうか,Mungkin ini berkat Latihan.
+select,,"もちろん
+それもあるが……","Tentu saja
+itu juga benar."
+select,,"灯織は
+頑張ってるからな","Itu karena Hiori
+juga bekerja keras."
+select,,"俺も疲れて
+いられないな","Aku juga tidak boleh
+ikut kecapekan."
+0000000000000,,"★選択肢①【もちろん
+それもあるが……】","★選択肢①【Tentu saja
+itu juga benar......】"
+0000000000000,プロデューサー,もちろん、それもあるが……,Tentu saja itu juga benar.
+0000000000000,プロデューサー,今日のロケを灯織が心から楽しんでたからじゃないかな,"Bukankah itu karena kamu benar-benar menikmati syuting lokasi hari ini, Hiori?"
+2002005030140,灯織,そう、見えてましたか……！,"Terlihat seperti itu, ya...!"
+2002005030150,灯織,"先日、楽しむのは良いことだと
+教えてもらったので","Waktu itu, kamu mengajari saya bahwa
+menikmati sesuatu itu juga penting..."
+2002005030160,灯織,楽しいと思う気持ちを大切にしてみたんです,Saya mencoba menghargai perasaan senang itu.
+0000000000000,プロデューサー,しっかり伝わってきたぞ,Itu benar-benar tersampaikan sampai ke sini.
+0000000000000,プロデューサー,……実はな、灯織,"Sebenarnya, Hiori,"
+0000000000000,プロデューサー,"さっきディレクターさんから
+次も是非オファーしたいって言われたんだ","Barusan sutradara bilang
+beliau pasti ingin menawarimu lagi lain kali."
+2002005030170,灯織,……本当ですか！,...Benarkah!?
+0000000000000,プロデューサー,"あぁ、知的な印象の灯織の
+時折見せる無邪気な笑顔がすごく良いって","Iya, katanya kesan cerdasmu dan senyum polosmu yang sesekali terlihat itu sangat bagus."
+0000000000000,プロデューサー,"番組のコンセプトにマッチしてるって
+絶賛してたんだ","Katanya sangat cocok dengan konsep programnya
+sampai beliau memujimu habis-habisan."
+2002005030180,灯織,そうなんですか……？,Benarkah itu...?
+0000000000000,プロデューサー,ああ,Iya.
+2002005030190,灯織,"ふふ、自分の楽しいって気持ちが人に伝わるのって
+嬉しいですね","Fufu, jadi kalau saya bersenang-senang, semua orang bisa ikut merasakannya. Saya senang sekali..."
+2002005030200,灯織,"プロデューサー、素敵なアドバイスをありがとうございます
+この気持ち、これからも大切にしていきますね","Produser, terima kasih atas nasihat indahnya.
+Perasaan ini, akan saya jaga baik-baik di hati."
+0000000000000,,"★選択肢②【灯織は
+頑張ってるからな】","★選択肢②【Itu karena Hiori
+juga bekerja keras】"
+0000000000000,プロデューサー,灯織は頑張ってるからな,Itu karena Hiori juga bekerja keras.
+0000000000000,プロデューサー,その努力がしっかりと結果に結びついているんだろう,"Berarti kerja kerasmu juga membuahkan hasil, kan?"
+2002005030210,灯織,ありがとうございます,Terima kasih banyak.
+2002005030220,灯織,……,......
+0000000000000,プロデューサー,ん？　どうした？,Hm? Kenapa?
+2002005030230,灯織,"いえ、自分のことをよく見ている人に褒めてもらえると
+なんだか心が温かくなるなって……","Bukan apa-apa, hanya saja... Dipuji oleh orang yang selalu memperhatikan saya, hati saya terasa hangat."
+0000000000000,プロデューサー,……はは、そうだな,"...Haha, mungkin benar..."
+2002005030240,灯織,どうしたんですか？　……私、何か変なことを言いましたか,Ada apa?...Apa saya mengatakan sesuatu yang aneh?
+0000000000000,プロデューサー,ああ、いや、灯織と会った頃のことを思い出してな,"Ah, bukan, aku hanya teringat saat pertama kali kita bertemu."
+0000000000000,プロデューサー,"きっとあの頃の灯織なら
+安易に褒めないでくださいって怒ると思ったんだ","Kalau Hiori yang dulu, dia pasti marah dan bilang ""Jangan asal memuji orang""."
+2002005030250,灯織,あ、えっと……あの頃の私は、何というか……その……,"Ah, emm... Saya yang dulu itu, bagaimana bilangnya ya... emm..."
+2002005030260,灯織,思い出したら恥ずかしくなってきました……,"Kalau mengingatnya lagi, jadi malu..."
+0000000000000,プロデューサー,"ああ、すまん！　
+そんなつもりで言ったわけじゃなかったんだ","Ah, maaf!
+Aku tidak bermaksud membuatmu malu..."
+2002005030270,灯織,大丈夫ですよ、わかってますから,"Tidak apa, Produser, saya paham."
+2002005030280,灯織,そういう話をしてくれるのも、信頼の証だってこと,Percakapan seperti ini juga bukti seberapa besar kepercayaan yang sudah terbangun di antara kita.
+0000000000000,,"★選択肢③【俺も疲れて
+いられないな】","★選択肢③【Aku juga tidak boleh
+ikut kecapekan】"
+0000000000000,プロデューサー,俺も疲れていられないな,Aku juga tidak boleh ikut kecapekan.
+0000000000000,プロデューサー,灯織、行きたいところがあったらどんどん言ってくれ！,"Hiori, beri tahu saja kalau kamu mau mampir ke tempat lain."
+2002005030290,灯織,"じゃあ、さっき見えたところ、良いですか？
+ちょっと遠そうですが","Kalau begitu, tempat yang terlihat tadi, boleh kita ke sana? Sepertinya agak jauh."
+0000000000000,プロデューサー,よし、そこに行こう,"Baik, ayo ke sana."
+2002005030300,灯織,ふふ、プロデューサーも楽しそうですね,"Fufu, sepertinya Produser juga bersenang-senang."
+0000000000000,プロデューサー,"灯織の生き生きしている姿を見てるから
+その気分が俺にも伝わってるんだよ","Karena melihatmu begitu bersemangat, perasaan itu menular juga ke aku."
+0000000000000,プロデューサー,"やっぱり灯織の笑顔には
+人を楽しい気持ちにさせる力があるって、実感するな","Benar, aku benar-benar merasakan senyum Hiori punya kekuatan membuat orang ikut senang."
+2002005030310,灯織,そ、そんなこと……,"I, itu..."
+2002005030320,灯織,……早く行きますよ、プロデューサー,"...Ayo cepat berangkat, Produser."
+info,produce_events/200200503.json,
+Translator,,

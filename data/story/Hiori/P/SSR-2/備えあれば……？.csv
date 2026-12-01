@@ -1,0 +1,89 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──次の仕事はこんな感じだ
+何か質問はあるか？",──Pekerjaan selanjutnya kurang lebih seperti ini. Ada yang mau ditanyakan?
+2002005010010,灯織,"そうですね……
+一旦、整理したいので資料を見返します","Begini... Saya mau merapikannya dulu, jadi saya akan memeriksa lagi dokumennya."
+0000000000000,プロデューサー,わからない部分は気軽に聞いてくれて良いからな,"Kalau ada bagian yang tidak kamu pahami, jangan sungkan bertanya."
+2002005010020,灯織,"いえ、まずは自分できちんと確認してからにします
+調べもしないで質問するのは失礼ですので","Tidak, saya akan memastikannya sendiri dulu. Tidak sopan bertanya tanpa meneliti sendiri terlebih dulu."
+0000000000000,プロデューサー,ああ……わかった……,Ah... Baiklah...
+0000000000000,プロデューサー,"（……よし、大体まとめ終わったな
+あとは──）","(...Baik, pengumpulan berkas hampir selesai. Selanjutnya──)"
+2002005010030,灯織,──痛っ……,──Aduh...
+0000000000000,プロデューサー,灯織、どうした！,"Hiori, ada apa?!"
+2002005010040,灯織,"……あ、いえ
+ちょっと……紙で指を切ってしまって","...Ah, bukan....Jari saya sedikit tergores kertas."
+0000000000000,プロデューサー,血が出てるじゃないか！　早く手当てしないと！,Itu berdarah! Harus segera diobati!
+2002005010050,灯織,だ、大丈夫です……！　自分でできますから,S-saya baik-baik saja...! Saya bisa sendiri.
+2002005010060,灯織,あ……,Ah...
+0000000000000,プロデューサー,あ、すまん……急に手を掴まれたら驚くよな,"Ah, maaf... Kalau tangannya tiba-tiba dipegang, pasti kaget, ya."
+2002005010070,灯織,"……すみません、手を振り払ってしまって……
+心配してくれたのに……","...Maaf, saya menepis tanganmu... Padahal kamu mengkhawatirkan saya..."
+2002005010080,灯織,"仕事……途中ですよね？
+私のことは大丈夫ですから……","Kita sedang di tengah pekerjaan, kan? Saya baik-baik saja, jadi..."
+select,,"救急箱を
+持ってくるよ","Kuambilkan
+kotak
+P3K."
+select,,そう言ってもな……,"Meski kamu
+bilang begitu..."
+select,,"そこで
+待っててほしい","Kuminta kamu
+menunggu di situ."
+0000000000000,,"★選択肢①【救急箱を
+持ってくるよ】",★選択肢①
+0000000000000,プロデューサー,救急箱を持ってくるよ,Kuambilkan kotak P3K.
+2002005010090,灯織,いえ、それも自分で……！,"Tidak, itu juga bisa saya lakukan sendiri...!"
+2002005010100,灯織,この前、七草さんに場所を聞いたので大丈夫です,"Saya sudah bertanya pada Nanakusa di mana tempatnya, jadi tidak apa-apa."
+2002005010110,灯織,よし、これで大丈夫……,"Baik, dengan ini sudah cukup..."
+0000000000000,プロデューサー,手伝えなくて、すまなかったな,Maaf aku tidak bisa membantu.
+2002005010120,灯織,！　……いえ、気にしないでください,"!...Tidak, jangan dipikirkan."
+2002005010130,灯織,心配してもらっただけでも申し訳ないのに,Saya sudah merasa tidak enak karena membuatmu khawatir.
+2002005010140,灯織,"その上
+プロデューサーの仕事まで止めてしまっては……",Apalagi sampai membuat pekerjaan Produser terhenti...
+0000000000000,プロデューサー,仕事が止まることより、灯織のケガの方が一大事だ,Kamu terluka itu jauh lebih penting daripada pekerjaanku terhenti.
+0000000000000,プロデューサー,"だから、そういう時は
+遠慮せず頼ってくれると嬉しい",Jadi aku akan senang kalau di saat seperti ini kamu tidak sungkan mengandalkanku.
+2002005010150,灯織,……,......
+2002005010160,灯織,はい、次からは、そうしますね,"Baik, lain kali akan begitu."
+2002005010170,灯織,ありがとう……ございます,Terima kasih... banyak.
+0000000000000,,★選択肢②【そう言ってもな……】,★選択肢②
+0000000000000,プロデューサー,そう言ってもな……,Meski kamu bilang begitu...
+0000000000000,プロデューサー,やっぱり、心配だからもう一度見せて欲しい,"Aku tetap khawatir, jadi tolong perlihatkan sekali lagi."
+2002005010180,灯織,……,......
+2002005010190,灯織,はい……わかりました,Baik... Saya mengerti.
+0000000000000,プロデューサー,うーん……,Hmm...
+0000000000000,プロデューサー,"まだ血が止まってないし、深く切ってるかもしれない……
+手当てするから座っててくれるか？","Darahnya masih belum berhenti, mungkin lukanya dalam... Akan kuobati, jadi duduklah dulu, ya?"
+0000000000000,プロデューサー,よし、あった……,"Baik, ketemu..."
+0000000000000,プロデューサー,消毒液が染みるかもしれないが、我慢してくれ,"Cairan disinfektannya mungkin perih, tapi tahan, ya."
+2002005010200,灯織,っ！,Tch!
+0000000000000,プロデューサー,"もう少しだからな……
+絆創膏を貼って……よし、これで大丈夫だ","Sedikit lagi... Ini plester untuk menutupnya....Baik, sekarang sudah tidak apa-apa."
+0000000000000,プロデューサー,"はがれにくいように巻いておいたから
+レッスンとかあっても大丈夫だぞ",Sudah kubalut supaya tidak mudah lepas. Meski ada Latihan pun akan baik-baik saja.
+2002005010210,灯織,ありがとうございます……,Terima kasih banyak...
+2002005010220,灯織,手際……良いんですね,Kamu terampil sekali.
+0000000000000,プロデューサー,いつ何が起きても大丈夫なように勉強してたんだ,Aku mempelajarinya supaya bisa menangani apa pun yang terjadi.
+2002005010230,灯織,そうなんですね……,Begitu ya...
+2002005010240,灯織,"あの、もし良かったら、今度応急処置のお話とか
+教えてもらっても良いですか？","Emm, kalau boleh, lain kali bisakah kamu mengajari saya cara pertolongan pertama?"
+0000000000000,プロデューサー,ああ、大丈夫だ！,"Iya, tentu boleh!"
+2002005010250,灯織,ありがとうございます、よろしくお願いします……！,"Terima kasih banyak, saya mohon bimbingannya...!"
+0000000000000,プロデューサー,えっと、救急箱は……あった,"Emm, kotak P3K-nya... ada di sini."
+0000000000000,プロデューサー,あっ、でも、絆創膏が切れてるな……,"Ah, tapi plesternya habis..."
+2002005010260,灯織,でしたら、自分で買いに……,"Kalau begitu, biar saya beli sendiri..."
+0000000000000,プロデューサー,"ちょっと待っててくれ
+確か、手持ちのが……あった、これで手当てしよう","Tunggu sebentar. Sepertinya aku membawa... Nah, pakai ini untuk mengobatimu."
+2002005010270,灯織,ありがとうございます……,Terima kasih banyak...
+0000000000000,プロデューサー,"気にしなくていいぞ
+こういう時のために持ち歩いているんだし",Tidak perlu dipikirkan. Aku memang membawanya untuk saat-saat seperti ini.
+2002005010280,灯織,"プロデューサーのおかげで助かりました……
+今度、何かお礼をさせてください","Berkat Produser, saya terbantu... Lain kali, izinkan saya membalas budimu."
+0000000000000,プロデューサー,"いやいや、大丈夫だ
+これくらい大したことじゃない","Tidak, tidak, tidak apa-apa. Ini bukan hal besar."
+2002005010290,灯織,いえ、そういうわけにはいきません,"Tidak, saya tetap harus membalasnya."
+0000000000000,プロデューサー,わ、わかった、じゃあ、待ってるぞ,"B-baiklah, kalau begitu kutunggu."
+2002005010300,灯織,はい、ありがとうございます,"Baik, terima kasih banyak."
+info,produce_events/200200501.json,
+Translator,,
