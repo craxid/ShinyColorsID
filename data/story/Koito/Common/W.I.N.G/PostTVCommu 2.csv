@@ -1,0 +1,28 @@
+id,name,text,trans
+6022001000210010,小糸,"ど、どうでしたか
+プロデューサーさん……！","P-Produser-san, bagaimana penampilanku tadi?"
+0000000000000,プロデューサー,"うん、すごくよかったよ
+小糸、成長したな","Penampilanmu luar biasa.
+Kamu sudah banyak berkembang, Koito."
+6022001000210020,小糸,"で、ですよね……！
+わたしもそんな気がして……","B-Benar, kan……!
+Aku juga merasa begitu……"
+0000000000000,プロデューサー,"ああ、見ている人にも小糸のよさが
+伝わったと思うよ","Ah, para penonton pasti juga merasakan
+betapa istimewanya dirimu."
+6022001000210030,小糸,え、えへへ……,"E, ehehe……"
+6022001000210040,小糸,"あ、い、いえ……！
+まあこのくらい……と、当然ですけどね……！","A, ah, ma-maksudku……!
+Hal semacam ini…… bukan masalah besar, sungguh……!"
+0000000000000,プロデューサー,はは、自信が持てたみたいで何よりだよ,"Hahaha, aku senang melihatmu jadi lebih percaya diri."
+6022001000210050,小糸,"な、なんですかー！
+わたしはいつも自信たっぷりですよ、プロデューサーさん！","A-Apa maksudnya itu?!
+Aku selalu penuh percaya diri, tahu, Produser-san!"
+0000000000000,プロデューサー,"そうだったな
+すまんすまん","Benar juga, ya.
+Maaf, maaf."
+6022001000210060,小糸,"も、もう……！　次はもっと頑張って、
+プロデューサーさんをあっと驚かせますからね……！","H-Hmph……! Akan kubuktikan! Lain kali aku akan bekerja lebih keras lagi,
+sampai-sampai membuat Produser-san terperangah……!"
+info,produce_communication_televisions/602200100022.json,,
+Translator,pyon,,

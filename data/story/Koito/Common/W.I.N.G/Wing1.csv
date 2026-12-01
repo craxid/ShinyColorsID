@@ -1,0 +1,89 @@
+id,name,text,trans
+0000000000000,プロデューサー,──ああ、小糸\nちょっといいかな,"──Ah, Koito, boleh minta waktumu sebentar?"
+1022001020010,小糸,ぴゃ……！？,Pyah...!?
+1022001020020,小糸,…………な、なんでしょう……！,...A-Ada apa...!
+0000000000000,プロデューサー,悪い、驚かせちゃったな\nちょっといいか？,"Maaf, aku membuatmu kaget. Bisa bicara sebentar?"
+1022001020030,小糸,…………！,...!
+0000000000000,プロデューサー,"そんなに警戒しなくても大丈夫だ
+別に怒ったり叱ったりするわけじゃない","Kamu tidak perlu memasang kewaspadaan seperti itu.
+Aku tidak akan marah atau memarahimu."
+1022001020040,小糸,…………は、はい……！,...B-Baik...!
+0000000000000,プロデューサー,"それで、これ……２８３プロに所属するにあたって
+親御さんから書類、貰ってきてくれただろ？","Nah, ini... Kamu sudah menyerahkan dokumen dari
+orang tuamu untuk menjadi bagian dari 283 Production,
+kan?"
+1022001020050,小糸,"…………！
+そそそそれが何か！　不備でもありましたか……！？",...! A-A-A-Apa! Ada yang salah dengan dokumennya...!?
+0000000000000,プロデューサー,"いや、これ自体には不備は無いよ
+ただこれから本格的な活動していくにはさ","Tidak, tidak ada yang salah dengan dokumennya. Ini hanya soal
+kamu yang akan bekerja secara rutin mulai sekarang."
+0000000000000,プロデューサー,"直接お会いしてご挨拶、
+というか説明と確認をさせてもらいたいんだ","Aku ingin menyapa orang tuamu secara langsung, atau
+lebih tepatnya aku ingin bisa menjelaskan dan
+mengonfirmasi hal ini dengan mereka."
+0000000000000,プロデューサー,"ご両親とも忙しいってことだったけど
+このまま小糸の活動を進めていくわけにもいかない","Kamu bilang orang tuamu sibuk, tapi aku tidak bisa membiarkanmu
+melanjutkan pekerjaanmu seperti ini."
+1022001020060,小糸,……………………,......
+0000000000000,プロデューサー,やっぱり、忙しそうか？,Jadi mereka benar-benar sesibuk itu?
+1022001020070,小糸,………………はい,...Iya.
+0000000000000,プロデューサー,そうか……じゃあ一度電話させてもらって……,Begitu... kalau begitu aku telepon saja mereka...
+1022001020080,小糸,え……っ\nあ、えっと……！,"Eh... ah, ehm...!"
+1022001020090,小糸,確認！　してみます……\nわたしから……！,Akan kucek! A... aku akan mencobanya...!
+0000000000000,プロデューサー,ああ、そうか？　こっちの都合はつけるから、\n親御さんの都合のいい日を聞いてみてくれ,"Ah, benarkah? Aku akan menyesuaikan jadwalku, jadi tanyakan pada mereka
+hari apa yang cocok untuk mereka."
+1022001020100,小糸,……わ、わかりました…………,...B-Baik...
+1022001020110,小糸,……………………,......
+0000000000000,プロデューサー,……そういえば、小糸は成績がいいらしいな\n勉強とレッスンの両立は大丈夫そうか？,"...Ngomong-ngomong, kudengar nilaimu bagus.
+Apa kamu bisa menjaga itu sambil melakukan
+latihan?"
+1022001020120,小糸,………………はい……,...Iya...
+0000000000000,プロデューサー,……レッスン、やってみてどうだった？\n何か困ってることとかあるか？,"...Bagaimana latihanmu saat kamu mencobanya?
+Apa ada masalah yang kamu temui?"
+1022001020130,小糸,………………いえ……,...Tidak...
+0000000000000,プロデューサー,ああ、そういえば\nトレーナーが褒めてたぞ,"Oh iya, ngomong-ngomong, pelatih memujimu."
+0000000000000,プロデューサー,さすが幼馴染だけあって、\nみんな息があってるって,"Katanya, seperti yang bisa diharapkan dari teman masa kecil,
+kalian semua bekerja sama dengan baik."
+1022001020140,小糸,…………！\nえ……,...! Eh...
+1022001020150,小糸,それ、本当ですか……！,Benarkah...!?
+0000000000000,プロデューサー,ああ、タイプはバラバラなのに\n一体感があるって,"Iya, katanya meski kalian tidak serasi,
+kalian punya rasa kesatuan."
+0000000000000,プロデューサー,……俺もそう思うよ,...Kurasa begitu juga.
+1022001020160,小糸,え……えへへ,Eh... ehehe.
+0000000000000,プロデューサー,それに小糸は真面目で一生懸命だって,Mereka juga bilang kamu serius dan memberikan segalanya.
+1022001020170,小糸,わぁ…………！,Wah...!
+0000000000000,プロデューサー,そういうところが他のメンバーにも\nいい影響を与えてるって聞いたよ,"Kudengar kamu yang seperti itu memberi pengaruh baik
+untuk anggota unitmu yang lain juga."
+1022001020180,小糸,え、えっへん……！\nそうなんです！,"Ah, ehm...! Memang benar!"
+1022001020190,小糸,みんな、わたしがいないとだめなんですよー！,Mereka semua akan tersesat tanpaku!
+0000000000000,プロデューサー,はは、ああ,"Haha, iya."
+select,,頼りにしてるよ,Aku mengandalkanmu.
+select,,頑張っていこうな,Ayo lakukan yang terbaik.
+select,,聞いていたとおりだ,"Sama persis seperti yang
+kudengar."
+0000000000000,プロデューサー,プロデューサーとしても,Sebagai Produsermu juga.
+1022001020200,小糸,はい……！\nみ、みんなのことなら任せてくださいね！,Iya...! K-Kamu bisa menyerahkan yang lain padaku!
+0000000000000,プロデューサー,あはは、そうだな,"Ahaha, begitu?"
+0000000000000,プロデューサー,小糸がみんなにいい影響を与えてるって\nわかる気がするな,"Rasanya aku mengerti bagaimana kamu memberi pengaruh baik
+untuk mereka."
+0000000000000,プロデューサー,小糸を見てると頑張ろうって思えるもんな？,"Mereka kemungkinan besar akan bekerja keras kalau melihatmu, kan?"
+1022001020210,小糸,ええ……それって\nどういう意味ですか……！？,Ehm... apa maksudmu dengan itu...!?
+1022001020220,小糸,ちょっと、プロデューサーさーん！,"Hei, Produser-saaaan!"
+0000000000000,プロデューサー,みんなのためにも、もちろん小糸のためにも,"Demi semua orang, dan tentu saja demi kamu."
+0000000000000,プロデューサー,わからないこととか、不安なこととか\nなんでも聞いてくれ,"Kalau ada hal yang membuatmu bingung atau khawatir,
+tanyakan padaku."
+1022001020230,小糸,…………！\nあの……わ、わたし…………,...! Anu... A-Aku...
+1022001020240,小糸,わたし、そんなの無いですよー！,Tidak ada hal seperti itu untukku!
+0000000000000,プロデューサー,はは、そうか。無いならいいんだ\nでももし何かあれば、いつでも言ってくれ,"Haha, begitu. Baguslah.
+Tapi kalau ada apa-apa, kamu bisa bertanya padaku kapan saja."
+0000000000000,プロデューサー,本当に、いつでも,"Sungguh, kapan saja."
+1022001020250,小糸,…………はい\nそうですね、プロデューサーさん,"...Iya. Benar, Produser-san."
+1022001020260,小糸,え？,Eh?
+0000000000000,プロデューサー,小糸は幼馴染のことになると\nすごくいい表情をするってさ,"Kudengar kalau soal teman masa kecilmu,
+wajahmu jadi berseri-seri."
+1022001020270,小糸,……ええ……！？,...A-Apa...!?
+0000000000000,プロデューサー,そういう、小糸の姿を\n色んな人に知ってもらえるといいなと思うよ,"Kurasa akan bagus kalau berbagai macam orang bisa
+melihatmu seperti itu."
+1022001020280,小糸,…………はい\nありがとうございます、プロデューサーさん,"...Iya. Terima kasih, Produser-san."
+info,produce_events/102200102.json,,
+Translator,,,

@@ -1,0 +1,27 @@
+id,name,text,trans
+0000000000000,プロデューサー,小糸！　やったぞ！,Koito! Kamu berhasil!
+7022001050010,小糸,ぴゃ！？\nプロデューサーさん……！？,Pyah!? Produser-san...!?
+0000000000000,プロデューサー,三次審査、突破だ！,Kamu lolos seleksi ketiga!
+7022001050020,小糸,え……！,Eh...!
+7022001050030,小糸,ほほほ、ほんとですか……！？,B-B-B-Benarkah...!?
+0000000000000,プロデューサー,ああ、こんな嘘つくわけないだろ？,"Iya, tidak mungkin aku berbohong soal itu, kan?"
+0000000000000,プロデューサー,よく頑張ったな、小糸……！,"Kerja bagus, Koito...!"
+7022001050040,小糸,そ、そんな……\nま、まだ三次審査じゃないですか……！,"I-Itu...
+I-Ini masih seleksi ketiga, kan...!?"
+7022001050050,小糸,優勝したわけじゃないんですよ、\n大げさです……！,"Aku belum jadi juara, kok, Anda berlebihan...!"
+0000000000000,プロデューサー,……結果がどんなものでも\n小糸が頑張ったってことは絶対に変わらない,"...Apa pun hasilnya, itu sama sekali
+tidak mengubah fakta bahwa kamu sudah bekerja keras."
+0000000000000,プロデューサー,だからこそ、\nちゃんと結果が出て、よかった,Karena itu aku senang kamu mendapatkan hasil dengan benar.
+7022001050060,小糸,……プロデューサーさん……,...Produser-san...
+0000000000000,プロデューサー,はは、すまん小糸\nつい嬉しくてさ,"Haha, maaf, Koito. Aku hanya sangat senang."
+0000000000000,プロデューサー,小糸のこと、\nきっとみんな応援したくなるって言ったけど,"Meski kubilang semua orang pasti akan mulai
+mendukungmu."
+0000000000000,プロデューサー,俺も、そうなってるんだな,Aku juga mulai melakukannya.
+7022001050070,小糸,…………\nえっと、ですね……,"...Ehm, begini..."
+7022001050080,小糸,じゃあ、プロデューサーさんは\nわたしのファンってことです、かね……？,"Kalau begitu, apa maksudnya Anda adalah salah satu penggemarku...?"
+0000000000000,プロデューサー,え？　ああ、もちろん……,"Eh? Iya, tentu saja..."
+7022001050090,小糸,──いつも応援ありがとうございます,──Terima kasih sudah selalu mendukungku.
+7022001050100,小糸,……絶対、優勝しますから\nずっと、わたしを応援してくださいね,"...Aku pasti akan jadi juara.
+Tolong terus dukung aku, ya."
+info,produce_events/702200105.json,,
+Translator,,,

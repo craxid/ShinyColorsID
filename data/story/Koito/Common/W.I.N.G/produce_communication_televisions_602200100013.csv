@@ -1,0 +1,20 @@
+id,name,text,trans
+6022001000110010,小糸,"プロデューサーさん、あの……
+わたし……！","Produser-san, anu... aku...!"
+0000000000000,プロデューサー,"お疲れ、小糸
+よかったぞ","Kerja bagus, Koito. Kamu hebat."
+6022001000110020,小糸,ほほほ本当ですか……！？,B-B-B-Benarkah...!?
+0000000000000,プロデューサー,はは、緊張したのか？,"Haha, apa kamu gugup?"
+6022001000110030,小糸,"ききき緊張なんて……！
+ちょ、ちょっとしかしてません……！",G-G-G-Gugup...?! H-Hanya sedikit...!
+0000000000000,プロデューサー,"ちょっとはしたんだな
+でも、ちゃんとできてたから安心していいぞ","Jadi kamu sedikit gugup.
+Tapi kamu melakukannya dengan baik, jadi sekarang kamu bisa santai."
+0000000000000,プロデューサー,"この経験を生かして
+次はリラックスして、楽しもうな！","Manfaatkan pengalaman ini dengan baik.
+Selanjutnya kamu harus santai dan menikmatinya!"
+6022001000110040,小糸,"は、はい……！
+えっと、ですね……","B-Baik...! Ehm, begini..."
+6022001000110050,小糸,が、頑張ります……！,A-Aku akan berusaha...!
+info,produce_communication_televisions/602200100013.json,,
+Translator,,,
