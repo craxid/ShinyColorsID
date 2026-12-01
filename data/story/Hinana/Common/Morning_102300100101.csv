@@ -1,0 +1,46 @@
+id,name,text,trans
+1023001001010010,雛菜,ん～～～……,Hmm～～～......
+0000000000000,プロデューサー,"雛菜？
+どうしたんだ、そんなに唸って……","Hinana?
+Kenapa kau menggeram begitu...?"
+1023001001010020,雛菜,"ね、プロデューサーは
+かわいい雛菜とかっこいい雛菜、どっちがいいと思う～？","Hei, Produser, Hinana yang imut atau Hinana yang keren, mana
+yang menurutmu bagus～?"
+0000000000000,プロデューサー,え……！？,Eh...!?
+select,,"どっちも
+必要なんじゃないか","Kurasa keduanya
+perlu"
+select,,"可愛い方
+かな？","Yang imut
+mungkin?"
+select,,"かっこいい方
+かな？","Yang keren
+mungkin?"
+0000000000000,,"★選択肢①【どっちも
+必要なんじゃないか】PREFECT","★Pilihan①【Keduanya
+mungkin perlu】PREFECT"
+1023001001010030,雛菜,"ん～、そうだよね……
+この間撮影でどっちもできるねって言われて","Hmm～, aku juga berpikir begitu...
+Waktu itu saat pemotretan aku dibilang bisa melakukan keduanya"
+1023001001010040,雛菜,"雛菜も、そうだな～？
+って思ったから～","Tapi bukankah keduanya penting～?
+Itu yang Hinana pikirkan～"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+0000000000000,,"★選択肢②【可愛い方
+かな？】GOOD","★Pilihan②【Yang imut
+mungkin?】GOOD"
+1023001001010050,雛菜,"そっか～……
+うん、そうだよね～","Begitu ya～......
+Iya, mungkin kau benar～"
+1023001001010060,雛菜,"楽しくてしあわせだと
+かわいくなっちゃうもんね～？","Soalnya, kalau kau senang dan bahagia, kau akan jadi lebih imut juga, kan～?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya berjalan lumayan.)"
+0000000000000,,"★選択肢③【かっこいい方
+かな？】NORMAL","★Pilihan③【Yang keren
+mungkin?】NORMAL"
+1023001001010070,雛菜,え～、ほんと～！？,"Eh～, benarkah～!?"
+1023001001010080,雛菜,"そっか～、そういうのも
+もっと挑戦するべきか～","Begitu ya～, hal seperti itu sebaiknya lebih sering kucoba～"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/102300100101.json,,
+Translator,,,

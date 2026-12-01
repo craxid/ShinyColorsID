@@ -1,0 +1,25 @@
+id,name,text,trans
+4023001000130010,雛菜,"ん～、なんか可愛い子ばっかりって感じだね～？
+さすがアイドル～！","Hmm～, rasanya di sini hanya ada gadis-gadis imut, ya～?
+Memang idol sekali～!"
+0000000000000,プロデューサー,（他の参加者が気になるみたいだな……）,(Sepertinya dia tertarik dengan peserta lain...)
+select,,雛菜が一番だろ？,"Tapi Hinana
+yang nomor satu"
+select,,雛菜もアイドルだろ？,"Hinana juga
+seorang idol"
+select,,周りは気にしなくていい,"Jangan khawatirkan
+mereka"
+4023001000130020,雛菜,"やは～！
+そっか～、そうだったね～？","Yaha～!
+Begitu ya～, jadi seperti itu～?"
+0000000000000,プロデューサー,（いつもの調子に戻ったみたいだ）,(Sepertinya dia sudah kembali seperti biasanya.)
+4023001000130030,雛菜,"あは～、そうだった～！
+さすが雛菜～～～！","Aha～, kau benar～!
+Memang Hinana sekali～!"
+0000000000000,プロデューサー,（とりあえず自信はあるみたいだな）,"(Untuk saat ini, sepertinya dia percaya diri.)"
+4023001000130040,雛菜,"え～、だって周りの人に勝たなきゃでしょ～？
+雛菜、別に負けないけど～……","Eh～, tapi aku harus mengalahkan semua gadis lain itu, kan～?
+Bukannya Hinana merasa akan kalah sih, tapi～..."
+0000000000000,プロデューサー,（うーん、上手く伝えられなかったな……）,"(Hmm, aku tidak bisa mengekspresikan diriku dengan baik...)"
+info,produce_communication_cheers/402300100013.json,,
+Translator,,,

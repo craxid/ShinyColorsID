@@ -1,0 +1,37 @@
+id,name,text,trans
+1023001000610010,雛菜,"プロデューサー、
+この間本屋さんでね～","Produser,
+waktu itu di toko buku, kau tahu～"
+1023001000610020,雛菜,"幸せになるための方法？
+みたいな本が売ってたんだけど……","""Cara menjadi bahagia"", mereka menjual buku dengan
+nama semacam itu..."
+1023001000610030,雛菜,どう思う～～～？,Menurutmu bagaimana～～～?
+0000000000000,プロデューサー,え……そ、そうだな……,"Eh... A-Ah, benar..."
+select,,"雛菜も
+書けそうだな","Hinana sepertinya bisa
+menulis buku
+seperti itu"
+select,,"需要が
+あるんだな","Ternyata ada permintaan
+untuk hal seperti itu"
+select,,"それ、
+買ったのか？","Kau,
+membelinya?"
+1023001000610040,雛菜,あは～、そうだよね～？,"Aha～, kau juga berpikir begitu ya～?"
+1023001000610050,雛菜,"雛菜がしあわせ～って思うこと
+みんなに教えてあげたいね～","Hinana ingin mengajarkan ke semua orang tentang
+kebahagiaan Hinana～"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1023001000610060,雛菜,ん～、そっか～～～,"Hmm～, begitu ya～～～"
+1023001000610070,雛菜,"やっぱりみんな
+しあわせになりたいんだな～","Ternyata semua orang memang ingin bahagia, ya～?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya berjalan lumayan.)"
+1023001000610080,雛菜,"へ～～～？
+買ってないよ～","Eh～～～?
+Aku tidak membelinya kok～"
+1023001000610090,雛菜,"もうしあわせだもん
+雛菜には必要ないかな～","Hinana sudah bahagia, jadi dia tidak butuh
+hal seperti itu～"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/102300100061.json,,
+Translator,,,

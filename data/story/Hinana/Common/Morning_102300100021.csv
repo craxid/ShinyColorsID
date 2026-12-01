@@ -1,0 +1,34 @@
+id,name,text,trans
+1023001000210010,雛菜,"プロデューサー
+おはようございます～♡","Produser, selamat pagi～♡"
+0000000000000,プロデューサー,"おはよう！
+あれ……雛菜、今日学校の日じゃ……？","Selamat pagi!
+Eh... Hinana, bukankah hari ini hari sekolah...?"
+1023001000210020,雛菜,あは～、そうだったかも～？,"Aha, mungkin iya～?"
+0000000000000,プロデューサー,"だめじゃないか……！
+ほら、今からでも向かってくれ！","Ini buruk...!
+Ayo, berangkat sekarang juga!"
+select,,"学校も
+楽しめばいいんだ","Kau bisa bersenang-senang
+di sekolah juga."
+select,,いってらっしゃい,Hati-hati di jalan.
+select,,急ぐんだ！,Cepat pergi!
+1023001000210030,雛菜,"あは～、仕方ないから
+楽しんできます～","Aha, mau bagaimana lagi～!
+Hinana akan pergi dan bersenang-senang～"
+1023001000210040,雛菜,"今日あった楽しいこと
+あとで全部聞いてね～？","Nanti, akan kuceritakan semua hal menyenangkan yang
+terjadi hari ini, oke～?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1023001000210050,雛菜,"ん～……
+じゃあ、いってきます～","Hmm～...
+Kalau begitu, Hinana berangkat dulu～"
+1023001000210060,雛菜,帰り、また寄るからね～？,"Nanti pas pulang, Hinana mampir lagi ya～?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya berjalan lumayan.)"
+1023001000210070,雛菜,え～……,Eh～...
+1023001000210080,雛菜,"雛菜が遅いんじゃなくて
+１限が早いだけなのに～……","Bukan Hinana yang terlambat,
+jam pelajaran pertama saja yang terlalu pagi～..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/102300100021.json,,
+Translator,,,

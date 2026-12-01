@@ -1,0 +1,32 @@
+id,name,text,trans
+1023001001410010,雛菜,"プロデューサー、見て～～～？
+かわいいでしょ～～～","Produser, lihat～?
+Imut kan～"
+0000000000000,プロデューサー,"ん？
+ストラップか",Hmm? Gantungan?
+0000000000000,プロデューサー,透とお揃いで付けるのか？,Untuk kembaran dengan Toru?
+1023001001410020,雛菜,"ん～？
+これは雛菜と、プロデューサーの～！",Hmm～? Ini untuk Hinana... dan Produser～!
+select,,ありがとう！,Terima kasih!
+select,,"貰って
+いいのか？","Tidak apa-apa
+aku menerimanya?"
+select,,"ちょっと
+可愛すぎないか？","Hei, bukankah ini
+terlalu imut?"
+1023001001410030,雛菜,"あは～、プロデューサー
+カバンに付ける？　スマホに付ける？","Aha～, Produser, mau kau pasang di tasmu?
+Atau di ponselmu?"
+1023001001410040,雛菜,ちゃんと付けてね～～～？,Pasang di tempat yang bagus ya～?
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1023001001410050,雛菜,"うん～
+そのために持ってきたんだよ～？",Iya～ Makanya Hinana membawanya～!
+1023001001410060,雛菜,お揃い～～～！,Kembaran～!
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya berjalan lumayan.)"
+1023001001410070,雛菜,"え～～～……
+だからいいのに～","Eh～
+Tapi justru itu bagusnya～"
+1023001001410080,雛菜,いらないならいいけど～,Tidak apa-apa kalau kau tidak mau sih～
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/102300100141.json,,
+Translator,Batsu,,

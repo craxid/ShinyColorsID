@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000,プロデューサー,おはよう、雛菜！,"Selamat pagi, Hinana!"
+1023001000110010,雛菜,あは～！　おはよう～,Aha～! Pagi～
+1023001000110020,雛菜,"朝からプロデューサーに会えて
+雛菜、しあわせ～！","Bertemu Produser pagi-pagi begini
+Hinana senang sekali～!"
+0000000000000,プロデューサー,はは、そうか？,"Haha, benarkah?"
+select,,"幸せな一日に
+なりそうだ","Hari ini sepertinya akan
+jadi hari yang bahagia"
+select,,よかったよ,Syukurlah
+select,,"雛菜は
+なんでも幸せだな","Hinana bahagia
+apa pun yang terjadi"
+1023001000110030,雛菜,"ね～？
+今日はいい日になりそう～","Kan～?
+Hari ini pasti akan jadi hari yang bahagia～"
+1023001000110040,雛菜,"いい日記念に
+ケーキ買っちゃおうかな～！","Untuk merayakan hari yang baik ini,
+ayo beli kue～!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1023001000110050,雛菜,雛菜もよかった～！,Hinana juga senang～!
+1023001000110060,雛菜,"ね～、
+プロデューサーもしあわせ～？","Hei～,
+Produser, apa kau bahagia juga～?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya berjalan lumayan.)"
+1023001000110070,雛菜,"へ～……
+そんなことないけど～？","Ehh～......
+Tapi rasanya tidak begitu～?"
+1023001000110080,雛菜,"もしかしてプロデューサー、
+雛菜と会えてしあわせじゃない～……？","Mungkin kau tidak bahagia
+karena bertemu Hinana...?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/102300100011.json,,
+Translator,,,

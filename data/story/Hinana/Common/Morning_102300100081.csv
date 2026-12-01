@@ -1,0 +1,38 @@
+id,name,text,trans
+1023001000810010,雛菜,"プロデューサー、見て～～～？
+かわいいでしょ～～～","Produser, lihat～!
+Imut kan～?"
+0000000000000,プロデューサー,"ん？
+ストラップか","Hmm?
+Itu gantungan?"
+1023001000810020,雛菜,"そう～
+透先輩とお揃いにするの～♡","Iya～
+Ini kembaran dengan punya Toru-senpai～♡"
+0000000000000,プロデューサー,それでふたつあるのか,Jadi ada dua ya...
+select,,"本当に
+透が好きだな","Kau benar-benar
+menyukai Toru"
+select,,仲がいいな,"Kalian akrab
+ya"
+select,,"透は付けて
+くれるかな？","Apa Toru
+memakainya?"
+1023001000810030,雛菜,"うん～♡
+だいすきだよ～","Iya～♡
+Hinana suka sekali padanya～"
+1023001000810040,雛菜,じゃなきゃお揃いにしないもん～,"Kalau tidak, Hinana tidak akan memakainya kembaran～"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1023001000810050,雛菜,"あは～
+そう思う～～～？","Aha～
+Kau berpikir begitu～?"
+1023001000810060,雛菜,雛菜もそう思うけどね～,Hinana juga berpikir begitu～
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya berjalan lumayan.)"
+1023001000810070,雛菜,"え～～～！
+プロデューサー、なんでそういうこと言うの～……","Eh～～～!
+Produser, kenapa kau bilang begitu～......"
+1023001000810080,雛菜,"透先輩はいつも付けてくれるよ～！
+結構すぐ失くすけど～……","Toru-senpai selalu memakainya kok～!
+Meski dia cukup sering menghilangkannya sih～......"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/102300100081.json,,
+Translator,,,

@@ -1,0 +1,26 @@
+id,name,text,trans
+4023001000210010,雛菜,"ね、プロデューサー
+みんな、雛菜のステージ見てしあわせ～ってなるかな～？","Hei, Produser, akankah semua orang dipenuhi kebahagiaan
+saat mereka melihat Hinana di panggung～?"
+0000000000000,プロデューサー,（……雛菜がこんなふうに言うなんて珍しいな）,(...Jarang sekali Hinana berpikir seperti itu.)
+select,,もちろん、なるよ,"Tentu saja
+mereka akan"
+select,,きっと、大丈夫だ,"Aku yakin
+semua akan baik-baik saja"
+select,,雛菜次第だな,"Itu tergantung
+padamu, Hinana"
+4023001000210020,雛菜,"そっか～、うん
+じゃあ雛菜が楽しくしあわせ～にならなきゃね～！","Begitu ya～
+Kalau begitu, Hinana juga harus
+penuh kebahagiaan dan kesenangan～!"
+0000000000000,プロデューサー,（よし、調子を取り戻したみたいだな）,(Baik. Sepertinya dia sudah kembali bersemangat.)
+4023001000210030,雛菜,"あは～、それってほんとに
+大丈夫なやつ～～～？","Aha～
+Apa itu benar-benar akan baik-baik saja～?"
+0000000000000,プロデューサー,（うん、笑ってリラックスできただろう……！）,"(Oke, sepertinya dia sudah santai dan baik-baik saja sekarang...!)"
+4023001000210040,雛菜,"ん～、そっか～……
+じゃあ雛菜がだめだったらだめだね～","Hmm～ Begitu ya～...
+Jadi kalau Hinana gagal, itu kegagalan ya～"
+0000000000000,プロデューサー,（しまった……違う言い方にすべきだった……）,(Ugh... Seharusnya aku mengatakan hal lain...)
+info,produce_communication_cheers/402300100021.json,,
+Translator,,,

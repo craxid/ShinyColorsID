@@ -1,0 +1,22 @@
+id,name,text,trans
+4023001000120010,雛菜,"あは～、審査員の人怖そう～～～！
+雛菜、怒られたらやだな～……",Aha～ Jurinya kelihatan menakutkan～! Hinana tidak mau kalau sampai dimarahi～...
+0000000000000,プロデューサー,（審査員のことを気にしているのか……）,(Dia mengkhawatirkan para juri...?)
+select,,きっと褒められるよ,"Mereka pasti akan
+memujimu"
+select,,いつも通りやれば平気だ,"Tampil saja seperti
+biasanya"
+select,,"怒りはしない
+んじゃないか？","Mereka tidak akan
+marah, kan?"
+4023001000120020,雛菜,"あ～、そっか～！
+それなら大丈夫だ～～～！",Ah～ Begitu ya～! Kalau begitu semua akan baik-baik saja～!
+0000000000000,プロデューサー,（はは……さすがだな……）,(Haha... memang Hinana sekali...)
+4023001000120030,雛菜,"うん～、そうだよね
+いつも通りやれば褒められるよね～？","Hmm～ bisa jadi. Kalau aku tampil seperti biasa aku akan dipuji, kan～?"
+0000000000000,プロデューサー,（うん……少しは持ち直したようだ）,(Hmmm... sepertinya dia sudah sedikit pulih.)
+4023001000120040,雛菜,"え～……ほんとに～？
+それならいいけど～……",Eh～... benarkah～? Kalau begitu tidak apa-apa sih...
+0000000000000,プロデューサー,（しまった、もっとちゃんと答えればよかった……）,(Sial... Seharusnya aku menjawab lebih hati-hati...)
+info,produce_communication_cheers/402300100012.json,,
+Translator,Batsu,,

@@ -1,0 +1,36 @@
+id,name,text,trans
+0000000000000,プロデューサー,雛菜、おはよう,"Hinana, selamat pagi."
+1023001001110010,雛菜,"あ、おはよう～
+プロデューサー………………","Ah, pagi～
+Produser........."
+0000000000000,プロデューサー,"こら、朝の挨拶をしながらソファに
+寝転がるんじゃない……！",Hei! Jangan rebahan di sofa sambil memberi salam pagi...!
+1023001001110020,雛菜,"あは～
+だってここ雛菜の特等席だもん～","Aha～
+Tapi ini kursi istimewa Hinana～"
+select,,"今だけ
+だぞ……！","Hanya untuk
+sekarang...!"
+select,,"誰か来たら
+退くんだぞ？","Kalau ada yang
+datang, kau harus
+pindah."
+select,,"ここで
+寝ちゃだめだ","Jangan tidur
+di sini."
+1023001001110030,雛菜,"うん～
+誰か来たらちゃんと座るよ～？","Iya～
+Kalau ada orang lain datang, Hinana tinggal duduk dengan benar～"
+1023001001110040,雛菜,"プロデューサーしかいなかったら
+いいでしょ～？","Kalau hanya ada Produser di sekitar, tidak apa-apa kan～?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1023001001110050,雛菜,わかってるよ～,Hinana tahu kok～
+1023001001110060,雛菜,だから今はおやすみ～……,"Makanya, untuk sekarang, selamat malam～..."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya berjalan lumayan.)"
+1023001001110070,雛菜,"え～……
+雛菜、寝てるから聞こえません～","Eh～...
+Hinana sedang tidur sekarang, jadi dia tidak bisa mendengarmu～"
+1023001001110080,雛菜,聞こえてないからね～～～？,"Dia tidak bisa mendengarmu, tahu～?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/102300100111.json,,
+Translator,,,

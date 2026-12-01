@@ -1,0 +1,16 @@
+id,name,text,trans
+202300100190010,雛菜,"ん～～～、なんか雛菜そろそろ
+お休みした方がよさそうな雰囲気～～～","Hmm～, Hinana merasa sudah waktunya dia
+istirahat sebentar～"
+202300100190020,雛菜,"雛菜、頑張ってるし
+今週はお休みでもいいよね～？","Hinana sudah berusaha keras, jadi boleh ya dia istirahat minggu ini～?"
+select,,いいよ,Boleh.
+select,,ごめん,Maaf.
+202300100990010,雛菜,"やは～♡
+ありがとうございます～～～","Yaha～♡
+Terima kasih banyak～!"
+202300100990020,雛菜,"あは～
+そっか、じゃあいいや～","Aha～
+Begitu ya, ya sudah deh～"
+info,produce_communications_promises/20230010019.json,,
+Translator,,,

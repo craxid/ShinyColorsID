@@ -1,0 +1,37 @@
+id,name,text,trans
+1023001000310010,雛菜,"プロデューサー、さっき道で
+『芸能界に興味ありますか？』って言われた～","Produser, tadi di jalan, Hinana ditanya apakah Hinana
+tertarik dengan dunia hiburan～"
+0000000000000,プロデューサー,"え……！？
+それで、どうしたんだ？","Eh...!?
+Lalu, apa yang terjadi?"
+1023001000310020,雛菜,"ん～？
+『あります～』って言ったよ～？","Hmm～?
+Hinana menjawab ""tertarik"" saja～?"
+0000000000000,プロデューサー,え……！,Eh...!
+select,,断ったんだよな？,"Kau menolaknya, kan?"
+select,,"勧誘
+されたのか？","Kau
+direkrut?"
+select,,そうか……,Begitu ya...
+1023001000310030,雛菜,"へ～？
+うん～、断った！","Ehh～?
+Iya～, Hinana menolaknya!"
+1023001000310040,雛菜,"だって透先輩もプロデューサーも
+ここにしかいないもんね～？","Karena, Toru-senpai dan Produser hanya ada
+di sini, kan～?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1023001000310050,雛菜,ん～、どうかな～？,"Hmm～, entahlah～?"
+1023001000310060,雛菜,"なんか言ってたけど
+すぐばいばいしてきちゃったから知らないや～","Mereka bilang sesuatu, tapi Hinana langsung dadah
+pergi, jadi tidak tahu～"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kurasa obrolannya berjalan lumayan.)"
+1023001000310070,雛菜,"え～～～
+それだけ～？","Eh～～～
+Hanya itu～?"
+1023001000310080,雛菜,"プロデューサー、
+雛菜がいなくなっちゃってもいいの～？","Produser, kalau Hinana tidak ada lagi, kau tidak akan
+peduli～?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... Seharusnya aku mengatakan hal lain saja...)
+info,produce_communications/102300100031.json,,
+Translator,,,

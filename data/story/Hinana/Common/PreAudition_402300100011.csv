@@ -1,0 +1,25 @@
+id,name,text,trans
+4023001000110010,雛菜,"ん～、なんか待ってる時間長いね～？
+早く始まらないかな～","Hmm～, rasanya kita sudah menunggu selamanya～
+Kira-kira akan segera mulai tidak ya～?"
+0000000000000,プロデューサー,（あまりにも緊張感がないな……）,(Sepertinya dia tidak merasakan tekanannya...)
+select,,待つ時間も楽しもう！,"Ayo nikmati
+waktu menunggu ini!"
+select,,準備は完璧か？,"Apa kau sudah
+siap?"
+select,,緊張感を持ってくれ！,"Rasakan
+ketegangannya!"
+4023001000110020,雛菜,"あは～！　そうかも～
+いつでも楽しくいなきゃだもんね～","Aha～! Mungkin kau benar～
+Bagaimanapun Hinana harus selalu senang～"
+0000000000000,プロデューサー,（よし、いい笑顔になったな……！）,"(Bagus, senyumnya manis...!)"
+4023001000110030,雛菜,"ん～？　そっか～
+ね、プロデューサー！　雛菜かわいい～？","Hmm～? Kurasa begitu～
+Hei Produser, Hinana terlihat imut tidak～?"
+0000000000000,プロデューサー,（少しでもいい状態で送り出そう……！）,"(Meski hanya sedikit, ayo kirim dia dalam kondisi baik...!)"
+4023001000110040,雛菜,"へ～？　緊張感って、
+持てって言われても持てないんじゃない～……？","Eh～? Meski kau bilang begitu,
+bukannya aku tidak akan langsung merasakannya, kan～...?"
+0000000000000,プロデューサー,（う……確かに、そうかもしれないが……）,"(Uhh... mungkin itu benar, tapi...)"
+info,produce_communication_cheers/402300100011.json,,
+Translator,,,
