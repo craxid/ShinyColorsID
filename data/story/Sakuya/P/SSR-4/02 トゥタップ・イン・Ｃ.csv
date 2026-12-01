@@ -1,0 +1,164 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──え、倉庫のカギ？
+いいけど……","Hah, kau mau kunci gudang?
+Maksudku, boleh saja, tapi..."
+0000000000000,プロデューサー,探し物なら、俺がやっとくぞ？,"Kalau ada sesuatu yang kau cari, aku bisa
+membantu?"
+2006010020010,咲耶,"フフ、わざわざアナタの手を
+煩わせるようなことじゃないさ","Haha, kau tidak perlu repot-repot seperti itu."
+2006010020020,咲耶,少し、自分の荷物を整理したくてね,Saya hanya ingin membereskan barang-barang saya sedikit.
+0000000000000,プロデューサー,"そうか？
+──じゃあ、これ。いってらっしゃい","Ya? Baiklah, ini dia. Sampai jumpa lagi."
+0000000000000,プロデューサー,"──ん……
+ふぁ……いい天気続きだなぁ……","──Hmm...
+Ahh... Cuacanya masih sangat indah..."
+0000000000000,プロデューサー,"……あ
+咲耶……手伝わなくて平気かな","...Ah.
+Aku penasaran apakah Sakuya baik-baik saja tanpa bantuan..."
+2006010020030,？？？,──んー……んん……,"──Hmm, hmm hmm..."
+0000000000000,プロデューサー,"……？
+鼻歌……誰だ……？","...?
+Ada yang bersenandung?"
+2006010020040,？？？,んーんんー……んー…………,"Hmm, hm hm... hmm..."
+0000000000000,プロデューサー,──咲耶……？,──Sakuya?
+2006010020050,咲耶,────っ,Ah──
+2006010020060,咲耶,"と……
+プロデューサー────","Oh...
+Produser──"
+select,,──いい声だな,"──Suaramu
+terdengar indah."
+select,,──いい天気だよな,"──Cuacanya
+bagus sekali, ya?"
+select,,珍しいな,"Bukankah ini
+tidak biasa?"
+0000000000000,プロデューサー,──いい声だな,──Suaramu terdengar indah.
+2006010020070,咲耶,"……急に背後を脅かすなんて
+趣味がいいとは言えないな","...Tidak pantas menyelinap di belakang orang seperti
+itu."
+0000000000000,プロデューサー,"おっと、すまんすまん！
+ええと……コンコン、失礼するぞ","Ah, aku sangat menyesal!
+Umm... tok tok, permisi..."
+2006010020080,咲耶,"──クス……
+どうぞ","Heh...
+Silakan masuk."
+2006010020090,咲耶,"アナタかな、セイレーンの歌声に惑わされた──
+憐れな船乗りは？","Mungkinkah kau seorang pelaut malang, yang terpesona
+oleh nyanyian seorang sirene?"
+0000000000000,プロデューサー,セイレーン……？,Sirene...?
+2006010020100,咲耶,"妖艶な歌声で旅の船を誘惑する
+伝説の人魚のことさ","Putri duyung dalam legenda, dengan suara nyanyian yang begitu
+memikat hingga menggoda kapal-kapal yang sedang berlayar."
+0000000000000,プロデューサー,"へぇ！　それなら……
+うん、そうかもしれない","Ohh! Kalau begitu, maka... kau mungkin benar."
+2006010020110,咲耶,"……っ、フフッ……
+なんだか調子が狂うよ、プロデューサー","...Ah, ahah...
+Kau tampak sedikit tidak seperti biasanya, Produser."
+2006010020120,咲耶,"つたない鼻歌で失礼したね
+何か用かい？","Maaf soal senandung buruk saya. Apakah ada
+sesuatu yang bisa saya lakukan untukmu?"
+0000000000000,プロデューサー,"あぁ、手伝いとかいらないかなってさ
+どうだ、作業は順調か？","Tidak, aku hanya penasaran apakah kau butuh
+bantuan...
+Bagaimana perkembangannya?"
+2006010020130,咲耶,"あぁ……
+フフ、おかげさまでほとんど何も進んでいない","Ah.. Haha, yah, berkat keadaan di sini,
+saya hampir tidak maju sama sekali."
+2006010020140,咲耶,"窓を開けたら、
+風が心地よくてね……","Dengan jendela terbuka, ada angin sepoi yang indah dan
+menenangkan..."
+0000000000000,プロデューサー,"あぁ……
+はは、俺もさっきそう思ったんだ","Ah...
+Haha, aku baru saja memikirkan hal yang sama."
+0000000000000,プロデューサー,"──それで……
+なんとなく見に来ちゃったのかもしれないな","──Lalu...
+Aku mendapati diriku datang menemuimu, kurasa."
+2006010020150,咲耶,"へぇ……
+セイレーンはこの薫風だったというわけか","Heh... Apakah kau pikir sirene mungkin hanyalah angin sepoi musim panas, seperti yang ini?"
+2006010020160,咲耶,"それでは、もうしばらく
+この悩ましい風に魅せられておくとしよう────","Kalau begitu, kenapa kita tidak membiarkan angin sepoi yang memikat ini
+menawan kita sedikit lebih lama?"
+0000000000000,プロデューサー,咲耶……？,Sakuya...?
+2006010020170,咲耶,"こちらへ、プロデューサー
+風が微笑んでいるよ","Kemarilah, Produser.
+Angin sedang tersenyum pada kita."
+0000000000000,プロデューサー,──いい天気だよな,"──Cuacanya bagus sekali, ya?"
+2006010020180,咲耶,ああ……クス────,Ah... Heh──
+2006010020190,咲耶,"それを言うために
+わざわざ？",Kau datang jauh-jauh ke sini hanya untuk mengatakan itu?
+0000000000000,プロデューサー,"あ、いや、そういうわけじゃないんだけど……
+何か手伝えることがないかなって","Ah, tidak, bukan itu alasannya...
+Aku hanya penasaran apakah ada sesuatu yang bisa
+kubantu."
+2006010020200,咲耶,"それはそれは、恐れ多いな
+残念ながらまだないんだ。なにせ────","Wah, wah, sungguh suatu kehormatan. Sayangnya, saya
+belum benar-benar butuh bantuan. Kau lihat──"
+2006010020210,咲耶,"この陽気に誘われてしまってね
+箱を開けたのはいいけれど、作業はそれっきり","Saya akhirnya teralihkan oleh cuaca.
+Saya berhasil membuka beberapa kotak, tapi hanya itu."
+0000000000000,プロデューサー,"ははっ、なんだ！
+それなら手伝いがいがあるよ","Haha, kalau begitu!
+Sepertinya sangat pantas aku membantumu."
+2006010020220,咲耶,プロデューサー……,Produser...
+2006010020230,咲耶,"──フフ、アナタらしいな
+でも、無理に整理しようというんじゃないんだ","──Heh, kau tidak pernah berubah.
+Tapi tidak terlalu penting bagi saya untuk membereskan barang-barang ini."
+2006010020240,咲耶,"むしろ、せっかく来てくれたのなら
+ほら────","Daripada itu, karena kau sudah datang jauh-jauh ke sini,
+ayolah──"
+2006010020250,咲耶,"入れ替えた空気を
+楽しんでいってくれるかい？",Tidakkah kau ingin menikmati udara segar yang berembus masuk?
+2006010020260,咲耶,ん────,Hmm──
+0000000000000,プロデューサー,"──おぉ……いい風が来た
+はははっ、葉っぱも入ってきちゃったぞ","Ohh... angin sepoi yang indah sekali.
+Hahaha, beberapa daun ikut terbawa masuk."
+2006010020270,咲耶,フフフ、片付けるものが増えてしまった,"Hehe, malah makin banyak yang harus kita bersihkan."
+2006010020280,咲耶,"やれやれ
+でも、そうだな────","Aduh.
+Lagi pula, kurasa memang begitu──"
+2006010020290,咲耶,この季節が悪いのさ,Memang begitulah musim ini.
+2006010020300,咲耶,────…………♪,───...♪
+0000000000000,プロデューサー,"──
+…………♪","──
+...♪"
+2006010020310,咲耶,…………ふふ,...Hehe.
+0000000000000,プロデューサー,珍しいな,Bukankah ini tidak biasa.
+2006010020320,咲耶,"おや……
+それならプロデューサーは歌わないのかい？","Oho...
+Kalau begitu, Produser, tidakkah kau mau bernyanyi bersamaku?"
+0000000000000,プロデューサー,"え？　いや……
+俺は──","Eh? Uh, tidak...
+Aku tidak──"
+2006010020330,咲耶,"見てごらんよ
+緑が萌え、鳥が歌うこの午後を","Lihat saja.
+Di sore yang indah ini, dengan dedaunan yang mulai
+bermekaran, dan burung-burung bernyanyi..."
+2006010020340,咲耶,"フフ、この競演に応えずして
+私たちはいつ歌うのだろう──？","Hehe, kalau kita tidak memanfaatkan kesempatan untuk tampil
+sekarang, kapan lagi kita akan bernyanyi?"
+2006010020350,咲耶,ドゥドゥドゥ……♪,Du du du...♪
+0000000000000,プロデューサー,──咲耶？,...Sakuya?
+2006010020360,咲耶,"ダダダ……♪
+──さぁ、一緒に。ステップを踏むよ","Da da da...♪
+...Ayo, bersama-sama. Mari kita menari."
+2006010020370,咲耶,ドゥドゥドゥ……♪,Du du du...♪
+0000000000000,プロデューサー,──ど……どぅーどぅーどぅー……,──D... Du du du...
+2006010020380,咲耶,ダァダァダァ……♪,Da daa da...♪
+0000000000000,プロデューサー,──ダーダーダー……！,──Da daa da...!
+2006010020390,咲耶,ラッタッタ……♪,Ra ta ta...♪
+0000000000000,プロデューサー,ラッタッタ……♪,Ra ta ta...♪
+2006010020400,咲耶,"タラッタッタッタッタ……♪
+──フフ","Tara ta ta ta ta...♪
+...Hehe."
+2006010020410,咲耶,ブラボーだ！,Bravo!
+0000000000000,プロデューサー,さ、咲耶……ははっ……！,S-Sakuya... haha...!
+2006010020420,咲耶,"なかなかキレがあったよ
+プロデューサー","Gerakanmu cukup tajam, Produser."
+2006010020430,咲耶,"この美しい季節を愛し、祝福することができないなら
+私たちはせっかくの生命をムダ遣いすることになる","Kalau kita tidak bisa mengagumi dan menghargai musim yang indah
+ini, itu akan menjadi pemborosan atas kehidupan yang telah
+dianugerahkan kepada kita."
+2006010020440,咲耶,"さぁ、もう少し楽しもう
+一緒に────","Jadi, mari kita nikmati ini sedikit lebih lama.
+Bersama-sama──"
+info,produce_events/200601002.json,,
+Translator,chronos,,

@@ -1,0 +1,172 @@
+id,name,text,trans
+0000000000000,プロデューサー,"じゃあ、この案件はマルってことで……
+詳細詰めてもらうように連絡しとくよ","Baiklah, kita akan lanjutkan proyek ini...
+Aku akan menghubungimu soal detailnya.
+"
+0000000000000,プロデューサー,で、次はこっちだ────,Berikutnya adalah yang ini──
+0000000000000,プロデューサー,"──あ……
+すまん、気にしないでくれ","──Ah...
+Maaf, tolong abaikan itu."
+2006010030010,咲耶,"気にするな……と言われれば
+ますます気になってしまうな","Kau menyuruhku mengabaikannya berarti saya benar-benar tidak akan
+mengabaikannya, tahu?"
+0000000000000,プロデューサー,う……すまん──,Ahh.. Maaf...
+2006010030020,咲耶,"フフ、私こそ気がきかずに
+すまなかったね","Haha, sayalah yang seharusnya minta maaf karena begitu tidak peka."
+2006010030030,咲耶,少しだけ休憩にしようか、プロデューサー,"Bagaimana kalau kita istirahat sebentar, Produser?"
+0000000000000,プロデューサー,"いや、いいよいいよ……！
+打ち合わせ、続けよう","Tidak, tidak, tidak apa-apa!
+Mari kita lanjutkan rapat kita."
+2006010030040,咲耶,"……アナタがよくても
+きっとお腹の虫が承知しない","...Kau mungkin baik-baik saja, tapi saya yakin perutmu yang kosong
+tidak setuju."
+0000000000000,プロデューサー,"咲耶……すまない
+ありがとう","Maaf, Sakuya.
+Terima kasih."
+2006010030050,咲耶,"しかし……
+見事に何もない","Tapi saya harus bilang...
+Tidak banyak yang terjadi di sini."
+0000000000000,プロデューサー,"え？
+……いつもなんやかんや置いてあるけどな","Hah?
+...Biasanya aku punya sesuatu yang tergeletak di sini."
+0000000000000,プロデューサー,俺の買い置きも…………切らしてるか,Apakah persediaanku... juga sudah habis?
+2006010030060,咲耶,"こちらはチョコレートとスナック菓子、
+来客用のお茶請け……","Di sini ada cokelat, makanan ringan, kue teh
+yang biasa disajikan untuk tamu..."
+2006010030070,咲耶,"冷蔵庫も……
+──珍しいな、飲み物しかないようだ","Dan di dalam kulkas...
+Betapa tidak biasa, tidak ada apa-apa selain minuman di sini."
+0000000000000,プロデューサー,"あ！　これでいいよ
+レンチンのごはんパックがあった！","Ah! Ini sudah cukup—
+ada sebungkus nasi yang bisa dipanaskan di microwave di sini!"
+2006010030080,咲耶,"……プロデューサー
+まさかそれだけで済ませようというのかい？","...Produser, jangan bilang kau pikir itu
+sudah cukup?"
+0000000000000,プロデューサー,"え？　おう、すぐだから
+咲耶にはコーヒーでも淹れようか","Hah? Ah, tidak akan lama, jadi haruskah aku menyeduh
+kopi atau semacamnya untukmu, Sakuya?"
+2006010030090,咲耶,"いや……────
+アナタには参るな","Tidak, tidak apa-apa...
+Aduh, kau ini benar-benar."
+2006010030100,咲耶,貸してくれるかい、それを？,Bolehkah saya meminjam itu?
+0000000000000,プロデューサー,おぉ……！,O-Oh...!
+2006010030110,咲耶,ギュッ……ギュッ……と,Huff... huff...
+2006010030120,咲耶,"──大きいからね、しっかりむすばないと
+塩があってよかった","Ukurannya cukup besar, jadi saya harus membentuknya dengan
+benar. Untung kau punya garam."
+0000000000000,プロデューサー,"見事な塩むすびだよ……！
+ほんとすまない──","Onigiri yang luar biasa...!
+Aku sangat menyesal tentang──"
+2006010030130,咲耶,"クス、お腹の虫の方が素直でいい子だ
+詫びの言葉なんてよしてくれないか","Heh, perutmu yang keroncongan lebih jujur daripada
+kau.
+Tidakkah kau mau berhenti meminta maaf?"
+0000000000000,プロデューサー,"……ありがとう
+でもこんな美味そうなの見たら、腹も鳴るって","...Terima kasih.
+Hanya saja saat aku melihat betapa lezatnya, itu
+membuat perutku keroncongan."
+2006010030140,咲耶,"フフ、そう言われるのは嬉しいよ
+なんの工夫もないけれど────","Hehe, saya senang mendengarnya.
+Meskipun saya tidak mengikuti petunjuk apa pun──"
+2006010030150,咲耶,──ギュッ……ギュッ……,──Huff... huff...
+2006010030160,咲耶,"プロデューサーの力になるようにと、
+しっかりむすんでる","Saya membentuknya sebaik yang saya bisa, agar saya bisa
+membantumu."
+0000000000000,プロデューサー,……咲耶,...Sakuya...
+2006010030170,咲耶,さぁ、おあがり,"Ini dia, sudah selesai."
+0000000000000,プロデューサー,ああ、いただくよ────,"Ahh, terima kasih──"
+select,,美味い……,Enak sekali...
+select,,塩がきいてる！,"Garamnya
+pas sekali!"
+select,,"──はは
+大きいなぁ","──Haha,
+besar sekali..."
+0000000000000,プロデューサー,美味い……,Enak sekali...
+0000000000000,プロデューサー,"レトルトのごはんじゃないみたいだ……！
+いくらでもいけるよ！　むぐ……","Rasanya sama sekali tidak seperti dari kemasan!
+Aku bisa makan banyak sekali! Kunyah..."
+2006010030180,咲耶,クス……,Hehe...
+2006010030190,咲耶,"おむすびだと、なぜかたくさん食べられるのさ──
+私にも覚えがあるよ","Entah kenapa, onigiri membuatmu ingin terus makan
+lebih banyak lagi... Saya punya kenangan tentang itu,
+sendiri."
+2006010030200,咲耶,"大きくて……白い……
+力のこもったおむすびだった","Onigiri putih besar, dibuat dengan susah payah.."
+2006010030210,咲耶,"１つ、２つ……
+もう１つ欲しいといってねだって────","Satu, lalu dua...
+Lalu saya akan bilang bahwa saya ingin satu lagi..."
+0000000000000,プロデューサー,…………,...
+2006010030220,咲耶,……あぁ、いや────,"...Ah, maaf──"
+0000000000000,プロデューサー,"色んなものをこめて
+握ってくれてたんだろうな","Pasti ada segala macam hal yang tersimpan di dalamnya,
+bukan?"
+2006010030230,咲耶,"……
+プロデューサー……","...
+Produser..."
+0000000000000,プロデューサー,"それはきっと
+咲耶のこと、今にむすんでくれてるおむすびだ","Saya yakin bahwa melalui onigiri ini, hal-hal itu
+terhubung denganmu hari ini, Sakuya."
+2006010030240,咲耶,"──フフ
+あぁ……そうだね","...Heh.
+Ya... memang begitu."
+2006010030250,咲耶,"だから、私もまたむすぶのさ
+こうやって────","Kalau begitu, saya akan terus membentuknya, seperti
+ini──"
+0000000000000,プロデューサー,塩がきいてる！,Garamnya pas sekali!
+2006010030260,咲耶,"──クス、それは……
+塩辛いとの仰せかな？","──Heh, apakah kau bilang rasanya asin?"
+0000000000000,プロデューサー,"ははっ、違うよ！
+もっと食べたくなるってこと","Haha, tidak, tidak!
+Ini membuatku ingin makan lebih banyak."
+2006010030270,咲耶,……プロデューサー,...Produser...
+0000000000000,プロデューサー,"すごく美味いよ、咲耶
+なんの工夫もない、なんて言ってたけど──","Ini benar-benar lezat, Sakuya.
+Tidak menyangka kau membuat ini tanpa petunjuk apa pun──"
+0000000000000,プロデューサー,"レトルトごはんが
+こんなにいいものになるなんてな！","Aku tidak percaya sesuatu yang berasal dari kemasan
+bisa menjadi selezat ini!"
+2006010030280,咲耶,"……フフ
+アナタには本当に参るな","...Haha.
+Kau benar-benar keterlaluan."
+2006010030290,咲耶,"なんとかいいものにして食べてもらいたい……
+そう思わせたのは、プロデューサーさ","Keinginan untuk melihat seseorang makan sesuatu yang lezat yang
+saya buat... Kaulah yang membuat saya merasakan itu,
+Produser."
+2006010030300,咲耶,"私も
+いくらでも作りたいものだよ",Dan saya juga ingin membuatnya berulang kali.
+2006010030310,咲耶,そんな顔が見られるのなら、ね？,Kalau itu berarti saya bisa melihatmu tampak begitu bahagia.
+0000000000000,プロデューサー,"──はは
+大きいなぁ","──Haha, besar sekali..."
+0000000000000,プロデューサー,……むっ……────,...Glek...
+2006010030320,咲耶,"フフ、いい食べっぷりだ
+プロデューサー","Haha, kau memakannya dengan anggun, Produser."
+0000000000000,プロデューサー,"──うん、美味いよ……！
+むっ……","──Hmm, enak sekali!
+Glek..."
+2006010030330,咲耶,"……私もよく
+大きなおむすびをつくってもらってね──","...Saya dulu selalu dibuatkan onigiri besar,
+juga."
+2006010030340,咲耶,"ちょうどこんなふうに塩をきかせて……
+ごつごつといびつな形をしていたっけ","Garamnya pas sekali... dan
+bentuknya selalu keluar miring dan tidak rata,
+bukan?"
+0000000000000,プロデューサー,……咲耶,...Sakuya...
+2006010030350,咲耶,"でも、しっかりむすばれていて
+頬張ると端から力になっていくようでね","Tapi mereka dibentuk sebaik mungkin, dan begitu
+saya memasukkannya ke dalam mulut saya, mereka mengisi
+saya dengan energi..."
+2006010030360,咲耶,"命っていうのは、
+こういう形をしてるんだろうと思ったものさ","Kurasa kehidupan terbentuk dengan cara yang serupa,
+bukan?"
+0000000000000,プロデューサー,"……命か
+そうだな────","...Kehidupan, ya?
+Kau mungkin benar."
+0000000000000,プロデューサー,"咲耶がむすんでくれたこれ……
+これもらって、食べるからにはさ","Kenyataan bahwa kau membuat bola nasi ini untukku, dan
+aku bisa memakannya, Sakuya..."
+0000000000000,プロデューサー,"俺、大事に生きるよ
+今日のこと",Hari ini adalah bagian dari hidupku yang akan kuhargai.
+2006010030370,咲耶,プロデューサー……,Produser...
+2006010030380,咲耶,ああ────,Ya──
+info,produce_events/200601003.json,,
+Translator,chronos,,
