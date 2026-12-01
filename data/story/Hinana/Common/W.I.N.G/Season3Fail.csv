@@ -1,0 +1,28 @@
+id,name,text,trans
+7902001060010,社長,やはりここまで来ると、\n乗り越えるべき壁も高かったな……,Tembok yang harus dilewati setelah sampai sejauh ini memang tinggi...
+7901001060010,はづき,結果は残念でしたけど……\nおふたりは立派にやってましたよ！,"Hasilnya memang disayangkan, tapi...
+Kalian berdua sudah melakukan pekerjaan yang luar biasa!"
+7901001060020,はづき,ここまで来れただけでも、\n胸を張って誇れることだと私は思います,"Bisa sampai sejauh ini saja, menurut saya sudah bisa kalian banggakan dengan kepala tegak."
+7902001060020,社長,ああ、良い活躍だった\nそれはたしかだ,"Ya, itu memang usaha yang hebat."
+0000000000000,プロデューサー,……俺もそう思います\n彼女はよくやってくれました,"...Saya juga berpikir begitu.
+Dia sudah bekerja dengan sangat baik."
+7901001060030,はづき,その言葉を、彼女に直接\n言ってあげましょう？,Bagaimana kalau Anda mengatakannya langsung kepadanya?
+0000000000000,プロデューサー,……はい,...Baik.
+0000000000000,プロデューサー,三次審査……\nだめだったみたいだ,"Seleksi ketiga...
+Sepertinya tidak berhasil."
+7023001060010,雛菜,あ～～～\nそうなんだ～～～,"Oh～
+Begitu ya～?"
+0000000000000,プロデューサー,…………いけると、思ったんだけどな,...Kupikir kita bisa berhasil.
+7023001060020,雛菜,ん～……\nなんかごめんね～？,"Hmm...～
+Maaf, ya～?"
+0000000000000,プロデューサー,いや、雛菜が謝ることじゃ……,"Tidak, Hinana tidak perlu meminta maaf..."
+7023001060030,雛菜,だって、\n雛菜は楽しかったからそれでいいけど～,"Hinana bersenang-senang, jadi Hinana tidak apa-apa, tapi～"
+7023001060040,雛菜,プロデューサーは楽しくなさそうだから\n……だからごめんね？,"Produser tampaknya tidak bersenang-senang, jadi...
+Maaf soal itu, ya?"
+0000000000000,プロデューサー,いや、違うんだ……\nすまない、雛菜,"Tidak, bukan begitu...
+Maaf, Hinana."
+7023001060050,雛菜,……も～\nプロデューサーも謝ってるじゃん～,"...Ish～
+Sekarang Produser juga ikut meminta maaf～"
+7023001060060,雛菜,あは～、変なの～～～,"Aha～, aneh sekali～!"
+info,produce_events/702300106.json,,
+Translator,,,

@@ -1,0 +1,31 @@
+id,name,text,trans
+0000000000000,プロデューサー,雛菜、\n二次審査だけど──,"Hinana, soal pemeriksaan putaran kedua..."
+0000000000000,プロデューサー,突破できたよ、おめでとう,"Selamat, kau lulus."
+7023001030010,雛菜,ん～～～？\nそっか～～～～～,"Hmm～?
+Begitu ya～!"
+7023001030020,雛菜,あは～、ありがと～♡\nよかったね～プロデューサー,"Aha～ Terima kasih～♡
+Bagus kan, Produser～?"
+0000000000000,プロデューサー,……ああ、そうだな,"...Iya, benar."
+7023001030030,雛菜,あれ～？\nプロデューサー、なんか暗～い,"Hah～?
+Produser, kau terlihat agak murung～"
+7023001030040,雛菜,二次審査、突破できたんだよ～？\nなんで～～～？,"Kita lulus putaran kedua, kan～?
+Lalu kenapa～?"
+0000000000000,プロデューサー,……そうだな、ごめん,"...Kau benar, maafkan aku."
+7023001030050,雛菜,…………\nもしかして、雛菜のせい～……？,"......
+Mungkin, apakah ini salah Hinana～...?"
+0000000000000,プロデューサー,違うよ、そうじゃない,"Tidak, bukan itu."
+0000000000000,プロデューサー,ただ、どうやって雛菜をプロデュースしていくのが\n一番いいのかって,"Hanya saja, aku sedang memikirkan cara terbaik bagiku untuk memproduseri Hinana."
+0000000000000,プロデューサー,……少し、考えてただけだよ,...Aku hanya memikirkan hal itu.
+7023001030060,雛菜,ん～、でも結果が出てるってことは\n大丈夫ってことじゃないの～？,"Hmm～ Tapi karena Hinana mendapat hasil,
+berarti semua baik-baik saja, kan～?"
+7023001030070,雛菜,雛菜、毎日楽しくてしあわせだし\nアイドル、やってよかった～って思うよ？,"Hinana bahagia dan bersenang-senang setiap hari,
+dia senang telah menjadi idol, tahu～?"
+0000000000000,プロデューサー,……うん、そうだよな,"...Iya, kau benar."
+7023001030080,雛菜,あ～、そうだ！\nじゃあ～……,"Ah, aku tahu～! Kalau begitu～..."
+7023001030090,雛菜,これから甘いの食べにいこ～！,Ayo pergi makan sesuatu yang manis～!
+0000000000000,プロデューサー,えっ、いや\nまだ仕事が──……,"Eh, tidak, aku masih bekerja..."
+7023001030100,雛菜,二次審査突破おめでと～って！,"Maksudku, kita baru saja lulus putaran kedua～!"
+7023001030110,雛菜,……笑って、お祝いしてくれるでしょ？\nプロデューサー,"...Ayo tertawa dan merayakannya.
+Oke, Produser?"
+info,produce_events/702300103.json,,
+Translator,,,

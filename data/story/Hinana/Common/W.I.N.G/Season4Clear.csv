@@ -1,0 +1,30 @@
+id,name,text,trans
+0000000000000,プロデューサー,──雛菜\n『W.I.N.G.』出場が決定した,"Hinana.
+Keikutsertaanmu di W.I.N.G sudah diputuskan."
+7023001070010,雛菜,え～～～～～\nそうなの～～～？,"Ehh～
+Begitu ya～?"
+0000000000000,プロデューサー,ああ！\n今ちょうど連絡があって──,"Ya!
+Baru saja aku menerima kabarnya."
+7023001070020,雛菜,そっか～\nおめでとう～～～,"Begitu ya～
+Selamat～"
+0000000000000,プロデューサー,いや、おめでとうは俺のセリフだろ？,"Tidak, itu seharusnya ucapanku, kan?"
+7023001070030,雛菜,え～？\nん～、そうだけど～……,"Eh～
+Hmm～ memang benar, tapi..."
+7023001070040,雛菜,でも、プロデューサーって\nいちばん最初の、雛菜のファンでしょ～？,"Tapi, Produser
+adalah penggemar Hinana sejak awal, kan～?"
+7023001070050,雛菜,だからすっごくうれしいんじゃないかな～って\nね、うれしい～？,"Jadi Hinana kira Produser pasti sangat senang～
+Nah, senang tidak～?"
+0000000000000,プロデューサー,……はは\nああ、すごく嬉しいよ,"...Haha
+Ya, aku sangat senang."
+0000000000000,プロデューサー,ファンとしても、プロデューサーとしても,"Sebagai penggemarmu, dan sebagai Produsermu."
+7023001070060,雛菜,やは～♡\nそうだよね～～～,"Yaha～♡
+Sudah Hinana duga～"
+7023001070070,雛菜,あ～、でもそれだと大変だね～？,"Ah～, tapi itu berat, kan～?"
+0000000000000,プロデューサー,え？,Eh?
+7023001070080,雛菜,だって、『W.I.N.G.』で雛菜のことみたら～……,"Karena, saat Produser melihat Hinana di W.I.N.G nanti～..."
+7023001070090,雛菜,今よりもっと\nうれしくてしあわせ～ってなっちゃうでしょ？,"Lebih dari hari ini
+Produser akan merasa lebih senang dan bahagia, kan?"
+0000000000000,プロデューサー,あはは……,Hahaha...
+0000000000000,プロデューサー,確かに、それは大変だな,"Kamu benar, itu akan berat."
+info,produce_events/702300107.json,,
+Translator,Realta,,

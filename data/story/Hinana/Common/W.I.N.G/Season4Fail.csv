@@ -1,0 +1,28 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,Begitu ya... jadi kita tidak bisa ikut serta.
+7901001080010,はづき,……不参加って連絡が来たとき、\n聞き間違いかと思いました,"...Saat menerima kabar soal ketidakikutsertaan itu, saya kira saya salah dengar."
+7901001080020,はづき,私には、どうして彼女が参加できないのか\nちっともわかりません……！,Saya sama sekali tidak mengerti kenapa dia tidak bisa ikut serta...!
+7902001080010,社長,その気持ちはわかるが……これが結果なんだ\n受け入れるより他にあるまい,"Saya mengerti perasaanmu... tapi inilah hasilnya.
+Tidak ada yang bisa kita lakukan selain menerimanya."
+7901001080030,はづき,……私、きっとあの子のファンだったんですね\nだからこの結果が、悔しくてたまらないんです……,"...Saya pasti adalah penggemarnya.
+Jadi saya tidak bisa tidak merasa kesal dengan hasil ini."
+0000000000000,プロデューサー,俺もです。彼女のプロデューサーである俺自身が、\n誰よりも彼女のファンでしたから,"Saya juga. Sebagai produsernya, saya adalah penggemar terbesarnya."
+0000000000000,プロデューサー,……社長\n俺、彼女に会いに行ってきます,"...Presiden.
+Saya akan pergi menemuinya sekarang."
+7902001080020,社長,ああ、そうするといい,"Ya, lakukanlah itu."
+0000000000000,プロデューサー,雛菜……\n『W.I.N.G.』には、出場できない,"Hinana...
+Kita tidak akan bisa bertanding di W.I.N.G."
+7023001080010,雛菜,え～～～～～\nそうなの～～～？,"Ehh～
+Begitu ya～?"
+0000000000000,プロデューサー,ああ、残念だ……,"Ya, sangat disayangkan..."
+7023001080020,雛菜,ほんと～、残念だね～？,"Benar～, sayang sekali, kan～?"
+7023001080030,雛菜,雛菜のかわいくてしあわせ～なところ、\nみんな見られなくて……,"Keimutan dan kebahagiaan Hinana～
+Orang-orang tidak bisa menikmatinya..."
+0000000000000,プロデューサー,えっ、\nああ、そっちか……！,"Eh, ah, itu...!"
+0000000000000,プロデューサー,確かに、それもそうだが……,"Memang, itu juga bisa menjadi alasannya..."
+7023001080040,雛菜,え～、それ以外ないよ～？,"Eh～, tapi hanya itu alasannya, kan～?"
+7023001080050,雛菜,だって雛菜はすっごく楽しかったし、\nいっぱい応援してもらえたもん～,"Karena Hinana benar-benar bersenang-senang,
+dan mendapat banyak dukungan juga～"
+7023001080060,雛菜,……ほんとに、雛菜はしあわせだよ～？,"...Hinana benar-benar bahagia, lho～?"
+info,produce_events/702300108.json,,
+Translator,,,

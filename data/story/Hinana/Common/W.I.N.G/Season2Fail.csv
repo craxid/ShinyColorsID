@@ -1,0 +1,28 @@
+id,name,text,trans
+7901001040010,はづき,残念ですね……。一次審査を突破できたんですし、\nこの調子で、と思ったんですけど,"Ini sangat disayangkan... Kupikir karena dia bisa lulus putaran pertama, dia akan bisa mempertahankannya."
+7901001040020,はづき,現実は、なかなか厳しいですね……,"Kenyataan sangat kejam, bukan..."
+7902001040010,社長,しかし、新人アイドルと新人プロデューサーにしては、\n悪くない結果だった,"Namun, hasil ini tidak buruk untuk idol baru dan produser baru."
+0000000000000,プロデューサー,でも、まだまだ先にも行けたと思うんです\n俺にもっと力があれば……！,"Tapi kupikir kami bisa melangkah lebih jauh.
+Andai saja aku punya lebih banyak kekuatan...!"
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Aku memujimu, tapi aku tidak ingin mendengar rengekan."
+7902001040030,社長,力が足りないのなら、彼女とともに\nこれから成長していけばいいだけのことだ,"Jika kau tidak punya cukup kekuatan, itu hanya berarti kau harus terus tumbuh bersamanya."
+0000000000000,プロデューサー,……そうですね\n彼女に、会いに行ってきます,"...Kau benar.
+Aku akan pergi menemuinya sekarang."
+7902001040040,社長,ああ、行ってこい,"Baik, pergilah."
+0000000000000,プロデューサー,雛菜、二次審査は……突破できなかった,"Hinana, soal putaran kedua...
+Kami tidak berhasil."
+7023001040010,雛菜,ん～～～？\nそっか～～～～～,"Hmm～?
+Ah, begitu ya～"
+0000000000000,プロデューサー,…………雛菜は、\n頑張ってくれたけど……,...Padahal Hinana sudah bekerja sangat keras...
+7023001040020,雛菜,……ん～,...Hmm～
+7023001040030,雛菜,ね～、プロデューサー\nこれから甘いの食べにいこ～？,"Hei Produser～
+Bagaimana kalau kita pergi makan sesuatu yang manis～?"
+0000000000000,プロデューサー,え……？,Eh...?
+7023001040040,雛菜,だって、プロデューサー\n苦い～って顔してるもん～～～,"Karena, Produser memasang wajah yang sangaaat pahit sekarang～!"
+7023001040050,雛菜,それって全然しあわせじゃないでしょ～？,"Itu tidak bahagia sama sekali, bukan～?"
+0000000000000,プロデューサー,……そうだな\n甘いものでも食べて、また頑張ろうか,"...Kau benar.
+Ayo makan sesuatu yang manis, lalu terus lakukan yang terbaik."
+7023001040060,雛菜,あは～\n大変なのはやだけどね～～～？,"Aha～
+Lagipula, hal sulit itu tidak enak, kan～?"
+info,produce_events/702300104.json,,
+Translator,,,
