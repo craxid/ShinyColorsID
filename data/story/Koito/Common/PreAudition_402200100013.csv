@@ -1,0 +1,27 @@
+id,name,text,trans
+4022001000130010,小糸,"ま、周りの子たち……
+み、みんなすごそうですね……","A-Anak-anak di sekitarku……
+s-semuanya kelihatan hebat, ya……"
+0000000000000,プロデューサー,（周りに圧倒されてしまっているな……）,(Dia terintimidasi oleh orang-orang di sekitarnya……)
+select,,練習量なら小糸が一番だ,"Kalau soal
+latihan, kamu
+yang nomor
+satu."
+select,,きっとそう見えるだけだ,"Mereka hanya kelihatan
+seperti itu."
+select,,小糸が一番すごいだろ,"Bukankah kamu yang
+paling hebat?"
+4022001000130020,小糸,"……そ、そうですよね……！
+わたしだって、上手にできるはず……！","……B-Benar juga……!
+Aku seharusnya bisa melakukannya dengan baik……!"
+0000000000000,プロデューサー,（よし、少し自信を持てたみたいだ！）,"(Baiklah, sepertinya dia dapat sedikit rasa percaya diri!)"
+4022001000130030,小糸,"そ、そうですよね……！？
+周りの子から見たらわたしも上手そうに見えるはず……","B-Benar juga……!?
+Dari sudut pandang anak-anak lain, aku pasti juga kelihatan hebat……"
+0000000000000,プロデューサー,（なんとか持ち直したようだ……）,(Sepertinya dia berhasil pulih sedikit……)
+4022001000130040,小糸,"え……あ……どうでしょう……
+そんなこと、ないと思いますけど……","Eh…… ah…… bagaimana ya……
+Kurasa tidak begitu, deh……"
+0000000000000,プロデューサー,（しまった……余計落ち込ませてしまった……）,(Sial…… aku malah membuatnya makin sedih……)
+info,produce_communication_cheers/402200100013.json,,
+Translator,,,

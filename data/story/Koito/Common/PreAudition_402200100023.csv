@@ -1,0 +1,23 @@
+id,name,text,trans
+4022001000230010,小糸,"ここまで頑張って来ましたから……
+で、できます……よね……！","Aku sudah berusaha keras sampai sejauh ini, jadi……
+a-aku pasti bisa…… kan……!"
+0000000000000,プロデューサー,（小糸、自信がついてきたみたいだな……！）,(Sepertinya Koito mulai percaya diri……!)
+select,,ああ、楽しんでこい！,"Iya, bersenang-senanglah di sana!"
+select,,ああ、できるよ！,"Iya, kamu pasti bisa!"
+select,,期待してるぞ！,"Itulah yang kuharapkan
+dari dirimu!"
+4022001000230020,小糸,"……そ、そうですね！
+あとは、楽しむだけですね……！","……B-Benar juga!
+Sisanya, tinggal menikmatinya saja……!"
+0000000000000,プロデューサー,（小糸、成長したな……！）,(Koito sudah banyak berkembang……!)
+4022001000230030,小糸,"……はい！
+最後まで、頑張ってきます……！","……Iya!
+Aku akan berusaha sampai akhir……!"
+0000000000000,プロデューサー,（努力はきっと報われるはずだ……！）,(Usahanya pasti akan terbayar……!)
+4022001000230040,小糸,"え、えへ……
+ぜ、絶対合格しますよ……！","E, ehe……
+A-Aku pasti lolos……!"
+0000000000000,プロデューサー,（少し負担をかけてしまったかな……）,"(Apa aku malah sedikit membebaninya, ya……)"
+info,produce_communication_cheers/402200100023.json,,
+Translator,,,

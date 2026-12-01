@@ -1,0 +1,24 @@
+id,name,text,trans
+4022001000120010,小糸,"どどどどうしましょうプロデューサーさん……！
+ははは始まっちゃいます……！","B-B-Bagaimana ini, Produser-san……!
+S-S-Sudah mau mulai……!"
+0000000000000,プロデューサー,（……緊張で落ち着かないみたいだ）,(……Sepertinya dia tidak bisa tenang karena gugup.)
+select,,深呼吸しよう,Tarik napas dalam-dalam.
+select,,お菓子食べるか？,"Mau makan
+permen?"
+select,,とりあえず落ち着け,"Yang penting,
+tenang dulu."
+4022001000120020,小糸,"は、はい……！
+すーはー……よ、よし……！","I, iya……!
+Huu, haa…… b-baiklah……!"
+0000000000000,プロデューサー,（よし、切り替えられたみたいだな）,"(Baiklah, sepertinya dia sudah bisa beralih fokus.)"
+4022001000120030,小糸,"えっ、お、お菓子……！
+いいんですか……！","Eh, p-permen……!
+Boleh……!?"
+0000000000000,プロデューサー,（とりあえず、少しは落ち着いたか……？）,(Setidaknya dia sedikit lebih tenang sekarang……?)
+4022001000120040,小糸,"あ、えっと……そ、そうですよね……！
+おおお落ち着かなきゃ……落ち着かなきゃ……！","Ah, ehm…… b-benar juga……!
+H-H-Harus tenang…… harus tenang……!"
+0000000000000,プロデューサー,（余計に落ち着けなくなったみたいだ……）,(Sepertinya dia malah makin tidak bisa tenang……)
+info,produce_communication_cheers/402200100012.json,,
+Translator,,,

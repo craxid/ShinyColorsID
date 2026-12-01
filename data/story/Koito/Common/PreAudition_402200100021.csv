@@ -1,0 +1,23 @@
+id,name,text,trans
+4022001000210010,小糸,"ぷ、プロデューサーさん、
+まさか、き、緊張してるんですかー……？","P-Produser-san, apa jangan-jangan Anda yang sedang gugup……?"
+0000000000000,プロデューサー,（小糸、目が泳いでるな……）,(Pandangan mata Koito gelisah……)
+select,,ああ、いい緊張感だ,"Iya, gugup yang
+baik, kok."
+select,,小糸は大丈夫か？,Kamu sendiri tidak apa-apa?
+select,,そういう小糸もな,"Kamu juga kelihatannya
+begitu."
+4022001000210020,小糸,"……！
+わ、わたしも……！　わたしも一緒です！","……!
+A-Aku juga……! Aku juga sama!"
+0000000000000,プロデューサー,（よし、少し元気が出たみたいだな……！）,"(Baiklah, sepertinya dia sedikit lebih bersemangat……!)"
+4022001000210030,小糸,"わ、わたし……！
+わたしは……ちょ、ちょっとだけです……！","A-Aku……!
+Aku…… ha-hanya sedikit……!"
+0000000000000,プロデューサー,（なんとか、大丈夫そうかな……！）,"(Entah bagaimana, dia kelihatannya baik-baik saja……!)"
+4022001000210040,小糸,"ぴぇ……！
+そそそそんなことないですよ……！","Pyeh……!
+B-B-Bukan begitu, kok……!"
+0000000000000,プロデューサー,（図星だったか……）,"(Tepat sasaran, ya……)"
+info,produce_communication_cheers/402200100021.json,,
+Translator,,,

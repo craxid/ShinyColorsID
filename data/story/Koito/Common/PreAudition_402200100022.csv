@@ -1,0 +1,27 @@
+id,name,text,trans
+4022001000220010,小糸,"すーはー……よ、よし……！
+が、頑張りますよ……！","Huu, haa…… b-baiklah……!
+A-Aku akan berusaha……!"
+0000000000000,プロデューサー,"（事前にレッスンしているからバッチリだけど、
+少し緊張しているな）","(Dia pasti baik-baik saja karena sudah latihan sebelumnya,
+tapi dia agak gugup.)"
+select,,努力の成果を出そう！,"Tunjukkan hasil
+kerja
+kerasmu!"
+select,,小糸なら大丈夫だ！,"Kalau kamu yang tampil, pasti
+baik-baik saja!"
+select,,緊張しないようにな！,"Jangan gugup, ya!"
+4022001000220020,小糸,"……はい！
+全部、出し切ります……！","……Iya!
+Akan kukerahkan semuanya……!"
+0000000000000,プロデューサー,（自信が持てたみたいだな……！）,(Sepertinya dia mendapatkan rasa percaya diri……!)
+4022001000220030,小糸,"そ、そうですよね……！
+頑張るしか、ないですよね……！","B-Benar juga……!
+Tidak ada pilihan selain berusaha……!"
+0000000000000,プロデューサー,（少しは背中を押せたかな）,(Sepertinya aku berhasil menyemangatinya sedikit.)
+4022001000220040,小糸,"ききき緊張なんてしませんよ……！
+そ、そんなわけないじゃないですか……！","A-A-A-Aku tidak gugup, kok……!
+T-Tidak mungkin begitu……!"
+0000000000000,プロデューサー,（余計に緊張させてしまったな……）,(Aku malah membuatnya makin gugup……)
+info,produce_communication_cheers/402200100022.json,,
+Translator,,,
