@@ -1,0 +1,72 @@
+id,name,text,trans
+0000000000000,プロデューサー,"灯織、オファーが来てるから資料に目を通して、
+どうするか決めてく──","Hiori, ada tawaran yang baru masuk. Bisa kamu lihat dulu berkasnya, lalu putuskan mau──"
+2002008110010,灯織,やります──,Akan kulakukan.
+0000000000000,プロデューサー,えっ！？,Hah!?
+0000000000000,プロデューサー,……内容もわからないのに、即決していいのか？,"Kamu bahkan belum lihat isinya, tapi sudah memutuskan?"
+2002008110020,灯織,……そうですね、軽率だったかもしれません,"Benar juga, mungkin aku terlalu gegabah."
+0000000000000,灯織,でも……,Tapi...
+2002008110030,灯織,"プロデューサーが持ってきてくださった仕事が、
+私のためにならなかったことはありません","Karena ini pekerjaan yang kamu pilihkan untukku, aku yakin itu tidak akan merugikanku."
+2002008110040,灯織,"自分で決めることに意味があるのは、
+わかっているつもりです",Aku paham kenapa keputusan akhir harus dariku sendiri.
+2002008110050,灯織,"わかった上で、プロデューサーが私にと
+決めたお仕事なら、私が断る理由はないんです","Di atas semua itu, kalau ini pekerjaan yang menurutmu harus kulakukan, tidak ada alasan bagiku untuk menolaknya."
+0000000000000,プロデューサー,それは……ずいぶんと信用されているなぁ……,Kedengarannya kamu sangat percaya padaku.
+2002008110060,灯織,"信用に足るだけのことを、
+プロデューサーがやってきたから、とは思いませんか？",Atau mungkin karena kamu sudah melakukan banyak hal sampai pantas mendapatkan kepercayaanku?
+2002008110070,灯織,"プロデューサーがいるから、
+私はアイドルの仕事を受けることができるんですよ","Bagaimanapun, berkat kamulah aku bisa menerima pekerjaan-pekerjaan sebagai idol ini."
+0000000000000,プロデューサー,"灯織を起用したいという声があがるのは、
+灯織が仕事に対して真摯だからだろう","Justru karena kamu bersungguh-sungguh menjalani pekerjaan itu, orang-orang jadi ingin memberimu lebih banyak pekerjaan."
+0000000000000,プロデューサー,俺じゃなくて、灯織の力だ,"Ini bukan karena aku, tapi berkat usahamu sendiri."
+2002008110080,灯織,そんなこと……,Tidak juga...
+0000000000000,プロデューサー,あるんだよ、そんなこと,Tentu saja begitu.
+0000000000000,プロデューサー,まぁ……あれだ,"Yah, begitulah."
+0000000000000,プロデューサー,"仕事を持ってきた俺が言うのも変な話だけど、
+詰め込みすぎはよくない","Memang aneh sih ini keluar dari orang yang membawakanmu pekerjaan,
+tapi menumpuk terlalu banyak pekerjaan itu tidak baik."
+0000000000000,プロデューサー,"でも、色々挑戦するのはいいことだからな
+まずは資料を読もう","Tapi menantang dirimu dengan banyak hal juga bukan hal buruk.
+Jadi, kita baca dulu berkasnya."
+0000000000000,プロデューサー,それから決めるのもいいと思うぞ,Memutuskan setelah itu juga tidak apa-apa.
+2002008110090,灯織,……わかりました,"Baik, aku mengerti."
+2002008110100,灯織,"プロデューサー、資料出していただいてもいいですか
+私、コーヒー淹れてきます","Produser, bisa tolong siapkan berkasnya?
+Sementara itu aku buatkan kopi."
+0000000000000,プロデューサー,"おう、ありがとう
+頼むよ","Oh, terima kasih.
+Tolong ya."
+0000000000000,プロデューサー,……ん？,Hmm?
+0000000000000,プロデューサー,"（灯織が読んでた雑誌──の占いコーナーか……？
+魚座、今月の運勢……）","(Majalah yang tadi dibaca Hiori... terbuka di halaman ramalan bintang.
+Keberuntungan Pisces bulan ini...)"
+0000000000000,プロデューサー,"（『仕事運が絶好調。とにかくなんでも挑戦してみて』
+……なるほどなあ）","(""Keberuntunganmu dalam pekerjaan sedang bagus-bagusnya. Coba tantang dirimu dengan sesuatu.""
+Oh, pantas saja.)"
+2002008110110,灯織,プロデューサー、お砂糖とミルク使います──か？,"Produser, kopinya mau pakai gula atau susu──"
+2002008110120,灯織,あっ……！,Ah!
+0000000000000,プロデューサー,おわっ！　……すまん、勝手に読んだ,"Oh! Maaf ya, aku membacanya tanpa izin."
+2002008110130,灯織,"い、いえ……困るようなものでもないですし……
+広げっぱなしで邪魔でしたね、すみません","T-Tidak apa-apa. Bukan sesuatu yang perlu dikhawatirkan.
+Lagipula majalahnya tergeletak terbuka begitu, pasti mengganggu. Maaf soal itu."
+0000000000000,プロデューサー,"いや、大丈夫だ……
+──仕事","Tidak, tidak apa-apa.
+Ngomong-ngomong soal pekerjaan"
+2002008110140,灯織,……仕事？,Pekerjaan?
+0000000000000,プロデューサー,"最近、受ける仕事のジャンルが広くなったから
+なんでかなと思ってたんだ","Akhir-akhir ini jenis pekerjaan yang kamu ambil makin beragam, aku penasaran kenapa."
+0000000000000,プロデューサー,占いの後押しもあったからなんだな,Ternyata ramalan bintang ikut berperan ya.
+2002008110150,灯織,あ、いえ……その,"Oh, bukan begitu... ehm..."
+2002008110160,灯織,えっと……占いも関係なくはないんですけど……,Yah... bukan berarti ramalan bintang sama sekali tidak ada hubungannya.
+2002008110170,灯織,"占いやおまじないは、大事な決定の指針にしてないんです
+精神的な支えみたいなものなので","Aku tidak menjadikan ramalan atau jimat sebagai pedoman untuk keputusan penting.
+Itu lebih seperti penopang mental saja."
+0000000000000,プロデューサー,そうなのか……？,Begitu ya?
+2002008110180,灯織,"はい
+──だって","Iya.
+Soalnya,"
+2002008110190,灯織,"私には、私のことを考えて
+道を標してくれる人、ちゃんといますから",Aku punya seseorang yang memikirkanku dan menuntunku ke jalan yang benar.
+info,produce_events/200200811.json,
+Translator,,

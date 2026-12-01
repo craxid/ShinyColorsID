@@ -1,0 +1,128 @@
+id,name,text,trans
+2002008010010,灯織,……,......
+2002008010020,灯織,──あの、プロデューサー……,"Ehm, Produser."
+0000000000000,プロデューサー,どうした、わからないところでもあったか？,Ada apa? Ada bagian yang tidak kamu mengerti?
+2002008010030,灯織,"あ、いえ、そうではなく
+この仕事、資料を読む限りは面白そうです","Oh, bukan, bukan begitu.
+Dari berkas yang kubaca, pekerjaan ini sepertinya menarik."
+0000000000000,プロデューサー,"そうか！　プールのアトラクションってだけで、
+テンションが上がるというか……楽しそうだよな、これ","Oh, itu! Baru atraksi kolamnya saja sudah bikin semangat, ya. Kedengarannya seru."
+0000000000000,プロデューサー,タイムアタック方式なのが、また闘争心を煽ってくる……,Dan gaya time attack-nya membangkitkan jiwa kompetitif.
+2002008010040,灯織,"はい。たくさんのアイドルがクリアタイムを競う……
+きっとそこがウリなんですよね","Iya. Dan banyak idol yang bersaing memperebutkan waktu selesai terbaik,
+itu sepertinya daya jual utamanya."
+2002008010050,灯織,"それで……このバラエティ番組について、
+ひとつ、聞いてもいいですか","Dan soal itu, boleh aku bertanya sesuatu tentang acara variety ini?"
+0000000000000,プロデューサー,おう、俺に答えられることなら,"Tentu, kalau aku bisa menjawabnya."
+2002008010060,灯織,……,......
+2002008010070,灯織,……これ、本当に私に来たオファーでしょうか,Apa tawaran pekerjaan ini benar-benar untukku?
+0000000000000,プロデューサー,──！,──!
+2002008010080,灯織,やっぱり……,Sudah kuduga.
+select,,ご明察だ,"Tepat sekali
+tebakanmu."
+select,,"いや、灯織に来た
+オファーだよ","Bukan, ini memang
+untukmu."
+select,,実はな……,"Sejujurnya
+padamu..."
+2002008010090,灯織,──プロデューサー？,Produser?
+0000000000000,プロデューサー,"ああ、すまん、ごまかそうとかじゃなくて
+その……灯織の言う通りなんだ","Oh, maaf. Aku tidak bermaksud menipumu atau apa.
+Yah... memang seperti katamu."
+2002008010100,灯織,……そうですか,Begitu ya.
+0000000000000,プロデューサー,"先方はめぐるにって言っていたけど、
+俺がぜひ灯織をって推したんだ","Pihak klien sebenarnya menginginkan Meguru, tapi aku merekomendasikanmu."
+2002008010110,灯織,……え？,Apa?
+0000000000000,プロデューサー,灯織にこの仕事を受けてほしくてな,Aku benar-benar ingin kamu yang mengambil pekerjaan ini.
+2002008010120,灯織,……どうして私に？,Tapi kenapa aku?
+2002008010130,灯織,"この仕事、私はめぐるが向いていると思います
+それに──","Kurasa Meguru lebih cocok menangani pekerjaan ini.
+Belum lagi──"
+0000000000000,プロデューサー,『運動で活躍するのはめぐるであるべき』？,Bahwa Meguru yang seharusnya mengambil pekerjaan yang mengandalkan kekuatan fisik?
+2002008010140,灯織,…………そこまでは……,Aku tidak akan bilang sejauh itu...
+0000000000000,プロデューサー,"まぁ、これは俺の想像なんだけど
+似たようなことを考えてるんじゃないかと思ってな","Ini cuma dugaanku, tapi kurasa pihak klien juga berpikir serupa."
+2002008010150,灯織,それは……,Itu──
+2002008010160,灯織,……,......
+0000000000000,プロデューサー,"得意不得意、向き不向きの話なら別なんだけど
+灯織のそれは、また違う話だから",Memang lain soal apakah kamu cocok atau berbakat untuk pekerjaan ini atau tidak.
+0000000000000,プロデューサー,"灯織だって十分運動神経いいだろ？
+アピールポイントなのに、もったいないと思ってな","Tapi, Hiori, kamu cukup atletis untuk ini, kan?
+Itu salah satu kelebihanmu, dan sayang sekali kalau tidak dimanfaatkan."
+0000000000000,プロデューサー,"灯織に持ってきた理由、
+ちゃんと言えばよかった、すまん","Syukurlah kalau kamu bisa mengerti alasanku membawakan pekerjaan ini untukmu. Tapi tetap saja, maaf ya."
+2002008010170,灯織,"そんなことありません
+その、……ありがとうございます","Jangan begitu.
+Ehm... aku justru berterima kasih."
+2002008010180,灯織,お仕事、頑張りますね,Aku akan berusaha sebaik mungkin untuk pekerjaan ini.
+2002008010190,灯織,"騙されません
+プロデューサー、明らかに驚いた顔をしていました","Kamu tidak bisa menipuku, Produser. Jelas dari wajahmu, kamu kaget dengan pertanyaanku."
+0000000000000,プロデューサー,……ばれてたか,Ketahuan ya.
+2002008010200,灯織,ばればれですよ,Jelas sekali.
+0000000000000,プロデューサー,"はは、いや……そのな？
+驚いたのはオファーについてじゃないんだ","Haha, yah, soal itu.
+Yang membuatku kaget bukan soal tawarannya."
+2002008010210,灯織,違うんですか？,Bukan?
+0000000000000,プロデューサー,"うん、違う。驚いたのはな、
+やっぱり灯織はそう思ってるんだなと思ってさ",Iya. Yang mengejutkan adalah aku memang sudah menduga kamu akan berpikir seperti itu.
+0000000000000,プロデューサー,運動系の仕事、自分では力不足だと考えてるんだろ？,"Karena pekerjaannya lebih ke arah fisik, kamu berpikir mungkin kamu tidak sanggup, kan?"
+2002008010220,灯織,"……そうですね
+私はすぐ考えてしまうので、瞬発力がないんです","Iya.
+Aku biasanya langsung memikirkan segala hal, jadi spontanitasku kurang."
+2002008010230,灯織,"運動神経のいい人は、考える前に体が動いているというか、
+感覚やセンスで掴んでいるんだろうなって……","Orang yang refleksnya bagus bisa menggerakkan tubuhnya sebelum sempat berpikir, atau punya kesadaran yang sangat tajam..."
+2002008010240,灯織,"後から身につくものではないと思うので、
+敵わないなって感じます","Karena kurasa itu tidak bisa dipelajari, aku merasa tidak akan bisa bersaing."
+0000000000000,プロデューサー,……灯織は、自分のことをよく分析してるよな,"Kamu benar-benar memahami dirimu sendiri ya, Hiori."
+2002008010250,灯織,……そうでしょうか,Begitukah?
+0000000000000,プロデューサー,"うん。でも、灯織が気付いてないこともあるんじゃないか？
+灯織には灯織の強みがあるんだ","Iya. Tapi, ada juga hal-hal yang belum kamu sadari, kan?
+Seperti kelebihanmu sendiri."
+0000000000000,プロデューサー,"先方も、それに気付いていて、
+ぜひ灯織にと言ってくださっている",Bahkan klien ini menyadarinya dan ingin kamu ikut acara mereka.
+0000000000000,プロデューサー,……と俺は思ってる,"Atau setidaknya, begitulah menurutku."
+2002008010260,灯織,"私の強み……ですか……
+自分では、まだわかりませんが……","Kelebihanku sendiri, katamu...
+Aku sendiri belum menyadarinya, tapi..."
+2002008010270,灯織,このお仕事を通して、見つけたいです,Aku ingin menjalani pekerjaan ini untuk menemukannya.
+2002008010280,灯織,……はい,Baiklah.
+0000000000000,プロデューサー,うちの事務所からひとり、としか言われてなくて,Mereka bilang agensi kita hanya boleh mengirim satu idol.
+2002008010290,灯織,……え？,Hah?
+0000000000000,プロデューサー,色々と鑑みて、俺は灯織にお願いしたいと思ってる,"Setelah kupertimbangkan baik-baik, aku memutuskan untuk memintamu melakukannya."
+0000000000000,プロデューサー,"もちろん、受けるかどうか決めるのは灯織自身だ
+他の仕事やレッスンのことも含めて、考えてみてくれ","Tentu saja, tetap terserah padamu mau mengambil ini
+atau tidak. Pikirkan baik-baik, bersama dengan
+pekerjaan dan latihanmu yang lain saat ini."
+0000000000000,プロデューサー,"一応あてはあるから、
+断った時のことは気にしなくていいぞ","Aku sudah punya cadangan orang lain untuk berjaga-jaga,
+jadi kamu tidak perlu khawatir kalau menolak yang ini."
+2002008010300,灯織,……めぐるですね？,"Dan orang itu Meguru, kan?"
+0000000000000,プロデューサー,"さすが、よくわかってるな
+こういう仕事、特に喜びそうだろ？","Kamu memang sangat memahamiku.
+Meguru pasti senang sekali dengan pekerjaan semacam ini, setuju kan?"
+2002008010310,灯織,"確かに……
+資料を読んだ時点ではしゃぎそうです","Iya.
+Waktu kubaca berkasnya, acara ini sepertinya cukup meriah."
+2002008010320,灯織,"これ、先にめぐるへ聞いても良かったんじゃないですか？
+すごく向いていると思うんですが","Bukankah lebih baik kamu tanya Meguru dulu soal ini?
+Kurasa ini sangat cocok untuknya."
+0000000000000,プロデューサー,……そうだな、それも考えた,"Iya, itu juga kupikirkan."
+0000000000000,プロデューサー,"けど、言ったろ？
+『色々と鑑みて、俺は灯織にお願いしたい』って","Tapi, sudah kubilang tadi, kan?
+Bahwa setelah kupertimbangkan baik-baik, aku memutuskan untuk memintamu."
+2002008010330,灯織,"そうですか……
+あの、プロデューサー","Oh...
+Ehm, Produser."
+0000000000000,プロデューサー,ん？,Iya?
+2002008010340,灯織,お仕事、受けます,Aku akan menerima pekerjaan ini.
+0000000000000,プロデューサー,本当か！？,Serius!?
+2002008010350,灯織,はい,Iya.
+2002008010351,灯織,……なんだか嬉しそうですね？,Kamu kelihatan senang soal ini.
+0000000000000,プロデューサー,"当たり前だろ？
+俺は灯織にと思ってるんだから","Tentu saja, kan?
+Aku memang berpikir kamulah orangnya untuk ini."
+2002008010360,灯織,"ふふっ、そうでした
+お仕事、精いっぱい頑張りますね","Fufu, begitu ya.
+Aku akan berusaha sekuat tenaga agar pekerjaan ini sukses."
+info,produce_events/200200801.json,
+Translator,,
