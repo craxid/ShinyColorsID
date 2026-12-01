@@ -1,1 +1,15 @@
-{"hash": "03d6cbe7f71bf877eb067022367d9da7", "version": "0.21.4", "moduleId": {"AOBA": 77528, "PHRASE": 40257, "SCENARIO": 11254, "WEBP": 1025, "TRACK_MANAGER": 16375}, "language": "id", "cyweb_token": "t4d0s9zds4fw272poa11", "trans_api": "google", "date": "2026/12/1 11:00:00.000"}
+{
+  "hash": "ad02d0e1218008e76ac8851efd7fad82",
+  "version": "0.21.4",
+  "moduleId": {
+    "AOBA": 77528,
+    "PHRASE": 40257,
+    "SCENARIO": 11254,
+    "WEBP": 1025,
+    "TRACK_MANAGER": 16375
+  },
+  "language": "id",
+  "cyweb_token": "t4d0s9zds4fw272poa11",
+  "trans_api": "google",
+  "date": "2026/12/1 12:30:00.000"
+}
