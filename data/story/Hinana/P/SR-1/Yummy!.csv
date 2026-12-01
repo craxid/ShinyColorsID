@@ -1,0 +1,133 @@
+id,name,text,trans
+2023003010010,雛菜,『おやつありますよ』,"『Ada camilan, nih』"
+2023003010020,雛菜,……やは～,……Yaha～
+2023003010030,雛菜,ん～……,Hmm～……
+2023003010040,雛菜,あ、これか～,"Ah, yang ini～"
+2023003010050,雛菜,いただきま──……あ,Selamat mak──……ah
+2023003010060,雛菜,そうだ～,Oh iya～!
+2023003010070,雛菜,『Yummy～～～！』,『Yummy～!』
+2023003010080,雛菜,"…………
+あとで載せよ","……
+Nanti kuunggah."
+2023003010090,雛菜,"よし～
+いっただっきま──……","Baiklah～
+Selamat mak──……"
+0,プロデューサー,"お、雛菜
+来てたのか！","Oh, Hinana.
+Kamu sudah di sini!"
+2023003010100,雛菜,す……,…kan…
+0,プロデューサー,今少しいいか？,Boleh minta waktumu sebentar?
+2023003010110,雛菜,ん～～～……？,Hmm～～～……?
+2023003010120,雛菜,"……んっ、
+プロデューサーどうしたの～","……Gulp.
+Produser, ada apa～?"
+2023003010130,雛菜,雛菜はおやつ中だよ～？,"Hinana lagi ngemil, lho～?"
+0,プロデューサー,"おう、そうか……
+食べてる時にすまん","Oh, begitu……
+Maaf mengganggu pas kamu makan."
+0,プロデューサー,"実は雛菜にって
+新しい仕事が来ててさ","Sebenarnya, Hinana, ada pekerjaan baru buatmu."
+2023003010140,雛菜,"え～！
+すごいね～！","Eee～!
+Keren banget～!"
+0,プロデューサー,"そうなんだ
+雛菜、すごいんだよ！","Iya.
+Hinana, ini benar-benar keren!"
+0,プロデューサー,"ティーン向けファッション雑誌の
+水着特集ページに是非雛菜をって……","Ini untuk majalah fashion remaja.
+Mereka bilang ingin kamu tampil di halaman khusus baju renang."
+2023003010150,雛菜,"うんうん～！
+楽しみ～","Oh oh～!
+Kedengarannya seru～!"
+2023003010160,雛菜,"なんかプロデューサーも
+いつもよりうれしそうだし",Produser juga kelihatan lebih senang dari biasanya.
+2023003010170,雛菜,よかったね～？,Senang buatmu～?
+0,プロデューサー,"ああ……今回の件、
+先方から連絡があったんだけど","Ah, begini…… Kali ini,
+kami dihubungi oleh pihak mereka."
+0,プロデューサー,"雛菜のツイスタを見て
+声を掛けてくれたみたいなんだ",Sepertinya mereka menghubungiku setelah melihat Twesta-mu.
+2023003010180,雛菜,"へ～～～
+そうなの～！","Hee～～～
+Begitu ya～!"
+0,プロデューサー,"この雑誌、よくツイスタのインフルエンサーから
+読者モデルを発掘してるらしくて","Kabarnya, majalah ini sering merekrut model pembaca dari influencer Twesta."
+0,プロデューサー,"それで今回も誰か……って探してる時に
+雛菜を見かけて連絡をくれたんだ","Jadi waktu mereka mencari orang untuk edisi ini,
+mereka menemukanmu, lalu menghubungiku."
+2023003010190,雛菜,ほ～～～,Hoo～～～
+0,プロデューサー,"雛菜、どうだ？
+この仕事、やってみないか？","Gimana, Hinana?
+Mau coba pekerjaan ini?"
+2023003010200,雛菜,"ん～？
+やるよ、やるやる～！","Hmm～?
+Mau, mau banget～!"
+2023003010210,雛菜,"プロデューサー、
+すぐに返事しなかったの？","Produser,
+kamu belum langsung menjawab mereka?"
+0,プロデューサー,"うん
+雛菜に確認してからと思ってさ","Belum.
+Kupikir lebih baik tanya kamu dulu."
+2023003010220,雛菜,そっか、ありがと～～～,"Begitu ya, makasih～～～"
+2023003010230,雛菜,"プロデューサーも
+いいお仕事だな～って思うでしょ？","Produser juga merasa ini pekerjaan yang bagus, kan?"
+0,プロデューサー,もちろん！,Tentu saja!
+2023003010240,雛菜,じゃあやるよ～！,Kalau begitu Hinana mau～!
+0,プロデューサー,"おう！　そうと決まれば
+早速先方にも返事しないとだな","Oke! Kalau sudah diputuskan,
+akan kubalas mereka sekarang juga."
+2023003010250,雛菜,"は～い♡
+お願いします～！","Siap～♡
+Kuserahkan padamu～!"
+2023003010260,雛菜,"…………
+なんか、ラッキーだね～","…………
+Hinana beruntung banget ya～"
+0,プロデューサー,はは、ラッキーか……,"Haha. Beruntung, ya……?"
+2023003010270,雛菜,"あは～
+雛菜、昔から運がいいからな～","Aha～
+Hinana memang selalu beruntung dari kecil～"
+2023003010280,雛菜,…………おいし～♡,…………Enak～♡
+select,,"運も実力の内って
+言うだろ？","Katanya keberuntungan
+juga bagian dari kemampuan, kan?"
+select,,努力の成果だよ,"Ini hasil
+kerja kerasmu"
+select,,"雛菜に魅力が
+あるからだよ","Itu karena
+pesonamu"
+2023003010290,雛菜,へ～？,Hee～?
+0,プロデューサー,"雛菜がツイスタで発信してくれてなかったら
+この話はこなかったわけだし……","Kalau Hinana tidak rajin mengisi Twesta,
+pembicaraan ini tidak akan terjadi……"
+0,プロデューサー,"だからこれは、雛菜の実力って
+言っていいんじゃないか",Makanya bisa dibilang ini semua berkat kemampuan Hinana!
+2023003010300,雛菜,"あ～
+うん、そうだね～","Ah～
+Iya, benar juga～"
+2023003010310,雛菜,雛菜もそう思う！,Hinana juga berpikir begitu!
+2023003010320,雛菜,"今日のおやつも
+ちゃんと写真撮ったしね～？",Makanya Hinana pastikan memotret camilan hari ini juga～
+2023003010330,雛菜,ん～？,Hmm～?
+0,プロデューサー,"雛菜がマメにツイスタを更新してくれたのを
+見つけてくれたんだから",Itu karena mereka memperhatikan Hinana yang rajin memperbarui Twesta selama ini.
+0,プロデューサー,"そういうのがこうやって繋がって……
+嬉しいよな……！","Karena itulah semuanya bisa terhubung seperti ini……
+Senang, kan……!"
+2023003010340,雛菜,"え～
+雛菜、楽しいからやってただけなのに","Eh?
+Padahal Hinana melakukannya cuma karena seru."
+2023003010350,雛菜,"そういうの、努力ってことに
+なるんだね～","Hal seperti itu ternyata jadi kerja keras, ya～?"
+2023003010360,雛菜,……やっぱり、雛菜って運がいいな～♡,"……Tetap saja, Hinana memang beruntung～♡"
+2023003010370,雛菜,え～？,Eee～?
+0,プロデューサー,"それがこうやって、少しずつでも
+伝わってるってわかると嬉しいよな","Aku senang melihatnya tersampaikan ke orang-orang,
+walau sedikit demi sedikit."
+2023003010380,雛菜,"…………じゃあやっぱり雛菜、
+アイドルに向いてるね～","…………Kalau begitu Hinana memang
+cocok jadi idol～"
+0,プロデューサー,ああ、そうだな,"Iya, benar!"
+2023003010390,雛菜,"それで、プロデューサーも
+プロデューサーに向いてるね～！","Kalau begitu, Produser juga cocok jadi produser～!"
+info,produce_events/202300301.json,,
+Translator,,,
