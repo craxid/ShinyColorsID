@@ -1,0 +1,62 @@
+id,name,text,trans
+3002002020010,灯織,（ふぅ。今日のレッスンはこんなところかな）,"(Fuh. Latihan hari ini sepertinya cukup
+sampai di sini.)"
+3002002020020,灯織,（さて、早く帰って……）,(Aku harus segera pulang...)
+3002002020030,めぐる,"あ、灯織
+お疲れ様！","Ah, Hiori! Kerja bagus hari ini!"
+3002002020040,灯織,……お疲れ様,...Kamu juga.
+3002002020050,めぐる,わたしもレッスン終わったところだし、一緒に帰ろう！,"Latihanku juga baru selesai, bagaimana kalau kita
+pulang bersama!"
+3002002020060,灯織,え……まぁ、いいけど,"Eh... Yah, boleh saja."
+3002002020070,めぐる,ほんとー！？,BENERAN!?
+3002002020080,めぐる,わーい！　やったー！,Hore! Asyik!
+3002002020090,灯織,一緒に帰るだけで、何でそんなに嬉しそうなの……,"Kita hanya pulang bersama, kenapa kamu sebahagia
+itu...?"
+3002002020100,めぐる,"えへへ～細かいことは気にしないでさ
+さ、行こ行こ～っ！","Ehehe～ Jangan pikirkan hal-hal kecil!
+Ayo, berangkat, berangkat～!"
+3002002020110,めぐる,ふんふふっふーん♪,"Hmm, hmm-mm, hmmm♪"
+3002002020120,灯織,（レッスン後なのに、元気な子……）,(Dia masih penuh energi setelah Latihan...)
+3002002020130,灯織,……何がそんなに楽しいの？,...Apa yang begitu menyenangkan dari ini?
+3002002020140,めぐる,"えー、灯織と一緒に帰れるんだから
+楽しいに決まってるよー！","Ehh... Tentu saja menyenangkan pulang bersama
+denganmu!"
+3002002020150,めぐる,"それに、レッスンも一緒にできてね、
+すっごく楽しかったよ！","Lagipula, bisa Latihan bersama seperti ini
+sangat menyenangkan!"
+3002002020160,灯織,（……楽しい？　私といて？）,(...Menyenangkan? Dengan saya?)
+3002002020170,灯織,……そうなの？,...Begitukah?
+3002002020180,めぐる,"そうだよ！
+だからね、もっと灯織と仲良くなれたら嬉しいな！","Betul!
+Makanya, aku akan senang kalau kita bisa lebih
+akrab, Hiori!"
+3002002020190,灯織,私と仲良く……？,Lebih akrab denganku...?
+3002002020200,めぐる,"もーっと一緒にレッスンもしたいし……
+そしたらダンスとか歌もきっとぴったりになるし……","Aku juga ingin lebih sering Latihan bersamamu...
+Kalau begitu tarian dan nyanyian kita pasti
+akan kompak juga..."
+3002002020210,めぐる,"あっ、それにさ、レッスンたくさん一緒にやれば、
+それだけたっくさん一緒に帰れるよねっ！","Oh, dan kalau kita lebih banyak Latihan bersama, kita
+juga bisa pulang bersama lebih sering!"
+3002002020220,灯織,……まぁ、そうだけど,"...Yah, itu benar."
+3002002020230,めぐる,"えっへへ！
+そう思うと、これからもすっごい楽しみだな～！","Ehehe!
+Memikirkannya membuatku makin
+menantikannya～!"
+3002002020240,めぐる,"あ、そうだ！
+ここは友情のハグを――","Ah, benar juga!
+Bagaimana kalau pelukan persahabatan──"
+3002002020250,灯織,やめて,Tidak mau.
+3002002020260,めぐる,"うぐ……
+何で止めるの……",Ugh... Kenapa kamu menghentikanku...
+3002002020270,灯織,……調子に乗らない,...Jangan terlalu terbawa suasana.
+3002002020280,めぐる,ぶー。せっかく仲良くなれるチャンスだったのにー！,"Huu. Padahal ini kesempatan bagus untuk kita jadi
+teman yang lebih akrab!"
+3002002020290,灯織,……だから、その,"...Karena, itu..."
+3002002020300,灯織,……仲良くなるにしても、少しずつ、だから,"...Meski mau jadi lebih akrab, harus
+sedikit demi sedikit."
+3002002020310,めぐる,灯織……！,Hiori...!
+3002002020320,灯織,……もう、いいから早く帰ろう,"...Sudah, ayo cepat pulang."
+3002002020330,めぐる,うん！,Oke!
+info,produce_events/300200202.json,
+Translator,meri,

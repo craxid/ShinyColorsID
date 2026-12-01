@@ -1,0 +1,50 @@
+id,name,text,trans
+3002002010010,真乃,あ……灯織ちゃん,Ah... Hiori.
+3002002010020,灯織,"……？
+真乃？　どうしたの、こんなところで","......?
+Mano? Ngapain kamu di sini?"
+3002002010030,真乃,"私は、お散歩してたところだよ
+灯織ちゃんは？","Aku lagi jalan-jalan santai.
+Kamu sendiri?"
+3002002010040,灯織,ちょっとＣＤショップに行こうとしてただけ,Aku cuma mau pergi ke toko CD.
+3002002010050,真乃,ＣＤショップ……かぁ,Toko CD... ya.
+3002002010060,真乃,あの……私もついて行ってもいいかな？,Anu... boleh nggak aku ikut?
+3002002010070,灯織,え？　……まぁ、別にいいけど,"Eh? ...Yah, boleh saja."
+3002002010080,真乃,わぁ、ありがとう,"Hore, makasih."
+3002002010090,真乃,"ほわぁ……ＣＤショップ、面白かった～
+いろんなＣＤがたくさんあったね","Howaa... Toko CD-nya seru banget～
+CD-nya macam-macam, banyak sekali."
+3002002010100,灯織,……ＣＤショップなんだから当たり前でしょ,"......Namanya juga toko CD, ya wajarlah."
+3002002010110,真乃,えへへ……そうだよね,"Ehehe... Iya juga, ya."
+3002002010120,灯織,"（……誰かとこんな風に休日を過ごすのは
+いつぶりだろう）","(...Sudah berapa lama ya sejak terakhir kali aku menghabiskan hari libur
+bersama seseorang seperti ini...)"
+3002002010130,灯織,"（いつもみたいにそっけなくしちゃってるけど、
+真乃は私といて楽しいのかな……）","(Aku bersikap cuek seperti biasa, tapi... apa Mano
+senang berada di dekatku, ya...)"
+3002002010140,真乃,ほわ！　ねえ、灯織ちゃん,"Howa! Eh, Hiori."
+3002002010150,灯織,何？,Kenapa?
+3002002010160,真乃,"あそこにいる男の子……迷子じゃないかな
+ひとりで、泣いてるみたいで……","Anak laki-laki di sana itu... jangan-jangan dia tersesat.
+Dia seperti sedang menangis sendirian..."
+3002002010170,灯織,……早く交番に連れて行こう,"...Kita harus cepat-cepat membawanya ke kantor
+polisi."
+3002002010180,真乃,"そ、そうだよね……！
+早く行かなくちゃ……！","I-Iya...!
+Kita harus buru-buru...!"
+3002002010190,灯織,ふぅ……あの子の親も交番にいてよかった,"Fuh... Untung orang tua anak itu juga datang ke
+kantor polisi."
+3002002010200,真乃,……ふふっ,......Fufu.
+3002002010210,灯織,……急に笑って、何？,......Kenapa kamu tertawa tiba-tiba?
+3002002010220,真乃,ううん、灯織ちゃんは優しいなと思って,"Bukan apa-apa, aku cuma berpikir kamu itu baik sekali."
+3002002010230,灯織,……別に、優しくなんてないでしょ,"......Aku tidak sebaik itu, kok."
+3002002010240,真乃,ううん、そんなことないよ,"Nggak, bukan begitu."
+3002002010250,真乃,"だって、あの男の子が迷子になって
+泣いていたとき……","Soalnya, waktu anak itu tersesat dan menangis tadi..."
+3002002010260,真乃,"すぐに交番に連れていこうって
+言ってくれたのは、灯織ちゃんだよ","Yang bilang kita harus segera membawanya ke
+kantor polisi itu kamu, kan."
+3002002010270,灯織,あれくらい、当然でしょ,"Itu kan hal yang wajar, kan?"
+3002002010280,灯織,……まぁ、好きに考えれば,"......Yah, terserah kamu mau berpikir apa."
+info,produce_events/300200201.json,
+Translator,meri,
