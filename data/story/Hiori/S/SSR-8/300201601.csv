@@ -1,0 +1,127 @@
+id,name,text,trans
+3002016010010,めぐる,"『──そして、名残惜しいですが
+お別れの時間が近づいてしまいました……！』","""──Kalau begitu, sayang sekali
+tapi sudah waktunya kita berpisah... !"""
+3002016010020,真乃,"『今回の放送はいかがでしたか……？
+少しでも春の訪れを感じてもらえたならうれしいです』","""Gimana siaran hari ini... ?
+Semoga bisa membuatmu merasakan datangnya musim semi
+sedikit lebih dekat."""
+3002016010030,灯織,『ご視聴ありがとうございました。またお会いしましょう』,"""Terima kasih sudah mendengarkan. Sampai jumpa lagi."""
+3002016010040,めぐる,わ、眩しい……！,"Wah, silau... !"
+3002016010050,真乃,"いいお天気……
+あったかい","Cuacanya cerah... 
+Hangat... "
+3002016010060,灯織,コート着てこなくてもよかったね,Kayaknya kita bakal baik-baik saja meski tanpa mantel.
+3002016010070,灯織,"この後の予定は？
+真乃はレッスンだっけ","Rencanamu setelah ini apa?
+Mano, kamu ada latihan, kan?"
+3002016010080,真乃,"今日は先生のご都合でお休みで、他には何も……
+灯織ちゃんは？","Latihan hari ini libur karena gurunya 
+ada urusan lain, jadi aku nggak ada jadwal apa-apa... 
+Kalau kamu gimana, Hiori?"
+3002016010090,灯織,"私も何もないよ
+途中まで一緒に帰れそうだね","Aku juga nggak ada apa-apa.
+Kayaknya kita bisa pulang bareng."
+3002016010100,灯織,めぐるは────,"Meguru, kamu────"
+3002016010110,めぐる,"あーもしもし！
+はい…………はいっ！","Ah, halo!
+Iya... Hmm, iya!"
+3002016010120,めぐる,"…………かしこまりましたっ！
+すぐに伺います、少々お待ちください！","Hmm... Pesananmu sudah kami terima!
+Kami segera berangkat, mohon ditunggu!"
+3002016010130,めぐる,"ごめん！　真乃、灯織ー！
+よかったらちょっと付き合ってもらえないかな……","Maaf! Mano, Hiori!
+Boleh ikut aku sebentar... ?"
+3002016010140,灯織,どうしたの、大丈夫？,"Ada apa, kamu baik-baik saja?"
+3002016010150,真乃,急ぎの用事？,Ada urusan mendadak?
+3002016010160,めぐる,実は……,Sebenarnya... 
+3002016010170,めぐる,"１件、デリバリーを受注しました！
+お届け先は────","Aku baru saja menerima satu pesanan pengantaran!
+Tujuan pengirimannya adalah────"
+3002016010180,めぐる,"公園にいる未来のわたしたち！
+お届け時間は30分以内です！","Kita di masa depan, di taman!
+Harus diantar dalam waktu 30 menit!"
+3002016010181,真乃＆灯織,……！,...... !
+3002016010190,めぐる,────たこ焼き、たい焼き、ハンバーガー,"────Takoyaki, taiyaki, hamburger!"
+3002016010200,めぐる,焼き芋、おにぎり、ワッフル、クレープ……,"Ubi bakar, onigiri, wafel, crepe... "
+3002016010210,真乃,"ふふ……
+依頼主さんからのオーダーはなんでしたか？","Fufu... 
+Apa isi pesanan dari pemesannya?"
+3002016010220,めぐる,"えっとね………………
+何がいい！？","Hmm... 
+Enaknya apa, ya!?"
+3002016010230,めぐる,わたしはハンバーガー！,Aku mau hamburger!
+3002016010240,灯織,"ハンバーガーか……
+それならポテトと飲み物も必要じゃない？","Hamburger, ya... 
+Bukankah perlu kentang goreng dan minuman juga?"
+3002016010250,めぐる,……！,...... !
+3002016010260,灯織,"オーダーされているかどうかは知らないけど、
+持っていったらきっと喜んでもらえる","Aku nggak tahu itu termasuk pesanannya atau bukan,
+tapi kurasa mereka bakal senang kalau kita bawakan sekalian."
+3002016010270,灯織,……違う？,"... Salah, ya?"
+3002016010280,めぐる,"いいねいいね！
+追加でこちらもいかがですかーってやつだね！","Bagus tuh!
+Kayak ""Mau sekalian tambah lauk 
+pendampingnya?"", gitu kan?"
+3002016010290,めぐる,"さすが灯織ーー！
+持っていこう！","Memang pintar kamu, Hiori!
+Ayo kita beli!"
+3002016010300,めぐる,あとあと、アップルパイも！,"Terus, terus, pai apel juga!"
+3002016010310,灯織,食べ切れる量でお願いね,"Sebanyak yang bisa kita habiskan saja, ya."
+3002016010320,めぐる,"大丈夫！
+依頼主は腹ペコとのことです！","Pasti beres!
+Kata pemesannya, dia lagi lapar banget!"
+3002016010330,灯織,"────あ、真乃
+クレープ気を付けて","───Ah, Mano.
+Hati-hati crepe-nya."
+3002016010340,真乃,……？,......  ?
+3002016010350,灯織,"アイスが溶けてきてる
+零れそう","Es krimnya mulai meleleh.
+Bakal menetes tuh."
+3002016010360,真乃,ほわ……っ,Howa... 
+3002016010370,めぐる,"ハンカチ使う！？
+ちょっと待ってね……！","Pakai saputanganku!?
+Tunggu sebentar, ya... !"
+3002016010380,真乃,"あ、ありがとう
+でも汚れちゃう──","T-Terima kasih.
+Tapi nanti kotor──"
+3002016010390,めぐる,"いいのいいの！
+これは真乃のためでもあるし、クレープのためでもある！","Nggak apa-apa, nggak apa-apa!
+Ini demi kamu, Mano, tapi juga demi crepe-nya!"
+3002016010400,めぐる,"冬はなかなか溶けなかったのにね……
+早く食べなきゃだ","Padahal pas musim dingin nggak secepat ini melelehnya... 
+Kita harus cepat-cepat makannya."
+3002016010410,灯織,"八宮さん
+お届けする約束の30分ももうすぐですよ","Hachimiya.
+Batas waktu pengantaran 30 menitnya sudah dekat."
+3002016010420,めぐる,"わーっ大変！
+急ごう！","Wah, gawat!
+Ayo cepat!"
+3002016010430,めぐる,公園までダッシュ────,Lari ke taman────
+3002016010440,灯織,"あ、待って
+転んじゃうから慌てないで","Ah, tunggu.
+Kamu bisa jatuh, jadi jangan panik."
+3002016010450,めぐる,はいっ！,Siap!
+3002016010460,灯織,"ごめん、私の言い方が悪かったね
+急かしたみたいになった","Maaf, cara bicaraku salah tadi.
+Kedengarannya kayak aku memburu-burumu."
+3002016010470,灯織,"迅速に、けれど丁寧に
+安全に気を付けて、心を込めて運ぶ","Dengan cepat, tapi hati-hati.
+Utamakan keselamatan, sambil mengantar dengan sepenuh 
+hati."
+3002016010480,灯織,これがイルミネデリバリーのモットー……,Itulah motto Illumine Delivery... 
+3002016010481,真乃＆めぐる,……！,...... !
+3002016010490,灯織,……違う？,"... Benar, kan?"
+3002016010491,真乃＆めぐる,……うん！,... Iya!
+3002016010500,めぐる,迅速に,Dengan cepat.
+3002016010510,真乃,丁寧に,Dengan hati-hati.
+3002016010520,灯織,安全に気を付けて,Utamakan keselamatan.
+3002016010521,一同,心を込めて、運ぶ────,"Mengantar, dengan sepenuh hati────"
+3002016010522,一同,…………,...... 
+3002016010523,一同,ふふっ………………,Fufu... 
+3002016010530,真乃,────イルミネデリバリーです,────Di sini Illumine Delivery.
+3002016010540,めぐる,こちら『未来のわたしたち』でお間違いないでしょうか！,"Benarkah ini alamat tujuan untuk ""kita di masa depan""!?"
+3002016010550,灯織,ご注文のお品をお届けにまいりました,Kami datang mengantarkan pesananmu.
+3002016010551,一同,お待たせしました……！,Maaf membuatmu menunggu... !
+info,produce_events/300201601.json,
+Translator,Rinka,
