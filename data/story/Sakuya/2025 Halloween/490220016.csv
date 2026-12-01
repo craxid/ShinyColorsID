@@ -1,0 +1,31 @@
+id,name,text,trans
+0000000000000,プロデューサー,パンプキンパイの香りがするアロマなぁ──,Aromanya seperti pai labu──
+0000000000000,プロデューサー,"（試供品、つい受け取っちゃったけど……
+いやー……珍しいよな……。季節柄ってやつか……？）","(Aku menerima sampel gratisnya begitu saja... Jarang-jarang aku
+begini... mungkin karena lagi musimnya...?)"
+0000000000000,プロデューサー,"まぁでもせっかくもらったし、
+ちょっとぐらい試してみるか……！","Yah, sudah kepalang dapat, kucoba sedikit saja...!"
+0000000000000,プロデューサー,────────え？,────────Eh?
+0000000000000,off,気がつくと、見知らぬ部屋の中にいた,"Saat tersadar, aku sudah berada di ruangan yang tidak pernah kulihat sebelumnya."
+0000000000000,off,"目の前には異世界の咲耶
+──どうやらまた迷い込んでしまったらしい","Sakuya dari dunia lain berdiri di hadapanku.
+──Sepertinya aku tersesat lagi."
+0000000000000,off,"脱出しようと調べた唯一の扉には鍵がかかっていて
+開けるためには番号が必要だった","Saat kucari jalan keluar, satu-satunya pintu yang ada terkunci
+dan butuh kode angka untuk membukanya."
+0000000000000,off,"『教えてもかまわないよ、私との勝負に勝てたらね』と
+咲耶は言った────","Sakuya berkata, ""Aku tidak keberatan memberitahumu, asal
+kamu menang dalam pertandingan melawanku."""
+0000000000000,プロデューサー,それじゃあ、なんとしても勝たないとな……,"Sepertinya aku harus menang, apa pun yang terjadi..."
+4902200160010,咲耶,"ああ。負ければ、アナタは一生ここから出られない
+そして────","Benar. Kalau kamu kalah, kamu tidak akan pernah bisa keluar
+dari tempat ini. Dan lagi──"
+4902200160020,咲耶,"私にガブッと食べられてしまうのさ
+ずっと待っていたからね。アナタみたいなご馳走を","Aku akan melahapmu habis-habisan. Sudah lama sekali aku menunggu
+santapan sepertimu."
+0000000000000,プロデューサー,……っ！,...!
+4902200160030,咲耶,"フフ、そんな顔をしなくても、勝てばいい話さ
+──さあ、早速だけど始めようか","Fufu, tidak perlu memasang wajah seperti itu. Pastikan saja
+kamu menang. ──Kalau begitu, mari kita mulai."
+info,special_communications/490220016.json,,
+Translator,Burbur,,

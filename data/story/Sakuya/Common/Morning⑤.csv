@@ -1,0 +1,44 @@
+id,name,text,trans
+0000000000000,プロデューサー,"どうした、咲耶
+何か考えごとか？","Ada apa, Sakuya?
+Kamu sedang memikirkan sesuatu?"
+1006001000510010,咲耶,"ああ、プロデューサー
+ひとつ、質問をしてもいいかな","Iya, Produser.
+Ada satu hal yang ingin kutanyakan, bolehkah?"
+1006001000510020,咲耶,"プロデューサーは、
+人との仲を深めるためには、何が大切だと思う？","Produser, menurutmu apa hal terpenting
+untuk mempererat hubungan dengan orang lain?"
+0000000000000,プロデューサー,うーん、そうだなあ……,"Hmm, apa ya..."
+select,,距離を置くこと,"Menjaga
+jarak."
+select,,相手を楽しませる,Menghibur mereka.
+select,,"相手の立場になって
+考えること","Menempatkan diri
+pada posisi mereka."
+1006001000510030,咲耶,"仲良くなるために、距離を置いてしまうのかい……？
+……なるほど、常に一緒にいるだけが友情ではないね","Menjaga jarak demi mempererat hubungan, maksudmu...?
+Begitu ya, ternyata bukan hanya soal selalu bersama
+setiap saat."
+1006001000510040,咲耶,"私はつい相手とともに何かをすることばかり考えてしまうが、
+そういう考えもあるんだね。新鮮な心持ちだよ","Aku selalu hanya memikirkan apa yang bisa kulakukan bersama
+orang itu, tapi ternyata ada juga cara berpikir seperti itu.
+Sungguh pola pikir yang segar."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi menyenangkan.)"
+1006001000510050,咲耶,"フフ……私もそう思うよ
+相手が楽しめれば自分も楽しくなる","Fufu... Aku pun berpikir begitu.
+Saat mereka senang, aku ikut senang."
+1006001000510060,咲耶,"これが仲を深めるということの素晴らしさだ
+アナタも同じ考えでうれしいよ","Itulah indahnya mempererat ikatan dengan
+orang lain. Aku senang kamu juga berpikir
+begitu."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1006001000510070,咲耶,"ああ、他人を理解することはとても大事だね
+人と関わる上で、重要な能力と言ってもいい","Iya, memahami orang lain itu memang yang terpenting,
+kan? Itu bahkan disebut kemampuan terpenting
+dalam berhubungan dengan orang lain."
+1006001000510080,咲耶,"アナタが、一番得意なことかもしれないね
+私も、見習わなければ……","Kamu mungkin orang yang paling ahli dalam hal itu,
+kan. Aku pun harus meneladanimu..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... sial. Seharusnya tadi kubilang hal lain...)
+info,produce_communications/100600100051.json,,
+Translator,Batsu,,

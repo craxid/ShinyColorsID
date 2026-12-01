@@ -1,0 +1,36 @@
+id,name,text,trans
+0000000000000,プロデューサー,咲耶、何を読んでるんだ？,"Sakuya, kamu sedang membaca apa?"
+1006001001010010,咲耶,"旅行雑誌だよ
+見知らぬ土地での新しい出会いもいいものだと思ってね","Majalah wisata. Kurasa menyenangkan bertemu
+orang-orang baru di tempat yang asing."
+1006001001010020,咲耶,"プロデューサー、
+アナタはどこか行きたい場所はあるかな？","Produser, tempat seperti apa yang ingin kamu kunjungi?"
+0000000000000,プロデューサー,行きたい場所か……,Tempat yang ingin dikunjungi...?
+select,,海が見たい,"Aku ingin melihat
+laut."
+select,,大いなる山の頂,"Puncak gunung
+yang besar."
+select,,にぎやかな観光地,"Tempat wisata
+yang ramai."
+1006001001010030,咲耶,"いいね、揺らめく波、照りつける太陽は人を開放的にする
+新しい出会いを求める場所としてはうってつけだ","Indah, ya... Ombak yang berkilau dan matahari yang terik
+membuat orang menjadi terbuka. Tempat yang cocok untuk
+pertemuan baru."
+1006001001010040,咲耶,"フフ……それに、私も海を見るのは好きなんだ
+今度、一緒に見に行かないかい？","Fufu... lagipula, aku juga suka memandangi laut.
+Lain kali, maukah kita pergi melihatnya bersama?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi menyenangkan.)"
+1006001001010050,咲耶,"大いなる山の頂……？
+今に満足せず、さらに高みを求める……ということかな","Puncak gunung yang besar...? Maksudmu tidak puas dengan
+keadaan sekarang dan mencari tempat yang lebih tinggi...?"
+1006001001010060,咲耶,フフ、アナタらしい答え方だ,"Fufu, jawaban yang sangat khas dirimu."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1006001001010070,咲耶,"なるほど、人がたくさんいるというのは良いね
+それだけで、旅というものが楽しくなる気がするよ","Begitu ya, memang menyenangkan kalau banyak orang.
+Itu saja sudah membuat perjalanan terasa menyenangkan."
+1006001001010080,咲耶,"けど、たまには普段と違うような
+非日常的な場所も悪くはないと思ったんだ","Tapi, sesekali pergi ke tempat yang tidak biasa,
+yang jauh dari keseharian, juga tidak buruk."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... sial. Seharusnya tadi kubilang hal lain...)
+info,produce_communications/100600100101.json,,
+Translator,Batsu,,

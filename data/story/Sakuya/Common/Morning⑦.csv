@@ -1,0 +1,38 @@
+id,name,text,trans
+1006001000710010,咲耶,"一口にアイドルといっても、
+様々な輝き方、楽しませ方があるんだね","Meski hanya disebut dengan satu kata, Idol,
+ada banyak cara berbeda untuk bersinar
+dan menghibur orang, ya."
+0000000000000,プロデューサー,"ああ
+それぞれのやり方で、みんな輝いてるな",Iya. Semua orang bersinar dengan cara mereka sendiri.
+1006001000710020,咲耶,"今後私がよりみんなを楽しませるためには、
+どんなことに挑戦してみるのがいいだろうか","Agar bisa lebih menghibur lagi ke depannya,
+tantangan seperti apa yang sebaiknya kucoba?"
+0000000000000,プロデューサー,それなら……,Kalau begitu...
+select,,バラエティ,"Acara
+variety."
+select,,演技,Akting.
+select,,歌とダンス,"Menyanyi dan
+menari."
+1006001000710030,咲耶,"バラエティか……
+アイドルとしての幅も広がるし、面白そうだ","Variety, ya...
+Bisa memperluas jangkauanku sebagai idol, menarik juga."
+1006001000710040,咲耶,"そうすれば、よりみんなに喜んでもらえるだろうね
+フフ、とても素晴らしいね！","Dengan begitu, aku bisa membuat semua orang lebih senang lagi.
+Fufu, ide yang sungguh luar biasa!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi menyenangkan.)"
+1006001000710050,咲耶,"自分ではない誰かになりきるというのも、
+なかなか楽しそうだね","Menjadi orang lain selain diri sendiri, itu kedengarannya
+cukup menyenangkan."
+1006001000710060,咲耶,"いいだろう
+どんな役でもやりきってみせるよ",Baguslah. Peran apa pun akan kulakukan sampai tuntas.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1006001000710070,咲耶,"いままでと同じか
+やはり、王道が大事ということかな","Bukankah itu sama dengan yang selama ini kulakukan?
+Kurasa jalur utama menuju sukses memang penting."
+1006001000710080,咲耶,"新しいことに挑戦してみたかったが、
+自分を磨くことをおろそかにしてはいけなかったね","Meski aku ingin mencoba hal baru,
+aku tidak boleh mengabaikan pengembangan diriku sendiri."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... sial. Seharusnya tadi kubilang hal lain...)
+info,produce_communications/100600100071.json,,
+Translator,Batsu,,

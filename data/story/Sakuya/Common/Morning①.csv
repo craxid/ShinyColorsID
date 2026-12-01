@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,おはよう、咲耶,"Selamat pagi, Sakuya."
+1006001000110010,咲耶,ああ、おはよう。プロデューサー,"Iya, selamat pagi, Produser."
+1006001000110020,咲耶,"今日もいい天気だね
+なにかいいことがありそうだ","Cuaca hari ini cerah lagi, ya?
+Rasanya sesuatu yang baik akan terjadi hari ini."
+0000000000000,プロデューサー,（朝から爽やかだな）,(Pagi-pagi begini dia sudah segar sekali.)
+select,,気持ちいい朝だよな,"Pagi yang
+menyenangkan, ya."
+select,,精一杯サポートする,"Akan kudukung kamu
+dengan sekuat tenaga."
+select,,"何か素敵な出会いが
+あればいいな","Semoga kita mendapat
+pertemuan
+yang indah."
+1006001000110030,咲耶,ああ、こんな日はいい出会いがありそうだね,"Iya, rasanya hari seperti ini akan membawa
+pertemuan yang baik."
+1006001000110040,咲耶,"フフ。新たな出会いを求め、早速出かけようじゃないか
+準備はいいかい、プロデューサー？","Fufu. Ayo segera berangkat mencari pertemuan baru.
+Sudah siap, Produser?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi menyenangkan.)"
+1006001000110050,咲耶,ありがとう。頼りにしているよ、プロデューサー,"Terima kasih. Aku mengandalkanmu, Produser."
+1006001000110060,咲耶,"でも、すぐに仕事の話とはアナタらしい
+アナタとは仕事だけの関係に留まらず、仲良くなりたいな","Tapi, kamu selalu langsung membicarakan pekerjaan.
+Aku ingin akrab denganmu, bukan hanya sebatas
+urusan pekerjaan."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1006001000110070,咲耶,ああ、そうだね,"Iya, memang begitu."
+1006001000110080,咲耶,"さあ、もう出発の時間だ
+行こうか、プロデューサー","Nah, sudah waktunya berangkat.
+Ayo pergi, Produser?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... sial. Seharusnya tadi kubilang hal lain...)
+info,produce_communications/100600100011.json,,
+Translator,,,

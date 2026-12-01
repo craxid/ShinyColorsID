@@ -1,0 +1,33 @@
+id,name,text,trans
+1006001001310010,咲耶,"この前のオフに、友人と遊びに行ってきたよ
+とても面白い子達でね。楽しい時間を過ごせたよ","Waktu libur kemarin, aku pergi bermain dengan teman.
+Mereka anak-anak yang sangat lucu. Aku bersenang-senang sekali."
+0000000000000,プロデューサー,"咲耶は誰かと一緒にいることが本当に多いな
+疲れないのか？","Kamu memang sering sekali pergi dengan siapa saja.
+Tidak lelah?"
+1006001001310020,咲耶,"疲れるなんてことはないさ
+ひとりの時間を過ごすより、ずっといい","Sama sekali tidak melelahkan. Jauh lebih baik daripada
+menghabiskan waktu sendirian."
+0000000000000,プロデューサー,"ひとりよりいい、か
+その理由って……","Lebih baik daripada sendirian, ya. Alasannya..."
+select,,寂しいから？,Karena kesepian?
+select,,楽しませるため？,Untuk menghibur?
+select,,頼られてるんだな,Karena diandalkan?
+1006001001310030,咲耶,"寂しい……？
+そうかもしれないね",Kesepian...? Mungkin saja.
+1006001001310040,咲耶,"けど、アナタに出会ってから、
+そんなことを考えることは減ってしまったな","Tapi, sejak bertemu denganmu, aku jadi jarang
+memikirkan hal-hal seperti itu."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi menyenangkan.)"
+1006001001310050,咲耶,フフ。みんなを笑顔にすることが私の使命だからね,Fufu. Membuat semua orang tersenyum adalah misiku.
+1006001001310060,咲耶,"プロデューサーも楽しんでくれているなら、
+私も嬉しいんだが","Kalau kamu juga menikmatinya, aku pun senang."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1006001001310070,咲耶,どうかな？　私にはわからないことだよ,Entahlah? Itu hal yang tidak kupahami.
+1006001001310080,咲耶,"笑顔でも、心では泣いているかもしれない
+表情だけでは、人の真の気持ちまでは判断できないからね","Meski tersenyum, bisa jadi di dalam hati menangis.
+Hanya dari ekspresi wajah saja, perasaan seseorang yang
+sebenarnya tidak bisa dinilai."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... sial. Seharusnya tadi kubilang hal lain...)
+info,produce_communications/100600100131.json,,
+Translator,Batsu,,

@@ -1,0 +1,36 @@
+id,name,text,trans
+0000000000000,プロデューサー,やっぱり、咲耶は女性に人気があるな,"Sudah kuduga, Sakuya memang populer di kalangan wanita."
+1006001000210010,咲耶,"確かに、
+可愛らしい子たちがよく声をかけてくれるね","Memang, gadis-gadis imut itu sering menyapaku."
+1006001000210020,咲耶,"フフ。とてもうれしいことだよ
+アイドルになってよかったと、心から思う","Fufu. Itu membuatku sangat senang. Dari lubuk hatiku,
+aku sungguh senang menjadi idol."
+0000000000000,プロデューサー,"そうだな
+それはやっぱり咲耶が……","Iya, itu pasti karena Sakuya..."
+select,,優しいからだ,"Karena kamu
+baik hati."
+select,,スタイルがいいからな,"Karena penampilanmu
+bagus, kan?"
+select,,かっこいいからかな,"Bukannya karena
+kamu keren?"
+1006001000210030,咲耶,"優しい？　……そうかな
+アナタがそう言うならその通りなんだろうか","Baik hati? ...Begitu ya.
+Kalau kamu yang bilang, mungkin memang begitu."
+1006001000210040,咲耶,"……フフ、
+あまり言われない褒め言葉も、うれしいものだね","...Fufu, pujian yang jarang kudengar seperti itu
+justru membuatku senang."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi menyenangkan.)"
+1006001000210050,咲耶,フフ。私の容姿を気に入ってもらえるのは、うれしいね,"Fufu. Aku senang orang-orang menyukai
+penampilanku."
+1006001000210060,咲耶,"アナタにも好いてもらえると、
+もっといいのだけれど","Tapi kalau kamu juga menyukainya, itu jauh lebih baik."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1006001000210070,咲耶,"かっこいいか
+フフ、ありがとう","Keren?
+Fufu, terima kasih."
+1006001000210080,咲耶,"よく言われるよ
+まあ、何度言われてもうれしい言葉ではあるけどね","Aku sering dibilang begitu. Yah, berapa kali pun kudengar,
+tetap saja membuatku senang."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... sial. Seharusnya tadi kubilang hal lain...)
+info,produce_communications/100600100021.json,,
+Translator,,,

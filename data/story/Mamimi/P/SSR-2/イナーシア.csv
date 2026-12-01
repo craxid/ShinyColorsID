@@ -1,0 +1,128 @@
+id,name,text,trans
+2005007020010,摩美々,『私のなりたいもの』,"""Hal yang Ingin Kujadi"""
+2005007020020,摩美々,『第１希望　爬虫類（種類は問いません）』,Pilihan Pertama: Reptil (Jenis apa pun boleh)
+2005007020030,摩美々,『第２希望　セロハンテープ』,Pilihan Kedua: Selotip
+2005007020040,摩美々,『第３希望　ジャスティスナントカ』,Pilihan Ketiga: Justice Entah Apa
+0000000000000,プロデューサー,…………適当すぎるだろ……,...Jawabanmu asal-asalan semua.
+0000000000000,プロデューサー,摩美々ーーーーっ！！,Mamimi!!
+2005007020050,摩美々,……なんですかぁ？,...Ada apa?
+0000000000000,プロデューサー,雑誌の撮影用アンケートの回答、見たぞ,"Aku sudah baca jawaban kuesionermu buat
+pemotretan majalah itu."
+2005007020060,摩美々,"あぁ……あれですねー
+撮影、楽しみにしてま──","Oh, itu.
+Aku benar-benar menantikannya."
+0000000000000,プロデューサー,書き直しだ,Ulangi dari awal.
+2005007020070,摩美々,えー……,Eh?
+2005007020080,摩美々,"なりたいもの、しっかり書いたじゃないですかぁ
+もうあれ以上の回答はできませんー","Tapi, aku sudah menulis hal yang ingin kujadi, kok.
+Aku nggak bisa memikirkan jawaban lain lagi."
+0000000000000,プロデューサー,あれ以上の……って──,"Nggak bisa memikirkan jawaban lain, katamu."
+0000000000000,プロデューサー,"摩美々が爬虫類になっている写真を見て、
+誰が嬉しいと思うんだ！？","Menurutmu siapa yang bakal senang
+melihat fotomu jadi reptil!?"
+2005007020090,摩美々,私は嬉しいですケドー,Kalau aku sih senang.
+0000000000000,プロデューサー,…………,......
+0000000000000,プロデューサー,……今度の撮影は,"...Mamimi, pemotretan kali ini"
+0000000000000,プロデューサー,"摩美々の眠っている可能性を
+見せられるチャンスかもしれないんだ","Bisa jadi kesempatan
+buat menemukan potensimu yang tersembunyi..."
+0000000000000,プロデューサー,"それに、自分じゃないものに
+なれる機会なんてそうないだろ？","Apalagi, ini juga kesempatan
+buat menjadi sosok yang biasanya bukan dirimu, kan?"
+0000000000000,プロデューサー,──そう思って、楽しんでくれればいいからさ,"Senang rasanya kalau kamu memandangnya begitu dan menikmatinya
+selama menjalaninya."
+2005007020100,摩美々,…………,......
+2005007020110,摩美々,自分じゃない、ものには──,"""Sosok yang biasanya bukan diriku"""
+0000000000000,プロデューサー,……あまり、想像がつかないか？,Kamu nggak bisa membayangkan itu apa?
+2005007020120,摩美々,…………んー,Hmm...
+0000000000000,プロデューサー,"うーん……そうか
+……それなら","Oh... Begitu...
+Kalau gitu,"
+select,,"小さい頃なりたかった
+ものを書くとか","Bagaimana kalau menulis
+hal yang dulu ingin
+kaujadi waktu
+kamu kecil?"
+select,,"今の摩美々を
+表現しよう","Coba ungkapkan
+dirimu yang
+sekarang ini"
+select,,"……俺も何か
+考えてみるよ","...Aku juga akan coba
+memikirkan sesuatu"
+2005007020130,摩美々,別に、これといってなりたかったものは……,"Bukannya ada sesuatu yang
+benar-benar ingin kujadi, sih."
+0000000000000,プロデューサー,"え！？　何もないのか？
+ケーキ屋さんとか、花屋さんとか……！","Apa? Nggak ada sama sekali?
+Tukang kue kek, tukang bunga kek?"
+2005007020140,摩美々,なんですかぁ、そのイメージ……,Kenapa bayanganmu begitu?
+2005007020150,摩美々,……ないですねー,"Nggak, tetap nggak ada."
+0000000000000,プロデューサー,そ、そうか……,"O-Oh, gitu."
+2005007020160,摩美々,まみみに足りないものなんて、ありませんでしたし……,"Buatku, nggak ada yang kurang sama sekali."
+0000000000000,プロデューサー,"はは
+それだけ自信があったんだな……","Haha,
+padahal aku yakin banget soal itu..."
+2005007020170,摩美々,…………,......
+0000000000000,プロデューサー,"しかし、うーん……
+この中で一番現実的なのは、『ジャスティスＶ』か……","Tapi, hmm... Berarti pilihan paling realistis
+di sini adalah yang ""Justice V"" itu..."
+0000000000000,プロデューサー,ヒーロースーツ的な感じだろうか……調べてみよう,"Sesuatu kayak kostum pahlawan...
+Akan kucari tahu."
+2005007020180,摩美々,……！,......!
+2005007020190,摩美々,…………プ……プロデューサー,P-Produser...
+0000000000000,プロデューサー,？,Apa?
+2005007020200,摩美々,"やっぱり……
+アンケート、もう一度出し直しますねー……","Yah...
+Kayaknya aku ulangi saja kuesionernya."
+2005007020210,摩美々,なら、いつもの格好でいきますケド,"Terus, aku pakai baju yang biasa saja"
+0000000000000,プロデューサー,"いやいや……
+今の摩美々を違う角度から掘り下げてみるんだよ","Nggak, bukan begitu. Coba kita pikirkan ini dari
+sudut pandang lain dari dirimu yang sekarang."
+2005007020220,摩美々,……？,Kayak...?
+0000000000000,プロデューサー,"パンキッシュなビジュアルはもちろんだけど　
+それ以外にも、摩美々をつくっているものってあるだろ","Visual punk itu sudah jelas, tapi pasti ada
+hal-hal lain yang membentuk dirimu selain itu."
+0000000000000,プロデューサー,"学生、とかアイドル、とか……
+それから生まれに、育ちに……好きなもの","Kayak jadi pelajar atau jadi idol. Ada juga
+tempat kamu lahir dan dibesarkan, dan hal-hal
+yang kamu sukai."
+0000000000000,プロデューサー,"だから、えっと……
+今回だけ、少し変わって見えたとしてもさ……","Jadi, gimana bilangnya...
+Semua perbedaan kecil itu..."
+0000000000000,プロデューサー,──摩美々は、摩美々だよ,"Kamu ya kamu, Mamimi."
+0000000000000,プロデューサー,そうやって、考えてみるのはどうだ？,"Jadi, coba pikirkan dengan cara itu?"
+2005007020230,摩美々,……！,...!
+0000000000000,プロデューサー,"……なんてな、ちょっとクサいか
+はは……","Atau semacam itulah.
+Agak gombal, ya. Haha."
+2005007020240,摩美々,"……ニオイますよー
+プンプンですー","Iya, gombal banget
+sampai tercium baunya."
+0000000000000,プロデューサー,ニオ……！？,Tercium baunya!?
+2005007020250,摩美々,ケド、まぁ……考えてみますー,"Tapi, ya... Akan kupikirkan."
+2005007020260,摩美々,"……なんだぁ
+プロデューサーも即答できないんですねー","Oh, kamu juga nggak bisa jawab langsung, ya."
+0000000000000,プロデューサー,なっ、違うぞ……！,Bu-Bukan begitu!
+0000000000000,プロデューサー,"こういうのは、適当に答えるべきじゃない
+だからよく考えてからだな──","Hal kayak gini nggak boleh dijawab asal-asalan.
+Makanya harus dipikirkan baik-baik."
+2005007020270,摩美々,はいはぁい,"Iya, iya."
+2005007020280,摩美々,"……じゃ、レッスンも終わったんでー
+私、帰りますねー","Ya sudah, latihannya sudah selesai,
+aku pulang dulu ya."
+0000000000000,プロデューサー,お、おう……,O-Oke...
+0000000000000,プロデューサー,"…………待っててくれ
+明日までに、絶対に最高のアイディアを出してやる……！","Tunggu saja! Besok pasti aku menemukan
+jawaban yang hebat!"
+2005007020290,摩美々,キタイシテマァス,Aku mengandalkanmu.
+0000000000000,プロデューサー,くっ……！,Cih...!
+0000000000000,プロデューサー,"俺は、摩美々の可能性を、
+誰よりも信じてるんだからなー！！","Mamimi, aku percaya pada potensimu
+lebih dari siapa pun!!"
+2005007020300,摩美々,ふふー……,Fufu...
+2005007020310,摩美々,…………,......
+2005007020320,摩美々,（……私の──）,(Potensiku...)
+0000000000000,プロデューサー,…………,......
+0000000000000,プロデューサー,（摩美々の、可能性……）,(Potensi Mamimi...)
+info,produce_events/200500702.json,,
+Translator,,,

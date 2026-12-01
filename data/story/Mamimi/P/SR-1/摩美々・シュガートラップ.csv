@@ -1,0 +1,153 @@
+id,name,text,trans
+0000000000000,プロデューサー,"（……よし、スケジュール調整は終わった
+あとは書類整理だけか）","(Baik, pengaturan jadwal sudah selesai.
+Sekarang tinggal membereskan dokumen.)"
+2005003020010,摩美々,あのー、プロデューサー？,"Anuー, Produser?"
+0000000000000,プロデューサー,"ん？
+どうしたんだ、摩美々","Hmm?
+Ada apa, Mamimi?"
+2005003020020,摩美々,レッスン以外にやることってないんですかぁ？,Ada hal lain yang bisa kulakukan selain latihan?
+0000000000000,プロデューサー,"そう言われてもなぁ……
+今日は仕事はないって伝えたはずだぞ","Kamu bertanya begitu pun... Bukannya sudah kubilang
+hari ini tidak ada pekerjaan untukmu."
+2005003020030,摩美々,"えー、何もしないのってー
+退屈なんですケドー","Ehー, aku tidak ada kerjaan?
+Tapi aku bosan sekali di sini."
+2005003020040,摩美々,"アイドルが楽しく仕事できるようにするのが
+プロデューサーの役目じゃないんですかぁ？","Bukannya tugas produser itu memastikan idolnya punya
+pekerjaan yang menyenangkan?"
+0000000000000,プロデューサー,"それもそうだが、
+こればっかりはどうしようもないな……","Memang benar, tapi untuk hal ini
+mau bagaimana lagi..."
+0000000000000,プロデューサー,"他のメンバーはもう帰ったんだし、
+暇だったら、摩美々も帰っていいんだぞ？","Yang lain sudah pulang, jadi kalau kamu tidak ada kerjaan,
+kenapa tidak pulang saja juga?"
+2005003020050,摩美々,だってー、帰ってもやることないんですよー,Tapi di rumah pun aku tidak ada kerjaan.
+0000000000000,プロデューサー,"だからといって、俺の近くをうろうろしても
+仕事が来るわけじゃないぞ","Meski begitu, pekerjaan tidak akan datang hanya karena
+kamu berkeliaran di dekatku."
+2005003020060,摩美々,"そうですけどー……、
+あー、じゃあこないだ私を探してくれたお礼しようかなぁ","Iya sih, tapi... Ah, aku tahu, bagaimana kalau aku membalasmu
+karena sudah mencariku waktu itu."
+2005003020070,摩美々,"あ、プロデューサーのマグカップ、空っぽですねー
+私がコーヒー淹れてあげましょうかぁ？","Oh, cangkirmu kosong.
+Mau kubuatkan kopi?"
+0000000000000,プロデューサー,"お、いいのか？
+コーヒーは、あっちの棚の奥にあるから──","Oh, boleh?
+Kopinya ada di rak di sebelah sana─"
+2005003020080,摩美々,"……遠いですねー
+やっぱりめんどーなんでー、自分で淹れてくださぁい","Jauh sekali...
+Karena ribet, buat sendiri saja yaa."
+0000000000000,プロデューサー,……わかったよ,...Baiklah.
+2005003020090,摩美々,"そういえば、今プロデューサーは仕事中ですけどー
+急に手が空いたら、何してるんですかぁ？","Ngomong-ngomong, kamu sekarang memang sedang
+sibuk, tapi kalau tiba-tiba ada waktu luang,
+kamu akan melakukan apa?"
+0000000000000,プロデューサー,"んー、どうしてもやることがなくなったら
+デスク周りの掃除だな","Hmm, kalau benar-benar tidak ada yang bisa kulakukan,
+kurasa aku akan membersihkan mejaku."
+2005003020100,摩美々,じゃあ、私が今から掃除してあげましょうかぁ？,"Kalau begitu, bagaimana kalau sekarang aku yang membersihkannya?"
+0000000000000,プロデューサー,"それは助かるな、ありがとう
+雑巾なら給湯室に……","Itu akan sangat membantuku. Terima kasih.
+Lapnya ada di ruang pantry─"
+2005003020110,摩美々,"……雑巾……
+なんだか掃除めんどーになってきましたぁ","Lap...
+Membersihkan sepertinya ribet sekali."
+2005003020120,摩美々,"やっぱりコーヒーを淹れることにしますからぁ
+マグカップ借りていきますねー","Jadi kuputuskan membuatkanmu kopi saja.
+Aku pinjam cangkirmu yaー"
+0000000000000,プロデューサー,（……結局そうなるのか）,(Akhirnya memang begitu juga jadinya ya.)
+2005003020130,摩美々,"プロデューサー、コーヒー淹れてきましたよー
+はい、どうぞー","Produser, kopinya sudah kubuat.
+Ini, silakanー"
+0000000000000,プロデューサー,"お、ありがとう
+いただくよ","Oh, terima kasih.
+Akan kuminum."
+0000000000000,プロデューサー,"……って、甘っ！？  ゴホゴホッ
+ちょっと甘すぎるんじゃないかこれ……？","...Manis!? *batuk*
+Ini terlalu manis, kan!?"
+2005003020140,摩美々,"あー、すいませーん
+砂糖の量、間違えちゃったかもしれないですー","Ahー, maaf ya. Sepertinya aku salah
+takaran gula saat membuatnya."
+select,,わざとやったのか？,"Kamu melakukan ini
+dengan sengaja?"
+select,,"相変わらず
+イタズラ好きだな……","Seperti biasa,
+berbuat jahil lagi ya..."
+select,,いや、おいしかったぞ,"Tidak, ini tetap enak kok."
+2005003020150,摩美々,さぁ、どうでしょうねー？,"Hmm, siapa yang tahuー?"
+0000000000000,プロデューサー,"まったく……
+他の人にはこういうことしたら駄目だぞ？","Haa... Tapi kamu tidak boleh melakukan hal seperti ini
+kepada orang lain, ya?"
+2005003020160,摩美々,"じゃあ、プロデューサーには
+いっぱいイタズラしていいってことですかぁ？","Jadi, itu berarti boleh kalau aku banyak-banyak
+menjahilimu?"
+0000000000000,プロデューサー,なんでそうなるんだ……,Kenapa jadi kesimpulannya begitu?
+2005003020170,摩美々,"だってー、他の人にはしちゃダメってことはぁ
+プロデューサーは私のイタズラ、独占したいんですよねー？","Soalnya, kamu bilang aku tidak boleh melakukannya ke orang
+lain, berarti kamu ingin semua kejahilanku hanya
+untukmu sendiri, kan?"
+0000000000000,プロデューサー,"……そうは言ってないが……
+ほどほどなら、まぁ……","Aku tidak bilang begitu sih...
+Tapi kalau sewajarnya saja, mungkin..."
+2005003020180,摩美々,"ふふー、
+やっぱり優しいんですねー","Fufuー, kamu memang baik yaー"
+2005003020190,摩美々,"そんなプロデューサーにはぁ
+もう一杯オマケでコーヒーあげちゃいますー","Dan produser sebaik itu pantas mendapat secangkir
+kopi lagi."
+0000000000000,プロデューサー,"もう一杯淹れてたのか
+って、もしかしてこれも甘くしてあるんじゃ……","Kamu membuatkan satu lagi?
+Tunggu, jangan-jangan yang ini juga manis..."
+2005003020200,摩美々,"それじゃー、私はこれで、
+帰りますねー","Kalau begituー
+aku pulang dulu yaー"
+0000000000000,プロデューサー,"えっ……結局こっちは甘いのかわからないままか
+でも、飲まずに捨てるのも悪いし……","Eh? Aku jadi tidak tahu yang ini manis juga atau tidak.
+Tapi, sayang juga kalau dibuang tanpa diminum."
+0000000000000,プロデューサー,（とりあえず飲んでみるか）,(Kucoba minum saja deh.)
+0000000000000,プロデューサー,"……普通のコーヒーだ
+一応、ちゃんと淹れてはくれてたんだな","Rasanya normal.
+Jadi, dia memang membuatkannya dengan benar."
+2005003020210,摩美々,"私、悪い子ですからぁ、
+イタズラは好きですよー","Aku ini anak nakal, jadi aku suka kejahilan seperti ini."
+0000000000000,プロデューサー,"まったく、
+不必要に砂糖を多く入れるんじゃない","Astaga... Jangan membuang-buang gula dengan
+menambahkannya sebanyak ini."
+2005003020220,摩美々,砂糖ならたくさんあるからいいじゃないですかぁ,"Gula di sini banyak, jadi tidak apa-apa kan."
+0000000000000,プロデューサー,"だからといって、
+無駄遣いしていいってわけじゃないんだぞ？","Meski begitu, itu bukan berarti boleh
+dihambur-hamburkan, kan?"
+0000000000000,プロデューサー,"他の人が使う時に無くなったら
+困るじゃないか","Nanti orang lain akan kesulitan kalau gulanya habis
+saat mereka mau memakainya."
+2005003020230,摩美々,"仕方ないですねー
+じゃあ、今度からは気をつけますねー","Mau bagaimana lagiー
+Baiklah, lain kali aku akan lebih hati-hati."
+0000000000000,プロデューサー,"（注意したのに
+なぜかうれしそうにされてしまった……）","(Sudah kuperingatkan, tapi entah kenapa Mamimi
+malah terlihat senang...)"
+2005003020240,摩美々,"えー、ほんとですかー？
+むせてたように見えましたケド","Ehー, benarkahー?
+Padahal kamu terlihat tersedak tadi."
+0000000000000,プロデューサー,いや、あれは気管に入っただけだ,"Tidak, tadi cuma salah masuk ke tenggorokan saja."
+2005003020250,摩美々,"そう……なんですかぁ？
+一口もらいますねー","Begitu yaa?
+Kalau begitu aku coba seteguk yaー"
+2005003020260,摩美々,"…………
+あ、意外とおいしいですねー","......
+Oh, ternyata lumayan enak yaー"
+0000000000000,プロデューサー,"え、おいしいってのは冗談だったんだが……
+もう一度飲んでみるか……","Eh? Aku cuma bercanda saat bilang enak tadi.
+Kucoba minum lagi deh..."
+0000000000000,プロデューサー,"──ブッ！
+やっぱり甘すぎるだろ","Pffft!
+Ternyata memang terlalu manis!"
+2005003020270,摩美々,"プロデューサー、吹き出すなんて
+汚いですよー","Produser, menyembur seperti itu jorok yaー"
+0000000000000,プロデューサー,摩美々、これ、本当においしいと思ったのか……？,"Mamimi, kamu benar-benar merasa ini enak...?"
+2005003020280,摩美々,"そんなわけないじゃないですかぁ
+甘すぎて飲めませんー","Tentu saja tidak.
+Ini terlalu manis sampai tidak bisa kuminum."
+0000000000000,プロデューサー,……やられた,...Aku kena lagi.
+info,produce_events/200500302.json,,
+Translator,,,

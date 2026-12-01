@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,おはよう、咲耶,"Selamat pagi, Sakuya."
+1006001000810010,咲耶,"やあ、プロデューサー
+おはよう","Hai, Produser. Selamat pagi."
+1006001000810020,咲耶,"今日も天気がいいね
+とても気持ちのいい朝だ","Cuaca hari ini bagus, ya.
+Pagi yang sangat menyenangkan."
+0000000000000,プロデューサー,そうだな。日差しもあって暖かいし……,Iya. Mataharinya bersinar dan hangat pula...
+select,,出かけたくなるな,"Jadi ingin
+keluar rumah."
+select,,レッスン日和だ,"Hari yang pas
+untuk latihan."
+select,,"日焼けしないように
+気をつけよう","Hati-hati jangan
+sampai terbakar matahari."
+1006001000810030,咲耶,"いい天気にはいい出会いがつきものだからね
+いろいろな場所に出向きたくなる気持ちもわかるよ","Itu karena cuaca bagus selalu disertai pertemuan
+yang baik. Aku pun paham rasanya ingin pergi
+ke berbagai tempat."
+1006001000810040,咲耶,レッスンが終わったら、一緒に散歩でもしないかい？,"Setelah latihan selesai, maukah kita jalan-jalan
+bersama?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolan tadi menyenangkan.)"
+1006001000810050,咲耶,"フフ、望むところだよ
+体がウズウズするね……","Fufu, itu yang kuharapkan.
+Badanku sudah gatal ingin bergerak."
+1006001000810060,咲耶,"今日のレッスンは何かな
+いつも通り、全力で臨むことにしよう","Latihan hari ini apa?
+Ayo kita lakukan dengan sepenuh hati seperti biasa."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1006001000810070,咲耶,"確かに紫外線には気をつけないとね
+まあ、多少日焼けした姿も健康的でいいと思わないかい？","Memang harus hati-hati dengan sinar UV,
+tapi menurutmu sedikit kulit kecokelatan terbakar matahari itu
+bagus untuk penampilan, kan?"
+1006001000810080,咲耶,"……フフ。そんな困った顔をしないでくれ
+きちんと紫外線対策はしているよ","...Fufu. Jangan pasang wajah cemas begitu. Aku sudah
+melakukan perlindungan matahari dengan benar, kok."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... sial. Seharusnya tadi kubilang hal lain...)
+info,produce_communications/100600100081.json,,
+Translator,Batsu,,
