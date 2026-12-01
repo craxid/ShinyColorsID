@@ -1,0 +1,31 @@
+id,name,text,trans
+1022001000810010,小糸,と、透ちゃんがどんな子か、ですか……？,"T-Toru-chan itu anak seperti apa, ya...?"
+0000000000000,プロデューサー,"ああ、小糸から見てどうかを
+聞いてみたいと思ってさ","Ah, aku ingin bertanya bagaimana Toru
+menurut Koito."
+1022001000810020,小糸,"そ、そうですね……
+う、うーん……","B-begitu ya...!
+H-hmm..."
+0000000000000,プロデューサー,例えば、そうだな……,"Misalnya, coba lihat..."
+select,,かっこいいとか,Dia keren?
+select,,不思議とか,Dia misterius?
+select,,よくわからないとか,Kamu tidak yakin?
+1022001000810030,小糸,"そ、そうですね……！
+透ちゃんは、こう自然体なのに……","B-begitu ya...!
+Toru-chan itu, dia memang alami begitu, tapi..."
+1022001000810040,小糸,"なんでも簡単にやっちゃって……
+すごく、すごいんです……！","Dia bisa melakukan apa saja dengan mudah...
+D-dia sungguh hebat...!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1022001000810050,小糸,あ……た、確かに……,"Ah... i-iya, benar..."
+1022001000810060,小糸,"ちょっと不思議なところも
+あるかもしれないですね……！",Dia mungkin juga punya sisi yang sedikit misterius...!
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1022001000810070,小糸,"そ、そんなわけ
+ないじゃないですか……！",B-bukan begitu maksudku...!
+1022001000810080,小糸,"わたしたち、小さい頃から
+ずっと、一緒なんですから……！","Kami selalu bersama
+sejak kecil..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... gagal. Coba kalau tadi kubilang hal lain...)
+info,produce_communications/102200100081.json,,
+Translator,,,

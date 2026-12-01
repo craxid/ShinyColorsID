@@ -1,0 +1,40 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──小糸、
+これ小糸の好きなお菓子……","──Koito,
+ini camilan kesukaan Koito..."
+1022001000710010,小糸,"え……！
+お、お菓子ですか……！","Eh...!
+C-camilan...!"
+0000000000000,プロデューサー,"……って、あれ
+すまん、空だったみたいだ……","...Hmm, maaf, sepertinya tadi bohong..."
+1022001000710020,小糸,"な…！？　だ、騙したんですか……
+も、もう！　ぷ、プロデューサーさん……！","N-nah!? K-kamu menipuku...
+D-dasar! P-Produser-san...!"
+select,,"すまん
+こんなはずじゃ……","Maaf, tidak bermaksud
+begitu..."
+select,,"また今度
+持ってくるな","Lain kali akan
+kubawakan ya."
+select,,"はは、
+騙されたな","Haha, kamu tertipu."
+1022001000710030,小糸,"べ、別に……
+だ、騙したわけじゃないならいいんです！","T-tidak apa-apa...
+Asal bukan bermaksud menipu, tidak masalah!"
+1022001000710040,小糸,"……仕方ないので、プロデューサーさんには
+特別に飴、あげますね……！","...Mau bagaimana lagi, jadi untuk Produser-san,
+khusus kuberi permen ya...!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1022001000710050,小糸,ほ、ほんとですか……！,B-benarkah...!?
+1022001000710060,小糸,"あ、い、いえ……！
+二度も騙されませんよ……！","Ah, t-tidak...!
+Aku tidak akan tertipu dua kali...!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1022001000710070,小糸,"う……！　べ、別に！
+ひ、ひっかかってあげたんですよ……！","Uh...! T-tidak!
+A-aku memang tertipu...!"
+1022001000710080,小糸,"も、もうプロデューサーさんの
+お菓子は信用しませんから……！",A-aku sudah tidak percaya permen Produser-san lagi...!
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... gagal. Coba kalau tadi kubilang hal lain...)
+info,produce_communications/102200100071.json,,
+Translator,,,

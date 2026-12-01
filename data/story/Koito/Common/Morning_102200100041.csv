@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──そういえば、
+４人はいつから仲がいいんだ？","──Ngomong-ngomong,
+kalian berempat sejak kapan berteman baik?"
+1022001000410010,小糸,"え、わたしたちですか……！
+えっと……","Eh, kami berempat...!?
+Ehm..."
+1022001000410020,小糸,"と、透ちゃんと円香ちゃんは幼稚園からで……
+ひ、雛菜ちゃんは小学校から、です……！","T-Toru-chan dan Madoka-chan sejak TK...
+d-dan Hinana-chan sejak SD...!"
+0000000000000,プロデューサー,"そうか、じゃあもう10年以上の付き合いに
+なるんだな","Begitu ya, berarti kalian sudah saling kenal
+lebih dari sepuluh tahun."
+select,,"本当に
+仲がいいんだな","Kalian benar-benar
+berteman baik ya."
+select,,"幼馴染って
+いいよな","Teman masa kecil itu
+menyenangkan ya."
+select,,"これからも
+仲良くな","Teruslah berteman baik
+dari sekarang juga."
+1022001000410030,小糸,"は、はい……そうなんです
+あの……","I-iya... memang begitu.
+Anu..."
+1022001000410040,小糸,"え、えへへ……
+そ、そう見えますかね……！","E-ehehe...
+A-apa kami terlihat begitu ya...!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1022001000410050,小糸,"え……は、はい……！
+とってもいいですよ……！","Eh... I-iya...!
+Mereka sangat menyenangkan...!"
+1022001000410060,小糸,す、すっごく、いいです……！,"S-sangat, sangat menyenangkan...!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1022001000410070,小糸,あ……そうですよね……,Ah... benar juga ya...
+1022001000410080,小糸,これからも、ずっと……,"Dari sekarang, selamanya..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... gagal. Coba kalau tadi kubilang hal lain...)
+info,produce_communications/102200100041.json,,
+Translator,,,

@@ -1,0 +1,38 @@
+id,name,text,trans
+0000000000000,プロデューサー,あれ、小糸 何してるんだ？,"Lho, Koito sedang apa?"
+1022001000610010,小糸,"あ……
+ぷ、プロデューサーさん……！","Ah...
+P-Produser-san...!"
+1022001000610020,小糸,"こ、今度小テストがあるので、
+よ、予習を……","S-sebentar lagi ada kuis kecil, jadi aku s-sedang belajar sebelumnya..."
+0000000000000,プロデューサー,"そうか、小糸は
+アイドルも勉強も頑張ってるんだな","Begitu ya, Koito berusaha keras
+jadi idol sekaligus belajar ya."
+select,,"両立
+できてるな","Kamu bisa
+menyeimbangkannya?"
+select,,"大変
+じゃないか？","Tidak berat
+melakukannya?"
+select,,"たまには
+休んだ方がいい","Kadang-kadang kamu harus
+istirahat
+juga."
+1022001000610030,小糸,"え、えへ……
+そうですかね……","E-ehe...
+Begitukah ya..."
+1022001000610040,小糸,"じゃ、じゃなかった……！
+当たり前です……！","B-bukan begitu...!
+Sudah sewajarnya...!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1022001000610050,小糸,"い、いえ……
+このくらい全然！","T-tidak...
+Segini ini bukan apa-apa!"
+1022001000610060,小糸,全然よゆーですよ！,Sama sekali enteng bagiku!
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1022001000610070,小糸,あ……はい……,Ah... iya...
+1022001000610080,小糸,"べ、別に無理してるわけじゃ
+ないですから……",A-aku tidak bilang aku memaksakan diri...
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... gagal. Coba kalau tadi kubilang hal lain...)
+info,produce_communications/102200100061.json,,
+Translator,,,

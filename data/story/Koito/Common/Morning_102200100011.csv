@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,小糸ー？,Koito──?
+1022001000110010,小糸,"ぴゃ！？
+ななななんでしょう……",Pyaa!? A-ada apa...
+0000000000000,プロデューサー,"はは、そんなに怖がらなくても
+大丈夫なんだけどな……","Haha, tidak perlu setakut itu, tidak apa-apa..."
+0000000000000,プロデューサー,"あ、そうだ
+ポケットに確か──……","Ah, benar juga.
+Seingatku, di sakuku ada──..."
+select,,"──飴、
+食べないか？","──Permen.
+Mau?"
+select,,"──チョコ、
+少し溶けてるけど","──Cokelat,
+meski agak meleleh."
+select,,"……あれ、
+何もなかった","...Lho,
+tidak ada apa-apa."
+1022001000110020,小糸,"え、あ……
+い、いいんですか……！","Eh, ah...
+B-bolehkah...!"
+1022001000110030,小糸,"え、えへ……ありがとうございます
+……お、おいしい……！","E-ehe... terima kasih.
+...E-enak...!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1022001000110040,小糸,"あ……えっと
+あ、ありがとうございます……","Ah... ehm.
+T-terima kasih..."
+1022001000110050,小糸,い、いただきます……！,A-aku makan ya...!
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+0000000000000,プロデューサー,"ごめん、何かお菓子が入ってたと
+思ったんだけど……","Maaf, kupikir ada camilan di dalamnya..."
+1022001000110060,小糸,"べ、べつにお菓子……
+い、いりません……！",A-aku tidak... tidak butuh camilan...!
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... gagal. Coba kalau tadi kubilang hal lain...)
+info,produce_communications/102200100011.json,,
+Translator,,,
