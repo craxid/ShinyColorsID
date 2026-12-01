@@ -1,0 +1,124 @@
+id,name,text,trans
+0000000000000,プロデューサー,お……？,Oh...?
+2007011020010,結華,"『お疲れ様です！
+打ち合わせ、５分ぐらい遅れそうです』","""Selamat siang! 
+Aku mungkin telat sekitar 5 menit untuk rapat kita."""
+2007011020020,結華,『すみません……！』,"""Maaf sebelumnya...!"""
+0000000000000,プロデューサー,（おお……珍しいな）,(Hah... Aneh juga.)
+2007011020030,結華,"……、すみません……！
+遅くなりました……！","……Maaf banget...!
+Maaf aku terlambat...!"
+0000000000000,プロデューサー,"いやいやいや、時間ぴったりだろ
+走ってきたんだよな、お疲れ様──","Nggak, nggak, nggak apa-apa. Kamu tepat waktu kok.
+Bagus kamu bisa sampai tepat waktu."
+0000000000000,プロデューサー,"事前に連絡くれてたんだし、
+無理して間に合わせなくてもよかったのに","Dan kamu juga sudah menghubungiku sebelumnya,
+jadi nggak apa-apa kalau kamu sedikit telat."
+0000000000000,プロデューサー,俺との打ち合わせなんだしさ,Ini cuma rapat kok.
+2007011020040,結華,"……いや、それは……
+さすがに……","……Nggak, itu...
+Kayaknya kamu benar..."
+0000000000000,プロデューサー,"はは、そうか
+悪いな、ありがとう","Haha, iya, jangan dipikirkan.
+Makasih sudah datang."
+0000000000000,プロデューサー,──まぁほら、お茶でも飲んで,"───Ini, aku buatkan teh untukmu."
+2007011020050,結華,……いただきます……,……Terima kasih...
+0000000000000,プロデューサー,……ちなみに、理由は聞いても？,"……Ngomong-ngomong, boleh aku tanya ada apa?"
+2007011020060,結華,"……通年の授業で……
+夏休みにグループ課題を出されまして……","……Kami diberi tugas kelompok.
+Setiap musim panas di kelasku selalu begitu."
+0000000000000,プロデューサー,おお,Begitu.
+2007011020070,結華,"『三峰ちゃん大変だよね？　できるとこやっとくよ！』
+って言ってもらったんだけど","""Mitsumine-chan, berat ya? Biar aku bantu 
+kerjain bagianmu!"" ──Mereka bilang begitu padaku."
+2007011020080,結華,……それを受けたら、負けな気がして……,Rasanya aku bakal kalah kalau membiarkan mereka begitu...
+0000000000000,プロデューサー,負け,Kalah?
+2007011020090,結華,"だって、他にバイトとかサークルとかで
+忙しい人もいるんだし","Soalnya ada orang lain yang bisa mengerjakan
+bagiannya meski sibuk dengan kerja
+paruh waktu dan kegiatan ekstrakurikuler."
+2007011020100,結華,"三峰だけズルみたいになっちゃうの
+嫌じゃん……？！","Mitsumine nggak tahan
+kalau cuma dia yang dibantu seperti ini!"
+2007011020110,結華,"だから今日、課題やる会に出てて……
+抜けるタイミングが掴みづらくて……","Jadi hari ini, aku ikut rapat untuk tugas itu...
+Dan susah tahu kapan saatnya pulang."
+0000000000000,プロデューサー,あー、なるほど,"Ahhh, begitu..."
+2007011020120,結華,"──でもそれで遅刻してたら世話ないよね
+ごめんなさい、ご迷惑をおかけしました","───tapi tetap saja, bakal gawat kalau aku terlambat.
+Maaf sudah merepotkan."
+0000000000000,プロデューサー,"だから、今回のはノーカンだよ
+対俺の場合、時間ぴったりはセーフだ","Ya, sudah kubilang nggak apa-apa.
+Dan kamu sampai tepat waktu."
+0000000000000,プロデューサー,普段からの５分前行動に救われたと思って,"Kamu biasanya juga memberiku kabar lima menit
+lebih awal, jadi aku nggak akan mempermasalahkan ini."
+2007011020130,結華,……すみません。ありがとうございます,Kamu nggak perlu begitu... tapi makasih.
+0000000000000,プロデューサー,うん,Sama-sama.
+select,,それにしても──,Ngomong-ngomong...
+select,,課題の方も頑張ってな,"Kerja keras ya buat
+tugas kelompoknya."
+select,,"じゃあ改めて、
+業務上の確認だ","Oke, sekarang kita
+bahas apa yang harus dilakukan."
+0000000000000,プロデューサー,結構な負けず嫌いエピソードだな？,"Ini yang namanya ""kisah kegigihan Yuika"",
+kan?"
+2007011020140,結華,"あ、そこ見栄っ張りエピソードって言わないあたり
+Ｐたんは優しい","Oh, aku suka kamu nggak menyebutnya ""kisah aku membanggakan
+diri sendiri"". Kamu manis banget, P-tan."
+0000000000000,プロデューサー,はは……見栄っ張りって,"Haha... Membanggakan diri sendiri, ya?"
+2007011020150,結華,実際そうだもん,Tepat sekali.
+2007011020160,結華,みんなの善意はわかるんだけどさー！,Aku paham mereka semua cuma mau membantu...!
+2007011020170,結華,"それに乗ったら、今後三峰が勝手に
+負い目感じたりしそうだなっていうさぁ……","Tapi kalau akhirnya mereka yang mengerjakan bagianku,
+Mitsumine bakal merasa nggak enak nanti..."
+2007011020180,結華,"さすがに今そこに甘えるわけには──みたいな
+わかる……？","Aku nggak bisa diam saja dan membiarkan mereka membantuku──
+Kamu paham kan...?"
+0000000000000,プロデューサー,"わかるよ
+自分だけ甘えてると不安になるもんな","Aku paham. Aku juga bakal merasa nggak tenang kalau semua orang memanjakanku sampai
+aku nggak mengerjakan apa-apa sendiri."
+2007011020190,結華,そう！,Tepat sekali!
+2007011020200,結華,"そしてせっかくの親切を受け取らないなんてー！
+っていう自己嫌悪……","Dan bagian di mana rasanya kamu nggak mau
+menolak mereka... Aku benci perasaan itu..."
+0000000000000,プロデューサー,ああ……,Iyaaa...
+2007011020210,結華,……でもまぁ、それが三峰なんですけどね,"……Tapi ya, itu memang Mitsumine
+banget."
+2007011020220,結華,！,!
+0000000000000,プロデューサー,"せっかく両方頑張ろうと思ったんだからさ
+負けにならないだけじゃなくて、勝てるようにっていうか","Kamu harus bertekad menunjukkan bahwa kamu
+nggak mundur dan kamu bisa melakukannya sama
+baiknya seperti yang lain."
+0000000000000,プロデューサー,結華がきっちり納得できるように、ファイトだ,"Kamu harus membawa kelompok ini begitu keras sampai nggak ada
+ruang buat ragu. Kamu pasti bisa, Yuika!"
+2007011020230,結華,ふふっ、ありがとう！,"Hehehe, makasih!"
+0000000000000,プロデューサー,"……まぁそんなの言われなくてもって
+感じだとは思うんだが……","Yah, rasanya kamu nggak perlu aku kasih tahu
+apa yang akan kamu lakukan..."
+2007011020240,結華,ええーっ、なんでよ,"Ehhh, kenapa nggak?"
+2007011020250,結華,それはもちろん言われなくても頑張るつもりだったけど,"Meski aku memang akan melakukan itu semua tanpa
+disuruh..."
+2007011020260,結華,"言ってもらった方が嬉しいんだからさ！
+そんな申し訳なさそうにしないでよ～","……tapi tetap senang mendengarnya darimu!
+Jadi jangan merasa nggak enak gitu～"
+2007011020270,結華,"──言葉にしてくれてありがとう、も込めた
+『ありがとう』なんだから","──Aku senang kamu mengungkapkan perasaanku
+jadi kata-kata, jadi ini sedikit ""terima kasih"" dariku!"
+2007011020280,結華,？,?
+0000000000000,プロデューサー,この件に関して、俺が手伝うことってあるか？,Apa ada yang bisa kubantu untuk ini?
+2007011020290,結華,"！
+──ふふっ","!
+Hehe!"
+2007011020300,結華,"だーいじょうぶです！
+ちゃんと無事になんとかできる予定を組みました！","Nggak, aku baaaiik-baik saja! Aku sudah menyusun
+rencana aksi untuk sukses 100%!"
+2007011020310,結華,今日以降、ご迷惑とご心配をかける予定はありません！,Aku nggak akan merepotkanmu lagi sesudah hari ini!
+0000000000000,プロデューサー,そうか,Begitu.
+2007011020320,結華,──でも、途中でサボっちゃったら便宜よろしく,"──Tapi, kalau aku lagi malas,
+kamu yang gantiin aku, ya?"
+0000000000000,プロデューサー,"うーん
+サボっちゃうやつには約束できないなぁ","Nggak tahu deh.
+Aku nggak mau bantu orang malas."
+2007011020330,結華,あははっ、意外と厳しい～！,"Ahaha, kamu kejam banget～!"
+info,produce_events/200701102.json,,
+Translator,Lewdacriz,,
