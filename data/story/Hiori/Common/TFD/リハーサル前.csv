@@ -1,0 +1,20 @@
+id,name,text,trans
+6002002010010,灯織,"プロデューサー……私は、今日のリハーサルで学んだことを
+本番に生かすべきだと思っています","Produser... menurutku, kita harus menerapkan
+semua yang kita pelajari di gladi resik ini
+saat tampil sungguhan nanti."
+6002002010020,灯織,"お客さんの反応を見て、
+伸ばすべきところと改善すべきところを考えて──","Kita harus memperhatikan reaksi penonton,
+dan memikirkan apa yang perlu diperbaiki──......"
+6002002010030,灯織,"本番をよりよいものにできるなら……
+その努力は怠るべきではないと思っています","Kalau itu bisa membuat penampilan sungguhannya
+jadi lebih baik... kurasa kita nggak boleh mengabaikan
+usaha untuk mengevaluasinya."
+0000000000000,プロデューサー,"もちろんだ、俺だってそのつもりだよ
+だから思いきりやってきていいんだ、灯織","Tentu saja! Tenang, aku juga bermaksud begitu
+kok. Makanya, silakan saja,
+kerahkan seluruh kemampuanmu, Hiori."
+6002002010040,灯織,はい、でも──……,Iya. Tapi──......
+6002002010050,灯織,──いえ。いってきます、プロデューサー,"──Nggak jadi. Aku berangkat dulu, Produser."
+info,produce_events/600200201.json,
+Translator,bike,

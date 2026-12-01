@@ -1,0 +1,25 @@
+id,name,text,trans
+0000000000000,プロデューサー,──さて灯織、納得いく自分でステージに臨めそうか？,"──Nah, Hiori. Kamu merasa bisa naik ke panggung
+dengan puas sama dirimu sendiri?"
+6002002030010,灯織,プロデューサー……,Produser...
+6002002030020,灯織,"──もっとやれたんじゃないか、という不安は尽きません
+これはいつものことです","──Aku tetap nggak bisa berhenti khawatir soal hal-hal
+yang seharusnya bisa kulakukan lebih baik. Aku selalu begini."
+6002002030030,灯織,"それでも……私は、イルミネーションスターズは、
+今日のために頑張ってきました","Tapi tetap saja... aku, dan yang lain di illumination STARS,
+sudah berusaha keras demi hari ini."
+6002002030040,灯織,"前のステージより──昨日より──
+成長した私たちを見てもらえるように、努力してきました","Kami berusaha keras supaya bisa menunjukkan sejauh mana
+kami berkembang dibandingkan penampilan kami
+sebelumnya... atau bahkan dibandingkan kemarin."
+6002002030050,灯織,"だから──納得してステージに臨むことは、できます
+問題ありません","Karena itu...──aku bisa bilang dengan yakin bahwa aku bisa naik
+ke panggung dengan perasaan puas terhadap
+penampilanku. Nggak ada masalah sama sekali."
+0000000000000,プロデューサー,──……そうか。それなら、いいんだ,──...Begitu ya? Senang dengarnya.
+6002002030060,灯織,──ご心配には及びません,──Kamu nggak perlu khawatir sama sekali.
+6002002030070,灯織,"安心して──私たちのステージを見ていてください、
+プロデューサー","Tenang saja dan saksikan penampilan kami
+hari ini, Produser."
+info,produce_events/600200203.json,
+Translator,bike,

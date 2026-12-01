@@ -1,0 +1,30 @@
+id,name,text,trans
+0000000000000,プロデューサー,"灯織、お疲れ様
+手応えはどうだ？","Kerja bagus, Hiori.
+Gimana gladi resiknya?"
+6002002020010,灯織,"プロデューサー……
+お疲れ様です","Produser...
+Makasih, kamu juga kerja bagus."
+6002002020020,灯織,……今の自分は……出し切れたと思っています,"...Kurasa untuk sekarang, aku... sudah melakukan yang terbaik yang aku bisa."
+0000000000000,プロデューサー,その割には、あまり浮かない顔だな,"Yakin? Tapi wajahmu kelihatan nggak begitu yakin, sih."
+6002002020030,灯織,そういうわけでは……！,Bukan maksudku begitu......!
+6002002020040,灯織,"──もちろん、得られたものは多くあります
+貴重な体験でした","──Tentu saja, aku belajar banyak dari
+gladi resik ini. Ini pengalaman berharga buatku."
+6002002020050,灯織,"ただ……今日出し切れたのは、今の自分の力ですから
+……私は……それで十分だとは、思いません……","Tapi... semua yang kulakukan hari ini terbatas pada
+apa yang bisa kulakukan saat ini...
+dan aku... merasa itu belum cukup."
+6002002020060,灯織,……そう思っているだけです,...Aku cuma kepikiran itu saja.
+0000000000000,プロデューサー,"……それなら、十分だと思える灯織になれるように、
+残りの日を過ごそう","...Kalau begitu, mari habiskan sisa hari ini supaya
+Hiori yang sekarang menjadi Hiori yang merasa
+apa yang dia lakukan sudah cukup baik."
+0000000000000,プロデューサー,"本番までまだ時間はある、
+灯織ならきっと納得できるようになると思うんだ","Masih ada waktu sebelum tampil.
+Aku yakin kamu bisa memberikan penampilan yang
+bisa membuatmu puas saat waktunya tiba, Hiori."
+6002002020070,灯織,プロデューサー……,Produser...
+6002002020080,灯織,……はい,...Iya.
+info,produce_events/600200202.json,
+Translator,bike,
