@@ -1,0 +1,76 @@
+id,name,text,trans
+1002005020010,灯織,…………,............
+1002005020020,灯織,（今日はどこも人が多いな……）,(Hari ini ramai sekali di mana-mana...)
+1002005020030,灯織,（どこか、静かなところってないのかな）,(Tidak adakah tempat yang lebih sepi?)
+1002005020040,灯織,"（救護室……は具合悪くもないし、
+屋上は立ち入り禁止だし）","(Ada ruang kesehatan... tapi aku tidak sakit.
+Dan atap sekolah dilarang dimasuki.)"
+1002005020050,灯織,"（教室は邪魔になるから無理、
+体育館裏……とか？）",(Aku tidak bisa duduk di kelas karena akan mengganggu. Mungkin ke belakang gedung olahraga saja...?)
+1002005020060,灯織,（体育館自体は人がいるだろうけど……）,(Asal bukan di dalam gedung olahraganya yang ramai...)
+1002005020070,灯織,（行ってみようかな……）,(Kurasa aku akan ke sana...)
+0000000000000,男子生徒A,ほら、早くしろって！,"Ayo, cepat!"
+0000000000000,男子生徒C,ごめん！！　あと何分！？,Maaf!! Kita punya waktu berapa!?
+0000000000000,男子生徒A,あーーーー10分！,"Ahhhh, sepuluh menit!"
+0000000000000,男子生徒C,野外ステージまで結構あるけど間に合う？,Panggung luarnya cukup jauh. Kita bisa sampai tepat waktu?
+0000000000000,男子生徒B,走りゃいけるっしょ！,Bisa kalau kita lari!
+1002005020080,灯織,…………,............
+1002005020090,灯織,（何かあるんだっけ……？）,(Ada apa ini...?)
+1002005020100,灯織,………………あ,..................Oh.
+0000000000000,男子生徒A,今年の学園祭、アイドル呼ぶらしいぞ！,"Katanya festival sekolah tahun ini bakal mengundang idol, lho!"
+1002005020110,灯織,ああ……アイドルの……,"Idol itu, ya..."
+1002005020120,灯織,（じゃあ、校庭は避けて、やっぱり体育館の……──）,"(Kalau begitu hindari lapangan sekolah, dan ke gedung olahraga...──)"
+0000000000000,女子生徒A,"ご、ごめん
+必要ないよね、戻るね","M-maaf.
+Tidak usah saja, deh. Aku kembali dulu."
+1002005020130,灯織,……,......
+1002005020140,灯織,"（誰が来るかの予想はできなくても、
+来た人についての感想なら……）","(Walau aku tidak bisa menebak siapa yang datang, setidaknya aku bisa menyampaikan kesanku tentang mereka...)"
+1002005020150,灯織,（それで、あの時はごめんなさいって謝れたら……）,(Lalu aku bisa meminta maaf soal waktu itu...)
+1002005020160,灯織,"（っていうのは、卑怯か……
+アイドルをだしにしている感じが……──）","(Atau mungkin itu malah membuatku jadi pengecut...
+memakai idol sebagai pembuka...──)"
+0000000000000,アナウンス,"『この後、屋外ステージにて
+スペシャルライブが行われます』","""Sesudah ini, akan ada live spesial di panggung luar ruangan."""
+0000000000000,アナウンス,"『本校初の試みとなっておりますので、
+みなさまお誘いあわせの上────』","""Ini pertama kalinya sekolah kami mengadakan acara ini. Silakan datang dan bergabung bersama kami di ────."""
+0000000000000,学園祭の客A,え、ライブ？　そんなのあるの？,"Hah, ada live? Memangnya ada acara begitu di sini?"
+0000000000000,学園祭の客B,"あー、これみたい
+パンフに書いてあるー","Oh, sepertinya memang tertulis di brosurnya."
+0000000000000,学園祭の客A,"アイドル？　へぇ、行ってみる？
+普段ならお金払わないと見られないじゃん","Idol? Wah. Mau pergi?
+Tidak setiap hari kita bisa menonton itu gratis."
+0000000000000,学園祭の客B,"確かにー行こう行こう
+昇降口どっち？","Betul juga. Ayo pergi!
+Pintu masuknya lewat mana?"
+0000000000000,灯織,…………,............
+1002005020180,灯織,（そういう考えもあるんだ……）,(Ternyata ada juga yang berpikir begitu...)
+1002005020190,灯織,…………うん,............Baiklah.
+1002005020200,灯織,（行くだけ、行ってみよう）,(Aku akan pergi melihatnya saja.)
+1002005020210,灯織,（それで……────）,(Lalu...────)
+0000000000000,アイドル,こんにちはー！,Halooo!
+0000000000000,アイドル,"貴重な時間を使って見に来てくれてありがとう！
+そして、みなさんはじめまして！",Terima kasih sudah meluangkan waktu berharga kalian untuk datang menonton kami! Senang bertemu kalian semua!
+0000000000000,アイドル,"たぶん、私たちのことを知らない人もいると思います！
+なので名前だけでも覚えてもらえたら嬉しいです！","Sebagian dari kalian pasti tidak tahu siapa kami! Tapi, kami harap kalian setidaknya bisa mengingat nama kami!"
+0000000000000,アイドル,"今日はここにいる全員を笑顔にするまで帰りません！
+ううん、笑顔にしてみせるから、どうか楽しんでほしい！","Kami tidak akan pulang sebelum bisa membuat semua orang di sini tersenyum! Bukan, kami PASTI akan membuat kalian tersenyum, jadi silakan nikmati pertunjukannya!"
+0000000000000,アイドル,"曲がわからなくても、
+腕を上げたりジャンプしたり好きに楽しんでほしい！","Kalian tidak perlu tahu lagunya. Silakan angkat tangan, melompat, dan bersenang-senang saja!"
+0000000000000,アイドル,"声を出してもいいし、サビが繰り返しだ！　ってわかったら
+一緒に歌ったり踊ったりしてくれると超ハッピー！","Silakan bersorak dengan suara kalian! Bagian reff-nya berulang, jadi kalau kalian bisa ikut bernyanyi atau menari bersama kami, kami akan sangat senang!"
+0000000000000,アイドル,みんな笑顔で最高の一日にしよう！,Mari kita semua tersenyum dan menjalani hari yang luar biasa!
+0000000000000,アイドル,笑顔は無敵だからね～！,Karena senyuman membuatmu tak terkalahkan~!
+0000000000000,アイドル,じゃあ──いくぞっ！,"Okeee, ayo mulai!"
+1002005020220,灯織,…………,............
+1002005020230,灯織,すごい……,Luar biasa...
+1002005020240,灯織,アイドルって……あんなに……,Idol itu... ternyata sebegitu...
+1002005020250,灯織,"（あんなに、歌って踊って動き回って
+ずっと笑顔で……みんなを笑顔にして……）","(Mereka bernyanyi, menari, dan banyak bergerak, tapi tetap tersenyum sepanjang waktu... dan membuat semua orang ikut tersenyum...)"
+1002005020260,灯織,（キラキラ……輝いてる……──！）,(Berkilau... dan bersinar...──!)
+1002005020270,灯織,私も……,Aku juga...
+1002005020280,灯織,（私も、あんなふうに）,(Aku juga ingin menjadi seperti itu...)
+1002005020290,灯織,（私が、こうやって衝撃を受けたみたいに）,(Aku ingin membuat seseorang terkagum seperti ini.)
+1002005020300,灯織,（誰かを笑顔にできるように、なりたい……！）,(Aku ingin bisa membuat seseorang tersenyum...!)
+info,produce_events/100200502.json,
+Translator,,
