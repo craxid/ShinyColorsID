@@ -1,0 +1,95 @@
+id,name,text,trans
+1020005050010,雛菜,透先輩～、コンビニ行こ～！,"Toru-senpai～, ke minimarket yuk～!"
+1020005050020,透,"あ、ごめん
+今日予定あって","Ah, maaf.
+Hari ini aku ada urusan."
+1020005050030,雛菜,"へ～？
+予定って～？","Hee～?
+Urusan apa～?"
+1020005050040,透,まぁ、ちょっと,"Yah, ada lah."
+1020005050050,小糸,お待たせ……！,Maaf membuat menunggu……!
+1020005050060,雛菜,透先輩、今日予定あるんだって～,"Kata Toru-senpai, hari ini dia ada urusan～"
+1020005050070,小糸,そ、そうなんだ……,"O-oh, begitu……"
+1020005050080,円香,……急ぎ？,……Urusan mendesak?
+1020005050090,透,うん、じゃ,"Iya, aku pergi dulu."
+1020005050100,透,"『今終わりました
+向かいます』","『Baru saja selesai.
+Aku berangkat sekarang.』"
+0000000000000,プロデューサー,"その……
+アイドルに興味ないかな？","Begini……
+Kamu tertarik jadi idol, nggak?"
+0000000000000,プロデューサー,"いや……急にごめん
+俺、アイドルのプロデュースやってて","Ah, bukan…… maaf tiba-tiba begini.
+Aku ini produser idol, sebenarnya.
+"
+0000000000000,プロデューサー,"向いてるんじゃないかと思うんだ、君
+これ、名刺で──","Kurasa kamu cocok jadi idol.
+Ini, kartu namaku──
+"
+1020005050110,透,"またか
+って思ったけど","""Lagi,""
+pikirku, tapi."
+0000000000000,プロデューサー,待って──,Tunggu──
+0000000000000,プロデューサー,"──いや、じゃなくて……
+俺が、行くからさ！","──Bukan, bukan itu……
+B-biar aku saja yang pergi!"
+0000000000000,プロデューサー,"急に、失礼だった
+なんか君のことを見てつい……","Maaf ya, tadi tidak sopan.
+Entah kenapa begitu melihatmu aku jadi……
+"
+0000000000000,プロデューサー,"駅、こっちだったよな！
+俺歩いてくから、君はバス待っててよ","Eh, stasiun ke arah sini, kan!
+Aku jalan kaki saja, kamu tunggu bus di sini ya.
+"
+0000000000000,プロデューサー,じゃ──,Ya sudah──
+1020005050120,透,あって思った,"Lalu kupikir ""Ah."""
+1020005050130,透,それに──,Lagipula──
+1020005050140,透,向こう側に、誰かがいた,"Di seberang sana, ada seseorang."
+1020005050150,透,もしかしたら──,Mungkin──
+1020005050160,透,もしかしたら、そうなのかもって,"Mungkin saja, memang begitu, pikirku."
+1020005050170,透,だから,Makanya.
+1020005050180,透,ねぇ──,Hei──
+1020005050190,透,すみませーん,Permisiii.
+1020005050200,透,……,......
+1020005050210,透,あ……いた,Ah…… itu dia.
+1020005050211,少女＆透,ねぇ、のぼろうよ──,"Hei, ayo kita naik──"
+1020005050220,透,浅倉透,Toru Asakura.
+0000000000000,プロデューサー,"うん
+で、ここに印鑑","Iya.
+Lalu stempelmu di sini, ya.
+"
+1020005050230,透,印鑑……,Stempelku……
+1020005050240,透,"あ、そうだ
+いっこ聞いてもいい？","Ah, iya.
+Boleh tanya sesuatu?"
+0000000000000,プロデューサー,"ん？
+ああ、もちろん","Hm?
+Ahh, tentu."
+1020005050250,透,"あのさ……
+昔──","Anu……
+Dulu──"
+0000000000000,プロデューサー,透？,Toru?
+1020005050260,透,あー……,Ahh……
+1020005050270,透,飛べる？,Aku bisa terbang?
+0000000000000,プロデューサー,えっ……？,Eh……?
+1020005050280,透,"アイドルになったら
+飛べる？","Bisa terbang,
+kalau aku jadi idol?"
+0000000000000,プロデューサー,"……ああ、俺が飛ばすよ
+透が望む場所に","……Iya, aku yang akan menerbangkanmu.
+Ke tempat yang Toru inginkan."
+1020005050290,透,はじめて,Baru kali ini.
+0000000000000,プロデューサー,え？,Eh?
+1020005050300,透,ちゃんと返ってきたの、答え,Baru kali ini jawabannya benar-benar kembali.
+0000000000000,プロデューサー,ははっ、そうか,"Haha, begitu ya."
+1020005050310,透,"うん
+やっぱり、そうなのかも","Iya.
+Mungkin memang begitu.
+"
+0000000000000,プロデューサー,ん？,Hm?
+1020005050320,透,ふふっ、ひとりごと,"Fufu, bicara sendiri."
+1020005050330,透,"はい、押せたよ
+プロデューサー","Nih, sudah.
+Produser."
+info,produce_events/102000505.json,,
+Translator,OrangeKabocha,,

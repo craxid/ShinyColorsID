@@ -1,0 +1,79 @@
+id,name,text,trans
+0000000000000,スタッフ,"はい、オッケーでーす！
+浅倉さん、10分休憩でお願いしまーす！","Baik, okeー!
+Asakura-san, silakan istirahat 10 menitー!"
+1020005060010,透,ねー、なんか乗ろうよ,"Neー, kita naik apa gitu, yuk."
+1020005060020,透,"いいでしょ
+私服だし、今日","Nggak apa-apa, kan.
+Hari ini aku pakai baju biasa."
+0000000000000,プロデューサー,"うん、そうだな
+よし、遊ぶか！","Iya, benar juga.
+Oke, main, yuk!"
+0000000000000,プロデューサー,はは、ブランコなんて、いつぶりかな,"Haha, sudah lama sekali aku tidak main ayunan."
+0000000000000,プロデューサー,なんだか、子どもの頃のことを思い出すよ,Jadi teringat masa kecilku.
+1020005060030,透,"どんなだった？
+子どもの頃","Dulu kamu kayak apa?
+Waktu kecil."
+0000000000000,プロデューサー,"え、俺？
+そうだなー","Eh, aku?
+Hmmー"
+0000000000000,プロデューサー,"うーん……
+普通……","Hmm……
+Biasa……"
+1020005060040,透,ふふっ、なにそれ,"Fufu, apaan itu."
+0000000000000,プロデューサー,"いや、なんていうか、
+これといって特徴のない子だったからさ","Bukan, maksudku,
+aku bukan anak yang punya sesuatu yang istimewa."
+0000000000000,プロデューサー,そういう透はどんな子どもだったんだ？,"Kalau Toru sendiri, waktu kecil kayak apa?"
+1020005060050,透,"え？
+あー","Eh?
+Ahh.
+"
+1020005060060,透,変って言われたことある,Pernah dibilang aneh.
+0000000000000,プロデューサー,"ははっ、変か
+会ってみたかったな、その頃の透に","Haha, aneh, ya.
+Andai aku bisa bertemu Toru yang waktu itu."
+1020005060070,透,え……,Eh……
+1020005060080,透,……,......
+1020005060090,透,会ってたかもしれないじゃん,Mungkin saja kita pernah bertemu.
+0000000000000,プロデューサー,え？,Eh?
+1020005060100,透,どっかで,Di suatu tempat.
+0000000000000,プロデューサー,"ああ……そっか、そうだよな……
+でも──","Ahh…… iya, mungkin saja……
+Tapi──"
+0000000000000,プロデューサー,今の透だから、こうして会えたんだよ,"Karena Toru yang sekarang, kita bisa bertemu seperti ini."
+0000000000000,プロデューサー,"小さい頃に、どこかで
+すれ違ってたかもしれないけどさ","Waktu kecil dulu, mungkin kita pernah
+berpapasan di suatu tempat, tapi"
+0000000000000,プロデューサー,"今の透だから、今の俺だから
+あって思ったんじゃないかな","karena Toru yang sekarang, dan aku yang sekarang,
+kita bisa bertemu seperti ini, kurasa begitu."
+1020005060110,透,……,......
+0000000000000,プロデューサー,"タイミングってあると思うんだ
+子どもの頃じゃ、きっとわからなかったから","Kurasa segala sesuatu ada waktunya.
+Kalau masih anak-anak, aku pasti tidak akan paham."
+0000000000000,プロデューサー,"今でこそ、プロデューサーなんてやってるけどさ
+昔はただの、どこにでもいる子どもだったから","Sekarang aku memang jadi produser, tapi dulu
+aku cuma anak biasa yang ada di mana-mana."
+0000000000000,プロデューサー,"いや、『どこにでもいる』は今でもそうか
+ははっ","Yah, sekarang pun aku masih orang biasa
+yang 『ada di mana-mana』, sih.
+Haha."
+1020005060120,透,ふふっ,Fufu.
+1020005060130,透,でも、また会えて──,"Tapi, senang bisa bertemu lagi──"
+0000000000000,プロデューサー,"ん？
+なんだ？","Hm?
+Apa tadi?
+"
+1020005060140,透,"なんでもない
+勝負しよ、靴飛ばし","Bukan apa-apa.
+Lomba, yuk. Lempar sepatu dari ayunan ini,
+siapa yang paling jauh."
+0000000000000,プロデューサー,"お、いいぞ
+透が勝ったら、好きな飲み物買ってあげるよ","Oke, boleh.
+Kalau Toru menang, kubelikan minuman kesukaanmu."
+1020005060150,透,イエー,Yeeey.
+1020005060160,透,きっと、あって思った,"Pasti aku akan berpikir ""ah""."
+1020005060170,透,いつ会っても,Kapan pun kita bertemu.
+info,produce_events/102000506.json,,
+Translator,OrangeKabocha,,

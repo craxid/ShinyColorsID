@@ -1,0 +1,66 @@
+id,name,text,trans
+1020005010010,透,"……ん
+ふぁ──","... Nn...
+Fwaa──"
+1020005010020,透,……また？,...Lagi?
+1020005010030,透,……,......
+0000000000000,透の母,透ー,Toruuu.
+0000000000000,透の母,お母さん買い物に行くけど、来るー？,"Ibu mau pergi belanja, kamu ikut?"
+1020005010040,透,行かなーい,Tidak mauuu.
+0000000000000,透の母,でも、みんなも今日出かけてるんでしょー？,"Semua orang akan keluar hari ini, tahu?"
+1020005010050,透,"いい
+公園行くー","Tidak apa-apa.
+Aku akan pergi ke taman."
+0000000000000,透の母,"そー
+気を付けてねー","Begitu ya.
+Jaga dirimu, ya?
+"
+1020005010060,透,んー,Nnn.
+1020005010070,透,……ふぁ──,...Fwaa──
+1020005010080,透,たまに、見る夢,Aku kadang melihat mimpi ini.
+1020005010090,透,でも、いつもつかない,"Tapi, aku tidak pernah mencapainya."
+1020005010100,透,てっぺんに,Puncaknya.
+0000000000000,近所の子,ねー、なにしてんのー？,"Hei, kamu lagi ngapain?"
+1020005010110,透,"え？
+見てる","Eh?
+Melihatnya.
+"
+0000000000000,近所の子,なにをー？,Melihat apa?
+1020005010120,透,ジャングルジム,Jungle gym.
+0000000000000,近所の子,"えー
+へんなのー","Huuh.
+Orang aneh.
+"
+0000000000000,近所の子,"っていうかさー
+ジャングルジムってつまんなくない？","Maksudku,
+bukankah jungle gym itu membosankan?"
+0000000000000,近所の子,ただのぼるだけだし,Yang kamu lakukan hanya memanjatnya.
+1020005010130,透,えっ？,Eh?
+1020005010140,透,ただ、のぼるだけ──,"Yang kamu lakukan hanya, memanjatnya──"
+1020005010150,透,そっか,Begitu ya.
+0000000000000,近所の子,ねー、あっちで一緒に遊ぼーよ,"Ayolah, ayo bermain bersama di sanaaa."
+1020005010160,透,"あ、ごめん
+僕、もう帰る","Ah, maaf.
+Aku akan pulang."
+0000000000000,学生,"ああ、ここだ
+間に合ったかな……","Ahh, ini dia.
+Aku penasaran apakah aku tiba tepat waktu..."
+1020005010170,透,……,......
+1020005010180,透,"歩いた方が早いよ
+駅でしょ","Lebih cepat jika kamu jalan kaki dari sini.
+Kamu mau ke stasiun, kan?"
+0000000000000,学生,"……え？
+──あ……バス、まだまだか","...Eh?
+──Ah... Busnya tidak akan datang untuk sementara, ya."
+0000000000000,学生,どうもありがとう,Terima kasih banyak.
+1020005010190,透,……,......
+1020005010200,透,はぁっ……はぁっ……,Haah... Haah...
+1020005010210,透,はぁっ……はぁっ……,Haah... Haah...
+0000000000000,学生,ほら、着いた,"Lihat, kita sampai."
+1020005010220,透,……うん,...Iya.
+1020005010230,透,……,......
+1020005010240,透,俺が……行くからさ……,"Aku akan... pergi, kalau begitu..."
+1020005010250,透,届きそうな気がした,Aku merasa seperti aku hampir sampai.
+1020005010260,透,ふふっ、やばい……,"Fufu, ini gila..."
+info,produce_events/102000501.json,,
+Translator,OrangeKabocha,,
