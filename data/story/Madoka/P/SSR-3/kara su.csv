@@ -1,0 +1,150 @@
+id,name,text,trans
+2021007040010,円香,……んん……っ,...*berdehem*...
+2021007040020,円香,…………,...
+0000000000000,プロデューサー,──あれ、円香,"──Oh, itu Madoka."
+0000000000000,円香,…………,...
+0000000000000,プロデューサー,"事務所に寄ってくれていたのか
+気付かなかったよ",Aku tidak sadar kamu mampir ke kantor.
+0000000000000,プロデューサー,"今は休憩中？
+──すまん、ちょっとだけ邪魔するな","Kamu lagi istirahat?
+──Maaf, aku tidak akan mengganggumu."
+0000000000000,プロデューサー,えーと……,Hmm...
+2021007040040,円香,……？,...?
+0000000000000,プロデューサー,"なあ、このあたりにカラスの巣があるの知ってるか？
+ここから見えるかな──……","Hei, kamu tahu ada sarang gagak di sekitar
+sini? Mungkin bisa terlihat dari sini──..."
+2021007040050,円香,……ああ、カラスの巣？,"...Ah iya, sarang gagak?"
+0000000000000,プロデューサー,……！,...!
+2021007040060,円香,"そこの柵の下じゃない
+そのあたりから、よく声がした","Bukan di bawah pagar di sana.
+Suaranya sering terdengar dari sekitar sana."
+0000000000000,プロデューサー,いや、円香……,"Hei, Madoka..."
+2021007040070,円香,何？,Apa?
+0000000000000,プロデューサー,声、大丈夫なのか？,Suaramu tidak apa-apa?
+2021007040080,円香,"ああ……別に……
+次の仕事までに治します","Iya... Tidak apa-apa...
+Akan pulih sebelum pekerjaan berikutnya."
+0000000000000,プロデューサー,……,...
+2021007040090,円香,"……別にじゃないか
+報告せず申し訳ありません","...Iya, memang tidak baik-baik saja.
+Maaf tidak melaporkannya."
+0000000000000,プロデューサー,……いや,...Tidak.
+0000000000000,プロデューサー,"ごめんな
+痛いなら喋らなくていい","Maaf.
+Kamu tidak usah bicara kalau sakit."
+2021007040100,円香,そう言われると喋りたくなりますが,"Kalau kamu bilang begitu, aku justru makin ingin
+bicara."
+0000000000000,プロデューサー,"はは……
+なんでそうなるんだ","Haha...
+Kenapa begitu."
+0000000000000,プロデューサー,"お……本当だな
+あったあった、カラスの巣","Oh... kamu benar.
+Di sana itu, sarang gagaknya."
+2021007040110,円香,…………,......
+0000000000000,プロデューサー,"春頃から雛を守ろうと飛び回っていただろう
+近所の人が困っていて──","Musim semi membawa anak-anak gagak baru dan gagaknya
+terbang di sekitar sarang menjaga anak-anaknya. Mereka
+pasti mengganggu warga sekitar──"
+2021007040120,円香,撤去するんですか？,Sarangnya akan dibongkar?
+0000000000000,プロデューサー,"ああ、俺だけでは決められないから、
+行政の人とも相談してな","Aah, aku sendiri tidak berhak memutuskan
+apa pun, jadi kita harus membicarakannya dengan pihak
+pemerintah."
+2021007040130,円香,……,...
+select,,雛も巣立った後みたいだ,"Sepertinya anak-anaknya
+sudah meninggalkan
+sarangnya"
+select,,ガラクタだらけだ,"Sarangnya penuh
+dengan rongsokan"
+select,,あ、ビー玉,"Ah, ada kelereng"
+0000000000000,プロデューサー,"針金とかハンガーとか使うんだな
+なんだか尖ったガラスみたいなのもあるし……","Sepertinya terbuat dari kawat dan gantungan baju, dan
+ada sesuatu yang tampak seperti pecahan kaca
+terselip di dalamnya juga."
+0000000000000,プロデューサー,"でもカラスにとっては
+心地いい寝床だったのかなあ","Tapi bagi gagak, mungkin itu tempat tidur yang nyaman."
+0000000000000,プロデューサー,"残してやりたい気もするけど、
+そういうわけにもいかないし","Meski anak-anaknya ingin tetap tinggal,
+keadaannya tidak bisa begitu,"
+2021007040140,円香,…………,......
+0000000000000,プロデューサー,"…………
+落ちないように","......
+Tapi itu juga supaya mereka tidak jatuh."
+2021007040150,円香,落ちるほど乗り出してない,Tidak cukup tinggi untuk jatuh.
+0000000000000,プロデューサー,……どうした？,...Ada apa?
+0000000000000,プロデューサー,"……
+ん……？","...
+Hm...?"
+2021007040160,円香,なんでも守ろうとするのは癖？,Apa kebiasaanmu melindungi segalanya?
+2021007040170,円香,それから詮索するのも,Lalu ikut mengoreknya juga.
+0000000000000,プロデューサー,"……しまった、相談窓口の時間を過ぎちゃったな
+明日は忘れずに電話しないと──","""...Ah, sial. Sepertinya loket konsultasinya sudah tutup
+untuk hari ini. Harus ingat menelepon
+besok──"""
+0000000000000,プロデューサー,──！,──!
+0000000000000,プロデューサー,（窓辺のカラスが小さな箱をつついていた）,"(Seekor gagak di dekat jendela sedang mematuk sebuah
+kotak kecil)"
+0000000000000,プロデューサー,（人間に驚いたのかすぐに去ったが）,(Mungkin ada manusia mendekat dan ia terkejut lalu pergi)
+0000000000000,プロデューサー,（小箱は落ちた衝撃で蓋が壊れたようだった）,"(Kotak kecil itu jatuh dan tutupnya pecah karena benturan,)"
+0000000000000,プロデューサー,（金メッキの錠前も砕けていた）,(Bersama gembok emas yang menempel padanya)
+0000000000000,プロデューサー,"人間にはガラクタに見えても
+カラスにとっては宝物なのかな","Bagi manusia itu mungkin terlihat seperti rongsokan, tapi
+mungkin sangat berharga bagi gagak."
+2021007040180,円香,"でも、撤去
+するんでしょ","Tapi itu akan dibongkar, kan?"
+0000000000000,プロデューサー,まあ……,Yah...
+2021007040190,円香,不衛生ですしね,"Itu tidak higienis, paling tidak."
+2021007040200,円香,カラスも自分で捨てたんだし,Gagaknya sendiri pun meninggalkannya.
+0000000000000,プロデューサー,"あれ、電話──
+はづきさんいないのか","Hmm, teleponnya mana──
+Hazuki-san tidak ada, ya."
+0000000000000,プロデューサー,うわ、しまった……,"Argh, sial..."
+0000000000000,プロデューサー,──はい！　大変お待たせいたしました──,──Halo! Maaf membuat Anda menunggu──
+0000000000000,プロデューサー,"……ああ、折返しありがとうございます！
+カラスの巣のことでご相談がございまして──","...Aah, terima kasih sudah menelepon balik!
+Iya, soal sarang gagak di dekat sini──"
+0000000000000,プロデューサー,（受話器を肩で挟みながら落ちたものを掻き集めると）,"(Sambil menjepit gagang telepon di antara telinga dan
+bahuku, aku memungut barang yang jatuh dari
+sarang itu)"
+0000000000000,プロデューサー,（その中に見慣れない小箱があった）,"(Di antara barang itu ada kotak kecil yang belum pernah kulihat
+sebelumnya)"
+0000000000000,プロデューサー,（いや……宝石箱？）,(Bukan... Ini kotak perhiasan?)
+0000000000000,プロデューサー,（蓋の小さな錠前も壊れてしまっていた）,"(Dan gembok kecil yang menempel di tutupnya juga
+pecah)"
+0000000000000,プロデューサー,"巣の真ん中あたり
+……ほら","Tepat di tengah sarang.
+...Lihat?"
+2021007040210,円香,"あれのこと……？
+木の実か何かでは","Benda itu...?
+Bukannya itu biji-bijian atau semacamnya."
+0000000000000,プロデューサー,"え、違うかな
+でも木の実にしてはしっかり丸いし……","Eh, mungkin bukan.
+Tapi bentuknya bulat sekali, kalau itu biji..."
+2021007040220,円香,"わかりません
+汚れすぎ","Tidak tahu.
+Terlalu kotor untuk dikenali."
+2021007040230,円香,"ていうか
+どうでもいい","Atau lebih tepatnya, itu tidak penting."
+0000000000000,プロデューサー,いやまあ……そうだな,"Hmm, bukan... Sebenarnya, kamu benar."
+2021007040240,円香,"あとはお一人で
+好きなだけ、童心に帰ってください","Juga, tolong kembali berpikir seperti anak kecil
+sendirian saja dan jangan libatkan aku."
+2021007040250,円香,……けほっ,...*batuk*
+0000000000000,プロデューサー,……その通りではあるんだけどさ,"...Kamu benar sekali, sih."
+0000000000000,プロデューサー,童心に帰るのは大人の特権だとも思うんだよなあ,"Kembali ke pikiran kekanak-kanakan begitu adalah hak istimewa
+orang dewasa."
+0000000000000,プロデューサー,"──ああ、もうこんな時間か
+相談窓口の電話番号は……","──Oh, sudah selarut ini.
+Berapa nomor loket konsultasi
+pemerintah itu tadi?"
+0000000000000,プロデューサー,あー…………,Ahー...
+0000000000000,プロデューサー,"落としたのは……これで全部──
+いや……","Itu semua... yang jatuh ya──
+Hmm..."
+0000000000000,プロデューサー,"なんだ……錠前？
+壊れているけど……","Apa ini... Gembok?
+Sepertinya rusak..."
+0000000000000,プロデューサー,あ、この小箱についていたのか,"Ah, ini menempel di kotak kecil ini, ya."
+0000000000000,プロデューサー,小箱というか……宝石箱……？,Atau lebih tepatnya... kotak perhiasan...?
+info,produce_events/202100704.json,,
+Translator,Mycstea,,

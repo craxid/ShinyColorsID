@@ -1,0 +1,86 @@
+id,name,text,trans
+2021014020010,円香,……,...
+2021014020020,円香,……はい,...Halo.
+0000000000000,大学の友人,"『あ、円香起きた？
+おはよ～』","『Ah, kamu sudah bangun, Madoka?
+Selamat pagi～』"
+2021014020030,円香,ん,Ya.
+0000000000000,大学の友人,"『聞いて～、私、徹夜でレポート書いてたんだけど
+送信がギリギリ間に合わなくって～！』","『Dengar～, aku begadang menulis laporan,
+tapi sepertinya aku tidak bisa tepat waktu mengumpulkannya～!』"
+2021014020040,円香,どんまい,Yang sabar ya.
+0000000000000,大学の友人,『ああ～～～ひどい～～～！』,『Ahhh～～～Kamu jahat sekali～～～!』
+0000000000000,テレビの音声,"『人気アイドルグループ、カフェイン♡のメンバーが
+卒業発表────』","『Anggota grup idol populer Caffeine♡, mengumumkan
+kelulusannya────』"
+0000000000000,大学の友人,"『え、うそ！
+カフェイン♡の人卒業するじゃん！』","『Eh, tidak mungkin!
+Anggota Caffeine♡ ada yang lulus!』"
+2021014020050,円香,ん,Ya.
+0000000000000,大学の友人,『ねえ知ってた？』,"『Hah, kamu dengar?』"
+2021014020060,円香,"今見てる
+同じの",Aku baru saja melihatnya di TV. Laporan yang sama.
+0000000000000,大学の友人,"『え～びっくりじゃない？
+人気あったのにね～』","『Eh～ Tidakkah kamu terkejut? Dan mereka begitu
+populer juga, ya～』"
+2021014020070,円香,……,...
+2021014020080,円香,"支度するから
+切るよ","Aku sedang bersiap pergi.
+Kututup teleponnya."
+0000000000000,大学の友人,『え～喋ってないと寝ちゃうよ～』,"『Eh～ Aku akan tertidur kalau kamu tutup, lho～』"
+2021014020090,円香,"徹夜明けのテンションお断り
+じゃあね、寝ても起こさないから","Aku tidak mau mengurusi energimu yang habis begadang.
+Sampai jumpa. Aku tidak akan membangunkanmu kalau kamu tertidur,"
+2021014020100,円香,遅れず来なね,Jadi pastikan kamu tidak terlambat.
+2021014020110,円香,……,...
+0000000000000,女性１,"知ってる？
+カフェイン♡がさ……","Hei, kamu dengar?
+Tentang Caffeine♡..."
+0000000000000,女性２,"あー
+ついにふたりだけになっちゃったね","Ahー
+Akhirnya tinggal dua anggota saja, ya."
+0000000000000,女性２,最初は４人もいたのに,"Iya, dan awalnya ada 4 anggota."
+0000000000000,女性１,"なんかさみしいね
+でも、仕方ないかなって思う","Rasanya agak sedih, ya.
+Tapi kurasa itu tak terhindarkan."
+0000000000000,女性１,"辞めちゃったってことは
+何か理由があったんだろうし","Jika dia berhenti, pasti ada alasannya."
+0000000000000,女性１,……私たちには知る由もないけどさ,...Meski kita tidak akan pernah tahu kenapa.
+0000000000000,女性２,"まあ……
+大変そうだよね",Yah... Pasti berat jadi idol.
+0000000000000,女性２,"……アイドル辞めたら
+一般人になるってことじゃん","...Dia juga akan kembali jadi orang biasa setelah
+berhenti, kan."
+0000000000000,女性１,"うん
+あの子とかどうしてるかなあ","Iya. Ngomong-ngomong jadi ingat. Aku penasaran apa
+yang terjadi dengan gadis itu."
+0000000000000,女性１,"なんとか……チル……
+……みたいなユニットの……あの、ほら……","Dari unit itu... sesuatu yang chill...
+......Yang itu, lho..."
+0000000000000,女性２,"ああ、もしかして……
+……────────────","Aah, ...Mungkin dia...
+...──────"
+2021014020120,円香,……,...
+2021014020130,円香,……,...
+2021014020140,円香,……,...
+0000000000000,プロデューサー,『２８３プロダクションライブ開催のお知らせ』,"『Pemberitahuan tentang
+diadakannya Live 283 Production』"
+2021014020150,円香,……,...
+2021014020160,円香,"……？
+まだ何か……","...?
+Masih ada lagi..."
+0000000000000,プロデューサー,『P.S.忘れ物はないか？』,『P.S. Apa kamu melupakan sesuatu di sini?』
+2021014020170,円香,……────,...───
+0000000000000,プロデューサー,そうだよな……,Benar...
+0000000000000,プロデューサー,痛い時に、掴まれって言ったって無理だよな,"Aku memintamu melakukan hal yang mustahil selagi kamu
+menanggung rasa sakit ini."
+0000000000000,プロデューサー,ごめん,Dan aku minta maaf.
+2021014020180,off,ほどほどで息をしている,Aku bernapas normal sekarang
+2021014020190,off,無難に,Tidak terengah
+2021014020200,off,過不足なく,"Tidak terlalu banyak, tidak terlalu sedikit"
+2021014020210,off,うつくしいもの、とは,"Hal yang indah itu,"
+2021014020220,off,程遠い場所で,"Sekarang jauh, jauh sekali."
+2021014020230,off,だから,Jadi
+2021014020240,off,私のことは,Kamu sebaiknya
+info,produce_events/202101402.json,,
+Translator,Mycstea,,

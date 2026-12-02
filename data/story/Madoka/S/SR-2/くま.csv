@@ -1,0 +1,108 @@
+id,name,text,trans
+3021006020010,円香,──え,--Hah?
+3021006020020,円香,"あの……
+多分、この荷物ではないと思うのですが……","Permisi...
+Kayaknya Anda memberikan paket yang salah ke saya..."
+3021006020030,円香,"もっと小さい箱じゃないかと
+中身、ストラップなので……","Kotaknya seharusnya lebih kecil,
+karena isinya boneka gantungan..."
+0000000000000,コンビニ店員,確認いたしますね,Biar saya cek.
+0000000000000,コンビニ店員,"恐れ入りますが、
+もう一度、スマホを見せてもらっても……","Mohon maaf.
+Boleh saya lihat ponsel Anda sekali lagi?"
+3021006020040,円香,はい,Ini.
+0000000000000,コンビニ店員,…………,......
+0000000000000,コンビニ店員,"引換番号は同じみたいですね……
+こちらお客様もご確認いただけますでしょうか","Kode pengambilannya sepertinya cocok.
+Ini, silakan Anda lihat sendiri."
+3021006020050,円香,"……
+同じですね","......
+Iya, kelihatannya benar."
+0000000000000,コンビニ店員,いかがしましょう……,"Lalu, bagaimana?"
+3021006020060,円香,"あ……はい、すみません
+大丈夫です","Ah... Iya, terima kasih.
+Saya ambil saja."
+3021006020070,円香,支払いはICカードでお願いします──,Bayarnya pakai kartu IC──?
+3021006020080,円香,…………,......
+3021006020090,円香,はあ………………,(Hah...)
+3021006020100,円香,やられた……,Yang bener saja...
+3021006020110,円香,これだから通販の写真は……,Makanya foto belanja online enggak bisa dipercaya...
+3021006020120,円香,"サイズ……書いてあったっけ……
+ああ……写真しか見てなかった……","Ukuran... memang tadi tertulis, ya...?
+Argh... Aku cuma lihat fotonya..."
+3021006020130,小糸,ま、円香ちゃん……？,M-Madoka-chan?
+3021006020140,円香,ん──……,Hmm──?
+3021006020150,小糸,ど、どうしたの？,A-Ada apa?
+3021006020160,円香,……別に,...Bukan apa-apa.
+3021006020170,円香,"事務所行くとこ
+小糸もでしょ、ミーティング","Cuma mau ke kantor.
+Kamu juga, kan? Buat rapat."
+3021006020180,小糸,う、うん……,I-Iya...
+3021006020190,円香,"じゃ、行こっか
+それともコンビニ寄る？","Jadi, kita berangkat?
+Atau kamu mau mampir minimarket dulu?"
+3021006020200,小糸,ううん、大丈夫……！,"Enggak, enggak usah...!"
+3021006020210,小糸,…………,......
+3021006020220,小糸,お、大きいぬいぐるみだね……！,B-Boneka yang besar...!
+3021006020230,円香,え？　ああ……,Hmm? Oh...
+3021006020240,円香,なんか間違って買ったみたい,Entah bagaimana aku salah beli.
+3021006020250,小糸,"え……！
+えへへ、円香ちゃんも間違ったりするんだ","Eh...? Ehehe, Madoka-chan juga bisa salah beli, ya."
+3021006020260,円香,……何それ,...Maksudnya apa itu?
+3021006020270,円香,"私はいらないから、
+もう捨てるしかないんだけど","Aku enggak membutuhkannya, dan pada akhirnya cuma akan
+kubuang, jadi..."
+3021006020280,円香,小糸、いる？,"Koito, kamu mau?"
+3021006020290,小糸,"えっと……
+その、ぬいぐるみ……？","Eh...?
+Maksudmu, bonekanya...?"
+3021006020300,円香,これ、小糸が持ってたのと同じでしょ,Ini sama dengan yang dulu kamu punya.
+3021006020310,小糸,"……？
+わ、わたし持ってたっけ……？","...?
+A-Aku dulu punya?"
+3021006020320,円香,"この間、話したやつ
+ずっとランドセルにつけてたあれ","Ingat, enggak?
+Yang selalu kamu pasang di ranselmu."
+3021006020330,円香,"ストラップじゃないけど
+もし小糸が好きなキャラクターなんだったら","Memang ini bukan gantungan, tapi...
+Kupikir mungkin saja, kalau kamu suka karakternya..."
+3021006020340,小糸,"それって……えっと……
+円香ちゃんからもらったストラップのこと？","Eh... Maksudmu boneka gantungan
+yang dulu kamu berikan ke aku?"
+3021006020350,小糸,あ、あれはこのキャラクターじゃないけど……,"I-Itu bukan karakter yang sama, kok..."
+3021006020360,円香,…………,......
+3021006020370,円香,……そうだっけ,"...Memang, ya?"
+3021006020380,小糸,"う、うん……！　円香ちゃんにもらったストラップは
+パンダのだったでしょ……！","I-Iya! Madoka-chan, yang itu panda...!"
+3021006020390,円香,"…………
+そうだったっけ……？","......
+Memang begitu, ya...?"
+3021006020400,円香,…………,......
+3021006020410,小糸,…………,......
+3021006020420,小糸,"わ、わたし……！
+もらおうかな……！",Aku... Aku ambil saja...!
+3021006020430,円香,"……いい、返品する
+それか適当にフリマにでも出す","...Enggak, akan kukembalikan saja, atau kujual di
+aplikasi jual beli."
+3021006020440,小糸,"え……！
+で、でも……","Eh...!
+T-Tapi..."
+3021006020450,円香,"こんなサイズじゃ、
+押し付けるのもちょっとね","Sebesar ini...
+Aku enggak enak memaksakannya ke kamu."
+3021006020460,小糸,"そ、そんなことない！
+もらうから……ちょうだい！","E-Enggak apa-apa!
+Aku ambil, kok...! Kumohon!"
+3021006020470,円香,……,......
+3021006020480,円香,本気？,Serius?
+3021006020490,小糸,うん……！,Iya...!
+3021006020500,小糸,わ……！,Wah...!
+3021006020510,円香,……小糸、それ持ったまま歩けないでしょ,"...Koito, kamu enggak bisa jalan kalau memegangnya seperti itu."
+3021006020520,小糸,"えへへ……！
+そうだね、大きくて前見えないけど……！","Ehehe...!
+Iya, besar banget sampai aku enggak bisa lihat ke depan...!"
+3021006020530,小糸,"このサイズなら、
+今度は無くさないと思う！","Dengan ukuran sebesar ini,
+kali ini aku pasti enggak akan menghilangkannya!"
+info,produce_events/302100602.json,,
+Translator,matcha,,

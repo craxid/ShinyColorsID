@@ -1,0 +1,129 @@
+id,name,text,trans
+0000000000000,MC,"『これが人生の分岐点！？』
+次はこちら──！","""Apakah ini titik balik hidupku!?""
+Lanjut ke pengakuan berikutnya──!"
+0000000000000,MC,『実は、アイドルを辞めようと思ってました』……！,"""Sebenarnya, aku sempat berpikir untuk berhenti jadi
+idol""......!"
+2021016020010,円香,……,......
+0000000000000,MC,"いや、これはええーっですね！
+誰ですか……！？","Wah, ini mengejutkan sekali!
+Nah, ini milik siapa......!?"
+0000000000000,アイドル,……はい、私です,"......Hai, itu punyaku."
+0000000000000,MC,えええ～～～っ！！？,Apaaa～～～!!?
+0000000000000,MC,"いやなんで？
+どういうこと！？","Tunggu, kenapa?
+Apa yang terjadi?"
+0000000000000,アイドル,"はい……いや、このままでいいのかな～って
+芸能界にいたら一回は考えませんか？","Iya...... Aku bertanya-tanya, apa benar tidak apa-apa
+terus seperti ini? Kalau kamu di dunia hiburan, pasti pernah
+kepikiran itu setidaknya sekali, kan?"
+0000000000000,MC,"んーそうかもね
+僕はあんまり考えたことなかったかなぁ","Hmmー Mungkin juga.
+Kalau aku sendiri tidak pernah kepikiran begitu."
+0000000000000,アイドル,"きっかけは結構前なんですけど
+同期でアイドルを辞めて留学した子がいて","Sebenarnya ini mulai sejak lama.
+Ada idol lain yang debutnya sekitar waktu yang sama denganku
+yang berhenti untuk belajar ke luar negeri..."
+0000000000000,アイドル,"その時、別の道に行くなら今なんだよなって考えて
+だんだん探す時間も限られてくるから","Dan aku berpikir, ""Kalau mau berganti jalan,
+harus sekarang."" Rasanya waktuku makin sempit
+untuk menemukan jawabannya."
+0000000000000,アイドル,それでちょっと……迷ってた時期もありましたね,Jadi ya... aku sempat cukup bimbang untuk beberapa waktu.
+0000000000000,MC,はぁ～そうだったんだ,Hah... Begitu rupanya.
+0000000000000,アイドル,"……樋口さんとか、そういうこと
+思ったことないですか？","......Kalau Anda bagaimana, Higuchi-san?
+Pernah punya pikiran seperti itu?"
+2021016020020,円香,え？,Eh?
+0000000000000,スタッフ,アドリブ入れてきましたね,"Mereka improvisasi, ya."
+0000000000000,ディレクター,いいと思うよ、そこ話題に絡ませたいと思ってたし,"Tidak apa-apa. Aku memang berniat mengarahkan obrolannya ke
+topik itu dari awal."
+0000000000000,プロデューサー,…………,............
+2021016020030,円香,……,......
+2021016020040,円香,"……確かに
+この道でいいのかと自問することはあります","......Jujur saja, aku pernah bertanya pada diriku sendiri apakah aku
+benar-benar baik-baik saja dengan jalan ini."
+2021016020050,円香,"人生は、選択の連続だって言いますよね
+迷いなく進める人は、そんなに多くないと思います","Katanya hidup itu rangkaian pilihan, kan?
+Tidak banyak orang yang bisa menjalani hidupnya
+tanpa keraguan."
+0000000000000,アイドル,そう……そうなんですよ,Itu...... Itu sangat benar.
+2021016020060,円香,"今ここにいる選択をしている間は
+一緒にやっていけたらと……同じアイドルとして","Jadi karena pilihan kita membawa kita ke sini, kurasa kita
+sebaiknya menjalaninya bersama sebaik mungkin.......
+sebagai sesama idol."
+0000000000000,アイドル,"そんなふうに言ってもらえるなんて……
+……え、ちょっとここでユニット組みます？","Wah, aku tidak menyangka akan menerima kata-kata sebaik itu......
+......Ehm, bagaimana kalau kita bentuk unit saja sekarang?"
+0000000000000,MC,なんでや！,"Wah, plot twist!"
+0000000000000,プロデューサー,あの時は焦ったよ,Itu tadi membuatku tegang.
+0000000000000,プロデューサー,"トークが踏み込みすぎるようなら
+俺が止めに入ろうかとも思ってた","Aku sudah siap menghentikan rekamannya kalau
+obrolannya jadi lebih personal."
+2021016020070,円香,あのくらい自分でどうにかできます,Sebatas itu bisa kuatasi sendiri.
+2021016020080,円香,"……ですから、スタジオの端でいちいち百面相するの
+やめてもらえますか","……Jadi tolong berhenti memasang wajah masam
+dari sudut studio."
+0000000000000,プロデューサー,そう見えてたのか……,"Aku kelihatan begitu, ya......"
+2021016020090,円香,変に勘繰られたら、あなたのせいですから,"Kalau orang jadi berpikir yang tidak-tidak,
+itu salahmu."
+0000000000000,プロデューサー,そうか、ごめん……気を付けるよ,"Begitu ya, maaf soal itu...... Aku akan lebih hati-hati."
+select,,似合ってるよ,"Itu terlihat
+bagus padamu"
+select,,うーん……,Hmmmm......
+select,,円香はどう思う？,"Bagaimana
+pendapatmu?"
+2021016020100,円香,"……まあ、当然ですよね
+プロが選んだものですから","......Ya, jelas.
+Itu dipilih oleh para profesional, lagipula."
+0000000000000,プロデューサー,はは、それもそうだな,"Haha, kamu benar soal itu."
+0000000000000,プロデューサー,"ウエディングドレスは新しい『始まり』を象徴してるって
+資料に書いてあって","Bahan produksinya bilang gaun pengantin
+seharusnya melambangkan ""permulaan""."
+0000000000000,プロデューサー,"今の円香にぴったりなんじゃないかって
+思ったんだ","Jadi kupikir pekerjaan ini pas sekali untukmu
+sekarang."
+2021016020110,円香,……おこがましい,......Lancangnya.
+0000000000000,プロデューサー,まあ、そう言わずに,"Ayolah, jangan begitu."
+0000000000000,プロデューサー,"どんなコンセプトビジュアルになるか
+楽しみにしてるよ","Kira-kira visual konsep akhirnya akan seperti apa.
+Aku sangat menantikannya."
+2021016020120,円香,……何？,......Apa?
+0000000000000,プロデューサー,"いや、まさかブライダルの仕事以外で
+ウエディングドレスを着ることになるなんてなぁって","Bukan apa-apa. Cuma membayangkan bahwa di luar pekerjaan,
+kamu suatu hari nanti benar-benar akan memakai
+gaun pengantin."
+2021016020130,円香,『始まり』を象徴しているとか,"Katanya itu melambangkan ""permulaan"", atau semacamnya."
+0000000000000,プロデューサー,『始まり』か……,"""Permulaan"", ya......"
+2021016020140,円香,……,......
+2021016020150,円香,見当違いですね,Kamu meleset jauh.
+0000000000000,プロデューサー,え,Eh?
+2021016020160,円香,……私と重ねているように見えたので,......Sepertinya kamu memproyeksikan itu padaku.
+0000000000000,プロデューサー,……そうかな……,......Begitukah......
+0000000000000,プロデューサー,"アイドルを選んでくれた円香にとっても
+新たな『始まり』になったら……なんて思ったんだけど","Kupikir karena kamu memilih untuk terus
+jadi idol...... ini mungkin ""permulaan"" baru juga
+untukmu."
+2021016020170,円香,そういうこと,"Sudah kubilang, proyeksi."
+2021016020180,円香,どう、とは？,"Apa, bagaimana pendapatku?"
+0000000000000,プロデューサー,ちょっとした雑談だよ,Cuma sesuatu yang muncul di obrolan ringan.
+0000000000000,プロデューサー,"そのウエディングドレスが決まるまで
+結構難航しただろ？","Katanya memilih gaun pengantinnya cukup
+memusingkan, ya?"
+0000000000000,プロデューサー,円香の意見も聞いてみたくて,Tim kreatifnya juga sempat meminta pendapatmu.
+2021016020190,円香,"……特に何も
+衣装は衣装ですから","......Aku tidak punya banyak komentar.
+Kostum ya kostum saja, lagipula."
+2021016020200,円香,"プロの方々がコンセプトに合うと判断したなら
+それが一番だと思いますが","Selama para profesional menganggapnya cocok dengan konsep, kurasa
+itu yang paling penting."
+0000000000000,プロデューサー,コンセプト……『始まり』か,"Konsepnya...... ""Permulaan"", ya."
+2021016020210,円香,"ウエディングドレスはあくまで象徴だとかで
+ラフさにこだわっているようでした","Gaun pengantin itu pada akhirnya cuma berfungsi sebagai simbol,
+jadi sepertinya mereka akhirnya fokus membuatnya
+terlihat lebih kasar."
+0000000000000,プロデューサー,"へぇ、俺も専門的なことはよく分からないけど……
+よく似合ってるよ","Hmm. Aku tidak paham banyak soal sisi teknisnya,
+tapi...... Itu terlihat bagus sekali padamu."
+2021016020220,円香,……それはどうも,"......Yah, baik sekali kamu bilang begitu."
+info,produce_events/202101602.json,,
+Translator,Mycstea,,
