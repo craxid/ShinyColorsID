@@ -1,0 +1,27 @@
+id,name,text,trans
+4020001000220010,透,"どう
+いけてる、今日？","Bagaimana.
+Kelihatan bagus? Hari ini."
+0000000000000,プロデューサー,（そうだな────）,(Pertanyaannya adalah──)
+select,,すごく素敵だ、透,"Luar biasa,
+Toru."
+select,,"自信がある顔
+してるぞ","Wajahmu menunjukkan
+kamu punya
+kepercayaan diri."
+select,,輝くばかりだ,"Benar-benar
+bersinar."
+4020001000220020,透,"え、何……
+やばいね","Eh? Wah...
+Berasa, ya."
+0000000000000,プロデューサー,（あ、いい顔になった）,"(Ah, dia tersenyum sekarang.)"
+4020001000220030,透,"ふふっ、うん
+あるよ","Fufu. Iya.
+Aku punya."
+0000000000000,プロデューサー,（よし、そのまま本番だ！）,"(Baik, bawa itu ke panggung utama!)"
+4020001000220040,透,"もう、いいって
+ほんとのこと言ってくれれば","Yah, cukuplah.
+Harusnya bilang yang sebenarnya saja."
+0000000000000,プロデューサー,（……っ、うまく言えなかった）,(──... Aku benar-benar salah mengatakannya...)
+info,produce_communication_cheers/402000100022.json,,
+Translator,Emelia,,

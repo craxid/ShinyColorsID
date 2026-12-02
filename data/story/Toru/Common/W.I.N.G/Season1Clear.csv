@@ -1,0 +1,24 @@
+id,name,text,trans
+0000000000000,プロデューサー,おーい、透！\n一次審査、通ったぞ！,"Heei, Toru!
+Kamu lolos audisi putaran pertama!"
+7020001010010,透,え、何？,"Eh, soal apa?"
+0000000000000,プロデューサー,いや、何って……,"Maksudmu, soal apa..."
+0000000000000,プロデューサー,『W.I.N.G.』の一次審査だ！\n──もうちょっと喜んでもいいんじゃないか？,"Putaran pertama W.I.N.G.!
+──Kamu boleh, lho, lebih senang dari itu?"
+7020001010020,透,あー……\nふふっ、嬉しい,"Ahh...
+Fufu, aku senang."
+0000000000000,プロデューサー,…………\nなんていうか、余裕だよなぁ,"...
+Kamu kelihatan tenang sekali, ya."
+7020001010030,透,そうかな,Begitukah?
+0000000000000,プロデューサー,ああ\n悪いことじゃないけど──,"Iya.
+Aku tidak bilang itu buruk atau apa, tapi──"
+0000000000000,プロデューサー,これはみんながパスできるものじゃないんだ\nちゃんと通過したことを受け止めて、頑張ってほしい,"Ini bukan sesuatu yang bisa dilewati semua orang, tahu. Aku ingin kamu benar-benar meresapi bahwa kamu berhasil, dan terus berusaha."
+7020001010040,透,じゃあ……うん、頑張る,"Kalau begitu... baiklah, aku akan berusaha."
+0000000000000,プロデューサー,──はい、何を頑張るんだっけ？,"──Oke, dan berusaha untuk apa, tepatnya?"
+7020001010050,透,──え？　あ……,──Eh? Ah...
+7020001010060,透,えっと、ウィ……\n『W.I.N.G.』……？,"Hmm, Wi...
+""W.I.N.G.""?"
+0000000000000,プロデューサー,……,...
+7020001010070,透,まかせて,Serahkan padaku.
+info,produce_events/702000101.json,,
+Translator,Emelia,,

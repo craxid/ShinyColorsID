@@ -1,0 +1,17 @@
+id,name,text,trans
+202000100110010,透,"──やっぱり、
+ちょっとアレだったよね今日","──Iya,
+hari ini aku agak tidak seperti biasanya, ya."
+202000100110020,透,"今週ボーカルレッスン
+入れてほしいな","Aku mau ambil Latihan Vocal minggu ini.
+Kalau boleh."
+select,,いいよ,Boleh.
+select,,ごめん,Maaf.
+202000100990010,透,"あ、いいの？
+ふふっ、ありがと","Oh, boleh?
+Heheh, makasih."
+202000100990020,透,"あ、うん。わかってたよ
+……ごめんね、急に","Ah, oke. Siap.
+...Maaf ya tiba-tiba."
+info,produce_communications_promises/20200010011.json,,
+Translator,,,

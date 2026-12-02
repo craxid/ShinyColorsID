@@ -1,0 +1,29 @@
+id,name,text,trans
+0000000000000,プロデューサー,透、お疲れ──,"Toru, kerja bagus──"
+6020001000210010,透,"──お疲れ、プロデューサー
+楽屋、挨拶行ってくるから","──Selamat bekerja, Produser.
+Aku akan ke belakang panggung untuk menyapa."
+0000000000000,プロデューサー,"え？
+お、おう……","Eh?
+O-oh, silakan..."
+6020001000210020,透,"……？
+さっき、司会者の反応よかったでしょ","...?
+Pembawa acara──reaksinya bagus kepadaku
+tadi, kan?"
+6020001000210030,透,"顔覚えてもらってるうちに
+もう一押し、アピール","Akan kupastikan dia mengingat wajahku.
+Satu dorongan terakhir. Memikat."
+0000000000000,プロデューサー,"……わかった！　行ってこい！
+──成長したなぁ、透……！","...Paham!　Silakan!
+──Kamu sudah berkembang, ya, Toru...!"
+6020001000210040,透,"──ねぇ
+あのおじさんの控室ってどこだっけ？","──Ne.
+Eh, ruang tunggu pria itu di mana, ya?"
+0000000000000,プロデューサー,"こら透──
+ちゃんと名前で呼ぶ！","Hei, Toru──
+Panggil dia dengan namanya dengan benar!"
+6020001000210050,透,あ、うん……,Ah. Iya...
+6020001000210060,透,名前、忘れちゃったからさ,"Bukan, iya──aku agak lupa
+namanya."
+info,produce_communication_televisions/602000100021.json,,
+Translator,Emelia,,

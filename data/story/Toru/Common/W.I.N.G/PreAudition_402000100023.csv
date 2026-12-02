@@ -1,0 +1,27 @@
+id,name,text,trans
+4020001000230010,透,"なんか言って
+言ってほしい、プロデューサー","Katakan sesuatu.
+Apa saja. Aku mau, Produser."
+0000000000000,プロデューサー,（……透────）,(...Toru──)
+select,,"ひとりじゃないぞ
+俺も一緒だ","Kamu tidak sendirian.
+Aku akan ada di sana
+bersamamu."
+select,,頑張れ,Semangat.
+select,,"信じてくれ
+透のこと","Percayalah pada
+dirimu, Toru."
+4020001000230020,透,"……ふふっ
+やばい、刺さる、それ","...Fufu.
+Waduh. Kena di hati. Langsung tembus itu."
+0000000000000,プロデューサー,（よかった。安心してくれたかな）,(Fuh. Sepertinya dia dapat sedikit ketenangan.)
+4020001000230030,透,"……うん
+それしかないよね","...Iya.
+Tidak ada selain itu, kan."
+0000000000000,プロデューサー,（よし、その感じだ）,"(Baik, seperti itu.)"
+4020001000230040,透,"ふふっ
+セリフっぽいよ","Fufu.
+Itu persis dialog, tahu."
+0000000000000,プロデューサー,（あんまり伝わらないか……？）,"(Tidak tersampaikan, mungkin...?)"
+info,produce_communication_cheers/402000100023.json,,
+Translator,Emelia,,

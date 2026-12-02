@@ -1,0 +1,27 @@
+id,name,text,trans
+0000000000000,プロデューサー,"透、お疲れ様
+なんていうか……堂々としてたよ","Toru, kerja bagus di sana.
+Rasanya... apa ya kata yang tepat? Kamu megah."
+6020001000110010,透,ふふっ、ありがと,Fufu. Terima kasih.
+0000000000000,プロデューサー,"いや、うん……
+半分は褒めてるんだけど──","Ehm, iya...
+Yah, pujian itu setengah dari yang ingin kukatakan──"
+0000000000000,プロデューサー,"カメラに抜かれた時に
+ぼんやりしてるのは、ちょっとな","Saat kamu tertangkap kamera, kamu terlihat
+seperti──pikiranmu di tempat lain, semacam itu."
+6020001000110020,透,あー、うん,Ahh. Iya.
+0000000000000,プロデューサー,"今日はさ、ウケてたから問題ないけど
+ピリッとしちゃうこともあるからな？","Hari ini mereka menyukainya, jadi tidak masalah, tapi
+ada juga saat hal seperti itu menggantung di
+udara, kan?"
+6020001000110030,透,"うん
+まぁ、ぼんやりしてたっていうか……","Iya.
+Meski──""pikiran di tempat lain""..."
+0000000000000,プロデューサー,ん？,Hm?
+6020001000110040,透,考え事してたんだけどね,"Aku hanya punya hal-hal yang kupikirkan, sungguh."
+0000000000000,プロデューサー,"……はは
+見た目はそんなに変わらないからな？","...Haha.
+Dari luar tidak terlihat jauh berbeda,
+tahu?"
+info,produce_communication_televisions/602000100011.json,,
+Translator,Emelia,,

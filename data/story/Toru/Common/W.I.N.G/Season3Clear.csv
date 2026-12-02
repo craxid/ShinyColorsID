@@ -1,0 +1,26 @@
+id,name,text,trans
+0000000000000,プロデューサー,透……！\n通過だ！　三次審査も通ったぞ！,"Toru...!
+Lulus!　Kamu lulus putaran ketiga!"
+7020001050010,透,え……,Eh...?
+7020001050020,透,うそ,Bohong.
+0000000000000,プロデューサー,嘘ついても仕方ないだろ！\n──ははっ、嬉しそうじゃないか,"Buat apa aku berbohong!
+──Haha, kamu kelihatan senang sekali, ya?"
+7020001050030,透,うん。ふふっ,Iya. Fufu.
+0000000000000,プロデューサー,珍しいな\nなんか、すごくいい顔してるよ,"Jarang sekali.
+Wajahmu sekarang ini, seperti, bagus sekali."
+7020001050040,透,ふふふっ、しつこいよ\nうん,"Fufufu. Gigih sekali.
+Iya."
+7020001050050,透,──ていうか、わかってくれてるじゃん,"──Ngomong-ngomong, kamu paham sekarang, kan."
+0000000000000,プロデューサー,え？,Eh?
+7020001050060,透,『通過できて嬉しい』って……\nせっかく書こうと思ったのに、日誌,"""Senang bisa lulus""...
+Padahal aku baru mau menulis itu. Di jurnal."
+0000000000000,プロデューサー,あぁ、そりゃあ──,"Ah, yah, maksudku──"
+0000000000000,プロデューサー,その顔見て『嬉しい』ってわからなかったら\nプロデューサー失格だよ,"Kalau aku melihat wajah itu dan tidak bisa membayangkan ""kamu senang"", aku tidak pantas lagi jadi produser."
+7020001050070,透,まぁ……うん\nちゃんと書くから。どんなふうに嬉しいかってこと,"Ya... iya.
+Aku janji akan menulisnya dengan benar. Tentang bagaimana aku senang, dengan cara seperti apa."
+0000000000000,プロデューサー,……\n透……──,"...
+Toru...──"
+7020001050080,透,──って言いたいんでしょ、プロデューサー？,"──Itu yang mau kamu katakan kepadaku, kan, Produser?"
+7020001050090,透,わかってる,Aku paham.
+info,produce_events/702000105.json,,
+Translator,Emelia,,
