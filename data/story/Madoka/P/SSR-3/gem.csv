@@ -1,0 +1,83 @@
+id,name,text,trans
+0000000000000,プロデューサー,喉の調子はどうだ？,Bagaimana tenggorokanmu?
+2021007110010,円香,"大丈夫です
+ご心配おかけしました","Sudah baik-baik saja.
+Maaf sudah membuat khawatir."
+0000000000000,プロデューサー,よかった,Syukurlah.
+0000000000000,プロデューサー,でもしばらくは慣らし運転で,Kurasa sebaiknya kamu kembali beraktivitas pelan-pelan dulu.
+0000000000000,プロデューサー,歌のレッスンもあと少し休もう,"Sebaiknya kamu tetap menunda Latihan vokal sedikit
+lebih lama."
+2021007110020,円香,そう言われると,"Kalau kamu bilang begitu, aku justru makin ingin bernyanyi,"
+2021007110030,円香,歌いたくなりますが,tahu.
+2021007110040,円香,…………,*tarik napas* *hembus napas*
+2021007110050,円香,────………………,*bersenandung*
+0000000000000,プロデューサー,"ああ……！
+これ、円香のだったのか","Oh...!
+Jadi ini memang milikmu."
+2021007110060,円香,"……
+鍵は……","*hela napas*
+Kuncinya kenapa...?"
+0000000000000,プロデューサー,"それが落とした時に壊してしまって……
+本当に申し訳ない","Kuncinya rusak waktu kotaknya jatuh...
+Aku benar-benar minta maaf."
+0000000000000,プロデューサー,一応、蓋が開かないように持ち上げたから,"Tapi aku memastikan tutupnya tidak terbuka saat
+membawanya."
+2021007110070,円香,……どういうことですか,...Kenapa begitu.
+0000000000000,プロデューサー,"宝石箱だろう
+きっと大切なものが入っていると思ったんだ","Ini kotak perhiasan, kan?
+Kupikir pasti ada sesuatu yang berharga di dalamnya."
+2021007110080,円香,"中身を見ないようにって？
+別に……","Jadi kamu memastikan untuk tidak melihat isinya?
+Tidak perlu begitu..."
+2021007110090,円香,"ほら、やっぱり
+何も入ってない","Lihat, memang tidak ada apa-apa di dalamnya sejak awal."
+2021007110100,円香,"この間、部屋を片付けた時に出てきたんです
+クローゼットの奥に落ちていて……","Aku menemukannya waktu beres-beres tempo hari.
+Terkubur di bagian belakang lemariku..."
+2021007110110,円香,"そんな物の中に、
+私が何か入れっぱなしにするわけないと思っていました","Melihat semua barangku yang lain, aku memang tidak
+punya sesuatu yang ingin kusimpan di dalamnya."
+2021007110120,円香,"ここのダンボールって、
+倉庫を片付けた時のゴミですよね","Ini, kardus ini isinya barang dari
+gudang yang mau kamu buang."
+2021007110130,円香,一緒に捨てておいてください,"Tolong buang saja bersama sampah lainnya di
+sana."
+2021007110140,円香,けほっ……こほ…………,"*batuk*... *batuk*...
+"
+2021007110150,円香,────………………,*bersenandung*
+0000000000000,プロデューサー,"…………
+本当に何も…………",Apa benar-benar... 
+0000000000000,プロデューサー,入っていないのか……？,...tidak ada apa-apa di dalamnya?
+0000000000000,プロデューサー,ん……？,Hah...?
+0000000000000,プロデューサー,"ああ……
+この宝石箱──","Ah...
+Ini bukan sekadar kotak perhiasan──"
+2021007110160,円香,────………………,*bersenandung*
+2021007110170,円香,…………あーーーーー…………,"*bersenandung*
+Aaaaaah..."
+0000000000000,プロデューサー,……あーあ、まだ歌わないようにって言ったのに,"...Ya ampun, padahal baru saja kubilang jangan bernyanyi dulu."
+0000000000000,プロデューサー,"いつも冷静で分別がつく──
+そういう円香らしくないな","Madoka biasanya tenang dan penuh pertimbangan.
+Ini tidak seperti dia."
+2021007110180,円香,あーーーーー…………,Aaaaaah...
+2021007110190,プロデューサー,きれいな音じゃない,"Suaranya tidak jernih.
+(Aku tidak bisa bernyanyi dengan jernih.)"
+2021007110200,プロデューサー,いつもとは違う,"Berbeda dari biasanya.
+(Semuanya salah.)"
+2021007110210,プロデューサー,だけど、この音だ,"Tapi, itulah suaranya.
+(Ini bukan suara yang kuinginkan.)"
+2021007110220,プロデューサー,とても荒くて、単純で、野性的で,"Suara yang sangat kasar, sederhana, dan liar.
+(Seharusnya suaranya lebih indah, kompleks, dan
+halus.)"
+2021007110230,プロデューサー,豊かな音があるじゃないか,"Suaranya punya kedalaman seperti itu, ya.
+(Aku harus membuat suaraku lebih ringan.)"
+2021007110240,プロデューサー,まるで,"Rasanya seolah,
+(Ini harus lebih seperti,)"
+2021007110250,プロデューサー,魂を削り出すように,"Terukir langsung dari jiwanya,
+(Aku mengukirnya langsung dari jiwaku,)"
+2021007110260,プロデューサー,美しく,"Untuk menciptakan sesuatu yang indah.
+(Untuk menciptakan sesuatu yang indah.)"
+0000000000000,プロデューサー,今日、確信した,"Hari ini, aku yakin bisa mengatakan ini."
+0000000000000,プロデューサー,樋口円香には激情がある,Ada gairah yang menyala di dalam diri Higuchi Madoka.
+info,produce_events/202100711.json,,
+Translator,"Belvera, Mycstea",,

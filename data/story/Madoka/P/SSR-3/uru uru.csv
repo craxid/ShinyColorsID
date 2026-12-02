@@ -1,0 +1,113 @@
+id,name,text,trans
+2021007030010,円香,技術,Teknik.
+2021007030020,円香,"いかに涙を誘う曲であっても、
+泣きながらステージに立つわけではない","Meski sebuah lagu bisa menggerakkan orang sampai menangis, itu tidak
+berarti penampilnya akan menangis di atas panggung."
+2021007030030,円香,譜面に合わせた緩急、強弱──,Menyesuaikan tempo dan kekuatan dengan partitur──
+2021007030040,円香,"演奏する者の内面ではなく技術こそが
+観客に楽しさや悲しさをもたらすのだと","Bukan isi hati musisinya, tapi
+tekniknyalah yang membangkitkan emosi penonton."
+2021007030050,円香,"そう言っていましたよ
+どこかの有名な演奏家が",Begitu kata seorang musisi terkenal di suatu tempat.
+2021007030060,円香,私も同感です,Aku sependapat.
+0000000000000,プロデューサー,なるほど、つまり──,"Begitu ya, artinya──"
+0000000000000,プロデューサー,"今日のコンサートで
+俺がうるっとしたのは不可抗力であると","Berkaca-kaca di konser malam ini adalah
+sesuatu yang tidak bisa kutahan, kurasa."
+2021007030070,円香,うるっと？,Berkaca-kaca?
+0000000000000,プロデューサー,……まあ、多少ハンカチを使う程度にうるっと,"...Yah, aku menyekanya sesekali dengan
+saputanganku."
+2021007030080,円香,はい,Begitu ya.
+0000000000000,プロデューサー,………………,.........
+2021007030090,円香,……何,...Apa.
+0000000000000,プロデューサー,うーん……,Bukan...
+0000000000000,プロデューサー,"てっきり『ミスター・泣き虫』とか
+言われるだろうと思っていたから意外で……","Cuma terkejut. Kupikir kamu pasti akan memanggilku
+""Tuan Cengeng"" atau semacamnya..."
+2021007030100,円香,残念でしたね,Sayang sekali untukmu.
+0000000000000,プロデューサー,残念だ,Iya.
+0000000000000,プロデューサー,いや、残念じゃないが……！,"Hmm, sebenarnya itu tidak buruk...!"
+2021007030110,円香,…………,......
+0000000000000,プロデューサー,ともかく────,Ngomong-ngomong────
+0000000000000,プロデューサー,"素晴らしいコンサートだったな
+本当に美しい演奏だった","Konsernya hebat, ya.
+Pertunjukan yang benar-benar indah."
+2021007030120,円香,…………,......
+2021007030130,円香,──……,──...
+2021007030140,円香,──…………,──......
+2021007030150,円香,ん……,Hm...
+0000000000000,プロデューサー,"悪い、止めたくはなかったんだけど
+そろそろ終わりの時間だ","Maaf, aku tahu kamu tidak ingin berhenti, tapi sudah hampir
+waktunya."
+2021007030160,円香,すみません、すぐに出ます,Maaf. Aku segera keluar.
+0000000000000,プロデューサー,"ああ
+ありがとう","Aah, terima kasih."
+0000000000000,プロデューサー,最近、ずっと同じ部分を練習してるな,"Akhir-akhir ini kamu berlatih bagian yang sama terus,
+ya."
+0000000000000,プロデューサー,そこを重点的にと指導を受けたのか？,Kamu diminta fokus pada bagian itu?
+2021007030170,円香,いえ、特には,"Tidak, tidak juga."
+2021007030180,円香,……,...
+2021007030190,円香,んん…………,*berdehem*......
+select,,納得いかない？,"Kamu terdengar belum
+yakin?"
+select,,喉、痛めてないか,"Tenggorokanmu
+sakit?"
+select,,きれいに歌えていたよ,"Kamu menyanyikannya
+dengan sangat baik
+kok"
+2021007030200,円香,…………,......
+2021007030210,円香,"……トレーナーさんにも評価いただいていますし、
+求められているレベルには達しているかと","...Pelatih memang mengevaluasinya dan bilang aku sudah
+tampil sesuai standar yang diminta."
+0000000000000,プロデューサー,ああ、俺もそう思う,"Iya, kurasa juga begitu."
+0000000000000,プロデューサー,だけど円香にとっては違うんだろう？,"Tapi menurutmu tidak, kan?"
+0000000000000,円香,…………,......
+2021007030230,円香,私にとって、ではなく……,Ini bukan pendapat pribadi...
+2021007030240,円香,"違うものは……
+違う……","Tapi yang salah...
+ya tetap salah..."
+2021007030250,円香,まあ、知りませんが,"Meski, aku tidak benar-benar tahu..."
+0000000000000,プロデューサー,（まるで……）,(Rasanya seolah...)
+0000000000000,プロデューサー,（正解があるかのように言うんだな）,(Dia bicara seolah ada jawaban yang benar)
+0000000000000,プロデューサー,（世界にたったひとつの正解が）,(Dan hanya ada satu jawaban benar di dunia)
+2021007030260,円香,"……まあ、そうかもしれませんね
+軽く休ませておきます","...Hmm, mungkin kamu benar.
+Akan kuistirahatkan sebentar."
+0000000000000,プロデューサー,"ああ、円香にとっては喉が楽器なんだ
+しっかりメンテナンスしてやってくれ","Iya, tenggorokan itu seperti alat musik bagimu,
+kan. Tolong rawat baik-baik."
+2021007030270,円香,歌は喉を使うだけではありません,Bernyanyi bukan cuma soal memakai tenggorokan.
+0000000000000,プロデューサー,"あ……そうだな
+それは確かに……",Ah... Memang jauh lebih dari itu...
+2021007030280,円香,"……歌について学ぶほど
+必要なのは技術なのだと思います","...Semakin aku belajar tentang bernyanyi, semakin aku sadar
+bahwa teknik itu penting."
+2021007030290,円香,精巧な技術がなくてはならない,Teknik yang canggih.
+2021007030300,円香,"感動も陶酔も、
+自由で伸びやかに見せるのも技術","Menggerakkan dan memabukkan, bahkan bisa bernyanyi
+dengan bebas dan santai; semuanya adalah teknik."
+2021007030310,円香,なんて、語るにはおこがましいレベルですが,"Yah, bagiku mengatakan itu agak lancang,
+tapi..."
+0000000000000,プロデューサー,（歌の技術を求めながら）,(Dalam mengejar teknik bernyanyi)
+0000000000000,プロデューサー,（丁寧に扱うべき喉を痛めることには）,"(Tenggorokan yang seharusnya dirawat dengan hati-hati
+malah akhirnya terluka)"
+0000000000000,プロデューサー,（何か、少しだけ違和感があった）,(Ada sesuatu yang terasa janggal dari itu)
+2021007030320,円香,……そうですか,...Begitu ya.
+0000000000000,プロデューサー,"……いや、すまん
+そういうことじゃないよな","...Tidak, maaf.
+Bukan begitu, kan."
+0000000000000,プロデューサー,"美しく歌えていればいいわけじゃないんだな
+円香にとっては","Bagimu, ini bukan cuma soal bisa menyanyikan lagu
+dengan indah, kan?"
+2021007030330,円香,……え？,...Eh?
+0000000000000,プロデューサー,……あれ？,...Hah?
+0000000000000,円香,…………,......
+2021007030350,円香,"そもそも美しくありません
+私にとっては","Itu tidak indah.
+Setidaknya bagiku."
+0000000000000,プロデューサー,…………,......
+0000000000000,プロデューサー,（決しておだてたわけではなかったが──）,(Padahal aku tidak berusaha menyanjung──)
+0000000000000,プロデューサー,（円香には見えているんだろうか）,(Kira-kira Madoka bisa melihatnya tidak)
+0000000000000,プロデューサー,（本当に美しいものが）,(Sesuatu yang benar-benar indah.)
+info,produce_events/202100703.json,,
+Translator,,,
