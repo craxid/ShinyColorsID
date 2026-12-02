@@ -1,0 +1,165 @@
+id,name,text,trans
+0000000000000,プロデューサー,──てことで,──Begitulah.
+2020004040010,透,……うん,...Iya.
+0000000000000,プロデューサー,"個人レッスン増やすけど、勉強とのバランスもとりたい
+だから、きつそうだと思ったら相談すること","Latihan individumu akan ditambah, di samping
+menyeimbangkan studimu, tentu saja. Beri tahu aku kalau
+itu terlalu berat atau apa pun."
+2020004040020,透,……ん,...Hmm.
+0000000000000,プロデューサー,──携帯、置いてくれていいんだぞ？,"──Tidak ada salahnya menaruh HP-mu
+sebentar saja, tahu?"
+2020004040030,透,はーい、ごめん────,"Iyaa, maaf────"
+2020004040040,透,"──なんか来てて
+樋口から","──Ada pesan masuk.
+Dari Higuchi.
+"
+0000000000000,プロデューサー,"あぁ……同じ件かもしれない
+全体レッスンの日程も、合わせて調整するからさ","Ah... Mungkin soal yang baru kita bahas.
+Jadwal latihan kelompokmu juga sedang disesuaikan,
+soalnya."
+2020004040050,透,"そっか
+うん、話はわかったよ","Oh begitu.
+Oke, aku mengerti.
+"
+0000000000000,プロデューサー,"よし、じゃそれ飲んだら出よう
+──会計してくる","Baiklah, kita pergi setelah kamu menghabiskan
+minuman itu.
+──Aku bayar tagihannya."
+2020004040060,透,──え……,──Eh...
+0000000000000,プロデューサー,ん？,Hm?
+2020004040070,透,"あ……
+今日もいいの？","Ah...
+Hari ini juga boleh?"
+2020004040080,透,なんかさ、いつも奢ってもらってない？,"Kayak, rasanya aku selalu ditraktir,
+tahu?"
+0000000000000,プロデューサー,"えっ、いや……
+これ経費だからさ","Eh, tidak...
+Ini biaya kantor, sih."
+2020004040090,透,"……え、うん
+経費かもだけど──","...Eh, iya.
+Mungkin ini biaya kantor, tapi──"
+2020004040100,透,毎回、奢ってもらってるじゃん,Aku selalu yang ditraktir.
+0000000000000,プロデューサー,"……うん
+だから、奢るっていうか……──","...Iya.
+Seperti kubilang, daripada traktiran, ini lebih seperti...──"
+0000000000000,プロデューサー,道端で打ち合わせするわけにもいかないし……,"Kita tidak bisa rapat di tengah
+jalan, kan..."
+0000000000000,プロデューサー,"ごはん時だったら、
+大事なアイドルのお腹空かせとくわけにもいかない","Dan kalau sudah dekat waktu makan,
+kita tidak bisa membiarkan idol berharga kita
+kelaparan."
+2020004040110,透,あー……,Ah...
+0000000000000,プロデューサー,な？,Kan?
+2020004040120,透,アイドルか……,Idol ya...
+2020004040130,透,──奢ってもらってるって感じなんだ、なんか,"──Rasanya kamu selalu mentraktirku,
+soalnya."
+0000000000000,プロデューサー,"……？
+そうなのか","...?
+Begitukah?"
+2020004040140,透,"今日私のやったこと、
+釣り合わないなって──","Rasanya tidak sebanding dengan
+yang kulakukan hari ini──"
+2020004040150,透,『さっぱりおろしハンバーグとカキフライ膳』に,"Dengan 『Paket Hamburg Parutan Lobak Segar
+dan Tiram Goreng』 yang kumakan."
+0000000000000,プロデューサー,────いや……,────Bukan...
+2020004040160,透,"うん
+まぁちょっと……","Iya.
+Yah, pokoknya..."
+2020004040170,透,ここはワリカンで,Hari ini kita patungan saja.
+0000000000000,プロデューサー,"……っ
+透…………！？","...
+Toru......?!"
+select,,待ってくれ……！,Tunggu...!
+select,,気にしないでくれ！,"Jangan dipikirkan
+!"
+select,,だ、ダメだ……！,T-Tidak boleh...!
+0000000000000,プロデューサー,"いや、その……
+透の気持ちも、確かになって思うんだけどさ","Yah, emm...
+Aku mengerti perasaan Toru soal ini."
+0000000000000,プロデューサー,"けど、じゃあワリカンが正しいかっていうと
+そうとも思えない","Tapi, bukan berarti patungan
+adalah jawaban yang benar."
+2020004040180,透,……そうなの？,...Begitukah?
+0000000000000,プロデューサー,"うん。透と俺が個人的に遊びに来たっていうんなら
+奢ったり奢られたり、ワリカンしたりっていうのもいいけど","Iya. Boleh saja saling mentraktir, atau patungan
+kalau kita pergi bersenang-senang
+di luar kerja."
+0000000000000,プロデューサー,今は、仕事の時間だからさ,"Tapi, sekarang ini waktu kerja."
+2020004040190,透,あー……うん,Ah... Iya.
+2020004040200,透,だから、仕事できてないなって,"Itulah kenapa kubilang, aku tidak melakukan pekerjaan apa pun."
+0000000000000,プロデューサー,"ははっ、そんなことないぞ
+今日はちゃんと話を聞くのが仕事","Haha. Itu tidak benar.
+Hari ini kamu mengikuti rapat kita.
+Itu sudah cukup banyak pekerjaan."
+0000000000000,プロデューサー,"だから、レッスンの件わかってくれたならお疲れ様だ！
+1,373円、払わせてくれ","Kalau kamu sudah mengerti yang kujelaskan soal
+latihan tadi, berarti pekerjaanmu bagus!
+Jadi, biarkan aku membayar 1.373 yen ini."
+2020004040210,透,"そっか
+────うん。わかった","Oh begitu.
+────Iya. Baiklah.
+"
+2020004040220,透,じゃ、今度はワリカンね,"Kalau begitu, lain kali kita patungan ya."
+0000000000000,プロデューサー,……ん？,...Hm?
+2020004040230,透,ふふっ,Fufu.
+2020004040240,透,ね,Oke?
+2020004040250,透,"……え
+でも、気にするし","...Eh.
+Tapi, aku peduli sih."
+0000000000000,プロデューサー,あぁ……なんて言ったらいいかな──,Ah... Bagaimana mengatakannya ya──
+2020004040260,透,ていうか、奢れなくてすみません,"Ngomong-ngomong, maaf aku tidak bisa mentraktir."
+0000000000000,プロデューサー,"……っ
+だから────","...
+Seperti kubilang────
+"
+0000000000000,プロデューサー,"──うん、それじゃ
+気にしてくれ","──Iya, kalau begitu
+pedulikan saja."
+2020004040270,透,え？,Eh?
+0000000000000,プロデューサー,"……ええと、代金のこと気にしてもらう
+それで、次のレッスンで今日の分を返してもらいたい","...Emm, kamu khawatir soal tagihannya, kan?
+Kalau begitu, kamu bisa membalasnya di latihanmu."
+0000000000000,プロデューサー,"『さっぱりおろしハンバーグとカキフライ膳』分のカロリー
+しっかり消費して、頑張ってくれ！","Yaitu, sejumlah kalori dari
+『Paket Hamburg Parutan Lobak Segar
+dan Tiram Goreng』-mu. Semangat!!"
+2020004040280,透,──あー……,──Ah...
+2020004040290,透,"ふふっ
+そっか、うん","Fufu.
+Oh begitu. Baiklah.
+"
+2020004040300,透,……899キロカロリー,...899 kilokalori.
+2020004040310,透,結構、大変かも,Ini... bakal berat.
+2020004040320,透,────え,────Eh.
+0000000000000,プロデューサー,"あ……すまん
+その────","Ah... Maaf.
+Itu────"
+0000000000000,プロデューサー,"透の気持ち、すごく嬉しいよ
+仕事できちんと成果を上げなきゃって思ってくれてるんだな","Aku sangat senang kamu berpikir begitu, Toru.
+Bahwa imbalan datang bersama pekerjaan yang dilakukan."
+2020004040330,透,"え、うん
+……わかんないけど","Eh, iya.
+... Aku tidak tahu soal itu."
+0000000000000,プロデューサー,"いや、嬉しい
+でも──","Tetap saja, aku senang.
+Tapi──"
+0000000000000,プロデューサー,"ワリカンすればそれで終わりってふうには
+したくないんだ","Aku tidak ingin semuanya selesai hanya
+dengan 『patungan』."
+2020004040340,透,…………,......
+0000000000000,プロデューサー,"うん。俺は、お金とかごはんとか
+そういうもので透とつながってるとは、思ってないからさ","Iya. Hal-hal seperti uang atau makanan.
+Aku tidak ingin itu menjadi hal yang penting
+di antara kita."
+0000000000000,プロデューサー,"だから、いいんだ
+透がそうやって、頑張ろうって思ってくれてるなら","Jadi, tidak apa-apa.
+Selama Toru terus percaya untuk bekerja keras
+demi tujuannya seperti itu."
+2020004040350,透,"……そっか
+ふふっ、大丈夫","...Oh begitu.
+Fufu, jangan khawatir."
+2020004040360,透,"カキフライとハンバーグ以上のつながりだから
+私たち","Ikatan kita lebih dari sekadar
+tiram goreng dan hamburger."
+info,produce_events/202000404.json,,
+Translator,OrangeKabocha,,

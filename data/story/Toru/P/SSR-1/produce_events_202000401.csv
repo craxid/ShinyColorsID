@@ -1,0 +1,147 @@
+id,name,text,trans
+2020004010010,透,んー……,Hmm...
+2020004010020,透,いっぱい寝る……,Tidur yang banyak...
+0000000000000,プロデューサー,──なるほど,──Oh begitu.
+2020004010030,透,映画とか観る……,Nonton film dan semacamnya...
+0000000000000,プロデューサー,──まぁ……うん,──Yah... iya.
+2020004010040,透,……あ、ブラウス欲しい,"...Ah, aku ingin blus."
+0000000000000,プロデューサー,うん…………,Baik...
+0000000000000,プロデューサー,"……質問の内容、
+『一生のうちにやりたい10のこと』だぞ？","...Isi pertanyaannya itu
+『10 Hal yang Ingin Dilakukan Semasa Hidup』, tahu?"
+0000000000000,プロデューサー,"そりゃ、小さいアンケート記事だけど──
+なんかもうちょっと、ないかな","Memang ini cuma artikel kuesioner kecil,
+tapi──
+masa tidak ada yang sedikit... lebih? Mungkin."
+2020004010050,透,──え、ダメ？,──Eh? Tidak boleh?
+0000000000000,プロデューサー,"いや、ダメじゃないんだけど
+なんていうか────","Bukannya tidak boleh, tapi...
+Bagaimana mengatakannya──"
+2020004010060,透,じゃあ、プロデューサーは？,"Kalau begitu, Produser bagaimana?"
+0000000000000,プロデューサー,え？,Eh?
+2020004010070,透,『一生のうちにやりたい10のこと』,『10 Hal yang Ingin Dilakukan Semasa Hidup』.
+0000000000000,プロデューサー,"……
+そりゃ……","...
+Hmm..."
+0000000000000,プロデューサー,"うーん……
+いや、えっとな────","Hmm...
+Yah, bukan, begini──"
+2020004010080,透,難しくない？,Susah ya?
+0000000000000,プロデューサー,──……うん,──...iya.
+0000000000000,プロデューサー,"あらためて聞かれると、確かになぁ
+普段思ってても出てこないっていうか……","Kalau ditanya langsung begini, memang iya sih,
+memang... bukannya hal yang terpikirkan
+sehari-hari, atau..."
+2020004010090,透,──あ、それ飲みたい,"──Ah, aku ingin mencoba itu."
+0000000000000,プロデューサー,"ん？
+……あぁ、飲むか？　アイスコーヒー","Hm?
+...Oh, mau minum? Es kopi."
+2020004010100,透,うん,Iya.
+2020004010110,透,──『アイスコーヒー飲みたい』,──『Aku ingin minum es kopi.』
+0000000000000,プロデューサー,"ははっ、だから透
+『一生のうちにやりたいこと』だからな？","Haha, ayolah, Toru.
+Ini 『Hal yang Ingin Dilakukan Semasa Hidup』, tahu?"
+2020004010120,透,──でも、埋まらないし,──Tapi tidak akan terisi kalau begini.
+0000000000000,プロデューサー,それ、今やりたいことじゃないか,"Itu semua hal yang ingin kamu lakukan saat ini juga,
+kan?"
+2020004010130,透,"今やりたいこと、
+今大事にしなきゃ","Hal yang ingin dilakukan saat ini,
+harus dihargai saat ini juga."
+2020004010140,透,明日、宇宙人とかが攻めてくるかもしれないし,"Bisa saja alien atau apa datang menyerang kita
+semua besok, tahu."
+0000000000000,プロデューサー,……ははっ,...Haha.
+0000000000000,プロデューサー,"まぁ、一理あるか
+じゃあ俺は──","Yah, ada benarnya juga.
+Kalau aku──"
+select,,"アイスコーヒー
+作りたい","──Ingin membuat
+es kopi."
+select,,『いっぱい寝る』,──『Tidur yang banyak』.
+select,,────,────
+2020004010150,透,"……ふふっ
+もう作ってるじゃん","...Fufu.
+Bukannya kamu sudah membuatnya?"
+0000000000000,プロデューサー,"──あぁ、うん
+これ透が飲んでくれればいいよ","──Ah, iya.
+Kamu tinggal minum yang ini."
+0000000000000,プロデューサー,"俺の分だけじゃなくて
+透の分も作りたいってこと","Bukan cuma untukku saja,
+Aku juga ingin membuatkan untukmu, Toru.
+"
+0000000000000,プロデューサー,"なんていうか……
+透の力になれるように頑張っていきたい、みたいなことだ","Bagaimana mengatakannya...
+Aku ingin bisa membantu Toru, gitu."
+2020004010160,透,──そっか,──Oh begitu.
+2020004010170,透,"ふふっ
+それって、なんか正解っぽいね","Fufu.
+Kedengarannya pas.
+"
+2020004010180,透,『一生のうちにやりたい10のこと』っぽい,Kayak 『10 Hal yang Ingin Dilakukan Semasa Hidup』.
+0000000000000,プロデューサー,"だろ？　テンション的には、
+『一生かけてやり遂げたいこと』くらいの感じだからな！","Kan? Suasananya pas dengan
+『Hal yang Ingin Dilakukan Semasa Hidup』, kan!"
+2020004010190,透,……,...
+0000000000000,プロデューサー,"はは、すまん
+でも……俺はそのくらいの気持ちだからさ","Haha, maaf.
+Tapi... memang begitu perasaanku."
+0000000000000,プロデューサー,──アンケート、ちゃんと頑張って答えること,"──Seperti menjawab kuesioner ini
+sebaik-baiknya."
+2020004010200,透,はーい……,Baikaaah...
+2020004010210,透,ありがと、アイスコーヒー,"Terima kasih es kopinya.
+"
+2020004010220,透,飲んどく,Akan kuminum.
+2020004010230,透,"……ふふっ
+真似じゃん、私の","...Fufu.
+Kamu meniruku, kan?"
+0000000000000,プロデューサー,"結構いい願望だよなって
+『いっぱい寝る』","Aku cuma berpikir itu keinginan yang cukup bagus,
+tahu.
+『Tidur yang banyak』."
+2020004010240,透,でしょ,Kan?
+0000000000000,プロデューサー,"うん。でも『いっぱい頑張る』とセットだ
+『いっぱい頑張って、いっぱい寝る』","Iya. Tapi dia satu paket dengan 『bekerja yang banyak』.
+『Bekerja yang banyak, tidur yang banyak』."
+0000000000000,プロデューサー,──真似していいぞ？,"──Boleh meniru itu, tahu?"
+2020004010250,透,"ふふっ
+えー……","Fufu.
+Eee..."
+2020004010260,透,なんか、１個で10個分みたいな答えだね,Kedengarannya seperti jawaban 10-dalam-1.
+0000000000000,プロデューサー,"ははっ、まぁいっぱい頑張っていっぱい寝たら
+一生なんて、あっという間かもな","Haha, yah, kalau kamu bekerja banyak dan tidur banyak
+terus-menerus, hidup akan berlalu dalam sekejap."
+2020004010270,透,"──じゃあ、うん
+もらっとく","──Kalau begitu, iya.
+Aku ambil."
+2020004010280,透,"その答えと、
+アイスコーヒーも","Jawabannya,
+dan es kopi itu juga."
+0000000000000,プロデューサー,"……って、
+やっぱりとっさには出ないな","...eh,
+Memang susah menjawab spontan begini ya."
+2020004010290,透,"ふふっ
+じゃあ、宿題","Fufu.
+Kalau begitu itu PR untukmu."
+2020004010300,透,私も宿題でいい？,Aku juga boleh membawanya pulang?
+0000000000000,プロデューサー,"え？　いいけど──
+ははっ、ひとつも埋まらないのか？","Eh? Boleh sih.
+Haha, kamu tidak akan mengisi satu pun sekarang?"
+2020004010310,透,うん,Iya.
+0000000000000,プロデューサー,"それじゃ、持ち帰る前にさ
+何か１つ２つでも埋めて、弾みをつけよう","Kalau begitu, sebelum membawanya pulang,
+ayo pikirkan 1 atau 2 jawaban untuk memulai, ya?"
+2020004010320,透,えー……,Eee...
+0000000000000,プロデューサー,"ほらほら、１つ考えたら休憩な
+アイスコーヒー作るから","Ayo ayo, kita istirahat setelah kamu dapat
+satu jawaban.
+Akan kubuatkan es kopi."
+2020004010330,透,……あ、じゃあわかった,"...Ah, aku dapat."
+0000000000000,プロデューサー,おっ？,Oh?
+2020004010340,透,"うん
+『この質問の答えを見つけること』","Iya.
+『Menemukan jawaban untuk pertanyaan ini』."
+0000000000000,プロデューサー,──え,──Eh.
+2020004010350,透,"ふふっ
+アイスコーヒー、作ってくる","Fufu.
+Aku pergi membuat es kopi itu."
+info,produce_events/202000401.json,,
+Translator,Emelia&OrangeKabocha,,

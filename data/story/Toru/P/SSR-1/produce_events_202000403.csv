@@ -1,0 +1,150 @@
+id,name,text,trans
+0000000000000,女,"『────待って
+どうしても行くの……？』","『────Tunggu.
+Kau harus pergi...?』"
+2020004030010,透,────ふぁ……,────Fwa...
+0000000000000,男,『……ああ』,『...Iya.』
+2020004030020,透,────,───
+0000000000000,男,『君が止めれば行く』,『Aku akan pergi kalau kau menghentikanku.』
+2020004030021,男＆透,"──『君が止めなければ
+行かない理由はない』","──『Tidak ada alasan bagiku untuk berhenti
+kalau kau tidak menghentikanku.』"
+2020004030030,透,"……
+ふぁ……","...
+Fwa..."
+0000000000000,プロデューサー,"あれ、透
+──なんだ、動画観てるのか","Oh, Toru.
+──Kamu sedang menonton video?"
+2020004030040,透,"……あ、うん
+お疲れ様","...Ah... Iya.
+Selamat bekerja."
+0000000000000,プロデューサー,"お疲れ様
+スマホで観てないで、モニター繋げればいいのに","Selamat bekerja juga.
+Kamu bisa menyambungkannya ke monitor
+daripada menonton di HP, tahu."
+2020004030050,透,"あー……
+ううん、暇つぶしだし","Ah...
+Tidak apa-apa, aku cuma mengisi waktu saja."
+0000000000000,プロデューサー,"はは、そうか
+レッスンまで結構あるもんな","Haha, begitu ya.
+Latihanmu masih lama, sih."
+0000000000000,プロデューサー,"何観て────
+あぁ、映画か","Kamu menonton apa────
+Ah, film ya."
+2020004030060,透,"うん
+観る？","Iya.
+Mau menonton?
+"
+0000000000000,プロデューサー,"え、いや……映画だって思ってなくて
+邪魔しちゃったな","Eh, tidak... Aku tidak tahu itu film.
+Aku cuma akan mengganggu."
+2020004030070,透,ううん、何回か観てるし,"Tidak apa-apa, aku sudah menontonnya beberapa kali
+kok."
+2020004030080,透,"──前に日誌にも書いたやつ
+CGとかアクションとか、やばいから","──Aku juga pernah menulisnya di buku harian.
+Adegan aksi dan CG-nya gila banget bagus."
+0000000000000,プロデューサー,"……へぇ
+じゃあ、ちょっと覗かせてもらおうかな──","...Hee.
+Kalau begitu, aku ikut menonton sebentar ya..."
+0000000000000,女,"『──あたしの言うことなんて
+関係ないってわけね』","『──Jadi maksudmu apa pun yang kukatakan
+tidak berarti apa-apa』"
+0000000000000,男,"『関係は大いにあるさ
+君がいなきゃ、そもそもこんな面倒に巻き込まれてない』","『Oh, berarti sekali.
+Kalau bukan karenamu, aku tidak akan terjerat
+dalam kekacauan ini.』"
+2020004030090,透,……あ,...Ah.
+0000000000000,プロデューサー,ん？,Hm?
+2020004030100,透,──ううん,──Bukan apa-apa.
+0000000000000,女,『──行かないでって、言ってるの』,『──Dan aku bilang jangan pergi.』
+2020004030110,透,……,...
+0000000000000,プロデューサー,……,...
+2020004030120,透,"────
+この後さ、キスシーンくるから","────
+Setelah ini ada adegan ciuman."
+0000000000000,プロデューサー,──え,──Eh.
+select,,──ははっ,──Haha
+select,,"──ええと
+それは……","──Emm
+Itu..."
+select,,あ、おう……！,"Ah, baiklah...!"
+2020004030130,透,……え,...Eh.
+0000000000000,プロデューサー,いや、なんか……,"Yah, bagaimana mengatakannya..."
+0000000000000,プロデューサー,"思い出すなぁと思ってさ
+親とかとテレビ観てて、こういう感じになるの","Ini mengingatkanku. Pada masa aku menonton TV
+bersama orang tuaku dan semacamnya.
+Rasanya sama seperti itu."
+2020004030140,透,"……
+こういう感じ","...
+Rasa yang sama itu"
+2020004030150,透,……って？,...maksudnya?
+0000000000000,プロデューサー,"えっいや……
+こういう……ちょっと気恥ずかしいというか","Oh, eh...
+Rasanya seperti... malu, semacam itu."
+2020004030160,透,うん,Iya.
+0000000000000,プロデューサー,"いや、その……
+えっと……そう掘り下げるようなことでもないんだけど──","Bukan, maksudku...
+Emm... Aku tidak bermaksud merendahkanmu,
+tapi──"
+2020004030170,透,"──ふふっ
+親かー","──Fufu.
+Orang tua ya."
+2020004030180,透,"親だったら、
+もうちょっと平気かな","Kalau orang tuaku,
+mungkin aku akan merasa sedikit lebih tenang."
+0000000000000,プロデューサー,……え？,...Eh?
+2020004030190,透,"あ──
+ううん","Ah──
+bukan apa-apa."
+0000000000000,プロデューサー,透……？,Toru...?
+0000000000000,女,『──聞こえないふりなんてしないでよ、バカ……』,"『──Jangan pura-pura tidak mendengar, bodoh...』"
+2020004030200,透,──ふふっ,──Fufu.
+2020004030210,透,……,...
+0000000000000,プロデューサー,"……
+──おう","...
+──Baiklah.
+"
+2020004030220,透,"…………ふふっ
+ふふふっ……────","...Fufu.
+Fufufu...────"
+0000000000000,プロデューサー,えっ……,Eh...
+2020004030230,透,"ごめん……
+ちょっと、やばい","Maaf...
+Ini cuma... agak-"
+2020004030240,透,ちょっと……なんか照れた,"Agak seperti...
+Aku tiba-tiba merasa malu."
+0000000000000,プロデューサー,……まぁ、わかるよ,"...Yah, aku mengerti."
+2020004030250,透,"──えー
+大人でも、照れるんだ","──Eee.
+Orang dewasa pun bisa malu soal begini ya."
+0000000000000,プロデューサー,"まぁ……
+こういうのは、慣れないよな","Yah...
+Hal seperti ini memang tidak akan pernah terbiasa."
+2020004030260,透,へー……,Hee...
+2020004030261,透＆プロデューサー,はははっ……,Hahaha...
+2020004030270,透,あ──,Ah──
+2020004030280,透,したね、キス,Itu dia. Ciumannya.
+2020004030290,透,"……
+うん","...
+Iya."
+2020004030300,透,……,...
+0000000000000,プロデューサー,……,...
+0000000000000,女,『──これ以上、話しても無駄ね』,『──Tidak ada gunanya bicara lagi.』
+0000000000000,男,"『ああ、これで終わりにしよう
+そして男女の会話を終わらせるのは、いつだってキ──』","『Iya. Kita akhiri di sini.
+Dan cara mengakhiri percakapan antara
+laki-laki dan perempuan selalu dengan ci──』"
+2020004030310,透,────,────
+0000000000000,プロデューサー,────,────
+2020004030311,透＆プロデューサー,────っ,────...
+0000000000000,プロデューサー,"……すまん
+名シーンだと思うんだけど……失礼、電話だ","...Maaf.
+Itu mungkin adegan penting, tapi...
+Maaf, aku harus mengangkat telepon ini."
+2020004030320,透,あ……うん,Ah... Baiklah.
+2020004030330,透,────上映中は,────Mohon matikan ponsel Anda
+2020004030340,透,"マナーモードにするか
+電源をお切りください──","atau atur ke mode senyap
+selama film berlangsung──"
+info,produce_events/202000403.json,,
+Translator,OrangeKabocha,,
