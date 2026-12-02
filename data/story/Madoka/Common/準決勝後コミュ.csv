@@ -1,0 +1,16 @@
+id,name,text,trans
+0000000000000,プロデューサー,おめでとう、円香……！,"Selamat, Madoka...!"
+6021001030010,円香,……いえ、別に……,"...Tidak, bukan apa-apa......"
+0000000000000,プロデューサー,ははっ、落ち着いているなあ\nその安定感こそが円香の強みなのかな……！,"Haha, kamu tenang sekali.
+Ketenangan itu mungkin justru kekuatan terbesarmu......!"
+6021001030020,円香,……それより、喉が乾いたので、\n飲み物をもらいたいんですが,"...Ngomong-ngomong, aku haus. Boleh minta minum?"
+0000000000000,プロデューサー,あっ、すまんすまん\nミネラルウォーターでいいかな、はい,"Ah, maaf, maaf.
+Air mineral saja, ya? Ini."
+6021001030030,円香,はい。……んっ……,Ya. ...Hmm...
+6021001030040,円香,っ……！　けほっ……けほっ…………,Uh...! Uhuk... uhuk............
+0000000000000,プロデューサー,どうした、大丈夫か！？,"Kenapa, kamu tidak apa-apa!?"
+6021001030050,円香,大丈夫です、気管に入っただ……けほっ……,"Aku tidak apa-apa, cuma salah masuk ke saluran napas...... uhuk..."
+0000000000000,プロデューサー,ゆ、ゆっくりでいいからな！\n落ち着いて……！,P-pelan-pelan saja! Tenanglah......!
+6021001030060,円香,うるさい大丈夫──けほっ……こほっ……！,"Berisik, aku baik-baik sa──uhuk... uhuk...!"
+info,produce_events/602100103.json,,
+Translator,,,
