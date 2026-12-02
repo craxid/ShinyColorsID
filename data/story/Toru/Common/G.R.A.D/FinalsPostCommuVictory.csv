@@ -1,0 +1,25 @@
+id,name,text,trans
+6020003080010,透,よーし……,Okaaay...
+6020003080020,透,じゃ、行こ,Ayo pergi.
+0000000000000,プロデューサー,え？,Eh?
+6020003080030,透,河原,Ke tepi sungai.
+0000000000000,プロデューサー,えっ、今からか……！？,"Eh, sekarang...!?"
+6020003080040,透,"え、うん
+言ったじゃん、朝","Eh. Iya.
+Aku bilang begitu. Pagi tadi."
+0000000000000,プロデューサー,"あ、あぁ……
+今日のことだったのか、あれ","O-Oh...
+Aku tidak menyangka itu rencana untuk hari ini."
+6020003080050,透,"あと10周
+もうちょっと","Tinggal 10 putaran lagi, sedikit lagi."
+0000000000000,プロデューサー,────うん,────Iya.
+0000000000000,プロデューサー,透……,Toru...
+6020003080060,透,え？,Eh?
+0000000000000,プロデューサー,"頑張れてるぞ、透
+透は頑張ってる","Kamu bekerja keras, Toru.
+Kamu berusaha sebaik mungkin."
+6020003080070,透,うん,Mmhm.
+6020003080080,透,わかるよ、たぶん,Kurasa aku akan tahu.
+6020003080090,透,あと10周で,Setelah 10 putaran lagi.
+info,produce_events/602000308.json,,
+Translator,Ruru,,

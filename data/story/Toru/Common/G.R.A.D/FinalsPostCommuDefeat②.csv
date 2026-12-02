@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,"お疲れ様
+帰ろうか","Kerja bagus di sana.
+Kita pulang?"
+6020003100010,透,うん,Mmhm.
+0000000000000,プロデューサー,"どうだった
+今日は",Bagaimana hari ini?
+6020003100020,透,"ふふっ
+頑張った","Hehe.
+Aku berusaha sebaik mungkin."
+0000000000000,プロデューサー,"はは、うん
+頑張ってた","Haha. Iya.
+Kamu memang berusaha."
+0000000000000,プロデューサー,"────勝ったら偉いかって
+聞いてたよな……前に","────Kamu pernah bertanya padaku sebelumnya,
+apakah mengagumkan kalau kamu menang."
+0000000000000,プロデューサー,負けたけど偉いよ、透,"Kamu mengagumkan bahkan kalau kalah, Toru."
+6020003100030,透,"……
+おー。褒められた","......
+Oh. Aku dipuji."
+0000000000000,プロデューサー,"うん。偉い時は、
+勝つとか負けるとか関係ない時なんだって────","Ya. Butuh orang yang mengagumkan untuk bisa bilang menang atau
+kalah tidak mengubah apa pun."
+0000000000000,プロデューサー,"そんなふうに言えればよかったんだ
+俺も",Aku senang bisa memberitahumu begitu.
+6020003100040,透,"────ふふっ
+頑張ってるねー。プロデューサーも","────Hehe.
+Kamu bekerja keras. Produser."
+0000000000000,プロデューサー,おう、頑張ってるよ,Iya. Memang.
+0000000000000,プロデューサー,"だから……
+頑張ろうな、一緒に","Jadi...
+Ayo kita berusaha sebaik mungkin, bersama."
+info,produce_events/602000310.json,,
+Translator,Ruru,,

@@ -1,0 +1,13 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──というわけで、明日はオフだ
+久々に","──Jadi, besok kamu libur.
+Akhirnya."
+1020003080010,透,おー,Ooh.
+1020003080020,透,"ふふっ
+何やってたっけ、休みって","Hehe.
+Aku harus ngapain ya pas libur?"
+1020003080030,透,"──行く？
+河原","──Mau pergi?
+Ke tepi sungai."
+info,produce_events/102000308.json,,
+Translator,Ruru,,

@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,────……,────......
+6020003070010,透,"────考えてた、行かなかったらって
+あの時……潟","────Aku kepikiran, bagaimana kalau aku tidak pergi?
+Ke laguna, waktu itu."
+0000000000000,プロデューサー,"────そうなのか
+どうなってたんだ、行かなかったら","────Oh begitu?
+Bagaimana kalau kamu tidak pergi?"
+6020003070020,透,"ふふっ
+わかんない","Hehe.
+Tidak tahu."
+6020003070030,透,"でも────
+行ってよかった","Tapi────
+Aku senang aku pergi."
+6020003070040,透,"聞こえてて、ずっと
+あの時の音","Aku masih bisa mendengar suaranya.
+Dari tempat itu."
+6020003070050,透,"似てるんだよね
+走ってる時の息の音とか──","Mirip.
+Dengan suara napasku saat berlari──"
+6020003070060,透,──今聞こえてるみたいな音とか,──dan dengan suara yang kudengar sekarang.
+0000000000000,プロデューサー,……透,...Toru.
+6020003070070,透,知らなかったから、色んなこと,Aku tidak tahu banyak hal.
+6020003070080,透,"なかった、あんまり
+音とかも","Jadi, mereka tidak ada.
+Bukan suaranya, dan lebih dari itu."
+6020003070090,透,"静かだったよね、きっと
+魚とか……ミジンコとか、生まれてくる前の海","Pasti sepi di sana.
+Laut sebelum ikan dan kutu air lahir."
+0000000000000,プロデューサー,"──はは。生き物がいないなら静かかもしれない
+けど……いるんだな","──Haha. Mungkin akan sunyi senyap tanpa ada
+kehidupan di sana.
+Tapi... ada kehidupan."
+0000000000000,プロデューサー,透の海には、もう,Di laut Toru juga.
+0000000000000,プロデューサー,いっぱい、息してきてくれ,Bernapaslah sepuasmu.
+info,produce_events/602000307.json,,
+Translator,Ruru,,

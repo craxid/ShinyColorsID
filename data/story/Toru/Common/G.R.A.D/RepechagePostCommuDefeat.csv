@@ -1,0 +1,29 @@
+id,name,text,trans
+0000000000000,プロデューサー,"お疲れ様
+──どうだった？","Kerja bagus di sana.
+──Bagaimana tadi?"
+6020003060010,透,"え
+うん","Eh.
+Hm."
+6020003060020,透,楽しかった,Seru.
+0000000000000,プロデューサー,"はは
+シンプルな感想だ","Haha.
+Komentar yang simpel."
+6020003060030,透,"ふふっ
+シンプルな感想でしょ","Hehe.
+Memang komentar yang simpel."
+0000000000000,プロデューサー,うん,Iya.
+0000000000000,プロデューサー,……,......
+6020003060040,透,"……
+いいよ、なんか言わなくても","......
+Kamu tidak perlu bilang apa-apa."
+6020003060050,透,楽しかったし────,Tadi seru────
+6020003060060,透,楽しいから、これからも,Dan akan terus seru.
+0000000000000,プロデューサー,"────
+うん","────
+Iya."
+0000000000000,プロデューサー,"それじゃ、
+帰ろうか","Baiklah kalau begitu.
+Kita pulang?"
+info,produce_events/602000306.json,,
+Translator,Ruru,,
