@@ -1,0 +1,18 @@
+id,name,text,trans
+6020001030010,透,──勝ったよ、プロデューサー,"──Kita menang, Produser."
+0000000000000,プロデューサー,やったな透……！\nははっ,"Kamu berhasil, Toru...!
+Hahah."
+6020001030020,透,うん,Iya.
+0000000000000,プロデューサー,なんだなんだ、\n当然みたいな顔して！,"Apaan ini, apaan ini, hah?
+Bertingkah kayak sudah pasti dari awal!"
+6020001030030,透,ふふっ\nだって──,"Fufu.
+Maksudku──"
+6020001030040,透,勝つって言ったでしょ,"Aku bilang aku akan menang, kan?"
+0000000000000,プロデューサー,……透,...Toru...
+6020001030050,透,勝たなきゃ,Aku harus menang.
+0000000000000,プロデューサー,──うん、よく頑張った\n頑張ってくれたことも勝ってくれたことも、嬉しいよ,"──Iya, kamu sudah bekerja bagus.
+Senang kamu bisa berusaha sekuat tenaga, dan bisa meraih kemenangan."
+6020001030060,透,うん、でもまだ……\n途中だからね,"Iya. Tapi, tetap saja...
+Kita baru setengah jalan, kan?"
+info,produce_events/602000103.json,,
+Translator,Emelia,,

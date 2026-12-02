@@ -1,0 +1,143 @@
+id,name,text,trans
+0000000000000,プロデューサー,あー……,Ah...
+0000000000000,プロデューサー,暑いな…………,Panas ya...
+0000000000000,プロデューサー,"────はぁ……
+事務所、遠いなぁ……","────Hah...
+Kantornya jauh juga ya..."
+0000000000000,プロデューサー,木陰は気持ちよさそうだ……,Bayangan pohon kelihatannya enak...
+0000000000000,プロデューサー,"…………って
+あそこで寝てるの…………","......eh
+siapa yang tidur di sana...?"
+0000000000000,プロデューサー,透──────？,Toru──?
+2020005010010,透,ふぁ────…………,Fwaa────...
+0000000000000,プロデューサー,"ええと……おーい
+透ー……────？","Eh, emm... oooi
+Toru...────?"
+2020005010020,透,────え,────Eh.
+2020005010030,透,……プロデューサー,...Produser.
+0000000000000,プロデューサー,ははっ、おう,Haha. Hei.
+2020005010040,透,────仕事？,────Kerja?
+0000000000000,プロデューサー,"そりゃあ、平日の午後だからな
+透は昼寝か？","Ya iya, ini sore hari kerja.
+Kamu tidur siang ya?"
+2020005010050,透,"うん
+平日の午後だからね","Iya.
+Sore hari kerja, soalnya."
+0000000000000,プロデューサー,"はは、優雅な平日だ
+────事務所まで行けば涼しいのに","Haha, hari kerja yang santai.
+────Padahal kalau ke kantor kamu bisa menyejukkan diri."
+2020005010060,透,"あー
+うん","Ah.
+Iya."
+2020005010070,透,ふふっ、無理だった,Fufu. Aku tidak bisa.
+0000000000000,プロデューサー,"無理ってことないぞ
+一緒に行こ────","Tidak ada yang namanya tidak bisa.
+Ayo pergi bersama────"
+2020005010080,透,座ってよ,Duduklah di sini.
+0000000000000,プロデューサー,え？,Eh?
+2020005010090,透,"風、くるよ
+ここ","Anginnya lewat.
+Di sini."
+0000000000000,プロデューサー,"──おぉ……
+いい風だな……！","──Oh...
+Anginnya enak...!"
+2020005010100,透,"でしょ
+ほら","Kan?
+Ayo."
+0000000000000,プロデューサー,じゃあ────,Baiklah──
+0000000000000,プロデューサー,…………,...
+2020005010110,透,…………,...
+0000000000000,プロデューサー,…………,...
+2020005010120,透,"…………
+……止まったね、風","...
+...berhenti ya. Anginnya."
+0000000000000,プロデューサー,"……
+うん……","...
+Iya..."
+select,,"……すまん
+俺のせいかな","...maaf.
+Mungkin ini salah
+aku ya."
+select,,"……来ちゃ
+いけなかったな","...aku tidak seharusnya
+datang ke sini,
+ya?"
+select,,"風よ、こい！
+……なんて","Oh angin, datanglah!
+...bercanda."
+2020005010130,透,"……
+なんで？","...
+Kenapa?"
+0000000000000,プロデューサー,"いや、なんとなく……
+タイミング的に","Bukan, cuma merasa...
+Soal waktunya, kurasa."
+2020005010140,透,"ふふっ
+そんなわけないじゃん","Fufu.
+Tidak mungkin, kan."
+0000000000000,プロデューサー,"いやぁ、ほら、俺が来たことでさ
+涼しいはずの未来が書き換わって……みたいな","Yah, begini, saat aku datang──rasanya masa depan sejuk yang seharusnya terjadi tertimpa... atau semacamnya."
+2020005010150,透,……だったらさ,...kalau begitu.
+2020005010160,透,"もっかい、書き換えられるでしょ
+プロデューサー","Kamu bisa menimpanya lagi, kan?
+Produser."
+0000000000000,プロデューサー,……え,...eh?
+2020005010170,透,"ほらほら、なんかやって
+未来が変わるっぽいこと","Ayo. Coba lakukan sesuatu.
+Sesuatu yang terasa mengubah masa depan."
+0000000000000,プロデューサー,"ええっ、あぁ……！　うーん…………！
+……じゃあ、ここ来なかったってことにして俺は戻────","Eh, baik...! Hmm...!
+...Baiklah, anggap saja aku tidak pernah datang ke sini, dan aku akan kemba────"
+2020005010180,透,────きた…………,────datang...
+2020005010181,透＆プロデューサー,あははっ…………,Ahaha...
+2020005010190,透,あー……,Ah...
+2020005010200,透,戻らない未来でいいから,Masa depan tanpa kembali tidak apa-apa kok.
+0000000000000,プロデューサー,え？,Eh?
+2020005010210,透,"で、いいから
+私","Iya.
+Aku tidak apa-apa."
+2020005010220,透,"──？
+なんで","──?
+Kenapa?"
+0000000000000,プロデューサー,"いや、なんというか……
+俺が止めちゃったみたいな雰囲気だからさ","Bukan, bagaimana mengatakannya... rasanya seperti akulah yang menghentikannya? Begitulah suasananya."
+2020005010230,透,そうだけど,"Iya, memang."
+0000000000000,プロデューサー,ええっ、そうなのか,"Eh, memang menurutmu begitu?"
+2020005010240,透,タイミング的には、うん,Soal waktunya──iya.
+0000000000000,プロデューサー,それは……すまない,Itu... maaf soal itu.
+2020005010250,透,ふふっ,Fufu.
+2020005010260,透,"……止むことになってたから
+きっと","...dia memang sudah ditakdirkan berhenti,
+pasti."
+0000000000000,プロデューサー,え……？,Eh...?
+2020005010270,透,"それで……
+ここに来ることになってた。プロデューサー","Dan...
+Produser memang ditakdirkan lewat sini."
+0000000000000,プロデューサー,……おう,...Oh.
+2020005010280,透,"だから、
+いなよ","Jadi.
+Tetaplah di sini."
+2020005010290,透,いなよ,Tetaplah di sini.
+2020005010300,透,────何？,────Apa?
+0000000000000,プロデューサー,"っ、その……
+呼んでみようかなと思って…………","──emm...
+Aku cuma berpikir untuk mencobanya memanggilnya, atau apa..."
+2020005010310,透,ふふっ,Fufu.
+0000000000000,プロデューサー,"笑わないでくれよ
+──透は呼べそうな雰囲気あるけどな","Ayolah, jangan tertawa.
+──Kamu sendiri kelihatannya punya suasana untuk melakukannya, tahu."
+2020005010320,透,無理でしょ,Tidak mungkin.
+0000000000000,プロデューサー,"いや
+無理かどうかは、やってみなきゃ","Bukan.
+Kita tidak tahu bisa atau tidak sampai mencobanya."
+2020005010330,透,"……
+風よ、こい……！","...
+Oh angin, datanglah...!"
+2020005010331,透＆プロデューサー,────あははっ……,──Ahaha...
+2020005010340,透,"汗かいちゃったじゃん、もう
+……じゃ、交代ね","Kamu berkeringat sekarang, duh.
+...baiklah, gantian ya."
+0000000000000,プロデューサー,ん？,Hm?
+2020005010350,透,────呼んでよ、風,────Memanggil. Anginnya.
+2020005010360,透,やってみなきゃ,Tidak tahu sampai mencoba.
+info,produce_events/202000501.json,,
+Translator,Mei W. / Emelia,,

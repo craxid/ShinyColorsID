@@ -1,0 +1,108 @@
+id,name,text,trans
+3020018010010,透,────え、行きたいとこ？,"────Eh, tempat yang ingin kukunjungi?"
+0000000000000,プロデューサー,"ああ
+透の誕生日のお祝いにさ、どこか出かけないか？","Iya.
+Mumpung ini ulang tahun Toru, bagaimana kalau kita
+pergi ke suatu tempat?"
+0000000000000,プロデューサー,"最近仕事が忙しくて、
+遊んだりする時間も取れなかっただろ","Akhir-akhir ini pekerjaan sedang banyak,
+jadi kamu belum sempat meluangkan waktu
+untuk bersenang-senang, kan."
+3020018010020,透,あー……,Ahh...
+3020018010030,透,え、どこでも？,"Eh, ke mana saja?"
+0000000000000,プロデューサー,"さすがに遠出は難しいけどな
+近場で透の行きたい場所があるなら、そこに連れて行くよ","Kalau perjalanan jauh memang sulit,
+tapi kalau ada tempat di sekitar sini yang ingin kamu
+kunjungi, akan kuantar ke sana."
+3020018010040,透,おー,Oh.
+3020018010050,透,じゃあ────,Kalau begitu────
+0000000000000,車掌,"────えー、ただいま交通渋滞で
+予定到着時間より15分ほど遅れております","────Ehm, saat ini karena kemacetan lalu lintas,
+keberangkatan akan terlambat sekitar 15 menit."
+0000000000000,プロデューサー,"（透、遅いな────
+チェイン送ってみるか……）","（Toru lama sekali────
+Coba kukirim pesan Chain...）"
+0000000000000,プロデューサー,？,？
+3020018010060,透,"ごめん
+遅れた","Maaf, aku terlambat."
+0000000000000,プロデューサー,"いや、全然大丈夫だけど……
+走ってきたのか？","Nggak, nggak apa-apa kok...
+Kamu lari ke sini?"
+3020018010070,透,バス、遅れてて,"Busku terlambat, jadi."
+0000000000000,プロデューサー,"ああ……途中で降りたのか
+そんなに急がなくても、時間ならたっぷりあるから","Aah... Kamu turun di tengah jalan ya.
+Padahal nggak perlu buru-buru, waktu kita
+masih banyak."
+3020018010080,透,行きたくて、早く,"Aku ingin cepat datang ke sini.
+Secepat mungkin."
+0000000000000,プロデューサー,"ははっ、そうか
+じゃあ、早く中に入ろう","Haha, begitu ya.
+Ayo, kita masuk."
+3020018010090,透,"おー
+トラ、白いやつ","Oh.
+Harimau. Yang putih."
+3020018010100,透,"あ……あくびした
+吠えてるみたい、ガオーって","Ah... dia baru menguap.
+Kelihatannya seperti mengaum. Kayak ""gaoo""."
+0000000000000,プロデューサー,"ははっ、本当だ
+ガオーってあくびしてるな","Haha, benar juga.
+Dia menguap seperti mengaum."
+0000000000000,プロデューサー,園内バスでも、こんなに近くで見られるんだなあ,"Bahkan dari bus taman pun
+bisa melihat mereka sedekat ini ya."
+3020018010110,透,んー,Mm.
+3020018010120,透,ん……,Ngh...
+0000000000000,プロデューサー,どうした、透,"Kenapa, Toru?"
+3020018010130,透,……足,...Kaki.
+0000000000000,プロデューサー,え？,Eh?
+0000000000000,プロデューサー,"ああ、靴擦れしたか……
+手当てするよ。そこのベンチ座ってくれ","Ah, kakimu lecet ya...
+Biar kuobati. Duduk di bangku di sana."
+3020018010140,透,うん,Oke.
+0000000000000,プロデューサー,"よし……これでとりあえず応急処置は済んだけど、
+これ以上透を歩かせるわけにはいかないよ","Nah... ini cukup untuk pertolongan pertama,
+tapi aku nggak bisa membiarkanmu berjalan lebih jauh dalam keadaan begini."
+0000000000000,プロデューサー,"せっかく来たところ残念だけど、続きは今度にして、
+今日はもう帰らないか？","Sayang sekali padahal kita baru datang, tapi sisanya lain kali saja.
+Hari ini kita pulang saja, ya?"
+3020018010150,透,じゃあ……,Kalau begitu...
+3020018010160,透,おんぶ,Gendong.
+0000000000000,プロデューサー,え？,Eh?
+3020018010170,透,"連れてってくれるんでしょ？
+行きたいとこ","Katanya kamu mau mengantarku, kan?
+Ke tempat yang kuinginkan."
+0000000000000,プロデューサー,"──────
+わかったよ。ほら、乗ってくれ","──────
+Baiklah. Ayo, naik."
+0000000000000,プロデューサー,"よし────
+透、どこ行きたい？","Nah────
+Toru, mau ke mana?"
+3020018010180,透,"んー……
+左ー","Mm...
+Kirii."
+0000000000000,プロデューサー,了解,Siap.
+0000000000000,プロデューサー,おっ、サルだ,"Oh, ada monyet."
+3020018010190,透,"おー……
+見える、めっちゃ","Oh...
+Kelihatan. Banyak sekali."
+0000000000000,プロデューサー,ははっ、おんぶして正解だったな,"Haha, ternyata menggendongmu pilihan yang tepat."
+3020018010200,透,"ふふっ
+でしょ？","Fufu.
+Kan?"
+3020018010210,透,"次は────
+あっち","Selanjutnya────
+Ke sana."
+0000000000000,プロデューサー,"ははっ、太陽か
+どうやって行けばいいんだ、あんなとこ","Haha, matahari ya.
+Bagaimana caranya kita ke tempat seperti itu."
+3020018010220,透,"走って、めっちゃ
+行けるかも、そしたら","Lari saja... yang jauh.
+Mungkin kita bisa sampai, kalau begitu."
+0000000000000,プロデューサー,"走ったらか────
+はは、仕方ないな。しっかりつかんでろよ","Lari yang jauh ya────
+Haha, mau bagaimana lagi. Pegangan yang erat ya."
+3020018010230,透,行けー,Berangkaat.
+3020018010231,透＆プロデューサー,あははっ,Ahaha.
+0000000000000,プロデューサー,透、誕生日おめでとう,"Selamat ulang tahun, Toru."
+3020018010240,透,ありがと、プロデューサー,"Makasih, Produser."
+info,produce_events/302001801.json,,
+Translator,OrangeKabocha,,

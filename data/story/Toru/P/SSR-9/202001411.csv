@@ -1,0 +1,93 @@
+id,name,text,trans
+2020014110010,透,『……予知します』,『......Aku akan membuat ramalan.』
+2020014110020,透,『10年後の私は────』,『Aku 10 tahun lagi────』
+2020014110030,透,"『プロデューサーと一緒にいます
+一緒に、これを聞いてます』","『akan bersama Produser.
+Dan kami akan mendengarkan ini, bersama.』"
+0000000000000,プロデューサー,おっ、当たってるな,"Ohh, ramalanmu tepat."
+2020014110040,透,予知だから,Namanya juga ramalan.
+2020014110050,透,"『アイドルは……どうだろ────
+続けてるかわかりません。でも────』","『Soal jadi idol... gimana ya────
+Aku nggak tahu. Tapi────』"
+0000000000000,プロデューサー,…………,.........
+2020014110060,透,"『アイドルでも、そうじゃなくても、一緒にいます
+プロデューサーと』","『Masih jadi idol atau nggak, aku akan tetap bersama.
+Dengan Produser.』"
+0000000000000,プロデューサー,"────こうして聞いてみると、
+透の声、ちょっと若いな","────Mendengarkannya lagi begini,
+suaramu terasa agak lebih muda."
+2020014110070,透,うん,Iya.
+2020014110080,透,『予知、終わります』,『Ramalan selesai』
+0000000000000,プロデューサー,あ……終わった,Ah... Sudah selesai.
+2020014110090,透,"え……
+これだけ？","Eh...
+Cuma itu?"
+2020014110100,透,『10年後────』,『10 tahun lagi────』
+0000000000000,プロデューサー,お、続きがありそうだ,"Oh, sepertinya masih ada lanjutannya."
+2020014110110,透,"『今、何を見てますか
+何してますか』","『Apa yang kulihat sekarang?
+Apa yang kulakukan sekarang?』"
+2020014110120,透,『────どきどきしてますか』,『────Apa jantungku berdebar?』
+2020014110130,透,『命、してますか』,『Apa aku hidup... benar-benar hidup?』
+2020014110140,透,"『どうか、変わらないでください
+それだけは────10年前の浅倉透より』","『Kumohon, jangan berubah. Hanya itu, jangan────
+Pesan dari Toru Asakura, 10 tahun yang lalu』"
+2020014110150,透,────終わった,────Sudah selesai.
+0000000000000,プロデューサー,"透、どうだ？
+どきどきしてるか？","Nah, gimana, Toru?
+Jantungmu berdebar?"
+0000000000000,プロデューサー,"そんなこと聞かなくても、今の透を見てればわかるけどな
+あの時と同じ……いや、あの頃よりもっと────","Padahal, cuma melihatmu sekarang saja aku sudah tahu, Toru.
+Sama seperti waktu itu... Nggak, bahkan lebih dari waktu itu,
+kamu────"
+0000000000000,プロデューサー,命に見えるよ,seperti hidup itu sendiri.
+2020014110160,透,"うん────
+どきどきしてる、ずっと","Iya────
+Selalu berdebar, terus."
+0000000000000,プロデューサー,"透……？
+どこ行くんだ？","Toru...?
+Kamu mau ke mana?"
+2020014110170,透,さあ────,Siapa tahu────
+2020014110180,透,"追いかけてよ
+あの時みたいに","Kejar aku.
+Kayak waktu itu."
+0000000000000,プロデューサー,透────,Toru────
+2020014110190,透,ふふっ,Fufu.
+0000000000000,プロデューサー,"ははっ
+俺の写真なんか撮ってもなんにもならないぞー","Haha.
+Nggak ada gunanya memotretku,
+tahu."
+2020014110200,透,どきどきしてる,Berdebar.
+2020014110210,透,"プロデューサーといる時が
+一番","Paling kencang berdetaknya
+saat aku bersama Produser."
+2020014110220,透,どこ、行くんだろうねー,"Kita akan pergi ke mana ya, kira-kira."
+2020014110230,透,"────どこまで行けるかなー
+私たちー","────Sejauh mana ya, kira-kira.
+Kita berdua bisa pergi."
+0000000000000,プロデューサー,────どこって…………,"────Ke mana, katamu..."
+2020014110240,透,"プロデューサー────
+言ってもいー？","Produser────
+Boleh aku mengatakannya?"
+0000000000000,プロデューサー,ん？,Hm?
+2020014110250,透,"もうアイドルじゃないし
+いいよねー","Aku sudah bukan idol lagi,
+jadi nggak apa-apa kaaan?"
+0000000000000,プロデューサー,────なんのことだー？,────Kamu bicara apaa sih?
+0000000000000,透,──────,──────
+2020014110270,透,"……
+１回しか言わないからー","....
+Dengarkan, soalnya aku cuma akan mengatakannya sekali."
+0000000000000,プロデューサー,────ああ……うん,────Iya... Baiklah.
+2020014110280,透,"私────
+プロデューサーのこと……","Produser...
+Aku────"
+2020014110290,透,好き,suka kamu.
+0000000000000,プロデューサー,えっ…………,Eh......
+0000000000000,プロデューサー,今────,Barusan────
+2020014110300,透,１回しか言わないって言ったー,Sudah kubilang aku cuma akan mengatakannya sekaliii.
+2020014110310,透,ふふふっ,Fufufu.
+2020014110320,透,もう１回聞きたいなら、つかまえてよ,"Kalau mau dengar sekali lagi, tangkap"
+2020014110330,透,私のことー！,aku dulu!
+info,produce_events/202001411.json,,
+Translator,"Mycstea, OrangeKabocha",,

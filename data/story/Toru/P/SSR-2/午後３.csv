@@ -1,0 +1,141 @@
+id,name,text,trans
+0000000000000,店員,"お待たせいたしました
+Ｂセットのサラダでございます","Maaf menunggu.
+Ini salad set B untuk Anda."
+2020005040010,透,はーい,Iya.
+0000000000000,プロデューサー,──どうも,──Terima kasih.
+2020005040020,透,何、これ,Apa──ini?
+0000000000000,プロデューサー,え？,Apa apanya?
+2020005040030,透,なんか……花じゃない？,"Ini, kayak... bunga, kan?"
+0000000000000,プロデューサー,"────あぁ……
+花、入ってるな。これってなんのサラダだっけか","────Ah...
+Iya, mereka menaruh bunga di dalamnya. Ini salad apa tadi ya..."
+2020005040040,透,……『ナスタチウムとスプラウトのサラダ』,...『Salad nasturtium dan taoge』.
+0000000000000,プロデューサー,"おおー……
+『ナスタチウム』なのかな。じゃあ","Oh...
+『Nasturtium』 ya. Baiklah."
+2020005040050,透,食べるの？,Kamu memakannya?
+0000000000000,プロデューサー,"い、いや……
+えっと……食べられるんだよな","Ti-Tidak...
+Emm... mungkin memang bisa dimakan, kan?"
+2020005040060,透,え、うーん……,Eh? Hmm...
+2020005040070,透,……,...
+0000000000000,プロデューサー,……,...
+0000000000000,プロデューサー,"────うん
+これ、飾りって雰囲気じゃないしさ","────Iya.
+Rasanya ini tidak seperti hiasan, sih."
+0000000000000,プロデューサー,食べてみるよ、男らしく,Ayo kita coba. Bersikaplah seperti laki-laki.
+2020005040080,透,"……ふふっ
+聞いてみようか？　お店の人","...fufu.
+Tidak mau bertanya pada mereka? Orang-orang di sini."
+0000000000000,プロデューサー,大丈夫だ、見ててくれ……！,Aku akan baik-baik saja. Lihat saja...!
+2020005040090,透,"────
+男らしい……","────
+Seperti laki-laki..."
+0000000000000,プロデューサー,え？,Eh?
+2020005040100,透,"……思う？
+そういうの、男らしいって","...menurutmu begitu?
+Hal seperti itu, seperti laki-laki."
+0000000000000,プロデューサー,"えっ、あぁ……
+うーん────","Eh, ah...
+Hmm────"
+0000000000000,プロデューサー,"こういう時にビシッと決断できるといいな……
+ってつもりだったんだけど","Aku merasa, emm, 『ada baiknya di saat seperti ini bisa memutuskan sesuatu dengan cepat dan tegas』... kurasa begitu maksudku, tapi..."
+0000000000000,プロデューサー,まぁ、それが男だけの特徴かっていうとな────,"Yah, tidak juga, kalau soal menyatakan itu ciri khas laki-laki saja──"
+2020005040110,透,"──ふふっ
+言いきれない？","──Fufu.
+Tidak bisa mengatakannya sepenuhnya?"
+0000000000000,プロデューサー,うん、言いきれないかな,"Iya, mungkin aku tidak bisa."
+2020005040120,透,好きだよ、そういうとこ,"Aku suka itu, sih. Tentangmu."
+0000000000000,プロデューサー,……？　おう,...? Oh.
+2020005040130,透,"プロデューサーらしくいこ
+じゃ","Ayo kita lakukan ala Produser saja.
+Ini."
+0000000000000,プロデューサー,"……
+そうか","...
+Begitukah."
+0000000000000,プロデューサー,よーし、じゃ────,"Baiklah, kalau begitu. Ini──"
+select,,せーので食べよう,"Ayo makan hitungan
+『siap, mulai』."
+select,,"やっぱり食べ方、
+聞こう","Lebih baik tanya
+cara makannya ke mereka."
+select,,────むっ,────hap.
+2020005040140,透,────えっ,────eh?
+0000000000000,プロデューサー,"せーのだ
+やっぱり、平等にいこう……！","『Siap, mulai』, ayolah.
+Kita harus melakukannya setara...!"
+2020005040150,透,えー……,Eee...
+2020005040160,透,じゃ、せーので,"Baik. 『Siap, mulai』 kalau begitu."
+0000000000000,プロデューサー,"おう
+せーの────","Siap!
+Siap, mulai──"
+2020005040161,透＆プロデューサー,もぐもぐ……,"Mengunyah, mengunyah..."
+0000000000000,プロデューサー,"────お、俺だけ……！
+ずるいぞ、透……","────A-Aku saja yang makan...!
+Curang, Toru..."
+2020005040170,透,"あははっ
+ごめんごめん","Ahaha.
+Maaf, maaf."
+2020005040180,透,"──大丈夫
+平等にいく","──Tidak apa-apa.
+Melakukan dengan setara."
+2020005040190,透,────っ,────
+0000000000000,プロデューサー,……ど、どうだ…………,...ba-bagaimana...?
+2020005040200,透,"……
+お、美味しい……","...
+E-Enak..."
+2020005040210,透,とは、言いきれない…………,──tidak bisa──mengatakannya sepenuhnya...
+0000000000000,プロデューサー,"食べられるものなんだったら、
+美味しく食べる方がいいし","Kalau itu sesuatu yang bisa kita makan, sudah seharusnya kita memakannya seperti enak, kan?"
+2020005040220,透,"ふふっ
+確かに","Fufu.
+Benar juga."
+0000000000000,プロデューサー,透はそれでいいか？,"Boleh aku bertanya, Toru?"
+2020005040230,透,うん,Iya.
+2020005040240,透,"──ふふっ
+プロデューサーらしいね","──Fufu.
+Itu memang Produser banget."
+0000000000000,プロデューサー,"……？
+食べ方聞くのが……か？","...?
+Bertanya cara memakannya... atau?"
+2020005040250,透,"ううん
+聞いてくれるとこ","Bukan.
+Bagian di mana kamu bertanya padaku."
+2020005040260,透,私もそれでいいか、って,Menanyakan apakah aku juga tidak apa-apa. Itu.
+0000000000000,プロデューサー,"あぁ……そりゃ、
+俺だけよくたってなぁ","Oh... cuma, menanyakan apakah hanya aku yang merasa itu ide bagus, tahu."
+2020005040270,透,そういうとこ、す────,"Bagian itu tentangmu, aku su──"
+2020005040280,透,"……うん
+いいね、プロデューサーらしい","...hmm.
+Iya. Produser banget."
+2020005040290,透,"あ……食べた
+ふふっ","Ah... kamu memakannya.
+Fufu."
+0000000000000,プロデューサー,"……う、うん……なんだろう
+ちょっとピリッとくるというか…………","...i-iya... ya, bagaimana ya──
+Agak──pedas menyengat, bisa dibilang, atau..."
+0000000000000,プロデューサー,"……うん。いけるよ
+食べられるやつだ、これ","...iya. Kita baik-baik saja.
+Ini benar-benar bisa dimakan."
+2020005040300,透,"ありがと
+じゃあ……いくか、私も","Terima kasih.
+Baiklah... giliranku juga kalau begitu."
+0000000000000,プロデューサー,"おう
+ちょっとだけ、罪悪感あるけどな","Iya.
+Aku merasa agak bersalah sih, sebenarnya."
+2020005040310,透,……？,...?
+0000000000000,プロデューサー,"いや……綺麗に咲いてる花だろ？
+ばりばりっといくのは、な","Bukan... itu bunga yang cukup cantik, kan? Lalu aku langsung memakannya begitu saja. Tahu kan."
+2020005040320,透,あー……うん,Ah... iya.
+0000000000000,プロデューサー,"まぁ、それじゃ茎ならいいのかって話だし
+花だけ贔屓されちゃうか","Yah, sekarang pertanyaannya apakah batangnya juga enak. Mungkin aku terlalu memihak bunganya."
+2020005040330,透,────ふふ,────Fufu.
+2020005040340,透,"いいね、
+プロデューサーらしい","Aku suka itu.
+Ala Produser."
+2020005040350,透,"じゃ、贔屓なしでいくから
+────んっ","Baik, ayo tanpa memihak.
+──hmp."
+info,produce_events/202000504.json,,
+Translator,Emelia,,

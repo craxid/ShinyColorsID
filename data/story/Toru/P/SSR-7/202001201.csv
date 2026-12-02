@@ -1,0 +1,144 @@
+id,name,text,trans
+2020012010010,透,あー……,Ahh...
+2020012010020,透,"えー……
+ないじゃん","Ehh...
+Nggak ada apa-apa di sini."
+0000000000000,プロデューサー,ん？,Hm?
+0000000000000,プロデューサー,"ああ、悪い。今、飲み物しかないんだ
+腹減ってるなら、何か食べに行くか？","Oh, maaf. Di situ sekarang cuma ada minuman.
+Kalau kamu lapar, kita cari makan
+di luar, yuk?"
+0000000000000,プロデューサー,"うん……！
+美味いな、このからあげ","Mm...!
+Karaage ini enak banget."
+2020012010030,透,うん,Iya.
+0000000000000,女子高生１,──あっ……！　浅倉透だ！,──Ah...! Itu Toru Asakura!
+0000000000000,女子高生２,えっ、どこ？,"Eh, di mana?"
+0000000000000,女子高生２,"うっそ、マジじゃん！
+ってか、こっち見てんだけど……！","Nggak mungkin, itu beneran dia!
+Eh, dia lagi lihat ke sini...!"
+0000000000000,男性客１,何？　芸能人？,Apa? Artis?
+0000000000000,男性客２,"ああ、見たことある……！
+なんだっけ、ほらアイドルの──","Iya, aku pernah lihat dia di suatu tempat...!
+Apa ya namanya, itu lho, idol yang──"
+2020012010040,透,"ふふ、見られてる
+めっちゃ","Fufu, aku lagi dilihatin.
+Banyak banget."
+0000000000000,プロデューサー,"騒がれちゃったな……
+透、食べにくくないか？","Jadi agak ramai ya...
+Kamu terganggu nggak, Toru?"
+2020012010050,透,ううん,Nggak.
+2020012010060,透,"うまいから
+からあげ","Soalnya enak.
+Karaage-nya."
+0000000000000,プロデューサー,はは、それならいいんだ,"Haha, kalau begitu sih nggak apa-apa."
+0000000000000,プロデューサー,"でも、前より気付かれること多くなったよな
+街も歩きにくくなっただろ？","Tapi akhir-akhir ini kamu makin sering dikenali orang ya.
+Jalan di luar jadi susah nggak?"
+2020012010070,透,え……歩けてる,Eh... Masih bisa jalan kok.
+0000000000000,プロデューサー,"そうか
+困ってないならいいんだ","Begitu ya.
+Syukurlah kalau kamu nggak merasa terganggu."
+2020012010080,透,"あー……した方がいい？
+変装","Ahh... Lebih baik kulakukan?
+Menyamar, maksudnya."
+0000000000000,プロデューサー,"いや、透がしたくないなら
+しなくてもいいよ","Nggak, kalau Toru nggak mau,
+nggak apa-apa nggak usah."
+2020012010090,透,『これひとつで、あなたの健康をバックアップ』,"『Cukup dengan satu ini, kesehatanmu pasti
+terjaga.』"
+0000000000000,プロデューサー,"うん。『バランス栄養食』って言われてるものだ
+透もこのパッケージ、見たことあるだろ？","Betul. Ini yang disebut 『batangan nutrisi
+seimbang』.
+Kamu pasti pernah lihat kemasan ini, kan?"
+2020012010100,透,"なんか、よく食べてる。クラスの人
+早弁代わりに","Mereka sering makan itu. Anak-anak di kelasku.
+Buat ganjal perut."
+0000000000000,プロデューサー,"小腹が空いた時に食べるには
+ちょうどいいもんな","Porsinya pas
+buat mengganjal perut yang sedikit lapar."
+0000000000000,プロデューサー,"今回は、その栄養商品のCM出演の依頼だ
+CMはドラマ仕立てになるらしい","Kali ini, ada tawaran buat kamu tampil
+di iklan produk ini.
+Katanya iklannya akan dibuat seperti drama pendek."
+0000000000000,プロデューサー,"だから、透がやってみてもいいって言ってくれるなら
+演技のレッスンも受けてもらう予定だ","Jadi, kalau Toru mau mengambil tawaran ini,
+akan ada jadwal Latihan akting buat kamu."
+2020012010110,透,レッスンかー……,Latihan ya...
+0000000000000,プロデューサー,"無理にやってもらいたいわけじゃない
+気が乗らないなら、断ってくれても構わないよ","Aku bukannya memaksamu menerimanya, kok.
+Kalau kamu nggak sreg, tawarannya boleh
+ditolak saja."
+0000000000000,プロデューサー,"けど、大きな案件だ
+面倒なことも多いが、返ってくるものも多い","Tapi ini proyek besar.
+Tuntutannya memang banyak, tapi hasilnya juga
+sebanding."
+2020012010120,透,じゃあ、やる,"Kalau gitu, kulakukan."
+0000000000000,プロデューサー,"え……
+いいのか？","Eh...
+Kamu yakin?"
+2020012010130,透,撮られるのは一緒でしょ,Sama saja kan dengan tampil di kamera?
+0000000000000,プロデューサー,"それはそうだけど……よく考えてほしい
+透に窮屈な思いは、なるべくさせたくないんだ","Mungkin memang begitu, tapi... aku mau kamu
+memikirkannya baik-baik. Aku nggak mau kamu merasa
+terpaksa mengambil keputusan ini."
+select,,本当にいいのか？,"Kamu benar-benar
+yakin soal ini?"
+select,,責任を負うことになる,"Ini artinya kamu
+harus menanggung
+tanggung jawab."
+select,,忙しくなるぞ？,"Kamu bakal sibuk,
+lho?"
+2020012010140,透,"うん
+欲しいから、今は","Iya.
+Aku mau itu. Untuk sekarang."
+2020012010150,透,それに────,Lagipula────
+2020012010160,透,"なんかあっても、取ってくれるでしょ
+責任","kamu juga bakal ikut menanggung tanggung jawabnya, kan?"
+2020012010170,透,一緒に,Bersama.
+0000000000000,プロデューサー,"ああ、もちろんだ
+透だけに背負わせたりはしないよ","Iya. Tentu saja.
+Aku nggak akan membiarkanmu menanggungnya sendirian."
+0000000000000,プロデューサー,────やるってことでいいんだな？,"────Jadi kuanggap kamu mau menerima
+tawarannya, ya?"
+0000000000000,プロデューサー,"わかった
+でも何かあれば、いつでも俺に言ってくれ","Baiklah.
+Tapi kalau ada apa-apa, jangan sungkan bilang ke aku."
+2020012010180,透,うん,Iya.
+0000000000000,プロデューサー,"クライアントは大手健康食品会社だ
+その企業のイメージを損ねるようなことはできない","Klien kali ini perusahaan makanan kesehatan besar.
+Jadi kamu nggak boleh melakukan apa pun yang
+merusak citra perusahaan itu."
+0000000000000,プロデューサー,"透も、もうわかってると思うけど
+透の自由は、ある程度制限されることになるし────","Aku yakin Toru sudah tahu ini, tapi
+ini artinya kebebasanmu akan dibatasi
+sampai batas tertentu, dan────"
+2020012010190,透,わかってる,Aku tahu.
+2020012010200,透,でも────,Tapi────
+2020012010210,透,"もらえないんでしょ
+なんにも背負わなかったら","Aku nggak akan dapat apa-apa, kan.
+Kalau aku nggak menanggung apa pun."
+2020012010220,透,でかいやつ,Yang besar-besar.
+0000000000000,プロデューサー,ああ、そうだ,"Iya, benar."
+2020012010230,透,じゃあ、やる,"Kalau gitu, kulakukan."
+2020012010240,透,もらいたいから,Soalnya aku mau itu.
+0000000000000,プロデューサー,"演技のレッスンもそうだけど
+大手のCMだから、きっと露出も増える","Sudah pasti termasuk Latihan akting,
+tapi menerima tawaran iklan sebesar ini juga berarti
+kamu akan lebih sering tampil di tempat lain."
+0000000000000,プロデューサー,"透が自由に過ごせる時間が
+今よりも減ってしまうかもしれない","Jadi, waktu luangmu mungkin akan lebih sedikit
+dari sekarang."
+2020012010250,透,うん,Iya.
+2020012010260,透,"でも……なんか、足りなくて
+最近","Tapi... rasanya ada yang kurang.
+Akhir-akhir ini."
+2020012010270,透,それに────,Lagipula────
+2020012010280,透,嬉しいことでしょ、増えてくの,"Itu hal yang bagus, kan. Bertambah banyak."
+0000000000000,プロデューサー,"ああ、そうだな
+嬉しいことだ","Iya, kamu benar.
+Itu memang hal yang bagus."
+2020012010290,透,やるから、ちゃんと,Akan kulakukan dengan benar. Serius.
+2020012010300,透,見てて,Lihat saja aku.
+info,produce_events/202001201.json,,
+Translator,OrangeKabocha,,

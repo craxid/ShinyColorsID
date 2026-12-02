@@ -1,0 +1,147 @@
+id,name,text,trans
+0000000000000,プロデューサー,いい調子だなぁ、透────,"Bagus sekali, Toru────"
+0000000000000,カメラマン,いいねぇ……！,Bagus itu...!
+0000000000000,カメラマン,"いいねいいねぇ……！
+もう一発────","Bagus, bagus sekali...!
+Satu lagi────"
+0000000000000,カメラマン,きたよっ、いい感じ……！,Itu dia! Kelihatan bagus semua...!
+2020005030010,透,イエーイ,Hore.
+0000000000000,プロデューサー,"アイドルとしてはまだまだ駆け出し、
+知名度なんて全然だけど────","Sebagai idol dia baru di garis start, dan
+namanya sama sekali belum tersebar luas, tapi──"
+0000000000000,雑誌記者,"──へぇ……！　なるほど
+いいですねぇ……！","──Hee...! Oh begitu.
+Ini akan jadi bagus...!"
+2020005030020,透,"ふふっ
+そうかなぁ","Fufu.
+Menurutmu?"
+0000000000000,雑誌記者,"いやー、ファンのみなさんも
+そういうエピソード、期待されてると思いますよ！","Bukan, percayalah, para penggemar menyukai cerita kecil seperti ini──mereka akan menantikannya, jangan salah!"
+2020005030030,透,"えー
+お皿洗ったってだけなのに","Eee.
+Padahal aku cuma mencuci beberapa piring."
+0000000000000,雑誌記者,"いいですねー！
+クールに似合わず親孝行……！　いい！","Dan itu bagus! Berbakti pada orang tua, berlawanan dengan citra kerenmu...! Itu bagus!"
+0000000000000,プロデューサー,"透なりに、透の前にあるもの
+ちゃんとのぼって────","Dengan caranya sendiri, Toru menghadapi apa yang ada di depannya dengan benar, mendaki──"
+2020005030040,透,お疲れさ────,Selamat bekerjaaa────
+0000000000000,広告マン,"期待の大新人ですよ……！
+いやーいいなぁ！","Pendatang baru besar yang dipikirkan semua orang, kan...!
+Sungguh, bagus!"
+0000000000000,プロデューサー,"ははっ、ありがとうございます
+まぁ、まだこの世界には慣れてるとはいえなくて──","Haha. Terima kasih banyak. Yah, aku tidak bisa bilang dia sudah terbiasa dengan dunia ini──"
+0000000000000,広告マン,"そこがいい！
+ピュアーなんだよなぁ、いい！","Jangan remehkan itu! Itu bagus!
+Dia murni, segar, semua itu──hal bagus!"
+0000000000000,プロデューサー,"き、恐縮です
+もっと魅力をお伝えできるように精進────","Su-Sangat baik dari Anda. Aku berkomitmen melakukan yang terbaik untuk menyampaikan pesonanya, untuk menunjukkan apa yang dia──"
+0000000000000,広告マン,"いいですねー！
+努力してくって見せ方もまた────","Bagus untuknya!
+Kita akan bersama memikirkan presentasi lain──"
+0000000000000,プロデューサー,のぼって────,Mendaki────
+0000000000000,誰か,いい！,Bagus!
+0000000000000,誰か,いいねぇ！,Bagus sekali!
+0000000000000,誰か,いい！！,Bagus!!
+2020005030050,透,よくなーい……,Bagus apanya...
+0000000000000,プロデューサー,────どうした、透……？,"────Ada apa, Toru...?"
+2020005030060,透,あ……ごめん,Ah... maaf.
+2020005030070,透,"──なんかみんな
+いいねーって","──Hanya semua orang.
+Bilang 『bagus』, atau apa."
+0000000000000,プロデューサー,"……うん
+よく褒めてもらえてるよな、透は","...iya.
+Kamu cukup sering dipuji ya, Toru."
+2020005030080,透,……だから、『よくない』って,"...makanya, kubilang 『bagus apanya』."
+0000000000000,プロデューサー,……ん？,...hm?
+2020005030090,透,"そんな、よくないって
+私","Seperti segitu bagusnya.
+Seperti aku."
+2020005030100,透,"……っていうか
+いいかな、なんか","...tapi, maksudku.
+Mungkin semua baik-baik saja? Kurasa."
+0000000000000,プロデューサー,ああ……,Ah...
+0000000000000,プロデューサー,"……うん
+のぼるって、大変だよな──────","...iya.
+Mendaki itu memang berat──────"
+select,,いいよ,Tapi itu bagus.
+select,,信じられないか？,Tidak bisa percaya mereka?
+select,,よくない,Semua tidak bagus.
+2020005030110,透,────…………,────...
+0000000000000,プロデューサー,"いいよ
+だから、声をかけたんだ","Kamu bagus.
+Itulah kenapa aku memanggilmu."
+2020005030120,透,……でも,...tapi.
+2020005030130,透,…………,...
+0000000000000,プロデューサー,…………,...
+0000000000000,プロデューサー,"……『よくない』っていうのはさ
+『いいもの』が見えてる……ってことだよな","...saat kamu bilang sesuatu 『tidak bagus』, itu berarti kamu punya bayangan 『sesuatu yang bagus』... begitulah, kurasa."
+2020005030140,透,……え？,...eh?
+0000000000000,プロデューサー,"『いいもの』が見えてなきゃ
+『よくない』って、言えないだろ？","Tanpa bayangan 『sesuatu yang bagus』, kamu tidak akan bilang sesuatu 『tidak bagus』, kan?"
+2020005030150,透,"……あー
+うん","...ah...
+Iya."
+0000000000000,プロデューサー,見えてるんじゃないか、いいもの,"Jadi mungkin kamu punya bayangannya, kan? Tentang apa pun sesuatu yang bagus itu."
+2020005030160,透,…………────,...────
+2020005030170,透,────わかんないや,────Aku tidak tahu.
+0000000000000,プロデューサー,"……ははっ、うん
+いいんだ。ゆっくりで","...hahaha, iya.
+Tidak apa-apa. Kamu boleh pelan-pelan."
+2020005030180,透,"……そっか
+ごめん、そうだね","...oh begitu.
+Maaf. Iya, kamu benar."
+2020005030190,透,"ありがと
+──『いい』って言ってくれて","Terima kasih.
+──Karena bilang padaku ini 『bagus』."
+2020005030200,透,"────
+それは…………","────
+Itu, eh..."
+0000000000000,プロデューサー,"……まぁ、みんなの言うこと
+全部が全部ほんとじゃないかもしれない、とは思うよ",...yah... iya. Mungkin saja tidak semua orang mengatakan semuanya dengan tulus──seperti itu kebenaran bagi mereka. Aku memang berpikir begitu.
+0000000000000,プロデューサー,"難しいんだ
+難しい……世界だよな","Sulit.
+Ini... dunia yang sulit, sungguh."
+2020005030210,透,"────
+わかんないけど","────
+Aku tidak terlalu mengerti, itu saja."
+0000000000000,プロデューサー,"……うん
+だから、こっちは信じなきゃ","...hmm.
+Inilah kenapa aku... merasa percaya itu sangat penting."
+2020005030220,透,……え？,...eh?
+0000000000000,プロデューサー,"疑うっていうのはさ、
+自分のこと、疑うってことだから","Karena saat kamu meragukan seseorang,
+itu memakan dirimu. Kamu meragukan dirimu sendiri."
+2020005030230,透,"……
+……プロデューサー","...
+...Produser..."
+0000000000000,プロデューサー,"ごめんな
+信じられないとしたら、俺の力が足りないんだ","Maaf. Kalau kamu belum bisa percaya, berarti kekuatanku untuk membantumu belum cukup."
+0000000000000,プロデューサー,"俺が、
+信じられる最初の『みんな』にならないとな",Tapi aku tahu aku harus menjadi bagian pertama dari 『semua orang』 yang bisa dipercaya itu. Aku tahu aku harus melakukan sebanyak itu.
+2020005030240,透,────…………,────...
+2020005030250,透,"わからん
+けど────","Aku tidak terlalu mengerti.
+Tapi──"
+2020005030260,透,信じてるよ、プロデューサーは,"Aku memang mempercayaimu, Produser."
+2020005030270,透,────…………,────...
+0000000000000,プロデューサー,"……ごめん
+『いい』って言ってもさ、聞いてもらえないかと思って","...maaf. Kupikir kalau aku langsung bilang 『bagus』 padamu, kamu mungkin bahkan tidak mau mendengarnya."
+2020005030280,透,……聞くけど,"...Aku mau, kok."
+0000000000000,プロデューサー,……ほんとか？,...kamu yakin?
+2020005030290,透,"んー……
+聞かなかったかも","Hmm...
+Mungkin tidak mau."
+0000000000000,プロデューサー,……はは、うん,"...haha, iya."
+0000000000000,プロデューサー,"俺は『いい』って思う
+仕事の相手もお客さんも、『いい』って言ってくれる","Saat mereka bilang 『bagus』, aku sungguh berpikir kamu memang bagus. Aku begitu, dan orang-orang di pekerjaan kita begitu, dan para penggemar semua bilang begitu."
+0000000000000,プロデューサー,それで十分だって思う,Dan kurasa itu cukup untuk meyakinkanku.
+2020005030300,透,────…………,────...
+0000000000000,プロデューサー,"でも、もし『よくない』って言われてさ
+ちょっとでも心がちりっとしたら────",Tapi... kalau kamu ingin mendengar bahwa semuanya 『tidak bagus』──kalau itu terasa seperti kelegaan kecil jauh di dadamu──
+0000000000000,プロデューサー,それは、大きな一歩だって思う,Kalau begitu kurasa itu langkah yang berharga. Langkah besar.
+2020005030310,透,……プロデューサー,...Produser.
+0000000000000,プロデューサー,"いいか悪いか、
+もうちょっと後で決めよう。──な？","Kita bisa menunda menentukan yang bagus, dan buruk, dan semua itu, untuk sementara lagi. ──Ya?"
+2020005030320,透,────うん,────Iya.
+info,produce_events/202000503.json,,
+Translator,Emelia,,
