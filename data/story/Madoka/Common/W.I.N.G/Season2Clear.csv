@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,二次審査も通過だ……！\nおめでとう,Kita lolos putaran kedua...! Selamat.
+0000000000000,プロデューサー,それから、これも渡しておくよ,"Dan ini juga, untukmu."
+7021001030010,円香,手紙？,Surat?
+0000000000000,プロデューサー,円香宛のファンレターだよ,Surat penggemar yang ditujukan untukmu.
+7021001030020,円香,え……,Eh……
+0000000000000,プロデューサー,円香を応援してくれる人が、\n少しずつ増えている証だ,"Ini bukti bahwa orang-orang yang mendukungmu
+bertambah sedikit demi sedikit."
+7021001030030,円香,ずいぶんな物好きですね,"Seleranya aneh juga, ya."
+0000000000000,プロデューサー,……少し、読み上げてみようか,"……Sedikit, kubacakan ya."
+0000000000000,プロデューサー,『円香さんの歌声、とっても素敵です』\n『聞いていると私も頑張ろうって思えます』,"『Madoka-san, suara nyanyianmu sangat indah.』
+『Saat mendengarnya, aku merasa bisa berjuang juga.』"
+7021001030040,円香,私も？,Mereka bisa 『juga』?
+0000000000000,プロデューサー,『ライブで円香さんを見ると元気が出ます』\n『生命力に溢れている気がして……』,"『Saat melihat penampilan Madoka-san, aku jadi bersemangat.』
+『Dia terlihat penuh kehidupan……』"
+7021001030050,円香,生命力……？,Penuh kehidupan……?
+0000000000000,プロデューサー,『円香さんならトップアイドルも夢じゃ──,"『Kalau itu kamu, jadi idol top bukan cuma
+mimpi──』"
+7021001030060,円香,ああ、はい……もういいです\nよくわかりました,"Ah, ya……sudah cukup. Aku sudah paham."
+7021001030070,円香,この業界にいる人って、\nアイドルも、スタッフも、ファンも──,"Orang-orang di industri ini, termasuk idol, staf,
+dan fans──"
+7021001030080,円香,みんなエネルギッシュですよね,"Semuanya energik sekali, ya."
+0000000000000,プロデューサー,俺はそういうところが好きなんだけど,"Aku suka bagian itu, sih."
+7021001030090,円香,でしょうね、あなたと同じ人種なんですから,"Tentu saja, mereka sejenis denganmu."
+0000000000000,プロデューサー,はは、円香は少し苦手そうだよな,"Haha, sepertinya ini bukan gayamu, ya."
+7021001030100,円香,……まあ\n悪どい人種よりは、ほんの少しだけマシですね,"……Yah, setidaknya sedikit lebih baik daripada berurusan
+dengan orang-orang licik."
+0000000000000,プロデューサー,おや……ありがとう、嬉しいよ,"Wah……terima kasih, aku senang mendengarnya."
+7021001030110,円香,……今ほど失言を後悔したことはありません,"……Aku belum pernah menyesali keceplosan
+seperti kali ini."
+0000000000000,プロデューサー,残りのファンレターはどうする？\n家で読むなら持って帰ってもいいぞ,"Sisa surat penggemarnya bagaimana?
+Kalau mau membacanya di rumah, boleh dibawa pulang
+kok."
+7021001030120,円香,……,……
+7021001030130,円香,いえ、大丈夫です,"Tidak, tidak apa-apa."
+info,produce_events/702100103.json,,
+Translator,,,

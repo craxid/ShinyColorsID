@@ -1,0 +1,16 @@
+id,name,text,trans
+0000000000000,プロデューサー,やったぞ、一次審査を通過した！,"Kita berhasil, kamu lolos putaran pertama!"
+7021001010010,円香,そうですか,Begitukah?
+0000000000000,プロデューサー,まだ実感がわかないか？\nすごいことなんだぞ……！,Belum terasa nyata? Ini luar biasa...!
+7021001010020,円香,……まあ、通るだろうなと思っていましたので,"……Yah, kupikir aku akan lolos."
+0000000000000,プロデューサー,もちろん俺も思っていたよ\nでも、こうして結果が出ると……嬉しいなあ……！,"Tentu, aku juga berpikir begitu. Tapi melihat hasilnya
+seperti ini... aku senang sekali...!"
+7021001010030,円香,……\nよかったですね,"……Yah, syukurlah kalau begitu."
+0000000000000,プロデューサー,ああ！　まだまだ審査は続くけど、\nこのまま頑張っていこう！,"Ya! Masih ada lagi yang harus dilalui, tapi mari teruskan
+kerja bagus ini!"
+7021001010040,円香,あなたがそこまで喜ぶ理由はわかりませんが……,Aku tidak tahu kenapa kamu sesenang itu...
+7021001010050,円香,簡単に通過できるということはわかったので,Tapi sekarang jelas aku bisa lolos dengan mudah.
+7021001010060,円香,それは確かに嬉しく思います,Dan itu tentu membuatku senang.
+7021001010070,円香,このまま頑張りますね\n……それなりに,Aku akan terus berusaha... sewajarnya.
+info,produce_events/702100101.json,,
+Translator,,,
