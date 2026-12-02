@@ -1,0 +1,22 @@
+id,name,text,trans
+0000000000000,プロデューサー,"やったな、透！
+お客さんもみんな引き込まれて────","Kamu berhasil, Toru!
+Penonton sangat terbawa────"
+6020003020010,透,ねぇ、偉い？,"Mengagumkan, kan?"
+0000000000000,プロデューサー,"────ええと……
+うん。偉いぞ","────Eh...
+Iya. Itu mengagumkan."
+6020003020020,透,"────
+じゃ……すごい？","────
+Kalau begitu... luar biasa?"
+0000000000000,プロデューサー,"……すごいよ
+聞こえてただろ？　歓声","...Memang luar biasa.
+Kamu tidak dengar semua sorakan itu?"
+6020003020030,透,頑張った？,Aku berusaha sebaik mungkin?
+0000000000000,プロデューサー,"──────
+頑張ったよ、透","──────
+Kamu berusaha sebaik mungkin, Toru."
+6020003020040,透,────……いっか、じゃあ,"────......oke, kalau begitu."
+6020003020050,透,帰ろ,Ayo pergi.
+info,produce_events/602000302.json,,
+Translator,Ruru,,
