@@ -1,0 +1,32 @@
+id,name,text,trans
+6020004010010,透,……心配？,...Khawatir?
+0000000000000,プロデューサー,"……
+なんの心配だ","...
+Tentang apa?"
+6020004010020,透,"……
+ううん","...
+Bukan apa-apa."
+0000000000000,プロデューサー,"──気がかりなことを抱えたまま
+ステージに立ってもらうのは、俺の力不足だ。苦しいよ","──Membuatmu naik panggung dengan perasaan
+seperti itu, benar-benar menunjukkan ketidakmampuanku.
+Aku merasa sangat buruk tentang itu."
+0000000000000,プロデューサー,"けど……
+今日のことなら心配してない","Tapi...
+Jika ini tentang live hari ini, maka aku tidak khawatir."
+0000000000000,プロデューサー,ステージだから。ここが,Ini panggungnya.
+0000000000000,プロデューサー,────終わったら話し合おう,────Ayo kita bicarakan setelah live.
+6020004010030,透,"……
+言ったけど、無理って。あのことなら","...
+Sudah kubilang, tentang itu. Itu tidak mungkin."
+0000000000000,プロデューサー,"────でも、わかってるんだろ
+ステージが透を逃さない","────Tapi, kamu tahu itu, kan.
+Bahwa panggung tidak akan membiarkan Toru melarikan diri."
+0000000000000,プロデューサー,"カメラも、モニターも、お客さんも
+……この世界が透を逃さないよ","Begitu juga kamera, monitor, atau penonton.
+...Dunia ini tidak akan membiarkanmu melarikan diri."
+0000000000000,プロデューサー,"たくさんの心臓が脈を打ってる
+その音に、その匂いに────","Jantung berdenyut.
+Pada suara itu, bau itu────"
+0000000000000,プロデューサー,────ひかれてるんだろ、透,"────Mereka tertarik padamu, Toru."
+info,produce_events/602000401.json,,
+Translator,OrangeKabocha,,

@@ -1,0 +1,207 @@
+id,name,text,trans
+0000000000000,プロデューサー,"────その……
+────","────Ehm...
+────"
+1020004050010,透,心配？,Khawatir?
+0000000000000,プロデューサー,"──いや…………
+…………立ち入るつもりはないんだ、ええと──────","──Tidak...
+......Aku tidak bermaksud ikut campur, ehh──────"
+1020004050020,透,心配？,Khawatir?
+0000000000000,プロデューサー,………………心配だよ、それは,......Tentu saja aku khawatir.
+1020004050030,透,なんで,Kenapa?
+0000000000000,プロデューサー,……なんで、って,"... Kenapa, katamu..."
+1020004050040,透,"起こすから？　交通事故とか
+カレシと","Karena kamu khawatir itu akan menyebabkan kehebohan?
+Seperti kecelakaan lalu lintas? Dengan pacarku."
+0000000000000,プロデューサー,"ここのところ、
+すごく窮屈そうにしている気がして","Sepertinya itu mungkin menjadi masalah baginya
+di area ini."
+1020004050050,透,……ごめん,...Maaf.
+1020004050060,透,"爆発したい
+粉々になりたい","Aku ingin meledak.
+Dan berubah menjadi serpihan."
+0000000000000,プロデューサー,"……いや
+交通事故は、起こしてほしくないよ","...Tidak.
+Aku tidak ingin kecelakaan lalu lintas atau semacamnya
+terjadi."
+0000000000000,プロデューサー,"でも、それだけだ
+……透が嫌な思いをしないんだったら、いいんだ","Tapi, hanya itu.
+...Jika itu tidak membuatmu tidak nyaman,
+maka tidak apa-apa."
+1020004050070,透,……,...
+1020004050080,透,散らばりたい,Aku ingin berhamburan menjadi satu miliar keping.
+1020004050090,透,"……事務所が、じゃない？
+嫌な思いするの","...Bukankah agensinya yang akan begitu, sebaliknya?
+Yang akan menderita."
+0000000000000,プロデューサー,"────
+そんなふうに……思うのか","────
+Jadi... itu yang kamu pikirkan?"
+1020004050100,透,"……
+かかるじゃん、迷惑。すごい","...
+Itu akan menyebabkan banyak masalah, kan? Untuk semua orang."
+0000000000000,プロデューサー,"必ずかかるってわけじゃないよ
+────それとも、必ずかかるような何かがあるのか？","Itu tidak selalu begitu.
+────Atau, apakah kamu melakukan sesuatu yang mungkin
+menyebabkan itu?"
+1020004050110,透,……知らない,...Aku tidak tahu.
+1020004050120,透,"────……
+……っ────","────...
+...────"
+0000000000000,プロデューサー,"……
+俺こそ、ごめんな","...
+Aku juga minta maaf."
+0000000000000,プロデューサー,"最近……来ないからさ、事務所にも
+────落ち着ける場所が、他にあるのかもって","Akhir-akhir ini... Kamu tidak mampir ke kantor.
+────Jadi kupikir, mungkin, kamu menemukan tempat yang lebih
+nyaman di tempat lain."
+0000000000000,プロデューサー,"契約のことだよな
+……透に、窮屈な思いをさせてるの","Ini soal kontraknya, kan?
+...Karena itu, itu membuatmu merasa terikat olehnya."
+1020004050130,透,"……
+ううん────","...
+Tidak────"
+1020004050140,透,"街
+を","Api
+yang"
+1020004050150,透,"吹き飛ばす
+火","akan membakar kota
+sampai habis."
+1020004050160,透,"────うん
+かも","────Iya.
+Mungkin."
+0000000000000,プロデューサー,"……俺は、透に自由にしていてもらいたいよ
+何かで縛ったりしたくない、そうならないようにしたい","... Aku... ingin memberikan Toru kebebasan.
+Untuk tidak terikat oleh apa pun."
+0000000000000,プロデューサー,でも……,Tapi...
+0000000000000,広告マン,"腹ペコなんじゃないすか
+もっとでっかい餌場、必要になるでしょ","Dia itu haus darah, kan?
+Cepat atau lambat, dia akan mencari tempat berburu
+yang lebih besar."
+0000000000000,プロデューサー,"もっとなんていうか……
+透を驚かせるようなものがあるかもしれないとも思うんだ","Mungkin...
+Ada sesuatu yang mungkin lebih menggairahkan Toru."
+0000000000000,プロデューサー,……こういう、約束事の向こうにさ,"...Sesuatu, di luar janji-janji yang mengikat ini."
+0000000000000,プロデューサー,"────『未来』って言ってただろ？　クライアントさんも
+透の姿を通して、そういうものを感じさせたいって","Ingat apa yang kukatakan tentang ""masa depan""? Klien
+juga mengatakan bahwa mereka ingin kamu memiliki rasa
+masa depanmu sendiri melalui proyek ini."
+1020004050170,透,未来,Masa depan.
+1020004050180,透,……請けろってこと？,"...Jadi, maksudmu aku harus menerima tawarannya?"
+1020004050190,透,"やなこともあるけど、
+もっといいこともあるからってこと？","Karena ada hal-hal yang lebih baik di depan,
+bahkan jika aku menghadapi hal-hal yang tidak kusukai di sepanjang jalan?
+"
+0000000000000,プロデューサー,"────やなこと、か……
+透に、もっと違う自由をくれるものかもしれない","────Hal-hal yang tidak kamu sukai, ya...
+Mungkin ada jenis kebebasan yang berbeda menunggumu
+di depan, Toru."
+select,,"……
+矛盾してるよな","...
+Aku bertentangan dengan diriku sendiri,
+bukan"
+select,,"もっと欲しければ、
+透が","Yaitu,
+jika Toru menginginkannya"
+select,,"……
+ごめんな","...
+Maafkan aku"
+0000000000000,プロデューサー,"透が嫌な目に遭ってほしくないっていうのも
+本当なんだ。少なくとも俺はそうならないように頑張る","Memang benar aku tidak ingin menjadi penjahat
+di mata Toru.
+Setidaknya, aku berusaha untuk tidak menjadi itu."
+0000000000000,プロデューサー,"なんにも責任を引き受けないで、
+もっと多くをもらえるなんてことはないよ","Peluang tidak datang begitu saja jika kamu tidak mengambil
+langkah pertama menerima tanggung jawab sendiri."
+0000000000000,プロデューサー,"……だからって、無理するところじゃないんだ
+そう思ってるのも本当だよ","...Meski begitu, aku tidak berpikir kamu harus
+memaksakan diri untuk mengambil sesuatu yang tidak kamu sukai.
+Aku serius."
+0000000000000,映画の中の男,"『────そして起爆装置が作動。瞬間的な圧縮、
+急激な反応の連鎖、それによって────』","""Serangkaian reaksi berantai seketika
+melahirkan sumber energi yang luar biasa.
+Dan kemudian────"""
+1020004050200,透,"……
+じゃ、いい。請け────","...
+Kalau begitu, oke. Akan kuteri────"
+0000000000000,プロデューサー,"いいんだ……！　今答えを出すのはやめよう
+……もう少しだけ、一緒に考えないか","Tidak apa-apa...! Kamu tidak harus memberiku jawaban sekarang.
+...Tolong, aku mohon. Pikirkan lebih matang."
+0000000000000,プロデューサー,"俺の説明も足りてない。……これじゃ、
+透に責任を押し付けてるのとほとんど変わらないよな","Aku tidak menjelaskannya padamu dengan cukup baik. ...Dengan begini,
+itu tidak berbeda dengan aku mendorong tanggung jawab
+padamu, Toru."
+1020004050210,透,……プロデューサー,...Produser.
+0000000000000,プロデューサー,"すぐにワンマンだ。大事な問題と、大事なステージ、
+ひとつひとつ、順番に向かい合っていこう","Live solonya akan datang. Kamu memiliki panggung penting
+yang harus dipersiapkan dan pertanyaan penting
+yang harus dijawab. Ayo hadapi masalah ini, satu per satu."
+0000000000000,プロデューサー,"……な
+俺も、もうちょっと言葉にするから","...Baiklah?
+Aku juga akan berusaha menyampaikannya dengan kata-kata
+dengan benar."
+1020004050220,透,……,...
+0000000000000,映画の中の男,『────それによって、莫大なエネルギーが発生する』,"""Sebagai hasilnya, sejumlah besar energi
+dilepaskan."""
+1020004050230,透,"……
+うん","...
+Iya."
+0000000000000,プロデューサー,"……うん
+帰ろう","...Iya.
+Ayo pulang."
+1020004050240,透,……うん,...Iya.
+1020004050250,透,"────
+どんなだろう、火薬のにおい","────
+Aku penasaran seperti apa. Bau mesiu."
+1020004050260,透,"できたの？　先生
+爆弾","Apakah kamu berhasil, guru?
+Dalam membuat bomnya?
+"
+1020004050270,透,──────…………,──────......
+0000000000000,映画館前の貼り紙,『閉館のご案内』,"""Mengenai penutupan"""
+0000000000000,映画館前の貼り紙,"『長らくのご愛顧を賜りまして誠にありがとうございます。
+経営状況の悪化、ならびに当ビルの閉鎖に伴い』","""Kami berterima kasih atas dukungan Anda yang berkelanjutan pada
+tempat kami. Karena kondisi bisnis yang memburuk
+dan penutupan gedung ini, kami telah memutuskan"""
+1020004050280,透,"──────
+うそ","──────
+Tidak mungkin.
+"
+0000000000000,映画館前の貼り紙,"『跡地に新設されるショッピングビル内に
+入る予定はございません』","""Kami tidak memiliki rencana untuk pindah ke mal perbelanjaan baru
+yang akan menggantikan gedung saat ini."""
+0000000000000,映画館前の貼り紙,"『商号または名称：
+────建設株式会社』","""Nama perusahaan:
+────Construction Co., Ltd."""
+1020004050290,透,"…………──────
+あそこじゃん","...──────
+Itu mereka."
+0000000000000,プロデューサー,"──家を売るだけじゃなくて、その土地の目玉になるような
+大きい施設を建てたり開発したりする企業なんだ","──Mereka tidak hanya menjual rumah, melainkan,
+lokasi yang menarik. Mereka telah membangun dan mengembangkan
+beberapa bangunan besar lainnya juga."
+1020004050300,透,"あそこじゃん
+これ","Itu.
+Mereka orangnya."
+1020004050310,透,バチン……,Klik...
+0000000000000,女子高生１,"────ウケるー！！　オバチャン消えたとかー！！
+ここ鬼適当だからマジー！","────Ini lucu banget!! Wanita konternya
+hilang!! Seluruh tempat ini benar-benar terserah
+pada titik ini!"
+0000000000000,劇場売店の女性店員,"……
+消えて","...
+Pergi sana."
+0000000000000,劇場男性スタッフ,すみませーん……閉館です……,Maaf... Kami tutup...
+1020004050320,透,バチーン…………！,Boooom...!
+1020004050330,透,"──────ふふっ
+無理だわー","──────Fufu.
+Aku tidak bisa memenangkan ini."
+1020004050340,透,"焼かれてた
+焼かれたくないものが","Aku membakarnya.
+Satu hal yang tidak ingin kubakar."
+1020004050350,透,それで,"Dan sekarang,"
+1020004050360,透,"くれるらしい
+焼いたヤツが、私に","itu menyerahkannya padaku.
+Yang kubakar."
+1020004050370,透,未来を,Masa depan.
+info,produce_events/102000405.json,,
+Translator,OrangeKabocha,,

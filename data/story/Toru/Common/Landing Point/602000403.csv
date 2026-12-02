@@ -1,0 +1,27 @@
+id,name,text,trans
+6020004030010,透,……,...
+0000000000000,プロデューサー,"……
+いいステージだよ、すごく","...
+Itu penampilan yang sangat bagus."
+6020004030020,透,"……
+あー","...
+Ahh."
+0000000000000,プロデューサー,……心配か？,...Khawatir?
+6020004030030,透,"……ふふっ
+何、真似？","...Fufu.
+Meniruku?"
+6020004030040,透,"まあ、いるし。みんなも
+それに────","Yah, aku khawatir. Begitu juga semua orang.
+Dan lagipula────"
+6020004030050,透,────わかんないや,────Aku tidak tahu.
+6020004030060,透,"でも
+考えなくてよくなる","Tapi,
+itu membantu untuk tidak memikirkannya."
+6020004030070,透,ここにいる時は,Saat aku di sini.
+0000000000000,プロデューサー,……透,...Toru.
+6020004030080,透,"わかるんだ、ここなら
+どうすればいいか","Setidaknya aku tahu apa yang harus kulakukan.
+Saat aku di sini."
+0000000000000,プロデューサー,うん,Iya.
+info,produce_events/602000403.json,,
+Translator,OrangeKabocha,,
