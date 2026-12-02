@@ -1,0 +1,68 @@
+id,name,text,trans
+0000000000000,町おこし実行委員,円香ちゃん、良いステージだったよ～,"Panggung yang bagus, Madoka-chan～"
+2021012040010,円香,ありがとうございます,Terima kasih banyak.
+0000000000000,町おこし実行委員,いやあ……本当に良い声してるね！,Serius... Suaramu luar biasa!
+0000000000000,町おこし実行委員,"言葉が心にすとんと入ってきて、
+私に歌ってくれてるのかと思ったよ……ははは！","Liriknya menyentuh hati dengan jernih, kupikir kamu
+sedang bernyanyi tepat untukku...... hahaha!"
+2021012040020,円香,………………,......
+0000000000000,町おこし実行委員,"ああ、プロデューサーさんなら連絡がきたみたいで
+慌ててどこかへ行ったよ","Oh iya, Produser-san-mu dapat telepon dan pergi
+ke suatu tempat dengan terburu-buru."
+2021012040030,円香,……そうですか,"... Begitu, ya."
+0000000000000,町おこし実行委員,"あとは閉幕の挨拶に出てもらうだけだから
+ご飯食べておいでよ","Satu-satunya yang tersisa untukmu adalah upacara penutupan,
+jadi makan dulu saja selagi bisa."
+0000000000000,町おこし実行委員,"弁当がねえ……あるにはあるんだけど
+どうせなら露店で買ったやつのが美味しいと思うから","Memang ada kotak makan...... tapi, aku tetap pikir
+makanan dari stan festival akan lebih enak."
+2021012040040,円香,"わかりました
+せっかくですから、お言葉に甘えさせて頂きます","Baiklah.
+Kalau begitu, saya terima tawaran baik Anda."
+2021012040050,円香,────────────────……,──...
+2021012040060,off,"浮かれた匂い、浮かれた灯り
+浮かれた音楽、浮かれた人の笑顔────","Aroma yang meriah, cahaya yang meriah.
+Musik yang riang, dan senyum yang euforia──"
+2021012040070,off,光の波を漂うように,"Gelombang cahaya, seolah dihanyutkan"
+2021012040080,off,浮いている自分,"Dan diriku, melayang"
+0000000000000,プロデューサー,───────なんだ、ここにいたのか,"───Ah, di situ kamu."
+2021012040090,円香,……………………,......
+0000000000000,プロデューサー,"…………ああ、このお面
+さっきたこ焼きと一緒にもらったんだ","...Ah benar, aku dapat topeng ini bersama
+takoyaki tadi."
+0000000000000,プロデューサー,ひょったこくん,Namanya Hyottako-kun.
+2021012040100,円香,……は？,...Hah?
+0000000000000,プロデューサー,『マドカ、ヨクガンバッタゾー』,"'Hei Madoka, kamu sudah bekerja dengan bagus～'"
+0000000000000,円香,……………………,......
+2021012040120,円香,……忙しそうに出ていった、と聞いていましたが,"...Aku dengar kamu sibuk dan harus pergi
+sebentar."
+2021012040130,円香,"呑気さを演出する余裕があるようで
+なによりです","Senang melihatmu cukup luang untuk bertingkah begitu
+santai,"
+2021012040140,円香,ミスター・フェスティバル,Tuan Festival.
+0000000000000,プロデューサー,いや……さっきようやく解放されたんだ,Tidak... Aku baru bebas dari pekerjaan barusan.
+0000000000000,プロデューサー,"まあ、特に心配はしてなかったよ
+会場の空気からもいい手応えを感じた","Aku tidak terlalu mengkhawatirkanmu, sih; bisa
+kurasa kamu tampil baik dari suasana venue."
+2021012040150,円香,そうですか,"Begitu, ya."
+0000000000000,プロデューサー,……きっと届いたと思う,...Aku yakin lagumu sampai ke mereka.
+0000000000000,プロデューサー,"刹那を越えて、円香の歌が
+ひとりでも多くの心に","Melampaui momen itu, dan ke hati banyak orang."
+0000000000000,off,今を越えて,Melampaui masa kini
+2021012040160,円香,……いつまで着けているんですか、それ,...Sampai kapan kamu akan memakai itu.
+0000000000000,プロデューサー,"えっ……！
+可愛いんだけどなあ","Eh......!
+Padahal ini lucu."
+0000000000000,プロデューサー,"子どもがお小遣いで買うには少し痛い値段だろう？
+欲しくてもなかなか手に入らないなあ、なんて────","Ini mungkin cukup mahal untuk anak-anak dengan
+uang saku mereka yang sedikit, kan? Meski kamu menginginkannya,
+mungkin sulit didapat, tidakkah kamu pikir?"
+2021012040170,off,────今,"────Saat ini
+(────Momen ini)"
+0000000000000,プロデューサー,"大人になって通り過ぎても、
+あの、欲しかった気持ちはずっと残っていたりするよな","Katakanlah kamu tumbuh besar dan menemukannya, perasaan
+bahwa kamu pernah menginginkannya itu tetap tinggal, tahu."
+2021012040180,off,その面を着けた、あなたは……────,"Memakai topeng itu, kamu hanya sedang...──"
+2021012040190,円香,……まったく似合いませんね,"...Yah, itu sama sekali tidak cocok untukmu."
+info,produce_events/202101204.json,,
+Translator,,,
