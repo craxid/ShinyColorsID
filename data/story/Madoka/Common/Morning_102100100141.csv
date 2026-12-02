@@ -1,0 +1,25 @@
+id,name,text,trans
+0000000000000,プロデューサー,"おはよう──
+ん、髪切った？","Pagi──
+Hmm? Kamu potong rambut?"
+1021001001410010,円香,……昨日と一緒ですが,...Masih sama seperti kemarin.
+0000000000000,プロデューサー,あれ、違ったか,"Eh, salah lihat, ya...?"
+0000000000000,プロデューサー,（なんとなくいつもと違う気がするんだけど……）,(Entah kenapa rasanya dia berbeda dari biasanya......)
+select,,えーと、それじゃ……,"Hmm, kalau begitu..."
+select,,メイクを変えたとか……,"Kamu mengganti
+riasanmu..."
+select,,シャンプーを変えた？,"Kamu mengganti
+samponya?"
+1021001001410030,円香,"……さっきからなんですか？
+些細な変化にも気付けちゃうアピール？","...Kamu kenapa, dari tadi?
+Mau pamer bisa menyadari perubahan sekecil apa pun?"
+1021001001410040,円香,色気付いた中学生みたい……ふふっ,Seperti anak SMP yang baru puber... fufu.
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya lancar.)"
+1021001001410050,円香,じろじろ見ないでください,Tolong jangan menatapku seperti itu.
+1021001001410060,円香,普通に考えて失礼な行動はやめてもらえますか,Berhentilah melakukan hal yang jelas-jelas tidak sopan itu.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1021001001410070,円香,え、こわ……,"Eh, menyeramkan..."
+1021001001410080,円香,近づかないでください……,Tolong jangan mendekat...
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... seharusnya aku mengatakan hal lain...)
+info,produce_communications/102100100141.json,,
+Translator,,,

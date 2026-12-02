@@ -1,0 +1,25 @@
+id,name,text,trans
+0000000000000,プロデューサー,"取引先からフルーツゼリーをもらったんだ
+パインとチェリー、どっちがいい？","Klien memberi kita jeli buah.
+Kamu mau nanas atau ceri?"
+1021001001210010,円香,どちらでも,Terserah.
+0000000000000,プロデューサー,"……それなら、じゃんけんで！
+円香が勝ったらパイン、負けたらチェリーにするか！","...Kalau begitu, suit saja!
+Kalau Madoka menang dapat nanas, kalau kalah dapat ceri!"
+1021001001210020,円香,は？,Ha?
+0000000000000,プロデューサー,いくぞ、じゃーんけん──,"Ayo, suit──"
+select,,ぐー,Batu.
+select,,ちょき,Gunting.
+select,,ぱー,Kertas.
+1021001001210030,円香,──私の勝ちですね,──Aku menang.
+1021001001210040,円香,……チェリーで,...Aku ambil ceri.
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya lancar.)"
+1021001001210050,円香,──で、あいこの場合は？,"──Lalu, kalau seri bagaimana?"
+1021001001210060,円香,"はぁ、とにかくどうでもいいので、
+適当にください","Haa, pokoknya terserah, beri saja yang mana pun."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1021001001210070,円香,何、ひとりではしゃいでいるんですか,Kenapa kamu heboh sendiri?
+1021001001210080,円香,付き合いませんよ,Aku tidak mau ikut.
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... seharusnya aku mengatakan hal lain...)
+info,produce_communications/102100100121.json,,
+Translator,,,

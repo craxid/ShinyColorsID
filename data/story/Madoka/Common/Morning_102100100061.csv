@@ -1,0 +1,25 @@
+id,name,text,trans
+1021001000610010,円香,……,......
+1021001000610020,円香,"今日の事務所、
+……いい香りがします",...Kantor hari ini wanginya enak.
+0000000000000,プロデューサー,言われてみると確かに……,"Setelah kamu bilang begitu, memang iya..."
+1021001000610030,円香,…………,......
+select,,花瓶の花かな,"Mungkin dari
+bunga di
+vas itu."
+select,,コーヒーかな,"Mungkin dari
+kopi."
+select,,柔軟剤かな,"Mungkin dari
+pelembut
+pakaian."
+1021001000610040,円香,あ、新しい花……,"Ah, bunga baru..."
+1021001000610050,円香,ちゃんと世話をしている人がいるんですね……,Ternyata ada yang benar-benar merawatnya...
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya lancar.)"
+1021001000610060,円香,……それはいつもですよね。あなたのせいで,...Itu memang selalu ada. Gara-gara kamu.
+1021001000610070,円香,私が言っているのは違います,Yang kumaksud bukan itu.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1021001000610080,円香,え、あなたのシャツの……？,"Eh, kemejamu...?"
+1021001000610090,円香,はぁ……言うんじゃなかった……,Aah... Seharusnya aku tidak mengatakannya...
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... seharusnya aku mengatakan hal lain...)
+info,produce_communications/102100100061.json,,
+Translator,,,
