@@ -1,0 +1,102 @@
+id,name,text,trans
+3020003020010,透,しゃー,Okeeー
+3020003020020,透,やろ,Ayo lakukan.
+3020003020030,小糸,……！,...!
+3020003020040,雛菜,……？,...?
+3020003020050,円香,……,...
+3020003020060,透,やるよー,"Ayo, kita mulai."
+3020003020070,透,"はい、柔軟
+はい！","Ayo, pemanasan.
+Ayo."
+3020003020080,小糸,……う、うん！,...I-Iya!
+3020003020090,小糸,"今日は透ちゃん
+張り切ってるね……！","Hari ini Toru-chan
+semangat banget ya...!"
+3020003020100,透,うん,Iya.
+3020003020110,透,"ほら、雛菜も
+はい","Ayo, Hinana juga.
+Sini."
+3020003020120,雛菜,うん～！,Iya～!
+3020003020130,雛菜,なんか、やる気だね～？,Kamu semangat banget ya～?
+3020003020140,円香,ったく,Dasar.
+3020003020150,透,いくよー,Ayo mulai.
+3020003020160,透,樋口、補助しようか,"Higuchi, mau kubantu?"
+3020003020170,円香,いい、いい,"Nggak usah, nggak usah."
+3020003020180,透,"オッケー
+じゃ首回りから────","Oke.
+Kita mulai dari putaran leher────"
+3020003020190,小糸,右、右、右、キメ……！,"Kanan, kanan, kanan, pose...!"
+3020003020200,透,────右、右、右、キメ,"────Kanan, kanan, kanan, pose."
+3020003020210,小糸,えっと、あれ……？,"Ehm, eh...?"
+3020003020220,小糸,キメ、がこう……！,"Posenya, kayak gini...!"
+3020003020230,透,こう……,Kayak gini...
+3020003020240,小糸,"うん！
+じゃ、せーの────","Iya!
+Kalau gitu, satu, dua────
+"
+3020003020241,透＆小糸,右、右、右、キメ……！,"Kanan, kanan, kanan, pose...!"
+3020003020250,雛菜,なんか違くない～？,Kok kelihatannya agak beda～?
+3020003020260,透,……,...
+3020003020270,透,"見てて、雛菜
+もっかい","Lihat baik-baik, Hinana.
+Sekali lagi.
+"
+3020003020280,雛菜,"ん～！
+食べながらでいい～？","Iya～!
+Boleh sambil makan nggak～?
+"
+3020003020290,透,"オッケー
+──小糸ちゃん","Oke.
+──Koito-chan."
+3020003020300,小糸,え、あ、うん……！,"Eh? Ah, iya...!"
+3020003020301,透＆小糸,右、右、右、キメ……！,"Kanan, kanan, kanan, pose...!"
+3020003020310,透,右、右、右、キメ……,"Kanan, kanan, kanan, pose..."
+3020003020320,雛菜,"あは～ 
+このかばん、学校で見た～","Aha～
+Itu tas yang kulihat di sekolah～"
+3020003020330,小糸,"可愛いね……！
+雑誌の付録って感じしないし……","Lucu ya...!
+Nggak kelihatan kayak bonus majalah juga..."
+3020003020340,透,右、右、右、キメ……,"Kanan, kanan, kanan, pose..."
+3020003020350,円香,────見せて,────Coba kulihat.
+3020003020360,小糸,"ほら、これ
+すごいよね……！","Ini lho, yang ini.
+Bagus kan...!"
+3020003020370,円香,"ふうん……
+でも確かにすごくかぶりそう","Hmm...
+Tapi memang kelihatannya gampang kembaran sama orang."
+3020003020380,透,キメ……,Pose...
+3020003020390,雛菜,透先輩、終わり～？,"Toru-senpai, sudah selesai～?"
+3020003020400,小糸,"と、透ちゃん
+一緒に、やる……？","To-Toru-chan,
+mau latihan bareng?
+"
+0,ダンストレーナー,"１、２、３、４
+右、右、右、キメ……！","1, 2, 3, 4
+Kanan, kanan, kanan, pose...!
+"
+0,ダンストレーナー,はい、いいでしょう……！,"Baik, kelihatan bagus...!"
+3020003020410,透,ふー……,Fuu...
+0,ダンストレーナー,"──とってもいい感じです
+みなさん、なんだかレベルが上がったわね！","──Itu bagus sekali.
+Sepertinya level kalian semua naik satu tingkat!
+"
+3020003020420,小糸,は、はい……！,I-Iya...!
+3020003020430,雛菜,へ～？,Heh～?
+0,円香,……,...
+3020003020441,小糸＆雛菜,────,────
+3020003020450,透,……よしっ,...Baiklah.
+0,ダンストレーナー,"こうやって意識を高く持って
+レッスンに臨んでもらえたら嬉しいです","Saya akan sangat senang kalau kalian semua
+terus seperti ini dalam Latihannya."
+3020003020460,小糸,は、はい……,B-Baik...
+0,ダンストレーナー,その調子で頑張りましょうね,"Ayo pertahankan tempo ini, ya."
+3020003020461,一同,ありがとうございました……！,Terima kasih banyak...!
+3020003020470,透,よし、行こう,"Oke, ayo pergi."
+3020003020480,小糸,……？,...?
+3020003020490,透,行こう、バッティングセンター,Ke tempat latihan memukul.
+3020003020500,円香,……,...
+3020003020510,透,これで打てる,"Dengan ini, aku akan berhasil memukulnya."
+3020003020520,円香,……打てるか,...yakin bisa.
+info,produce_events/302000302.json,,
+Translator,OrangeKabocha,,
