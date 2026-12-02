@@ -1,0 +1,101 @@
+id,name,text,trans
+0000000000000,女子高生１,──……わ……！,──...Wah...!
+0000000000000,女子高生２,"見て見て、うちの推し、
+初週のランキング１位……！","Waduh, lihat peringkat ini! Oshi nomor satuku di peringkat 1, minggu pertama...!"
+0000000000000,女子高生１,うお、やったじゃん……,"Wah, selamat ya..."
+0000000000000,女子高生２,"めっちゃうれし……あっ、
+ベストアルバム発売だって──……","Senang banget... ah, katanya album terbaiknya akan rilis──..."
+0000000000000,プロデューサー,…………,...
+0000000000000,女子高生２,──……あ、このさ、最近デビューした子……,"──...eh, akhir-akhir ini, ada anak yang baru debut ini..."
+0000000000000,女子高生２,"私、知ってるんだよね
+昔のクラスメイト","Aku kenal dia, lho.
+Dulu teman sekelasku."
+0000000000000,女子高生１,へー、どれ？,Hmm. Yang mana?
+0000000000000,女子高生２,ほら、この円香って子,"Nih, yang ini, Madoka."
+0000000000000,プロデューサー,…………,...
+0000000000000,女子高生１,──えー、かわいい感じじゃん,"──Eh, dia kelihatan imut juga."
+0000000000000,女子高生２,"そうだね、見た目いいから
+目立ってはいた","Iya! Penampilannya memang bagus,
+langsung menonjol buatku."
+0000000000000,女子高生２,"でも、こういうことやるとは思わなかったよね
+なんか……ふーん、って感じ","Tapi aku tidak menyangka dia akan melakukan hal semacam ini. Dia itu, kayak... tipe yang cuma bilang ""hmm"", tahu?"
+0000000000000,女子高生１,アハハ、なにそれ──,"Ahaha, maksudnya apa itu──"
+0000000000000,プロデューサー,…………,...
+0000000000000,プロデューサー,（この子たち、気付いていないのか……）,(Sepertinya anak-anak ini belum sadar...)
+0000000000000,プロデューサー,（同じ車両にいること……）,(Bahwa kami ada di gerbong yang sama...)
+0000000000000,女子高生２,"いや、思い出したんだけどさ
+昔、この子に言ったことあったの","Tapi nih, itu mengingatkanku pada sesuatu. Dulu aku pernah bicara dengannya, sudah lama sekali."
+0000000000000,女子高生２,"かわいいからアイドルになれそうだねって
+だけど、その時は興味ないって言ってたんだよね","Kataku dia imut sekali, dia pasti bisa jadi idol. Tapi waktu itu dia bilang tidak tertarik."
+0000000000000,女子高生２,誰彼構わず、媚びるのは好きじゃないって,Dia bilang dia tidak suka bersikap manis ke semua orang tanpa pandang bulu.
+0000000000000,女子高生１,その言い方もどうって思うけどね,"Ngomong-ngomong, cara dia bilang begitu juga keterlaluan, sih."
+0000000000000,女子高生２,"ねー！　それなのに結局やってんじゃん！
+……って笑っちゃって","Iya kan! Dan sekarang dia malah jadi idol beneran!
+...eh, berhenti ketawa?"
+0000000000000,女子高生１,"やっぱ、スカウトとかされたら
+その気になっちゃったんじゃない？","Tidak, mungkin akhirnya dia di-scout atau semacamnya dan jadi tertarik, kan?"
+0000000000000,女子高生２,そうなのかな？　自分で応募したのかも,Menurutmu begitu? Mungkin saja. Mungkin dia mendaftar sendiri untuk semuanya.
+0000000000000,女子高生１,国民的美少女になりたいです！　って？,"Kayak, ""Aku ingin jadi gadis tercantik se-negeri!"" gitu?"
+0000000000000,女子高生２,"アハハ、夢が大きすぎる
+やっぱかわいい子は違うわ","Ahaha! Mimpi yang terlalu besar!
+Ya ampun, gadis imut memang beda."
+0000000000000,女子高生１,ほんと真似できないねー,"Iya, serius, kita tidak mungkin meniru itu."
+0000000000000,プロデューサー,……,...
+0000000000000,プロデューサー,（……別の車両に行こう）,(...pindah ke gerbong lain saja.)
+0000000000000,プロデューサー,（──……円香）,(──...Madoka.)
+0000000000000,プロデューサー,……！,...!
+2021005020010,円香,『余計な気遣い』,『Tidak usah mengkhawatirkanku.』
+0000000000000,プロデューサー,…………,......
+0000000000000,プロデューサー,『大丈夫なのか？』,『Kamu tidak apa-apa dengan ini?』
+2021005020020,円香,"『噂話くらい、誰でもする』
+『自分にはするなとか不可能でしょ』","『Itu cuma gosip. Semua orang melakukannya.』
+『Membuatku dikecualikan dari gosip itu mustahil.』"
+2021005020030,円香,『気にするだけ無駄』,『Mengurusinya justru yang sia-sia.』
+0000000000000,プロデューサー,…………,......
+select,,『でも』……,『Tapi』...
+select,,『気にしないからって』,"『Karena aku tidak memedulikannya,
+justru aku jadi memikirkannya.』"
+select,,……『そうだな』,"...『Iya,
+kamu benar.』"
+0000000000000,プロデューサー,『わざわざ目の前で聞かなくてもいい』,『Tidak perlu duduk di situ dan mendengarnya tepat di depan wajahmu.』
+2021005020040,円香,『大して変わらない』,『Tidak banyak berubah.』
+2021005020050,円香,"『どこにでも噂話はありますし』
+『今は、その範囲が広くなっただけ』","『Di mana pun akan ada gosip.』
+『Yang berubah cuma jangkauannya yang makin luas.』"
+2021005020060,円香,『わかっていたことなので』,『Lagipula kita sudah tahu ini akan terjadi.』
+0000000000000,プロデューサー,『確かに、そうだ』,『Kurasa itu benar.』
+0000000000000,プロデューサー,"『俺も、円香が気にしていたら言ったかもしれない』
+『気にするな、好きに言わせておけって』","『Kamu tahu, kalau kamu memikirkannya, mungkin aku akan bilang hal yang sama.』
+『Jangan dipikirkan, biarkan mereka bicara sesukanya, semacam itu.』"
+0000000000000,プロデューサー,"『あの子たちは円香のことを何も知らないんだもんな』
+『うん。言いたいだけ言わせておけばいい』","『Anak-anak itu toh tidak tahu apa-apa tentangmu, Madoka.』
+『Iya. Biarkan saja mereka bicara sesukanya.』"
+2021005020070,円香,『はい』,『Iya.』
+2021005020080,円香,『何も知らずにいてもらいます』,『Biarkan saja mereka tidak tahu apa-apa.』
+2021005020090,円香,『これからもずっと』,『Sekarang dan selamanya.』
+0000000000000,プロデューサー,『気にならないとは限らないから』,『Aku tidak bisa memastikan seberapa banyak yang bisa kamu abaikan.』
+0000000000000,プロデューサー,『少しだけ心配になったんだ』,『Itulah kenapa aku sedikit khawatir.』
+0000000000000,プロデューサー,『必ずしも、正面で向かい合う必要はない』,『Kamu tidak harus selalu menghadapinya secara langsung.』
+0000000000000,プロデューサー,『現に、俺は少しだけ嫌な気持ちになったよ』,"『Sungguh, duduk di sini dan mendengar ini membuatku merasa agak tidak enak.』"
+2021005020100,円香,"『それなら別の車両に行ってくれて構いません』
+『引き止めてすみませんでした』","『Kalau begitu tidak apa-apa kalau kamu pindah ke gerbong lain.』
+『Maaf sudah menahanmu di sini.』"
+2021005020110,円香,『私の』,『Jangan』
+2021005020120,円香,『代弁者になろうとしないで』,『pernah berpikir jadi juru bicaraku.』
+0000000000000,プロデューサー,『ほっとこう』,『Biarkan saja.』
+0000000000000,プロデューサー,"『すまん、悪いんだけど』
+『到着までちょっと寝てていいかな』","『Maaf harus minta ini, tapi』
+『boleh aku tidur sebentar sampai stasiun kita?』"
+2021005020130,円香,『起こしませんよ』,『Aku tidak akan membangunkanmu.』
+0000000000000,プロデューサー,『了解、ありがとう』,"『Siap, terima kasih.』"
+0000000000000,女子高生１,──……えー……フフッ……,──...ehh?... Heheh...
+0000000000000,女子高生２,……ありえないでしょ…………それに……,...tidak mungkin... lagipula...
+0000000000000,女子高生１,アハハ──……あ、やばいやばい、降りなきゃ！,"Ahaha──... oh, waduh, waduh, kita harus turun!"
+0000000000000,円香,………………,......
+2021005020150,円香,さっきの『アイドルになれそうって言った時』の……返事,"Bagian tadi. ""Waktu aku bilang dia bisa jadi idol"", itu... jawabannya."
+2021005020160,円香,あれ、あの子の嘘なので,Bagian itu bohong besar darinya.
+0000000000000,プロデューサー,……………………ああ,......iya.
+0000000000000,プロデューサー,俺は円香の言葉を信じるよ,"Aku percaya pada kata-katamu, Madoka."
+2021005020170,円香,…………寝てたんじゃないんですか,...bukannya kamu tadi tidur?
+info,produce_events/202100502.json,,
+Translator,"Emelia, Pluie",,
