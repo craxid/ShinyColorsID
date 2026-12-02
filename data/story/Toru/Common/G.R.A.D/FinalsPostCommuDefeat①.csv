@@ -1,0 +1,45 @@
+id,name,text,trans
+6020003090010,透,"やば、クラスの人いる
+めっちゃ","Waduh. Teman-teman kelasku ada di sini.
+Banyak."
+0000000000000,プロデューサー,"おお……！　来てくれてたんだな
+制服の集団がいたけど────","Oooh...! Jadi itu mereka.
+Aku melihat sekelompok orang berseragam────"
+0000000000000,プロデューサー,"いいぞ、後で皆さんのとこ
+行ってきてあげてくれ","Kamu boleh menyapa mereka setelah ini selesai. Ya, tahu kan."
+6020003090020,透,"ふふっ
+うーす","Hehe.
+Siap."
+6020003090030,透,"あと、いた。ツイスタの人も
+DJ","Orang Twesta itu juga ada di sini.
+DJ."
+0000000000000,プロデューサー,"えっ、あぁ……じゃあご挨拶しないとな
+着替える前がいいかな","Eh, oh... Kalau begitu kita harus pergi menyapa.
+Mungkin sebelum kamu ganti baju."
+6020003090040,透,"ていうか、あっちから来た
+撮ったし、また。一緒に","Kami sudah mengobrol kok.
+Foto bareng lagi juga. Bersama."
+0000000000000,プロデューサー,────えっ,────Eh.
+6020003090050,透,"あと、映像ディレクターの人もいた
+頑張ってたねって。よろしくだって、プロデューサーにも","Sutradara videonya juga datang.
+Katanya aku bekerja dengan bagus. Berharap bisa
+bekerja denganku, dan Produser."
+0000000000000,プロデューサー,……えっと、透────,"...Ehm, Toru────"
+6020003090060,透,"あと、ラジオの人も
+なんか花贈ってくれたんだって、事務局の方に","Personalitas radionya juga.
+Katanya mereka mengirim bunga atau semacamnya ke kantor kita."
+6020003090070,透,"あと、見た
+先生も。ダンスの",Aku juga melihat instruktur dancenya.
+0000000000000,プロデューサー,"……！　そ、そうなのか……
+ご用事だって言ってたのに、顔出してくれたんだな────","......! B-Betulan...!
+Katanya mereka sibuk, tapi tetap datang─"
+0000000000000,プロデューサー,"────透、ははっ
+優勝したみたいじゃないか、なんだか","────Toru, haha.
+Rasanya kayak kamu menang, entah kenapa."
+6020003090080,透,"あー
+ふふっ","Aah.
+Hehe."
+6020003090090,透,うん,Iya.
+6020003090100,透,そうかも,Kurasa begitu.
+info,produce_events/602000309.json,,
+Translator,Ruru,,

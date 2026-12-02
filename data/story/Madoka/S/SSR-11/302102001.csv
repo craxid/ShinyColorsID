@@ -1,0 +1,76 @@
+id,name,text,trans
+3021020010010,円香,夢,Sebuah mimpi.
+3021020010020,円香,俯瞰しながら,"Kalau kamu melihat dari atas,"
+3021020010030,円香,そこにいる,Kita ada di sana.
+3021020010040,円香,大海原の船の上,Di atas perahu di lautan luas yang terbuka.
+3021020010050,円香,…………,......
+3021020010060,円香,からっぽの帆船,"Sebuah perahu layar kosong,"
+3021020010070,円香,と,Dan
+3021020010080,透,おー、竜,"Ohh, seekor naga."
+3021020010090,雛菜,どこ～？,Di mana~?
+3021020010100,小糸,"……あ、いた！
+雛菜ちゃん、右の空だよ……！","......Ah, itu dia!
+Hinana-chan, lihat langit di sebelah kananmu......!"
+3021020010110,雛菜,"……あ、ほんとだ～
+飛んでるね～","......Ah, kamu benar~
+Dia benar-benar bisa terbang~"
+3021020010120,円香,…………,......
+3021020010130,透,おーい,Heei.
+3021020010140,透,戻ってこーい,Kembaliii.
+3021020010150,小糸,……行っちゃったね,"......Dia pergi, ya."
+3021020010160,雛菜,また戻ってくるといいね～,Semoga dia kembali lagi~
+3021020010170,円香,……,......
+3021020010180,円香,ねえ,Hei.
+3021020010190,円香,"この船、海に浮かんだまま
+進んでない","Perahu ini hanya mengapung di laut,
+dan tidak bergerak sama sekali."
+3021020010200,透,え？,Hah?
+3021020010210,透,"だって
+凪いでるし、今","Karena,
+sekarang sedang tenang."
+3021020010220,円香,……うちらどこ向かってるんだっけ,"......Kita tadi menuju ke mana, ya?"
+3021020010230,雛菜,雛菜もわかんない～,Hinana juga tidak tahu~
+3021020010240,円香,は？,Hah?
+3021020010250,雛菜,"へ～だって～
+なんとなく波に乗ってるし～","Hmmm~ Karena,
+entah bagaimana kita hanya terbawa ke sini oleh ombak~"
+3021020010260,円香,……じゃあ、質問を変えるけど,"......Kalau begitu, biar kuganti pertanyaannya."
+3021020010270,円香,何してるの？,Kita sedang apa?
+3021020010280,透,"んー
+待ってる？","Hmmm.
+Kita menunggu?"
+3021020010290,透,釣れるの,Hasil tangkapan.
+3021020010300,円香,"船の上、何もないし
+何も釣れた様子がないんだけど","Tidak ada apa-apa di perahu.
+Dan kelihatannya kita juga belum menangkap apa-apa."
+3021020010310,小糸,"え、えっと……
+からっぽだからだよ……！","E-Ehm......
+Itu karena di sini kosong......!"
+3021020010320,円香,……うちら遭難してる？,......Apakah kita terdampar?
+3021020010330,円香,それで、食料調達してるの？,"Juga, apakah kita dapat makanan?"
+3021020010340,透,んー,Hmm...
+3021020010350,円香,それともただ退屈なだけ？,Atau kamu hanya membuang waktu lagi?
+3021020010360,透,んー,Hmm...
+3021020010370,円香,……,......
+3021020010380,円香,わからない,Aku tidak tahu.
+3021020010390,円香,私はなんで乗ってるの？,Kenapa aku ada di perahu?
+3021020010400,円香,……いや,......Tidak.
+3021020010410,円香,どうせ考えたって無駄,Percuma memikirkan itu juga.
+3021020010420,透,樋口,Higuchi.
+3021020010430,透,降りるの？,Kamu mau turun?
+3021020010440,円香,さあ,Entahlah.
+3021020010450,円香,"そもそも
+なんで乗ってるのか","Pertama-tama,
+Kenapa naik perahu ini?"
+3021020010460,透,え────,Ermm
+3021020010470,off,"きたから？
+バーンって","Karena sejak kita naik,
+Rasanya seperti, BAM, kan?"
+3021020010480,off,楽しそうだから？,Karena kelihatannya seru?
+3021020010490,off,み、みんながいるから……？,K-Karena semua orang ada di sini......?
+3021020010500,円香,それはきっかけでしょ,Tapi itu hanya hal yang membuat kita ada di sini.
+3021020010510,円香,みんなはどうして乗り続けるの,"Kenapa semua orang masih di atas perahu
+(Suara: Kenapa aku masih di atas perahu)"
+3021020010520,円香,この船に,Perahu ini
+info,produce_events/302102001.json,,
+Translator,Mycstea,,

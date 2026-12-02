@@ -1,0 +1,23 @@
+id,name,text,trans
+6020003040010,透,────ふふっ,────Hehe.
+0000000000000,プロデューサー,……どうした？,...Apa yang lucu?
+6020003040020,透,"……あ、ううん
+あの時、こんなだったよね。カニ","...Ah. Dia mungkin melakukan ini.
+Kepiting dari waktu itu."
+0000000000000,プロデューサー,あぁ……干潟にいたやつか,Oh... Yang di dataran lumpur itu.
+0000000000000,プロデューサー,"バンザイしてダンスするやつだろ？
+──チゴガニ、だっけか","Dia menari dengan lengan ke atas, kan?
+──Ilyoplax pusilla, kurasa."
+6020003040030,透,"ふふっ……
+やばい、覚えてるとか。名前","Hehe...
+Kamu ingat namanya. Mengesankan."
+0000000000000,プロデューサー,"だって、そりゃあ
+透が教えてくれたんだから────","Yah, tentu saja,
+Aku mempelajarinya darimu────"
+6020003040040,透,────ふふっ,────Haha.
+6020003040050,透,"やってくるね、じゃ
+チゴガニ、みたいに","Ayo kita lakukan, kalau begitu.
+Seperti ilyoplax pusilla."
+6020003040060,透,見てて,Lihat aku.
+info,produce_events/602000304.json,,
+Translator,,,

@@ -1,0 +1,18 @@
+id,name,text,trans
+6020001020010,透,──あー……\nごめん、プロデューサー,"──Ah...
+Maaf, Produser."
+6020001020020,透,ダメだったみたい,Sepertinya tidak berhasil.
+0000000000000,プロデューサー,ダメって……,"""Tidak berhasil""..."
+0000000000000,プロデューサー,ダメじゃないよ、全然,Bukan tidak berhasil. Sama sekali bukan.
+6020001020030,透,……\nそう？,"...
+Betulan?"
+0000000000000,プロデューサー,ああ、ダメなんかじゃない\nわりといい顔してるぞ,"Iya, ini bukan gagal. Sama sekali bukan.
+Wajahmu juga kelihatannya tidak berpikir begitu."
+6020001020040,透,……ふふっ,...heheh.
+6020001020050,透,うん。私も……\nダメって感じはしないよ,"Iya. Aku...
+Aku tidak merasa ini akhir dari segalanya."
+6020001020060,透,なんか、どっちかっていうと\nこれからいいこと始まるって感じ,"Entah kenapa, kalau harus kubilang──
+Rasanya sekarang ini justru awal dari sesuatu yang baik."
+6020001020070,透,……ありがとね、プロデューサー,"...Makasih untuk semuanya, Produser."
+info,produce_events/602000102.json,,
+Translator,Emelia,,

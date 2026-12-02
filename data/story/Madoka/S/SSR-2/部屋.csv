@@ -1,0 +1,91 @@
+id,name,text,trans
+3021005030010,円香,…………,......
+3021005030020,円香,なんか……あっつ……,Entah kenapa... panas...
+3021005030030,円香,"ちょっと……
+部屋、暑い","Hei...
+Ruangan ini, panas."
+0000000000000,透,……,...
+3021005030050,円香,"エアコンの温度、下げるよ
+いい？","Suhu AC-nya kuturunkan ya.
+Boleh?"
+0000000000000,透,……,...
+3021005030070,円香,……浅倉？,...Asakura?
+3021005030080,透,………………,......
+3021005030090,円香,…………,......
+3021005030100,円香,……ったく,...sudahlah.
+3021005030110,円香,……浅倉、浅倉,"...Asakura, Asakura."
+3021005030120,透,…………,......
+3021005030130,円香,"起きて
+起きないならほっとく","Bangun.
+Kalau tidak bangun, kutinggal saja."
+3021005030140,透,…………,......
+3021005030150,円香,……寝るなら、ベッド,"...kalau mau tidur, di kasur."
+3021005030160,透,"────
+あれ……","────
+Eh..."
+3021005030170,透,……寝てた？,...aku tertidur?
+3021005030180,円香,…………,......
+3021005030190,透,"……映画────
+終わったかー","...filmnya──
+sudah selesai ya."
+3021005030200,透,"見る？
+つづき","Mau lihat?
+Lanjutannya."
+3021005030210,円香,"……それでもいいけど
+なんかもう０時過ぎてるし","...boleh juga sih,
+tapi ini sudah lewat tengah malam."
+3021005030220,円香,"ちゃんと寝たら
+私も帰る","Tidurlah yang benar,
+lalu aku pulang."
+3021005030230,透,あー……,Aah...
+3021005030240,透,"じゃ
+寝るわ","Kalau begitu
+aku tidur."
+3021005030250,円香,明日の予定は？　わかってる？,Jadwal besok? Kamu ingat?
+3021005030260,透,わかってるわかってる……,"Ingat, ingat..."
+3021005030270,円香,言ってみて,Coba sebutkan.
+3021005030280,透,"あー……
+レッスン、なんか","Aah...
+Latihan, sesuatu."
+3021005030290,円香,…………,......
+3021005030300,円香,寝な、おやすみ,"Tidurlah, selamat malam."
+3021005030310,透,はいよー……,Iyaa...
+3021005030320,円香,……,...
+3021005030330,透,…………,......
+3021005030340,円香,……,...
+0000000000000,off,『ふうん……？　何か見てるのかな』,『Hmm...? Dia sedang melihat apa ya』
+0000000000000,off,『何か、ずっと見上げてる』,『Dia terus menatap ke atas』
+0000000000000,off,『ね、なんだろう……』,"『Iya, apa ya...』"
+3021005030350,off,私は、わかる,"Aku, paham."
+3021005030360,off,透が何を見てるのか,Apa yang sedang Toru lihat.
+0000000000000,off,『なるほどね…………』,『Begitu ya...』
+0000000000000,off,『見た目だけなら、あんまり使えないかなと思ったけど』,"『Kalau hanya mengandalkan penampilan, kurasa dia tidak akan terlalu terpakai, tapi』"
+3021005030370,off,私は、知ってる,"Aku, tahu."
+3021005030380,off,透が何を秘めてるのか,Apa yang Toru sembunyikan.
+0000000000000,off,『み、みんな見てる……』,『S-semuanya melihat...』
+0000000000000,off,『みんな、透ちゃん見てる……』,『Semuanya... melihat Toru-chan...』
+3021005030390,off,そうだね,"Benar, kan."
+0000000000000,off,『みんな、見惚れてた』,『Semua orang terpesona melihatmu』
+0000000000000,off,『小糸も雛菜も、スタッフさんも』,"『Koito juga, Hinana juga. Para staf juga』"
+3021005030400,off,私以外のみんなはね,"Semua orang selain aku, ya."
+3021005030410,円香,『色々、考えてきたんだ？』,"『Sudah memikirkan banyak hal, ya?』"
+3021005030420,透,『え？』,『Eh?』
+3021005030430,off,知ってる,Aku tahu.
+3021005030440,off,わかってる,Aku paham.
+3021005030450,off,私だけは,"Hanya aku yang bisa bilang,"
+3021005030460,off,浅倉透を,"untuk Asakura Toru,"
+3021005030470,透,…………,......
+0000000000000,円香,…………,......
+3021005030490,透,"…………
+……あれ────","...
+...eh──"
+0000000000000,円香,…………,......
+3021005030510,透,"……あれ
+いるし","...eh.
+Kamu masih di sini."
+3021005030520,円香,もう行く,Aku pulang sekarang.
+3021005030530,透,やば……ふとん蹴ってるじゃん,Gawat... selimutnya kutendang-tendang.
+3021005030540,透,……見てた？,...kamu lihat?
+3021005030560,円香,見てない,Tidak lihat.
+info,produce_events/302100503.json,,
+Translator,Emelia / Belvera,,

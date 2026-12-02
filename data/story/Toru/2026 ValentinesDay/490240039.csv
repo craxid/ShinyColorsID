@@ -1,0 +1,16 @@
+id,name,text,trans
+4902400390010,透,"ねー
+欲しい？","Heei.
+Mau?"
+0000000000000,プロデューサー,"ん……？
+何をだ？","Hm...?
+Mau apa?"
+4902400390020,透,イエスかノー,Iya atau tidak.
+0000000000000,プロデューサー,"え……ああ、もしかして差し入れのお返しか？
+用意してくれてるなら、イエスだよ","Eh... Ahh, maksudnya balasan buat makanan ringan itu?
+Kalau sudah kamu siapkan, jawabku iya."
+4902400390030,透,"ふふっ、欲しいんだ？
+じゃあ……あげる","Fufu, jadi kamu mau?
+Kalau gitu... ini untukmu."
+info,special_communications/490240039.json,,
+Translator,OrangeKabocha,,

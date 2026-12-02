@@ -1,0 +1,29 @@
+id,name,text,trans
+6020003030010,透,"──朝からだっけ
+明日って","──Besok.
+Dari pagi?"
+0000000000000,プロデューサー,"え？　あぁ……
+悪いな、オフにできなくて","Eh? Iya...
+Maaf, aku berharap bisa memberimu libur."
+6020003030020,透,ううん,Tidak apa-apa.
+0000000000000,プロデューサー,"透、その……
+結果のことはいいんだ","Hei, Toru...
+Jangan terlalu memikirkan hasilnya."
+6020003030030,透,"……あー
+ごめん。なんか","...Ah.
+Maaf, tapi."
+6020003030040,透,減る？　仕事,Apakah tawaranku akan berkurang?
+0000000000000,プロデューサー,"……透が、たくさん仕事をしたいなら
+頑張って取ってくるよ、どんな時だって","...Kalau kamu mau banyak pekerjaan,
+akan kuusahakan mendapatkannya, apa pun yang terjadi."
+6020003030050,透,……ふふっ,...Hehe.
+6020003030060,透,かっこいい,Kamu keren juga.
+0000000000000,プロデューサー,"……
+いや────","......
+Eh────"
+6020003030070,透,"つられる
+プロデューサーに","Aku terpancing,
+oleh Produser."
+6020003030080,透,────持ってきてよ、仕事,────Bawakan padaku. Pekerjaan.
+info,produce_events/602000303.json,,
+Translator,Ruru,,
