@@ -1,0 +1,29 @@
+id,name,text,trans
+6020002010010,透,──わりといるね、お客さん,"──Lumayan banyak ya, penontonnya."
+0000000000000,プロデューサー,"……ん？
+えっ","......Hm?
+Eh."
+0000000000000,プロデューサー,"あれっ、リハにお客さん入れるのか……！？
+そんな話聞いて────","Eh, gladi resik pakai penonton segala...?!
+Aku tidak dengar apa-apa soal itu────"
+6020002010020,透,"……え
+冗談なんだけど","...Eh?
+Aku bercanda."
+0000000000000,プロデューサー,"……！
+透ー……","...!
+Toru..."
+0000000000000,プロデューサー,"──リハってさ、貴重な時間だから……
+もう少し緊張感持ってやってくれたら嬉しいんだけどな？","──Dengar, gladi resik itu waktu yang berharga...
+Aku senang kalau kamu bisa sedikit
+lebih tegang saat menjalaninya, ya?"
+6020002010040,透,"えー
+だから……","Eeh.
+Tapi..."
+6020002010050,透,やってたんじゃん,"Aku menjalankannya, kan."
+0000000000000,プロデューサー,……何を,...Menjalankan apa?
+6020002010060,透,イメージトレーニング,Latihan membayangkan.
+6020002010070,透,"席、いっぱいだから
+お客さんで","Kursinya penuh, tahu.
+Oleh penonton."
+info,produce_events/602000201.json,,
+Translator,OrangeKabocha,,
