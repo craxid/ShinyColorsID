@@ -1,0 +1,36 @@
+id,name,text,trans
+0000000000000,プロデューサー,パンプキンパイの香りがするアロマなぁ──,Aroma pai labunya harum sekali──
+0000000000000,プロデューサー,"（試供品、つい受け取っちゃったけど……
+いやー……珍しいよな……。季節柄ってやつか……？）","(Ini cuma sampel gratisan yang kuterima begitu saja, sih......
+Tapi pai seperti ini jarang ada......
+Mungkin karena lagi musimnya......?)"
+0000000000000,プロデューサー,"まぁでもせっかくもらったし、
+ちょっとぐらい試してみるか……！","Yah, mumpung sudah dapat,
+sekalian saja kucoba......!"
+0000000000000,プロデューサー,────────え？,────────Eh?
+0000000000000,off,気がつくと、見知らぬ部屋の中にいた,"Saat tersadar, aku sudah berada di ruangan
+asing."
+0000000000000,off,"目の前には異世界の円香
+──どうやらまた迷い込んでしまったらしい","Di hadapanku berdiri Madoka dari dunia lain.
+──Sepertinya aku terseret ke hal aneh lagi."
+0000000000000,off,"脱出しようと調べた唯一の扉には鍵がかかっていて
+開けるためには番号が必要だった","Saat mencari jalan keluar, hanya ada satu pintu yang terkunci.
+Perlu kode angka untuk membukanya."
+0000000000000,off,"『私とゲームでもして、鍵となる番号を当ててみては？』と
+円香は言った────","Madoka berkata, ""Bagaimana kalau bermain permainan denganku,
+lalu menebak angka yang jadi kuncinya?"""
+4902200610010,円香,"何度も何度も
+懲りずに現れるとか……馬鹿なの？","Berkali-kali muncul tanpa kapok
+begitu...... bodoh, ya?"
+0000000000000,プロデューサー,……返す言葉もないな,......Aku kehabisan kata-kata.
+4902200610020,円香,"危機感のない生き物は
+……狩られ、食べ尽くされてその種を絶やす","Makhluk hidup yang tak punya rasa bahaya
+......akan diburu dan dimangsa sampai punah."
+4902200610030,円香,"まだ──逃がしてくれるんじゃ、なんて
+呑気に考えていませんよね？","Jangan-jangan── kamu masih berpikir naif
+aku akan melepaskanmu lagi?"
+4902200610040,円香,"では、ゲームを始めましょうか
+────あなたがほんの少しでも、長生きするために","Kalau begitu, mari mulai permainannya.
+────Agar kamu bisa hidup sedikit lebih lama."
+info,special_communications/490220061.json,,
+Translator,Mycstea,,
