@@ -1,0 +1,23 @@
+id,name,text,trans
+1021001000410010,円香,これ,Ini.
+0000000000000,プロデューサー,……宅配便？,...Paket kiriman?
+1021001000410020,円香,"他に誰もいなかったので、
+私が受け取っておきました","Tidak ada orang lain, jadi aku yang menerimanya."
+0000000000000,プロデューサー,そうだったのか,"Oh, begitu."
+select,,助かったよ,"Kamu sudah
+membantuku."
+select,,ありがとう,Terima kasih.
+select,,……中身は見た？,"...Kamu sudah
+melihat isinya?"
+1021001000410030,円香,……こういう時は対応してもいいんですか？,"...Dalam situasi seperti ini, bukankah memang seharusnya begitu?"
+1021001000410040,円香,"勝手に受け取っていいものか、
+判断できないことに後で気付きまして","Aku baru sadar belakangan, aku tidak tahu apakah boleh menerimanya begitu saja."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya lancar.)"
+1021001000410050,円香,いえ,Bukan apa-apa.
+1021001000410060,円香,それでは,"Kalau begitu, aku pergi dulu."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1021001000410070,円香,……私がそこまで非常識だと思いますか,...Kamu kira aku akan melakukan hal seceroboh itu?
+1021001000410080,円香,それとも、見られたらまずいものでした？,Atau isinya sesuatu yang tidak boleh kulihat?
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... seharusnya aku mengatakan hal lain...)
+info,produce_communications/102100100041.json,,
+Translator,,,

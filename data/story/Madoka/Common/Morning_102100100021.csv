@@ -1,0 +1,24 @@
+id,name,text,trans
+0000000000000,プロデューサー,円香、おはよう,"Madoka, selamat pagi."
+1021001000210010,円香,おはようございます,Selamat pagi.
+1021001000210020,円香,"私のことは構わず、
+どうぞ仕事に集中してください","Jangan hiraukan aku, silakan fokus bekerja saja."
+0000000000000,プロデューサー,（よーし、それなら仕事の話を……）,"(Baiklah, kalau begitu soal pekerjaan...)"
+select,,ユニットについて,"Tentang
+unit."
+select,,仕事の資料について,"Tentang dokumen
+pekerjaan."
+select,,レッスンについて,"Tentang
+latihan."
+1021001000210030,円香,……みんなにも関わることですか？,...Ini menyangkut yang lain juga?
+1021001000210040,円香,"従うかどうかは聞いてから考えますが
+とりあえず、話してください","Soal ikut atau tidak, kuputuskan setelah mendengarnya. Ceritakan saja dulu."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya lancar.)"
+1021001000210050,円香,はい、わかりました,"Baik, mengerti."
+1021001000210060,円香,見ておきます,Akan kulihat.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1021001000210070,円香,あなたに話せることがあるんですか？,Memangnya ada hal yang bisa kubahas denganmu?
+1021001000210080,円香,余計なアドバイスなら結構です,Aku tidak butuh nasihat yang tidak perlu.
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... seharusnya aku mengatakan hal lain...)
+info,produce_communications/102100100021.json,,
+Translator,,,

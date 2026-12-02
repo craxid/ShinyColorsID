@@ -1,0 +1,21 @@
+id,name,text,trans
+0000000000000,プロデューサー,"────円香、このパフェ
+さっき買ってきたんだ。ホワイトデーに","────Madoka, parfait ini
+baru kubeli tadi. Untuk White Day."
+4901900420010,円香,……,......
+0000000000000,プロデューサー,"ご家族の分もあるから
+よかったら後で食べてくれ","Ada juga untuk keluargamu,
+jadi makanlah nanti bersama mereka."
+4901900420020,円香,……ありがとうございます,......Terima kasih.
+4901900420030,円香,"あなたは込めましたか？
+これに、何か気持ちを","Apa kamu memasukkan sesuatu ke parfait ini?
+Perasaanmu, maksudnya."
+0000000000000,プロデューサー,"えっ……そうだな
+急いでたから……","Hmm...... Yah, aku belinya buru-buru, jadi....."
+4901900420040,円香,ふうん,Hmm.
+4901900420050,円香,"では、美味しいと感じたら
+あなたは嘘つきということで","Kalau rasanya enak,
+berarti kamu pembohong..."
+4901900420060,円香,……いただきます,"......Baik, akan kumakan."
+info,special_communications/490190042.json,,
+Translator,Mycstea,,

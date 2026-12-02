@@ -1,0 +1,27 @@
+id,name,text,trans
+0000000000000,プロデューサー,"円香、おはよう
+今日はいい天気だなあ","Madoka, selamat pagi. Cuacanya bagus hari ini, ya."
+1021001000110010,円香,はい,Ya.
+1021001000110020,円香,…………,......
+0000000000000,プロデューサー,（か、会話が続かない……）,(O-obrolannya tidak berlanjut......)
+select,,午後は雨らしいけど,"Katanya sore
+nanti akan
+hujan."
+select,,朝食は食べた？,"Kamu sarapan
+apa
+tadi?"
+select,,今日は何時に起きた？,"Hari ini kamu
+bangun jam
+berapa?"
+1021001000110030,円香,はい,Ya.
+1021001000110040,円香,知っています,Aku tahu.
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya lancar.)"
+1021001000110050,円香,……つまらない質問,...Pertanyaan yang membosankan.
+1021001000110060,円香,"そこからどうやって会話を広げるのか、
+逆に見ものですね",Aku justru penasaran bagaimana kamu mengembangkan obrolan dari pertanyaan itu.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1021001000110070,円香,話しかけないでください,Tolong jangan ajak aku bicara.
+1021001000110080,円香,無駄な会話にエネルギーを使いたくないので,Aku tidak mau membuang energi untuk obrolan tak berguna.
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... seharusnya aku mengatakan hal lain...)
+info,produce_communications/102100100011.json,,
+Translator,,,

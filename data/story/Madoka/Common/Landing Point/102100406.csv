@@ -1,0 +1,65 @@
+id,name,text,trans
+1021004060001,円香,おはようございます,Selamat pagi.
+0000000000000,スタッフ,おはようございまーす！,Selamat pagiii!
+0000000000000,スタッフ,ついに今日が来ましたね,Akhirnya hari ini tiba juga.
+0000000000000,スタッフ,"ソロライブ本番……
+絶対に成功させましょう！","Hari pelaksanaan live solo......
+Mari kita pastikan ini sukses!"
+1021004060010,円香,はい,Ya.
+1021004060020,円香,よろしくお願いします,Mohon bantuannya.
+0000000000000,照明スタッフ,"ポスターの厳かな雰囲気に合わせて、
+ステージの演出も抑えめで構成したんだけど","Menyesuaikan suasana poster yang khidmat, pengarahan panggungnya
+kami buat sederhana,"
+0000000000000,照明スタッフ,ラストではカラフルな照明を使おうと思うの,tapi untuk penutup kami akan memakai pencahayaan warna-warni.
+0000000000000,照明スタッフ,色は混ざると濁るけどね,"Warna kalau tercampur akan menjadi keruh, sih."
+0000000000000,照明スタッフ,光は混ざると────,Dan cahaya kalau tercampur────
+1021004060030,円香,────……,────......
+1021004060040,円香,他人のためなんて自己陶酔,"Berkata demi orang lain
+hanyalah kepuasan diri,"
+1021004060050,円香,そんな奉仕的な気持ちはない,aku tidak punya perasaan mengabdi seperti itu.
+1021004060060,円香,"もちろん自己承認の欲もない
+──特に飢えてはいなかったから","Tentu saja, aku juga tidak punya keinginan untuk diakui
+──karena aku tidak pernah menginginkannya."
+1021004060070,円香,でも、そうしたことより,"Tapi, daripada hal-hal seperti itu,"
+1021004060080,円香,体が歌いたいと言っている,tubuhku berkata ingin bernyanyi.
+1021004060090,円香,私はその衝動で歌う,Aku bernyanyi dengan dorongan itu.
+1021004060100,円香,誰のためでもない,Bukan demi siapa pun.
+1021004060110,円香,そういう誰のためでもない歌だから────,Dan karena lagu itu bukan demi siapa pun────
+1021004060120,円香,それを聞く『ひとりひとり』の歌になれ,"Jadilah lagu untuk 『setiap orang』
+yang mendengarkannya."
+1021004060130,円香,そして、それを聞きたいと集まった人がいることを,"Dan bahwa ada orang yang berkumpul karena ingin mendengarnya,"
+1021004060140,円香,私は,aku...
+0000000000000,プロデューサー,……ん？,... Hmm?
+0000000000000,プロデューサー,歌声……？,Suara nyanyian......?
+0000000000000,プロデューサー,誰かが歌っているのかな,Siapa yang bernyanyi?
+0000000000000,プロデューサー,"レッスン室……の歌がここまで届くわけないか
+外か……屋上……？","Dari ruang latihan...? Tidak mungkin suara sampai sejauh ini.
+Atau dari luar... Atap...?"
+0000000000000,プロデューサー,いや、気のせいかもしれないけど,"Tidak, mungkin hanya perasaanku, tapi"
+0000000000000,プロデューサー,どこからか……,Dari suatu tempat......
+0000000000000,プロデューサー,風に乗って────,Terbawa angin────
+1021004060150,円香,『スケジュールの相談です』,『Aku mau berkonsultasi soal jadwal.』
+1021004060160,円香,『今日、ボーカルレッスンを入れられますか』,"『Hari ini, bisa dimasukkan latihan Vocal?』"
+0000000000000,プロデューサー,えっ、今日！？,"Eh, hari ini!?"
+0000000000000,プロデューサー,"ちょっと待ってな……
+確認して折り返すよ","Tunggu sebentar...
+Akan kuperiksa dan kuhubungi kembali."
+1021004060170,円香,『急ですみません。無理であれば────』,"『Maaf mendadak.
+Kalau tidak bisa────』"
+0000000000000,プロデューサー,"はは、いやいや
+大丈夫だよ","Haha, tidak apa-apa.
+Santai saja."
+0000000000000,プロデューサー,歌いたい時に歌ってほしいんだ,"Aku ingin kamu bernyanyi kapan pun kamu ingin
+bernyanyi."
+0000000000000,プロデューサー,"今日もお疲れ様！
+──さて、困ったことに腹ぺこだなあ","Kerja bagus hari ini!
+──Nah, masalahnya
+aku lapar sekali."
+0000000000000,プロデューサー,何が食べたい？,Kamu mau makan apa?
+1021004060180,円香,適当に近くでいいんじゃないですか,"Yang dekat-dekat saja tidak apa-apa, kan?"
+0000000000000,プロデューサー,そうか？　じゃあ……,Begitu? Kalau begitu...
+0000000000000,プロデューサー,たっぷりエビグラタンかな,Bagaimana dengan gratin udang melimpah?
+1021004060190,円香,そうですね,Boleh juga.
+1021004060200,プロデューサー,行くか,Ayo pergi.
+info,produce_events/102100406.json,,
+Translator,Mycstea,,

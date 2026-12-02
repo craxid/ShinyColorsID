@@ -1,0 +1,29 @@
+id,name,text,trans
+5006004030010,透,"あ……
+やば","Ah……
+Waduh."
+5006004030020,雛菜,"あは～……
+MCの第一声それ～？","Aha～……
+Kata pertama MC itu～?"
+5006004030030,透,"んー
+しゃべりたいみたい、こいつ","Hmー
+Ini kayaknya mau ngomong."
+5006004030040,円香,『こいつ』っていうのはマイクのことです,『Ini』 yang kumaksud itu mikrofonnya.
+5006004030050,小糸,"……あ……え、えっと……
+みなさん、楽しんでますか……！","……Ah……e, etto……
+Semuanya, lagi seru-seruan enggak……!"
+5006004030060,雛菜,"ちょっと待って～……！
+雛菜、お水タイムを希望します～！","Tunggu dulu～……!
+Hinana minta waktu minum dulu～!"
+5006004030070,雛菜,"みんなも応援して喉乾いたでしょ～？
+でも雛菜の方が喉乾いてる～……","Tenggorokan semuanya pasti kering habis sorak-sorak, kan～?
+Tapi tenggorokan Hinana lebih kering lagi～……"
+5006004030080,透,オッケー,Okeey.
+5006004030090,円香,"じゃ、水分補給タイムで
+みなさんも飲み物があればどうぞ","Baiklah, kita istirahat minum dulu.
+Yang bawa minuman, silakan minum juga."
+5006004030100,小糸,"…………
+お、お水、おいしい……","…………
+A-Airnya enak……"
+info,produce_events/500600403.json,,
+Translator,Mycstea,,
