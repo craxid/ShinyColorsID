@@ -1,0 +1,26 @@
+id,name,text,trans
+4020001000210010,透,なんか、落ち着かなくて──,"Entah kenapa, aku tidak bisa tenang──"
+0000000000000,プロデューサー,（……珍しいな、透）,"(...Jarang sekali, Toru.)"
+select,,"飲み物でも
+取ってこようか？","Mau kuambilkan
+sesuatu untuk
+diminum?"
+select,,"程よい緊張が結果を
+出したりもするぞ","Ketegangan yang pas pun
+bisa membuahkan
+hasil, lho."
+select,,大丈夫だ！,Pasti tidak apa-apa!
+4020001000210020,透,"ううん、いい
+──あーでも、気持ち嬉しい","Bukan, tidak usah.
+──Tapi, eh, aku senang. Karena perhatiannya. Terima kasih."
+0000000000000,プロデューサー,（よかった、リラックスしてくれたのかな）,(Syukurlah. Semoga dia sedikit lebih santai.)
+4020001000210030,透,"ふふ、そう？
+じゃあいっか","Fufu. Begitu?
+Ya sudah, kalau begitu."
+0000000000000,プロデューサー,（いつもの雰囲気に戻ってくれた）,"(Kembali ke suasana biasanya, fuh.)"
+4020001000210040,透,"えー
+根拠ないって、それ","Eeh?
+Itu tidak ada dasarnya, tahu."
+0000000000000,プロデューサー,（おっと、逆効果だったか……？）,"(Ups, malah jadi bumerang...?)"
+info,produce_communication_cheers/402000100021.json,,
+Translator,Emelia,,

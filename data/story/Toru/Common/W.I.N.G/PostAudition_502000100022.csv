@@ -1,0 +1,24 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──透はよく頑張ったよ
+結果は……時の運だってある","──Toru sudah berusaha sebaik mungkin.
+Hasilnya... kadang memang tergantung keberuntungan."
+5020001000220010,透,"──……
+……何がダメだった？","──...
+......Apa yang kurang?"
+0000000000000,プロデューサー,"ダメってことはないよ
+ただ……上には上がいるっていうのも真理だ","Tidak ada yang kurang.
+Hanya saja... di atas langit masih ada langit. Ada benarnya juga."
+5020001000220020,透,あー……,Ahh...
+5020001000220030,透,そっか、上がいるんだ,"Oh begitu, ada yang lebih tinggi."
+5020001000220040,透,──のぼってかなきゃってことか,"──Berarti harus terus naik, ya."
+0000000000000,プロデューサー,"……
+のぼるのも、ひとつの答えだ","...
+Naik ke atas... itu memang salah satu jawaban."
+5020001000220050,透,"ふふ
+行くよ、じゃあ","Fufu.
+Ayo pergi, kalau begitu."
+5020001000220060,透,"一緒にいてくれるんでしょ、
+プロデューサー","Kamu akan bersamaku, kan,
+Produser?"
+info,produce_communication_auditions/502000100022.json,,
+Translator,Emelia,,

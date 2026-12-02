@@ -1,0 +1,31 @@
+id,name,text,trans
+7020001070010,透,──\n今の電話って、結果？,"──
+Telepon tadi itu, hasilnya, ya?"
+0000000000000,プロデューサー,……あ、ああ──,...I-iya──
+7020001070020,透,あー\nダメだったんだ,"Ahh...
+Tidak lulus, ya."
+0000000000000,プロデューサー,──い、いや……！　じゃなくて！\n通過だ、『W.I.N.G.』に出られるぞ……！,"──B-bukan...! Justru sebaliknya!
+Kamu lulus! Kamu bisa tampil di W.I.N.G. sekarang...!"
+7020001070030,透,え……,Eh...?
+0000000000000,プロデューサー,やったな透……！　ははっ！,"Kamu berhasil, Toru...! Haha!"
+7020001070040,透,え……うん──,Eh... oke──
+0000000000000,プロデューサー,──って、どうしたんだ？\nもっと喜んでいいんだぞ！,"──Eh? Kenapa?
+Ayo, ini kesempatanmu untuk senang sekali!"
+7020001070050,透,そっか……ふふっ,Oh begitu... fufu.
+7020001070060,透,嬉しい\nなんか実感ないだけ,"Aku senang.
+Hanya saja belum terasa nyata."
+0000000000000,プロデューサー,あぁ、まぁ……\n俺も実感って言われるとな,"Ah, yah, iya...
+Aku juga tidak bisa bilang ini sudah terasa nyata."
+7020001070070,透,──\nそれに、まだてっぺんじゃないし,"──
+Lagipula, kita masih belum di puncak."
+7020001070080,透,……のぼらなきゃ、もっと,...Kita harus terus. Terus naik.
+0000000000000,プロデューサー,……透,...Toru...
+7020001070090,透,もっともっと、たくさんのぼるんでしょ？,"Terus naik dan naik──naik sebanyak yang kita bisa, kan?"
+0000000000000,プロデューサー,……ああ,...Iya.
+7020001070100,透,一緒に,Bersama.
+0000000000000,プロデューサー,うん、一緒にだ──,Iya. Bersama──
+7020001070110,透,ふふっ\n忙しいね、プロデューサー,"Fufu.
+Akan sibuk, ya, Produser."
+7020001070120,透,──……嬉しいこと、増えるからさ,──...Karena banyak hal menyenangkan yang akan datang.
+info,produce_events/702000107.json,,
+Translator,Emelia,,

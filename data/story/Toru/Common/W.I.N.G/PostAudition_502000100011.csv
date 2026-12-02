@@ -1,0 +1,18 @@
+id,name,text,trans
+0000000000000,プロデューサー,よし、透！　合格だ！,"Baik, Toru!　Kamu lulus!"
+5020001000110010,透,"うん
+着替えてきてもいい？","Iya.
+Boleh aku ganti baju sekarang?"
+0000000000000,プロデューサー,"──え？　……ああ、構わないけど
+もうちょっと喜んだり──","──Eh?　......Ah, boleh saja, tapi
+kukira kamu akan lebih senang──"
+5020001000110020,透,いってくるね,Kalau begitu aku pergi dulu.
+0000000000000,プロデューサー,"──あ、こら
+控室までは飾りを取らない！","──Ah, hei! Jangan melepas aksesori sebelum sampai ruang ganti!"
+5020001000110030,透,……はーい,...Iyaa.
+5020001000110040,透,"ふふっ
+ありがと、プロデューサー","Fufu.
+Terima kasih, Produser."
+5020001000110050,透,嬉しいから、色々,Aku senang. Karena banyak hal.
+info,produce_communication_auditions/502000100011.json,,
+Translator,Emelia,,

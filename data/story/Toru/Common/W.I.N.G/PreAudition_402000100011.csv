@@ -1,0 +1,25 @@
+id,name,text,trans
+4020001000110010,透,"ステージの袖って
+緊張感あるね","Di sisi panggung itu
+terasa tegang, ya."
+0000000000000,プロデューサー,（ああ、緊張しているのか──）,"(Ah, dia mungkin mulai gugup──)"
+select,,俺も緊張してるよ,"Aku juga gugup,
+tenang saja."
+select,,固くならなくていい,"Tidak perlu
+sampai kaku begitu."
+select,,深呼吸しよう,"Tarik napas
+dalam-dalam."
+4020001000110020,透,"ふふっ
+ファイト","Fufu.
+Semangat."
+0000000000000,プロデューサー,（……緊張、ほぐれたんだったらいいけど）,"(...Kalau gugupnya sudah reda, baguslah.)"
+4020001000110030,透,"え？　うん
+どっちかいうと柔らかいかな","Eh?　Iya.
+Kalau dibilang, aku justru sudah cukup santai?"
+0000000000000,プロデューサー,（はは……緊張してなさそうだ）,(Haha... sepertinya dia tidak terlalu gugup.)
+4020001000110040,透,"あー……
+緊張してるってわけじゃないけど","Ahh...
+Maksudku bukan aku gugup, sih."
+0000000000000,プロデューサー,（しまった、別の言葉をかけるべきだったか……！？）,"(Sial, harusnya aku bilang hal lain...!?)"
+info,produce_communication_cheers/402000100011.json,,
+Translator,Emelia,,

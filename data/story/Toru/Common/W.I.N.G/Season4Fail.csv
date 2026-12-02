@@ -1,0 +1,30 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,Begitu ya... jadi kita tidak bisa ikut serta.
+7901001080010,はづき,……不参加って連絡が来たとき、\n聞き間違いかと思いました,"...Saat dihubungi soal ketidakikutsertaan itu, kukira
+aku salah dengar."
+7901001080020,はづき,私には、どうして彼女が参加できないのか\nちっともわかりません……！,Aku sama sekali tidak paham kenapa dia tidak bisa ikut...!
+7902001080010,社長,その気持ちはわかるが……これが結果なんだ\n受け入れるより他にあるまい,"Aku paham perasaanmu... tapi inilah
+hasilnya. Tidak ada yang bisa kita lakukan
+selain menerimanya."
+7901001080030,はづき,……私、きっとあの子のファンだったんですね\nだからこの結果が、悔しくてたまらないんです……,"...Aku pasti penggemar beratnya. Jadi aku tidak bisa tidak
+merasa frustrasi dengan hasil ini..."
+0000000000000,プロデューサー,俺もです。彼女のプロデューサーである俺自身が、\n誰よりも彼女のファンでしたから,"Aku juga. Sebagai produsernya, aku adalah penggemar terbesarnya."
+0000000000000,プロデューサー,……社長\n俺、彼女に会いに行ってきます,"...Presiden.
+Saya akan menemuinya sekarang."
+7902001080020,社長,ああ、そうするといい,"Ya, itu yang sebaiknya kamu lakukan."
+0000000000000,プロデューサー,──……通過できなかった\n『W.I.N.G.』には、出られない,"──...Kita tidak lulus.
+Kita tidak akan tampil di W.I.N.G."
+7020001080010,透,あ……そっか,Ah... oh begitu.
+7020001080020,透,ごめんね,"Maaf, ya."
+0000000000000,プロデューサー,謝ることじゃないよ\nその──,"Bukan sesuatu yang perlu kamu minta maaf.
+Anu──"
+7020001080030,透,…………,...
+0000000000000,プロデューサー,…………,...
+7020001080040,透,──ふふっ\n結構ショックかも,"──Haha.
+Ini──lumayan mengejutkan, ya."
+7020001080050,透,ちゃんとのぼるとさ、\nけっこう堪えるんだね,"Saat kamu benar-benar ingin naik,
+itu menguras seluruh hatimu, ya."
+0000000000000,プロデューサー,……透,...Toru...
+7020001080060,透,てっぺん、まだまだみたい,Puncaknya... masih jauh sekali.
+info,produce_events/702000108.json,,
+Translator,Emelia,,

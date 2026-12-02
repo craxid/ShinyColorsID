@@ -1,0 +1,22 @@
+id,name,text,trans
+0000000000000,プロデューサー,よーし、二次審査も通過だ！\nおめでとう、透！,"Baik, putaran kedua juga lulus!
+Selamat, Toru!"
+7020001030010,透,あ、そうなんだ\nありがと,"Ah. Benarkah?
+Makasih."
+0000000000000,プロデューサー,次も頑張ろうな,"Berusaha juga untuk yang berikutnya, ya."
+7020001030020,透,うん,Iya.
+7020001030030,透,──やっぱ、あれがよかったのかな？,"──Ngomong-ngomong, kurasa itu membantuku, ya?"
+0000000000000,プロデューサー,え？,Eh?
+7020001030040,透,雛菜と作ったやつ,Yang dibuat Hinana dan aku.
+7020001030050,透,『届いてる？　トキメキ電波──\n私、みんなのこと考えるとドキドキが止まらないんだ』,"""Apa aku sampai ke kalian? Dengan sinyal degup jantungku──Saat memikirkan kalian semua, degup di dadaku tidak mau berhenti."""
+7020001030060,透,『ドキドキプロバイダ、浅倉透\n無限のトキメキ、定額制でお届けします』,"""Penyedia Dokidoki, Asakura Toru.
+Degup jantung tanpa batas, dikirim dengan kuota tetap."""
+0000000000000,プロデューサー,……！,...!
+0000000000000,プロデューサー,透、まさかそれ\n面接で言っ────！,"Toru, jangan bilang kamu mengatakan itu saat wawancar──!"
+7020001030070,透,言ってないよ,Tidak kok.
+0000000000000,プロデューサー,……っ！,...!
+7020001030080,透,ふふっ、冗談\nでも、いい言葉だよね,"Fufu. Cuma bercanda.
+Tapi kata-kata yang bagus, kan."
+7020001030090,透,無限のトキメキが、定額なんてさ,"Degup jantung tanpa batas dengan kuota tetap. Iya, kan?"
+info,produce_events/702000103.json,,
+Translator,Emelia,,

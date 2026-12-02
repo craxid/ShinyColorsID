@@ -1,0 +1,26 @@
+id,name,text,trans
+7902001060010,社長,やはりここまで来ると、\n乗り越えるべき壁も高かったな……,"Memang, sampai sejauh ini, dinding yang harus dilewati ternyata tinggi juga..."
+7901001060010,はづき,結果は残念でしたけど……\nおふたりは立派にやってましたよ！,"Hasilnya memang disayangkan, tapi...
+Kalian berdua sudah melakukan pekerjaan yang luar biasa!"
+7901001060020,はづき,ここまで来れただけでも、\n胸を張って誇れることだと私は思います,"Kalian bisa sampai sejauh ini saja sudah sesuatu
+yang bisa dibanggakan dengan kepala tegak, menurutku."
+7902001060020,社長,ああ、良い活躍だった\nそれはたしかだ,"Ya, itu pasti usaha yang hebat."
+0000000000000,プロデューサー,……俺もそう思います\n彼女はよくやってくれました,"...Aku juga berpikir begitu.
+Dia sudah melakukan yang terbaik."
+7901001060030,はづき,その言葉を、彼女に直接\n言ってあげましょう？,Bagaimana kalau kamu mengatakan itu langsung kepadanya?
+0000000000000,プロデューサー,……はい,...Baiklah.
+0000000000000,プロデューサー,三次審査、残念だった──,"Putaran ketiga, sayang sekali──"
+7020001060010,透,あー……そっか,Ahh... oh begitu.
+7020001060020,透,──なんか、何があるんだっけ,"──Entah kenapa, rasanya ada sesuatu, kan?"
+0000000000000,プロデューサー,……え？,...Eh?
+7020001060030,透,通過したらさ、\n何が……あるのかなって,"Kalau kita lulus,
+mungkin ada sesuatu... di seberang sana."
+0000000000000,プロデューサー,いや、そりゃ……最後の審査が……,"Yah, maksudku... penilaian terakhir akan..."
+0000000000000,プロデューサー,ってことじゃなくて──？,──Atau bukan itu maksudmu──?
+7020001060040,透,──……なんだろう\nわかってたつもりだったんだけど……,"──...Apa, ya?
+Rasanya aku hampir paham semuanya, tapi lalu..."
+7020001060050,透,わかんなくなったっていうか,"Seperti akhirnya aku malah tidak paham, atau semacamnya."
+7020001060060,透,……ごめん\n何言ってんだろ私,"...Maaf.
+Apa yang kukatakan ini?"
+info,produce_events/702000106.json,,
+Translator,Emelia,,

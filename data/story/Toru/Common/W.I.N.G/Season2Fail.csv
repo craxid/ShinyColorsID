@@ -1,0 +1,31 @@
+id,name,text,trans
+7901001040010,はづき,残念ですね……。一次審査を突破できたんですし、\nこの調子で、と思ったんですけど,"Sayang sekali... Saya pikir karena dia
+bisa melewati putaran pertama, dia akan bisa
+mempertahankannya."
+7901001040020,はづき,現実は、なかなか厳しいですね……,"Kenyataan memang sangat kejam, ya..."
+7902001040010,社長,しかし、新人アイドルと新人プロデューサーにしては、\n悪くない結果だった,"Namun, hasil ini tidak buruk untuk idol baru dan
+produser baru."
+0000000000000,プロデューサー,でも、まだまだ先にも行けたと思うんです\n俺にもっと力があれば……！,"Tapi kupikir kami bisa melangkah lebih jauh lagi.
+Andai aku punya lebih banyak kekuatan...!"
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Aku memujimu, tapi aku tidak mau mendengar keluhan."
+7902001040030,社長,力が足りないのなら、彼女とともに\nこれから成長していけばいいだけのことだ,"Jika kekuatanmu kurang, itu artinya
+kamu harus terus bertumbuh bersamanya."
+0000000000000,プロデューサー,……そうですね\n彼女に、会いに行ってきます,"...Anda benar.
+Saya akan menemuinya sekarang."
+7902001040040,社長,ああ、行ってこい,"Ya, temui dia."
+0000000000000,プロデューサー,二次審査の結果なんだが──\n残念ながら、通過できなかった,"Hasil putaran kedua sudah keluar──
+Maaf. Sayangnya, kita tidak lulus."
+7020001040010,透,あ、そうなんだ,Ah. Begitu ya.
+0000000000000,プロデューサー,すまん……,Maaf...
+7020001040020,透,え？　悪いの、私でしょ,"Eh?　Yang salah itu aku, kan?"
+0000000000000,プロデューサー,いや、俺の責任でもある\nやれることはまだまだあったはずなんだ,"Bukan, sebagian besar tanggung jawab ada padaku juga. Masih ada banyak, banyak sekali hal yang bisa kulakukan untukmu."
+7020001040030,透,──ふふっ,──Fufu.
+7020001040040,透,『責任感強すぎ系プロデューサー見参』,"""Produser yang Merasa Terlalu Bertanggung Jawab atas Segalanya telah muncul."""
+7020001040050,透,『マイナスな結果は、全部俺のせい★』,"""Hasil buruk apa pun, semuanya tanggung jawabku★"""
+0000000000000,プロデューサー,……と、透……？,...To──Toru...?
+7020001040060,透,説明、足りないんでしょ\nするから、私,"Penjelasannya kurang, kan?
+Akan kuperbaiki."
+7020001040070,透,そんな責任感じないで──\n見ててよ,"Jangan merasa bertanggung jawab seperti itu──
+Lihat saja aku."
+info,produce_events/702000104.json,,
+Translator,Emelia,,
