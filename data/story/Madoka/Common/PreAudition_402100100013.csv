@@ -1,0 +1,18 @@
+id,name,text,trans
+4021001000130010,円香,"そろそろ出番のようなので
+いってきます","Sepertinya giliranku sebentar lagi, aku pergi dulu."
+0000000000000,プロデューサー,（なんて声をかけよう……）,(Harus kubilang apa...)
+select,,いってらっしゃい,Semoga berhasil.
+select,,いつも通りで！,"Lakukan seperti
+biasanya saja!"
+select,,見ているぞ！,Aku akan menontonmu!
+4021001000130020,円香,はい,Ya.
+0000000000000,プロデューサー,（頑張れよ……！）,(Semangat......!)
+4021001000130030,円香,"……まあ、そのつもりですが
+当たり前のことを言う必要ってあります？","...Yah, memang itu rencanaku, tapi apa perlu mengatakan hal yang sudah jelas?"
+0000000000000,プロデューサー,（確かに、いつも通りの反応だ……）,(Responsnya memang seperti biasa......)
+4021001000130040,円香,"はい、床でも見ていてください
+あなたの視線はうっとうしいので","Ya, lihat lantai saja. Tatapanmu itu mengganggu."
+0000000000000,プロデューサー,（目をつぶっているべきか……）,(Haruskah aku memejamkan mata......?)
+info,produce_communication_cheers/402100100013.json,,
+Translator,,,

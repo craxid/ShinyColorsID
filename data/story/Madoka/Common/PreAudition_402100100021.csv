@@ -1,0 +1,14 @@
+id,name,text,trans
+4021001000210010,円香,…………,......
+0000000000000,プロデューサー,（なんとなく調子が悪そうだな……）,(Kondisinya kelihatan tidak bagus......)
+select,,無理できるか,Kamu bisa?
+select,,無理するな,Jangan memaksakan diri.
+select,,大丈夫か,Kamu tidak apa-apa?
+4021001000210020,円香,……さあ？　やってみないとわかりません,...Entahlah? Aku tidak akan tahu sebelum mencoba.
+0000000000000,プロデューサー,（期待しているぞ……！）,(Aku berharap banyak......!)
+4021001000210030,円香,……そうですか。では、そうします,...Begitu? Kalau begitu kulakukan.
+0000000000000,プロデューサー,（違うことを言った方がよかったか……）,(Seharusnya aku mengatakan hal lain...)
+4021001000210040,円香,……なんのことですか？　別にいつも通りです,...Apa maksudmu? Aku sama saja seperti biasa.
+0000000000000,プロデューサー,（はぐらかされてしまった……）,(Dia menghindar...)
+info,produce_communication_cheers/402100100021.json,,
+Translator,,,

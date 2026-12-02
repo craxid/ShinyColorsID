@@ -1,0 +1,14 @@
+id,name,text,trans
+4021001000110010,円香,何か飲み物をもらえませんか,Boleh minta sesuatu untuk diminum?
+0000000000000,プロデューサー,（用意したのは……）,(Yang kusiapkan adalah......)
+select,,ミネラルウォーター,Air Mineral.
+select,,ジュース,Jus.
+select,,ウーロン茶,Teh Oolong.
+4021001000110020,円香,ありがとうございます,Terima kasih banyak.
+0000000000000,プロデューサー,（ああ、歌う前には喉を潤すことが大切だ……！）,"(Ah, penting membasahi tenggorokan sebelum bernyanyi......!)"
+4021001000110030,円香,……それなら結構です,...Kalau begitu tidak perlu.
+0000000000000,プロデューサー,（甘くて美味しいと思ったんだけど……）,(Padahal kupikir rasanya manis dan enak...)
+4021001000110040,円香,……呆れた,...Aku sampai kehabisan kata.
+0000000000000,プロデューサー,（受け取らずに行ってしまった……）,(Dia pergi tanpa mengambilnya...)
+info,produce_communication_cheers/402100100011.json,,
+Translator,,,

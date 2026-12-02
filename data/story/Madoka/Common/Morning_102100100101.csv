@@ -1,0 +1,21 @@
+id,name,text,trans
+0000000000000,プロデューサー,円香って、休みの日は何しているんだ？,"Madoka, kalau hari libur kamu ngapain?"
+1021001001010010,円香,答えません,Tidak akan kuberi tahu.
+0000000000000,プロデューサー,"はは、冷たいなあ
+じゃあヒントだけでも","Haha, dingin sekali. Kalau begitu beri aku petunjuk saja."
+1021001001010020,円香,……プライベートです,...Itu privasi.
+select,,惰眠とか？,Tidur-tiduran saja?
+select,,勉強とか？,Belajar?
+select,,家事とか？,Pekerjaan rumah?
+1021001001010030,円香,あなたと一緒にしないでください,Tolong jangan samakan aku denganmu.
+1021001001010040,円香,知らないけど,Entahlah.
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya lancar.)"
+1021001001010050,円香,"必要な時にはやりますが、
+でも、それくらいは普通でしょ？","Kalau perlu, aku melakukannya, tapi itu hal yang biasa, kan?"
+1021001001010060,円香,机にかじりつくような優等生にでも見えましたか,Kamu kira aku anak teladan yang terus menempel di meja belajar?
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1021001001010070,円香,……その聞き方から察するに,"...Dari caramu bertanya, aku bisa menebak..."
+1021001001010080,円香,あなたは休みの日以外、家事をしないみたいですね,"Kamu tidak mengerjakan pekerjaan rumah kecuali di hari libur, ya."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... seharusnya aku mengatakan hal lain...)
+info,produce_communications/102100100101.json,,
+Translator,,,

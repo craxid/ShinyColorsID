@@ -1,0 +1,17 @@
+id,name,text,trans
+4021001000230010,円香,……？　ねえ、ちょっと,"...? Hei, kemari sebentar."
+0000000000000,プロデューサー,（急に声をかけられた……）,(Dia tiba-tiba memanggilku...)
+select,,どうした？,Ada apa?
+select,,な、なんだ？,A-ada apa?
+select,,ん？,Hmm?
+4021001000230020,円香,"真剣な顔は面白いけど、もう少しリラックスしたらどうですか
+ステージに上がるのはあなたじゃないでしょ","Wajah seriusmu itu lucu, tapi santai sedikit, dong. Bukan kamu yang naik panggung."
+0000000000000,プロデューサー,（円香にフォローされてしまった……）,(Aku malah didukung Madoka......)
+4021001000230030,円香,"さっきから拳を握りしめているのは、何？
+まさか緊張とか言いませんよね",Kenapa dari tadi kamu mengepalkan tangan? Jangan bilang kamu yang gugup.
+0000000000000,プロデューサー,（し、心配されてしまった……）,(A-aku membuatnya khawatir......)
+4021001000230040,円香,"これ、あなたの分です
+さっきスタッフさんが配っていた水",Ini bagianmu. Air yang dibagikan staf tadi.
+0000000000000,プロデューサー,（しまった、気付かなかった……）,"(Astaga, aku tidak sadar......)"
+info,produce_communication_cheers/402100100023.json,,
+Translator,,,

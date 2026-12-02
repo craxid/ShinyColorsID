@@ -1,0 +1,19 @@
+id,name,text,trans
+4021001000220010,円香,"審査員は、具体的に
+どんな部分を見ているんですか",Para juri itu sebenarnya melihat bagian apa?
+0000000000000,プロデューサー,（なんて答えようか……？）,(Harus kujawab apa......?)
+select,,視線や指先,"Tatapanmu
+dan ujung jarimu."
+select,,オーラ,Auramu.
+select,,センス,Seleramu.
+4021001000220020,円香,"ふうん……わかりました
+意識してみます",Hmm... Mengerti. Akan kucoba memperhatikannya.
+0000000000000,プロデューサー,（よし！　役立ててもらえるといいな）,(Baiklah! Semoga itu berguna)
+4021001000220030,円香,"抽象的な感覚の代表みたいな答えですね
+……ま、言葉にできない部分を見ているということですか？",Jawabanmu seperti perwakilan hal-hal abstrak. ...Jadi maksudnya mereka melihat bagian yang tidak bisa diungkapkan dengan kata?
+0000000000000,プロデューサー,（なんとなく伝わったかな……？）,(Sepertinya dia paham......?)
+4021001000220040,円香,"だからそれを噛み砕いてもらいたいんですが
+……もういいです","Makanya aku minta kamu menjelaskannya dengan sederhana. ...Sudahlah, lupakan saja."
+0000000000000,プロデューサー,（うまく伝えられなかった……）,(Tidak tersampaikan dengan baik......)
+info,produce_communication_cheers/402100100022.json,,
+Translator,,,

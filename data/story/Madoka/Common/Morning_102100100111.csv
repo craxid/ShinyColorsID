@@ -1,0 +1,23 @@
+id,name,text,trans
+0000000000000,プロデューサー,…………円香,...Madoka.
+1021001001110010,円香,"今、台本に集中しているんです
+見てわかりませんか","Aku sedang fokus pada naskahku sekarang. Tidak kelihatan, ya?"
+0000000000000,プロデューサー,"いや……
+円香の肩、テントウムシがとまっているんだけど",Yah...... Di bahumu ada kepik yang hinggap.
+1021001001110020,円香,…………,......
+select,,じっとして,Diamlah.
+select,,ナナホシだ,"Itu kepik
+tujuh
+bintik."
+select,,…………,......
+1021001001110030,円香,……………………,......
+1021001001110040,円香,………………………………取れた？,...Sudah bisa diambil?
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya lancar.)"
+1021001001110050,円香,ふうん、詳しいんですね,"Hmm, kamu tahu banyak juga."
+1021001001110060,円香,差し上げるので、早く持っていってください,"Ambil saja untukmu, cepat bawa pergi."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1021001001110070,円香,…………,......
+1021001001110080,円香,……早く、どうにかして,"...Cepat, lakukan sesuatu."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... seharusnya aku mengatakan hal lain...)
+info,produce_communications/102100100111.json,,
+Translator,,,

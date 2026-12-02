@@ -1,0 +1,16 @@
+id,name,text,trans
+4021001000120010,円香,……ふぅ,...Fuh.
+0000000000000,プロデューサー,（緊張しているのかな？　何かできることは……）,(Apa dia gugup? Apa yang bisa kulakukan...)
+select,,そっとしておく,Biarkan saja.
+select,,応援する,Beri semangat.
+select,,飴をあげる,Beri permen.
+4021001000120020,円香,…………,......
+0000000000000,プロデューサー,（手を出すことだけがサポートじゃないよな……頑張れ）,(Dukungan bukan selalu soal ikut campur...... Semangat!)
+4021001000120030,円香,"……あなたが喋るほどパフォーマンスが落ちますが、
+それでもよければ続けてください","...Semakin kamu bicara, penampilanku semakin buruk, tapi kalau kamu tidak keberatan, silakan lanjutkan saja."
+0000000000000,プロデューサー,（す、すまん…………）,(M-maaf......)
+4021001000120040,円香,"……は？　飴を転がしながら、
+ステージに立てと言いたいんですか？",...Ha? Kamu menyuruhku naik panggung sambil mengemut permen?
+0000000000000,プロデューサー,（そ、そういうつもりじゃ……）,(B-bukan itu maksudku...)
+info,produce_communication_cheers/402100100012.json,,
+Translator,,,
