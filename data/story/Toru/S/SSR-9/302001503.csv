@@ -1,0 +1,131 @@
+id,name,text,trans
+0000000000000,スタッフ,"お話は事前に聞いていただいているかと思いますが
+今回は、落語と音楽ライブの融合イベントでして──","Saya rasa semuanya sudah menerima penjelasan sebelumnya,
+acara kali ini adalah perpaduan antara rakugo
+dan pertunjukan musik──"
+0000000000000,スタッフ,"お寺の特設ステージで、落語の寄席と音楽ライブを
+交互に見せる構成となっています","Di panggung khusus di kuil ini,
+kami menyusun acara dengan menampilkan yose rakugo
+dan live musik secara bergantian."
+0000000000000,スタッフ,"ノクチルのみなさんの出番は後半になりますので
+少しお待ちいただくことになってしまいますが──","Bagian noctchill ada di paruh kedua acara,
+jadi akan ada waktu menunggu, tapi──"
+0000000000000,スタッフ,"こちらの控室で
+お待ちいただいてもいいですし……",Silakan menunggu di ruang tunggu ini……
+0000000000000,スタッフ,"ステージの裏手側なら
+境内を散策してもらっても構いませんので","Atau jalan-jalan di sekitar halaman kuil pun boleh,
+asalkan di area
+belakang panggung."
+3020015030001,一同,ふわぁい……,Fwaa……/Siap!
+3020015030010,雛菜,"そういえば透先輩
+この前、落語見たって言ってなかった～？","Ngomong-ngomong, Toru-senpai.
+Kemarin dulu kamu bilang habis nonton rakugo,
+kan～?"
+3020015030020,透,"うん
+え？　うん","Iyaa.
+Eh? Iya."
+3020015030030,小糸,ら、落語にハマってるの……？,A-apa kamu lagi suka rakugo……?
+3020015030040,透,"ううん
+もう行ってない","Nggak.
+Sudah nggak pernah ke sana lagi."
+3020015030050,透,寝ちゃうから,Soalnya aku pasti ketiduran.
+3020015030060,小糸,"そ、そっか……
+落語って、ちょっと難しそうだしね……","O-oh gitu……
+Rakugo memang agak susah sih……"
+3020015030070,雛菜,"うん～
+雛菜も寝ちゃうかも～","Iya～
+Hinana juga mungkin ketiduran～"
+3020015030080,円香,"どんな演目？
+見たやつ","Rakugo yang kayak apa?
+Yang kamu tonton itu."
+3020015030090,透,"なんか、蕎麦のやつと……
+あと……なんだっけ────","Kayak, yang soal soba……
+sama satu lagi……apa ya────"
+3020015030100,円香,"……
+着替えよ","……
+Ayo ganti baju."
+3020015030110,円香,"衣装、袴だし
+着るの時間かかりそう","Kostum kali ini hakama.
+Memakainya kayaknya butuh waktu."
+3020015030120,小糸,うん、そうだね……！,"Iya, benar……!"
+3020015030130,透,ふわぁ……,Fwaaa……
+3020015030140,透,"起こして……
+時間なったら","Bangunkan aku……
+kalau sudah waktunya."
+3020015030150,小糸,"と、透ちゃん……！
+寝たら、衣装しわになっちゃうよ……！","T-Toru-chan……!
+Kalau tidur, kostummu kusut lho……!"
+3020015030160,円香,"時間まで、やることないからでしょ
+散歩でもすれば？","Sampai waktunya tampil nggak ada kerjaan juga.
+Mending jalan-jalan?"
+3020015030170,円香,するなら付き合うけど,"Kalau mau, aku temani."
+3020015030180,雛菜,"うん～
+雛菜行きたい～！","Iya～
+Hinana mau ikut～!"
+3020015030190,透,"んー……
+行くかー","Hmm……
+Ikut deh."
+3020015030200,透,"──なんか、泥棒がいて
+間抜けなやつ、めっちゃ","──Kayak, ada pencuri.
+Yang bodoh banget."
+3020015030210,小糸,え……？,Eh……?
+3020015030220,透,盗みに入ったら、家の人が帰ってきて……,"Pas dia mau membobol rumah,
+pemilik rumahnya pulang, lalu……"
+3020015030230,雛菜,"へ～？
+なんの話～？","Hee～?
+Ini soal apa～?"
+3020015030240,円香,……落語？,……Rakugo?
+3020015030250,透,そう。思い出した,Iya. Aku ingat sekarang.
+3020015030260,雛菜,あ～、落語か～,Ah～ rakugo ya～
+3020015030270,小糸,"……ど、泥棒、
+家の人に見つかっちゃうの……？",……P-pencurinya ketahuan pemilik rumah nggak……?
+3020015030280,透,"ううん
+隠れる、縁の下","Nggak.
+Dia sembunyi. Di bawah beranda."
+3020015030290,透,"でも気付いて、家の人
+泥棒入ったって……","Tapi pemilik rumahnya sadar.
+Kalau ada pencuri masuk……"
+3020015030300,透,"で、盗られてないのに盗られたって嘘吐く
+大家さんに","Lalu dia bohong ke pemilik kontrakan
+kalau rumahnya dibobol.
+Padahal nggak ada yang diambil."
+3020015030310,雛菜,なんで～？,Kenapa～?
+3020015030320,透,あー、なんでだっけ……,"Ah, kenapa ya waktu itu……"
+3020015030330,円香,……,...
+3020015030340,透,"でも……
+下手で、嘘が","Tapi……
+bohongnya jelek banget."
+3020015030350,円香,家の人も間抜け？,Pemilik rumahnya juga bodoh?
+3020015030360,透,"うん
+で、その嘘聞いてた泥棒が出てくる。怒って","Iya.
+Lalu pencurinya keluar dari persembunyian
+karena mendengar bohong itu, marah-marah."
+3020015030370,雛菜,え～、見つかっちゃうのに～,Eh～ padahal dia bakal ketahuan～?
+3020015030380,透,間抜けだから,Soalnya dia bodoh.
+3020015030390,雛菜,あ～,Ah～
+3020015030400,小糸,見つかった泥棒、どうなったの？,Terus pencuri yang ketahuan itu gimana jadinya?
+3020015030410,透,"あー……
+えっと……","Ah……
+Ehm……"
+3020015030420,透,──なんか、『心』って……,"──Dia bilang, 『hati』……"
+3020015030430,雛菜,『心』？,『Hati』?
+3020015030440,透,『なんとか心』って言ってた,Katanya 『hati apa gitu』.
+3020015030450,円香,────『出来心』？,──『Khilaf sesaat』?
+3020015030460,透,あー、それ,"Ah, itu."
+3020015030470,小糸,"『出来心だったんです』
+って言ったんだね……！","Dia pasti bilang
+『Saya cuma khilaf sesaat』 kan……!"
+3020015030480,透,"うん──『出来心』……ってさ、なんかいいね
+『心ができてる』って感じ","Iya──『Khilaf sesaat』 itu……entah kenapa bagus ya.
+Kedengarannya kayak “hatinya sudah jadi”
+gitu."
+3020015030490,小糸,そ、そういう意味じゃないと思うけど……,"R-rasanya bukan itu maksudnya
+……"
+3020015030500,雛菜,あは～,Aha～
+0000000000000,MC,続きまして、ノクチルのみなさんです！,"Berikutnya, para anggota noctchill!"
+3020015030510,透,イエー,Yee.
+3020015030520,透,"みんな、できてる？
+心","Semuanya, sudah jadi belum?
+Hatinya."
+info,produce_events/302001503.json,,
+Translator,OrangeKabocha,,

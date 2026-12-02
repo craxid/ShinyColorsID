@@ -1,0 +1,126 @@
+id,name,text,trans
+3020011010010,off,──────ぺぺベンベンベン…………,──────Pe pe ben ben ben……
+3020011010020,off,ぺぺベンベンベン…………,Pe pe ben ben ben……
+3020011010030,off,ぺぺ──────,Pe pe──────
+3020011010040,あさひ,──────あっ,──────Ah.
+0000000000000,イベントスタッフ,"────はーい、芹沢さんお待たせです
+サイン、書けましたー？","────Heei, maaf membuat menunggu,
+Serizawa-san.
+Tanda tangannya sudah semua?"
+3020011010050,あさひ,"──っ
+あ……書いたっす","──Oh.
+Ah……sudah kok."
+0000000000000,イベントスタッフ,"あらー、ありがとうございます！
+それじゃもらってっちゃいますねー","Wah, terima kasih banyak!
+Saya ambil ini ya."
+0000000000000,イベントスタッフ,"────あ、プロデューサーさんはまだノクチルさんたちの
+お仕事見てるので、しばらく待っててあげてください？","────Oh, Produser-san masih memeriksa
+pekerjaan noctchill-san sekalian, jadi tolong tunggu
+beliau sebentar ya?"
+3020011010060,あさひ,"……っ
+待つ────","……h.
+Tunggu────"
+3020011010070,off,ベンベンベン、ベン、ベン、ベン、ベン──────,"Ben ben ben, ben, ben, ben, been──────"
+3020011010080,あさひ,──────,──────
+3020011010090,あさひ,────それって、自由時間ってことっすか？,────Berarti sekarang waktu bebas ya?
+0000000000000,イベントスタッフ,"……え？
+あ、うーん……そうかなぁ？","……Eh?
+Ah, hmm……bisa dibilang begitu?"
+3020011010100,off,……べ、べ、べ、ベン──────,"……Be be be, been──────"
+0000000000000,イベントスタッフ,────何かお急ぎでした……？,────Ada urusan lain……?
+3020011010110,あさひ,自由時間だったら、ちょっと行ってくるっす！,"Kalau waktu bebas, aku pergi keluar sebentar ya!"
+0000000000000,イベントスタッフ,えっ……！,Eh……!
+3020011010120,off,べ、べーべー、ベッ、ベーン──────,"Be be be, be been──────"
+3020011010130,あさひ,逃げたっす……！,Dia kabur……!
+0000000000000,イベントスタッフ,──────えっ,──────Eh.
+3020011010131,あさひ,さっき、そこから────,Dari sana tadi────
+3020011010140,あさひ,クマが逃げ出したっすよ…………！,Ada beruang yang kabur melarikan diri……!
+3020011010150,透,ベベンッ,Be been.
+3020011010160,透,…………,......
+3020011010170,あさひ,…………,......
+3020011010180,透,…………,......
+3020011010190,あさひ,…………っ,……Oh.
+0000000000000,現場スタッフ,"────え、クマ？
+……ああー、アイドルの子？","────Eh, beruang?
+……Ah, anak idol itu?"
+3020011010200,透,…………,......
+3020011010210,あさひ,…………,......
+0000000000000,現場スタッフ,あははっ、外行っちゃったの？,"Ahaha, dia pergi keluar?"
+0000000000000,現場スタッフ,"着ぐるみ着っぱなしで暑そうだったからさ
+休憩どうぞって伝えたんだけど────","Kukira pakai kostum terus pasti panas,
+jadi kusuruh dia istirahat, tapi────"
+3020011010220,透,…………おーい,……Oii.
+3020011010230,透,ついてくんなー,Jangan ikuti akuuu.
+3020011010240,あさひ,"わたしっすか
+ついてってないっす","Ngomong sama aku?
+Aku nggak ngikutin kamu kok."
+3020011010250,透,"……
+じゃ、見んなー","……
+Kalau gitu, jangan lihat-lihat akuuu."
+3020011010260,あさひ,見てるんじゃないっす,Aku nggak lihat-lihat kok.
+3020011010270,透,……,...
+3020011010280,あさひ,調べてるっすよ,Aku lagi mengamati kamu.
+3020011010290,あさひ,"やっぱり
+透ちゃんっす！","Sudah kuduga,
+kamu Toru-chan, kan?!"
+3020011010300,透,……,...
+3020011010310,透,ちがーう,Bukaaaan.
+3020011010320,あさひ,……っ,……Oh.
+3020011010330,あさひ,"えっ、そうっすよ
+透ちゃんの声っす","Eh, tapi
+suaramu kayak Toru-chan."
+3020011010340,透,ちがう,Bukan.
+3020011010350,あさひ,"……っ
+えっ……","……Uh.
+Eh……"
+3020011010360,あさひ,違うっすか……！,Bukan ya……!?
+3020011010370,透,ちがうね,Bukan.
+3020011010380,透,……はぁー,……Haa.
+3020011010390,透,──────ふー…………,──────Fuh……
+3020011010400,あさひ,やっぱり透ちゃんっす！,Tuh kan benar Toru-chan!
+3020011010410,透,てぃがう,Sa-lah.
+3020011010420,あさひ,なんで違うって言うっすか,Kenapa kamu bilang bukan terus?
+3020011010430,透,"え？
+んー……","Eh?
+Hm……"
+3020011010440,あさひ,怒られるっすか？,Kamu bakal dimarahi ya?
+3020011010450,透,え？,Eh?
+3020011010460,あさひ,"仕事の時に、外行ったりしたら
+怒られるっす","Pasti dimarahi
+kalau pergi keluar pas lagi kerja."
+3020011010470,透,え、あー……,Eh……Ah……
+3020011010480,透,イエス,Yes.
+3020011010490,透,じゃ、替わろ,"Kalau gitu, tukar yuk."
+3020011010500,あさひ,えっ,Eh.
+3020011010510,透,半分替わろ──────,Tukar setengahnya──────
+3020011010520,あさひ,────うわっ、重い……,"────Uwa, berat……"
+3020011010530,透,んー……ふふっ,Hm……Fufu.
+3020011010540,透,"怒られてよ、半分
+一緒に","Dimarahi bareng aku ya.
+Setengah-setengah."
+3020011010550,あさひ,"わたしは怒られないっすよ
+自由時間っす","Aku nggak bakal dimarahi.
+Ini waktu bebasku."
+3020011010560,透,"えー
+でも私じゃん、半分。今","Ehh.
+Tapi sekarang kamu setengah aku."
+3020011010570,あさひ,"……？
+勝手にかぶせたっすよ","……?
+Kamu yang masangin ini ke aku tahu."
+3020011010580,透,えー,Eeehhh.
+3020011010590,あさひ,なんでここ来たっすか,Kenapa kamu datang ke sini?
+3020011010600,透,え、んー……,Eh? Hm……
+3020011010610,透,"……なんか、ここっていうか
+んー……","……Bukan “ke sini” sih, lebih kayak……
+Hm……"
+3020011010620,透,なんだっけ、この曲,"Apa ya judulnya, lagu ini.
+"
+3020011010630,透,────まぁ、行こ,"────Ya sudahlah, ayo pergi."
+3020011010640,あさひ,帰るっすか,Kamu mau kembali?
+3020011010650,透,え、ううん,"Eh, nggak."
+3020011010660,透,行く,Aku pergi dulu.
+3020011010670,透,"どこ行きたいか……
+思い出すまで","Sampai aku ingat……
+ke mana aku mau pergi."
+info,produce_events/302001101.json,,
+Translator,OrangeKabocha,,
