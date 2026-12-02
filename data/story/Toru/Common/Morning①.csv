@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,──卵焼きは、甘い派か？　しょっぱい派か？,"──Kalau tamagoyaki, kamu tim manis? Atau tim asin?"
+1020001000110010,透,えっ、何,Eh? Apa?
+0000000000000,プロデューサー,"いや、すまん……
+さっき出先で、そういう話になって──","Ah, bukan, maaf...
+Cuma, dalam perjalanan ke sini, topik itu muncul, dan──"
+1020001000110020,透,卵焼き……,Tamagoyaki...
+select,,"──腹、
+減ってないか？","──Kamu, ehm,
+lagi lapar, mungkin?"
+select,,嫌いか？　卵焼き,"Tidak suka
+tamagoyaki?"
+select,,"……どうでも
+いいよな","...Maksudku, yang mana pun
+boleh saja, kan?"
+1020001000110030,透,"え？　うん
+──あ、心配してくれたんだ","Hah? Iya.
+──Ah, kamu mengkhawatirkanku."
+1020001000110040,透,ありがと,Makasih.
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1020001000110050,透,"え？　ううん……
+ていうか","Eh? Bukan, aku...
+Tapi, sebenarnya."
+1020001000110060,透,甘い卵焼きって何？,Tamagoyaki manis itu apa?
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kayaknya lumayan lancar.)"
+1020001000110070,透,"え、ううん……
+考えてたけど","Eh? Tidak juga...
+Aku cuma kepikiran saja."
+1020001000110080,透,"作ってくれるとか
+そういう話じゃなくて？","Kedengarannya kayak kamu mau membuatkannya,
+atau semacamnya. Bukan begitu?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/102000100011.json,,
+Translator,Emelia,,

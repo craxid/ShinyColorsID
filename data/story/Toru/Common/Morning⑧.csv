@@ -1,0 +1,36 @@
+id,name,text,trans
+1020001000810010,透,"あっつ……
+ちょっとこぼれちゃった、コーヒー","Aduh──panas...
+Kopiku tumpah sedikit."
+0000000000000,プロデューサー,透？　大丈夫か,Toru? Kamu tidak apa-apa?
+1020001000810020,透,"あつあつ……
+ごめん、タオルないかな","Panas, pana──s──...
+Maaf, ada handuk di mana saja?"
+0000000000000,プロデューサー,"おう
+──ほら","Siap.
+──Ini,"
+select,,"マグも、
+ちゃんと置いて","Letakkan mug-mu
+juga."
+select,,気を付けてな,"Pastikan
+kamu hati-hati, ya?"
+select,,シミになるかな,Itu bisa meninggalkan noda.
+1020001000810030,透,ありがと,"Makasih, iya."
+1020001000810040,透,"ごめんね
+熱いの苦手なんだ","Maaf soal itu.
+Aku tidak tahan panas."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1020001000810050,透,"うん
+──あ、これプロデューサーの？","Iya.
+──Ah, ini punyamu ya, Produser?"
+1020001000810060,透,"ごめんね、
+洗って返すから","Maaf,
+akan kucuci dan kukembalikan padamu."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kayaknya lumayan lancar.)"
+1020001000810070,透,"うん
+……コーヒー、そんなに得意じゃないのに","Iya.
+...Padahal aku tidak begitu suka kopi."
+1020001000810080,透,やめとけばよかった,"Harusnya tidak usah repot-repot, sebenarnya."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/102000100081.json,,
+Translator,Emelia,,

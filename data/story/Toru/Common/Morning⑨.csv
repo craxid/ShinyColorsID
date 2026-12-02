@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──歩きスマホは感心しないぞ？
+いくら事務所の中でもさ","──Jalan sambil main ponsel itu tidak baik, tahu? Walaupun di dalam kantor."
+1020001000910010,透,"あ、ごめん
+なんか樋口から連絡来て","Ah, maaf.
+Aku baru dapat pesan dari Higuchi."
+1020001000910020,透,"プロデューサーの写真で
+返事していい？","Boleh aku membalasnya dengan fotomu, Produser?"
+0000000000000,プロデューサー,え……？,Eh...?
+select,,──ピース,──Pis.
+select,,俺を撮るのか？,"Kamu memotret
+aku?"
+select,,"そんなので
+返事になるか？","Apa itu benar-benar
+dihitung sebagai
+balasan?"
+1020001000910030,透,"ふふっ
+いいね、ピースフル","Heheh.
+Bagus itu. Damai sekali."
+1020001000910040,透,"じゃ、私も入ろう
+──ピース","Oke, aku ikut masuk juga.
+──Pis."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1020001000910050,透,"そうそう
+絵文字みたいな──","Iya, iya.
+Kayak emoji gitu──"
+1020001000910060,透,『おはよ』って感じに写ってくれれば,"Kayak kesan 'selamat pagi', kalau aku bisa menangkapnya."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kayaknya lumayan lancar.)"
+1020001000910070,透,うん。ダメ？,Iya. Tidak boleh?
+1020001000910080,透,"事務所にいるよって
+伝えようと思っただけなんだけど","Aku cuma mau bilang padanya 'hei, aku lagi di kantor', itu saja."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/102000100091.json,,
+Translator,Emelia,,

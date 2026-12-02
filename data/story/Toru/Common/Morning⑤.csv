@@ -1,0 +1,30 @@
+id,name,text,trans
+0000000000000,プロデューサー,──何見てるんだ？,──Kamu lagi lihat apa?
+1020001000510010,透,え？　うん……窓,Eh? Ehm... jendela.
+0000000000000,プロデューサー,窓？,Jendela?
+1020001000510020,透,"窓っていうか、なんだろう……
+窓の外？","Kalau kubilang jendela, maksudku, ehm...
+Luar jendela?"
+0000000000000,プロデューサー,ええっと──,"Eh, coba kulihat──"
+select,,鳥が飛んでるな,"Hei, ada burung terbang."
+select,,何かあるのか？,"Ada sesuatu
+di luar sana?"
+select,,"雨降るって
+言ってたけど","Kamu tahu, katanya
+bakal turun hujan."
+1020001000510030,透,"……ふふっ
+何それ","...Fufu.
+Maksudnya apa itu?"
+1020001000510040,透,飛んでるけどさ,Tapi memang mereka terbang sih.
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1020001000510050,透,べつに、ないけど……,"Tidak... tidak ada apa-apa, aku cuma kepikiran..."
+1020001000510060,透,"明るいなーとか、
+家だなーとか","Kayak 'cerah banget di luar', atau,
+'itu rumah ya', gitu."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kayaknya lumayan lancar.)"
+1020001000510070,透,"え、今日？
+そうなんだ","Eh, hari ini?
+Begitu ya."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/102000100051.json,,
+Translator,Emelia,,

@@ -1,0 +1,32 @@
+id,name,text,trans
+1020001000210010,透,ふぁ……──,Huaaah...──
+0000000000000,プロデューサー,"なんだ？
+寝てないみたいな顔してるな","Kenapa?
+Wajahmu kayak kurang tidur."
+1020001000210020,透,"ん……
+なんか、動画観てて──","Mn...
+Aku cuma──nonton video, terus──"
+1020001000210030,透,──おはよう、プロデューサー,"──Selamat pagi, Produser."
+select,,おはよう,Selamat pagi.
+select,,うーん、やり直し,"Hmm, ulangi deh."
+select,,ははは、眠そうだ,"Hahaha, kamu kelihatan
+mengantuk sekali."
+1020001000210040,透,"プロデューサーはしゃっきりしてるね
+ふぁ……──","Kamu segar sekali hari ini, Produser.
+Huaaah...──"
+1020001000210050,透,"──あ、ごめん……
+もう禁止するから、あくび","──Ah, maaf...
+Akan kuhentikan menguapnya, sekarang."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1020001000210060,透,"あ、ダメ……？
+──んんっ","Ah. Tidak boleh ya...?
+──Ehem."
+1020001000210070,透,おはよう、プロデューサー,"Selamat pagi, Produser."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kayaknya lumayan lancar.)"
+1020001000210080,透,だって、眠いし,Karena aku memang mengantuk.
+1020001000210090,透,"ごめんね
+顔、洗ってくるよ","Maaf.
+Aku cuci muka dulu sebentar."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/102000100021.json,,
+Translator,Emelia,,

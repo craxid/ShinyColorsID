@@ -1,0 +1,17 @@
+id,name,text,trans
+202000100390010,透,"ねぇ、休みの希望って
+出しても平気？","Hei, boleh tidak aku bilang
+kalau aku mau libur dua minggu lagi?"
+202000100390020,透,"スケジュールが大丈夫そうだったら
+二週間後休めないかな","Kalau jadwalnya kelihatan aman,
+aku kepikiran mungkin aku bisa."
+select,,いいよ,Boleh.
+select,,ごめん,Maaf.
+202000100990010,透,"あ、いいの？
+ふふっ、ありがと","Oh, boleh?
+Heheh, makasih."
+202000100990020,透,"あ、うん。わかってたよ
+……ごめんね、急に","Ah, oke. Siap.
+...Maaf ya tiba-tiba."
+info,produce_communications_promises/20200010039.json,,
+Translator,,,

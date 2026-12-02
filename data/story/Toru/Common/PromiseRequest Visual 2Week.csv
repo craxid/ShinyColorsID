@@ -1,0 +1,17 @@
+id,name,text,trans
+202000100330010,透,"メイク薄いよって言われたんだよね
+──お母さんが言うなって感じだけど","Katanya makeup-ku tipis banget.
+──Jujur, rasanya kayak yang bakal dibilang ibuku."
+202000100330020,透,"一応、ビジュアルレッスン入れたいんだけど
+二週間後どうかな","Untuk jaga-jaga, aku mau ambil Latihan Visual dua
+minggu lagi. Kalau kamu tidak keberatan."
+select,,いいよ,Boleh.
+select,,ごめん,Maaf.
+202000100990010,透,"あ、いいの？
+ふふっ、ありがと","Oh, boleh?
+Heheh, makasih."
+202000100990020,透,"あ、うん。わかってたよ
+……ごめんね、急に","Ah, oke. Siap.
+...Maaf ya tiba-tiba."
+info,produce_communications_promises/20200010033.json,,
+Translator,,,
