@@ -1,0 +1,20 @@
+id,name,text,trans
+6021002010010,円香,……,……
+0000000000000,プロデューサー,"お、円香
+そろそろ時間だぞ","Oh, Madoka.
+Sudah hampir waktunya."
+6021002010020,円香,はい,Iya.
+0000000000000,プロデューサー,どうかしたか？,Ada yang mengganggumu?
+6021002010030,円香,……いえ,……Tidak juga.
+6021002010040,円香,"思っていたより、
+ちゃんとしたリハですね","Gladi bersih ini jauh lebih
+formal dari yang kubayangkan."
+0000000000000,プロデューサー,……ああ。そう思ってもらえたなら良かった,……Ah. Syukurlah kamu berpikir begitu.
+6021002010050,円香,てっきり学園祭レベルかと,Kupikir bakal selevel festival sekolah.
+0000000000000,プロデューサー,そうなのか？,Begitu?
+6021002010060,円香,はい,Iya.
+6021002010070,円香,"私たちでステージを作れというのは、
+……そういうことでしょ？","Karena waktu kamu bilang ingin penampilan yang dibuat oleh kami……
+bukankah itu maksudmu?"
+info,produce_events/602100201.json,,
+Translator,Mycstea,,

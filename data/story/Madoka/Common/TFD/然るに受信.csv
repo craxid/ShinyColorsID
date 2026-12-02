@@ -1,0 +1,84 @@
+id,name,text,trans
+0000000000000,プロデューサー,……どうだ？,……Bagaimana?
+1021002020010,円香,………………,……
+1021002020011,円香,まあ、焼き芋の味がしますね,"Yah, rasanya seperti ubi bakar."
+0000000000000,プロデューサー,はは、そうか。よかった……！,"Haha, begitu ya. Syukurlah……!"
+1021002020020,円香,"……何それ
+美味しいともなんとも言ってないんですが","……Apanya.
+Aku tidak bilang enak atau apa pun, lho."
+0000000000000,プロデューサー,"ん……？
+すまん、いまいちだったか？","Hm……?
+Maaf, kurang enak ya?"
+1021002020030,円香,"別に
+とても美味しいです","Bukan begitu.
+Enak sekali, kok."
+1021002020040,円香,"いくらでしたか
+800円くらい？","Berapa harganya?
+Sekitar 800 yen?"
+0000000000000,プロデューサー,"ああ、気にしないでくれ
+これは差入れだからさ","Ah, tidak usah dipikirkan.
+Ini traktiran."
+1021002020050,円香,"ありがとうございます
+でも、余計な気遣い無しで","Terima kasih,
+tapi aku tidak mau menerima perhatian yang tidak kuminta."
+0000000000000,プロデューサー,気持ちとして,Ini ungkapan terima kasihku.
+1021002020060,円香,取引として,Ini transaksi.
+0000000000000,プロデューサー,うぐ……,Ugh……
+1021002020070,円香,"……もうどっちでもいいけど
+手間の分も上乗せで払いますので","……Terserah mana pun, deh.
+Akan kubayar lebih untuk repotnya juga."
+0000000000000,プロデューサー,"わかった、受け取る
+でも手間賃は無しだ","Baiklah, kuterima.
+Tapi tidak usah bayar repotnya."
+1021002020080,円香,"……強情
+じゃあ、それで","……Keras kepala.
+Ya sudah, begitu saja."
+0000000000000,プロデューサー,"交渉成立……！
+すまん、ありがとうな","Kesepakatan tercapai……!
+Maaf, dan terima kasih."
+1021002020090,円香,"……
+あなたが謝る理由もありませんが","……
+Kamu tidak punya alasan untuk minta maaf, sih."
+1021002020100,円香,"気持ちを押し付けられても、
+私は返す気がないので","Meski kamu memberikannya sebagai ungkapan terima kasih,
+aku tidak berniat membalas apa pun."
+1021002020110,円香,"なるべく受け取りたくない
+それだけです","Makanya sebisa mungkin aku tidak mau menerima.
+Itu saja."
+0000000000000,プロデューサー,"なるほど……
+受け取る理由があったら違うのか？","Begitu ya……
+Kalau ada alasan untuk menerimanya, apa akan beda?"
+1021002020120,円香,……まあ、場合により,"……Yah, tergantung keadaannya."
+0000000000000,プロデューサー,よし、わかった,"Oke, kupahami."
+1021002020130,円香,わかってないですよね,"Kamu tidak paham, kan."
+0000000000000,プロデューサー,"はは……
+いや、まあ……","Haha……
+yah, begitulah……"
+0000000000000,プロデューサー,"もう円香からもらったものを、
+俺の方が返したかっただけなんだ","Aku hanya ingin membalas apa yang sudah kuterima
+dari kamu, itu saja."
+0000000000000,プロデューサー,"感謝祭も大成功だったし、
+ありがとう、お疲れ様って伝えたくてさ","Thanks Flapping Day sukses besar,
+dan aku hanya ingin bilang kerja bagus dan terima kasih."
+1021002020140,円香,……それはどうも,"……Kalau begitu, sama-sama."
+0000000000000,プロデューサー,"SNSの感想とかもみんなにも見てもらえるように
+まとめているところなんだけど……ちょっと見るか？","Aku sedang mengumpulkan komentar di media sosial supaya bisa kuperlihatkan ke semua orang.
+Sudah hampir selesai……
+mau lihat sebentar?"
+1021002020150,円香,……いえ,……Tidak.
+0000000000000,プロデューサー,"そうか、うん……じゃあ、
+円香のファンの人たちも喜んでいたことだけ伝えておくな","Begitu ya. Baiklah……kalau begitu,
+kusampaikan saja bahwa fansmu sangat senang."
+0000000000000,プロデューサー,"特に歌についてのコメントが多かったよ
+もちろん、良い内容だ","Terutama banyak komentar soal nyanyianmu,
+dan tentu saja semuanya pujian."
+1021002020160,円香,……,……
+1021002020170,円香,"それは歌詞や曲や何かの力で、
+私は関係ない","Itu berkat lirik, komposisi, atau apa pun.
+Bukan aku."
+0000000000000,プロデューサー,そうか？,Begitu?
+1021002020180,円香,だって、私は,Karena……
+1021002020190,円香,誰かのために、歌っていない,Aku tidak bernyanyi demi siapa pun.
+1021002020200,円香,………,……
+info,produce_events/102100202.json,,
+Translator,Mycstea,,
