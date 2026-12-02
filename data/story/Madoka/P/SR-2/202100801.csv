@@ -1,0 +1,133 @@
+id,name,text,trans
+2021008010010,円香,はい,Halo.
+2021008010020,円香,……はい、お疲れ様です,"...Ya, terima kasih atas kerja kerasnya,"
+2021008010030,円香,プロデューサー,Produser.
+2021008010040,円香,"はい
+大丈夫です","Ya.
+Tidak apa-apa."
+2021008010050,円香,"あ……ただすみません、出先なので……
+まわりが騒がしく────","Ah...maaf, tapi aku sedang di perjalanan... dan
+sekitarku agak berisik──"
+2021008010060,円香,…………,……
+2021008010070,円香,"……ちょっと静かな道に行きます
+お待ちください","...Aku akan pergi ke gang yang lebih sepi, tolong tunggu sebentar."
+2021008010080,円香,もしもし,Halo.
+2021008010090,円香,……すみません、大丈夫です,"...Maaf soal itu, silakan lanjutkan."
+2021008010100,円香,"いえ、お気になさらず
+どうされました？","Tidak, tidak apa-apa.
+Ada apa?"
+2021008010110,円香,明日の集合場所を変更、はい,Perubahan tempat berkumpul besok? Baik.
+2021008010120,円香,"……確かに言っていましたよね
+駅から離れると方向音痴には辛いって","...Aku memang bilang tempat itu akan sulit
+dijangkau dari stasiun bagi mereka yang tidak punya
+indra arah."
+2021008010130,円香,"はい
+覚えています","Ya,
+aku ingat."
+2021008010140,円香,そうですか？,Begitukah?
+2021008010150,円香,それは出発前にナビを見ましたから,"Itu karena aku melihat peta sebelum berangkat
+keluar."
+2021008010160,円香,すぐ近くのレストランでしたし,"Restorannya tepat di dekat sini, tahu."
+2021008010170,円香,……それはプロデューサーが……,...Itu karena Produser...
+2021008010180,円香,そう、方向音痴だから……？,"Kamu tidak punya indra arah, kan...?"
+2021008010190,円香,私の記憶がいいとか悪いとかの問題では,"Ini tidak ada hubungannya dengan ingatanku yang baik
+atau tidak."
+2021008010200,円香,"いいですよ
+そんな","Baiklah.
+Kalau memang begitu."
+2021008010210,円香,……もともとは集合場所の話だったって覚えています？,"...Kita tadi membicarakan perubahan tempat berkumpul,
+kan?"
+2021008010220,円香,……,...
+2021008010230,円香,"……わかりました
+ありがとうございます","...Baiklah.
+Terima kasih."
+2021008010240,円香,あまり褒められると気恥ずかしいですが,"Meski jadi malu saat kamu memujiku
+sebanyak itu."
+select,,（腕時計を見る）,(Melihat jam tangan)
+select,,（空を見上げる）,(Menatap langit)
+select,,（缶コーヒーを一口）,"(Menyeruput
+kopi kaleng)"
+2021008010250,円香,……いえ,...Tidak.
+2021008010260,円香,"ああ……
+今日も忙しそうですね","Aah...
+Hari ini sepertinya hari yang sibuk untukmu juga."
+2021008010270,円香,何時の新幹線ですか？,Jam berapa Shinkansen-mu?
+2021008010280,円香,え……,Eh...
+2021008010290,円香,時間……,Jamnya...
+2021008010300,円香,"……今、51分です
+３分後には出発かと思いますが……","...Sekarang sudah jam X:51.
+Kupikir waktu keberangkatannya 3 menit lagi..."
+2021008010310,円香,"今、車内ですか？
+それかホーム────","Kamu di dalam kereta?
+Atau di peron──"
+2021008010320,円香,駅前…………,Di depan stasiun ya......
+2021008010330,円香,それはちょっと急いだほうが良いかと……,Kalau begitu sebaiknya kamu cepat...
+2021008010340,円香,そうしてください,Silakan.
+2021008010350,円香,"いえ、はい、お気になさらず
+事務所のメール宛でも構いませんし","Tidak, jangan khawatirkan itu.
+Mengalamatkannya ke email agensi juga tidak apa-apa."
+2021008010360,円香,いえ、いえ,Tidak. Tidak.
+2021008010370,円香,え、何番線……,"Eh, kamu tidak tahu nomor peronnya..."
+2021008010380,円香,"そうですね、記憶力の問題では…………
+駅員さんに────","Ya, ini tidak ada hubungannya dengan ingatanku yang baik...
+Tanya saja pada petugas stasiun──"
+2021008010390,円香,……はい、お願いします,"...Ya, silakan."
+2021008010400,円香,……,...
+2021008010410,円香,…………間に合うといいけど,......Semoga dia berhasil mengejarnya.
+2021008010420,円香,……あ、そういえば……,"...Oh, benar juga..."
+2021008010430,円香,"この間の現場に万年筆が落ちていたのですが……
+プロデューサーのだったりしませんか？","Aku menemukan pulpen di lokasi kerja waktu itu...
+Mungkin itu milik Produser?"
+2021008010440,円香,……やっぱり,...Sudah kuduga.
+2021008010450,円香,"持ち主がわからなかったので、
+スタッフさんに預けてしまいました","Aku tidak tahu itu milik siapa, jadi kutinggalkan pada
+staf."
+2021008010460,円香,今度、聞いてみてください,Tolong tanyakan pada mereka lain kali kamu mampir.
+2021008010470,円香,いえ、よかったです,"Tidak, itu bagus."
+2021008010480,円香,はい,Ya.
+2021008010490,円香,"あ……すみません
+それで集合場所は…………","Ah...maaf.
+Dan tempat berkumpulnya......"
+2021008010500,円香,"駅の北口ですね
+わかりました……ありがとうございます","Pintu keluar utara stasiun kereta?
+Baiklah... terima kasih."
+2021008010510,円香,はい。それでは,Baik. Aku tutup teleponnya.
+2021008010520,円香,……,...
+2021008010530,円香,…………今日も忙しそう,......Sepertinya hari ini juga hari yang sibuk.
+2021008010540,円香,……,...
+2021008010550,円香,あ……誰ですか？,Ah...Siapa?
+2021008010560,円香,"ああ……どうでしょうか
+ちょっとまだわかりませんが","Aah...Entahlah.
+Aku tidak benar-benar tahu."
+2021008010570,円香,ん……？,Hmm...?
+2021008010580,円香,そうなんですか,Begitukah.
+2021008010590,円香,ああ………………,Aah......
+2021008010600,円香,"さあ……
+どうでしょう","Yah...
+Siapa yang tahu."
+2021008010610,円香,前々回の収録でご挨拶していますよね？,"Kita bertegur sapa di rekaman dua kali sebelumnya,
+kan?"
+2021008010620,円香,"…………
+じゃ、きっとそういう人ですよ","......
+Kalau begitu, dia pasti orang seperti itu."
+2021008010630,円香,"…………
+……ふふっ……","......
+...Heheh..."
+2021008010640,円香,ああ、いえ,"Aah, bukan."
+2021008010650,円香,"私からのコメントは差し控えておきます
+また機会もあると思いますので","Aku lebih memilih tidak berkomentar tentang itu.
+Kita mungkin bertemu lagi di pekerjaan, lagipula."
+2021008010660,円香,"それですみません
+明日の集合場所は……","Ngomong-ngomong, maaf bertanya tapi soal
+tempat berkumpul besok..."
+2021008010670,円香,"わかりました
+駅の北口ですね","Baiklah.
+Di pintu keluar utara stasiun kereta."
+2021008010680,円香,"はい
+ありがとうございました","Baik.
+Terima kasih."
+2021008010690,円香,よろしくお願いします,Sampai besok.
+2021008010700,円香,……,...
+2021008010710,円香,…………何、どういう質問なの,"......Apa, pertanyaan macam apa itu."
+info,produce_events/202100801.json,,
+Translator,Mycstea,,
