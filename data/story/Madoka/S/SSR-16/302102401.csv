@@ -1,0 +1,67 @@
+id,name,text,trans
+0000000000000,ツバサ王子,────…………,────......
+3021024010010,？？？,……落ち着かれました？,"......Tuan, apakah Anda baik-baik saja?"
+0000000000000,ツバサ王子,"……ああ……すみません、あなたにぶつかって……
+そのまま……","......Ah, iya...... Maafkan saya karena menabrak Anda......
+Saya akan, berdiri sendiri......"
+0000000000000,ツバサ王子,"……ありがとう。……少し、疲れていて……
+……この場の空気に酔ってしまったみたいだ","......Terima kasih. ...Saya telah, agak kelelahan......
+Saya khawatir suasana di sini telah membuat saya
+pusing."
+3021024010020,円香,"まあ、無理もありません
+こんなに私欲に塗れた場所では","Memang, itu bisa dimaklumi.
+Karena tempat ini dipenuhi keinginan pribadi."
+0000000000000,ツバサ王子,え……？,Maaf......?
+3021024010030,円香,"皆様が楽しまれている絵画も、宝飾も、焚かれた香木も……
+……その全てが","Lukisan-lukisan ini, ornamen-ornamen berlapis emas, bahkan
+kayu dupa yang dibakar yang dinikmati semua orang......
+Setiap satu pun."
+3021024010040,円香,"奪われた人の涙で磨き上げられて、見事に輝いていることを
+どれほどの方がご存じでしょうか","Untuk masing-masing ini bersinar begitu terang, berapa banyak
+air mata yang telah ditumpahkan oleh mereka yang dirampas.
+Berapa banyak yang bahkan peduli untuk tahu."
+0000000000000,領主,"──殿下、ご体調はいかがですかな
+部屋を用意してありますから、案内させましょう","──Yang Mulia, Anda kelihatan sangat pucat.
+Saya sudah menyiapkan kamar tamu; apakah Anda ingin beristirahat
+untuk malam ini?"
+0000000000000,ツバサ王子,"ありがとう。助かるよ
+そちらの方の介抱のおかげで、だいぶ楽にはなった","Terima kasih, itu sangat saya hargai.
+Nona di sini telah merawat saya dan saya sudah
+jauh lebih baik."
+0000000000000,領主,"いや……恐れ入ります
+何せ予告状が届いた件で、会場が騒然としておりましたから","Sama sekali tidak... Anda menghormati kami, Yang Mulia.
+Sejujurnya, aula telah cukup gempar sejak
+kami menerima surat tantangan."
+0000000000000,ツバサ王子,予告状？,Surat tantangan?
+0000000000000,領主,"怪盗からですよ。『貴族の宝を正す義賊』などと
+民草は面白おかしく囃し立てておりますが……","Dari pencuri bayangan. ""Pencurian yang benar atas kekayaan
+kaum bangsawan"", klaim mereka. Rakyat jelata
+menyemangati mereka dengan sikap acuh tertentu, tapi...."
+0000000000000,領主,"おかげで警備をいつも以上に強化するはめに──
+今夜は安心してお休みいただけるかと……ははは","Yah, kami telah menggandakan penjagaan karenanya──
+Tolong beristirahat dengan tenang malam ini...... hahaha."
+0000000000000,ツバサ王子,"……貴族の宝を正す、か……
+だったら『王子』を……この肩書きを正してくれ……","...Kekayaan kaum bangsawan demi kebenaran, ya...
+Kalau begitu kenapa tidak... mengubah gelar ""Pangeran"" ini menjadi salah satu
+kebenaran juga......"
+0000000000000,ツバサ王子,俺にはこの場所は……眩し過ぎるんだ……,Tempat ini benar-benar...... terlalu menyilaukan untukku......
+3021024010050,円香,……,......
+0000000000000,ツバサ王子,……────？,......────?
+3021024010060,円香,──美しいものは、あるべき場所に,"──Hal-hal indah pantas berada di tempat mereka bisa
+dikagumi;"
+3021024010070,円香,それが私の美学,Itulah estetikaku.
+3021024010080,円香,"夜風が気持ちいいですね
+酔いは覚めましたか？","Angin malam terasa nyaman, bukan.
+Apakah Anda akhirnya sadar, Yang Mulia?"
+0000000000000,ツバサ王子,……あなたは……,......Anda......
+3021024010090,円香,"ミスター・プリンス
+あなたを正すなんておこがましい","Tuan Pangeran,
+akan lancang bagiku untuk membuatmu 'benar'."
+3021024010100,円香,"……ですが、その翼をここで錆び付かせてしまうのも
+退屈ですから","......Tapi akan sangat membosankan juga membiarkan
+sayap seperti milikmu berkarat di tempat seperti ini."
+3021024010110,円香,"──これは、私からの
+ほんの気まぐれ","──Anggap ini tidak lebih,
+daripada keisenganku."
+info,produce_events/302102401.json,,
+Translator,Mycstea,,
