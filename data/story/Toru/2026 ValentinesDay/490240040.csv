@@ -1,0 +1,29 @@
+id,name,text,trans
+0000000000000,プロデューサー,"撮影、お疲れ様
+寒くないか、透","Kerja bagus pemotretannya.
+Kamu tidak kedinginan, kan, Toru?"
+4902400400010,透,うん,Iya.
+4902400400020,透,"ねー
+どこからいった？","Hei,
+kamu mulai dari mana?"
+0000000000000,プロデューサー,"え？
+どこからって────","Eh?
+Maksudnya mulai dari mana────"
+4902400400030,透,火星？,Mars?
+0000000000000,プロデューサー,"──ああ……！　バレンタインのチョコ、
+どの惑星から食べたかってことか？","──Ahh...! Cokelat Valentine itu!
+Maksudmu aku mulai makan dari planet yang mana?"
+0000000000000,プロデューサー,"えっと、たしか右から食べたから……
+海王星かな","Ehm... kayaknya aku mulai dari yang paling kanan, jadi...
+Neptunus, mungkin."
+0000000000000,プロデューサー,"太陽系の中で
+地球から一番遠い惑星だよ","Itu planet terjauh dari Bumi
+di Tata Surya."
+4902400400040,透,"へぇ……そっか──
+ふふっ、いいね","Heee... Begitu ya...
+Fufu, bagus juga."
+4902400400050,透,"なんか、そういうとこ────
+…………","Tempat yang kayak begitu────
+..."
+info,special_communications/490240040.json,,
+Translator,OrangeKabocha,,
