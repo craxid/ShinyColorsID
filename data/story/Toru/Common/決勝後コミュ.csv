@@ -1,0 +1,24 @@
+id,name,text,trans
+0000000000000,プロデューサー,おーい！　透！,Heei! Toru!
+6020001060010,透,イエーイ,Yay.
+0000000000000,プロデューサー,ははっ、イエーイ！,"Hahah, hore!"
+0000000000000,プロデューサー,──やったな,"──Kamu berhasil, ya?"
+6020001060020,透,なんか、\nあんまり現実感ないかも,"Aku agak, ehm,
+belum merasa ini nyata."
+6020001060030,透,でも……──,Tapi...──
+0000000000000,プロデューサー,ん？,Hm?
+6020001060040,透,プロデューサーの顔見てたら、\nなんかいいことしたかもって感じ、してきた,"Saat aku melihat wajahmu,
+aku mulai merasa mungkin aku baru saja melakukan sesuatu yang baik."
+0000000000000,プロデューサー,いいことだよ\n多くの人にとってもそうだし、何より──,"Memang baik!
+Bagi banyak orang, itu sesuatu yang hebat, dan di atas semua itu──"
+0000000000000,プロデューサー,透にとって、そうだ,"Itu sesuatu yang hebat untukmu, Toru."
+6020001060050,透,……──,...──
+6020001060060,透,うん\nそうだね,"Iya.
+Kamu benar."
+6020001060070,透,うちに帰って……\n寝る頃にはさ,"Aku akan pulang ke rumah...
+Sudah waktunya tidur dan sebagainya."
+6020001060080,透,わかってると思う,Aku yakin kamu mengerti.
+6020001060090,透,私にとって、\nきっとすごく大事な日だったって──,"Bahwa untukku,
+ini adalah salah satu hari terpenting dalam hidupku──"
+info,produce_events/602000106.json,,
+Translator,Emelia,,
