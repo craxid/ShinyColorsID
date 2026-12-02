@@ -1,0 +1,98 @@
+id,name,text,trans
+2020003110010,透,────,────
+0,プロデューサー,"……ん？
+なんだ、透","...Hm?
+Kenapa, Toru?"
+2020003110020,透,"────え
+ううん────","────Eh.
+Bukan apa-apa────"
+2020003110030,透,見てた、なんか,Aku cuma melihat. Entah kenapa.
+0,プロデューサー,"……あぁ、これか？
+CDラジカセ","...Ah, ini?
+Ini pemutar kaset CD."
+2020003110040,透,"ううん
+じゃなくて","Bukan.
+Bukan itu."
+2020003110050,透,プロデューサーのこと,Aku melihat Produser.
+0,プロデューサー,"……からかうなー
+宿題、ちゃんと取り組むこと","...Jangan godain aku.
+Mending fokus ke PR-mu sana."
+2020003110060,透,えー……,Eee...
+0,プロデューサー,"透ならやれる
+集中だ！","Kamu pasti bisa, Toru!
+Fokus!"
+2020003110070,透,"ふふふっ
+何、やばい","Fufufu.
+Apaan itu. Gila."
+0,プロデューサー,"やばくない
+わからないとこあったら、協力するよ","Tidak gila.
+Kalau ada yang tidak kamu mengerti, aku bantu."
+2020003110080,透,"あー
+うん……","Ah.
+Iya..."
+2020003110090,透,"……ていうか
+なんなの、それ","...Ngomong-ngomong,
+itu apa sih."
+0,プロデューサー,話をそらさな────,Jangan mengalihkan topik────
+2020003110100,透,いい曲？,Lagunya bagus?
+0,プロデューサー,"──
+あぁ……これか","──
+Ah... ini ya."
+0,プロデューサー,"うーん、どうだろうな
+資料聴いておかなきゃってだけでさ","Hmm, gimana ya.
+Aku cuma kepikiran buat mendengarkannya sebagai bahan kerja, sih."
+2020003110110,透,へぇ,Hee.
+0,プロデューサー,"──悪いな
+音漏れしないように注意するよ","──Maaf ya.
+Nanti aku perhatikan supaya suaranya tidak bocor keluar."
+2020003110120,透,あ、ううん,"Ah, enggak."
+2020003110130,透,聴いてて、普通に,"Tidak apa-apa, dengarkan saja seperti itu."
+2020003110140,透,見てる,Aku melihatnya.
+0,プロデューサー,……透は、宿題やること,...Yang harus Toru lakukan itu PR.
+2020003110150,透,えー,Eee.
+0,プロデューサー,『はい』な？,Mana 『Iya』-nya?
+2020003110160,透,はーい……,Iyaaa...
+2020003110170,透,……,...
+0,プロデューサー,……,...
+0,プロデューサー,────って、透,"────Hei, Toru."
+2020003110180,プロデューサー,俺見てないで────,"Jangan lihat aku────
+(Aku cuma lagi lihat CD-nya────)"
+0,プロデューサー,────っ,────
+2020003110190,透,ふふっ,Fufu.
+2020003110200,透,"回ってるね
+めっちゃ","Berputar ya.
+Banget."
+0,プロデューサー,……おう,...Iya.
+2020003110210,透,"いいね
+回って音が鳴るって","Enak ya.
+Bisa berputar dan mengeluarkan suara."
+0,プロデューサー,……え？,...Eh?
+2020003110220,透,"鳴ってるーって、
+感じするじゃん","Kamu bisa merasakannya...
+Dia sedang bersuara."
+2020003110230,透,"パソコンの画面から
+聞こえてくるより","Lebih daripada suara dari
+layar komputer."
+2020003110240,透,"なんか
+音が音、追いかけてるみたいで","Kayak,
+suara-suaranya... saling mengejar satu sama lain."
+0,透,"追ってるかもしれないじゃん……！
+私が……！","Bisa saja malah sebaliknya, kan...!
+Kayak, aku yang mengejar...!"
+0,プロデューサー,…………,......
+0,プロデューサー,"そっか
+……うん","Oh begitu.
+...Iya."
+0,プロデューサー,"ちゃんと追いかけて
+つかまえないとな","Aku harus mengejarnya dengan benar
+dan menangkapnya."
+0,プロデューサー,……この曲が、いい曲かどうか,...Apa lagu ini lagu yang bagus atau bukan.
+2020003110260,透,……えー、何,"...Eee, apaan."
+2020003110270,透,なんか深いよ,Kedengarannya dalam banget.
+0,プロデューサー,あぁ、いや……,"Ah, bukan..."
+0,プロデューサー,"独り言
+────はい、集中！　宿題！","Ngomong sendiri.
+────Oke, fokus! PR!"
+2020003110280,透,はーい,Iyaaa.
+info,produce_events/202000311.json,,
+Translator,OrangeKabocha,,
