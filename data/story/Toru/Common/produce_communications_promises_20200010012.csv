@@ -1,0 +1,15 @@
+id,name,text,trans
+202000100120010,透,なんか、みんなすごく上手くなってるよね,"Mereka semua jadi jago banget, ya?"
+202000100120020,透,"──ダンスの話
+今週ダンスレッスンしたいんだけど","──Soal dance.
+Aku mau ambil Latihan Dance minggu ini, kalau boleh."
+select,,いいよ,Boleh.
+select,,ごめん,Maaf.
+202000100990010,透,"あ、いいの？
+ふふっ、ありがと","Oh, boleh?
+Heheh, makasih."
+202000100990020,透,"あ、うん。わかってたよ
+……ごめんね、急に","Ah, oke. Siap.
+...Maaf ya tiba-tiba."
+info,produce_communications_promises/20200010012.json,,
+Translator,,,
