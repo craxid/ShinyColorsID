@@ -1,0 +1,79 @@
+id,name,text,trans
+0000000000000,off,"『何もしなくても、時計の針は回る』
+『何もしなくても、未来は来る』","『Meski tidak melakukan apa pun, jarum jam tetap berputar』
+『Meski tidak melakukan apa pun, masa depan tetap datang』"
+0000000000000,off,『だけど、本当の未来は自分の力で作るものだと思うから』,"『Tapi kupikir masa depan sejati adalah yang dibuat
+dengan kekuatan sendiri』"
+0000000000000,off,"『私は絶対に優勝したい！』
+『──応援、宜しくお願いします！』","『Aku pasti ingin jadi juara!』
+『──Mohon dukungannya!』"
+1021003010010,円香,…………,......
+0000000000000,プロデューサー,円香、もう少しで到着だ,"Madoka, kita hampir sampai."
+0000000000000,プロデューサー,"渋滞のせいで時間ギリギリだから、
+着いたら、ちょっと駆け足で頼めるか","Waktunya mepet karena macet,
+begitu sampai, kita berlari kecil, ya?"
+1021003010020,円香,あ……はい,Ah... Baik.
+0000000000000,プロデューサー,急ごう、先方の受付は……,Ayo cepat. Resepsionis mereka ada di...
+1021003010030,円香,22階,Lantai 22.
+0000000000000,プロデューサー,そうだ、22階,"Ah, benar, lantai 22."
+0000000000000,アイドル,"あっ、乗ります……！
+ちょっと待ってください……っ","Ah, aku ikut naik......!
+Tolong tunggu......!"
+1021003010040,円香,ん……,Hmm...
+0000000000000,アイドル,"あ、樋口さん……！
+こんにちはっ","Ah, Higuchi-san......!
+Halo."
+1021003010050,円香,……こんにちは,...Halo.
+0000000000000,プロデューサー,何階ですか？,Lantai berapa?
+0000000000000,アイドル,17階でお願いします！,"Lantai 17, tolong!"
+0000000000000,プロデューサー,……円香、こちらは知り合いの方？,"...Madoka, dia kenalanmu?"
+1021003010060,円香,"あ、はい
+前にオーディションで一緒になって","Ah, ya.
+Dulu kami pernah audisi bersama."
+1021003010070,円香,……こちら、所属事務所のプロデューサーです,...Dan ini produser dari agensiku.
+0000000000000,プロデューサー,"はじめまして
+ご挨拶が遅くなりましてすみません","Salam kenal!
+Maaf salamnya terlambat."
+0000000000000,アイドル,"こちらこそ……！　はじめまして！
+円香さんとはチェインで仲良くさせてもらってます！","Aku juga......! Salam kenal!
+Aku berteman dengan Madoka-san di Chain!"
+0000000000000,プロデューサー,"ああ、それはそれは……！
+いつもありがとうございます","Ah, senang mendengarnya...!
+Terima kasih sudah selalu akrab dengannya."
+1021003010080,円香,……,...
+1021003010090,円香,"送ってくれた『G.R.A.D.』のPR動画、
+かなり再生されてたね","Video PR 『G.R.A.D.』 yang kamu kirim
+sudah banyak ditonton, ya."
+0000000000000,アイドル,"あっ、見てくれたんですね！
+えへへ……！","Ah, kamu menontonnya!
+Ehehe...!"
+0000000000000,アイドル,……,...
+0000000000000,アイドル,私、これが最後のトライにしようと思って,Aku berniat menjadikan ini percobaan terakhirku.
+1021003010100,円香,最後？,Terakhir?
+0000000000000,アイドル,"前に樋口さんが言ってくれた言葉、覚えてますか
+願いは叶う、願い続けることが大事だって","Kamu ingat kata-katamu dulu?
+Bahwa keinginan akan terkabul, dan yang penting adalah
+terus menginginkannya."
+0000000000000,アイドル,だから……,Jadi...
+0000000000000,アイドル,"終わりにする時は他の誰でもない、
+自分の意志で","Saat mengakhiri semuanya, harus aku sendiri yang memutuskan,
+bukan orang lain."
+0000000000000,アイドル,そう思っていたんです,Setidaknya begitu pikirku.
+1021003010110,円香,…………,......
+0000000000000,off,軽やかに──,Dengan ringan──
+0000000000000,アイドル,だからこれが最後のトライ……,Karena itu ini percobaan terakhirku...
+0000000000000,アイドル,"もちろん終わらせるつもりは無いですよ！
+『G.R.A.D.』で優勝することが目標です！","Tentu saja aku tidak berniat mengakhirinya begitu saja!
+Tujuanku adalah memenangkan 『G.R.A.D.』!"
+0000000000000,アイドル,でも、鳴かず飛ばずの結果になったら、その時は……,"Tapi kalau hasilnya tidak dikenal siapa-siapa, saat itu......"
+0000000000000,off,軽やかに──,Dengan ringan──
+0000000000000,アイドル,"あ、着いちゃった……
+すみません、私はここで！","Ah, sudah sampai...
+Maaf, aku turun di sini!"
+0000000000000,アイドル,頑張りましょうね、樋口さん,"Mari berjuang bersama, Higuchi-san,"
+0000000000000,アイドル,──お互いに！,──kita berdua!
+1021003010120,円香,……っ,...Tsk.
+0000000000000,off,軽やかに──,Dengan ringan──
+0000000000000,off,樋口さんは、本当に軽やかに踊りますね……,"Higuchi-san benar-benar menari dengan ringan, ya..."
+info,produce_events/102100301.json,,
+Translator,Mycstea,,

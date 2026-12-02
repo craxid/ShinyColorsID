@@ -1,0 +1,28 @@
+id,name,text,trans
+6021003080010,円香,聞こえました？,Kamu bisa mendengarnya?
+6021003080020,円香,"最後のステップで、
+……思い切りステージを踏みつけた、音","Suara langkah terakhir itu.
+...Saat aku menghentakkan panggung sekuat tenaga."
+0000000000000,プロデューサー,"えっ、あ……？
+それは見ていたけど音か……いや、音は……","Eh, ah...?
+Aku melihatnya, tapi suaranya... Hmm..."
+6021003080030,円香,あ、聞こえなかったなら結構です,"Ah, tidak apa-apa kalau kamu tidak mendengarnya."
+0000000000000,プロデューサー,すまん、音響も歓声もすごかったから……,"Maaf, musik dan sorakannya terlalu keras, jadi..."
+6021003080040,円香,はい、でしょうね,"Ya, mungkin begitu."
+6021003080050,円香,というか私の耳にも聞こえませんでしたし,Lagipula telingaku sendiri pun tidak mendengarnya.
+0000000000000,プロデューサー,え？　そ、そうか……？,Eh? B-benar...?
+0000000000000,プロデューサー,"いや……
+でもなんだかいつもよりダイナミックで……","Bukan, maksudku...
+Rasanya lebih dinamis dari biasanya."
+6021003080060,円香,……ダメでしたか？,...Apa itu buruk?
+0000000000000,プロデューサー,"いや、すごく良かった
+なんというか……","Tidak, itu bagus sekali.
+Bagaimana mengatakannya, ya..."
+0000000000000,プロデューサー,ゾウがドシーンって感じで……！,Rasanya seperti gajah yang jatuh berdebam...!
+6021003080070,円香,ゾウ？,Gajah?
+0000000000000,プロデューサー,ゾウ,Gajah.
+6021003080071,円香＆プロデューサー,……………………,......
+6021003080072,円香＆プロデューサー,……ふっ,...Fufu.
+6021003080073,円香＆プロデューサー,ふふっ………,Fufufu...
+info,produce_events/602100308.json,,
+Translator,Mycstea,,

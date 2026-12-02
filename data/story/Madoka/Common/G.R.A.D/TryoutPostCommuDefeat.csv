@@ -1,0 +1,26 @@
+id,name,text,trans
+0000000000000,プロデューサー,──円香！,──Madoka!
+6021003030010,円香,あ、お疲れさまです。落ちました,"Ah, terima kasih atas kerja kerasnya. Aku gagal."
+6021003030020,円香,"求められた結果を出せず、
+申し訳ありません","Maaf karena tidak bisa memberikan hasil
+yang diminta."
+0000000000000,プロデューサー,"いや、いいんだ……
+いいステージだったよ","Tidak, tidak apa-apa...
+Itu penampilan yang bagus."
+6021003030030,円香,"いいステージではなかったから
+落ちたものと思いますが","Kurasa aku gagal justru karena penampilannya
+tidak bagus."
+0000000000000,プロデューサー,……審査員の評価としてはそうかもな,"...Menurut penilaian juri, mungkin begitu."
+0000000000000,プロデューサー,"でも、違うだろう
+いいことと、上手いことは","Tapi beda, tahu.
+Antara bagus dan mahir itu berbeda."
+6021003030040,円香,詭弁,Alasan yang dibuat-buat.
+6021003030050,円香,"薄っぺらい言葉
+よく自信たっぷりに言えますね","Kamu selalu bisa mengucapkan kata-kata dangkal
+dengan penuh percaya diri, ya."
+6021003030060,円香,"まったく信じられませんが、
+……騙されておいてあげます","Meski aku sama sekali tidak memercayainya,
+...biarlah kali ini aku tertipu."
+6021003030070,円香,それが、あなたの優しさなら,Kalau itu yang kamu sebut kebaikan.
+info,produce_events/602100303.json,,
+Translator,Mycstea,,
