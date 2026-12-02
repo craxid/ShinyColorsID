@@ -1,0 +1,94 @@
+id,name,text,trans
+0000000000000,off,あの日から数日前────,Beberapa hari sebelum hari itu────
+3020020010010,透,"うん、OK
+じゃあ次、こっち見てもらえる？","Oke, OK.
+Selanjutnya, bisa lihat ke sini?"
+0000000000000,モデル,はい,Baik.
+0000000000000,プロデューサー,"──承知しました。スケジュールが確認でき次第、
+折り返しご連絡させていただいてもよろしいでしょうか","──Baik, saya mengerti. Setelah jadwal terkonfirmasi,
+saya akan menghubungi kembali, apakah tidak apa-apa?"
+0000000000000,プロデューサー,"──ええ、よろしくお願いいたします
+それでは失礼いたします","──Iya, saya tunggu kabar baiknya.
+Terima kasih banyak."
+3020020010020,透,終わった？,Sudah selesai?
+0000000000000,プロデューサー,"──透……！
+……もしかして、透も撮影か？","──Toru...!
+...Jangan-jangan, kamu juga ada pemotretan?"
+3020020010030,透,"そう、終わったとこ
+そっちも？","Iya, punyaku baru saja selesai.
+Kamu juga?"
+0000000000000,プロデューサー,いや、こっちはまだ……,"Belum, punyaku masih..."
+0000000000000,プロデューサー,"別件で対応しないといけないことがあって、
+休憩中に電話してたんだ","Ada urusan lain yang harus kuselesaikan,
+jadi tadi aku menelepon saat istirahat."
+3020020010040,透,そっか,Oh begitu.
+0000000000000,メイクスタッフ,透ちゃーん,Toru-chaan.
+0000000000000,スタイリスト,"お疲れ様～
+もう行けそう？","Kamu sudah bekerja keras～
+Sudah bisa pergi?"
+3020020010050,透,あー、YES,"Ah, YES"
+0000000000000,メイクスタッフ,"あれっ、プロデューサーさん……！
+お疲れ様ですー","Eh, Produser-san...!
+Terima kasih atas kerja samanya."
+0000000000000,プロデューサー,お疲れ様です,Terima kasih atas kerja samanya juga.
+0000000000000,メイクスタッフ,私たち、今日透ちゃんと一緒だったんですよ,Hari ini kami bekerja bersama Toru-chan.
+0000000000000,スタイリスト,"しかも、有名な週刊誌の表紙！
+今回から透ちゃんが撮影を担当することになって","Apalagi untuk sampul majalah mingguan terkenal!
+Mulai edisi kali ini Toru-chan yang bertugas sebagai fotografernya."
+0000000000000,プロデューサー,"へぇ……
+すごいじゃないか、透","Wah...
+Hebat sekali, Toru."
+3020020010060,透,うん,Mm.
+0000000000000,メイクスタッフ,"そうだ、よかったらプロデューサーさんも一緒にどうです？
+この後、透ちゃんのお誕生日会やるんですけど","Oh iya, kalau mau, Produser-san ikut juga.
+Setelah ini kami akan merayakan ulang tahun Toru-chan."
+0000000000000,プロデューサー,"ああ……すみません
+こっちはまだ撮影が終わっていなくて……","Aah... Maaf.
+Pemotretan di pihakku belum selesai..."
+0000000000000,メイクスタッフ,"あら、そうだったんですか……
+ならしょうがないですね……","Oh, begitu ya...
+Kalau begitu mau bagaimana lagi..."
+0000000000000,スタイリスト,"残念ですけど、
+また今度ゆっくりお話ししましょ","Sayang sekali,
+tapi lain kali kita mengobrol santai lagi ya."
+0000000000000,プロデューサー,ええ、ぜひ,"Iya, tentu."
+3020020010070,透,じゃあ、また,Sampai jumpa.
+0000000000000,プロデューサー,おう,Ya.
+0000000000000,プロデューサー,（────そういえば…………）,（────Ngomong-ngomong......）
+3020020010080,透,『10年後に、あのテープを聞く』,"『10 tahun lagi, kita dengarkan kaset itu.』"
+0000000000000,プロデューサー,"（もうすぐ10年か────
+あのテープレコーダー、探しておかないとな……）","（Sebentar lagi 10 tahun ya────
+Aku harus mulai mencari perekam kaset itu...）"
+0000000000000,メイクスタッフたち,透ちゃん、お誕生日おめでとう～！,"Selamat ulang tahun, Toru-chan～!"
+0000000000000,スタイリスト,"はい、これ
+私たちからのプレゼント！","Ini, hadiah dari kami!"
+3020020010090,透,おー、あざす,"Oh, makasih."
+0000000000000,店員,お待たせいたしました,Maaf membuat menunggu.
+0000000000000,メイクスタッフ,"あっ、ケーキ来た……！
+透ちゃん、吹いて吹いて！","Ah, kuenya datang...!
+Ayo Toru-chan, tiup, tiup!"
+3020020010100,透,OK,OK
+3020020010110,透,────っ……,────...
+3020020010120,透,────……,────...
+3020020010121,透＆プロデューサー,あ────,Ah────
+0000000000000,プロデューサー,"（はは、今日は偶然が重なる日だな
+──あ、そうだ…………）","（Haha, hari ini penuh kebetulan ya.
+──Ah, benar juga......）"
+0000000000000,プロデューサー,『透、誕生日おめでとう！』,"『Selamat ulang tahun, Toru!』"
+3020020010130,透,……,...
+3020020010140,透,（あ……り……が……と……）,（Ma... ka... sih...）
+0000000000000,プロデューサー,"（ははっ、口パクか
+今のは、『あ、り、が、と』かな？）","（Haha, dia mengucapkannya tanpa suara.
+Kurasa tadi itu 『Ma, ka, sih』?）"
+0000000000000,プロデューサー,『どういたしまして』,『Sama-sama』
+3020020010150,透,ふふっ、伝わった,"Fufu, dia mengerti."
+3020020010160,off,"ねぇ、覚えてる？
+────約束","Hei, kamu ingat?
+────Janji itu."
+3020020010170,透,（お……つ……か……れ……）,（Ka... mu... su... dah... be... ker... ja... ke... ras...）
+0000000000000,プロデューサー,"（ん……？
+なんて言ったんだろう……）","（Hm...?
+Apa yang dia coba katakan ya...）"
+3020020010180,透,『おつかれ』────,『Kamu sudah bekerja keras』────
+info,produce_events/302002001.json,,
+Translator,OrangeKabocha,,
