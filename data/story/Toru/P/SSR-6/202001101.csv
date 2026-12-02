@@ -1,0 +1,84 @@
+id,name,text,trans
+0000000000000,プロデューサー,"当日の入り時間は10時
+準備が出来次第、レコーディング開始だ","Waktu berkumpul pada hari-H adalah pukul 10.
+Rekaman hanya akan dimulai saat persiapan
+selesai."
+2020011010010,透,オッケー,Okee.
+0000000000000,プロデューサー,"そういえば
+ソロ曲のデモ、聴いてくれたか？","Ngomong-ngomong,
+apakah kamu sudah mendengarkan demo lagu solomu?"
+2020011010020,透,あー、うん,"Ah, iya."
+0000000000000,プロデューサー,どうだった？,Bagaimana?
+2020011010030,透,"んー……
+なんか、軽かった","Hmm...
+Rasanya agak... ringan."
+0000000000000,プロデューサー,軽い？,Ringan?
+2020011010040,透,"うん
+軽くなった、体が","Iya.
+Tubuhku terasa ringan, gitu."
+0000000000000,プロデューサー,"はは、なるほど
+気に入ってくれたってことかな？","Haha, oh begitu.
+Akan kuanggap itu respons positif, ya?"
+2020011010050,透,んー,Hmm.
+0000000000000,プロデューサー,"それならよかったよ
+透をイメージして作ってもらった曲だから","Senang mendengarnya.
+Lagunya dibuat berdasarkan citra Toru, soalnya."
+2020011010060,透,"へー、こんな感じなんだ
+私","Hee, aku terlihat seperti ini ya."
+0000000000000,プロデューサー,"何か違うって感じるところがあれば
+歌詞ならまだ調整できると思うけど、どうする？","Kalau ada bagian yang terasa tidak cocok,
+liriknya masih disesuaikan, jadi bagaimana
+menurutmu?"
+2020011010070,透,んー……,Hmm...
+2020011010080,透,"プロデューサーは？
+思った？","Produser bagaimana?
+Kamu merasa begitu?
+"
+2020011010090,透,私だって,"Seperti, 『diriku』."
+0000000000000,プロデューサー,ああ、透にピッタリな曲だと思ったよ,Benar. Kupikir lagu itu sangat cocok untuk Toru.
+2020011010100,透,"そっか
+ならいいや、このままで","Oh begitu.
+Kalau begitu tidak apa-apa. Biarkan apa adanya."
+0000000000000,プロデューサー,"わかった
+じゃあ、当日はよろしくな","Baik.
+Aku mengandalkanmu di hari rekaman nanti."
+0000000000000,プロデューサー,おお、今日も風強いな,"Wah, angin hari ini kencang ya."
+2020011010110,透,だねー,Iyaaa.
+0000000000000,プロデューサー,この間も、洗濯物が飛ばされちゃってさ,"Kamu tahu, sehelai cucianku terbang terbawa angin
+tempo hari."
+2020011010120,透,"ふふ
+何飛ばされたの？","Fufu.
+Apa itu?
+"
+0000000000000,プロデューサー,"ハンカチなんだけどさ
+外探しても見つからなくて……","Saputangan...
+Aku mencari di luar tapi tidak menemukannya..."
+0000000000000,プロデューサー,きっと、どこか遠くへ行っちゃったんだろうな,"Dia mungkin terbang ke suatu tempat, jauh di kejauhan."
+2020011010130,透,しょうがないね、軽いなら,Mau bagaimana lagi. Ringan sih.
+2020011010140,透,"でも、戻ってくるかも
+また","Tapi, dia mungkin kembali.
+Suatu hari nanti.
+"
+2020011010150,透,風で,Dengan angin.
+0000000000000,プロデューサー,"はは、そうだといいんだけどな
+いつも愛用してるやつだったからさ","Haha, akan menyenangkan kalau iya.
+Itu saputangan yang selalu kupakai dengan sayang, sih."
+2020011010160,透,そっか,Oh begitu.
+2020011010170,透,"──なんか、いいね
+ハンカチ","──Mereka agak menyenangkan ya.
+Saputangan."
+0000000000000,プロデューサー,え？,Eh?
+2020011010180,透,"行けるじゃん、軽いから
+どこまでも","Mereka bisa pergi ke mana saja.
+Karena mereka ringan dan semacamnya."
+0000000000000,プロデューサー,……,...
+0000000000000,プロデューサー,"透も行けるよ
+行きたいって思う場所があるなら","Kamu juga bisa.
+Kalau ada tempat yang ingin kamu tuju."
+2020011010190,透,"一緒に行こ
+行くなら","Ayo pergi bersama.
+Kalau aku punya.
+"
+0000000000000,プロデューサー,ああ、そうだな,"Iya, ayo kita lakukan itu."
+info,produce_events/202001101.json,,
+Translator,OrangeKabocha,,

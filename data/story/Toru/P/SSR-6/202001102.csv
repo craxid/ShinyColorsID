@@ -1,0 +1,90 @@
+id,name,text,trans
+0000000000000,プロデューサー,"透、ロケ場所遠いから、
+何か飲み物でも買っていくか？","Toru, lokasinya agak jauh,
+mau membeli minuman atau sesuatu sebelum kita pergi?"
+2020011020010,透,あー、うん,"Ah, iya."
+0000000000000,プロデューサー,"よし、OK
+出発だ","Oke, siap.
+Ayo berangkat."
+0000000000000,プロデューサー,あれ……,Eh...
+0000000000000,プロデューサー,すまん、エンジンがかからなくて……,"Maaf, mesinnya tidak mau menyala..."
+2020011020020,透,故障？,Mogok?
+0000000000000,プロデューサー,かもな……,Mungkin...
+0000000000000,プロデューサー,"ダメか……
+…………あと１時間──","Tidak bisa...
+...... 1 jam lagi sampai──"
+0000000000000,プロデューサー,"仕方ない、車は後で修理に出すことにして
+電車で向かおう","Mau bagaimana lagi. Mobilnya akan kuperbaiki nanti.
+Kita menuju ke sana naik kereta."
+2020011020030,透,え、間に合う？,"Eh, kita akan tepat waktu?"
+0000000000000,プロデューサー,"今から向かえば、なんとか
+急ごう","Kita akan, kalau berangkat sekarang.
+Ayo cepat.
+"
+2020011020040,透,え、やば……,"Eh, ini gila..."
+0000000000000,プロデューサー,"あっ、電車来てる……！
+走れ、透！","Ah, keretanya datang...!
+Toru, lari!"
+0000000000000,プロデューサー,"ふぅ、なんとか間に合った……
+ごめんな透、疲れただろ？","Fuh, entah bagaimana kita berhasil...
+Maaf Toru, kamu baik-baik saja?"
+2020011020050,透,うん、大丈夫……,"Iya, aku baik-baik saja..."
+0000000000000,プロデューサー,あ……現場のスタッフさんからメールだ,Ah... Ada pesan dari staf di lokasi.
+0000000000000,プロデューサー,"着信も来てたのか
+気付かなかったな……ええと──","Ternyata ada panggilan tak terjawab juga.
+Aku tidak menyadarinya... coba lihat── "
+0000000000000,プロデューサー,──え…………,── Eh......
+0000000000000,プロデューサー,"悪い、透……
+ロケ、中止になった","Maaf Toru...
+Rekaman hari ini dibatalkan."
+2020011020060,透,え？,Eh?
+0000000000000,プロデューサー,"豪雨だって、現地
+風もすごくて、これじゃあ撮影できないからって","Kata mereka ada hujan badai mendadak.
+Anginnya terlalu kencang untuk melakukan perekaman apa pun."
+2020011020070,透,あー……,Ah...
+2020011020080,透,ふふっ,Fufu.
+0000000000000,プロデューサー,ははっ,Haha.
+2020011020081,透＆プロデューサー,あははっ,Ahaha.
+2020011020090,透,散々だね、今日,Banyak sekali yang terjadi hari ini ya.
+0000000000000,プロデューサー,だな,Benar.
+0000000000000,プロデューサー,"──なあ、透
+せっかくだから、このままどこかへ行かないか？","──Hei, Toru.
+Karena kita sudah di luar sini, kenapa kita tidak pergi
+ke suatu tempat?"
+0000000000000,プロデューサー,"行ったことない駅で降りてさ、見たことのない景色を見て
+食べたことのないものを食べて帰るんだ","Kita akan turun di stasiun yang asing, melihat pemandangan yang asing,
+mencoba makanan yang asing lalu kembali."
+2020011020100,透,"おー
+いいね、賛成","Oh.
+Kedengarannya bagus. Aku ikut."
+0000000000000,プロデューサー,"よし、じゃあ……
+次の次の駅で降りよう！","Baik kalau begitu...
+Kita turun di stasiun setelah yang berikutnya!"
+2020011020110,透,オッケー,Okee.
+2020011020120,透,止んでるね、風,Anginnya mereda.
+2020011020130,透,"あ……靴
+誰かの、片方","Ah... sepatu.
+Sepasang milik seseorang."
+0000000000000,プロデューサー,ああ、風で飛ばされてきたのかな,Oh. Aku penasaran apakah angin membawanya ke sini.
+2020011020140,透,"うん
+なんでも飛ばしちゃうからね、風","Iya.
+Angin menerbangkan apa saja, soalnya.
+"
+0000000000000,プロデューサー,ロケまで飛ばしちゃうとは思わなかったけどな,Aku tidak menyangka dia bahkan menerbangkan rekaman kita hari ini.
+2020011020150,透,"ふふっ、でも
+嫌いじゃないよ、そういうの","Fufu. Tapi,
+Aku tidak membencinya. Hal seperti itu."
+2020011020160,透,"いいじゃん、変なとこ行っちゃっても
+たまには","Tidak apa-apa, kan.
+Pergi ke tempat aneh sesekali."
+0000000000000,プロデューサー,"そうだな……
+悪くない","Kamu benar...
+Rasanya tidak buruk."
+0000000000000,プロデューサー,"よし、何か食べよう！
+どこへ行こうか？","Baik! Ayo makan sesuatu!
+Kita pergi ke mana?"
+2020011020170,透,"んー……
+どこへでも","Hmm...
+Ke mana saja."
+info,produce_events/202001102.json,,
+Translator,OrangeKabocha,,
