@@ -1,0 +1,136 @@
+id,name,text,trans
+0000000000000,プロデューサー,何にする？,Kamu mau apa?
+2021014010010,円香,ラテで,Latte.
+0000000000000,プロデューサー,わかった,Baiklah.
+0000000000000,プロデューサー,"────すみません
+ラテをふたつ","────Permisi, 2 latte, tolong."
+0000000000000,プロデューサー,"円香、いつもそれにするだろ？
+たまには飲んでみようかと思ってさ","Itu yang selalu kamu pesan, kan?
+Aku kepikiran mencobanya sesekali."
+2021014010020,円香,お好きに,Terserah kamu.
+0000000000000,プロデューサー,"……最近は、結構いろんな仕事をやってもらったよな
+幅広く","...Belakangan ini kamu melakukan cukup banyak pekerjaan, ya?
+Cakupannya juga cukup luas."
+2021014010030,円香,"そうですね
+ノクチルでの仕事を含めたら、本当にいろいろ","Benar. Kalau termasuk pekerjaan di noctchill, memang
+benar-benar banyak."
+0000000000000,プロデューサー,ああ,Iya.
+0000000000000,プロデューサー,"……あ、ほらこれとか……
+円香が主演の、映画のパンフレットがここに","...Ah, seperti yang ini, eh...
+Ini pamflet film yang kamu bintangi."
+0000000000000,プロデューサー,……どれも円香は、いい仕事をしてくれた,"...Ini dan banyak lagi, kamu melakukan pekerjaan yang bagus di semua
+itu."
+0000000000000,プロデューサー,いつもありがとう,Terima kasih seperti selalu.
+2021014010040,円香,……,......
+0000000000000,プロデューサー,……はは,...Haha.
+0000000000000,プロデューサー,"ただ、そのなかで感じたことを
+聞かせてほしいだけだよ","Yah, aku hanya berharap kamu mau menceritakan apa yang kamu rasakan dari
+melakukan pekerjaan-pekerjaan itu."
+0000000000000,店員,"お待たせしました
+……──ごゆっくりどうぞ","Terima kasih sudah menunggu.
+......──Silakan nikmati."
+2021014010050,円香,"……あなたの仕事選びには
+どこか、意図があると思っていましたが","...Aku punya firasat bahwa pekerjaan yang kamu pilih punya
+motif tersembunyi."
+2021014010060,円香,"やっぱり
+そういうこと",Memang begitu. Sudah kuduga.
+0000000000000,プロデューサー,ああ,Iya.
+0000000000000,プロデューサー,"俺も今、確信したよ
+円香はやっぱり、この頃","Bahkan sekarang, aku yakin."
+0000000000000,プロデューサー,うまく息ができていないんじゃないかって,"Bahwa belakangan ini kamu kesulitan mengambil
+napas."
+0000000000000,円香,……,...
+0000000000000,プロデューサー,"それで……その原因がアイドルに関わることなら
+俺の手が届くんじゃないかと思ったんだ","Jadi... kupikir jika penyebabnya ada hubungannya
+dengan menjadi idol, maka mungkin itu sesuatu yang
+bisa kubantu."
+2021014010080,円香,"だから、私が自分の気持ちと向き合えるように
+仕事を振っていたと","Yang berarti, kamu memberiku pekerjaan-pekerjaan itu agar
+aku bisa menghadapi perasaanku sendiri, ya."
+2021014010090,円香,私情もいいところですね,"Tidak apa-apa mencampur perasaan pribadi, kan."
+2021014010100,円香,"……回りくどいし
+いい迷惑","...Begitu berbelit-belit, kamu jenis
+gangguan yang terburuk."
+0000000000000,プロデューサー,"直接聞いたって
+円香は話してくれないだろう？","Kalau aku bertanya langsung, kamu tidak akan menceritakannya padaku,
+kan?"
+2021014010110,円香,そうですね,"Tidak, tidak akan."
+0000000000000,プロデューサー,"だけど、俺は
+円香のプロデューサーとしてさ","Tapi sebagai Produsermu, Madoka,"
+0000000000000,プロデューサー,"もう少し
+相談があってもいいんじゃないかとは思うよ","Kurasa bukan ide buruk untuk bicara padaku sedikit
+tentang apa yang kamu rasakan."
+0000000000000,プロデューサー,"何も言ってくれないんじゃ
+俺がいる意味がない","Kalau kamu memendam semuanya, tidak ada artinya aku
+ada di sini."
+2021014010120,円香,……私には,"...Bagiku,"
+2021014010130,円香,"……もう
+アイドルを続ける理由が……",...sudah tidak ada alasan lagi untuk terus menjadi idol...
+0000000000000,プロデューサー,ない？,Untuk melanjutkan?
+2021014010140,円香,"私は……
+あなたの言葉で言うなら","Jika aku...
+mengungkapkannya dengan kata-katamu,"
+2021014010150,円香,望む空では飛べない,"Aku tidak bisa terbang, di langit yang kuimpikan."
+2021014010160,円香,"そう
+思い出したから",Karena aku sekarang ingat seperti apa rupanya.
+0000000000000,off,"俺は見せたかったんだ
+気づいてくれたらと思った","Aku ingin menunjukkannya kepadamu.
+Dan kupikir aku bisa membuatmu menyadarinya"
+0000000000000,off,"アイドル
+樋口円香の光を","Cahaya dari idol,
+Higuchi Madoka"
+select,,それは……,Maksudnya...
+select,,諦めが悪いんだ,"Aku tidak akan
+menyerah."
+select,,それでも,Meski begitu
+0000000000000,プロデューサー,アイドルを辞めたいと思ってるってことか？,Bahwa kamu berpikir untuk berhenti jadi idol?
+2021014010170,円香,だったら,"Jika aku punya pikiran seperti itu,"
+2021014010180,円香,引き留めてくれるんですか？,Maukah kamu mencoba menghentikanku?
+0000000000000,プロデューサー,"もちろん、説得するよ
+必死になって",Tentu saja. Aku akan mencegahmu dengan segenap kemampuanku.
+0000000000000,プロデューサー,"欠片でも円香が続けたいと思っているなら
+俺は諦めたりしないぞ！","Meski hanya ada sepercik kecil pikiran di dalam dirimu
+yang ingin melanjutkan, aku tidak akan menyerah!"
+2021014010190,円香,……,...
+0000000000000,プロデューサー,"だけど円香の気持ちも
+ちゃんと聞かなくちゃな",Tapi aku juga harus mendengarkan perasaanmu.
+0000000000000,プロデューサー,円香はどうしたい？,"Kamu ingin berbuat apa, Madoka?"
+2021014010200,円香,私は────……,Aku────...
+0000000000000,プロデューサー,"俺はさ
+円香が望むなら、飛ばしてあげたいって思うんだ",Aku hanya ingin membiarkanmu terbang. Jika kamu menginginkannya.
+0000000000000,プロデューサー,"飛んでみたら
+自由で心地良い空があるかもしれないじゃないか","Kupikir jika kamu terbang, kamu mungkin menemukan
+langit tempat kamu bisa bebas dan tenang."
+0000000000000,プロデューサー,"望む空が、眺めていたものと
+同じとは限らないだろ？","Bagaimanapun, langit yang kamu inginkan belum tentu
+adalah hal yang kamu cari, kan?"
+2021014010210,円香,"ミスター・プラス思考
+あなたはそうかもしれませんが","Tuan 'Berpikir Positif'.
+Itu mungkin caramu berpikir, tapi realistisnya,"
+2021014010220,円香,"飛ぶということは
+落ちるかもしれないということ",Terbang juga berarti seseorang bisa jatuh.
+2021014010230,円香,飛んでみたら、なんて……,"Mengatakan hal seperti, kalau aku terbang dan sebagainya itu
+hanya..."
+2021014010240,円香,…………,......
+0000000000000,プロデューサー,"……ごめん
+円香の気持ちをちゃんと聞くべきだよな","...Maaf.
+Seharusnya aku bertanya apa yang kamu rasakan,"
+0000000000000,プロデューサー,ちゃんと話し合おう,dan membicarakannya dengan benar.
+0000000000000,プロデューサー,"円香はアイドルを選んでくれるんじゃないかって
+思ってるよ","Aku masih merasa Madoka akan memilih untuk terus menjadi
+idol. Sungguh."
+2021014010250,円香,ええ……,Tidak bisa dipercaya...
+0000000000000,プロデューサー,……,...
+0000000000000,プロデューサー,"（本当に円香が
+アイドルを辞めたがっているなら）","(Jika Madoka benar-benar ingin berhenti jadi idol,)"
+0000000000000,プロデューサー,"（こんなにも苦しんで
+悩んだりしないんじゃないか）",(Dia tidak akan menderita memikirkannya sebanyak ini)
+0000000000000,プロデューサー,"……そうだ
+話が逸れてしまったけど","...Omong-omong, kembali ke topik sebelumnya..."
+0000000000000,プロデューサー,"聞かせてくれないか？
+仕事を通して、円香が何を感じたのか","Bolehkah aku bertanya tentang itu?
+Apa yang kamu rasakan, melakukan pekerjaan-pekerjaan ini?"
+2021014010260,円香,……わかりました,...Baiklah.
+0000000000000,円香,……────────,...─────
+info,produce_events/202101401.json,,
+Translator,Mycstea,,
