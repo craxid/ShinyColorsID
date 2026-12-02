@@ -1,0 +1,60 @@
+id,name,text,trans
+0000000000000,クリーニング屋さん,"────はい、こちらのスーツ一点ですね
+お確かめください","────Ya, dan ini setelan Anda yang sudah dibersihkan.
+Silakan periksa apakah itu pesanan yang benar."
+0000000000000,プロデューサー,ありがとうございます,Terima kasih.
+0000000000000,プロデューサー,"（わざわざここまで来たし……
+その辺で休憩できそうなところがあれば……）","(Aku sudah datang sejauh ini......
+Semoga ada tempat di dekat sini di mana aku bisa
+istirahat......)"
+0000000000000,プロデューサー,（お、なかなかよさそうなカフェが……）,"(Oh, kafe itu terlihat cukup bagus......)"
+2021015120010,円香,…………,.........
+0000000000000,プロデューサー,"あれ……はは
+なんだか、最近よく会うよな","Hah...... Haha.
+Kita sering sekali bertemu akhir-akhir ini, ya."
+2021015120020,円香,"偶然は重なるといいますが
+こうも続くと、正直ぞっとしますね","Mungkin ini hanya serangkaian kebetulan,
+tapi aku akan merinding jika ini berlanjut."
+0000000000000,カフェ店員,"いらっしゃいませー！
+……２名様ですか？","Selamat datang, selamat datangー!
+......Meja untuk dua orang?"
+0000000000000,プロデューサー,えっと……,Erm......
+2021015120030,円香,…………,.........
+0000000000000,プロデューサー,……はい、２名です,"......Iya, untuk dua orang, silakan."
+0000000000000,カフェ店員,"はーい
+こちらへどうぞー","Baik!
+Silakan masukー"
+0000000000000,プロデューサー,ごめん、つい勢いで……,"Maaf, aku mengatakan itu karena dorongan sesaat......"
+2021015120040,円香,オフですから,Lagipula ini waktu liburku.
+2021015120050,円香,"……なんて
+ごちそうしていただいた分くらい、付き合いますよ","......Hanya bercanda.
+Aku akan ikut, asal kamu yang membayar."
+0000000000000,カフェ店員,"アイスコーヒーと……アイスティーです
+……ごゆっくりどうぞ","Kopi es...... dan teh es.
+......Silakan nikmati!"
+2021015120060,円香,それ……,Itu......
+0000000000000,プロデューサー,"あ、このスーツか？
+さっきクリーニングから引き取ってきたんだ","Ah, setelan ini?
+Aku baru saja mengambilnya dari tukang laundry tadi."
+0000000000000,プロデューサー,"プールに飛び込んで水浸しにしたなんて
+とても言えなくて……ちょっと誤魔化した","Malu rasanya mengatakan itu basah karena
+melompat ke kolam...... Jadi aku harus sedikit berbohong."
+2021015120070,円香,傑作なのに,Padahal adegan itu mahakarya.
+0000000000000,プロデューサー,"頼むから、ここだけの話に
+しておいてくれよ……","Tolong rahasiakan ini di antara kita, kumohon......"
+2021015120080,円香,"どうですかね
+人の口に戸は立てられませんから","Entahlah.
+Lidah orang tidak bisa dihentikan bergosip."
+0000000000000,プロデューサー,うう……,Argh......
+0000000000000,プロデューサー,"だけど、あの時……
+いいこともあったよ","Tapi waktu itu......
+Sesuatu yang sangat baik juga keluar darinya."
+2021015120090,円香,は？,Hah?
+0000000000000,プロデューサー,いや、変な意味とかじゃなくて……！,"Erm, tidak, aku tidak bermaksud aneh......!"
+0000000000000,プロデューサー,"いつだったか
+聞いたこともあったけど","Sejak kapan ya,
+dan aku juga pernah mendengarnya sebelumnya, tapi"
+0000000000000,プロデューサー,円香は本当に……,Madoka benar-benar......
+0000000000000,プロデューサー,太陽がよく似合ってた,Cocok dengan Matahari.
+info,produce_events/202101512.json,,
+Translator,Mycstea,,
