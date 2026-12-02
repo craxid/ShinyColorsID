@@ -1,0 +1,26 @@
+id,name,text,trans
+0000000000000,プロデューサー,ちょっとコンビニに行ってくるよ,Aku ke minimarket sebentar.
+0000000000000,プロデューサー,"円香の欲しい物とかあったら
+ついでに買──","Kalau ada yang kamu mau, sekalian kubelikan──"
+1021001000310010,円香,無いです,Tidak ada.
+0000000000000,プロデューサー,（即答だ……）,(Cepat sekali jawabnya......)
+select,,飲み物とか,"Mau sesuatu
+untuk diminum?"
+select,,思いついたら連絡して,"Kalau kepikiran
+sesuatu,
+hubungi aku."
+select,,よかったら一緒に,"Kalau mau,
+ayo pergi
+bersama?"
+1021001000310020,円香,あるので大丈夫です,"Aku sudah punya, jadi tidak perlu."
+1021001000310030,円香,お構いなく,Tidak usah repot.
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya lancar.)"
+1021001000310040,円香,しません,Tidak akan.
+1021001000310050,円香,貸しを作りたくないので,Aku tidak mau berutang budi.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayanlah obrolannya.)"
+1021001000310060,円香,は？,Ha?
+1021001000310070,円香,"欲しいものは無いと言っているのに、
+なんのためですか？","Sudah kubilang tidak ada yang kumau, jadi untuk apa?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... seharusnya aku mengatakan hal lain...)
+info,produce_communications/102100100031.json,,
+Translator,,,
