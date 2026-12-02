@@ -1,0 +1,60 @@
+id,name,text,trans
+0000000000000,プロデューサー,おーい……！,Heei...!
+1020002020010,透,"────
+…………あれ","────
+...Oh.
+"
+0000000000000,プロデューサー,おーい、おはよう……！,Heei. Selamat pagi...!
+1020002020020,透,"何
+休み？","Kenapa?
+Hari ini libur?
+"
+0000000000000,プロデューサー,"いやいや……
+まずおはよう、な？","Bukan, bukan...
+Sapa dulu, dong?
+"
+1020002020030,透,おはようございまーす,Selamat pagiii.
+0000000000000,プロデューサー,"はい、おはよう
+──俺はこれから現場","Ya, selamat pagi.
+──Aku mau ke lokasi kerja sekarang."
+0000000000000,プロデューサー,こっちのバス停からが近くてさ,"Dekat dari halte bus ini, soalnya."
+1020002020040,透,"おー
+お疲れ様です","Ohh.
+Selamat bekerja.
+"
+0000000000000,プロデューサー,"──って、あれ？
+遅刻しないのかこの時間って……！？","──Eh, tunggu.
+Bukankah kamu bakal terlambat?!"
+1020002020050,透,あー……,Ahh...
+1020002020060,透,"間に合わないから
+もう","Soalnya tidak akan sempat, jadi ya sudah."
+0000000000000,プロデューサー,"そ、そうでもなくないか……！？
+まだ10分くらいあるよな","M-masa sih...?!
+Masih ada sekitar 10 menit, kan?"
+1020002020070,透,無理無理,"Nggak bisa, nggak bisa."
+1020002020080,透,あの家のとこで58分じゃないと,"Kalau tidak berangkat jam .58 dari rumah itu, tidak akan sempat."
+0000000000000,プロデューサー,……,...
+1020002020090,透,……えっ,...Eh?
+0000000000000,プロデューサー,どうした、透ー！,...Kenapa?
+1020002020100,透,……なんで,"Kenapa, Toru!"
+0000000000000,プロデューサー,"なんでって、学校まで透を届けるよ
+遅れないように！","Kenapa, katanya? Biar Toru bisa
+sampai sekolah tepat waktu!
+"
+1020002020110,透,え……,Eh...
+1020002020120,透,"やばいでしょ、それ
+現場","Itu merugikanmu, kan?
+Ke lokasi kerjamu."
+0000000000000,プロデューサー,ははっ,Haha.
+0000000000000,プロデューサー,今日は余裕持って出てきたんだ,Hari ini aku berangkat lebih awal.
+0000000000000,プロデューサー,────もう遅刻しないようにさ？,"────Supaya tidak terlambat lagi, tahu?"
+1020002020130,透,……あー,...Ahh.
+0000000000000,プロデューサー,"おーい
+風、気持ちいいぞー","Heei.
+Anginnya enak sekali, lho.
+"
+1020002020140,透,……,...
+1020002020150,透,ふふっ,Fufu.
+1020002020160,透,間に合うかもじゃん,Mungkin aku bisa sampai tepat waktu.
+info,produce_events/102000202.json,,
+Translator,OrangeKabocha,,
