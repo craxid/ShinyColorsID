@@ -1,0 +1,83 @@
+id,name,text,trans
+3021010020010,円香,……………………,.......
+3021010020020,円香,ああ………………,Aah......
+3021010020030,雛菜,────ね,──Hei.
+3021010020040,円香,……ん？,...Hm?
+3021010020050,雛菜,今寝てた～？,Kamu tadi tidur～?
+3021010020060,円香,…………,......
+3021010020070,円香,"……
+……寝てたのかも","...*menguap*
+...Mungkin iya."
+3021010020080,雛菜,"あは～
+プロデューサーから返事来た～！","Aha～
+Ada balasan dari Produser～!"
+3021010020090,円香,……え、誰,"...Eh, siapa?"
+3021010020100,雛菜,"へ～？
+……プロデューサー！","Hee～?
+...Produser!"
+3021010020110,円香,…………,......
+3021010020120,円香,"まあ、誰でもいいけど
+なんの連絡？","Yah, siapa pun itu, isinya apa?"
+3021010020130,雛菜,そっちにも来てない～？,Di sana juga dapat pesannya tidak～?
+0000000000000,チェイン,『今日は遅れても大丈夫』,『Hari ini terlambat juga tidak apa-apa』
+0000000000000,チェイン,『雨が弱まってからゆっくりおいで』,"『Setelah hujannya reda, datang pelan-pelan saja』"
+3021010020131,円香＆雛菜,…………,"......
+(Hmm)"
+3021010020140,円香,じゃ、待つか,"Kalau begitu, kita tunggu saja."
+3021010020150,円香,ゆっくり行けるんだし,Toh kita bisa pergi pelan-pelan.
+3021010020160,円香,……どこに行くのか、知らないけど,"...Entah mau ke mana, aku tidak tahu sih."
+3021010020170,円香,────くるくると,──Berputar-putar
+3021010020180,円香,走る,Berlari-lari
+3021010020190,雛菜,"………………
+暇だね～","............
+Kita santai sekali ya～"
+3021010020200,円香,………………,.........
+3021010020210,円香,"暇なら暇で
+いいんじゃない","Kalau sedang santai,
+tidak apa-apa kan santai saja."
+3021010020220,円香,最近、忙しかったし,"Belakangan ini sibuk, soalnya."
+3021010020230,雛菜,"へ～
+そうなの～？","Hee～
+Begitukah～?"
+3021010020240,円香,あれ、どうだったっけ……,"Lho, bagaimana tadi..."
+3021010020250,円香,"……や、忙しかった
+うん","...Tidak, kita memang sibuk.
+Iya."
+3021010020260,円香,私は,"Karena aku,"
+3021010020270,円香,走り出した、から,"sudah mulai berlari,"
+3021010020280,雛菜,ん～……,Hmm～
+3021010020290,雛菜,"……忙しかったのかもね～？
+学校も休んでたみたいだし","...Mungkin kita memang jadi sibuk ya～?
+Sekolah juga sampai bolos segala."
+3021010020300,円香,……,...
+3021010020310,円香,だから、たまには──,"Karena itu, kadang-kadang──"
+3021010020320,雛菜,でも、円香先輩は暇だったでしょ～？,"Tapi, Madoka-senpai santai saja kan～?"
+3021010020330,円香,────火が爆ぜる,───Api meletup
+3021010020340,円香,煙が揺れる,Asap bergoyang
+3021010020350,円香,暇────,Santai──
+3021010020360,円香,"暇ではないんじゃない？
+普通に","Memangnya jadwalku bisa dibilang santai?
+Biasanya tidak."
+3021010020370,円香,学校あるし,Masih ada sekolah juga.
+3021010020380,雛菜,あ～……,Ah～...
+3021010020390,円香,混ざりながら、影絵が走る,Bayangan berlari sambil berbaur menjadi satu
+3021010020400,円香,んん……,Hmm...
+3021010020410,雛菜,どうしたの～？,Ada apa～?
+3021010020420,円香,やば、眠い……,"Aduh, mengantuk..."
+3021010020430,円香,ちょっと寝る,Aku tidur sebentar.
+3021010020440,雛菜,"ここで～？
+家に帰ればいいのに","Di sini～?
+Pulang ke rumah saja bisa kan."
+3021010020450,円香,家……,Rumah...
+3021010020460,円香,"わかった……
+家に帰って、寝る……","Baiklah...
+Aku pulang ke rumah, lalu tidur..."
+3021010020470,円香,…………,.......
+3021010020480,雛菜,"へ～……
+なんで寝るの～？","Hee～...
+Kenapa tidur～?"
+3021010020490,雛菜,円香先輩～？,Madoka-senpai～?
+3021010020500,円香,………………,.........
+3021010020510,雛菜,円香先輩～……,Madoka-senpai～...
+info,produce_events/302101002.json,,
+Translator,Mycstea,,
