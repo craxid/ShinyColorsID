@@ -1,0 +1,104 @@
+id,name,text,trans
+0000000000000,プロデューサー,"あー、腹減ったな
+円香は何が食べたい？","Ah, aku lapar.
+Madoka mau makan apa?"
+1021004020010,円香,適当に近くでいいんじゃないですか,"Yang dekat-dekat saja tidak apa-apa, kan?"
+0000000000000,店員,たっぷりエビグラタンのお客様は──,Pesanan gratin udang melimpahnya──
+1021004020020,円香,はい,Saya.
+0000000000000,店員,"以上でお揃いでしょうか
+失礼いたします","Apakah pesanannya sudah lengkap semua?
+Selamat menikmati."
+0000000000000,プロデューサー,──これが会場の候補,──Ini kandidat venue-nya.
+1021004020030,円香,"……ここに書いてある数字、
+客席の数ですよね","....Angka yang tertulis di sini adalah jumlah
+kursi penonton, kan?"
+1021004020040,円香,どれも広すぎるのでは,"Semuanya terlalu besar, bukan?"
+0000000000000,プロデューサー,もう少し狭いハコがいいか？,Lebih baik aula yang lebih kecil?
+1021004020050,円香,チケットが余るでしょ,Tiketnya pasti akan tersisa.
+0000000000000,プロデューサー,"余らない
+ちゃんと埋められる","Tidak akan tersisa.
+Pasti akan terisi penuh."
+0000000000000,プロデューサー,そう考えて候補に挙げた,Aku memilih kandidat ini dengan pertimbangan itu.
+1021004020060,円香,……,...
+1021004020070,円香,それなら好きにしてください,"Kalau begitu, pilih saja sesukamu."
+1021004020080,円香,こういう部分は任せてもいいんですよね,"Bagian seperti ini boleh kupercayakan padamu, kan?"
+0000000000000,プロデューサー,"……ああ！
+了解、進めておくよ","...Baik!
+Kalau begitu akan kulanjutkan."
+0000000000000,円香,…………,......
+1021004020100,円香,あなたも暇じゃないでしょ,"Kamu juga tidak punya banyak waktu luang,
+kan?"
+1021004020110,円香,"ユニットのライブで忙しい時期に
+これを企画する必要がありました？","Apa perlu merencanakan ini di saat kita sibuk dengan
+live unit?"
+0000000000000,プロデューサー,"準備にも時間がかかるんだ
+今からでも会場をおさえられる日はかなり先になる","Persiapannya juga butuh waktu.
+Lagipula, tanggal venue yang bisa dipesan dari sekarang
+masih cukup jauh."
+0000000000000,プロデューサー,いろいろ並行で進めておかないと,Banyak hal harus berjalan paralel.
+1021004020120,円香,……そうですか,"...Begitu, ya."
+1021004020130,円香,"すみません、段取りについて詳しくないもので
+余計なことを言いました","Maaf, aku tidak paham soal prosedurnya jadi
+mengatakan hal yang tidak perlu."
+0000000000000,プロデューサー,ああいいんだ、なんでも言ってくれ,Tidak apa-apa. Katakan saja apa pun.
+0000000000000,円香,…………,......
+1021004020150,円香,……私の宿題になっていた、曲の候補,"... Ini tugas dariku waktu itu. Daftar
+kandidat lagu yang akan dinyanyikan.
+"
+1021004020160,円香,チェインで送ります,Kukirim lewat Chain.
+0000000000000,プロデューサー,おう,Baik.
+0000000000000,プロデューサー,"ありがとう
+届いた……ええと……","Terima kasih.
+Sudah sampai... Hmm..."
+1021004020170,円香,…………,......
+1021004020180,円香,……なんでも言っていいんですよね,"...Katamu aku boleh mengatakan apa pun, kan?"
+0000000000000,プロデューサー,ん？　ああ、もちろん,"Hmm? Ya, tentu saja."
+1021004020190,円香,カラオケと何が違うんですか、これ,"Lalu, apa bedanya ini dengan karaoke?"
+1021004020200,円香,私の歌にどれだけの価値があるのかわかりませんが,"Aku tidak tahu seberapa berharga laguku,"
+1021004020210,円香,私ならもっと上手いアーティストのライブに行きます,"tapi kalau aku, aku akan pergi ke live artis yang
+bernyanyi lebih baik dariku."
+0000000000000,プロデューサー,来てくれるのは歌を聞きたい人じゃない,"Madoka, yang datang bukanlah orang yang ingin
+mendengarkan lagu."
+0000000000000,プロデューサー,円香の歌を聞きたい人だ,Mereka adalah orang yang ingin mendengar kamu bernyanyi.
+1021004020220,円香,……,...
+0000000000000,プロデューサー,腹が減った時に,"Saat kamu lapar,"
+0000000000000,プロデューサー,"何を食べようかいろんな候補はあるだろうけど
+そうじゃなくて……あの店に行きたいんだって気持ち","pasti ada banyak pilihan makanan yang terpikir olehmu.
+Bukan itu...... melainkan perasaan ingin pergi
+ke toko tertentu itu."
+0000000000000,プロデューサー,"うまい店はたくさんあるけど、
+この店の……エビグラタンが食べたいんだって気持ち──","Meski banyak toko dengan makanan enak...
+ada perasaan ingin makan gratin udang dari toko
+ini──"
+1021004020230,円香,……エビを出せば私が納得するとでも,...Kamu kira menyebut udang akan membuatku setuju?
+0000000000000,プロデューサー,"や、エビじゃなくてもいいんだけどな
+円香にはわかりやすいかと……","Bukan, tidak harus udang. Bisa apa saja.
+Hanya saja kupikir contoh ini mudah kamu
+pahami..."
+1021004020240,円香,本当に,Benar-benar.
+1021004020250,円香,とてもわかりやすいたとえ,Contoh yang sangat mudah dipahami.
+0000000000000,off,"最近の円香は、
+砕けた言葉遣いになることも多くて","Akhir-akhir ini, cara bicara Madoka sering menjadi lebih santai."
+0000000000000,off,少しだけ,"Sedikit saja,"
+0000000000000,off,近づいている気がしていた,aku merasa kami menjadi sedikit lebih dekat.
+0000000000000,円香,……,...
+0000000000000,プロデューサー,『さっき言い忘れた』,"『Maaf, tadi aku lupa bilang』"
+0000000000000,プロデューサー,"『円香宛のファンレターをまとめてある』
+『次、事務所に来る時に読んでくれ』","『Surat penggemar untukmu sudah kukumpulkan』
+『Baca, ya, saat kamu datang ke kantor
+lain kali』"
+0000000000000,プロデューサー,"『ソロライブの発表はまだ先だけど』
+『ファンのみんなも喜ぶだろうな』","『Pengumuman live solo
+masih lama』『Para penggemar pasti
+senang kalau kamu membacanya』"
+0000000000000,off,少しだけ,"Sedikit saja,"
+1021004020270,円香,『チケット代のもとが取れるようにはします』,『Akan kupastikan harga tiketnya sepadan』
+0000000000000,プロデューサー,"『ありがとう』
+『引き続きよろしくな』","『Terima kasih』
+『Terus berjuang, ya』"
+0000000000000,プロデューサー,『困ったことがあったら言ってくれ』,"『Kalau ada kesulitan, beritahu aku』"
+0000000000000,円香,…………,......
+1021004020290,円香,……,...
+0000000000000,off,掴めそうな気がしていた,Aku merasa sepertinya bisa meraihnya.
+info,produce_events/102100402.json,,
+Translator,Mycstea,,

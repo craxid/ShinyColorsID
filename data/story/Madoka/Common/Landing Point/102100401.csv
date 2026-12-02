@@ -1,0 +1,81 @@
+id,name,text,trans
+1021004010010,円香,では──,Kalau begitu──
+1021004010020,円香,教えてください,Katakan padaku.
+1021004010030,円香,アイドルとは？,Apa itu idol?
+0000000000000,プロデューサー,すまん、待たせた,Maaf membuatmu menunggu.
+0000000000000,プロデューサー,"資料、読んでいてくれたんだな
+ありがとう",Terima kasih sudah membaca materinya.
+1021004010040,円香,はい,"Ya,"
+1021004010050,円香,ソロライブ,soal live solo ini.
+1021004010060,円香,今、動いているユニットのワンマンライブとは別？,"Ini pekerjaan yang berbeda dari live tunggal unit
+yang sedang berjalan?"
+0000000000000,プロデューサー,ああ、円香だけのソロライブ企画だ,"Ya, ini rencana live solo khusus Madoka."
+0000000000000,プロデューサー,"昨晩、仕上げたばかりで
+まだ他の誰にも見せていない","Materinya baru selesai kubuat semalam dan belum
+kuperlihatkan ke siapa pun."
+0000000000000,円香,…………,......
+1021004010080,円香,どういう意味ですか,Apa maksudmu?
+0000000000000,プロデューサー,遠慮なくボツにできるってことだよ,"Maksudku, kamu bisa menolaknya tanpa
+ragu kalau kamu mau."
+1021004010090,円香,私が？,Aku yang memutuskan?
+1021004010100,円香,"あなたが遊び半分で作ったというなら、
+この場で破り捨てますが","Kalau kamu membuatnya setengah main-main, akan kusobek-sobek
+di sini juga."
+1021004010110,円香,利益になると考えての企画なんですよね,"Tapi proyek ini kamu buat karena mengira akan
+menguntungkan, kan?"
+0000000000000,プロデューサー,……もちろん,...Tentu saja.
+1021004010120,円香,それなら私が判断すべきものではないかと,"Kalau begitu, kurasa bukan aku yang seharusnya
+memutuskan."
+0000000000000,プロデューサー,"はは……
+そうだよな","Haha...
+Kurasa begitu."
+0000000000000,プロデューサー,その通りだと思う,Kamu benar sekali.
+0000000000000,プロデューサー,"でも…………
+なんて言ったらいいかな","Tapi..........
+Bagaimana mengatakannya, ya."
+0000000000000,プロデューサー,"──このソロライブでは、
+何を歌ってくれても構わない","──Di live solo ini, kamu boleh menyanyikan lagu
+apa pun yang kamu mau."
+0000000000000,プロデューサー,"ノクチルの曲でもいいが、
+他のアーティストの曲を借りてもいい","Boleh lagu noctchill,
+atau membawakan lagu artis lain."
+0000000000000,プロデューサー,"こうしてくれという指示は出さない
+円香が自由に表現できるステージ","Aku tidak akan memberi instruksi yang memaksamu
+melakukan hal tertentu. Ini akan menjadi panggung
+agar kamu bisa berekspresi dengan bebas."
+0000000000000,プロデューサー,"……そういう企画を、仕事とはいえ
+強引にスタートさせるのは違う気がするんだ","...Kurasa memulai proyek seperti ini secara paksa,
+meski ini pekerjaan, rasanya tidak benar."
+0000000000000,円香,…………,.......
+1021004010140,円香,"……『自由にやった体』ではなく、
+本当に自由にやれということなのですね","... Jadi bukan sekadar ""tampil seolah bebas"",
+kamu ingin aku benar-benar melakukannya dengan bebas."
+0000000000000,プロデューサー,ああ,Ya.
+1021004010150,円香,"職務放棄では？
+あなたの肩書はなんでしたっけ","Itu mengabaikan tugas, bukan?
+Jabatanmu apa, sebenarnya?"
+0000000000000,プロデューサー,"はは、そうだな
+確かにそれもその通りだ","Haha, kurasa begitu.
+Seperti katamu."
+0000000000000,プロデューサー,……でも、そういう企画にしたいんだ,...Tapi... aku memang ingin membuat proyek seperti ini.
+0000000000000,円香,…………,......
+1021004010170,円香,………………,...........
+1021004010180,円香,…………車、動かさないんですか,............Kamu tidak menjalankan mobilnya?
+1021004010190,円香,いつもは走らせながら話すでしょ,"Biasanya kamu bicara sambil mengemudi, kan."
+0000000000000,プロデューサー,"……！
+そういえば………","...!
+Benar......"
+0000000000000,プロデューサー,"いや、でも……
+今日は答えを聞いてからがいい","Tapi hari ini...
+Lebih baik aku mendengar jawabanmu dulu."
+0000000000000,円香,……………………,...........
+0000000000000,プロデューサー,どうだろう、円香,"Bagaimana, Madoka?"
+1021004010210,円香,…………,........
+1021004010220,円香,いつもと同じ,Kamu sama seperti biasanya.
+1021004010230,円香,"そうやって逃げ場を塞いで話をする
+──あなたの得意な手口","Kamu selalu bicara sambil
+menutup jalan keluarku.
+──Itulah keahlianmu."
+1021004010240,円香,────────……,──...
+info,produce_events/102100401.json,,
+Translator,Mycstea,,
