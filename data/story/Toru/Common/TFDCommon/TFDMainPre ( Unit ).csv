@@ -1,0 +1,27 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──よし、みんな
+いよいよ本番だ","──Baik, semuanya.
+Akhirnya saatnya pertunjukan sebenarnya."
+5006002060010,透,"うん
+じゃ","Iya.
+Aku pergi dulu."
+0000000000000,プロデューサー,"お、おいおい
+ちょっと待った……！","T-tunggu, tunggu.
+Sebentar saja...!"
+5006002060020,円香,……なんですか？,...Ada apa?
+0000000000000,プロデューサー,"出る前に、なんかこう……
+掛け声とかさ……！","Bukannya kalian mau, eh...
+teriakan penyemangat atau semacamnya...!"
+5006002060030,雛菜,"あ～
+そういうのある～！","Ah～
+Ada yang begitu～!"
+5006002060040,小糸,"ゆ、ユニット名とか
+叫ぶやつですね……！","I-itu yang orang-orang meneriakkan
+nama unitnya, kan...?"
+5006002060050,透,"あー……
+え、『ノクチル』みたいな？","Ah...
+Eh, seperti ""noctchill""?"
+5006002060060,透,──せーの,"──Satu, dua..."
+5006002060061,一同,ノクチル！,Noctchill!
+info,produce_events/500600206.json,,
+Translator,OrangeKabocha,,

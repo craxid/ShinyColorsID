@@ -1,0 +1,203 @@
+id,name,text,trans
+5006002050010,透,…………,............
+5006002050020,円香,……ん……,...Nn...
+5006002050030,小糸,……はぁ……はぁ……,...Haa... haa...
+5006002050040,雛菜,……ふ～……,...Fuh...
+0000000000000,トレーナー,うん、とても良かったです,"Ya, bagus sekali."
+0000000000000,トレーナー,みんな、ここまでよく頑張りました,"Semuanya, kalian sudah bekerja keras sampai sejauh ini."
+5006002050050,小糸,…………！,............!
+0000000000000,トレーナー,本番に間に合いそうでよかった,"Dan aku senang bisa bilang kalian semua
+sudah siap untuk Festival Penggemar."
+0000000000000,トレーナー,"この先は通しで練習して
+細かいところを修正していきましょう！","Mari terus semangat minggu ini
+sambil memoles detail kecilnya sampai akhir!"
+5006002050060,透,はい,Oke.
+0000000000000,トレーナー,"それじゃあ、今日のレッスンはここまで！
+お疲れさまでした","Kalau begitu, Latihan hari ini sampai di sini!
+Kerja bagus, semuanya!"
+5006002050061,一同,ありがとうございました！,Terima kasih banyak!
+0000000000000,トレーナー,"…………！
+あはは……","............!
+Ahaha..."
+5006002050070,小糸,え……,Eh...
+5006002050080,雛菜,"トレーナーさん
+なんで笑ってるんですか～？","Pelatih-san, kenapa tertawa～?"
+0000000000000,トレーナー,ううん、ごめんなさい,"Bukan apa-apa, maaf."
+0000000000000,トレーナー,"あなたたち、歌もダンスも揃ってきたのに
+挨拶はいつもバラバラだなって","Hanya saja, walau nyanyian dan tarian kalian
+sudah kompak, salam kalian selalu
+tidak pernah kompak."
+5006002050090,円香,……すみません,...Maaf.
+0000000000000,トレーナー,"いいえ、いいの
+なんだかそれがあなたたちらしいのかもって","Tidak, tidak apa-apa.
+Rasanya itu memang ciri khas kalian."
+0000000000000,トレーナー,最近、わかってきたから,Belakangan ini aku jadi paham soal itu.
+0000000000000,プロデューサー,"──おう
+みんなお疲れ、揃ってるな","──Oh.
+Sepertinya semuanya sudah berkumpul. Kerja bagus, semuanya."
+0000000000000,プロデューサー,"早速だが、『感謝祭』について
+決まったことを共有したい","Langsung saja.
+Izinkan aku menyampaikan beberapa hal yang sudah diputuskan
+soal Festival Penggemar."
+0000000000000,プロデューサー,"まず、ステージのセットは
+こんな感じになりそうだ","Pertama,
+kira-kira seperti inilah set panggungnya nanti."
+5006002050100,透,"おー
+かっこいい","Ohh.
+Keren."
+5006002050110,雛菜,"え～
+すごい～～～！","Eh～
+Keren sekali～～～!"
+5006002050120,雛菜,"雛菜、こういうのがいいなって思ってた！
+なんでわかったの～？","Hinana berpikir hal yang sama untuk set panggungnya!
+Kok kamu tahu～?"
+5006002050130,円香,そりゃ,Itu karena
+5006002050140,円香,雛菜が描いたやつだから,mereka memakai usulan Hinana.
+5006002050150,雛菜,へ～？,Hee～?
+5006002050160,透,"ノートあった
+うちに","Buku catatanmu.
+Di rumahku."
+5006002050170,雛菜,"あ～！　あれ、
+透先輩の家に忘れてたのか～","Ah～!
+Jadi itu ketinggalan di rumah Toru-senpai, ya～"
+5006002050180,透,"うん
+出しといた","Iya.
+Sudah kusampaikan idemu."
+5006002050190,透,ダメ？,Nggak apa-apa?
+5006002050200,雛菜,"あは～
+いいよ～","Aha～
+Nggak apa-apa～"
+5006002050210,雛菜,"雛菜がこうなったらいいな～って
+思ってた通りになってうれしい～","Hinana senang karena～
+Hasilnya persis seperti yang Hinana inginkan～"
+5006002050220,透,"ふふっ
+いいよね、これ","Fufu.
+Bagus, kan, ini."
+0000000000000,プロデューサー,"気に入ったみたいだな
+円香と小糸はどうだ？","Sepertinya kalian berdua menyukainya.
+Kalau Madoka dan Koito bagaimana?"
+5006002050230,円香,問題ないです,Tidak masalah.
+5006002050240,小糸,"こ、これ、雛菜ちゃんが
+考えたってこと……？","I-ini, ide Hinana-chan, begitu...?"
+5006002050250,雛菜,"雛菜が描いたのは
+もっとらくがきだったけど～","Yang Hinana gambar jauh lebih mirip coretan, sih～"
+5006002050260,小糸,"す、すごいな……
+楽しみだね……！","He-hebat...
+Aku jadi tidak sabar...!"
+0000000000000,プロデューサー,はは、そうだな,"Haha, benar."
+0000000000000,プロデューサー,"細かい演出面では出してもらった案を
+実現できたところも、できなかったところもある","Soal penyajian detailnya, ada bagian dari usulan kalian yang
+bisa kami wujudkan, ada juga yang tidak."
+0000000000000,プロデューサー,"例えば……
+飴を降らすっていうのは難しくて","Misalnya... Bagian menghujani permen ini.
+Itu agak sulit."
+5006002050270,雛菜,あは～、やっぱり～,"Aha～, sudah kuduga～"
+0000000000000,プロデューサー,"その代わり、紙吹雪を
+飴の形に切り抜いたものにすることにした","Sebagai gantinya, kami berencana
+menghujani confetti berbentuk permen."
+5006002050280,透,"やばい
+文明","Gila.
+Peradaban.
+"
+5006002050290,小糸,"こ、これ、わたしたちも
+拾って帰れるかな……！","A-apakah kita juga boleh memungutnya
+dan membawanya pulang...!"
+5006002050300,円香,"……いいんじゃない？
+小糸ひとりで拾うなら","...Boleh saja, kan? Asal
+Koito saja yang memungutnya."
+0000000000000,プロデューサー,"……という感じで、
+この資料に載っているのが、今決まっていること","...Jadi, semua hal yang tercantum di dokumen ini
+adalah yang sudah diputuskan saat ini."
+0000000000000,プロデューサー,"みんなが問題なければ
+最終調整に入っていくけど……","Kalau semuanya tidak keberatan,
+dokumen ini akan masuk penyesuaian akhir,
+tapi..."
+0000000000000,プロデューサー,"その他に、まだ
+やりたいこと、あるか？","Selain itu, masih ada yang ingin kalian lakukan?"
+5006002050310,小糸,…………！,............!
+5006002050320,透,…………,............
+5006002050330,円香,…………,............
+0000000000000,プロデューサー,"……無さそうなら
+今、出ているもので──……","...Sepertinya tidak ada, ya.
+Baik, akan kukirim ini──..."
+5006002050340,小糸,あ、あの……！,A-anu...!
+0000000000000,プロデューサー,"お、小糸
+何かあるか？","Oh, Koito.
+Ada yang terpikir?"
+5006002050350,小糸,"は、はい、あの……
+わたしもひとつ、やりたいことがあって……","I-iya, anu...
+Sebenarnya, ada satu hal yang ingin kulakukan..."
+5006002050360,小糸,"あの……ちょっとの時間でいいので
+書いてきた手紙を読んでも、いいでしょうか……","Anu... tidak apa-apa kalau cuma sebentar,
+bolehkah aku... membaca surat di atas panggung..."
+0000000000000,プロデューサー,……手紙か,"...Surat, ya."
+5006002050370,小糸,"『感謝祭』って聞いて、わたし
+何ができるかなって思って","Karena ini 『Festival Penggemar』,
+aku berpikir apakah aku juga bisa melakukan sesuatu..."
+5006002050380,小糸,……手紙って、思いついて,...Jadi terpikir membaca surat.
+5006002050390,雛菜,"え～、じゃあ
+もっと早く言えばよかったのに～","Eh～, kalau begitu
+kamu harusnya bilang dari tadi～"
+5006002050400,小糸,"でも、歌もダンスもできてなかったから
+まずはそれができないとって……","Tapi, nyanyi dan dance kita belum beres saat itu.
+Kupikir itu harus dibereskan dulu..."
+5006002050410,円香,…………,............
+5006002050420,小糸,"でも、今日の練習で
+たぶん、ちゃんと、できたから……！","Tapi, dari Latihan hari ini,
+kurasa, kami sudah menguasainya dengan benar...!"
+5006002050430,小糸,"遅くなっちゃったけど、
+わたしも案、出してもいいですか……！","Memang agak terlambat,
+bolehkah aku... mengajukan usulan sekarang...!"
+0000000000000,プロデューサー,"ああ、もちろん
+みんなはどうだ？","Ah, tentu saja.
+Yang lain bagaimana?"
+5006002050440,透,"いいよ
+『感謝祭』っぽい","Boleh.
+Kedengarannya seperti Festival Penggemar."
+5006002050450,円香,"そういうの、
+小糸しかできないしね","Hal seperti itu,
+hanya Koito yang bisa melakukannya, kan."
+5006002050460,雛菜,"ね、小糸ちゃん
+もう手紙ってできてるの？","Ne, Koito-chan.
+Suratnya sudah kamu tulis?"
+5006002050470,小糸,"う、うん
+一応……！","I-iya.
+Kira-kira sudah...!"
+5006002050480,雛菜,じゃあ読んでみて～！,Kalau begitu coba bacakan sekarang～!
+5006002050490,小糸,え……！,Eh...!
+5006002050500,透,聞きたい,Aku mau dengar.
+5006002050510,小糸,で、でも……,T-tapi...
+5006002050520,円香,"『レッスン室でできないことは
+ステージの上じゃ絶対できない』","『Kalau tidak bisa melakukannya di ruang Latihan,
+kamu tidak akan pernah bisa melakukannya di atas panggung.』"
+5006002050530,円香,……って、トレーナーも言ってなかったっけ？,...Bukankah pelatih juga bilang begitu?
+5006002050540,小糸,"う……も、もう
+仕方ないなぁ……！","Uu... B-baiklah.
+Mau bagaimana lagi...!"
+0000000000000,プロデューサー,──はは……,──Haha...
+select,,盛り上がってきたな,"Kelihatannya suasana
+makin meriah"
+select,,本番が楽しみだな,"Aku tidak sabar
+menunggu pertunjukan sebenarnya"
+select,,"いいステージに
+なりそうだな","Sepertinya ini akan jadi
+pertunjukan yang hebat"
+5006002050550,雛菜,"へ～？
+雛菜は『感謝祭』ずっと楽しみだよ～？","Hee～?
+Hinana dari tadi selalu menantikan Festival Penggemar,
+lho～?"
+0000000000000,プロデューサー,……たしかに、そうだな,"...Memang benar, sih."
+0000000000000,プロデューサー,"……その前に、
+まずは小糸の手紙だな","...Tapi sebelumnya, kita dengarkan surat Koito dulu."
+5006002050560,円香,いいから静かにしてください,"Sudah, diam saja."
+5006002050570,円香,小糸が読み始められないんですが,Koito tidak bisa mulai membaca kalau begini.
+0000000000000,プロデューサー,……心配なさそうだ,...Sepertinya tidak perlu khawatir.
+5006002050580,透,うん,Iya.
+5006002050590,透,大丈夫,Aman.
+5006002050600,小糸,"…………
+じゃ、じゃあ、読みます","............
+Ka-kalau begitu, kubaca."
+5006002050610,小糸,──『こんにちは』,──『Selamat siang.』
+5006002050620,小糸,『ノクチルの、福丸小糸です』,『Saya Fukumaru Koito dari noctchill.』
+info,produce_events/500600205.json,,
+Translator,OrangeKabocha,,
