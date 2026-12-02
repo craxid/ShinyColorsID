@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,"日誌、直帰の時は家で書いてくれていいけど
+まとめてやるのはダメだぞ？","Jurnalmu──kalau setelah pulang juga tidak apa-apa dikerjakan di rumah, tapi menunda dan mengerjakannya sekaligus itu menghilangkan maknanya, ya?"
+1020001000610010,透,"あ、うん
+大丈夫だよ","Ah, iya.
+Tidak usah khawatir."
+0000000000000,プロデューサー,じゃあ、今日の分もよろしくな,Kalau begitu kutunggu yang hari ini.
+1020001000610020,透,もう書いたよ,Sudah kutulis kok.
+select,,"──今日はまだ
+終わってないぞ","──Hari ini belum
+berakhir, tahu."
+select,,──早いな,──Cepat sekali.
+select,,"──ちゃんと
+書いてくれたか？","──Kamu yakin
+sudah menulisnya
+dengan benar?"
+1020001000610030,透,"えっ
+あー……","Eh?
+Ah..."
+1020001000610040,透,"ごめん、そうだね
+出すのまだにしとく","Maaf, iya.
+Nanti saja kuberikan padamu, kalau begitu."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1020001000610050,透,"うん
+このまま返事待ってようかな","Iya.
+Dengan begini aku bisa menantikan balasanmu, kupikir begitu."
+1020001000610060,透,ふふ,Fufu.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kayaknya lumayan lancar.)"
+1020001000610070,透,"ちゃんとって……
+うーん……","Dengan benar...?
+Hmm..."
+1020001000610080,透,"いつもより
+特別にしなきゃってこと？","Maksudnya,
+yang ini harus lebih spesial dari yang lain?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/102000100061.json,,
+Translator,Emelia,,

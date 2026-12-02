@@ -1,0 +1,25 @@
+id,name,text,trans
+0000000000000,プロデューサー,お、いいもの飲んでるな,"Hei, minumanmu kelihatan enak tuh?"
+1020001001310010,透,え？　うん,Hah? Iya.
+1020001001310020,透,飲む？,Mau?
+0000000000000,プロデューサー,──こら,"──Hei,"
+select,,からかうんじゃない,"jangan cuma
+menggodaku saja."
+select,,飲まない,Aku tidak akan minum.
+select,,透が飲んでくれ,Toru saja yang minum.
+0000000000000,,★選択肢①【からかうんじゃない】PERFECT,★Pilihan①PERFECT
+1020001001310030,透,あははっ、ごめん,Ahahah. Maaf.
+1020001001310040,透,"炭酸平気なら
+もう１本あるよ","Kalau kamu tidak masalah dengan yang bersoda,
+aku masih punya satu lagi."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+0000000000000,,★選択肢②【飲まない】GOOD,★Pilihan②GOOD
+1020001001310050,透,えー,Eeeh.
+1020001001310060,透,まぁ、もう空だけどね,"Yah, sebenarnya sudah kosong sih."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kayaknya lumayan lancar.)"
+0000000000000,,★選択肢③【透が飲んでくれ】NORMAL,★Pilihan③NORMAL
+1020001001310070,透,……あ、うん,...ah. Oke.
+1020001001310080,透,飲んでるけど……,"Aku memang lagi minum, sih..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/102000100131.json,,
+Translator,Emelia,,

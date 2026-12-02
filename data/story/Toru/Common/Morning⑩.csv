@@ -1,0 +1,26 @@
+id,name,text,trans
+0000000000000,プロデューサー,──カバンについてるの、マスコットか？,"──Hei, benda di tasmu itu maskot, atau apa?"
+1020001001010010,透,これ？　うん,Ini? Iya.
+1020001001010020,透,雛菜につけられた,Ditempelkan oleh Hinana.
+0000000000000,プロデューサー,はは、つけられちゃったのか,"Haha, dia yang menempelkannya untukmu?"
+select,,仲いいな,"Kalian akrab
+sekali, ya."
+select,,"可愛い
+マスコットだな","Maskot yang lucu,
+ya."
+select,,透は優しいな,"Kamu orang
+yang baik, kan,
+Toru?"
+1020001001010030,透,──ふふっ。うん,──Hahah. Iya.
+1020001001010040,透,まぁね,"Yah, begitulah."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1020001001010050,透,そう？,Begitukah?
+1020001001010060,透,"──そうかも
+初めてちゃんと見た","──Mungkin iya.
+Baru pertama kali kulihat baik-baik."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kayaknya lumayan lancar.)"
+1020001001010070,透,え？　うーん……,Eh? Hmm...
+1020001001010080,透,優しいとかってことじゃないけど……,"Itu bukan soal baik atau semacamnya, sih..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/102000100101.json,,
+Translator,Emelia,,

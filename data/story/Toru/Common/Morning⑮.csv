@@ -1,0 +1,24 @@
+id,name,text,trans
+0000000000000,プロデューサー,ふぁ……──,Huaaah...──
+1020001001510010,透,寝てないみたいな顔だね,Kelihatannya kamu kurang tidur.
+0000000000000,プロデューサー,──あ、すまん,"──Ah, maaf."
+1020001001510020,透,動画とか見てた？,Kamu nonton video atau sesuatu?
+select,,仕事だよ、仕事！,"Kerja, ini kerja!"
+select,,"動画なら
+いいんだけどな","Andai itu video
+sih, enak."
+select,,なんでそうなるんだ,Kenapa jadi begitu?
+1020001001510030,透,ふふっ、何,Fufu. Apaan ini?
+1020001001510040,透,忙しいアピールってやつなの？,"Pamer sibuk, begitu maksudnya?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1020001001510050,透,うわ、ごめん,"Oh, wah. Maaf."
+1020001001510060,透,"なんか深刻だね……
+頑張って","Ini tiba-tiba jadi agak serius...
+Semangat ya."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kayaknya lumayan lancar.)"
+1020001001510070,透,……ごめんね,...maaf soal itu.
+1020001001510080,透,"ちょっと
+冗談言っただけ",Aku cuma bercanda sedikit kok.
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/102000100151.json,,
+Translator,Emelia,,

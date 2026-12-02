@@ -1,0 +1,90 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──そう、焦点合わせて……
+安物だけどさ、ちゃんとミジンコくらいは見え────","──Iya, sesuaikan saja fokusnya...
+Ini model murah, tapi setidaknya kamu bisa melihat
+kutu airnya────"
+1020003090010,透,────あっ,────Ah.
+0000000000000,プロデューサー,見えたか！,Kamu melihatnya?
+1020003090020,透,"あー……
+違った、なんか。ゴミ","Ah...
+Tidak. Sesuatu yang lain. Sampah, mungkin."
+1020003090030,透,"ダメなんじゃないですかー
+安い顕微鏡じゃ",Mungkin mikroskop murah ini tidak bekerja.
+0000000000000,プロデューサー,"……諦めないことが大事だ
+俺が代わる────","...Penting untuk tidak menyerah.
+Biar aku coba────"
+1020003090040,透,"あーダメ
+やるから","Aah, tidak.
+Akan kulakukan."
+0000000000000,プロデューサー,"────先生、ありがとうございました
+ええ、いったん区切りということで。またいずれ……","────Terima kasih banyak, instruktur.
+Ya, dia sedang istirahat sebentar. Sampai jumpa lagi..."
+0000000000000,プロデューサー,"……あはは、ええ……
+あれから、むしろ仕事も落ち着いてしまって────","...Ahaha, iya...
+Semuanya agak tenang sejak saat itu────"
+0000000000000,プロデューサー,"────ははは、そう簡単にはいかないみたいです
+おこぼれの注目でしたから……はい","────Hahaha, sepertinya tidak semudah itu.
+Kami hanya memanfaatkan kehebohannya... Ya."
+0000000000000,プロデューサー,でも────,Tapi────
+1020003090050,透,"────あ……
+いた","────Ah...
+Di sana."
+0000000000000,プロデューサー,"おっ、本当か
+どんなだ────？","Oh, sungguh?
+Bagaimana────?"
+1020003090060,透,────────,────────
+0000000000000,プロデューサー,"つかみましたから
+100周、走って",Dia bertekad untuk berlari 100 putaran.
+1020003090070,透,心臓,Sebuah jantung.
+0000000000000,プロデューサー,彼女は、彼女の心を,Karena dia menemukan jantungnya sendiri.
+1020003090080,透,"ある、心臓
+心臓ある","Ada jantung.
+Jantung yang asli."
+1020003090090,透,"どきどきしてる
+すごい……めっちゃ","Berdetak dug-dug, dug-dug.
+Lagi... dan lagi.."
+0000000000000,映像ディレクター,────いいですね、すごく,────Asakura-kun memang berbakat alami dalam hal ini.
+0000000000000,映像ディレクター,"浅倉くんがカメラを向くと、
+カメラが息をし始めるんですよ……忘れてたみたいにね","Setiap kali dia menoleh ke kamera,
+kamera langsung mulai bernapas... seolah-olah telah
+lupa melakukannya."
+1020003090100,透,どきどきする,Aku bisa mendengar detaknya.
+1020003090110,透,"めっちゃ動いてる
+めっちゃ……","Berdetak begitu banyak.
+Begitu, begitu banyak..."
+0000000000000,映像ディレクター,"そういう存在がいるんです
+全部のんじゃう、全部のんで輝く────","Dia adalah keberadaan yang menelan dan menyerap
+semuanya untuk bersinar────"
+1020003090120,透,生きてる,Dia hidup.
+0000000000000,映像ディレクター,────捕食者が,────Seorang predator.
+0000000000000,委員長,"湿地で、最初の動物なの
+ミジンコって","Hewan pertama di lahan basah,
+adalah kutu air."
+0000000000000,クラス委員,"イエーイ！！
+発表、お疲れ様でしたー！！","Yaaaay!!
+Kita berhasil, teman-teman!!"
+0000000000000,クラスメイト１,"────みんな、すっごいよかったよー！
+お疲れ様！　委員長も、イエーイ！","────Itu hebat, semuanya!
+Kerja bagus! Ayo, ketua kelas!"
+0000000000000,クラスメイト２,４組金賞、イエーイ！！,"Juara pertama untuk Kelas 4, selamat!!"
+0000000000000,委員長,"うん、イエーイ！
+────あ。あの、浅倉さん…………！","Iya, kita berhasil!
+────Ah. Ehm, Asakura-san...!"
+0000000000000,委員長,"────
+ありがとう、読んでくれて","────
+Terima kasih sudah membacakan narasinya."
+1020003090130,透,"……いいや、私
+どんな形したのが、私って思われても","...Kurasa,
+tidak peduli tubuh seperti apa tempatku dilahirkan,"
+1020003090140,透,"どきどきしたい
+ミジンコみたいに","Aku ingin jantungku berdetak dug-dug,
+sama seperti kutu air."
+1020003090150,透,嬉しい,Aku senang
+1020003090160,透,"そうやって、命のひとつになって────
+いつか誰かが、食べてくれたら","menjadi makhluk hidup seperti itu────
+Dan suatu hari, ketika giliranku untuk dimakan,"
+1020003090170,透,そういうところにいたい,tempat yang kuinginkan
+1020003090180,透,泥の中に,ada di dalam lumpur.
+1020003090190,透,プロデューサー,Produser.
+info,produce_events/102000309.json,,
+Translator,Ruru,,

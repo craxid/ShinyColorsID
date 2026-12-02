@@ -1,0 +1,26 @@
+id,name,text,trans
+6020003010010,透,ねぇ,Hei.
+6020003010020,透,勝ったらさ、すごい？,"Kalau aku menang, luar biasa?"
+0000000000000,プロデューサー,"そりゃあ、うん
+すごいよ","Yah, tentu.
+Akan luar biasa.
+"
+6020003010030,透,"……あー
+じゃなくって、なんだろ。偉い？","...Ah.
+Bukan itu. Maksudku, mengagumkan?
+"
+0000000000000,プロデューサー,"え？
+勝ったらか","Eh?
+Kalau kamu menang?
+"
+6020003010040,透,うん,Iya.
+0000000000000,プロデューサー,"……偉い、と思うよ
+それだけが偉さってわけじゃないけど","...Itu mengagumkan.
+Meskipun menang atau tidak, sih."
+6020003010050,透,"……あー
+んーと────","...Ah.
+Hmm────"
+6020003010060,透,────いいや、行ってくるね,────Sudahlah. Aku pergi sekarang.
+0000000000000,プロデューサー,────透……,────Toru...
+info,produce_events/602000301.json,,
+Translator,Ruru,,

@@ -1,0 +1,45 @@
+id,name,text,trans
+6020004040010,透,────イエー,────Yaaay.
+0000000000000,プロデューサー,"おう、お疲れ様！
+よかったぞ","Hei, kerja bagus di sana!
+Itu spektakuler."
+6020004040020,透,"んー
+いい感じ、めっちゃ","Mn.
+Memang, sangat."
+6020004040030,透,"はー……
+減ったー、お腹","Fuh...
+Aku kelaparan."
+6020004040040,透,"ある？　なんか
+もっと","Punya sesuatu?
+Lagi."
+0000000000000,プロデューサー,……ん？,...Hm?
+6020004040050,透,おにぎりとか,Seperti onigiri atau sesuatu.
+0000000000000,プロデューサー,"はは、食べ物か。まだ残ってたんじゃないかな
+おにぎりでいいのか？","Haha, maksudmu makanan ya.
+Seharusnya ada sisa.
+Kamu tidak apa-apa dengan onigiri saja?"
+0000000000000,プロデューサー,買ってきてもいいぞ、いくらでも,Aku bisa membelikan sebanyak yang kamu mau.
+6020004040060,透,"おー、イクラ
+いいね、おねしゃーす","Ohh, telur salmon?
+Kedengarannya bagus. Aku menantikannya."
+0000000000000,プロデューサー,"ははは、オッケーだ
+他にあるか？　なんでも言ってくれ","Hahaha, okaaay kalau begitu.
+Ada lagi? Minta apa pun padaku."
+6020004040070,透,"あー……
+んー────","Ahh...
+Mnn────"
+6020004040080,透,"────
+足りなくて、なんか","────
+Rasanya kurang, entah bagaimana."
+6020004040090,透,"なんかもっと……
+もっと","Kayak, lebih...
+Lebih."
+6020004040100,透,お腹減ってて,Aku lapar.
+0000000000000,プロデューサー,……────,...────
+0000000000000,プロデューサー,"よし、うん
+なんでも手配するよ、おにぎりでも肉でもなんでも────","Oke, siap.
+Aku akan memberimu apa pun yang kamu mau, baik onigiri
+atau daging────"
+0000000000000,プロデューサー,待っててくれ,Lihat aku.
+info,produce_events/602000404.json,,
+Translator,OrangeKabocha,,

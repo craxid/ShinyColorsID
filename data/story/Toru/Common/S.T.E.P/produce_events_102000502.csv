@@ -1,0 +1,85 @@
+id,name,text,trans
+0000000000000,教師,『Do you know what she wants?』,『Kamu tahu apa yang dia inginkan?』
+0000000000000,教師,『Do you know what she wants to be?』,『Kamu tahu dia ingin jadi apa?』
+0000000000000,教師,えー、このように間接疑問文は──,"Nah, ""kalimat tanya tidak langsung"" seperti ini──"
+0000000000000,生徒１,浅倉さんってほんっと可愛いよね～！,"Asakura-san tuh imut banget, kan～!"
+0000000000000,生徒２,"ね、芸能人とかならないの？
+ほら、モデルとかさ！","Kamu nggak mau jadi artis?
+Kayak model gitu, lho!"
+1020005020010,透,"あー
+どうかな","Ahh.
+Gimana ya."
+0000000000000,生徒３,なればいいのにー,Andai aja kamu jadi artis.
+0000000000000,生徒１,"そうだよー
+もったいないじゃん、綺麗な顔してるのに","Iya kaaan.
+Sayang banget, padahal wajahnya cantik."
+0000000000000,生徒２,ぶっちゃけ、スカウトされたことあるっしょ？,"Jujur aja, kamu pasti pernah di-scout, kan?"
+1020005020020,透,あー……,Ahh...
+0000000000000,生徒３,そりゃあるっしょ,Pasti pernah lah.
+0000000000000,生徒２,え、有名な事務所？,"Eh, agensi terkenal?"
+1020005020030,透,あー、なんだっけ？,"Ahh, apa ya namanya?"
+1020005020040,透,"ごめん
+ちょっとトイレ","Maaf.
+Ke toilet bentar."
+1020005020050,透,どうでもいいよ,"Nggak peduli, sih."
+1020005020060,透,何かになんて、ならなくていい,"Aku nggak harus jadi apa-apa, kok."
+1020005020070,透,どうせ、長いし,"Lagipula, toh lama."
+1020005020080,透,ふぁー……,Fwaa...
+0000000000000,生徒３,ゴミ捨ててくるねー,"Aku buang sampah dulu, yaー"
+0000000000000,生徒２,あ、一緒行くー,"Ah, aku ikutー"
+0000000000000,生徒１,"あっ、いいよ浅倉さん
+黒板消し、私やっとくから","Ah, biarin aja, Asakura-san.
+Papan tulisnya biar aku yang bersihin."
+1020005020090,透,うん、ありがと,"Mm, makasih."
+1020005020100,雛菜,『駅前のカフェにいるね～！』,"『Aku tunggu di kafe dekat pintu stasiun, ya～!』"
+0000000000000,スカウトマン,あっ、ちょっと,"Ah, permisi."
+1020005020110,透,え？,Eh?
+0000000000000,スカウトマン,"キミ、めっちゃ可愛いね～！
+言われたことない？　あるよね？","Kamu imut banget～!
+Pernah dibilang gitu, kan? Pasti pernah, kan?"
+1020005020120,透,……,......
+0000000000000,スカウトマン,"あはは、そんな警戒しないでよ
+俺、こういうもんなんだけど","Ahaha, jangan kaku gitu.
+Aku dari tempat kayak gini, nih."
+0000000000000,スカウトマン,"芸能事務所
+うち、モデルの子が多いんだけどさ──","Agensi hiburan.
+Anak model di tempatku banyak banget, dan──"
+1020005020130,透,"いい
+興味ない","Nggak perlu.
+Nggak tertarik."
+0000000000000,スカウトマン,"待って待って
+そんなこと言わずに","Tunggu, tunggu.
+Jangan gitu dong."
+0000000000000,スカウトマン,"モデル、なってみない？
+キミなら表紙も飾れるって！","Nggak mau jadi model?
+Kamu pasti bisa menghiasi sampul majalah
+dalam sekejap!"
+1020005020140,透,……,......
+1020005020150,透,飛べる？,Aku bisa terbang?
+0000000000000,スカウトマン,えっ？,Eh?
+1020005020160,透,モデル、なったら,Kalau aku jadi model.
+1020005020170,透,真っ青を抜けて,Menembus biru pekat
+1020005020180,透,真っ黒なところに,sampai ke tempat yang hitam pekat.
+1020005020190,透,真っ白なところに──,Ke tempat yang putih bersih──
+0000000000000,スカウトマン,"えっと……
+世界にはばたけ～、みたいなこと……？","Ehm...
+Maksudnya, terbang mengelilingi dunia～, gitu...?"
+1020005020200,透,……,......
+0000000000000,スカウトマン,"だ、大丈夫、大丈夫！
+世界進出だってキミなら──","B-bisa, pasti bisa!
+Kalau kamu, debut dunia pun──"
+1020005020210,透,"ごめん、やっぱいい
+行くね","Maaf, nggak jadi deh.
+Aku pergi dulu."
+0000000000000,スカウトマン,ああっ、ちょっと……！,"Aaah, tunggu...!"
+1020005020220,透,知ってる？,Kamu tahu?
+1020005020230,透,何を望んでるか,Apa yang dia inginkan.
+1020005020240,透,どうなりたいか,"Dia ingin jadi apa.
+"
+1020005020250,透,でも、知ってる,"Tapi, aku tahu."
+1020005020260,透,それは────,Itu adalah────
+1020005020270,透,ねぇ──,Hei──
+1020005020280,透,どうすれば、飛べる？,Gimana caranya... biar bisa terbang?
+1020005020290,透,……,......
+info,produce_events/102000502.json,,
+Translator,OrangeKabocha,,

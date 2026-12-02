@@ -1,0 +1,109 @@
+id,name,text,trans
+0000000000000,プロデューサー,『はい』,『Halo』
+1020005040010,透,"あ……私
+昨日、バス停で","Ah... Ini aku.
+Yang di halte bus... kemarin."
+0000000000000,プロデューサー,"『ああ、あの時の！
+え、もしかして、アイドルになる気に──』","『Ahh, yang kemarin!
+Eh, apa kamu mungkin tertarik jadi
+idol──』"
+1020005040020,透,"や、話したくて
+よくわかんなかったから","Ah, bukan. Aku cuma mau tanya-tanya.
+Ada beberapa hal yang nggak kupahami."
+0000000000000,プロデューサー,"『あ、そうだよな……うん
+わからないことがあれば、なんでも聞いてくれ』","『Ah, iya juga ya…… Iya.
+Kalau ada yang belum jelas, tanya saja apa pun.』"
+1020005040030,透,"うん
+あのさ──","Iya.
+Ngomong-ngomong──"
+1020005040040,透,"プロデューサーって、何？
+何する人？","Produser itu apa?
+Orang yang kerjanya apa?"
+0000000000000,プロデューサー,ああ、そうだな……,"Ahh, iya ya. Hmm..."
+0000000000000,プロデューサー,"簡単に言っちゃうと、アイドルをプロデュースする人
+ってことなんだけど──","Kalau dijelaskan sederhana, produser itu orang
+yang memproduseri idol──"
+0000000000000,プロデューサー,"たとえば、その子をどういう方向で売り出そうかとか
+この企画なら楽しんでやってくれるんじゃないかとか","Misalnya, soal arah seperti apa idol itu mau dipasarkan,
+atau proyek seperti apa
+yang mungkin akan dinikmati idolnya."
+0000000000000,プロデューサー,"そういうのを考えたり、テレビ局や制作会社への
+挨拶回りとか、営業もするし……","Hal-hal seperti itu yang kami pikirkan, selain
+juga keliling menyapa stasiun TV dan rumah produksi,
+juga urusan promosi……"
+0000000000000,プロデューサー,"あとは、ダンスやボーカルレッスンの予定を立てたり
+仕事の立ち合いをしたり","Kami juga mengatur jadwal latihan dance dan vokal,
+serta mendampingi saat pekerjaan."
+0000000000000,プロデューサー,"現場への送迎も
+できる限り俺がやってるよ","Aku juga mengantar-jemput mereka ke lokasi kerja
+sebisa mungkin."
+1020005040050,透,『へぇ、忙しいね』,"『Hee, sibuk juga ya』"
+0000000000000,プロデューサー,"はは、そう見えるかもしれないけど
+やりたくてやってるんだ、俺が","Haha, mungkin kelihatannya begitu,
+tapi aku melakukannya karena memang mau."
+0000000000000,プロデューサー,"みんなが望む空に羽ばたけるなら
+そのためにできること、何だってしたいって思ってるから","Agar semua orang bisa terbang ke langit yang mereka dambakan,
+demi itu aku ingin melakukan
+apa pun yang kubisa."
+1020005040060,透,望む、空……,"Langit, yang didambakan……"
+1020005040070,透,そっか,"Oh, begitu."
+0000000000000,プロデューサー,"『ああ
+すごくやりがいのある仕事だよ』","『Iya.
+Pekerjaan yang sangat memuaskan.』"
+0000000000000,プロデューサー,"って、なんだか俺のことばっかり喋っちゃったな
+他に質問があれば何でも──","Ah, maaf, jadi aku terus yang cerita.
+Kalau ada pertanyaan lain, silakan──"
+1020005040080,透,"『大丈夫
+わかったから』","『Nggak apa-apa.
+Aku sudah paham.』"
+0000000000000,プロデューサー,そうか、ならよかった,Oh ya? Syukurlah kalau begitu.
+select,,"返事は急がないよ
+ゆっくり考えてくれ","Nggak usah buru-buru menjawab.
+Pikirkan baik-baik, ya."
+1020005040090,透,"『うん
+わかった』","『Iya.
+Oke.』"
+1020005040100,透,あ……,Ah......
+1020005040110,透,"やっぱ、ある
+のぼったこと","Sudah kuduga.
+Dia pernah menaikinya."
+1020005040120,透,……そっか──,......Oh begitu──
+1020005040130,透,──のぼってみるか,"──Coba naik juga, ah."
+1020005040140,透,あ、私,"Ah, ini aku."
+1020005040150,透,今、いい？,Sekarang bisa bicara?
+1020005040160,透,"あのさ、なってみようかなって
+アイドル","Anu, kayaknya aku mau coba jadi.
+Idol."
+1020005040170,透,あれ,Hah.
+1020005040180,透,"お母さーん
+印鑑どこだっけー","Ibuuu,
+stempelku di mana yaー"
+0000000000000,透の母,"えー？　印鑑？
+なんでー？","Eeh? Stempel?
+Buat apa?"
+1020005040190,透,契約に必要なんだってー,Katanya perlu buat kontrakー
+0000000000000,透の母,へー？,Hee?
+1020005040200,透,あ、そっか,"Ah, iya juga."
+1020005040210,透,なることにした、アイドル,"Aku sudah memutuskan, jadi idol."
+0000000000000,透の母,"えっ？
+アイドル？","Eh?
+Idol?"
+0000000000000,透の母,透が？,Toru?
+1020005040220,透,んー,Nn.
+0000000000000,透の母,"えー、そっかー
+アイドルかー……","Eeeh, begitu yaー
+Jadi idol, ya……"
+0000000000000,透の母,"ふふふっ、びっくりしちゃった
+でも、いいんじゃない？","Fufufu, kaget Ibu.
+Tapi, bagus juga, kan?"
+1020005040230,透,うん,Iya.
+1020005040240,透,あ、あった,"Ah, ketemu."
+0000000000000,透の母,"でも、なんでなろうと思ったの？
+今までずっと断ってたのに","Tapi kenapa tiba-tiba mau?
+Padahal selama ini selalu kamu tolak."
+1020005040250,透,んー……,Nn……
+1020005040260,透,なんとなく,"Entahlah, pengen aja."
+1020005040270,透,思い出したんだ,Aku jadi ingat.
+1020005040280,透,向こう側に、誰かがいたって,"Di sisi seberang sana, ada seseorang."
+info,produce_events/102000504.json,,
+Translator,OrangeKabocha,,

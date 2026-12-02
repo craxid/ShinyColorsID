@@ -1,0 +1,26 @@
+id,name,text,trans
+0000000000000,プロデューサー,"あれ？
+透、髪に何かついてるぞ","Hm?
+Toru, ada sesuatu yang menempel di rambutmu."
+1020001001210010,透,え、うそ,Hah? Masa sih.
+1020001001210020,透,──えっ、どこ,──Eh? Di mana?
+0000000000000,プロデューサー,じっとしててくれ,Diam sebentar.
+select,,──ほら,──Nah.
+select,,"──セロハン
+テープか？",──Ini selotip?
+select,,すまんな、触るぞ,"Maaf, aku
+akan menyentuhnya
+sebentar."
+1020001001210030,透,……何これ、羽？,...ini apa? Bulu?
+1020001001210040,透,ふふっ、何これ,Fufu. Apaan sih ini?
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1020001001210050,透,"……あー
+さっき、使ってて","...aah.
+Tadi aku memakainya."
+1020001001210060,透,ありがと,Makasih ya.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kayaknya lumayan lancar.)"
+1020001001210070,透,あ、うん,"Ah, oke."
+1020001001210080,透,……ひやってする。なんか,"...entah kenapa rasanya dingin merinding, gitu."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/102000100121.json,,
+Translator,Emelia,,

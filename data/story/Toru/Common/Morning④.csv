@@ -1,0 +1,28 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──なぁ、これって
+答案用紙じゃないのか？","──Hei, eh, ini bukannya kertas ujian?"
+1020001000410010,透,えっと……うん,Coba kulihat... iya.
+1020001000410020,透,あれ、どっか落ちてた？,"Eh, aku menjatuhkannya di suatu tempat?"
+0000000000000,プロデューサー,"いや、落ちてたわけじゃないけど……
+昨日からここに置きっぱなしだったぞ","Bukan, bukan, tidak jatuh di mana pun...
+Cuma tertinggal di sini sejak kemarin."
+select,,ちゃんとしまってくれ,"Jangan lupa
+dibawa pulang, ya."
+select,,点数見ちゃったけど,"Tapi aku sempat melihat
+nilaimu, sih."
+select,,教えようか、勉強,"Mau kubantu,
+kalau begitu?
+Buat belajar."
+1020001000410030,透,"ごめんごめん
+昨日、みんなで見てて","Maaf, maaf.
+Kemarin aku memeriksanya bareng semua orang."
+1020001000410040,透,大丈夫。補講とかないから,Aku baik-baik saja. Lagipula tidak ada pelajaran tambahan atau semacamnya.
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1020001000410050,透,あー,Ahh.
+1020001000410060,透,え、まぁまぁでしょ？,"Eh? Lumayan bagus, kan?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kayaknya lumayan lancar.)"
+1020001000410070,透,えっ,Eh?
+1020001000410080,透,うん……,Oke...
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/102000100041.json,,
+Translator,Emelia,,

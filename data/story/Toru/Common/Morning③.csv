@@ -1,0 +1,26 @@
+id,name,text,trans
+0000000000000,プロデューサー,朝からチョコレートか,"Pagi-pagi sudah cokelat, ya?"
+1020001000310010,透,"え、うん
+朝から食べてこれなくて","Eh? Iya.
+Dari tadi belum sempat kumakan."
+1020001000310020,透,いる？,Mau?
+0000000000000,プロデューサー,え？,Eh?
+select,,もらっていいのか？,"Boleh tidak
+aku minta sedikit?"
+select,,大丈夫、大丈夫,"Aku sih tidak apa-apa,
+tidak apa-apa."
+select,,"俺は、ちょっと
+もたれるかな","Buatku mungkin agak
+berat, sih."
+1020001000310030,透,うん。いいよ,Iya. Tidak apa-apa.
+1020001000310031,透,──あっ,──Ah.
+1020001000310040,透,ヘンな感じに割れちゃった,Patahnya jadi bentuk yang aneh.
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya berjalan lancar.)"
+1020001000310050,透,いらないの？,Kamu tidak mau?
+1020001000310060,透,あと30秒でなくなっちゃうからね,"Akan habis dalam tiga puluh detik, kubilang ya."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kayaknya lumayan lancar.)"
+1020001000310070,透,そうなんだ,Begitu ya?
+1020001000310080,透,ごめんね,"Maaf, kalau begitu."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ah... harusnya aku bilang hal lain saja...)
+info,produce_communications/102000100031.json,,
+Translator,Emelia,,
