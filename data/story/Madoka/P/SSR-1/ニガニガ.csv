@@ -1,0 +1,130 @@
+id,name,text,trans
+0000000000000,プロデューサー,んん──……疲れた……！,Huuh──……capek……!
+0000000000000,プロデューサー,一休みするか……,Istirahat sebentar...
+0000000000000,プロデューサー,"あれ、さっき買ったコーヒー……
+………………どこに置いたっけ……","Hah, kopi yang kubeli tadi...
+...di mana kutaruh?"
+0000000000000,つけっぱなしのテレビ,『……おーい……何してるのー……』,『...Heeey... kamu lagi ngapain──...』
+0000000000000,プロデューサー,お、あったあった……,"Oh, itu dia..."
+0000000000000,つけっぱなしのテレビ,"『──……ほら、新商品のサイダー飲む？　美味いぜ』
+『わ、ありがとう……！　──……』","『──Mau coba minuman soda baru ini? Enak sekali.』
+『Ooh, terima kasih...!』"
+0000000000000,プロデューサー,…………ふう……,...Aahh...
+0000000000000,プロデューサー,やあ！　おはよう円香！,"Hei! Selamat pagi, Madoka!"
+2021004010010,円香,……挨拶なら、来た時にしましたけど,...Aku sudah menyapamu saat aku tiba.
+0000000000000,プロデューサー,"あれ、すまん……
+気付いてなかった……","Hah, maaf...
+Aku tidak menyadarinya..."
+2021004010020,円香,…………,……
+2021004010030,円香,"……キッチンにあるものって使っていいんですよね？
+これいただきたいんですが","...Aku boleh memakai barang di dapur, kan?
+Aku ambil ini sedikit, kalau kamu tidak keberatan."
+0000000000000,プロデューサー,ガムシロップとミルク？　ああ、構わないよ,"Sirup gula dan susu? Tentu, silakan."
+2021004010040,円香,ありがとうございます,Terima kasih.
+2021004010050,円香,…………,……
+0000000000000,プロデューサー,──円香？　待て、そのコーヒーは……,"──Madoka? Tunggu, kopi itu..."
+select,,俺の──,Itu milikku.
+select,,え？,Hah?
+select,,ま、円香！,M-Madoka!
+2021004010060,円香,"は？　これは私が買ってきたんですが
+キャップ開いてたでしょ？","Hah? Ini kubeli sendiri dalam perjalanan ke sini.
+Makanya sudah terbuka, lihat?"
+0000000000000,プロデューサー,いや、でも俺も……,"Tidak, tapi aku juga..."
+2021004010070,円香,"ああ、最近同じのをよく飲んでますよね
+どこで買ったの？","Oh benar, kamu sering minum yang sama belakangan ini.
+Kamu beli di mana?"
+0000000000000,プロデューサー,え……下の自販機だよ,Eh... mesin penjual di bawah.
+2021004010080,円香,"そうですか。私はコンビニで買いました
+……バーコードのところを見て","Begitu. Aku membeli punyaku di minimarket.
+...Lihat barcode ini?"
+0000000000000,プロデューサー,"………………………………
+コンビニのシール……","......
+Itu label minimarket..."
+0000000000000,テレビの音声,『あっ……』,『Ah...』
+2021004010090,円香,まさか……飲んだの？,Jangan bilang... kamu meminumnya?
+0000000000000,テレビの音声,『や、やだ……！　恥ずかしい……！』,『Ya ampun...! Itu sangat memalukan...!』
+0000000000000,プロデューサー,す、すまん……,M-Maaf...
+0000000000000,テレビの音声,『はは、大したことないだろ』,"『Haha, bukan masalah besar.』"
+2021004010100,円香,は？？　何この番組,Hah?? Program apa ini?
+0000000000000,プロデューサー,"えっ！？　あ、ああ！　誰がつけていったんだろうな
+ちゃんと消してくれないと……","Eh!? B-Benar! Seseorang pasti membiarkannya menyala.
+Mereka seharusnya mematikannya saat pergi..."
+2021004010110,円香,……テレビをつけたのは私,...Seseorang yang menyalakan TV itu aku.
+0000000000000,プロデューサー,おっ……そ、そうか…………,Oh... B-Begitu ya...
+2021004010120,円香,この番組を見てたわけじゃないけど,"Aku tidak menonton acara ini, sih."
+0000000000000,テレビの音声,『意識する方がどうかしてるだろ』,"『Menyadari hal itu justru yang tidak masuk akal, kan?』"
+2021004010130,円香,…………,……
+0000000000000,プロデューサー,こ、これあんまり面白くないな！　──……消そう,"I-Ini agak membosankan, ya? ...Mari kita matikan."
+0000000000000,プロデューサー,……いや、すまん。本当に……,"...Jadi ya, aku minta maaf. Sungguh..."
+2021004010140,円香,………………変態,………………Mesum.
+0000000000000,プロデューサー,…………,……
+0000000000000,プロデューサー,……どうしよう、このコーヒー,...Sekarang apa yang harus kulakukan dengan kopi ini...?
+2021004010150,円香,……？,...?
+2021004010151,円香＆プロデューサー,何──,Apa──
+2021004010152,円香＆プロデューサー,ちょっと……,Sebentar...
+2021004010153,円香＆プロデューサー,…………,……
+2021004010160,円香,何！？,Apa!?
+0000000000000,プロデューサー,"いやっ……そのコーヒー
+俺のだから……","Bukan... hanya saja... kopi itu milikku, jadi..."
+2021004010170,円香,"……これは私の。あなたのは机の上にありますよね
+その積んである書類のところに","...Ini milikku. Punyamu ada di mejamu, kan?
+Tepat di samping tumpukan dokumen itu."
+0000000000000,プロデューサー,あれっ……！,Hah...!
+2021004010180,円香,…………飲んでないですよね？,Kamu tidak meminum punyaku... kan?
+0000000000000,プロデューサー,"…………のっ……
+飲んだ……すまん……","...A...
+Aku minum... maaf..."
+0000000000000,プロデューサー,"ほ、本当にすまん！
+でも円香は飲む前だったよな！？　だからセーフ……","A-Aku minta maaf, sungguh!
+Tapi kamu belum meminumnya, kan? Jadi kita aman..."
+0000000000000,プロデューサー,ま、円香……？,M-Madoka...?
+2021004010190,円香,……,……
+2021004010200,円香,"何？　私と間接キスしたんじゃないかって
+慌てているんですか",Apa? Kamu panik soal apakah kita mungkin berciuman tidak langsung atau apa?
+0000000000000,テレビの音声,"『や、やだー！　恥ずかしい……！』
+『はは、大したことないだろ』","『Ya ampun...! Itu sangat memalukan...!』
+『Haha, bukan masalah besar.』"
+2021004010210,円香,"……このドラマの中学生と同レベル？
+いつまでも初々しくていいですね","...Selevel dengan anak SMP di acara ini, ya? Pasti menyenangkan, mempertahankan kepolosan itu selamanya."
+2021004010220,円香,青春ごっこは他所でどうぞ,Tapi tolong bawa fantasi drama remajamu ke tempat lain.
+0000000000000,プロデューサー,"…………
+やっぱり円香、飲ん──","......
+Jadi kamu benar-benar minu──"
+2021004010230,円香,飲んでいません、あなたの後には,Aku tidak minum. Setidaknya tidak setelah kamu.
+0000000000000,プロデューサー,……,……
+0000000000000,テレビの音声,『意識する方がどうかしてるだろ』,"『Menyadari hal itu justru yang tidak masuk akal, kan?』"
+0000000000000,プロデューサー,…………うるさい,...Diam.
+2021004010240,円香,……？,...?
+0000000000000,プロデューサー,"それ円香のだったのか？
+すまん、俺のだと思って一口飲んでしまったんだ","Itu punyamu?
+Maaf, aku menyesapnya tadi karena kupikir itu milikku."
+2021004010250,円香,…………は？,…………Hah?
+0000000000000,プロデューサー,"本当にすまん！
+すぐに同じのを買ってくるから……！","Aku benar-benar minta maaf!
+Aku akan segera membelikanmu yang baru...!"
+2021004010260,円香,……いらない,...Tidak perlu.
+0000000000000,プロデューサー,でも──……,Tapi──……
+2021004010270,円香,"いらない
+……買ってすぐに一口飲んだけど","Tidak perlu.
+...Aku memang minum sedikit tepat setelah membelinya."
+2021004010280,円香,"全然美味しくなかったので
+もう一本もらっても、むしろ迷惑です","Tapi aku sama sekali tidak suka rasanya, jadi mendapatkan satu lagi hanya akan merepotkan."
+0000000000000,プロデューサー,"そ、そうか……？
+でも俺が無駄にしてしまったのは変わらないし……","Begitukah...?
+Tapi itu tidak mengubah fakta bahwa aku merusaknya..."
+0000000000000,プロデューサー,"何か別のものでお詫びするよ
+飲みたいものはあるか？","Akan kubelikan sesuatu yang lain sebagai permintaan maaf.
+Ada minuman lain yang kamu inginkan?"
+2021004010290,円香,……,……
+2021004010300,円香,レモンティー、微糖の,"Teh lemon, yang rendah gula."
+0000000000000,プロデューサー,"わかった！
+すぐに買ってくるからな──！","Siap!
+Aku akan segera kembali!"
+2021004010310,円香,…………,…………
+2021004010320,円香,なんでこんなに苦いのを……,Kenapa ini pahit sekali...
+0000000000000,テレビの音声,『はは、大したことないだろ』,"『Haha, bukan masalah besar.』"
+2021004010330,円香,"全然美味しくないのを、
+いつも飲んでるの","Rasanya tidak enak sama sekali, kenapa dia selalu meminumnya?"
+2021004010340,円香,……意味わからない,...Tidak masuk akal bagiku.
+info,produce_events/202100401.json,,
+Translator,,,

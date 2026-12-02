@@ -1,0 +1,111 @@
+id,name,text,trans
+0000000000000,プロデューサー,──円香、おはよう！,"──Madoka, selamat pagi!"
+1021001030010,円香,………………はぁ,………………Hah.
+0000000000000,プロデューサー,はは、そんなあからさまに\n嫌そうな顔をされると傷つくなぁ,"Haha, ekspresi jijik yang terang-terangan itu
+agak menyakitkan, tahu."
+1021001030020,円香,笑いながら言うセリフですか？\nみんながあなたみたいに能天気なら世界も平和でしょうね,"Itu kalimat untuk diucapkan sambil tertawa?
+Kalau semua orang sesantai kamu, dunia pasti
+damai."
+0000000000000,プロデューサー,ん、平和のためなら仕方ない……！\nこれからも能天気に頑張るよ,"Hm, kalau demi perdamaian dunia, mau bagaimana lagi...!
+Aku akan terus berusaha sesantai ini."
+1021001030030,円香,……,……
+0000000000000,プロデューサー,今日はどうしたんだ？\nレッスンは無かったと思うけど,"Jadi kenapa kamu di sini hari ini?
+Kalau tidak salah kamu tidak ada latihan."
+1021001030040,円香,はい、はづきさんから受け取るものがありまして,"Iya, aku mau menerima sesuatu dari
+Hazuki-san."
+0000000000000,プロデューサー,そうなのか、じゃあ事務所まで一緒に……,"Begitu ya, kalau begitu ke kantor bersama……"
+0000000000000,女子高生,──あっ、あの！,"──Ah, ehm!"
+0000000000000,女子高生,すみません！\n樋口っ……円香……さんですかっ……？,"Permisi!
+Kamu... Madoka... Higuchi-san?"
+1021001030050,円香,……はい、そうですが,"……Iya, benar."
+0000000000000,女子高生,わあっ……！\n実は、この間ライブを見まして……！,"Waaah……
+Sebenarnya, aku datang ke live-mu tempo hari……!"
+0000000000000,女子高生,えっと、ファンに……なりました！\n握手してくれませんか！　よかったら写真も──！,"Dan aku... aku jadi fansmu! Boleh aku menjabat
+tanganmu? Dan foto juga, kalau boleh──!"
+1021001030060,円香,あ、ええと…………,"Ah, ehm…………"
+0000000000000,プロデューサー,……ん、問題はないよ。円香の思うように,"……Hm?
+Tidak apa-apa, Madoka. Jawab saja sesukamu."
+1021001030070,円香,……,……
+1021001030080,円香,……ええ、もちろん\n応援ありがとうございます,"……Iya, tentu saja.
+Terima kasih atas dukungannya."
+0000000000000,女子高生,わぁ、ありがとうございます！\nじゃあぜひぜひツーショットで──,"Waaah, terima kasih!
+Kalau begitu ayo foto berdua──!"
+0000000000000,プロデューサー,喜んでくれてよかったな……！\n円香なら絶対トップアイドルになれる、だってさ,"Lihat betapa senangnya dia, bagus kan……?
+Katanya dia yakin kamu bisa jadi idol top!"
+1021001030090,円香,……\nそうですね,"……
+Iya, dia bilang begitu."
+0000000000000,プロデューサー,…………あんまり嬉しくないか,……Kamu sepertinya tidak terlalu senang.
+1021001030100,円香,──疑問が先立って,──Aku lebih bingung daripada apa pun.
+1021001030110,円香,私に何を期待しているんだろうと,Sebenarnya apa yang dia harapkan dariku.
+1021001030120,円香,まあ、わからなくても対応しますよ\nアイドルには必要なことみたいですから,"Yah, aku tidak perlu tahu untuk menanggapinya.
+Itu sepertinya bagian yang diperlukan dari menjadi idol."
+0000000000000,プロデューサー,……あのさ、円香──,"……Eh, Madoka──"
+select,,無理はするなよ,"Jangan memaksakan
+dirimu."
+select,,やってみたいことは？,"Apakah ada sesuatu
+yang ingin kamu lakukan
+dalam hidup?"
+select,,夢はないのか？,"Kamu tidak punya
+mimpi apa pun?"
+1021001030130,円香,その言葉は無理をしそうな人にかけるべきです,"Kamu harus bilang itu pada orang yang terlihat
+akan memaksakan diri."
+1021001030140,円香,それかちょっと優しくすれば、\n簡単に落とせそうな子にね,"Atau pada gadis yang akan mudah memercayaimu
+kalau kamu sedikit baik padanya."
+1021001030150,円香,雰囲気でしゃべるのはやめていただけますか？\nミスター・好青年,"Aku akan menghargai kalau kamu berhenti ngobrol kosong,
+Mr. 『Cowok Baik』."
+0000000000000,プロデューサー,………,……
+0000000000000,プロデューサー,すまん……で、でも、\n円香もアイドルとして頑張っているじゃないか,"Maaf... T-Tapi...
+Kamu bekerja keras sebagai idol, kan?"
+1021001030160,円香,はい、そうですね,"Iya, benar."
+0000000000000,プロデューサー,……！　ああ、だから力になりたいんだ,"……! Ah, karena itu aku ingin membantumu!"
+1021001030170,円香,はい、そうですね,"Iya, benar."
+0000000000000,プロデューサー,う……『雰囲気』なんて言われないように……\nちゃんと行動で伝えられるようにするよ,"Ugh... Aku akan berusaha menyampaikannya lewat
+tindakanku agar kamu tidak menuduhku 『ngobrol
+kosong』 lagi."
+1021001030180,円香,はい、そうですね,"Iya, benar."
+1021001030190,円香,…………,…………
+0000000000000,プロデューサー,（その後──円香は事務所についてすぐに姿を消した）,"(Madoka menghilang segera setelah kami tiba
+di kantor)"
+0000000000000,プロデューサー,（はづきさんからレッスン室の鍵を借りて）,"(Tapi tidak sebelum meminjam kunci ruang
+latihan dari Hazuki-san)"
+1021001030200,円香,逆に聞きますが\nあるように見えますか？,"Kubalik bertanya, memangnya terlihat seperti ada?"
+0000000000000,プロデューサー,う、うーん……\nあるという可能性に賭けて……,"B-Baiklah...
+Hanya bertaruh pada kemungkinan bahwa mungkin ada..."
+1021001030210,円香,クレイジーな人ですね\n勝算のない賭けに興じるなんて,"Kamu gila. Senang bertaruh
+pada peluang yang mustahil."
+1021001030220,円香,──私、やりたいことはもうやっています,"──Lagipula, aku sudah melakukan apa yang ingin kulakukan."
+0000000000000,プロデューサー,えっ……,Eh……
+1021001030230,円香,あなたと事務所が悪さをしないか見張ること,"Mengawasimu dan kantormu untuk memastikan
+kalian tidak melakukan trik apa pun."
+0000000000000,プロデューサー,…………\nそ、そうか……はは……,".....
+B-Begitu ya... haha..."
+0000000000000,プロデューサー,まだ信用してもらえないか……\n俺の頑張りが足りないってことだな、ごめん,"Jadi kamu masih belum memercayaiku...
+Berarti usahaku selama ini
+kurang. Maaf."
+1021001030240,円香,…………そういうところが癇にさわる,…………Dan bagian dirimu itu yang membuatku kesal.
+0000000000000,プロデューサー,あ、はづきさん。円香を見かけませんでした？\nさっき一緒に来て……,"Ah, Hazuki-san. Kamu melihat Madoka?
+Dia bersamaku saat aku datang ke sini..."
+1021001030250,はづき,円香さんならもうレッスンに行きましたよ～？,Madoka-san? Dia sudah pergi ke latihannya～?
+0000000000000,プロデューサー,え？,Eh?
+0000000000000,プロデューサー,（今日はなんの予定もなかったはずだけど……）,"(Aku cukup yakin dia tidak ada jadwal apa pun
+hari ini...)"
+0000000000000,プロデューサー,アイドルとしてじゃなくてもいい\n将来とかの──,"Tidak harus sebagai idol.
+Seperti, masa depanmu──"
+1021001030260,円香,特にありません,Tidak ada yang khusus.
+0000000000000,プロデューサー,小さなことでもいいんだ\n思いつくことがあれば──,"Tidak apa kalau itu hal kecil.
+Kalau kamu kepikiran sesuatu──"
+1021001030270,円香,では、ほどほどに生きることです,"Kalau begitu, hidup sewajarnya saja."
+1021001030280,円香,トップアイドルなんて高望みしませんので\nまあ、それなりに,"Lagipula, aku tidak punya aspirasi tinggi seperti menjadi
+idol top. ...Yah, aku akan berusaha sewajarnya."
+1021001030290,円香,──ありがとうございます、はづきさん,"──Terima kasih, Hazuki-san."
+0000000000000,プロデューサー,お、もう帰るのか？,"Oh, kamu sudah mau pulang?"
+1021001030300,円香,はい。……ああ、そうだ,"Iya. ...Oh, benar juga."
+1021001030310,円香,あなたの話し相手になる場合、\n次からは特別手当をいただきますので,"Lain kali kamu mau mengajakku mengobrol,
+aku akan mengharapkan kompensasi finansial."
+0000000000000,プロデューサー,そ、そうか……,B-Begitu ya……
+0000000000000,プロデューサー,（……あれ、今日はなんの予定もなかったはずだけど）,"(...Hah, aku yakin tidak ada jadwal latihan
+hari ini)"
+0000000000000,プロデューサー,（レッスン室の鍵が無いな、貸出中か──）,"(Kunci ruang latihan tidak ada, ada yang
+meminjamnya?)"
+info,produce_events/102100103.json,,
+Translator,,,

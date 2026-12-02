@@ -1,0 +1,116 @@
+id,name,text,trans
+0000000000000,プロデューサー,（……きた！）,(……Dia datang!)
+0000000000000,プロデューサー,"こんにちは、待ってたよ
+スリッパはこの中から自由に……遠慮せず入ってくれ","Halo, maaf membuatmu menunggu.
+Silakan pakai sandal di rak dengan bebas……
+dan silakan masuk, jangan sungkan."
+0000000000000,プロデューサー,"……契約書、確かに受け取った
+１部は円香が大切に保管しておいてくれ","……Kontraknya sudah resmi kuterima.
+Satu eksemplarnya untukmu, simpanlah baik-baik,
+Madoka."
+0000000000000,プロデューサー,"２８３プロダクションへようこそ
+これからよろしくな、円香","Selamat datang di 283 Production.
+Kuharap kita bisa bekerja sama dengan baik, Madoka."
+1021005040010,円香,…………,……
+1021005040020,円香,"浅倉はもう
+活動を始めているんですよね","Asakura sudah mulai aktivitas idolnya,
+kan?"
+0000000000000,プロデューサー,"ああ……突発で入ってもらった案件があるけど
+まだ宣材写真を撮らせてもらったばかりだよ","Ah……soal itu. Ada proyek mendadak yang dia ikuti,
+tapi sejauh ini baru foto promosi saja
+yang sudah diambil."
+0000000000000,プロデューサー,"だから、ほぼ同じ立ち位置から
+同じ足並みでやっていけるだろう","Jadi kalian bisa mulai dari posisi yang kurang lebih sama,
+dengan langkah yang sama."
+1021005040030,円香,そうですか,Begitu ya.
+0000000000000,プロデューサー,"……それじゃあ
+早速レッスンのカリキュラムを組んでいいかな","……Kalau begitu,
+boleh aku langsung menyusun kurikulum latihannya?"
+0000000000000,プロデューサー,"円香もまずは宣材写真を撮ることになるから
+ポージングのレッスンから入ってもらうことになる","Foto promosimu juga harus diambil,
+jadi kita mulai dari latihan posing."
+1021005040040,円香,はい,Baik.
+0000000000000,プロデューサー,"だけどその後は円香の目標に合わせて
+レッスンを組んでいこうと思うから……","Tapi setelah itu, aku ingin menyusun latihan
+sesuai tujuan pribadimu……"
+1021005040050,円香,お任せします,Kuserahkan padamu.
+0000000000000,プロデューサー,"…………その
+教えてくれるなら、でいいんだ","…………Itu,
+kalau kamu tidak keberatan memberitahuku,"
+select,,"円香がアイドルに
+なる理由が知りたい","aku ingin tahu alasanmu
+menjadi idol."
+0000000000000,円香,……,……
+0000000000000,プロデューサー,"透と一緒にアイドルをやりたかった────
+……それだけか？","Ingin menjadi idol bersama Toru──
+……hanya itu alasannya?"
+1021005040070,円香,……今さら理由が必要ですか？,"……Di titik ini, memangnya aku butuh alasan?"
+0000000000000,プロデューサー,"これから俺と一緒に頑張ってもらうからには
+知っておきたいと思った","Aku hanya ingin tahu. Karena mulai sekarang kita akan berjuang
+bersama."
+0000000000000,プロデューサー,スカウトした時にも話したように,"Seperti yang kukatakan saat men-scout kamu,"
+0000000000000,プロデューサー,"俺は円香のことも
+円香の望む空へ羽ばたかせてあげたいと思っているから","aku tidak hanya ingin membantumu,
+tapi aku ingin kamu bisa mengepakkan sayapmu di langit
+yang kamu inginkan."
+1021005040080,円香,………………,……………
+1021005040090,円香,"……あなたは
+勘違いをしているようですが","……Sepertinya kamu salah paham, tapi"
+1021005040100,円香,"夢とか目標とか、ありません
+そんなもの","Aku tidak punya hal semacam itu.
+Mimpi, atau tujuan."
+0000000000000,プロデューサー,……,……
+1021005040110,円香,"仕事であるからにはきちんとやります
+ほどほどに","Karena ini pekerjaan, kulakukan dengan layak,
+sewajarnya saja."
+1021005040120,円香,"ですからどうぞ
+あなたのその熱意は、他のアイドルに注いでください","Jadi silakan,
+alihkan semangatmu itu ke idol lain."
+1021005040130,円香,"勝手に期待するだけして
+後からがっかりされても困るので","Karena akan merepotkanku kalau kamu berharap
+sesuatu dariku tapi akhirnya
+kecewa."
+0000000000000,プロデューサー,……円香,……Madoka……
+1021005040140,円香,"……契約を取りやめたいというなら
+それでも構いません","……Kalau kamu mau membatalkan kontraknya,
+aku juga tidak keberatan."
+0000000000000,プロデューサー,いや、そのつもりはない,"Tidak, aku tidak berniat begitu."
+0000000000000,プロデューサー,"夢や目標がなくたって
+全然構わないよ",Tidak punya mimpi atau tujuan pun sama sekali bukan masalah.
+0000000000000,プロデューサー,"円香がいつか、飛びたいと思った時のために
+翼をあげたいんだ","Sayap yang kuberikan ini agar kamu bisa terbang
+ke langit, saat suatu hari kamu ingin terbang."
+1021005040150,円香,…………,……
+0000000000000,プロデューサー,"アイドルのこともこれから知っていけばいい
+違うと思えばやめたっていい","Tidak apa belajar tentang dunia idol mulai sekarang,
+tapi tidak apa juga berhenti kalau merasa jalannya
+salah."
+0000000000000,プロデューサー,"まずはやってみないか？
+俺と一緒に","Tapi bagaimana kalau kita coba dulu?
+Bersamaku."
+1021005040160,円香,……なるほど？,……Begitu ya……?
+1021005040170,円香,"あなたが浅倉をスカウトする場面が
+目に浮かぶようでした","Sekarang aku bisa membayangkan bagaimana rasanya saat kamu men-scout
+Asakura."
+0000000000000,プロデューサー,はは……,Haha……
+1021005040180,円香,"まあ
+今さら断るつもりもありません","Yah,
+sekarang pun aku tidak berniat menolak pekerjaan ini."
+1021005040190,円香,"あなたの言葉が欺瞞かどうか
+やってみればわかることですから","Tapi benar tidaknya kata-katamu, hanya akan terbukti
+saat aku benar-benar melakukannya."
+0000000000000,プロデューサー,"……少しずつでいい
+信頼してもらえるように、頑張るよ","……Tidak apa sedikit demi sedikit.
+Aku akan berusaha agar bisa dipercaya."
+0000000000000,プロデューサー,改めてだけど、これからよろしくな！,"Sekali lagi, kuharap kita bisa bekerja sama
+dengan baik!"
+1021005040200,円香,…………,……
+1021005040210,円香,"では、レッスンのカリキュラムについては
+お任せします","Baiklah, soal kurikulum latihannya kuserahkan padamu."
+0000000000000,プロデューサー,ああ、わかった,"Ah, baiklah."
+1021005040220,円香,……それでは,……Kalau begitu.
+1021005040230,円香,だから,Jadi
+1021005040240,円香,──────────,"──────────
+(Kamu cuma sedang ditipu)"
+info,produce_events/102100504.json,,
+Translator,Mycstea,,

@@ -1,0 +1,61 @@
+id,name,text,trans
+0000000000000,プロデューサー,──円香、他の人には普通の対応だよな,"──Madoka, kamu memperlakukan orang lain dengan normal, ya?"
+2021004110010,円香,なんですか、それ,Apa maksudnya itu?
+0000000000000,プロデューサー,"さっきスタッフさんと盛り上がってたみたいだったから
+ほら、差し入れのケーキもらった時に……","Yah, kamu sepertinya bersenang-senang dengan staf tadi. Kamu tahu, saat mereka membawakanmu sepotong kue itu..."
+2021004110020,円香,"あの中身のない雑談ですか？
+私は適当な相槌しか打っていませんが","Obrolan kosong itu?
+Aku hanya mengangguk menanggapi apa pun yang mereka katakan."
+2021004110030,円香,まあ、初対面の相手に厳しいとか非常識でしょ,"Yah, aku tidak bisa bersikap tidak ramah pada seseorang yang baru saja kutemui. Itu tidak masuk akal."
+0000000000000,プロデューサー,え…………………………,Hah...
+0000000000000,プロデューサー,"あ、ああ。そうだよな
+それはそうだ","B-Baiklah, kurasa itu benar.
+Masuk akal."
+0000000000000,円香＆プロデューサー,…………………………,……
+2021004110040,円香,……あなたの考えていること当てましょうか,...Biar kutebak apa yang kamu pikirkan.
+0000000000000,プロデューサー,えっ！？　いやいやいや,"Apa!? Bukan, bukan, sama sekali tidak."
+2021004110050,円香,…………,……
+2021004110060,円香,あなたは例外です,Kamu pengecualian.
+0000000000000,プロデューサー,例外？,Pengecualian?
+2021004110070,円香,初対面の時から、理由がありましたから,"Aku punya alasan untuk itu, sejak pertama kali kita bertemu."
+0000000000000,プロデューサー,"ううん……そうか……
+嫌われるのはそんなに得意じゃないんだけど……","Hmmm... Begitu ya...
+Aku tidak terlalu nyaman dibenci, tapi..."
+0000000000000,プロデューサー,まあ……うん,Yah... kurasa...
+0000000000000,プロデューサー,俺は円香に光るものを見出したんだから,Aku melihat sesuatu yang berkilau dalam dirimu.
+0000000000000,プロデューサー,円香がここにいてくれるなら、それでいい,"Jadi selama kamu tetap di sini, itu saja yang bisa kuminta."
+2021004110080,円香,……,……
+0000000000000,プロデューサー,でも、ちゃんと信頼してもらえるように努力するよ,Tapi ketahuilah aku akan melakukan apa yang kubisa untuk mendapatkan kepercayaanmu.
+0000000000000,プロデューサー,嫌いのままだったとしても,Bahkan jika kamu tetap tidak menyukaiku.
+2021004110090,円香,…………あ,…………Ah.
+2021004110100,円香,あなたがそれをするだけの、理由が……,Apa yang membuatmu sejauh itu untuk──...
+2021004110110,円香,私に──………………,Apakah aku benar-benar──...
+0000000000000,プロデューサー,…………？,...?
+2021004110120,円香,いえ,Tidak.
+2021004110130,円香,なんでもありません、答えないで,Bukan apa-apa. Jangan jawab.
+0000000000000,プロデューサー,……,……
+0000000000000,プロデューサー,答えてもいいかな？,Boleh aku menjawab?
+2021004110140,円香,答えないでって言ってる,Kubilang jangan.
+0000000000000,プロデューサー,言わせてくれ,Tolong izinkan aku.
+2021004110150,円香,ダメ、忘れて,"Tidak, lupakan saja."
+0000000000000,プロデューサー,そう言われてもな……,Lebih mudah diucapkan daripada dilakukan...
+2021004110160,円香,今こそ鳥頭の真価を発揮する時でしょ,Inilah saatnya otak burungmu itu bersinar.
+0000000000000,プロデューサー,とりあたまっ……,"Otak burung, ya..."
+2021004110170,円香,ダメ,Tidak.
+2021004110171,円香＆プロデューサー,………………,……
+0000000000000,プロデューサー,円香は────,"Madoka, kamu──"
+2021004110180,円香,ダメだって言ってるでしょ……！,Sudah kubilang tidak...!
+0000000000000,プロデューサー,ははは……！,Hahaha...!
+2021004110190,円香,…………！,......!
+2021004110200,円香,最悪,Menjijikkan.
+0000000000000,プロデューサー,"はは……すまんすまん
+冗談だよ","Haha, maaf soal itu.
+Aku hanya menggodamu."
+0000000000000,プロデューサー,"今日のところはやめておくけど、
+円香にもきっとわかる日が来るさ","Aku akan diam untuk saat ini, tapi cepat atau lambat aku yakin kamu akan paham."
+0000000000000,プロデューサー,だから、せめてそれまではここにいてほしい,"Jadi aku ingin kamu tetap di sini sampai hari itu tiba, setidaknya."
+2021004110210,円香,…………わかりました,...Baiklah.
+2021004110220,円香,………………,……
+2021004110230,円香,とりあえず、あなたがこの車を止めるまでね,"Aku akan tetap di sini, setidaknya sampai kamu menghentikan mobil ini."
+info,produce_events/202100411.json,,
+Translator,,,

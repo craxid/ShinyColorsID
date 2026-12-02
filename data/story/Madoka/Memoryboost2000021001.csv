@@ -1,0 +1,62 @@
+id,name,text,trans
+00000000000000,プロデューサー,うん……じゃあ、これで資料出しておくよ,"Hmm…… Kalau gitu, dokumennya kukirim ya."
+00000000000000,プロデューサー,"ごめんな、仕事の後で疲れてるのに
+立て続けに──","Maaf ya, padahal kamu capek habis latihan,
+malah pekerjaan datang bertubi-tubi──"
+20000210010010,円香,"いえ
+ついでに済ませてしまった方が効率的ですから","Tidak apa-apa.　Menyelesaikannya sekalian jauh lebih
+efisien."
+00000000000000,プロデューサー,"もう夜遅いから気を付けて帰るんだぞ
+今日はゆっくり休んでくれ","Sudah malam, hati-hati di jalan pulang ya.
+Hari ini istirahat yang cukup."
+20000210010020,円香,……,……
+20000210010030,円香,"……今日の仕事
+私ひとりでも問題なかったですよね","……Pekerjaan hari ini…
+…sebenarnya bisa kuselesaikan sendiri, kan."
+20000210010040,円香,あなたがわざわざついてくる必要はなかったのでは？,"Kamu tidak perlu repot-repot menemaniku,
+kan?"
+00000000000000,プロデューサー,ああ……,Ah……
+00000000000000,プロデューサー,"確かにそうだな
+……円香を信用していないからとかじゃなくて……","Memang benar sih.
+……Bukan berarti aku tidak percaya kamu bisa……"
+00000000000000,プロデューサー,"ただ俺が、ちゃんと現場で見ておきたいからさ
+ついていける時にはなるべくついていくよ","Aku cuma ingin melihat langsung di lapangan dengan benar.
+Selama sempat, aku ingin ikut."
+20000210010050,円香,"……過保護とかじゃないならなんでもいいですけど
+あなたの領分ですし","……Asal bukan karena terlalu protektif saja tidak apa-apa.
+Lagipula itu memang wilayah pekerjaanmu."
+00000000000000,プロデューサー,任せられることはちゃんと任せるさ,"Kalau memang kuserahkan ke kamu, aku akan benar-benar
+lepas tangan, percayalah."
+20000210010060,円香,……,……
+00000000000000,プロデューサー,"えっと……
+もし……俺のことを心配してくれてるなら、大丈夫だよ","Emm……　Ini cuma kalau-kalau saja, tapi……
+Kalau kamu mengkhawatirkanku, aku baik-baik saja kok."
+20000210010070,円香,は？,Ha?
+00000000000000,プロデューサー,"今日中に資料を出しておきたいってだけだから
+そんなに残るつもりじゃないし……","Aku cuma ingin dokumennya terkirim hari ini juga.
+Tidak ada niat lembur sampai semalam ini……"
+20000210010080,円香,"あなたが必要と思ってやってることなら
+私が何か言うことでもないのでは","Kalau kamu melakukannya karena merasa perlu,
+bukan tempatku untuk berkomentar, kurasa."
+20000210010090,円香,いい大人なんですから,Kamu kan sudah dewasa.
+00000000000000,プロデューサー,"はは、ミスター・馬車馬、とか
+また言われない程度にはするよ","Haha, akan kujaga supaya tidak sampai kamu panggil
+Tuan Kuda Penarik atau semacamnya."
+20000210010100,円香,……,……
+20000210010110,円香,"お疲れ様でした
+……失礼します","Terima kasih atas kerja kerasnya hari ini.
+……Saya permisi."
+00000000000000,プロデューサー,"──ああ、お疲れ様！
+繰り返すけど、夜遅いから気を付けて","──Ah, iya, terima kasih juga atas kerja kerasnya!
+Kuulangi lagi ya, sudah malam, hati-hati."
+20000210010120,円香,"……そのままお返しします
+そのぼんやりした頭では、何かを見落としてしまうかも","……Kata-kata itu kukembalikan padamu.
+Dengan kepala selemas itu, bisa-bisa kamu melewatkan sesuatu."
+00000000000000,プロデューサー,……ん？,……Hm?
+00000000000000,プロデューサー,……コーヒー淹れ過ぎたな……,……Kopinya kebanyakan kubuat……
+00000000000000,プロデューサー,……,……
+00000000000000,プロデューサー,んん？,Hmm?
+00000000000000,プロデューサー,（椅子に掛けてた上着にチョコバーが……）,"(Di atas jas yang kusampirkan di kursi, ada
+sebatang cokelat……)"
+info,produce_events/2000021001.json,,
+Translator,Mycstea,,

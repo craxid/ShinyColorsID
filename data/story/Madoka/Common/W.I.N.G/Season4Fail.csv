@@ -1,0 +1,32 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,Begitu ya……jadi kita tidak bisa berpartisipasi.
+7901001080010,はづき,……不参加って連絡が来たとき、\n聞き間違いかと思いました,"……Saat aku dihubungi soal tidak berpartisipasinya,
+kupikir aku salah dengar."
+7901001080020,はづき,私には、どうして彼女が参加できないのか\nちっともわかりません……！,Aku sama sekali tidak paham kenapa dia tidak bisa berpartisipasi...!
+7902001080010,社長,その気持ちはわかるが……これが結果なんだ\n受け入れるより他にあるまい,"Aku paham perasaanmu... tapi inilah
+hasilnya. Tidak ada yang bisa kita lakukan selain
+menerimanya."
+7901001080030,はづき,……私、きっとあの子のファンだったんですね\nだからこの結果が、悔しくてたまらないんです……,"……Aku pasti fansnya. Karena itu hasil ini
+membuatku sangat frustrasi……"
+0000000000000,プロデューサー,俺もです。彼女のプロデューサーである俺自身が、\n誰よりも彼女のファンでしたから,"Aku juga. Sebagai produsernya, aku adalah fans terbesarnya."
+0000000000000,プロデューサー,……社長\n俺、彼女に会いに行ってきます,"……Presiden.
+Aku akan pergi menemuinya sekarang."
+7902001080020,社長,ああ、そうするといい,"Ya, itu yang sebaiknya kamu lakukan."
+0000000000000,プロデューサー,最終審査の結果が出た\n残念だが『W.I.N.G.』には出場できない,"Hasil penilaian final sudah keluar.
+Sayangnya, kamu tidak bisa berpartisipasi di W.I.N.G."
+7021001080010,円香,え……,Eh……?
+7021001080020,円香,ああ、そうなんですね\nわかりました,"Oh, begitu ya. Baiklah."
+0000000000000,プロデューサー,……こんな結果になってしまってすまない\nだけど円香は──,……Maaf harus berakhir seperti ini. Tapi kamu sudah──
+7021001080030,円香,気を使わなくていいですよ\nショックはないので,"Tidak perlu seperti itu, aku tidak terlalu terkejut."
+7021001080040,円香,まあこんなところじゃないですか,Ini memang sebatas yang bisa kuharapkan.
+7021001080050,円香,だけど……ふふっ\nなんだかひどく中途半端に終わりましたね,"Tapi……heh……
+ini benar-benar akhir yang setengah-setengah."
+7021001080060,円香,格好悪い,Agak payah.
+0000000000000,プロデューサー,円香……,Madoka...
+7021001080070,円香,あ、そうだ,"Oh, ngomong-ngomong."
+7021001080080,円香,これ、はづきさんに返しておいてもらえます？,Bisa tolong kembalikan ini ke Hazuki-san untukku?
+0000000000000,プロデューサー,鍵？　レッスン室の……,Kunci? Yang untuk ruang latihan...?
+7021001080090,円香,もういらなくなったので,Aku tidak membutuhkannya lagi.
+7021001080100,円香,帰ります、お疲れ様でした,"Aku pulang, terima kasih untuk semuanya."
+info,produce_events/702100108.json,,
+Translator,,,

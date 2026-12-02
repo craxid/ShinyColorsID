@@ -1,0 +1,110 @@
+id,name,text,trans
+2021004020010,円香,この川沿いを？,Menyusuri sungai ini?
+0000000000000,プロデューサー,"ああ、普通に歩いてくれればいいそうだ
+特にカメラは意識しないで……","Iya, mereka bilang jalan saja seperti biasa, jangan terlalu memikirkan kamera."
+0000000000000,プロデューサー,自然体を撮りたいってことだから,Mereka bilang ingin memotretmu apa adanya.
+2021004020020,円香,わかりました,"Baik, mengerti."
+0000000000000,プロデューサー,転ばないように気を付けてくれよ,"Hati-hati jangan sampai tersandung dan jatuh, ya."
+2021004020030,円香,……言われずとも,...Tidak usah dibilang juga tahu.
+0000000000000,プロデューサー,今日はあたたかいな,"Hari ini hangat, ya."
+2021004020040,円香,……はい,...Iya.
+0000000000000,プロデューサー,緑が眩しくて、風も気持ちいい,"Pepohonannya terlihat menyilaukan, anginnya juga sejuk."
+2021004020050,円香,……そうですか,"...Oh, begitu."
+0000000000000,プロデューサー,円香はどの季節が好きとかあるか？,Kamu punya musim favorit atau semacamnya?
+2021004020060,円香,さあ……どうでしょうね,Entahlah... siapa yang tahu.
+0000000000000,プロデューサー,"……ああ、すまんすまん
+下見の最中に話していたら邪魔だよな","...Ah, maaf, maaf.
+Pasti mengganggu kalau aku terus bicara saat kamu sedang meninjau lokasi pemotretan, ya."
+2021004020070,円香,お構いなく,"Tidak apa-apa, jangan dipikirkan."
+0000000000000,プロデューサー,いいよ、円香のペースで歩いてくれ,"Tidak apa-apa, jalan saja dengan ritmemu sendiri."
+2021004020080,円香,…………,......
+2021004020090,円香,──…………,──......
+2021004020100,円香,…………,......
+0000000000000,プロデューサー,（……気持ちよさそうだな）,(...Dia terlihat santai sekali.)
+0000000000000,プロデューサー,（言葉では……言ってくれないけど）,(Tapi dia tidak mengatakannya padaku...)
+0000000000000,プロデューサー,…………,......
+0000000000000,プロデューサー,（──まだ本当の円香はつかまえられないか）,(──Aku masih belum bisa memahami Madoka yang sebenarnya.)
+2021004020110,円香,──あっ,──Ah!
+0000000000000,プロデューサー,ん？　──！！,Hm? Ah!
+0000000000000,プロデューサー,（まずい、円香が……転ぶ──！）,"(Gawat, Madoka mau... jatuh──!)"
+select,,（手を伸ばす）,"(Ulurkan
+tanganmu)"
+select,,（腕を掴む）,(Raih lengannya)
+select,,危ない！,Awas!
+2021004020120,円香,………！,...!
+0000000000000,プロデューサー,あ…………,Ah...
+0000000000000,プロデューサー,……だ、大丈夫か？,...K-Kamu tidak apa-apa?
+2021004020130,円香,"少し濡れただけです
+サンダルですし、別に","Cuma sedikit basah, itu saja.
+Aku pakai sandal, jadi bukan masalah besar."
+2021004020140,円香,それよりも……あなたの靴,"Sebaliknya, sepatumu..."
+0000000000000,プロデューサー,え？　あっ……,Eh? Aah...
+2021004020150,円香,なんであなたまで濡れているんですか,Kenapa kamu malah ikut-ikutan basah?
+0000000000000,プロデューサー,はは、つい思わず……,"Haha, aku tidak berpikir panjang..."
+0000000000000,プロデューサー,まあ乾かせば大丈夫……かな？,"Yah, kalau dikeringkan juga akan baik-baik saja... kurasa?"
+2021004020160,円香,……革靴はダメでしょ,"...Tidak mungkin, itu sepatu kulit."
+0000000000000,プロデューサー,"大丈夫大丈夫……！　
+それよりも円香だ、もうすぐ撮影も始まっちゃうしな","Akan baik-baik saja, sungguh...!
+Yang lebih penting, pemotretannya akan segera dimulai."
+0000000000000,プロデューサー,タオル探してくるから,Akan kucarikan handuk untukmu.
+0000000000000,プロデューサー,ここでちょっと待っててくれ……！,Tunggu di sini sebentar...!
+2021004020170,円香,…………,......
+2021004020180,円香,あなたもスタッフさんにサンダル借りたら？,Bagaimana kalau kamu juga meminjam sandal dari staf?
+0000000000000,プロデューサー,あ、危なかったな……,I-Itu tadi nyaris saja...
+2021004020190,円香,"……
+離して","......
+Lepaskan aku."
+0000000000000,プロデューサー,……ケガは無いか？,"...Kamu tidak terluka, kan?"
+2021004020200,円香,"あるわけないでしょ
+……転んでないんだから","Tentu saja tidak.
+...Karena aku tidak jatuh."
+2021004020210,円香,あなたのおかげで,Berkat kamu.
+0000000000000,プロデューサー,……待ってくれ、円香,"...Tunggu, Madoka."
+0000000000000,プロデューサー,"ゆっくり歩いた方がいい
+また転ぶかもしれないから、一緒に……","Lebih baik kamu jalan pelan-pelan.
+Kamu bisa tersandung lagi, jadi biar aku..."
+2021004020220,円香,"転びかけたのはすみませんでした
+でも、あなたに助けてもらうのは──","Maaf aku nyaris jatuh tadi, tapi bukan berarti aku perlu kamu selamatkan──"
+2021004020230,円香,──っ！,──!
+0000000000000,プロデューサー,うお……！！,Woh...!!
+0000000000000,プロデューサー,──あ、危なかったな,──I-Itu nyaris saja...
+2021004020240,円香,……離して,...Lepaskan aku.
+0000000000000,プロデューサー,"うん、ちゃんと立ったら離すから
+足元に気を付けて、ゆっくり……","Akan kulepaskan begitu kamu berdiri dengan benar.
+Pelan-pelan, hati-hati dengan pijakanmu..."
+2021004020250,円香,腰、掴むとか……許さない,Memegang pinggangku seperti itu... tidak bisa diterima.
+0000000000000,プロデューサー,俺もとっさだったから……ごめんな,Itu tadi spontan saja... maaf.
+2021004020260,円香,……嫌、許さない,"...Tidak, tidak bisa diterima."
+2021004020270,円香,──っ……,──......
+0000000000000,プロデューサー,"だ、大丈夫か……！？
+痛いところは……？　ほら、立って──……","K-Kamu tidak apa-apa...!?
+Ada yang sakit...? Ayo, berdiri──..."
+2021004020280,円香,"……ひとりで立てますので
+…………","...Aku bisa berdiri sendiri.
+......"
+0000000000000,プロデューサー,──あれ、円香、右の靴は？,"──Eh, Madoka, sepatu kananmu mana?"
+2021004020290,円香,……？　ん……,...? Hmm...
+0000000000000,プロデューサー,"もしかして、白いサンダルか？
+──……流されてる！　川に！","Jangan-jangan sandal putih itu?
+──...Ada yang hanyut di sungai!"
+2021004020300,円香,えっ……,Eh...
+0000000000000,プロデューサー,"──よっ……と……
+やった！　掴まえたぞ！","──Nah......!
+Berhasil! Tertangkap!"
+2021004020310,円香,ありがとう、ございます……,Terima... kasih...
+0000000000000,プロデューサー,"はは、よかった！
+可愛いサンダルだな、大事にしないと……","Haha, syukurlah! Sandalnya lucu juga, harus dijaga baik-baik..."
+2021004020320,円香,……そうですね,...Kamu benar.
+2021004020330,円香,"私のじゃないですが
+それ、スタッフさんに借りたものです","Tapi itu bukan milikku.
+Itu kupinjam dari staf."
+0000000000000,プロデューサー,スタッ……,Dari sta...
+2021004020340,円香,でも、だから……なくさないで、よかったです,Tapi justru karena itu... aku senang kita tidak kehilangannya.
+0000000000000,プロデューサー,……ああ！　そうだな！,...Iya! Aku juga!
+2021004020350,円香,"……いつまで川の中にいるんですか
+革靴、濡れてる。スラックスも",...Sampai kapan kamu berencana berdiri di sungai? Sepatu kulitmu basah kuyup. Celanamu juga.
+0000000000000,プロデューサー,"ま、まあ、ちょっと待って。ここ苔がいっぱいで
+ゆっくり歩かないと転びそ……うわっ","B-Baiklah... tunggu sebentar. Di sini banyak lumut, jadi kalau tidak jalan pelan-pelan aku akan terpeleset dan... wah!"
+2021004020360,円香,え……,Eh...
+info,produce_events/202100402.json,,
+Translator,,,

@@ -1,0 +1,68 @@
+id,name,text,trans
+0000000000000,プロデューサー,"お疲れ様
+現場はどうだった？","Kerja bagus.
+Bagaimana di lokasi tadi?"
+1021005060010,円香,"特に問題ありません
+いつも通り","Tidak ada masalah khusus.
+Seperti biasa."
+0000000000000,プロデューサー,そうか,Begitu ya.
+0000000000000,プロデューサー,"……円香を待っている間
+出会った頃のことを思い返してたんだ","……Sambil menunggumu, aku teringat saat
+kita pertama bertemu."
+1021005060020,円香,"暇だったんですね
+お待たせしてすみません","Banyak waktu luang ya.
+Maaf membuatmu menunggu."
+0000000000000,プロデューサー,はは、ほんの少しだよ,"Haha, cuma sebentar kok."
+0000000000000,プロデューサー,"……あの時、声をかけてくれて
+円香を見つけることが出来て、本当によかった","……Hari itu saat kamu menyapaku lebih dulu……
+Aku sangat senang itu membuatku menemukanmu."
+1021005060030,円香,………………,……………
+1021005060040,円香,"……あなたは変わらないですね
+あの時からずっと","……Kamu tidak berubah, ya.
+Sejak saat itu."
+1021005060050,円香,私は……────,Tapi aku……──
+1021005060060,off,瀝青に溶けた、光,Cahaya yang meleleh ke aspal.
+1021005060070,off,あの日見た空は,Langit yang kulihat hari itu
+1021005060080,off,私の瞳には、映っていなかった,tidak terpantul di mataku.
+1021005060090,off,あの日,Hari itu
+1021005060100,off,声をかけるべきではなかった────────,seharusnya aku tidak menyapamu────────
+0000000000000,プロデューサー,"……あ、しまった！
+ガソリンがなくなりそうだ……","……Ah, sial!
+Bensinnya hampir habis……"
+0000000000000,プロデューサー,"（給油しておくんだった……
+円香を送るくらいだったらギリギリ足りるか？）","(Harusnya tadi isi bensin……
+Mungkin masih cukup untuk mengantar Madoka
+pulang, barangkali?)"
+0000000000000,プロデューサー,"（途中でガソリンスタンドに寄るか
+……どうしようかな）","(Mampir ke pom bensin di tengah jalan
+……gimana ya)"
+0000000000000,プロデューサー,うーん……,Hmm……
+1021005060110,円香,私はここでも大丈夫ですが,Turun di sini juga tidak apa-apa.
+1021005060120,円香,"……ここからなら
+電車でも帰れるので",……Dari sini aku bisa pulang naik kereta.
+0000000000000,プロデューサー,"いや、でも
+傘とか持ってきてないだろう、円香","Tapi, kamu tidak bawa payung, kan, Madoka."
+1021005060130,円香,"お気遣いなく
+駅とかその辺で買えばいいだけ","Tidak usah khawatir.
+Aku bisa beli di dekat stasiun atau di mana."
+1021005060140,円香,"……ガソリンスタンド
+うちの近くにはないですから","……Pom bensin
+tidak ada di dekat rumahku, soalnya."
+0000000000000,プロデューサー,そうか……,Begitu ya……
+0000000000000,プロデューサー,……それなら、やっぱり少し寄り道をしてもいいか？,"……Kalau begitu, lebih baik kita mampir
+sebentar, boleh?"
+0000000000000,プロデューサー,"円香を乗せているんだから
+ちゃんとガソリン満タンにしておかないとな","Aku yang salah, harusnya kupastikan bensinnya penuh
+karena aku sedang mengantarmu."
+1021005060150,円香,"どちらでも構いません
+お任せします","Terserah mana pun tidak apa-apa.
+Kuserahkan padamu."
+1021005060160,円香,…………,……………
+1021005060170,off,色は、混ざり合って、黒になる,"Warna, saat bercampur, menjadi hitam."
+1021005060180,off,そこからはもう,"Dan sejak saat itu,"
+1021005060190,off,透明には、なれない,tidak akan pernah bisa menjadi bening lagi.
+1021005060200,off,この車に乗り続けていたら,"Kalau aku terus berada di mobil ini,"
+1021005060210,off,窒息して,rasanya aku akan sesak napas
+1021005060220,off,溺れて、しまいそう,dan tenggelam.
+info,produce_events/102100506.json,,
+Translator,Mycstea,,

@@ -1,0 +1,45 @@
+id,name,text,trans
+1021002010010,円香,はい,Halo.
+0000000000000,プロデューサー,"『お疲れ様、円香！
+──あのさ、焼き芋って食べるか？』","『Kerja bagus, Madoka!
+──Eh, kamu mau ubi bakar?』"
+1021002010020,円香,……,……
+1021002010030,円香,何？,Apa?
+0000000000000,プロデューサー,"今、そっちに向かっているところなんだけど、
+焼き芋の軽トラを見つけてさ……","Aku lagi dalam perjalanan ke tempatmu, tapi ada truk kecil
+penjual ubi bakar..."
+1021002010040,円香,『……この音、もしかして走ってます？』,"『……Suara itu……tunggu, kamu lagi lari?』"
+0000000000000,プロデューサー,ああ！　ちょっと追いかけてる！,"Ah! Iya, lagi kukejar!"
+1021002010050,円香,『…………』,『……』
+0000000000000,プロデューサー,"レッスン後だから小腹が減っているんじゃないかと思って
+でも、好きじゃないものを持っていってもアレだろ？","Kupikir kamu mungkin agak lapar setelah
+latihan, tapi akan canggung kalau kubawakan
+sesuatu yang tidak kamu suka, kan?"
+0000000000000,プロデューサー,だから──……！,Jadi──……!
+1021002010060,円香,『……』,『……』
+1021002010070,円香,『……焼き芋は』,『……Ubi bakar itu』
+0000000000000,プロデューサー,──！　あっ……！,──! Ah……!
+0000000000000,プロデューサー,"ま、まずい……！　画面、割れて……ないな……
+はあ……ビックリした……","A-Aduh, sial……! Layarnya……tidak retak……syukurlah……
+Hah……kaget aku……"
+1021002010080,円香,『なんの音ですか？』,『Suara apa itu?』
+0000000000000,プロデューサー,"ああ、すまん……
+今、スマホを落としてしまって","Ah, maaf……
+Barusan HP-ku jatuh."
+1021002010090,円香,"『……？
+…………………………』","『……?
+……』"
+0000000000000,プロデューサー,……円香？　おーい……？,……Madoka? Halo……?
+1021002010100,円香,『ちょっと……何……？』,『Sebentar……apa……?』
+1021002010110,円香,"『……こっちの声、
+…………聞こえますか』","『……Suaraku……
+…………bisa kedengaran?』"
+0000000000000,プロデューサー,"あ、あれ……。円香の声、聞こえてるぞ……！
+こっちの声は聞こえないか……？","H-Hah... Aku bisa dengar suaramu...!
+Kamu bisa dengar dari sisiku tidak...?"
+1021002010120,円香,『…………』,『…………』
+0000000000000,プロデューサー,おーい……！,Haloo……!
+1021002010130,円香,『…………何も』,『…………Aku tidak』
+1021002010140,円香,『何も聞こえない』,『bisa dengar apa-apa.』
+info,produce_events/102100201.json,,
+Translator,Mycstea,,
