@@ -1,8 +1,8 @@
 // ==UserScript==
-// @name         ShinyColors Panen Atlas my_page
+// @name         ShinyColors Panen Atlas
 // @namespace    craxid/ShinyColorsID
-// @version      1.1.0
-// @description  Menangkap peta frame atlas my_page versi game saat ini untuk patch ShinyColorsID. Versi 1.1: hanya data frame, satu berkas gabungan, unduhan diberi jeda agar tidak tertelan browser.
+// @version      1.2.0
+// @description  Menangkap peta frame + gambar semua atlas parts game untuk patch ShinyColorsID. Versi 1.2: filter dibuka ke semua atlas parts (bukan cuma my_page), gambar atlas ikut diunduh sebagai PNG, berkas frame dikirim ulang tiap ada atlas baru yang stabil.
 // @author       craxid
 // @match        https://shinycolors.enza.fun/*
 // @updateURL    https://hxa.my.id/ShinyColorsID/harvest.user.js
@@ -88,19 +88,44 @@
     } catch (e) {}
   }
 
-  // ---------- kumpulkan frame semua atlas my_page ----------
+  function sanitize(s) {
+    return s.replace(/[^a-zA-Z0-9]+/g, '_').replace(/^_+|_+$/g, '').slice(0, 120);
+  }
+
+  // ---------- ekspor gambar atlas sebagai PNG (sekali per atlas) ----------
+  var imagesSent = {};
+  function exportImage(key, bt) {
+    if (imagesSent[key]) return;
+    imagesSent[key] = true;
+    try {
+      var src = bt.source;
+      if (!src) return;
+      var w = bt.realWidth || bt.width;
+      var h = bt.realHeight || bt.height;
+      if (!w || !h) return;
+      var cv = document.createElement('canvas');
+      cv.width = w;
+      cv.height = h;
+      var cx = cv.getContext('2d');
+      cx.drawImage(src, 0, 0, w, h);
+      cv.toBlob(function (b) {
+        if (b) queueDownload('panen_atlas_' + sanitize(key) + '.png', b);
+      }, 'image/png');
+    } catch (e) {}
+  }
+
+  // ---------- kumpulkan frame semua atlas parts ----------
   var collected = {};   // key -> {size, frames}
   var lastCount = {};   // key -> jumlah frame terakhir
   var stableTicks = {}; // key -> berapa detik jumlahnya tidak berubah
-  var framesSent = false;
 
   function collect(aoba) {
     var btc = aoba.utils && aoba.utils.BaseTextureCache;
     var tc = aoba.utils && aoba.utils.TextureCache;
     if (!btc || !tc) return;
     Object.keys(btc).forEach(function (key) {
-      if (key.indexOf('my_page') < 0) return;
-      if (key.indexOf('parts.json') < 0 && key.indexOf('parts_pop') < 0 && key.indexOf('parts_fes') < 0) return;
+      if (key.indexOf('parts') < 0) return;
+      if (key.indexOf('.json') < 0) return;
       var bt = btc[key];
       if (!bt) return;
       var frames = {};
@@ -126,22 +151,28 @@
         stableTicks[key] = 0;
       }
       if (stableTicks[key] >= 4) {
+        var isNew = !collected[key];
         collected[key] = {
           size: { w: bt.realWidth || bt.width, h: bt.realHeight || bt.height },
           frames: frames
         };
+        if (isNew) exportImage(key, bt);
       }
     });
   }
 
+  // ---------- kirim berkas frame; kirim ulang bila ada atlas baru ----------
+  var sendCount = 0;
+  var sentKeys = 0;
   function maybeSend() {
-    if (framesSent) return;
-    var mainKey = Object.keys(collected).filter(function (k) { return k.indexOf('parts.json') >= 0; })[0];
-    if (!mainKey) return;
-    framesSent = true;
+    var n = Object.keys(collected).length;
+    if (!n || n === sentKeys) return;
+    sentKeys = n;
+    sendCount++;
+    var name = sendCount === 1 ? 'panen_frames.json' : 'panen_frames_' + sendCount + '.json';
     var payload = { atlases: collected, when: new Date().toISOString() };
-    queueDownload('panen_frames.json', new Blob([JSON.stringify(payload, null, 1)], { type: 'application/json' }));
-    badge('Data frame terunduh: panen_frames.json', 20000);
+    queueDownload(name, new Blob([JSON.stringify(payload, null, 1)], { type: 'application/json' }));
+    badge('Data frame terunduh: ' + name + ' (' + n + ' atlas)', 20000);
   }
 
   // ---------- putaran utama ----------
@@ -149,7 +180,7 @@
   var ticks = 0;
   var timer = setInterval(function () {
     ticks++;
-    if (ticks > 900) { clearInterval(timer); return; }
+    if (ticks > 1800) { clearInterval(timer); return; }
     try {
       if (!aobaCache) aobaCache = findAoba();
       if (aobaCache) {
