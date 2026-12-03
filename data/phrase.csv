@@ -3039,7 +3039,7 @@ filter.categories.idolState,アイドルの状態,Status Idol
 filter.texts.idolState.foil,フォイル化\nあり,Ada\nFoil
 filter.texts.idolState.canAwake,メモリー\nブーストあり,Bisa\nMemory Boost
 characterAlbum.commu.awakeCommunicationReleasedConditionText,%{name}のメモリーブースト達成報酬で解放,Terbuka lewat hadiah pencapaian Memory Boost %{name}
-characterAlbum.costumeDisplay.plain,私服衣装,Kostum Harian
+characterAlbum.costumeDisplay.plain,私服衣装,Shifuku Ishou
 characterAlbum.costumeDisplay.concert,ライブ衣装,Kostum Live
 characterAlbum.costumeDisplay.expansion,特別衣装,Kostum Spesial
 common.growthSkill.conditionSeparator,\[Lv.条件:(.*)\]$,\[Syarat Lv.:(.*)\]$
@@ -3098,10 +3098,10 @@ gasha.whisperVoiceIdolGetPop.title,ささやきボイス付きアイドル加入
 gasha.whisperVoiceIdolGetPop.text,%{idolName}\nが加入したため\n%{title}\nが解放されました\n\nサポートアイドル詳細で再生が可能です,%{idolName}\nsudah bergabung\nsehingga %{title}\ntelah terbuka.\n\nBisa diputar di detail Idol Pendukung.
 header.awakeIdolList,メモリーブーストアイドル選択,Pilih Idol untuk Memory Boost
 header.awakeIdolDetail,メモリーブースト,Memory Boost
-homeDeck.illustDescriptionLabelText.plain,私服衣装,Kostum Harian
+homeDeck.illustDescriptionLabelText.plain,私服衣装,Shifuku Ishou
 homeDeck.illustDescriptionLabelText.concert,ライブ衣装,Kostum Live
 homeDeck.illustDescriptionLabelText.idol_illust,特別イラスト  %{stage}/%{maxStage},Ilustrasi Spesial %{stage}/%{maxStage}
-homeDeck.illustDescriptionLabelText.picture_motion_plain,私服衣装,Kostum Harian
+homeDeck.illustDescriptionLabelText.picture_motion_plain,私服衣装,Shifuku Ishou
 homeDeck.illustDescriptionLabelText.picture_motion_concert,ライブ衣装,Kostum Live
 homeDeck.illustDescriptionLabelText.awake_concert,メモリースタイル,Memory Style
 supportIdolDetail.IllustReleaseOpenConditionDialog.title,特別イラスト公開,Buka Ilustrasi Spesial
