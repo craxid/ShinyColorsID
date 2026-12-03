@@ -1,4 +1,4 @@
-text,trans,type
+text,Text,type
 サポートアイドルをトレーニングしよう,Latih seorang Idol Pendukung,text
 放課後クライマックスガールズ のメンバーを全員入れたデッキでフェスアイドルを誕生させよう,Ciptakan Idol Fes dengan semua anggota Hokago Climax Girls dalam satu sesi,text
 フェスをプレイしよう,Mainkan Fes,text
@@ -472,202 +472,202 @@ $nameを含めた編成で営業を$num回しよう,Buat $1 menyelesaikan $2 Pek
 $nameをプロデュースして、$noun400以上のフェスアイドルにしよう,Produksi $1 dengan $2 400 atau lebih,exp
 $nameをプロデュースしてW.I.N.G.決勝に進出しよう,Menangkan Semifinal W.I.N.G. dengan $1,exp
 $nameをプロデュースして$num万人のファン数を獲得しよう,"Dapatkan $20,000 penggemar dengan $1",exp
-２８３プロのヒナ,Anak Baru 283Pro,note
-克服の特訓,Latihan Khusus Mengatasi Diri,note
-金色の元気いっぱいガール,Gadis Ceria Bagai Emas,note
-淡雪の戯れ,Bermain dengan Salju yang Turun,note
-冬街イルミネート,Jalanan Musim Dingin yang Bercahaya,note
-落下予測地点,Titik Perkiraan Jatuh,note
-魔法の階段を上って……,Menaiki Tangga Ajaib...,note
-白いツバサ,Sayap Putih,note
-手作りの心遣い,Ketulusan Buatan Tangan,note
-遊び疲れて……,Lelah Bermain...,note
-柔らかな微笑み,Senyum Lembut,note
-乙女と交わすTrick,Gadis dan Triknya yang Saling Terjalin,note
-日を食んで、夜を啜って,"Makan Siang Hari, Menyesap Malam",note
-指先の煌めき,Ujung Jari yang Berkilau,note
-天然色ピクニック,Piknik Penuh Warna,note
-閑話,Obrolan,note
-花結びゆくゆく,Roset dalam Perjalanan,note
-和泉流・書道心得,Kaligrafi Gaya Izumi,note
-気になる！？染めちゃう！？,Gimana!? Diwarnai Nggak!?,note
-頬を照らすのは,Kilau di Pipimu,note
-by to illuminate,by to illuminate,note
-RPGのススメ,Reli RPG,note
-アイドルのたまご,Idol dalam Proses,note
-アイドルロード,Idol Road,note
-アルティメットマーメイド,Putri Duyung Terhebat,note
-お揃いスナップ,Jepretan Serasi,note
-キネマ・リリックで夢見て,Lirik yang Diimpikan di Bioskop,note
-く ら く ら,Pusing Pusing,note
-ぐうぜんBOOKS,BOOKS yang Kebetulan,note
-ゴースト・サイド！,Sisi Hantu!,note
-さかさま世界,Dunia Terbalik,note
-しじまに華ひととき,Bunga Sesaat,note
-スタァライトショウタイム,Waktu Pertunjukan Cahaya Bintang,note
-スプラッシュビート,Splash Beat,note
-ソラを跳ね,Terjun ke Langit,note
-チエルアルコは流星の,Meteor Ĉielarko,note
-ちょっとあげる～,Kuberi Sedikit～,note
-てへっ♪,Tehe♪,note
-と～りゃんせ！,Toryanse!,note
-トリッキーナイト,Malam Penuh Trik,note
-ナチュラルモード,Mode Alami,note
-は～と♡に火をつけて,Nyalakan Apiku,note
-はじけてスマイル,Senyum Merekah,note
-バス・タイムの気分で,Suasana Waktu Mandi,note
-ばってん長崎恋岬,"Pokoknya, Tanjung Cinta Nagasaki",note
-プレゼン・バトン！,Tongkat Presentasi!,note
-ほわっとスマイル,Senyum Sejuk,note
-マフラー直して、心は解けて,"Betulkan Syalmu, Lelehkan Hatiku",note
-左選んで～！,Pilih Kiri～!,note
-秋、どがんね～？,"Musim Gugur, Apa Kabarmu?",note
-摩的・アンチテーゼ,Antitesis ala Mami,note
-パープル・ミラージュ,Mirage Ungu,note
-裏腹あまのじゃく,Iblis Pembangkang,note
-夕つ方まみみチック,Senja ala Mamimi,note
-そのまみみ無気力につき,Tentang Kelesuan Mamimi,note
-闇鍋上等,Hot Pot Patungan Kelas Satu,note
-カラフルポップMIX,Pop MIX Penuh Warna,note
-イン・ザ・ピンク,Dalam Merah Muda,note
-街角フラワーガーデン,Taman Bunga di Sudut Jalan,note
-咲耶と摩美々のぶらり旅,Perjalanan Tanpa Tujuan Sakuya & Mamimi,note
-それなら目をつぶりましょう,"Kalau Begitu, Pejamkan Matamu",note
-カラフルメタモルフォーゼ,Metamorfosis Penuh Warna,note
-雨色、上機嫌,Suasana Hati Cerah di Tengah Hujan,note
+２８３プロのヒナ,2 8 3 Puro No Hina,note
+克服の特訓,Kokufuku No Tokkun,note
+金色の元気いっぱいガール,Kin'iro No Genki Ippai Gaaru,note
+淡雪の戯れ,Awayuki No Tawamure,note
+冬街イルミネート,Fuyu Machi Irumineeto,note
+落下予測地点,Rakka Yosoku Chiten,note
+魔法の階段を上って……,Mahou No Kaidan Wo Atsu Te … …,note
+白いツバサ,Shiroi Tsubasa,note
+手作りの心遣い,Tezukuri No Kokorozukai,note
+遊び疲れて……,Asobi Tsukare Te … …,note
+柔らかな微笑み,Yawara Kana Hohoemi,note
+乙女と交わすTrick,Otome To Majiwa Su Trick,note
+日を食んで、夜を啜って,"Nichi Wo Han De , Yoru Wo Setsu Tte",note
+指先の煌めき,Yubisaki No Kou Meki,note
+天然色ピクニック,Tennen Iro Pikunikku,note
+閑話,Kanwa,note
+花結びゆくゆく,Hana Musubi Yukuyuku,note
+和泉流・書道心得,Izumi Ryuu ・ Shodou Kokoroe,note
+気になる！？染めちゃう！？,Kini Naru ! ？ Some Chau ! ？,note
+頬を照らすのは,Hoo Wo Tera Sunoha,note
+by to illuminate,By to illuminate,note
+RPGのススメ,Rpg No Susume,note
+アイドルのたまご,Aidoru Notamago,note
+アイドルロード,Aidoruroodo,note
+アルティメットマーメイド,Aruteimettomaameido,note
+お揃いスナップ,O Soroi Sunappu,note
+キネマ・リリックで夢見て,Kinema・ririkku De Yumemi Te,note
+く ら く ら,Ku   Ra   Ku   Ra,note
+ぐうぜんBOOKS,Guuzen Books,note
+ゴースト・サイド！,Goosuto・saido !,note
+さかさま世界,Sakasama Sekai,note
+しじまに華ひととき,Shijimani Hana Hitotoki,note
+スタァライトショウタイム,Sutaaraitoshoutaimu,note
+スプラッシュビート,Supurasshubiito,note
+ソラを跳ね,Sora Wo Hane,note
+チエルアルコは流星の,Chieruaruko Ha Ryuusei No,note
+ちょっとあげる～,Chottoageru ~,note
+てへっ♪,Tehetsu ♪,note
+と～りゃんせ！,To ~ Ryanse !,note
+トリッキーナイト,Torikkiinaito,note
+ナチュラルモード,Nachurarumoodo,note
+は～と♡に火をつけて,Ha ~ To ♡ Ni Hi Wotsukete,note
+はじけてスマイル,Hajikete Sumairu,note
+バス・タイムの気分で,Basu・taimu No Kibun De,note
+ばってん長崎恋岬,Batten Nagasaki Koi Misaki,note
+プレゼン・バトン！,Purezen・baton !,note
+ほわっとスマイル,Howatto Sumairu,note
+マフラー直して、心は解けて,"Mafuraa Naoshi Te , Kokoroha Toke Te",note
+左選んで～！,Hidari Eran De ~ !,note
+秋、どがんね～？,"Aki , Doganne ~ ？",note
+摩的・アンチテーゼ,Ma Teki ・anchiteeze,note
+パープル・ミラージュ,Paapuru・miraaju,note
+裏腹あまのじゃく,Urahara Amanojaku,note
+夕つ方まみみチック,Yuu Tsu Hou Mamimi Chikku,note
+そのまみみ無気力につき,Sonomamimi Mukiryoku Nitsuki,note
+闇鍋上等,Yaminabe Joutou,note
+カラフルポップMIX,Karafurupoppu Mix,note
+イン・ザ・ピンク,In・za・pinku,note
+街角フラワーガーデン,Machikado Furawaagaaden,note
+咲耶と摩美々のぶらり旅,Sakuya To Mami (kurikaesi) Noburari Tabi,note
+それなら目をつぶりましょう,Sorenara Me Wotsuburimashou,note
+カラフルメタモルフォーゼ,Karafurumetamorufooze,note
+雨色、上機嫌,"Ame Iro , Joukigen",note
 お願い、ただの少女がいい,"Tolong, Gadis Biasa Saja",note
-等身大のレイニーデイ,Hari Hujan yang Realistis,note
-賑やか四畳半,Kamar 4½ Tatami yang Meriah,note
-霧・音・燦・燦,Suara・Kiriko・yang・Ceria,note
-包・帯・組・曲,Per・ban・Balut・Melodi,note
-白・白・白・祈,Doa・Cahaya・Putih・Murni,note
-雨・雨・電・電,Hujan・Hujan・Dering・Dering,note
-我・思・君・思,Pikiranku・Pikiranmu,note
-第２形態アーマードタイプ,Bentuk ke-2 Tipe Berzirah,note
-新装備・バブルバスター！,"Peralatan Baru, Bubble Buster!",note
-潮騒のシーショア,Suara Pesisir Pantai,note
-エクストリーム・ブレイク！,Extreme Break!,note
-デコって！ハッピークッキー,Dekorasi! Kue Kering Bahagia,note
-ヒーローインザパーク,Pahlawan di Taman,note
-放課後スノーガールズ！,Gadis Salju HO-KA-GO!,note
-ちょこ色×きらきらロマン,Romansa Cokelat×Berkilau,note
-桜餅マスター……？,Master Mochi Sakura...?,note
-迷走チョコロード,Tersesat dari Jalan Cokelat,note
-ぐるもこ・まふ×２,Syal Lembut dan Halus x2,note
-茜色セレンディピティ,Kebetulan Indah Berwarna Musim Gugur,note
-３名様極楽旅行記,Perjalanan ke Surga untuk 3 Orang,note
-晴れ待ちのひと時,Menanti Matahari Bersinar,note
-杜野凛世の印象派,Impresionisme Rinze Morino,note
-凛世花伝,Rinze yang Berbunga,note
-水色感情,Perasaan Biru Muda,note
-想ひいろは,ABC-nya Cinta,note
-凛凛、凛世,Rinze yang Tegas,note
-微熱風鈴,Lonceng Angin Demam Ringan,note
-ふらここのうた,Lagu Ayunan,note
-階段式純情昇降機,Naik Lift Kepolosan,note
-凛世夕町物語,Kisah Kota Senja Rinze,note
-常夏CLIMAX,CLIMAX Musim Panas yang Abadi,note
-百色ふぉとぐらふ,Fotografi Seratus Warna,note
-メイドインナツハ,Maid di Natsuha,note
-ストイックトレーニング,Latihan Tabah,note
-#ナッツ・チョコジェリー,#Nuts・ChocoJelly,note
-虹待ちレインドロップ,Rintik Hujan Menanti Pelangi,note
-スタンド・バイ,Stand By,note
-楽園に背く,Menentang Surga,note
-ゆらゆらアクアリウム,Akuarium Bergoyang,note
-甜花ちゃんといっしょ☆,Bersama Tenka☆,note
+等身大のレイニーデイ,Toushindai No Reiniidei,note
+賑やか四畳半,Nigiyaka Yojouhan,note
+霧・音・燦・燦,Kiri ・ Oto ・ San ・ San,note
+包・帯・組・曲,Tsutsumi ・ Obi ・ Kumi ・ Kyoku,note
+白・白・白・祈,Shiro ・ Shiro ・ Shiro ・ Rei,note
+雨・雨・電・電,Ame ・ Ame ・ Den ・ Den,note
+我・思・君・思,Ware ・ Omoi ・ Kun ・ Omoi,note
+第２形態アーマードタイプ,Daini Keitai Aamaadotaipu,note
+新装備・バブルバスター！,Shinsou Bi ・baburubasutaa !,note
+潮騒のシーショア,Shiosai No Shiishoa,note
+エクストリーム・ブレイク！,Ekusutoriimu・bureiku !,note
+デコって！ハッピークッキー,Deko Tte ! Happiikukkii,note
+ヒーローインザパーク,Hiirooinzapaaku,note
+放課後スノーガールズ！,Houkago Sunoogaaruzu !,note
+ちょこ色×きらきらロマン,Choko Iro X Kirakira Roman,note
+桜餅マスター……？,Sakuramochi Masutaa … … ？,note
+迷走チョコロード,Meisou Chokoroodo,note
+ぐるもこ・まふ×２,Gurumoko ・ Mafu X 2,note
+茜色セレンディピティ,Akaneiro Serendipitei,note
+３名様極楽旅行記,3 Meisama Gokuraku Ryokouki,note
+晴れ待ちのひと時,Hare Machi Nohito Toki,note
+杜野凛世の印象派,Mori No Rin Yono Inshouha,note
+凛世花伝,Rin Yo Kaden,note
+水色感情,Mizuiro Kanjou,note
+想ひいろは,Omohi Iroha,note
+凛凛、凛世,"Rin Rin , Rin Yo",note
+微熱風鈴,Binetsu Fuurin,note
+ふらここのうた,Furakokonouta,note
+階段式純情昇降機,Kaidan Shiki Junjou Shoukou Ki,note
+凛世夕町物語,Rin Yo Yuu Machi Monogatari,note
+常夏CLIMAX,Tokonatsu Climax,note
+百色ふぉとぐらふ,Hyaku Iro Fotogurafu,note
+メイドインナツハ,Meidoinnatsuha,note
+ストイックトレーニング,Sutoikkutoreeningu,note
+#ナッツ・チョコジェリー,# Nattsu・chokojierii,note
+虹待ちレインドロップ,Niji Machi Reindoroppu,note
+スタンド・バイ,Sutando・bai,note
+楽園に背く,Rakuen Ni Somuku,note
+ゆらゆらアクアリウム,Yurayura Akuariumu,note
+甜花ちゃんといっしょ☆,Ten Hana Chantoissho ☆,note
 幸せのりんご飴,Apel Permen Kebahagiaan,note
-まだ……寝ないから……,Masih Belum Mau Bangun...,note
-秘密のがんばり,Ketahanan Rahasia,note
-光の想い出,Kenangan Cahaya,note
-シンメトリー・プールサイド,Tepi Kolam Simetris,note
-お日様染めのマリーナ,Marina Berwarna Matahari,note
-マイ・ピュア・ロマンス,Romansaku yang Murni,note
-シークレット・ヒロイン,Heroine Rahasia,note
-サマーハニー・シーズン,Musim Madu Musim Panas,note
-はるかぜまち、1番地,"Jalan Angin Musim Semi, Nomor 1",note
-ハッピー・アイ・スクリーム,Happy I Scream,note
-マイフェイバリット,Favoritku,note
-一夏一刻物語,Satu Kisah Musim Panas,note
-よそゆき顔のセレナーデ,Serenade Tampilan Resmi,note
-ワン・モア・フラワリング,Satu Mekar Lagi,note
-夏、イエー,"Musim Panas, Hore",note
-先生のお時間,Waktu Guru,note
-ブルーミングハート,Hati yang Berbunga,note
-こころに恋,Cinta di Hati,note
-かしゃーんとがらがら,Gemeretak dan Kerincing,note
-腹が減っては遊びはできぬ,Jangan Bermain Saat Perut Kosong,note
-オ♡フ♡レ♡コ,Off♡The♡Record,note
-ザ・冬優子イズム,Fuyukoisme,note
-水×天カイヤナイト,Langit Air×Kyanite,note
-スパイシーベリィデコレイト,Dekorasi Berry Pedas,note
-なるんじゃん？,Bukankah Seharusnya Begitu?,note
-おかえり、ギター,"Selamat Datang Kembali, Gitar",note
-がんばれ！ ノロマ号,Semoga Beruntung! Si Lamban,note
-かっとばし党の逆襲,Serangan Balik Knock-Out,note
-殴打、その他の夢について,"Tentang Memukul, dan Mimpi Orang Lain",note
-游魚,Ikan Berenang,note
-ポシェットの中には,Di Dalam Pochette,note
-はれのひ喫茶店,Kafe Hari Cerah,note
-パーティーのやくそく,Pesta Janji Kita,note
-思い出にもならない,Itu Takkan Jadi Kenangan,note
-傍白のあいだ,Di Antara Bisikan,note
-きせつはアイスクリン,Es Krim Musiman,note
-しかえし優等生,Siswa Teladan Langganan,note
-間違いそうだ,Sepertinya Ada Kesalahan,note
-海と太陽のプロメッサ,Promessa Matahari dan Laut,note
-く　ら　く　ら,P u s i n g P u s i n g,note
-プレゼントなら両手いっぱい,Banyak Hadiah di Tanganku,note
-十二月短篇,Kisah Desember,note
-秋空と紅葉,Langit Musim Gugur dan Dedaunan,note
-途方もない午後,Sore yang Luar Biasa,note
-チョコレー党、起立！,"Pecinta Cokelat, Berkumpul!",note
+まだ……寝ないから……,Mada … … Nena Ikara … …,note
+秘密のがんばり,Himitsu Noganbari,note
+光の想い出,Hikari No Omoide,note
+シンメトリー・プールサイド,Shinmetorii・puurusaido,note
+お日様染めのマリーナ,O Nichi Sama Some No Mariina,note
+マイ・ピュア・ロマンス,Mai・pyua・romansu,note
+シークレット・ヒロイン,Shiikuretto・hiroin,note
+サマーハニー・シーズン,Samaahanii・shiizun,note
+はるかぜまち、1番地,"Harukazemachi , 1 Banchi",note
+ハッピー・アイ・スクリーム,Happii・ai・sukuriimu,note
+マイフェイバリット,Maifeibaritto,note
+一夏一刻物語,Hitonatsu Ikkoku Monogatari,note
+よそゆき顔のセレナーデ,Yosoyuki Kao No Serenaade,note
+ワン・モア・フラワリング,Wan・moa・furawaringu,note
+夏、イエー,"Natsu , Iee",note
+先生のお時間,Sensei Noo Jikan,note
+ブルーミングハート,Buruuminguhaato,note
+こころに恋,Kokoroni Koi,note
+かしゃーんとがらがら,Kashaantogaragara,note
+腹が減っては遊びはできぬ,Hara Ga Hetsu Teha Asobi Hadekinu,note
+オ♡フ♡レ♡コ,O ♡ Fu ♡ Re ♡ Ko,note
+ザ・冬優子イズム,Za・ Fuyu Yuuko Izumu,note
+水×天カイヤナイト,Mizu X Ten Kaiyanaito,note
+スパイシーベリィデコレイト,Supaishiiberiidekoreito,note
+なるんじゃん？,Narunjan ？,note
+おかえり、ギター,"Okaeri , Gitaa",note
+がんばれ！ ノロマ号,Ganbare !   Noroma Gou,note
+かっとばし党の逆襲,Kattobashi Tou No Gyakushuu,note
+殴打、その他の夢について,"Ouda , Sono Hokano Yume Nitsuite",note
+游魚,Yuugyo,note
+ポシェットの中には,Poshietto No Nakani Ha,note
+はれのひ喫茶店,Harenohi Kissaten,note
+パーティーのやくそく,Paateii Noyakusoku,note
+思い出にもならない,Omoide Nimonaranai,note
+傍白のあいだ,Bouhaku Noaida,note
+きせつはアイスクリン,Kisetsuha Aisukurin,note
+しかえし優等生,Shikaeshi Yuutousei,note
+間違いそうだ,Machigai Souda,note
+海と太陽のプロメッサ,Umi To Taiyou No Puromessa,note
+く　ら　く　ら,Ku   Ra   Ku   Ra,note
+プレゼントなら両手いっぱい,Purezento Nara Ryoute Ippai,note
+十二月短篇,Juunigatsu Tanpen,note
+秋空と紅葉,Akizora To Kouyou,note
+途方もない午後,Tohou Monai Gogo,note
+チョコレー党、起立！,"Chokoree Tou , Kiritsu !",note
 カラカラカラ,"Gemeretak, Gemeretak, Kian Keras",note
 ギンコ・ビローバ,Ginkgo Biloba,note
 てのひらの答え,Jawaban Telapak Tangan,note
-♡まっクろはムウサぎ♡,♡Kelinci Hamster Hitam Pekat♡,note
-二律背反sweet,Antinomi Manis,note
-あのねが言える場所,"Tempat Aku Bisa Bilang ""Hei""",note
-小さな夜のトロイメライ,Malam Kecil Traumerei,note
-つよがりのためのララバイ,Nina Bobo untuk Keberanian,note
-かわいいひと,Orang yang Imut,note
-お試し／みつゴコロ,Uji Coba/Hati yang Tersembunyi,note
-ジャンプ！スタッグ！！！,Lompat! Rusa Jantan!!!,note
-ダウト,Keraguan,note
-カラメル,Karamel,note
+♡まっクろはムウサぎ♡,♡ Matsu Ku Roha Muusa Gi ♡,note
+二律背反sweet,Niritsu Haihan Sweet,note
+あのねが言える場所,Anonega Ie Ru Basho,note
+小さな夜のトロイメライ,Chiisa Na Yoru No Toroimerai,note
+つよがりのためのララバイ,Tsuyogarinotameno Rarabai,note
+かわいいひと,Kawaiihito,note
+お試し／みつゴコロ,O Tameshi / Mitsu Gokoro,note
+ジャンプ！スタッグ！！！,Janpu ! Sutaggu ! ! !,note
+ダウト,Dauto,note
+カラメル,Karameru,note
 ピトス・エルピス,Pithos Elpis,note
 オイサラバエル,"Selamat Tinggal, Masa Tua",note
 バグ・ル,Bug-ly,note
-キン・コン,Momen-Saat Ini,note
-フリークス・アリー,Gang Para Aneh,note
-ジャンク・ション,Junk-tion,note
-10個、光,"10, Cahaya",note
-まわるものについて,Hal-hal yang Berputar-putar,note
-国道沿いに、憶光年,"Di Tepi Jalan Raya, Tahun Cahaya",note
-あてもなく、風,"Tujuan yang Tak Tertulis, Bersama Angin",note
-雪あたりの季節,Sekitar Musim Dingin,note
-秘密のだらだらタイム,Waktu Santai Rahasia,note
-シンメトリー・プールサイド,Tepi Kolam Simetris,note
-氷上バンビーナ,Bambina di Atas Es,note
-ストライク狙って,Bidik Strike,note
+キン・コン,Kin・kon,note
+フリークス・アリー,Furiikusu・arii,note
+ジャンク・ション,Janku・shon,note
+10個、光,"10 Ko , Hikari",note
+まわるものについて,Mawarumononitsuite,note
+国道沿いに、憶光年,"Kokudouzoi Ini , Oku Kounen",note
+あてもなく、風,"Atemonaku , Kaze",note
+雪あたりの季節,Yuki Atarino Kisetsu,note
+秘密のだらだらタイム,Himitsu Nodaradara Taimu,note
+シンメトリー・プールサイド,Shinmetorii・puurusaido,note
+氷上バンビーナ,Hikami Banbiina,note
+ストライク狙って,Sutoraiku Neratsu Te,note
 事務所。静寂。大輪の華,Kantor. Keheningan. Bunga Besar yang Cemerlang,note
-好きなものはなんですか？,Apa yang Kamu Suka?,note
-四夜一夜物語,Kisah Empat Malam dan Satu Malam,note
-バス・タイムの気分で,Suasana Waktu Mandi,note
-甜ing Room,Ruang Ten,note
-きみは相棒,Kamu Rekan Andalanku,note
-甜der Dream Show,Pertunjukan Mimpi Ten-der,note
-雨に祝福,Diberkati oleh Hujan,note
-♡コメディ,♡Komedi,note
-ノー・ライフ,No Life,note
-鏡界フィクションレイン,"Dunia Cermin, Hujan Fiksi",note
-Good-bye ラブレター,"Selamat Tinggal, Surat Cinta",note
-砂糖づけ・ビターエンド,"Manis Gula, Akhir yang Pahit",note
-はり・はり,Kubah Kaca,note
-空と青とアイツ,"Langit, Biru, dan Kamu",note
-不機嫌なテーマパーク,Taman Hiburan yang Cemberut,note
-ムーンライト・ガーデン,Taman Cahaya Bulan,note
-とキどき間氷期,Interglasial Sesekali,note
+好きなものはなんですか？,Suki Namonohanandesuka ？,note
+四夜一夜物語,Shi Yoru Ichiya Monogatari,note
+バス・タイムの気分で,Basu・taimu No Kibun De,note
+甜ing Room,Ten Ing room,note
+きみは相棒,Kimiha Aibou,note
+甜der Dream Show,Ten Der dream show,note
+雨に祝福,Ame Ni Shukufuku,note
+♡コメディ,♡ Komedi,note
+ノー・ライフ,Noo・raifu,note
+鏡界フィクションレイン,Kagami Kai Fikushonrein,note
+Good-bye ラブレター,Good-bye  Raburetaa,note
+砂糖づけ・ビターエンド,Satou Zuke ・bitaaendo,note
+はり・はり,Hari ・ Hari,note
+空と青とアイツ,Sora To Ao To Aitsu,note
+不機嫌なテーマパーク,Fukigen Na Teemapaaku,note
+ムーンライト・ガーデン,Muunraito・gaaden,note
+とキどき間氷期,To Ki Doki Kanpyouki,note
 最終週のエントリーライブを成功させる,Selesaikan Entry Live Minggu Terakhir,exp
 "シーズン2中にファン数を20,000人獲得する","Dapatkan 20,000 penggemar selama Musim 2",exp
 "シーズン3中にファン数を250,000人獲得する","Dapatkan 250,000 penggemar selama Musim 3",exp
