@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         ShinyColorsID
 // @namespace    craxid/ShinyColorsID
-// @version      0.21.4-id.21
+// @version      0.21.4-id.22
 // @description  Patch Bahasa Indonesia untuk THE IDOLM@STER Shiny Colors. Berdasarkan ShinyColorsEng oleh biuuu & snowyivu.
 // @icon         https://shinycolors.enza.fun/icon_192x192.png
 // @author       biuuu, snowyivu, CraXID
