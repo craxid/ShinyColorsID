@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         ShinyColors Panen Atlas my_page
 // @namespace    craxid/ShinyColorsID
-// @version      1.2.0
-// @description  Menangkap peta frame + gambar semua atlas parts game untuk patch ShinyColorsID. Versi 1.2: filter dibuka ke semua atlas parts (bukan cuma my_page), gambar atlas ikut diunduh sebagai PNG, berkas frame dikirim ulang tiap ada atlas baru yang stabil.
+// @version      1.2.1
+// @description  Menangkap peta frame + gambar semua atlas parts game untuk patch ShinyColorsID. Versi 1.2.1: tambah lencana status diagnostik di layar (require/aoba/atlas/unduhan) supaya titik macetnya kelihatan. Versi 1.2: filter dibuka ke semua atlas parts (bukan cuma my_page), gambar atlas ikut diunduh sebagai PNG, berkas frame dikirim ulang tiap ada atlas baru yang stabil.
 // @author       craxid
 // @match        https://shinycolors.enza.fun/*
 // @updateURL    https://hxa.my.id/ShinyColorsID/harvest.user.js
@@ -71,9 +71,11 @@
     setTimeout(function () { dlBusy = false; pumpQueue(); }, 1200);
   }
   function queueDownload(name, blob) {
+    dlTotal++;
     dlQueue.push({ name: name, blob: blob });
     pumpQueue();
   }
+  var dlTotal = 0;
 
   function badge(text, lama) {
     try {
@@ -175,6 +177,27 @@
     badge('Data frame terunduh: ' + name + ' (' + n + ' atlas)', 20000);
   }
 
+  // ---------- lencana status diagnostik (selalu tampil selama skrip jalan) ----------
+  var lastStatus = '';
+  function statusBadge() {
+    var n = Object.keys(collected).length;
+    var txt = 'Panen v1.2.1 | require: ' + (_require ? 'OK' : 'belum') +
+      ' | aoba: ' + (aobaCache ? 'OK' : 'belum') +
+      ' | atlas: ' + n + ' | unduhan: ' + dlTotal;
+    if (txt === lastStatus) return;
+    try {
+      var d = document.getElementById('panen-status');
+      if (!d) {
+        d = document.createElement('div');
+        d.id = 'panen-status';
+        d.style.cssText = 'position:fixed;bottom:8px;left:50%;transform:translateX(-50%);z-index:999999;background:#222;color:#7dff8a;font-size:13px;padding:6px 10px;border-radius:8px;font-family:monospace;white-space:nowrap;';
+        document.documentElement.appendChild(d);
+      }
+      d.textContent = txt;
+      lastStatus = txt;
+    } catch (e) {}
+  }
+
   // ---------- putaran utama ----------
   var aobaCache = null;
   var ticks = 0;
@@ -187,6 +210,7 @@
         collect(aobaCache);
         maybeSend();
       }
+      statusBadge();
     } catch (e) {}
   }, 1000);
 })();
