@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         ShinyColors Panen Atlas
+// @name         ShinyColors Panen Atlas my_page
 // @namespace    craxid/ShinyColorsID
 // @version      1.2.0
 // @description  Menangkap peta frame + gambar semua atlas parts game untuk patch ShinyColorsID. Versi 1.2: filter dibuka ke semua atlas parts (bukan cuma my_page), gambar atlas ikut diunduh sebagai PNG, berkas frame dikirim ulang tiap ada atlas baru yang stabil.
