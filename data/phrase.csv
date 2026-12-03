@@ -1041,7 +1041,7 @@ idolDetail.skill.level,Lv.%{level},Lv. %{level}
 idolDetail.supportParameter.maxLevel,/%{level},/%{level}
 idolDetail.profile.height,%{height}cm,%{height}cm
 idolDetail.profile.weight,%{weight}kg,%{weight}kg
-idolDetail.profile.bloodType,%{bloodType}型,Golongan darah %{bloodType}
+idolDetail.profile.bloodType,%{bloodType}型,%{bloodType}
 idolDetail.profile.figure,%{bust}/%{waist}/%{hip},%{bust}/%{waist}/%{hip}
 idolDetail.totalFan.fan,%{fan}人,%{fan} orang
 idolDetail.produceDeck.lastFan,%{fan}人,%{fan} orang
