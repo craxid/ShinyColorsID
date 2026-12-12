@@ -1,0 +1,110 @@
+id,name,text,trans
+0000000000000,off,『強く願う夢ならば』,"""Kalau mimpi yang sangat diinginkan"""
+0000000000000,off,『鐘が鳴っても、醒めたりしない──』,"""Walau lonceng berbunyi, tidak akan terbangun--"""
+2013007010010,夏葉,んん…………,Ng...
+2013007010020,夏葉,…………,......
+2013007010030,夏葉,……うーん……,...Hmm...
+2013007010040,夏葉,…………,......
+2013007010050,夏葉,……あら……カトレア,...Oh... Cattleya.
+2013007010060,夏葉,おはよう……,Selamat pagi...
+2013007010070,夏葉,何か……夢を見ていたような気がするの……,Rasanya aku... bermimpi sesuatu...
+2013007010080,夏葉,ふふ……いま……何時かしら……,Fufu... sekarang... jam berapa ya...
+2013007010090,夏葉,…………！,......!
+2013007010100,夏葉,あと少しでプロデューサーが迎えに来ちゃうじゃない！,Sebentar lagi Produser datang menjemput!
+2013007010110,夏葉,──な、なんとか間に合いそうね……,--H-hampir tepat waktu ya...
+2013007010120,夏葉,"カトレア……
+アナタのご飯だけは忘れちゃいけないわね","Cattleya...
+Makananmu saja tidak boleh kulupakan."
+2013007010130,夏葉,"うふふっ
+わかっているわよ","Ufufu.
+Aku tahu kok."
+2013007010140,夏葉,今、用意するわね！,Sekarang kusiapkan ya!
+0000000000000,プロデューサー,──もしもし、夏葉？,"--Halo, Natsuha?"
+2013007010150,夏葉,プロデューサー……！,Produser...!
+0000000000000,プロデューサー,おはよう、夏葉,"Selamat pagi, Natsuha."
+0000000000000,プロデューサー,少し早く着いたんだけど、もう出られそうか？,"Aku sampai sedikit lebih awal, kamu sudah bisa keluar?"
+2013007010160,夏葉,カトレアのご飯を準備し終わったら……出られるわよ！,Setelah selesai menyiapkan makanan Cattleya... aku bisa keluar!
+0000000000000,プロデューサー,"そうか
+……夏葉は朝ご飯、しっかり食べられたか？","Begitu ya.
+...Natsuha, sarapanmu sudah makan dengan benar?"
+2013007010170,夏葉,"…………いいえ
+実は、まだなの……","......Tidak.
+Sebenarnya belum..."
+2013007010180,夏葉,起きるのに、少し時間がかかってしまって……,"Untuk bangun, aku butuh sedikit waktu..."
+0000000000000,プロデューサー,朝、弱いって言ってたもんな,Kamu bilang lemah di pagi hari ya.
+2013007010190,夏葉,ええ、だから途中で何か──,"Iya, jadi di jalan nanti sesuatu--"
+0000000000000,プロデューサー,いや、大丈夫だぞ！,"Tidak, tidak apa-apa!"
+2013007010200,夏葉,え……？,Eh...?
+select,,"サンドイッチ
+買ってきたんだ","Aku sudah membeli
+sandwich."
+select,,"おにぎり
+買ってきたんだ","Aku sudah membeli
+onigiri."
+select,,"スープ
+買ってきたんだ","Aku sudah membeli
+sup."
+0000000000000,,"★選択肢①【サンドイッチ
+買ってきたんだ】",★Pilihan ①
+0000000000000,プロデューサー,"サンドイッチ
+買ってきたんだ","Aku sudah membeli
+sandwich."
+0000000000000,プロデューサー,今ならまだ……コーヒーも温かいぞ！,Sekarang masih... kopinya juga hangat lho!
+2013007010210,夏葉,"そうなの？
+うふふ、それじゃあ急がなくちゃね","Begitu ya?
+Ufufu, kalau begitu aku harus buru-buru."
+0000000000000,プロデューサー,"ああ、車で待ってるから
+冷めないうちにおいで","Iya, aku menunggu di mobil,
+datanglah sebelum dingin."
+2013007010220,夏葉,"ありがとう！
+すぐに行くから……一旦切るわね","Terima kasih!
+Aku segera ke sana... kututup dulu ya."
+0000000000000,プロデューサー,うん、じゃあ──,"Ya, sampai--"
+2013007010230,夏葉,"あっ、待って！
+ひとつ言い忘れていたわ","Ah, tunggu!
+Ada satu hal yang lupa kukatakan."
+0000000000000,プロデューサー,ん、何だ？,"Hm, apa?"
+2013007010240,夏葉,……おはよう、プロデューサー！,"...Selamat pagi, Produser!"
+0000000000000,,"★選択肢②【おにぎり
+買ってきたんだ】",★Pilihan ②
+0000000000000,プロデューサー,"おにぎり
+買ってきたんだ","Aku sudah membeli
+onigiri."
+0000000000000,プロデューサー,あと、温かいお茶もあるぞ！,Lalu ada teh hangat juga lho!
+2013007010250,夏葉,"うふふっ
+それじゃあ……すぐに行くわね","Ufufu.
+Kalau begitu... aku segera ke sana."
+0000000000000,プロデューサー,"ああ、慌てなくてもいいから
+戸締まりはしっかりな","Iya, tidak usah buru-buru,
+kunci pintunya yang benar ya."
+2013007010260,夏葉,わかっているわ！,Aku tahu!
+0000000000000,プロデューサー,……カトレアもそこにいるんだな,...Cattleya juga ada di sana ya.
+2013007010270,夏葉,"ええ、カトレアも言っているのよ
+プロデューサーに、……ありがとうって","Iya, Cattleya juga bilang lho.
+Pada Produser,...terima kasih."
+0000000000000,,"★選択肢③【スープ
+買ってきたんだ】",★Pilihan ③
+0000000000000,プロデューサー,"スープ
+買ってきたんだ","Aku sudah membeli
+sup."
+0000000000000,プロデューサー,野菜と鶏肉が沢山入ってるやつだぞ！,Yang isinya banyak sayur dan ayam lho!
+2013007010280,夏葉,それは……美味しそうね……！,Itu... kelihatannya enak...!
+0000000000000,プロデューサー,ああ、きっと気に入ると思うよ,"Iya, kamu pasti suka."
+0000000000000,プロデューサー,"少し行儀は悪いけど、
+車に乗りながら食べてくれ","Sedikit tidak sopan sih,
+tapi makanlah sambil di mobil."
+2013007010290,夏葉,……ありがとう、プロデューサー,"...Terima kasih, Produser."
+0000000000000,プロデューサー,"だから冷めないうちに、な！
+待ってるよ","Jadi sebelum dingin ya!
+Aku menunggu."
+2013007010300,夏葉,"もう、そんなに甘やかして……
+一体どうするつもり？","Duh, memanjakanku seperti ini...
+sebenarnya kamu mau apa?"
+0000000000000,プロデューサー,"はは、そうだな
+うーん……","Haha, iya ya.
+Hmm..."
+0000000000000,プロデューサー,トップアイドルにするつもり……かな！,Aku berniat menjadikanmu idol papan atas... mungkin!
+2013007010310,夏葉,……！,......!
+2013007010320,夏葉,待っていて、すぐに行くわ！,"Tunggu ya, aku segera ke sana!"
+info,produce_events/201300701.json,,
+Translator,vio,,

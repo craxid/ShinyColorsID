@@ -1,0 +1,127 @@
+id,name,text,trans
+0000000000000,プロデューサー,"やったぞ、凛世！
+ちょっと大きな仕事が入ったぞ！","Berhasil, Rinze!
+Ada pekerjaan yang agak besar masuk!"
+1012001050010,凛世,"ありがとう、ございます
+とても……うれしく、思います","Terima kasih banyak.
+Saya merasa sangat…… senang."
+0000000000000,プロデューサー,"これも、凛世のがんばりのおかげだ
+絶対成功させような","Ini juga berkat usaha Rinze.
+Mari buat pasti sukses."
+1012001050020,凛世,"はい……承知しております
+努力、いたします……","Iya…… saya paham.
+Saya akan berusaha……"
+0000000000000,プロデューサー,"よし、その意気だ
+……ん？　どうした？　レッスンの予定が気になるのか？","Oke, itu semangatnya.
+……Hm? Ada apa? Kamu kepikiran jadwal pelajaran?"
+1012001050030,凛世,"……はい。ファンのみなさまの前で
+不格好な姿をお見せしたくなく……","……Iya. Saya tidak ingin memperlihatkan
+penampilan canggung di depan para penggemar……"
+1012001050040,凛世,少しでも、レッスンができればと……,Kalau bisa pelajaran sedikit saja……
+0000000000000,プロデューサー,"（凛世がファンのために……
+この前の握手会からなんだか一皮むけたみたいだな）","(Rinze demi penggemar……
+Sejak acara jabat tangan kemarin, dia kayaknya naik satu tingkat.)"
+1012001050050,凛世,プロデューサーさま……？,Produser-sama……?
+0000000000000,プロデューサー,"ああ、悪い悪い。ちょっと考えごとをしてた
+それじゃ、さっそくレッスン室を手配しよう","Ah, maaf, maaf. Aku lagi mikir.
+Kalau begitu, segera atur ruang pelajaran, yuk."
+1012001050060,凛世,"はい……あの、プロデューサーさま
+その前に、お話したいことが……","Iya…… anu, Produser-sama
+Sebelum itu, ada yang ingin saya bicarakan……"
+0000000000000,プロデューサー,ああ、何か相談か？,"Ya, mau konsultasi?"
+1012001050070,凛世,"プロデューサーさま、
+誠に申し訳ございません……","Produser-sama,
+saya sungguh minta maaf……"
+0000000000000,プロデューサー,ど、どうしたんだ、急に？,"A, ada apa, tiba-tiba?"
+1012001050080,凛世,"凛世は、今まで……すべてをプロデューサーさまに、
+捧げるつもりでおりました……","Rinze selama ini…… berniat mempersembahkan
+semuanya kepada Produser-sama……"
+1012001050090,凛世,もちろん、その想いに……変わりはありません,"Tentu saja, perasaan itu…… tidak berubah."
+1012001050100,凛世,"ですが、今は……
+ファンのみなさまにも、同じことを思っているのです","Tetapi sekarang……
+saya juga memikirkan hal yang sama untuk para penggemar."
+1012001050110,凛世,"プロデューサーさま……
+こんな凛世を、お許しくださいますか？","Produser-sama……
+Maukah Anda memaafkan Rinze yang seperti ini?"
+0000000000000,プロデューサー,凛世……,Rinze……
+select,,俺のことは気にするな,"Jangan pikirkan
+aku."
+select,,凛世は優しいな,"Rinze baik, ya."
+select,,もちろんだ,Tentu saja.
+0000000000000,プロデューサー,"俺は、凛世にはむしろもっと大きな世界を見てほしい
+それがきっと凛世の糧になる","Aku justru pengen Rinze melihat dunia yang lebih besar.
+Itu pasti jadi bekal Rinze."
+1012001050120,凛世,"そう、なのですね……
+プロデューサーさまが、お許しくださるので、あれば……","Begitu, ya……
+Kalau Produser-sama mengizinkannya……"
+1012001050130,凛世,"これからはより一層、
+ファンのみなさまに、寄り添いたく思います……","Mulai sekarang saya ingin lebih dekat
+lagi dengan para penggemar……"
+1012001050140,凛世,……ですが、一つだけ、お聞きください,"……Tetapi, dengarkan satu hal saja."
+1012001050150,凛世,"凛世は、これからもずっと……
+プロデューサーさまのことを、大切に想っております","Rinze mulai sekarang selamanya……
+akan menganggap Produser-sama berharga."
+1012001050160,凛世,"プロデューサーさまは、凛世にとって
+特別なお方なのですから……","Karena Produser-sama bagi Rinze
+adalah orang yang istimewa……"
+1012001050170,凛世,"どうか、凛世が……
+これからも貴方さまをお慕いすることを、お許しください","Tolong, izinkan Rinze……
+terus mengagumi Anda mulai sekarang."
+0000000000000,プロデューサー,"凛世……ああ、もちろんだ
+気にするなっていうのは、すまなかった","Rinze…… ya, tentu saja.
+Maaf bilang jangan pikirkan aku."
+0000000000000,プロデューサー,凛世が大切だと思うもの全部を大事にすればいい,Jaga saja semua yang Rinze anggap berharga.
+1012001050180,凛世,"それを聞き……安心いたしました
+プロデューサーさま、いつまでも、貴方のお傍に……","Mendengarnya…… saya lega.
+Produser-sama, selamanya di sisi Anda……"
+1012001050190,凛世,優しい、ですか？,"Baik, ya?"
+0000000000000,プロデューサー,"ああ、俺のこともファンのことも
+両方気に掛けてくれてるんだろ？","Ya, kamu memikirkan aku dan penggemar,
+keduanya, kan?"
+1012001050200,凛世,それは……もちろんで、ございます,Itu…… tentu saja.
+0000000000000,プロデューサー,"だったら迷う必要なんかない。俺は凛世が
+ファンのために頑張ろうとしているのは、嬉しいよ","Kalau begitu nggak perlu ragu. Aku senang
+Rinze berusaha demi penggemar."
+0000000000000,プロデューサー,それに何より、凛世自身の気持ちを大事にしてほしい,"Lagipula, yang terpenting, aku pengen kamu menjaga perasaan Rinze sendiri."
+1012001050210,凛世,凛世の……？,Perasaan Rinze……?
+0000000000000,プロデューサー,"誰かを気にする必要なんてないんだ
+もっと欲張りになれ","Nggak perlu memikirkan siapa pun.
+Jadi lebih serakah, dong."
+1012001050220,凛世,欲張りに……,Serakah……
+1012001050230,凛世,"……凛世にとって、プロデューサーさまも
+ファンのみなさまも、同じように大切なのです","……Bagi Rinze, Produser-sama dan
+para penggemar sama-sama berharga."
+1012001050240,凛世,"ふふ、これからは、凛世の望むまま……
+まっすぐに想いを伝えて参ります","Fufu, mulai sekarang, sesuai keinginan Rinze……
+saya akan menyampaikan perasaan dengan lurus."
+0000000000000,プロデューサー,"それは凛世の成長の証だ
+広い世界に目を向けられるようになったってことなんだ","Itu bukti pertumbuhan Rinze.
+Artinya kamu sudah bisa melihat dunia yang luas."
+1012001050250,凛世,"世界……
+貴方さまと……離れ離れに、なるのでしょうか？","Dunia……
+Apa saya akan berpisah…… dengan Anda?"
+0000000000000,プロデューサー,"はは、そうじゃない
+……俺が凛世に置いていかれないように、頑張るってことだ","Haha, bukan begitu.
+……Artinya aku akan berusaha supaya nggak ditinggal Rinze."
+1012001050260,凛世,……プロデューサーさま……,……Produser-sama……
+0000000000000,プロデューサー,"俺は、凛世がステージでたくさんの人に囲まれて
+そして、輝いていくのを見たくてスカウトしたんだ","Aku merekrut Rinze karena pengen melihatmu di panggung
+dikelilingi banyak orang dan bersinar."
+0000000000000,プロデューサー,"だから俺のことを気にして立ち止まるな
+俺は絶対、凛世の横にいるから","Makanya jangan berhenti karena memikirkanku.
+Aku pasti ada di sebelah Rinze."
+1012001050270,凛世,"……
+……凛世は……","……
+……Rinze……"
+1012001050280,凛世,"凛世には……プロデューサーさまも、ファンのみなさまも、
+大切な……方々でございます","Bagi Rinze…… Produser-sama dan para penggemar
+adalah orang-orang yang berharga……"
+0000000000000,プロデューサー,"ああ。それでいい
+凛世の気持ちをもっと伝えていこう","Ya. Begitu saja bagus.
+Mari sampaikan perasaan Rinze lebih banyak."
+1012001050290,凛世,はい……,Iya……
+1012001050300,凛世,"貴方さまにも、いつか……
+凛世の気持ちが……届きますよう……","Semoga suatu hari……
+perasaan Rinze…… sampai juga kepada Anda……"
+info,produce_events/101200105.json,,
+Translator,alice,,

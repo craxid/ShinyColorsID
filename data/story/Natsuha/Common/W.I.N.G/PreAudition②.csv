@@ -1,0 +1,19 @@
+id,name,text,trans
+4013001000120010,夏葉,衣装は……これで大丈夫かしら……,Kostumnya... begini sudah oke belum ya...
+0000000000000,プロデューサー,"(自分の姿を一生懸命、見直している
+衣装のチェックをしているようだ……)",(Dia lagi memeriksa penampilannya dengan sungguh-sungguh.\nKelihatannya lagi mengecek kostum...)
+select,,後ろも大丈夫だ,Bagian belakang\njuga oke kok.
+select,,いつも感心するよ,Aku selalu\nkagum padamu.
+select,,もう充分だ,Sudah cukup kok.
+4013001000120020,夏葉,"ありがとう、プロデューサー
+後ろの方は見えにくいから、助かったわ","Makasih, Produser.\nBagian belakang susah dilihat, jadi terbantu banget."
+0000000000000,プロデューサー,(よかった。夏葉の役に立てたようだ！),(Syukurlah. Kelihatannya aku bisa membantu Natsuha!)
+4013001000120030,夏葉,"当然よ。ステージに立つんだもの……
+少しでも、気を抜くことはできないわ！",Sudah sewajarnya. Aku akan naik panggung...\nnggak boleh lengah sedikit pun!
+0000000000000,プロデューサー,"(良い心構えだ
+だが、少し気を張り過ぎか……？)","(Persiapan mental yang bagus.\nTapi, dia agak terlalu tegang nggak ya...?)"
+4013001000120040,夏葉,"ダメよ。完璧にしないと……
+どこかおかしなところはないかしら……",Nggak boleh. Harus sempurna...\nada yang aneh nggak ya...
+0000000000000,プロデューサー,(もう少し安心させられたら良かったんだが……),(Kalau saja aku bisa membuatnya sedikit lebih tenang...)
+info,produce_communication_cheers/401300100012.json,,
+Translator,,,

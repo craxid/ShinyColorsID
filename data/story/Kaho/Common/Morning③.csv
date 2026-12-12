@@ -1,0 +1,33 @@
+id,name,text,trans
+1009001000310010,果穂,"プロデューサーさん、
+おっはようございまーす！","Produser-san,
+selamat pagiii!"
+0000000000000,プロデューサー,お、いつもより元気だな,"Oh, kamu lebih bersemangat dari biasanya."
+1009001000310020,果穂,"はい！　朝見てきた特撮番組が、
+スッゴく面白かったんです！","Iya! Acara tokusatsu yang kutonton pagi ini
+seru banget!"
+0000000000000,プロデューサー,"（はじけるような笑顔だ……
+よっぽど面白かったんだな）","(Senyumnya merekah……
+pasti seru sekali.)"
+select,,どんな内容だった？,Ceritanya seperti apa?
+select,,俺も観たかったな,Aku juga ingin menontonnya.
+select,,それは良かったな,Syukurlah kalau begitu.
+1009001000310030,果穂,"ヒーローも怪人もアクションが激しくて、
+戦闘がスゴかったんです！","Hero dan kaijin-nya beraksi sengit,
+pertarungannya hebat banget!"
+1009001000310040,果穂,"ううー、思い出しただけで、
+身体を動かしたくなっちゃいますっ！","Uuuh, hanya mengingatnya saja,
+aku jadi ingin bergerak!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1009001000310050,果穂,プロデューサーさんも観たいですか！？,Produser-san juga ingin menonton!?
+1009001000310060,果穂,"それなら、あたし録画してますから、
+今度持ってきますね！","Kalau begitu, aku merekamnya,
+nanti kubawa, ya!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan biasa saja.)"
+1009001000310070,果穂,えへへ、だから朝のテレビチェックは欠かせません！,"Ehehe, makanya cek acara TV pagi tidak boleh dilewatkan!"
+1009001000310080,果穂,"……あっ、プロデューサーさんは、
+あんまり興味なかったですか？","……Ah, Produser-san
+tidak begitu tertarik, ya?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/100900100031.json,,
+Translator,,,

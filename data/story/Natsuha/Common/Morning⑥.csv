@@ -1,0 +1,25 @@
+id,name,text,trans
+1013001000610010,夏葉,"ねえ、プロデューサーは休みができたら
+したいことってあるのかしら？","Eh, Produser kalau dapat libur,\nada yang pengin kamu lakukan nggak?"
+0000000000000,プロデューサー,"うーん……今は特に思い浮かばないな
+夏葉は最近、オフに何かしたか？",Hmm... sekarang nggak ada yang terlintas sih.\nNatsuha belakangan ini ngapain pas libur?
+1013001000610020,夏葉,"そうね……あ、そうだわ！
+プロデューサー、当ててみせて？","Iya ya... ah, iya!\nProduser, coba tebak?"
+0000000000000,プロデューサー,（夏葉が休みの日にしそうなのは……）,(Yang kira-kira dilakukan Natsuha di hari libur...)
+select,,ショッピングか？,Belanja?
+select,,トレーニングか？,Latihan?
+select,,家でゆっくり？,Santai di rumah?
+1013001000610030,夏葉,よくわかったわね！　ショッピングに行ったのよ！,Kamu tahu banget ya! Aku pergi belanja!
+1013001000610040,夏葉,"とってもいい服が買えたのよ！
+プロデューサーにも見せてあげましょうか？",Aku dapat baju yang bagus banget!\nMau kutunjukkan juga ke Produser?
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1013001000610050,夏葉,"確かに、そうしていることが多いわね
+時間が足りないくらいだわ","Memang, aku sering begitu.\nWaktunya sampai terasa kurang."
+1013001000610060,夏葉,でも、私だってそればかりじゃないのよ？,"Tapi, aku juga nggak cuma melakukan itu lho?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja sih.)"
+1013001000610070,夏葉,"家でゆっくり……ね
+そんなことはほとんどないわ",Santai di rumah... ya.\nAku hampir nggak pernah begitu.
+1013001000610080,夏葉,何もせずにじっとしているのは、好きじゃないから,Soalnya aku nggak suka diam saja tanpa melakukan apa-apa.
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang yang lain...)
+info,produce_communications/101300100061.json,,
+Translator,,,

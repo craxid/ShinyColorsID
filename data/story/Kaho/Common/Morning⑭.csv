@@ -1,0 +1,41 @@
+id,name,text,trans
+1009001001410010,果穂,おはようございます、プロデューサーさん！,"Selamat pagi, Produser-san!"
+0000000000000,プロデューサー,おはよう、果穂。こんな朝早くから何してるんだ？,"Selamat pagi, Kaho. Pagi-pagi begini kamu ngapain?"
+1009001001410020,果穂,"はい！　ユニットのみんながいつ来てもいいように、
+いろいろ準備してるんです！","Iya! Supaya semua anggota unit bisa datang kapan saja,
+aku menyiapkan berbagai hal!"
+0000000000000,プロデューサー,"（見えないところでも、仲間のことを
+考えてるんだな、果穂は……）","(Bahkan di tempat yang tidak terlihat, Kaho
+memikirkan teman-temannya……)"
+select,,"果穂がいてくれると
+安心できるな","Kalau ada Kaho,
+rasanya tenang."
+select,,"仲間を
+陰から支えるなんて
+かっこいいな","Mendukung teman
+dari balik layar itu
+keren."
+select,,"みんなが来るまでに
+疲れるかも","Kamu bisa kelelahan
+sebelum semuanya datang."
+1009001001410030,果穂,"えへへ。プロデューサーさんにそう言ってもらえると、
+とってもうれしいです！","Ehehe. Kalau Produser-san bilang begitu,
+aku senang sekali!"
+1009001001410040,果穂,"これからも、みんなとプロデューサーさんのために、
+頑張ります！","Mulai sekarang, demi semuanya dan Produser-san,
+aku akan berusaha!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1009001001410050,果穂,えへへ。これくらいなんてことないです！,Ehehe. Segini bukan apa-apa!
+1009001001410060,果穂,"仲間のみんなが戦いやすくするのも、
+ユニットのレッドの使命ですから！","Membuat teman-teman lebih mudah bertarung juga
+tugas Red unit!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan biasa saja.)"
+1009001001410070,果穂,"うーん。そういえば、みんなが来るまで
+まだ時間があります……","Hmm. Iya juga, masih ada waktu
+sebelum semuanya datang……"
+1009001001410080,果穂,"でもでも、遅くなるより早すぎるほうが
+いいですよね？","Tapi tapi, terlalu cepat lebih baik
+daripada terlambat, kan?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/100900100141.json,,
+Translator,Maribel,,

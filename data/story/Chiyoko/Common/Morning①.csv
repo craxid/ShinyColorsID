@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,おはよう智代子、何書いてるんだ？,"Selamat pagi, Chiyoko. Kamu sedang menulis apa?"
+1010001000110010,智代子,"ひゃあっ！？
+プ、プロデューサーさん、見ちゃったんですか……！？","Hyaa!?
+P-Produser-san, kamu melihatnya...!?"
+1010001000110020,智代子,"……サインの練習、してたんです
+えへへ、ちょっと恥ずかしいですね","...Aku sedang latihan tanda tangan.
+Ehehe, agak malu juga ya."
+0000000000000,プロデューサー,（なるほど。サインか……）,(Oh begitu. Tanda tangan ya...)
+select,,"上手く書けるように
+なったか？","Sudah bisa menulis
+dengan bagus?"
+select,,"そのノートに
+書いていいのか？","Memangnya boleh menulis
+di buku catatan itu?"
+select,,"その前にレッスンも
+頑張ろうな","Sebelum itu, ayo semangat
+latihannya juga ya."
+1010001000110030,智代子,"それがなかなか難しくって！　時間がかかってもダメだし、
+雑になっちゃってもダメだし……！","Itu ternyata susah banget! Kalau kelamaan nggak boleh,
+kalau berantakan juga nggak boleh...!"
+1010001000110040,智代子,"奥が深いんだなってひしひし感じてます……！
+もうちょっと練習してみますね！","Aku benar-benar merasa ini dalam sekali...!
+Aku coba latihan sedikit lagi ya!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1010001000110050,智代子,"大丈夫ですよ！　これ、アイドルについて
+勉強したこととかを書くためのノートなので！","Nggak apa-apa kok! Ini buku catatan untuk menulis
+hal-hal yang kupelajari tentang idol!"
+1010001000110060,智代子,……このノート、使うの楽しみなんです。えへへ,...Aku nggak sabar memakai buku catatan ini. Ehehe.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1010001000110070,智代子,"は、はい！　もちろん忘れてませんよ！
+まずはステージを見てくれる人を楽しませなきゃです！","I-iya! Tentu saja aku nggak lupa!
+Pertama-tama harus membuat orang yang menonton panggungku senang!"
+1010001000110080,智代子,"ごめんなさい、ちょっと先走りすぎちゃいました
+こういうのは、やることやってからじゃないと、ですよね","Maaf, aku terlalu buru-buru.
+Hal seperti ini harus dilakukan setelah urusan utama beres, ya."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101000100011.json,,
+Translator,,,

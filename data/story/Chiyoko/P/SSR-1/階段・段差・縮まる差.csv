@@ -1,0 +1,144 @@
+id,name,text,trans
+2010004010010,智代子,……プロデューサーさんって、大きいですよねぇ,...Produser-san besar ya.
+0000000000000,プロデューサー,うん？　急にどうしたんだ？,Hm? Tiba-tiba ada apa?
+2010004010020,智代子,"ああいえっ、なんでもないんです！
+後ろ姿見てたらそんな気がしちゃって──！","Ah tidak, bukan apa-apa!
+Melihat punggungmu aku merasa begitu──!"
+0000000000000,プロデューサー,"はは、そうか、まぁ今は階段にいるしなぁ
+なおさらそう見えるんじゃないか？","Haha, begitu ya. Yah sekarang aku di tangga,
+jadi makin kelihatan begitu kan?"
+2010004010030,智代子,なるほど。階段……段差……,Begitu ya. Tangga... perbedaan tinggi...
+2010004010040,智代子,……と、いうことは……,...Kalau begitu...
+2010004010050,智代子,"プロデューサーさん！
+ちょっとだけそこでストップをお願いします！","Produser-san!
+Tolong berhenti di sana sebentar!"
+0000000000000,プロデューサー,え──,Eh──
+2010004010060,智代子,どうでしょう！,Bagaimana!
+0000000000000,プロデューサー,ど、どうって？,Ba-bagaimana apanya?
+2010004010070,智代子,"こうやって階段を使えば、私もプロデューサーさんと
+同じ高さになれるなと思いまして！","Dengan tangga begini, aku pikir bisa
+setinggi Produser-san!"
+2010004010080,智代子,えへへ、一緒の目線は初めてですね,"Ehehe, pertama kali pandangan kita sejajar ya."
+0000000000000,プロデューサー,ああ、そういうことか,"Ah, maksudnya begitu."
+select,,"確かに、
+新鮮な感じだ","Memang,
+rasanya segar."
+select,,……っふ、ははっ,"...Fu, haha."
+select,,"こんなに
+違ったんだな","Ternyata bedanya
+sebesar ini ya."
+2010004010090,智代子,ですよね、わかります！,"Iya kan, aku paham!"
+2010004010100,智代子,"私背が低いので、友達相手でも
+見上げなくていいことって少なくて","Aku pendek, jadi bahkan dengan teman
+jarang tidak perlu mendongak."
+0000000000000,プロデューサー,"そうか、それは『ならでは』だなぁ
+……他にもそういうエピソード、あるか？","Begitu ya, itu khas kamu ya.
+...Ada cerita seperti itu lagi?"
+2010004010110,智代子,えっ？　えーと──,Eh? Anu──
+2010004010120,智代子,"背の順の時に前ならえしたことがあんまりないとか、
+高い棚だと手が届かないことも多いとか──","Saat baris urut tinggi jarang merentangkan tangan ke depan,
+rak tinggi sering tidak sampai tanganku──"
+2010004010130,智代子,"あっ！　だからだと思うんですけど、
+お店ですぐアレを見つけられます！","Ah! Mungkin karena itu,
+di toko aku bisa langsung menemukan itu!"
+2010004010140,智代子,高いところの物を取る時用の台！,Pijakan untuk mengambil barang di tempat tinggi!
+0000000000000,プロデューサー,っふ、はは、そうか。いいネタを持ってるな,"Fu, haha, begitu ya. Kamu punya bahan cerita bagus."
+0000000000000,プロデューサー,"そういうの、急に振られても話せるようにしておくといいぞ
+今のは、智代子だけができる話だ","Hal seperti itu sebaiknya siap diceritakan walau tiba-tiba ditanya.
+Yang tadi cerita yang hanya bisa kamu ceritakan, Chiyoko."
+2010004010150,智代子,わ、私だけ……！,A-aku saja...!
+2010004010160,智代子,"こういうこともネタになるんですね……！？
+日常生活、侮れません……！","Hal seperti ini juga jadi bahan ya...!?
+Kehidupan sehari-hari tidak bisa diremehkan...!"
+0000000000000,プロデューサー,"そうだな。それが智代子にとってどういうことなのか、
+どういうふうに感じたのか──","Iya. Apa artinya itu buatmu, Chiyoko,
+bagaimana perasaanmu──"
+0000000000000,プロデューサー,"ちゃんと伝えられるようにしておけば、
+それは智代子だけの武器になる","Kalau bisa menyampaikan dengan benar,
+itu jadi senjata khasmu."
+0000000000000,プロデューサー,ちょっとの心がけだけど、これからも気を付けてみてごらん,"Cuma kesadaran kecil, tapi perhatikan mulai sekarang ya."
+2010004010170,智代子,はいっ！,Iya!
+2010004010180,智代子,"──あ、あのっ、プロデューサーさん！
+早速なんですけど、聞いてもらってもいいですかっ？","──Ah, anu, Produser-san!
+Langsung saja, boleh dengarkan?"
+0000000000000,プロデューサー,おお、どうぞ？,"Oh, silakan?"
+2010004010190,智代子,"いつも見上げている人と同じ目線になれるのは、
+その人と近づけた気がして、嬉しくなります！","Bisa sejajar pandangan dengan orang yang selalu kudongak
+membuatku merasa dekat dengannya dan senang!"
+2010004010200,智代子,……えへへ、こういう感じですかね……？,"...Ehehe, seperti ini ya...?"
+2010004010210,智代子,"あ、あれっ？
+プロデューサーさん、なんで笑うんですか？","Ah, lho?
+Produser-san, kenapa tertawa?"
+2010004010220,智代子,私、何か変なこと言っちゃいました？,Aku bilang hal aneh ya?
+0000000000000,プロデューサー,"ああいや、違うんだ、ごめん！
+おかしくて笑ったわけじゃないよ","Ah tidak, bukan, maaf!
+Aku tidak tertawa karena lucu."
+0000000000000,プロデューサー,"ただ……なんて言ったらいいのかな、
+智代子は──……やっぱり真っ直ぐなんだなと思って","Cuma... bagaimana ya,
+kamu memang──... lurus ya, Chiyoko, pikirku."
+2010004010230,智代子,真っ直ぐ……？,Lurus...?
+0000000000000,プロデューサー,"そう、真っ直ぐ
+この場合は、誰かを元気にできる人だって意味だ","Iya, lurus.
+Dalam hal ini artinya orang yang bisa menyemangati orang lain."
+2010004010240,智代子,"え、えぇと……？　そうしたら、今、
+プロデューサーさんは元気になったってことですか……？","Eh, anu...? Kalau begitu sekarang
+Produser-san jadi bersemangat ya...?"
+0000000000000,プロデューサー,"ああ。一緒の目線だって言ってくれた智代子に、
+元気をもらった","Iya. Aku diberi semangat olehmu yang bilang
+pandangan kita sejajar, Chiyoko."
+0000000000000,プロデューサー,"アイドルにとって、そういうところは重要だと思う
+これからも大事にしていってほしい","Buat idol hal seperti itu penting menurutku.
+Aku ingin kamu terus menjaganya."
+2010004010250,智代子,は、はい……？,I-iya...?
+2010004010260,智代子,"……あ、いえ！
+すみません、全然『はい』じゃないです！","...Ah tidak!
+Maaf, sama sekali bukan 'iya'!"
+2010004010270,智代子,"どういうところかよくわからなかったので、
+もう少し詳しく教えてもらってもいいでしょうかっ？","Aku tidak paham bagian mana,
+boleh jelaskan lebih detail?"
+0000000000000,プロデューサー,っ、ははは……！,Hahaha...!
+2010004010280,智代子,ま、また笑われてる……！？,A-aku ditertawakan lagi...!?
+0000000000000,プロデューサー,"──うん、いや、これは笑っているというか、
+元気をもらってる証拠って感じかな","──Iya, bukan, ini tertawa atau lebih tepatnya
+bukti aku diberi semangat ya."
+0000000000000,プロデューサー,"よくわからなくても大丈夫だから、
+智代子はいつまでもそのままでいてくれ","Tidak paham juga nggak apa-apa,
+tetaplah seperti itu selamanya, Chiyoko."
+2010004010290,智代子,……？,...?
+2010004010300,智代子,"そ、それなら……！
+わかりました……！","Ka-kalau begitu...!
+Baik...!"
+0000000000000,プロデューサー,"智代子との身長差は階段なん段分だ、って
+わかりやすく目に見えた感じだ","Perbedaan tinggi kita berapa anak tangga,
+terlihat jelas ya."
+2010004010310,智代子,"うーん確かに！　なんセンチ差だよって数字を言われても、
+ピンときづらいですもんね","Hmm memang! Dibilang beda berapa senti pun
+susah langsung terbayang ya."
+2010004010320,智代子,"いいなぁ。背が高い人ってかっこいいです……！
+憧れちゃいます","Enak ya. Orang tinggi itu keren...!
+Aku kagum."
+2010004010330,智代子,こんなに違うんですもんねぇ……,Bedanya sebesar ini ya...
+0000000000000,プロデューサー,そうだな、覚えておかないと,"Iya, aku harus mengingatnya."
+0000000000000,プロデューサー,"（これだけ差があったら、
+不便に思うこともあるだろうし……）","(Kalau bedanya sebesar ini,
+pasti ada hal yang terasa tidak nyaman...)"
+2010004010340,智代子,"？
+プロデューサーさん？","Eh?
+Produser-san?"
+0000000000000,プロデューサー,ああ、ごめん、なんでもないんだ,"Ah maaf, bukan apa-apa."
+0000000000000,プロデューサー,"たまには俺が屈んでみて、
+智代子と目線を合わせたいなって話","Sesekali aku ingin membungkuk
+menyamakan pandangan denganmu, Chiyoko, begitu."
+2010004010350,智代子,わぁ、それって名案です！,"Wah, itu ide bagus!"
+2010004010360,智代子,"小さいのもいいですよ～
+なんと言っても、かくれんぼが有利になりますから！","Kecil juga bagus lho~
+Bagaimanapun, petak umpet jadi menguntungkan!"
+0000000000000,プロデューサー,ははっ、なるほど！　それは耳寄りだな,"Haha, begitu ya! Itu info menarik."
+2010004010370,智代子,"ふふっ、でしょう？
+背が低いのもなかなかオツってやつなんです","Fufu, kan?
+Pendek juga cukup keren."
+2010004010380,智代子,"私とおんなじ目線で何が見えるのか、
+聞かせてくださいね、プロデューサーさん！","Apa yang terlihat dari pandangan yang sama denganku,
+ceritakan ya, Produser-san!"
+info,produce_events/201000401.json,,
+Translator,Tamanegi Sensei,,

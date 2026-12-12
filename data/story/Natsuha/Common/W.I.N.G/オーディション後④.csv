@@ -1,0 +1,15 @@
+id,name,text,trans
+5013001000220010,夏葉,落ちてしまうなんて……,Sampai gagal begini...
+0000000000000,プロデューサー,"悪くなかったと思うんだが……
+こういうこともあるさ、次、頑張ろう！","Menurutku nggak buruk sih...\nHal seperti ini memang ada, berikutnya ayo berusaha!"
+5013001000220020,夏葉,"プロデューサー……ありがとう
+そうね、落ち込んでばかりもいられないわ","Produser... makasih.\nIya ya, aku nggak bisa terus terpuruk."
+5013001000220030,夏葉,……ねぇ、この後時間あるかしら？,"...Eh, sesudah ini kamu ada waktu?"
+0000000000000,プロデューサー,ああ、大丈夫だ,"Iya, nggak apa-apa."
+5013001000220040,夏葉,"事務所に戻って反省会よ
+私ひとりじゃ限界があるから手伝って欲しいの","Kembali ke kantor, rapat evaluasi ya.\nSendiri ada batasnya, jadi aku mau kamu membantu."
+5013001000220050,夏葉,"どうすればもっと良くなるのか……
+アナタの意見を聞かせてちょうだい？",Gimana caranya biar lebih baik...\ndengarkan pendapatmu ya?
+0000000000000,プロデューサー,よし、わかった！　とことん付き合うぞ！,"Oke, paham! Aku akan menemanimu sampai tuntas!"
+info,produce_communication_auditions/501300100022.json,,
+Translator,,,

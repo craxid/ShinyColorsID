@@ -1,0 +1,31 @@
+id,name,text,trans
+1010001000810010,智代子,"プロデューサーさん、今、いいですか……？
+ちょっと相談があるんですけど……","Produser-san, sekarang bisa...?
+Aku mau konsultasi sedikit..."
+0000000000000,プロデューサー,どうしたんだ？　悩みごとか？,Ada apa? Kamu punya masalah?
+1010001000810020,智代子,"今練習してるダンス、難しくて詰まっちゃってるんです
+どうしたら上手くいくかなーって……","Tarian yang sedang kulatih susah dan aku mentok.
+Aku bingung bagaimana supaya bisa lancar..."
+0000000000000,プロデューサー,そういうことか……それなら,"Oh begitu... kalau begitu,"
+select,,ご褒美を用意するとか,"Siapkan hadiah buat diri sendiri, misalnya."
+select,,"俺もダンスレッスン
+しようかなぁ","Aku juga ikut latihan tari
+kali ya."
+select,,まず、楽しむことだ,"Pertama-tama, nikmati dulu."
+1010001000810030,智代子,ご褒美！　それはたしかに、やる気が湧いてきますね！,Hadiah! Itu memang bikin semangat naik ya!
+1010001000810040,智代子,"何にしようかな～！　チョコでしょ、
+新作のコンビニお菓子でしょ、美味しいお昼ご飯も……！","Hadiahnya apa ya~! Cokelat,
+camilan baru minimarket, makan siang enak juga...!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1010001000810050,智代子,え！？　プロデューサーさんも一緒にですか！？,Eh!? Produser-san juga ikut!?
+1010001000810060,智代子,"いいですねっ、そしたら楽しくレッスンができそうです！
+……あ、今から撤回しちゃダメですよ？","Seru nih, latihannya pasti jadi menyenangkan!
+...Ah, sekarang nggak boleh menarik kata-katamu ya?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1010001000810070,智代子,"楽しむこと……。そうですよね……！
+暗くなってたらチョコアイドルらしくないですもんね","Menikmati... Iya juga ya...!
+Kalau murung, nggak seperti idol cokelat ya."
+1010001000810080,智代子,間違えちゃっても楽しめるように、頑張ってみます！,Aku akan berusaha supaya tetap bisa menikmati walau salah!
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101000100081.json,,
+Translator,,,

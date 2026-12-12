@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,嬉しそうだな。何かあったのか？,Kamu kelihatan senang. Ada apa?
+1010001000910010,智代子,"はいっ！　最近、ツイスタの投稿に
+いろんな反応がもらえるようになったなぁと思って！","Iya! Belakangan ini aku merasa unggahanku di Twesta
+mendapat berbagai tanggapan!"
+1010001000910020,智代子,"見てもらえてるんだって実感が湧くと、
+気合が入りますね！","Kalau terasa benar-benar dilihat orang,
+semangatku jadi naik!"
+0000000000000,プロデューサー,（やる気充分って感じだな）,(Kelihatannya motivasinya penuh.)
+select,,その調子で頑張れよ,Teruskan semangat itu ya.
+select,,"今日はどんな反応が
+来てるんだ？","Hari ini tanggapan seperti apa
+yang datang?"
+select,,俺も見てるぞ,Aku juga melihatnya lho.
+1010001000910030,智代子,"はい！
+もっとたくさんの人に見てもらわなきゃですからっ！","Iya!
+Soalnya aku harus dilihat lebih banyak orang!"
+1010001000910040,智代子,"まめな投稿、心がけます！　……あ。チョコアイドルの
+オフショットとか載せるのもアリですかね？！","Aku akan rajin mengunggah! ...Ah. Mengunggah foto santai
+idol cokelat juga boleh ya?!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1010001000910050,智代子,"お菓子とか……チョコとか……
+美味しそうなご飯屋さん情報とか……","Camilan... cokelat...
+info tempat makan yang kelihatan enak..."
+1010001000910060,智代子,"！　ち、違いますよ！？　私が食べ物の話ばっかりするから
+こうなってるわけじゃないですからね？！","! Bu-bukan begitu lho!? Bukan karena aku cuma ngomongin
+makanan terus makanya jadi begini kan?!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1010001000910070,智代子,"そ、そうだったんですか？
+……そっか、そうですよね、プロデューサーさんですし……","Be-begitu ya?
+...Oh iya, wajar sih, kan kamu Produser-san..."
+1010001000910080,智代子,"あんまり気にしてなかったんですけど、
+こういうのって、なんだかちょっと恥ずかしいです……","Aku nggak terlalu memikirkannya,
+tapi hal seperti ini agak memalukan juga..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101000100091.json,,
+Translator,,,

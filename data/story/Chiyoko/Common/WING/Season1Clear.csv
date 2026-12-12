@@ -1,0 +1,49 @@
+id,name,text,trans
+0000000000000,プロデューサー,"智代子！　
+一次審査、無事に突破できたぞ！","Chiyoko! 
+Kamu berhasil melewati seleksi pertama!"
+7010001010010,智代子,"ほ、本当ですか！　
+やった！","Be-benarkah! 
+Yeay!"
+0000000000000,プロデューサー,おめでとう！,Selamat!
+7010001010020,智代子,はい！　ありがとうございます！,Iya! Terima kasih!
+7010001010030,智代子,やっぱり、チョコ押しが効いたんですかね？,Tema cokelatnya memang berhasil ya?
+0000000000000,プロデューサー,"そうだな
+アイドルとして、上手く個性を押し出せてたと思うぞ","Iya.
+Sebagai idol, menurutku kamu berhasil menonjolkan karaktermu."
+7010001010040,智代子,"良かった……
+これもプロデューサーさんのおかげですね！","Syukurlah...
+Ini juga berkat Produser-san ya!"
+0000000000000,プロデューサー,え？　俺は何も……,Eh? Aku tidak melakukan apa-apa...
+7010001010050,智代子,"いいえ！　チョコアイドルとしてどうしたらいいか、
+アドバイスをくれたおかげです！","Tidak! Ini berkat saranmu soal apa yang harus kulakukan
+sebagai idol cokelat!"
+7010001010060,智代子,本当に、ありがとうございました！,"Sungguh, terima kasih banyak!"
+0000000000000,プロデューサー,"そうか……
+智代子の力になれてたなら嬉しいよ","Begitu ya...
+Kalau aku bisa membantumu, aku senang."
+0000000000000,プロデューサー,"でも、一次審査を通過できたのは
+智代子が頑張ったからだと思うぞ","Tapi menurutku kamu lolos seleksi pertama
+karena usahamu sendiri, Chiyoko."
+7010001010070,智代子,私が頑張ったから……ですか？,Karena usahaku... ya?
+0000000000000,プロデューサー,"チョコアイドルっていう個性を考え出したのも
+どう見せるかの部分で努力したのも智代子だ","Yang memikirkan karakter idol cokelat,
+dan berusaha soal cara menunjukkannya, itu kamu."
+0000000000000,プロデューサー,"レッスンもたくさんこなして
+チョコアイドルとして、よく頑張ったな","Kamu juga menjalani banyak latihan.
+Sebagai idol cokelat, kamu benar-benar berusaha keras."
+7010001010080,智代子,"……えへへ
+そう言ってもらえると、すっごく嬉しいです！","...Ehehe.
+Dibilang begitu membuatku senang banget!"
+7010001010090,智代子,なんだか、チョコを食べたときみたいに、幸せです,Rasanya bahagia seperti saat makan cokelat.
+7010001010100,智代子,"よしっ！　これからもっともっと頑張って、
+次の審査も突破できるようにしないとですね！","Baik! Aku akan makin berusaha,
+supaya bisa lolos seleksi berikutnya juga!"
+0000000000000,プロデューサー,"その意気だ！
+全力でバックアップするから、次も一緒に突破しよう！","Itu semangatnya!
+Aku akan mendukungmu sepenuh hati, ayo lewati yang berikutnya bersama!"
+7010001010110,智代子,"はい！
+これからもよろしくお願いします。プロデューサーさん！","Iya!
+Mohon bantuannya terus ya, Produser-san!"
+info,produce_events/701000101.json,,
+Translator,,,

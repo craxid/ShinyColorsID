@@ -1,0 +1,77 @@
+id,name,text,trans
+0000000000000,プロデューサー,……さて、お昼にしようか,"...Nah, makan siang yuk."
+2013005110010,夏葉,"そうね！　私がいつも行っているお店で
+ランチにしましょう！",Iya ya! Di toko yang selalu kudatangi\nmakan siang yuk!
+0000000000000,プロデューサー,夏葉の行きつけの店か……,Toko langganan Natsuha ya...
+2013005110020,夏葉,"ええ、今日のスケジュール
+お昼に時間が空きそうだと思って……","Iya, jadwal hari ini\nsiang kelihatannya ada waktu kosong, jadi..."
+2013005110030,夏葉,予約も済ませてあるわ！,Reservasinya juga sudah selesai!
+0000000000000,プロデューサー,えっ！？,Eh!?
+2013005110040,夏葉,"今日はお礼をしたいと思っていたの
+プロデューサーにはいつも、お世話になっているから……",Hari ini aku pengin berterima kasih.\nSoalnya Produser selalu membantuku...
+0000000000000,プロデューサー,"お礼って……
+俺にごちそうするってことか？",Berterima kasih maksudnya...\nkamu mentraktirku?
+0000000000000,プロデューサー,ありがたいけど、その気持ちだけで充分──,"Aku berterima kasih sih, tapi perasaannya saja sudah cukup――"
+2013005110050,夏葉,……プロデューサーならそう言うと思ったわ,...Aku pikir Produser akan bilang begitu.
+2013005110060,夏葉,"でももう予約の時間になってしまうわ！
+早く行きましょう！",Tapi sudah mau waktu reservasi!\nCepat pergi yuk!
+0000000000000,プロデューサー,"い、いや、待て
+まだ俺は行くとは……！","T-tunggu, sebentar.\nAku belum bilang akan pergi...!"
+0000000000000,プロデューサー,"……あ、椅子か
+ど、どうも……","...Ah, kursinya ya.\nT-terima kasih..."
+2013005110070,夏葉,ありがとう,Makasih.
+2013005110080,夏葉,"……ふふ、緊張しなくてもいいのよ
+食事をするだけなんだから","...Fufu, nggak perlu gugup kok.\nKita cuma makan saja."
+0000000000000,プロデューサー,いや、そうは言っても……,"Nggak, walaupun dibilang begitu..."
+0000000000000,プロデューサー,夏葉は、もう何にするか決まってるのか？,Natsuha sudah memutuskan mau pesan apa?
+2013005110090,夏葉,ええ、いつも食べているものにするわ,"Iya, aku akan pesan yang selalu kumakan."
+0000000000000,プロデューサー,それじゃあ、俺も同じものにしようかな……,Kalau begitu aku juga pesan yang sama deh...
+2013005110100,夏葉,わかったわ,Paham.
+2013005110110,夏葉,……ええ、そう、それをふたつお願い,"...Iya, betul, itu dua ya."
+2013005110120,夏葉,それと、そうね……じゃあこっちも,"Terus, iya ya... kalau begitu yang ini juga."
+0000000000000,プロデューサー,…………,......
+2013005110130,夏葉,……どうかしたの？プロデューサー,...Ada apa? Produser.
+0000000000000,プロデューサー,"いや……
+夏葉がお嬢様だってことを忘れてたと思ってな……",Nggak...\naku mikir aku lupa kalau Natsuha itu nona besar...
+2013005110140,夏葉,あら、それは褒められているのかしら？,"Wah, itu pujian ya?"
+0000000000000,プロデューサー,"えっ！？　あ、ああ！
+もちろんだ！",Eh!? A-iya!\nTentu saja!
+2013005110150,夏葉,"うふふ、そうね
+そういうことにしておくわ","Ufufu, iya ya.\nAnggap saja begitu."
+0000000000000,プロデューサー,"……そ、それにしてもいい雰囲気の店だな
+ひとりじゃ入ろうと思わないし、来られてよかったよ！","...T-tapi tempat ini suasananya bagus ya.\nSendiri aku nggak akan berpikir masuk, syukurlah bisa datang!"
+2013005110160,夏葉,"ふふ、気に入ってくれたのね
+嬉しいわ","Fufu, kamu menyukainya ya.\nAku senang."
+0000000000000,プロデューサー,"ああ、これからは打ち合わせとかパーティで
+こういうところに来るようになるかもしれないなぁ","Iya, mulai sekarang buat rapat atau pesta\nmungkin aku akan datang ke tempat seperti ini."
+2013005110170,夏葉,"うふふ……その時はアナタも一緒よ？
+きちんとエスコートしてもらわなきゃね",Ufufu... saat itu kamu juga bersama lho?\nKamu harus mengawalku dengan benar ya.
+2013005110180,夏葉,"──あら、どうしたのプロデューサー
+このあとまだデザートが出てくるのよ？","──Wah, ada apa Produser.\nSesudah ini masih ada hidangan penutup lho?"
+0000000000000,プロデューサー,"いや、こんなところに来ることもあまりないし
+お店の中を見てみようかなと……","Nggak, aku jarang datang ke tempat seperti ini,\njadi aku mikir mau lihat-lihat dalam tokonya..."
+2013005110190,夏葉,…………お会計かしら？,......Soal pembayaran ya?
+0000000000000,プロデューサー,…………お見通しか,......Ketahuan ya.
+2013005110200,夏葉,"もう、今日はお礼だって言ったじゃない
+私に払わせてちょうだい","Duh, hari ini kubilang ini ucapan terima kasih kan.\nBiarkan aku yang bayar."
+0000000000000,プロデューサー,しかし、そういうわけには……,"Tapi, nggak bisa begitu..."
+2013005110210,夏葉,"いいえ、ここには私が連れてきたんだし
+私が払うのが道理よ。気にしないで","Nggak, aku yang membawamu ke sini,\njadi aku yang bayar itu masuk akal. Jangan khawatir."
+0000000000000,プロデューサー,いや、俺が払うから大丈夫だ,"Nggak, aku yang bayar jadi nggak apa-apa."
+2013005110220,夏葉,"……こうなったらプロデューサーは
+絶対に曲げないわね",...Kalau sudah begini Produser\nsama sekali nggak akan mengalah ya.
+0000000000000,プロデューサー,夏葉だってそうだろ？,Natsuha juga begitu kan?
+2013005110230,夏葉,…………そうね,......Iya ya.
+2013005110240,夏葉,"でも、お礼はどうしてもさせて欲しいの
+だから私にはプロデューサーの分を払わせてちょうだい","Tapi aku benar-benar pengin berterima kasih,\njadi biarkan aku membayar bagian Produser."
+2013005110250,夏葉,"そのかわり、プロデューサーは私の分を払う
+……これでどう？","Sebagai gantinya, Produser membayar bagianku.\n...Gimana?"
+0000000000000,プロデューサー,"はは……すごいな
+俺も、全く同じことを言おうと思ってたんだ",Haha... hebat ya.\nAku juga berniat bilang hal yang persis sama.
+2013005110260,夏葉,"……そうだったの？
+うふふ……それじゃあ決まりね！",...Begitu ya?\nUfufu... kalau begitu sudah diputuskan ya!
+2013005110270,夏葉,"ちょうど最後のデザートも来たわ
+さぁ、プロデューサーも座って？","Hidangan penutup terakhirnya juga pas datang.\nNah, Produser juga duduk?"
+2013005110280,夏葉,ふたりでゆっくり、続きを楽しみましょう,Ayo nikmati kelanjutannya pelan-pelan berdua.
+info,produce_events/201300511.json,,
+Translator,,,

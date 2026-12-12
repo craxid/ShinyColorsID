@@ -1,0 +1,33 @@
+id,name,text,trans
+1010001000510010,智代子,……今日は、一日お菓子を我慢します……！,"...Hari ini, aku akan menahan diri dari camilan manis seharian...!"
+1010001000510020,智代子,"なぜなら、朝ご飯の後に、菓子パンをふたつ
+食べてしまったからです──！","Karena setelah sarapan, aku terlanjur makan
+dua roti manis──!"
+0000000000000,プロデューサー,悲しい決意だな……,Keputusan yang menyedihkan ya...
+0000000000000,プロデューサー,（ずいぶんと悩んで決めたようだが……）,"(Kelihatannya dia memutuskan itu setelah galau berat, tapi...)"
+select,,"レッスンや仕事で
+消費すればいい","Bakar saja lewat latihan
+dan pekerjaan."
+select,,"朝ごはんはいっぱい
+食べた方がいい","Sarapan memang sebaiknya
+makan yang banyak."
+select,,それは食べ過ぎ,Itu kebanyakan makan.
+1010001000510030,智代子,"はっ！　我慢しなくても、その手がありましたね……！
+プロデューサーさん、名案です！　さすが！","Ah! Tanpa menahan diri pun ada cara itu ya...!
+Produser-san, ide bagus! Hebat!"
+1010001000510040,智代子,"食べちゃった分、そしてこの後食べる分、
+今日は人一倍動き回ります！","Demi yang sudah kumakan, dan yang akan kumakan nanti,
+hari ini aku akan bergerak lebih aktif dari siapa pun!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1010001000510050,智代子,"そうなんですか！？
+……それじゃあ、パンもうひとつ食べてくればよかったなぁ","Begitu ya!?
+...Kalau begitu, harusnya tadi aku makan satu roti lagi."
+1010001000510060,智代子,惜しいことをしましたっ……！,Sayang banget...!
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1010001000510070,智代子,"や、やっぱり食べ過ぎですよね……？
+ううっ、なんとかしなきゃ……","Me-memang kebanyakan ya...?
+Uh, aku harus melakukan sesuatu..."
+1010001000510080,智代子,はぁ……ひとつめのパンで終わっておけば……！,Hah... harusnya berhenti di roti pertama...!
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101000100051.json,,
+Translator,,,

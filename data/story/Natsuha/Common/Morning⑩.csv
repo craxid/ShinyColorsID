@@ -1,0 +1,25 @@
+id,name,text,trans
+0000000000000,プロデューサー,"おはよう、夏葉
+……何してるんだ？","Selamat pagi, Natsuha.\n...Lagi ngapain?"
+1013001001010010,夏葉,"あら、プロデューサー
+ファッション雑誌の端に載ってたクイズを解いてるのよ……","Wah, Produser.\nAku lagi mengerjakan kuis di pojok majalah fashion..."
+1013001001010020,夏葉,でも、けっこう難しくてね……,"Tapi, cukup sulit juga..."
+0000000000000,プロデューサー,（なるほど……）,(Begitu ya...)
+select,,"クイズは解けないと
+気持ち悪いよな","Kalau kuis nggak\nterjawab, rasanya\nganjal ya."
+select,,集中してるな,Kamu fokus\nbanget ya.
+select,,裏に答えがあるぞ,Jawabannya ada\ndi belakang lho.
+1013001001010030,夏葉,そうなのよ！　いつまでも引っかかるの！,Iya itu! Rasanya kepikiran terus!
+1013001001010040,夏葉,"絶対に全部解いてみせるわよ
+見てなさい！",Aku pasti akan menyelesaikan semuanya.\nLihat saja!
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1013001001010050,夏葉,"……え？　何か言った？　プロデューサー
+ごめんなさい、集中してて……","...Eh? Kamu bilang sesuatu? Produser.\nMaaf, aku lagi fokus..."
+1013001001010060,夏葉,"うーん……あ、答えが分かっても教えないで
+自力で解きたいのよ","Hmm... ah, kalaupun tahu jawabannya jangan kasih tahu ya.\nAku mau menyelesaikannya sendiri."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja sih.)"
+1013001001010070,夏葉,裏に答え？　もう！　そんなことは分かってるわよ,Jawaban di belakang? Duh!\nItu aku juga tahu!
+1013001001010080,夏葉,でも、見ちゃったらクイズの意味がないでしょう？,"Tapi kalau dilihat, kuisnya jadi nggak ada artinya kan?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang yang lain...)
+info,produce_communications/101300100101.json,,
+Translator,,,

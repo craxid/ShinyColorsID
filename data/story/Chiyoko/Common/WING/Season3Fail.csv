@@ -1,0 +1,47 @@
+id,name,text,trans
+7902001060010,社長,"やはりここまで来ると、
+乗り越えるべき壁も高かったな……","Memang setelah sampai sejauh ini,
+dinding yang harus dilewati juga tinggi..."
+7901001060010,はづき,"結果は残念でしたけど……
+おふたりは立派にやってましたよ！","Hasilnya memang disayangkan, tapi...
+Anda berdua sudah melakukannya dengan hebat!"
+7901001060020,はづき,"ここまで来れただけでも、
+胸を張って誇れることだと私は思います","Bisa sampai sejauh ini saja,
+saya rasa patut dibanggakan dengan dada tegak."
+7902001060020,社長,"ああ、良い活躍だった
+それはたしかだ","Iya, perjuangan yang bagus.
+Itu pasti."
+0000000000000,プロデューサー,"……俺もそう思います
+彼女はよくやってくれました","...Saya juga berpikir begitu.
+Dia sudah melakukannya dengan baik."
+7901001060030,はづき,"その言葉を、彼女に直接
+言ってあげましょう？","Kata-kata itu, sampaikan langsung
+kepadanya ya?"
+0000000000000,プロデューサー,……はい,...Baik.
+7010001060010,智代子,"プロデューサーさん！
+結果は、どうでしたか？","Produser-san!
+Bagaimana hasilnya?"
+0000000000000,プロデューサー,"智代子……
+三次審査、だめだった……","Chiyoko...
+Seleksi ketiga, gagal..."
+7010001060020,智代子,…………,......
+7010001060030,智代子,……私、悔しいです……！,...Aku kesal...!
+7010001060040,智代子,"チョコアイドルとしてやっていくんだって、
+ちゃんと思えたばっかりだったのに……！","Padahal aku baru saja benar-benar yakin
+akan terus jadi idol cokelat...!"
+7010001060050,智代子,今の私じゃ、まだまだなんだ……,Aku yang sekarang masih jauh dari cukup...
+0000000000000,プロデューサー,智代子……,Chiyoko...
+0000000000000,プロデューサー,ここまでよく頑張ったけど、残念だったな……,"Kamu sudah berusaha keras sampai sini, tapi sayang sekali ya..."
+7010001060060,智代子,"私……これからも
+チョコアイドルとしてやっていきたいです！","Aku... mulai sekarang pun
+ingin terus jadi idol cokelat!"
+7010001060070,智代子,"だから、プロデューサーさん
+これからも、私のプロデュース、お願いしてもいいですか？","Jadi, Produser-san,
+bolehkah aku minta kamu terus memproduseriku?"
+0000000000000,プロデューサー,ああ、もちろんだ！　また一緒に頑張っていこう,"Iya, tentu saja! Ayo berusaha bersama lagi."
+7010001060080,智代子,はい！　ありがとうございます！,Iya! Terima kasih!
+7010001060090,智代子,"こんなところで、
+チョコアイドル園田智代子は終わらせません！","Idol cokelat Sonoda Chiyoko
+tidak akan berakhir di tempat seperti ini!"
+info,produce_events/701000106.json,,
+Translator,,,

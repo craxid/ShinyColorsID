@@ -1,0 +1,26 @@
+id,name,text,trans
+4010001000220010,智代子,"見ててくださいねプロデューサーさん！
+今日までのレッスンの成果、出しきってきますから！","Lihat aku ya, Produser-san!
+Aku akan mengeluarkan semua hasil latihanku sampai hari ini!"
+0000000000000,プロデューサー,（智代子の気持ちを、後押ししてやりたいな……）,(Aku ingin mendukung perasaan Chiyoko...)
+select,,"チョコアイドルの
+全力を見せてくれ","Tunjukkan kekuatan penuh
+idol cokelat."
+select,,努力は裏切らない,Usaha tidak akan mengkhianatimu.
+select,,"レッスン以上の
+力を見せてみろ","Tunjukkan kekuatan melebihi
+saat latihan."
+4010001000220020,智代子,"了解です！　今日は『チョコっと』なんて言わないですよ、
+今できること、全部やっちゃうので！","Siap! Hari ini aku tidak akan bilang 'sedikit saja',
+aku akan melakukan semua yang kubisa sekarang!"
+0000000000000,プロデューサー,（よし、モチベーションはバッチリだな！）,"(Bagus, motivasinya pas sekali!)"
+4010001000220030,智代子,"はい！　プロデューサーさんと積み重ねてきたもの、
+ステージで見せてきちゃいますね！","Iya! Semua yang sudah kubangun bersama Produser-san,
+akan kutunjukkan di panggung!"
+0000000000000,プロデューサー,（これなら大丈夫だな）,(Kalau begini pasti aman.)
+4010001000220040,智代子,"本番でひときわ輝いてこそ、ってことですか……！
+や、やってみます！","Maksudnya justru harus bersinar mencolok saat tampil ya...!
+A-aku coba!"
+0000000000000,プロデューサー,（プレッシャーをかけてしまったか……）,(Apa aku malah memberi tekanan...?)
+info,produce_communication_cheers/401000100022.json,,
+Translator,Batsu,,

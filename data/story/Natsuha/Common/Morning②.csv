@@ -1,0 +1,24 @@
+id,name,text,trans
+1013001000210010,夏葉,この問いは……,Pertanyaan ini...
+0000000000000,プロデューサー,"おはよう
+……学校の課題か、仕事との両立は大変そうだな",Selamat pagi.\n...Tugas sekolah ya? Menyeimbangkan sekolah dan pekerjaan pasti berat.
+1013001000210020,夏葉,"問題ないわ
+もちろん、どちらも手は抜いていないわよ？","Nggak masalah kok.\nTentu saja, dua-duanya nggak kukerjakan setengah-setengah lho?"
+0000000000000,プロデューサー,（夏葉はこう言っているが……）,(Natsuha bilang begitu sih...)
+select,,結果は伴うかな？,hasilnya akan\nsepadan nggak ya?
+select,,成績良さそうだな,Nilai kamu\npasti bagus ya.
+select,,加減しないと,Harus tahu\nbatasnya juga.
+1013001000210030,夏葉,"結果ですって？
+ふふっ、甘く見ないでもらいたいわね","Hasil katamu?\nFufu, jangan meremehkanku ya."
+1013001000210040,夏葉,"もちろんそうしてみせるわ
+目指すはトップよ！",Tentu saja akan kubuktikan.\nTargetku yang teratas!
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1013001000210050,夏葉,え、ええ。悪くはないわよ？,I-iya. Nggak buruk kok?
+1013001000210060,夏葉,"だけど、トップクラスではないのよね
+もっと努力しないといけないわ",Tapi belum yang teratas di kelas sih.\nAku harus berusaha lebih keras lagi.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja sih.)"
+1013001000210070,夏葉,加減？　私は中途半端が好きじゃないの！,Tahu batas? Aku nggak suka yang setengah-setengah!
+1013001000210080,夏葉,やるかやらないか、それ以外は考えられないわね,"Lakukan atau tidak, selain itu nggak terpikirkan olehku."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang yang lain...)
+info,produce_communications/101300100021.json,,
+Translator,,,

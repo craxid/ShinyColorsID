@@ -1,0 +1,44 @@
+id,name,text,trans
+0000000000000,プロデューサー,"おい、樹里！
+『W.I.N.G.』の三次審査、通過したぞ！","Oi, Juri!
+Kamu lolos seleksi ketiga 'W.I.N.G.'!"
+7011001050010,樹里,よしっ！,Baik!
+0000000000000,プロデューサー,やったな、樹里ならやれると思ってたぞ,"Berhasil, Juri, kupikir kamu bisa."
+7011001050020,樹里,"……ほ、ホントか？
+実は、アタシけっこー不安だったんだよな","...B-benarkah?
+Sebenarnya aku cukup cemas."
+0000000000000,プロデューサー,"おいおい、もっと自信を持っていいぞ
+樹里は精一杯やれることやってるからな","Hei, hei, kamu boleh lebih percaya diri.
+Juri melakukan sebisanya habis-habisan."
+7011001050030,樹里,"……アタシのこと、そうやって見てくれているのは
+悪い気しね－けどさ","...Kalau kamu melihatku seperti itu,\nrasanya nggak buruk juga sih."
+7011001050040,樹里,"でもよ、『W.I.N.G.』が近付いてくると
+そのデカさもわかってくるんだ","Tapi ya, makin dekat W.I.N.G.,\nmakin kerasa juga betapa besarnya acara itu."
+7011001050050,樹里,"そう簡単には届かね－ステ－ジだなって
+けど……",Kayak panggung yang nggak gampang dicapai gitu.\nTapi...
+0000000000000,プロデューサー,けど？,Tapi?
+7011001050060,樹里,だんだん 『W.I.N.G.』が近くに見えてきた気がするぜ,"Sedikit demi sedikit, rasanya W.I.N.G. mulai terlihat dekat."
+0000000000000,プロデューサー,"ああ、そうだな
+この勢いで一緒に最終審査を突破しよう！","Iya, benar.\nAyo teruskan semangat ini dan tembus seleksi terakhir bersama!"
+7011001050070,樹里,"お、おう
+これからもよろしく頼むな",O-oh.\nMohon bantuannya juga ke depannya.
+7011001050080,樹里,"……アタシがここまで来れたのは、
+アンタのそれがあるからだな",...Aku bisa sampai sejauh ini karena\nsikapmu yang seperti itu.
+0000000000000,プロデューサー,それって？,Maksudnya?
+7011001050090,樹里,"アンタが一緒に頑張ってくれたから、
+ここまで来れた……ってことだよ","Karena kamu berjuang bersamaku,\naku bisa sampai di sini... itu maksudku."
+0000000000000,プロデューサー,"おお……
+樹里にそう言ってもらえるなんて、感慨深いな",Wah...\nAku terharu mendengar kamu bilang begitu.
+7011001050100,樹里,"はあ？
+そんなに感動することかよ",Hah?\nMemangnya segitu mengharukannya?
+0000000000000,プロデューサー,"そりゃ感動するさ
+樹里は変わったな、と思ってな",Ya jelas terharu.\nAku merasa kamu sudah berubah.
+7011001050110,樹里,"そう、か？　あんま自覚はね－けど
+もしかしたら……ホントに少しずつ変わってきてるのかもな","Oh ya? Aku sendiri nggak terlalu sadar sih, tapi\nmungkin... aku memang benar-benar berubah sedikit demi sedikit."
+0000000000000,プロデューサー,"今の方が活き活きしてていいぞ
+これからもっと変わっていける",Kamu sekarang jauh lebih hidup.\nKe depannya kamu bisa berubah lebih banyak lagi.
+0000000000000,プロデューサー,"よし、本番に向けてスケジュ－ルを組んでいくぞ
+今まで以上に大変になるぞ？","Baik, aku akan menyusun jadwal menuju hari H.\nBakalan lebih berat dari sebelumnya, lho?"
+7011001050120,樹里,ああ、いくらでも付き合ってやるよ！,"Iya, aku temani berapa pun itu!"
+info,produce_events/701100105.json,,
+Translator,Enzo and Mondo,,

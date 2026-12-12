@@ -1,0 +1,21 @@
+id,name,text,trans
+6011001060010,樹里,"アタシが優勝か……
+なんか、今でも実感わかね－よ……",Aku yang menang ya...\nRasanya sampai sekarang pun belum terasa nyata...
+0000000000000,プロデューサー,"やったな、樹里！　優勝だ！
+おめでとう！","Berhasil ya, Juri! Kamu juara!\nSelamat!"
+6011001060020,樹里,"なあ、プロデュ－サ－……
+これ、夢じゃね－よな……？","Hei, Produser...\nIni bukan mimpi, kan...?"
+0000000000000,プロデューサー,"ああ、夢じゃないぞ！
+樹里が１番になったんだよ！","Iya, ini bukan mimpi!\nJuri jadi nomor satu!"
+6011001060030,樹里,"やっぱこれ、現実なんだよな……！
+見ててくれたよな、プロデュ－サ－？","Ternyata ini memang kenyataan ya...!\nKamu melihatnya kan, Produser?"
+0000000000000,プロデューサー,"もちろんだ
+今までで一番、格好よかったぞ！",Tentu saja.\nItu yang paling keren dari yang pernah ada!
+6011001060040,樹里,"ま、マジか……！？
+……へへ、なんか嬉しいな","Se-serius...!?\n...Hehe, rasanya senang."
+6011001060050,樹里,"でも、優勝できたのはアタシだけじゃなくて、
+プロデュ－サ－のお陰でもあった気がするんだ","Tapi aku bisa menang bukan cuma karena aku sendiri,\nrasanya juga berkat Produser."
+6011001060060,樹里,"これからもアイドルとして、
+アタシのこと支えてくれよ、プロデュ－サ－！","Mulai sekarang pun sebagai idol,\ndukung aku ya, Produser!"
+info,produce_events/601100106.json,,
+Translator,Enzo and Mondo,,

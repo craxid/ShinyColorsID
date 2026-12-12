@@ -1,0 +1,108 @@
+id,name,text,trans
+1012001020010,凛世,"……トレーナーさま
+先ほどの、ところは……","……Trainer-sama
+Bagian yang tadi……"
+1012001020020,凛世,……はい、もっと腕を……,"……Iya, lengannya lebih……"
+1012001020030,凛世,"ありがとう、ございます
+……今日は、ここまで、なのですね","Terima kasih banyak.
+……Hari ini sampai di sini, ya."
+1012001020040,凛世,"本日も、ありがとう、ございました……
+次回も、お願いいたします……","Hari ini juga terima kasih banyak……
+Lain kali juga mohon bantuannya……"
+0000000000000,プロデューサー,"（今日もしっかりレッスンに励んでるな
+真面目過ぎるくらいだ）","(Hari ini juga dia tekun pelajaran.
+Saking seriusnya.)"
+0000000000000,プロデューサー,"お疲れ、凛世
+近頃すごく上達してきたな","Kerja bagus, Rinze.
+Belakangan ini kamu makin mahir."
+1012001020050,凛世,"プロデューサーさま……
+見ていて、くださったのですね","Produser-sama……
+Anda melihat saya, ya."
+1012001020060,凛世,プロデューサーさまの、ご指導の、おかげです,Berkat bimbingan Produser-sama.
+0000000000000,プロデューサー,"ああ、凛世が熱心に課題をこなしてくれるから
+スケジュールの組み甲斐があるよ","Ya, karena Rinze tekun mengerjakan tugas,
+menyusun jadwal jadi terasa berharga."
+1012001020070,凛世,いえ、お褒めいただくようなことでは……,"Tidak, itu bukan hal yang pantas dipuji……"
+0000000000000,プロデューサー,"それだけじゃないんだ、
+凛世の頑張りを社長も褒めていたぞ！","Bukan cuma itu,
+usaha Rinze juga dipuji Presiden, lho!"
+1012001020080,凛世,……はい、これからも、精進いたします,"……Iya, ke depannya juga saya akan berlatih."
+0000000000000,プロデューサー,……？　あんまり……うれしそうじゃないな？,……? Kamu kayaknya nggak terlalu…… senang?
+1012001020090,凛世,"いえ、プロデューサーさまに、お喜びいただく……
+それだけが、凛世の幸せなのです","Tidak, membuat Produser-sama senang……
+hanya itu kebahagiaan Rinze."
+0000000000000,プロデューサー,……そ、そうか,"……Be, begitu, ya."
+0000000000000,プロデューサー,"（一応、喜んではくれているのかな？　でも
+なんとなくアイドルに対する興味が薄いような……）","(Setidaknya dia senang, ya? Tapi
+kayaknya minatnya terhadap idol agak tipis……)"
+1012001020100,凛世,"プロデューサーさま……？
+どうか、されましたか？","Produser-sama……?
+Apa terjadi sesuatu?"
+0000000000000,プロデューサー,"いや、なんていうか……
+ちょっと聞いてみたいんだけど","Nggak, gimana, ya……
+Aku pengen nanya sedikit."
+1012001020110,凛世,はい。どのような、ことでも,Iya. Apa pun itu.
+select,,"なんで俺の誘いを
+受けてくれたんだ？","Kenapa kamu menerima
+ajakanku?"
+select,,"何かやってみたい
+仕事はないか？","Ada pekerjaan yang
+pengen kamu coba?"
+select,,"あまり無理はしすぎ
+ないようにな","Jangan terlalu
+memaksakan diri."
+0000000000000,,//凛世、少し照れながら,Rinze merasa sedikit malu.
+1012001020120,凛世,"それは……プロデューサーさまのお言葉が、
+凛世を、変えてしまったのです……","Itu…… kata-kata Produser-sama
+telah mengubah Rinze……"
+0000000000000,プロデューサー,"（……「最高の舞台に連れていく」って言ったんだよな
+あの言葉を、凛世はずっと……）","(……Aku bilang 「akan kubawa ke panggung terbaik」, ya.
+Kata-kata itu, Rinze selalu……)"
+0000000000000,プロデューサー,"（なるほどな、凛世はまだこのくらいで
+気を緩めるわけにはいかないと思っていたんだ……）","(Begitu, ya, Rinze berpikir dia belum boleh
+mengendurkan semangat hanya segini……)"
+0000000000000,プロデューサー,"さすが凛世だ。俺もこの世界に引き込んだ責任があるしな、
+最高の舞台を目指して一緒に頑張ろう！","Memang Rinze. Aku juga bertanggung jawab sudah menarikmu ke dunia ini,
+mari berusaha bersama membidik panggung terbaik!"
+1012001020130,凛世,"はい。
+貴方さまのため、邁進して、参ります","Iya.
+Demi Anda, saya akan terus maju."
+1012001020140,凛世,末永く……お願い、いたします,Untuk selamanya…… mohon bantuannya.
+1012001020150,凛世,"プロデューサーさまが、お望みであれば……
+凛世は、拒むことはいたしません……","Kalau Produser-sama menginginkannya……
+Rinze tidak akan menolak……"
+0000000000000,プロデューサー,"そ、そうか……ありがとう。助かるよ
+けど……しいて言うなら何かないか？","Be, begitu, ya…… terima kasih. Sangat membantu.
+Tapi…… kalau dipaksa bilang, ada sesuatu?"
+1012001020160,凛世,"凛世は、プロデューサーさまに、見ていただける……
+それだけで……","Rinze bisa dilihat Produser-sama……
+itu saja sudah……"
+0000000000000,プロデューサー,"な、なるほど……なんだか期待されてるみたいだな
+凛世がそう言うなら俺もできる限り一緒にいるよ","Be, begitu, ya…… kayaknya aku diharapkan, ya.
+Kalau Rinze bilang begitu, aku juga sebisa mungkin akan bersamamu."
+1012001020170,凛世,"ふふ
+ありがたき、お言葉……","Fufu
+Kata-kata yang patut disyukuri……"
+1012001020180,凛世,"……これからも、お頼み申し上げます
+プロデューサーさま","……Ke depannya juga, saya mohon bantuannya,
+Produser-sama."
+0000000000000,プロデューサー,"やりたくない仕事があれば必ず相談してくれ
+できるだけ凛世の意見を尊重したいんだ","Kalau ada pekerjaan yang nggak pengen kamu lakukan, pasti konsultasikan, ya.
+Aku pengen menghormati pendapat Rinze sebisa mungkin."
+1012001020190,凛世,"無理、でしょうか
+そのようなことは……","Memaksakan diri, ya.
+Hal seperti itu……"
+1012001020200,凛世,"どのようなことも受け入れると……
+この凛世、心に決めております","Apa pun akan saya terima……
+Rinze ini sudah memantapkan hati."
+0000000000000,プロデューサー,"そうか……変な心配をしてすまなかったな
+凛世のその覚悟があれば、きっとこの先もうまくいく","Begitu, ya…… maaf sudah khawatir yang aneh-aneh.
+Dengan tekad Rinze itu, ke depannya pasti berjalan baik."
+0000000000000,プロデューサー,"俺も凛世の覚悟に応えられるように、頑張るよ
+これからもよろしくな","Aku juga akan berusaha agar bisa menjawab tekad Rinze.
+Ke depannya mohon bantuannya."
+1012001020210,凛世,"はい……プロデューサーさまの想いに応えられるよう……
+精進いたします","Iya…… agar bisa menjawab perasaan Produser-sama……
+saya akan berlatih."
+info,produce_events/101200102.json,,
+Translator,,,

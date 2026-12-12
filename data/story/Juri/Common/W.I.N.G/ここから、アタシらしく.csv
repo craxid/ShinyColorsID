@@ -1,0 +1,110 @@
+id,name,text,trans
+1011001020010,樹里,はぁ……,Hah...
+0000000000000,プロデューサー,"ん？　どうしたんだ、樹里？
+何か気になることでもあるのか？","Hm? Ada apa, Juri?\nAda yang mengganjal pikiranmu?"
+1011001020020,樹里,"……逆に、アンタは気になんね－のかよ
+アタシがこの場にいることについてさ","...Sebaliknya, kamu nggak merasa ada yang aneh?\nSoal aku berada di tempat ini."
+0000000000000,プロデューサー,"この場にって……別に、気にならないけどな
+今日は宣材写真を撮る日だって、説明してなかったか？","Di tempat ini... nggak, aku nggak merasa aneh sih.\nHari ini hari pengambilan foto promosi, sudah kujelaskan, kan?"
+1011001020030,樹里,"そういうことじゃね－っての
+アレを見ても、アンタは何も思わね－のか？",Bukan itu maksudku.\nLihat mereka pun kamu nggak berpikir apa-apa?
+0000000000000,プロデューサー,"アレって……
+ああ、他のアイドルの撮影を見ていたんだな","Mereka...\nOh, kamu melihat pemotretan idol lain ya."
+0000000000000,プロデューサー,"だけど、どうしてそんなに気にしてるんだ？
+宣材写真は、普段通りの姿を見せればいいんだぞ？","Tapi kenapa kamu begitu memikirkannya?\nFoto promosi cukup menunjukkan dirimu seperti biasanya, lho?"
+1011001020040,樹里,"はぁ？　普段通りって……
+アンタ、何言ってんだよ",Hah? Seperti biasanya...\nKamu ngomong apa sih?
+1011001020050,樹里,"他のアイドルたちの笑顔が見えてんのか？
+可愛いポ－ズとって、にっこり笑って……","Kamu lihat senyum idol-idol lain itu?\nBerpose imut, tersenyum lebar..."
+1011001020060,樹里,"あんな姿、アタシにできると思うか？
+普段通りのアタシの中に、あんな笑顔はねぇだろーが",Menurutmu aku bisa berpose seperti itu?\nDiriku yang biasanya nggak punya senyum seperti itu.
+0000000000000,プロデューサー,"（そうか……樹里は周りのアイドルを見て
+自分が同じことをできるか気にしていたんだな）",(Begitu ya... Juri melihat idol di sekitarnya dan\nkhawatir apakah dia bisa melakukan hal yang sama.)
+0000000000000,プロデューサー,（それなら、俺が樹里にかけるべき言葉は……）,"(Kalau begitu, kata yang harus kukatakan pada Juri adalah...)"
+select,,"だったら
+笑わないのはどうだ？","Kalau begitu,\ngimana kalau nggak tersenyum?"
+select,,"樹里は
+笑顔も可愛いと思うぞ","Menurutku senyum\nJuri juga imut, lho."
+select,,"格好いい
+決めポ－ズを撮ろう",Ayo ambil pose keren\nyang mantap.
+1011001020070,樹里,"はぁ？
+笑わないって……それじゃ宣材にならねぇだろ","Hah?\nNggak tersenyum... itu nggak bisa jadi bahan promosi, kan?"
+0000000000000,プロデューサー,"そんなことはないさ
+宣材写真だからって、無理に笑顔を作る必要はないんだ","Nggak juga.\nMentang-mentang foto promosi, kamu nggak harus memaksakan senyum."
+0000000000000,プロデューサー,"樹里がどんな女の子なのか紹介するためのものなんだから
+普段の樹里らしさが出る写真を撮ればいいんだよ","Ini untuk memperkenalkan Juri itu gadis seperti apa,\njadi ambil saja foto yang menunjukkan ciri khasmu biasanya."
+1011001020080,樹里,ふぅん……,Hmm...
+1011001020090,樹里,"……アンタがそれでいいって言うんなら
+アタシもその方が楽だし、そうするけどよ","...Kalau kamu bilang itu boleh,\naku juga lebih santai begitu, jadi akan kulakukan."
+1011001020100,樹里,"けど、それで本当に大丈夫なのか？
+アイドルってもっと、笑顔を振りまくもんじゃね－の？","Tapi itu benar-benar nggak apa-apa?\nIdol itu seharusnya lebih banyak menebar senyum, kan?"
+0000000000000,プロデューサー,"そこはアイドルによるんじゃないか
+笑顔の可愛さが魅力のアイドルもいるだろうし－－","Itu tergantung idolnya, bukan?\nAda idol yang daya tariknya senyum imut, dan——"
+0000000000000,プロデューサー,"樹里みたいに、ク－ルな表情が魅力的なアイドルを
+好きになってくれるお客さんもたくさんいるはずだよ",Pasti banyak penonton yang menyukai idol seperti Juri\nyang daya tariknya ekspresi keren.
+1011001020110,樹里,"はぁっ……！？　な、なんだよアンタ
+魅力がどうとか、言ってて恥ずかしくねぇのか？","Hah...!? A-apa sih kamu?\nSoal daya tarik segala, kamu nggak malu bilang begitu?"
+0000000000000,プロデューサー,"ん？　まぁな。プロデュ－サ－として
+自分が受け持ったアイドルの魅力を考えるのは当然だろ","Hm? Ya nggak. Sebagai produser,\nwajar memikirkan daya tarik idol yang kutangani, kan?"
+1011001020120,樹里,そうかよ……まぁなんでもいいけどさ,Begitu ya... ya terserah sih.
+1011001020130,樹里,"そういうことなら、アタシは好きにやらせてもらうから
+後で文句言うんじゃね－ぞ？","Kalau begitu, aku akan melakukannya sesukaku,\njangan protes belakangan ya?"
+0000000000000,プロデューサー,（お？　この樹里の表情、さっきまでよりずっと……）,(Oh? Ekspresi Juri ini jauh lebih... dari sebelumnya.)
+1011001020140,樹里,それじゃ、行ってくるぜプロデュ－サ－,"Kalau begitu, aku pergi dulu ya, Produser."
+0000000000000,プロデューサー,"（うん。今の樹里の雰囲気なら
+魅力的な宣材写真が撮れること、間違いなしだな……！）","(Iya. Dengan suasana Juri sekarang,\npasti bisa dapat foto promosi yang menarik...!)"
+1011001020150,樹里,なっ……！,A-apa...!
+1011001020160,樹里,"……ばっ、ばかやろ－！
+ふざけたこと言ってんじゃね－ぞ",...Da-dasar bodoh!\nJangan bilang hal yang nggak-nggak.
+1011001020170,樹里,"アタシの笑顔……可愛いって……
+そ、そんなわけ、あるかよ……！",Senyumku... imut katanya...\nMa-mana mungkin begitu...!
+1011001020180,樹里,"つ、つ－かよく考えたらテメ－
+アタシの笑顔なんか見たことね－だろ！","Tu-tunggu, kalau dipikir-pikir kamu\nbelum pernah melihat senyumku, kan?!"
+0000000000000,プロデューサー,"まぁ、確かにそうだな
+実際には見たことがないよ","Ya, memang benar.\nSebenarnya aku belum pernah melihatnya."
+1011001020190,樹里,"ほ、ほらみろ！
+やっぱりテキトー言っただけじゃねぇか",Li-lihat kan!\nTernyata kamu cuma asal ngomong.
+1011001020200,樹里,ったく……ふざけやがって……,Duh... kamu ini main-main saja...
+0000000000000,プロデューサー,"でも、見なくたって分かる
+普段から樹里は魅力的だし、笑ったら絶対に可愛い","Tapi aku tahu tanpa melihat pun.\nKamu biasanya sudah menarik, kalau tersenyum pasti imut."
+1011001020210,樹里,"ななな……こ、このっ！
+調子のいいことばっかり言ってんじゃねえよ！",A-apa-apa... ka-kamu ini!\nJangan terus bilang hal manis begitu!
+0000000000000,プロデューサー,そんなにカリカリするなよ。俺は思ったことを言っただけだ,Jangan segitu kesalnya. Aku cuma bilang apa yang kupikirkan.
+1011001020220,樹里,……こ、コイツ,...Orang ini.
+1011001020230,樹里,……なぁ、テキト－言ったわけじゃね－んだよな？,"...Hei, kamu nggak asal ngomong, kan?"
+0000000000000,プロデューサー,テキト－？,Asal ngomong?
+1011001020240,樹里,"……はぁ。もういいよ
+笑顔で写真、撮ってくればい－んだろ？","...Hah. Sudahlah.\nAku cukup foto sambil tersenyum, kan?"
+0000000000000,プロデューサー,"樹里……！
+けど、いいのか？","Juri...!\nTapi, nggak apa-apa?"
+1011001020250,樹里,"まぁな。……ガラじゃねぇけど
+アイドルやるって決めたわけだしな","Ya....Ini bukan gayaku, tapi\naku sudah memutuskan jadi idol."
+1011001020260,樹里,一度決めた以上はやってやるよ,"Sekali memutuskan, akan kulakukan."
+0000000000000,プロデューサー,"よし、その意気だ！
+いい笑顔を期待してるぞ！","Baik, semangat itu bagus!\nAku menantikan senyum yang bagus!"
+1011001020270,樹里,い、いちいちうるせ－んだよ！,Berisik banget sih!
+1011001020280,樹里,"格好いい？
+……可愛いじゃなくてか？",Keren?\n...Bukan imut?
+0000000000000,プロデューサー,"樹里の場合は、可愛いより
+格好いいポ－ズの方が似合うと思うんだ。どうだ？","Menurutku untuk Juri, pose keren lebih cocok\ndaripada pose imut. Gimana?"
+1011001020290,樹里,"……ま、そうだな
+アタシもその方が、自分に向いてると思うけど","...Ya, benar juga.\nAku juga merasa itu lebih cocok untukku."
+1011001020300,樹里,"でも、他のアイドルたちは笑顔で撮ってるだろ
+格好いいなんて、アイドルらしくね－んじゃねぇの？","Tapi idol lain berfoto sambil tersenyum, kan?\nKalau keren, bukannya nggak terlihat seperti idol?"
+0000000000000,プロデューサー,"そんなことはないさ
+樹里は樹里らしい形でアイドルをやっていけばいいんだよ",Nggak juga.\nJuri cukup jadi idol dengan caramu sendiri.
+0000000000000,プロデューサー,"可愛いアイドルは抵抗あるかもしれないけど
+格好いいアイドルなら、目指していけるんじゃないか？","Idol imut mungkin terasa berat untukmu, tapi\nkalau idol keren, kamu bisa membidiknya, kan?"
+1011001020310,樹里,"格好いいアイドル……か
+アイドルにも色んな方向性があるんだな",Idol keren... ya.\nTernyata idol juga punya berbagai arah ya.
+1011001020320,樹里,"……よし。そろそろアタシの出番だし
+行ってくるよ、プロデュ－サ－","...Baik. Sebentar lagi giliranku,\naku pergi dulu ya, Produser."
+0000000000000,プロデューサー,"お、どういう写真を撮るのか
+考えはまとまったのか？","Oh, kamu sudah memutuskan mau ambil foto\nseperti apa?"
+1011001020330,樹里,ん？……ま－な,"Hm? ...Ya, begitulah."
+1011001020340,樹里,"どのくらいできるかはわかんねぇけど
+今のアタシにできる、一番格好いいポ－ズで決めてくるよ","Aku nggak tahu sejauh apa bisa melakukannya, tapi\naku akan tampil dengan pose paling keren yang bisa kulakukan sekarang."
+1011001020350,樹里,"でも、もっと格好いいポ－ズがあると思ったら
+言ってくれよ？　自己満足で終わりたくね－からな","Tapi kalau kamu merasa ada pose yang lebih keren,\nbilang ya? Aku nggak mau berakhir cuma puas sendiri."
+info,produce_events/101100102.json,,
+Translator,Enzo and Mondo,,

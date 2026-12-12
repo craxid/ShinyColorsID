@@ -1,0 +1,20 @@
+id,name,text,trans
+5011001000210010,樹里,"よっしゃー！　見てたかプロデューサー！
+ばっちり決めてやったぜ！","Yesss! Kamu lihat kan, Produser!\nAku tampil dengan mantap!"
+0000000000000,プロデューサー,"ああ。ちゃんと見てたぞ
+樹里、合格おめでとう！","Iya. Aku melihatnya baik-baik.\nJuri, selamat sudah lolos!"
+0000000000000,プロデューサー,"今までの努力が実を結んだな
+本当によく頑張ってくれたよ",Usaha kerasmu selama ini membuahkan hasil.\nKamu benar-benar sudah berjuang dengan baik.
+5011001000210020,樹里,"へへ、まあな。アタシだって
+伊達にレッスンをこなしてきたわけじゃねーよ？","Hehe, ya dong. Aku juga\nnggak asal menjalani latihan, lho?"
+0000000000000,プロデューサー,"わかってるさ。俺も樹里が頑張る姿は見てきたし
+結果に結びついて、本当に良かったよ","Aku tahu. Aku juga melihatmu berjuang,\ndan syukurlah itu berujung pada hasil."
+5011001000210030,樹里,"そっか。……まあ、いつもレッスンとか
+付き合ってくれてありがとな","Begitu ya. ...Ya, makasih sudah selalu\nmenemaniku latihan dan sebagainya."
+5011001000210040,樹里,"けど、ここで安心するわけにはいかねーよな
+むしろ、こっからが本番なんだ",Tapi aku nggak bisa santai di sini.\nMalah dari sinilah yang sesungguhnya dimulai.
+5011001000210050,樹里,しっかり見ててくれよな、プロデューサー！,"Lihat baik-baik ya, Produser!"
+0000000000000,プロデューサー,"（本当に頼もしくなったな、樹里
+これならきっと本番も大丈夫だろう）","(Kamu benar-benar jadi bisa diandalkan ya, Juri.\nKalau begini, hari H pasti baik-baik saja.)"
+info,produce_communication_auditions/501100100021.json,,
+Translator,Enzo and Mondo,,

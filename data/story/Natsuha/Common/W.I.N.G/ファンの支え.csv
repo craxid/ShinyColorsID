@@ -1,0 +1,37 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,"Kamu, bagaimana pendapatmu tentang idol yang kamu tangani?"
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","...Memang kami kalah, tapi\nsaya pikir dialah idol terbaik."
+6902001070020,社長,……！　そうか……,...! Begitu ya...
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね",Fufu.\nKata-kata yang ingin didengar presiden keluar apa adanya ya.
+6901001070020,はづき,"もし違う言葉が出てきたら、
+説教してやるって言って聞かなかったのに","Kalau kata-kata lain yang keluar,\npadahal beliau bersikeras akan menceramahimu."
+6902001070030,社長,"……うるさいぞ。とにかく、
+そういうことなら私から言うことはない","...Berisik. Pokoknya,\nkalau begitu tidak ada yang perlu kukatakan."
+6902001070040,社長,"さあ、早くその最高のアイドルに
+会いに行ってこい","Nah, cepat temui idol terbaik itu."
+0000000000000,プロデューサー,……はい！,...Iya!
+0000000000000,プロデューサー,"……どうだ、夏葉
+少しは心の整理ができたか？","...Gimana, Natsuha.\nHatimu sudah sedikit tertata?"
+6013001070010,夏葉,"……ありがとう、プロデューサー
+やっぱり、さっきの強がりは見抜かれていたのね","...Makasih, Produser.\nTernyata kepura-puraan kuatku tadi ketahuan ya."
+6013001070020,夏葉,"……『W.I.N.G.』が終わった後、私
+とても大切なことに気づいたの","...Sesudah 『W.I.N.G.』 berakhir, aku\nmenyadari hal yang sangat penting."
+6013001070030,夏葉,"ステージが終わった後にね、ファンの人たちが
+いっぱい声をかけてきてくれて……","Sesudah panggung berakhir, para penggemar\nbanyak menyapaku..."
+6013001070040,夏葉,"私はこんなにも
+支えられていたんだって教えられたわ",Aku diajari kalau aku didukung\nsebesar ini.
+0000000000000,プロデューサー,ああ……！,Iya...!
+6013001070050,夏葉,"……ファンの存在って偉大よね
+負けた私にも、声援を送ってくれる",...Keberadaan penggemar itu hebat ya.\nMereka memberi sorakan bahkan ke aku yang kalah.
+6013001070060,夏葉,"アイドルって人に元気を与える仕事だと思ってたけど、
+逆に勇気をもらうことのほうが多いのかもしれないわ","Aku pikir idol itu pekerjaan memberi semangat ke orang,\ntapi mungkin lebih sering kami yang menerima keberanian."
+6013001070070,夏葉,"だから大丈夫よ、プロデューサー
+支えてくれるファンがいる限り、私は絶対に諦めないから","Jadi nggak apa-apa, Produser.\nSelama ada penggemar yang mendukung, aku sama sekali nggak akan menyerah."
+0000000000000,プロデューサー,"ああ、そうだな！　ファンのためにも
+もっともっと魅力的なアイドルを目指していこう！","Iya, betul! Demi penggemar juga,\nayo mengincar idol yang lebih memikat lagi!"
+6013001070080,夏葉,"もちろん、私の一番のファンはプロデューサーでしょう？
+これからもいろいろあると思うけど、よろしく頼むわね","Tentu saja, penggemar nomor satuku Produser kan?\nMulai sekarang pun akan ada macam-macam, mohon bantuannya ya."
+info,produce_events/601300107.json,,
+Translator,,,

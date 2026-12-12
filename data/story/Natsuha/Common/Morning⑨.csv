@@ -1,0 +1,24 @@
+id,name,text,trans
+1013001000910010,夏葉,うふふ。ねぇ、聞いてプロデューサー,"Ufufu. Eh, dengar ya Produser."
+0000000000000,プロデューサー,どうした？　何かいいことでもあったのか？,Ada apa? Ada hal bagus?
+1013001000910020,夏葉,ええ！　さっき事務所の前で散歩中の犬を見かけたのよ,Iya! Tadi di depan kantor aku lihat anjing yang lagi diajak jalan.
+0000000000000,プロデューサー,なるほど……,Begitu ya...
+select,,犬、かわいいよな,Anjing itu lucu\nya.
+select,,犬が好きなんだな,Kamu suka\nanjing ya.
+select,,"犬もいいけど
+猫もいいよな","Anjing bagus,\ntapi kucing\njuga bagus ya."
+1013001000910030,夏葉,"かわいいわよね！　
+私も飼ってるんだけど……あ、そうだわ！","Lucu kan!\nAku juga pelihara sih... ah, iya!"
+1013001000910040,夏葉,"カトレアの写真、ちょうど持ってたの！
+見て、とても可愛らしいのよ♪","Aku kebetulan bawa foto Cattleya!\nLihat, lucu banget lho♪"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1013001000910050,夏葉,"ええ、好きよ
+プロデューサーはどう？","Iya, aku suka.\nProduser gimana?"
+1013001000910060,夏葉,"私は、特にゴールデンレトリーバーみたいな
+大型のものが好きね","Aku terutama suka yang besar,\nseperti Golden Retriever."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja sih.)"
+1013001000910070,夏葉,プロデューサーは猫が好きなのかしら？,Produser suka kucing ya?
+1013001000910080,夏葉,猫にはあまり詳しくないのよね……,Aku nggak terlalu paham soal kucing sih...
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang yang lain...)
+info,produce_communications/101300100091.json,,
+Translator,,,

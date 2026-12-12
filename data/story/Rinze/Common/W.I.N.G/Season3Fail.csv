@@ -1,0 +1,41 @@
+id,name,text,trans
+7902001060010,社長,"やはりここまで来ると、
+乗り越えるべき壁も高かったな……","Kalau sudah sampai sejauh ini,
+dinding yang harus dilampaui juga tinggi, ya……"
+7901001060010,はづき,"結果は残念でしたけど……
+おふたりは立派にやってましたよ！","Hasilnya sayang sekali, tetapi……
+Anda berdua sudah melakukannya dengan hebat!"
+7901001060020,はづき,"ここまで来れただけでも、
+胸を張って誇れることだと私は思います","Bisa sampai sejauh ini saja,
+saya rasa itu hal yang patut dibanggakan dengan dada tegak."
+7902001060020,社長,"ああ、良い活躍だった
+それはたしかだ","Ya, itu pencapaian yang bagus.
+Itu pasti."
+0000000000000,プロデューサー,"……俺もそう思います
+彼女はよくやってくれました","……Saya juga berpikir begitu.
+Dia sudah melakukannya dengan baik."
+7901001060030,はづき,"その言葉を、彼女に直接
+言ってあげましょう？","Kata-kata itu, sampaikan langsung
+kepadanya, yuk?"
+0000000000000,プロデューサー,……はい,……Iya.
+0000000000000,プロデューサー,"凛世……今回は通過できなかった……
+俺も残念だ……","Rinze…… kali ini nggak lolos……
+Aku juga menyesal……"
+7012001060010,凛世,そう、なのですね……,"Begitu, ya……"
+7012001060020,凛世,"ですが……
+不思議、なのです……","Tetapi……
+aneh, ya……"
+0000000000000,プロデューサー,どうしたんだ？,Ada apa?
+7012001060030,凛世,凛世は、プロデューサーさまの期待に、応えたいと……,Rinze ingin memenuhi harapan Produser-sama……
+7012001060040,凛世,そのことだけを、思って参りました,Hanya itu yang saya pikirkan selama ini.
+7012001060050,凛世,"ですが……
+この気持ちは、なんと、言うのでしょう……？","Tetapi……
+perasaan ini, namanya apa, ya……?"
+0000000000000,プロデューサー,"……きっと、もうすぐその答えがわかる時がくる
+一緒に答えを見つけに行こう、凛世","……Pasti segera datang waktu kita tahu jawabannya.
+Mari cari jawabannya bersama, Rinze."
+7012001060060,凛世,"はい……
+ともに、参ります……！","Iya……
+Saya ikut bersama Anda……!"
+info,produce_events/701200106.json,,
+Translator,alice,,

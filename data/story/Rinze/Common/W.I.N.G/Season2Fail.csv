@@ -1,0 +1,37 @@
+id,name,text,trans
+7901001040010,はづき,"残念ですね……。一次審査を突破できたんですし、
+この調子で、と思ったんですけど","Sayang sekali, ya…… Padahal sudah bisa lolos penilaian pertama,
+saya kira dengan ritme ini bisa lanjut."
+7901001040020,はづき,現実は、なかなか厳しいですね……,"Kenyataannya memang cukup keras, ya……"
+7902001040010,社長,"しかし、新人アイドルと新人プロデューサーにしては、
+悪くない結果だった","Tapi untuk idol baru dan produser baru,
+hasilnya tidak buruk."
+0000000000000,プロデューサー,"でも、まだまだ先にも行けたと思うんです
+俺にもっと力があれば……！","Tapi saya rasa kami masih bisa melangkah lebih jauh.
+Kalau saja saya punya lebih banyak kemampuan……!"
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Aku menghargainya, tapi aku tidak ingin mendengar keluhan."
+7902001040030,社長,"力が足りないのなら、彼女とともに
+これから成長していけばいいだけのことだ","Kalau kemampuanmu kurang, kamu cukup
+bertumbuh bersamanya mulai sekarang."
+0000000000000,プロデューサー,"……そうですね
+彼女に、会いに行ってきます","……Benar juga.
+Saya pergi menemuinya."
+7902001040040,社長,ああ、行ってこい,"Ya, pergilah."
+0000000000000,プロデューサー,"残念だけど凛世、
+今回は……通過できなかったみたいだ","Sayang sekali, Rinze,
+kali ini…… kayaknya nggak lolos."
+7012001040010,凛世,はい……,Iya……
+7012001040020,凛世,"申し訳ございません
+そんな、お顔を……","Maafkan saya.
+Wajah seperti itu……"
+0000000000000,プロデューサー,いや、謝る必要なんてないぞ,"Nggak, nggak perlu minta maaf."
+0000000000000,プロデューサー,ダンスも、歌も、どんどん上手くなっている,Tarian dan nyanyianmu makin bagus.
+0000000000000,プロデューサー,"足りないものが単純な技術じゃないことはわかっているんだ
+もう審査なんて関係ない……何度でも考えてみよう。一緒に","Aku tahu yang kurang bukan sekadar teknik.
+Penilaian sudah nggak penting…… mari pikirkan berkali-kali. Bersama."
+7012001040030,凛世,一緒に……,Bersama……
+7012001040040,凛世,"貴方さまが、おっしゃるなら
+必ずや……","Kalau Anda berkata begitu,
+pasti……"
+info,produce_events/701200104.json,,
+Translator,,,

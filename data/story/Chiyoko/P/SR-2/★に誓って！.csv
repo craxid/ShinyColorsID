@@ -1,0 +1,115 @@
+id,name,text,trans
+2010005110010,智代子,おはようございますっ、プロデューサーさん！,"Selamat pagi, Produser-san!"
+0000000000000,プロデューサー,"おお、おはよう
+今日は一段と元気だな","Oh, selamat pagi.
+Hari ini kamu lebih semangat ya."
+2010005110020,智代子,"はいっ！　今日はですね、特別に良いことがあったんです！
+なんとなんと──？","Iya! Hari ini ada hal yang sangat baik!
+Tebak apa──?"
+2010005110030,智代子,"じゃじゃーん！
+限定ショップのチョコレート、買えちゃいましたー！","Tada!
+Aku berhasil beli cokelat toko terbatas!"
+2010005110040,智代子,"すっごく並んだんです……！　それに、今にも
+売り切れちゃいそうだったから、心配で心配で──！","Antreannya panjang banget...! Lagipula kelihatan
+akan segera habis, aku khawatir sekali──!"
+0000000000000,プロデューサー,"そうか、無事買えて良かったなぁ
+……あれ。その袋──","Begitu ya, syukurlah berhasil beli.
+...Eh. Kantong itu──"
+2010005110050,智代子,"？
+あっ、もしかしてプロデューサーさんも狙ってました？","Eh?
+Ah, jangan-jangan Produser-san juga mengincarnya?"
+0000000000000,プロデューサー,"いや、そうじゃなくて……ああ、やっぱりだ
+智代子、これ。今朝届いてた荷物だよ","Nggak, bukan itu... ah, memang benar.
+Chiyoko, ini. Paket yang tiba pagi ini."
+2010005110060,智代子,おんなじ紙袋！？,Kantong kertas yang sama!?
+0000000000000,プロデューサー,ファンの方からのプレゼントみたいだ,Kelihatannya hadiah dari penggemar.
+2010005110070,智代子,"わぁ……！　すごい偶然です！
+……あっ、お手紙もついてる──","Wah...! Kebetulan sekali!
+...Ah, ada suratnya juga──"
+2010005110080,智代子,──……えへへ、そっかぁ……,"──...Ehehe, begitu ya..."
+2010005110090,智代子,プロデューサーさん,Produser-san.
+2010005110100,智代子,"このお手紙をくれた方、海の撮影の時の写真を見て、
+私のファンになってくれたんだそうです","Orang yang memberi surat ini jadi penggemarku
+setelah melihat foto pemotretan di laut."
+0000000000000,プロデューサー,"そうかぁ……良かったなぁ
+それは、あの時勇気を出した頑張りが実ったってことだ","Begitu ya... syukurlah.
+Itu artinya keberanianmu waktu itu membuahkan hasil."
+2010005110110,智代子,えへへ……！,Ehehe...!
+2010005110120,智代子,"こういうふうに、あの時のことが良かったんだって
+わかるの……なんか、グッと来ちゃいますね","Mengetahui hal waktu itu ternyata baik seperti ini...
+rasanya menyentuh hati ya."
+0000000000000,プロデューサー,"それは、頑張ってる人へのご褒美だからな
+智代子は存分に味わっていい","Itu hadiah buat orang yang berusaha.
+Kamu boleh menikmatinya sepuasnya, Chiyoko."
+2010005110130,智代子,"うわぁ、プロデューサーさんチョコみたい……
+甘すぎですよ～","Wah, Produser-san seperti cokelat...
+terlalu manis~"
+0000000000000,プロデューサー,……そうか？,...Begitu ya?
+2010005110140,智代子,そうです。……でも、ありがとうございます,Iya. ...Tapi terima kasih.
+2010005110150,智代子,"プロデューサーさんが褒めてくれるから、
+また頑張るぞって思えます！","Karena Produser-san memujiku,
+aku merasa bisa berusaha lagi!"
+2010005110160,智代子,"──あ、そうだ！　プロデューサーさん、
+チョコ食べましょう！　私が買ってきた方！","──Ah iya! Produser-san,
+ayo makan cokelat! Yang kubeli!"
+2010005110170,智代子,"頂いたものは私が大事に食べますけど、
+おんなじチョコですし、あの時みたいにおすそ分けです！","Yang kuterima akan kumakan dengan hati-hati,
+tapi cokelatnya sama, jadi kubagi seperti waktu itu!"
+0000000000000,プロデューサー,ああ、ありがとう,"Iya, terima kasih."
+2010005110180,智代子,"えへへー、ここのチョコ、色んなモチーフが入ってて、
+可愛い！　って有名なんですよ～","Ehehe, cokelat di sini motifnya bermacam-macam,
+terkenal imut lho~"
+2010005110190,智代子,"ほらほら、イルカとかカニとか……
+こっちはお花と太陽と……月かな？","Lihat lihat, lumba-lumba dan kepiting...
+yang ini bunga, matahari, dan... bulan ya?"
+0000000000000,プロデューサー,本当だ、色々あるんだなぁ,"Benar, bermacam-macam ya."
+2010005110200,智代子,"はい！　どれから食べようか迷っちゃいますよね……！
+見てるだけで幸せになれますっ！","Iya! Bingung mulai makan dari mana ya...!
+Melihatnya saja membuat bahagia!"
+2010005110210,智代子,──はっ！,──Ah!
+0000000000000,プロデューサー,……ど、どうした？,...A-ada apa?
+2010005110220,智代子,"プロデューサーさん！
+私、次はチョコになることを目標にします！！","Produser-san!
+Targetku berikutnya adalah menjadi cokelat!!"
+0000000000000,プロデューサー,……詳しく教えてもらっていいか？,...Boleh jelaskan lebih detail?
+2010005110230,智代子,"はい。ご覧の通り、チョコレートは、見ても楽しい、
+食べても美味しいスイーツです","Iya. Seperti yang kamu lihat, cokelat adalah manisan yang
+menyenangkan dilihat dan enak dimakan."
+2010005110240,智代子,"私も、アイドルとして……歌って良し、踊って良し、
+実際に会っても良し──そんな存在になりたいと思いました","Aku juga sebagai idol... ingin jadi sosok yang bagus menyanyi,
+bagus menari, dan bagus saat bertemu langsung──begitu pikirku."
+2010005110250,智代子,"それに、こうやってチョコのモチーフに選ばれてるものは、
+みんなが知ってる、有名で可愛いものばかりです！","Lagipula motif yang dipilih untuk cokelat ini
+semuanya terkenal dan imut yang dikenal semua orang!"
+2010005110260,智代子,"これって、みんなに認めてもらえて、
+好かれてるって証拠だと思いませんかっ？","Ini bukti diakui dan disukai semua orang,
+menurutmu begitu kan?"
+2010005110270,智代子,"だから、いつか自分モチーフのチョコができるくらい、
+アイドルを頑張りたいなって！","Jadi aku ingin berusaha jadi idol sampai suatu hari
+ada cokelat bermotif diriku!"
+2010005110280,智代子,──この、チョコヒトデみたいに！,──Seperti cokelat bintang laut ini!
+0000000000000,プロデューサー,…………,......
+0000000000000,プロデューサー,"……なるほど、そういうことだったんだな
+しっかりした目標を持つのは、良いことだと思う","...Begitu ya, maksudnya begitu.
+Memiliki target yang jelas itu bagus menurutku."
+0000000000000,プロデューサー,……でも多分、そのチョコは星型だ,...Tapi mungkin cokelat itu bentuk bintang.
+2010005110290,智代子,"えー？　プロデューサーさんってば、
+これは正真正銘ヒトデ……","Eh? Produser-san ini,
+ini bintang laut asli..."
+2010005110300,智代子,……じゃないですねっ！？,...bukan ya!?
+2010005110310,智代子,"あっ、あれー……！？
+せっかく決まったと思ったのに……！","Ah, lho...!?
+Padahal kupikir sudah mantap...!"
+0000000000000,プロデューサー,"でも、思いは伝わったよ
+これからも一緒に頑張ろうな","Tapi perasaanmu tersampaikan.
+Ayo terus berusaha bersama ya."
+2010005110320,智代子,プロデューサーさん……！,Produser-san...!
+2010005110330,智代子,"こほんっ……
+じゃあ、改めまして！","Ehem...
+Kalau begitu sekali lagi!"
+2010005110340,智代子,チョコアイドル園田智代子は、この星型チョコに誓って！,Idol cokelat Sonoda Chiyoko bersumpah pada cokelat bentuk bintang ini!
+2010005110350,智代子,"チョコのモチーフになれるほど、
+スターなアイドルになってみせますねっ！","Aku akan jadi idol bintang sampai bisa
+jadi motif cokelat!"
+info,produce_events/201000511.json,,
+Translator,,,

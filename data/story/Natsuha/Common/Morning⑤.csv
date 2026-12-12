@@ -1,0 +1,22 @@
+id,name,text,trans
+1013001000510010,夏葉,"プロデューサー、
+パソコンに集中しすぎて猫背になってるわよ","Produser,\nkamu terlalu fokus ke komputer sampai bungkuk lho."
+0000000000000,プロデューサー,本当だ、気を付けないとな,"Benar juga, aku harus hati-hati."
+1013001000510020,夏葉,ほら、真っすぐ伸ばしなさい？,"Nah, tegakkan punggungmu?"
+0000000000000,プロデューサー,夏葉はいつも姿勢がいいよな……,Postur Natsuha selalu bagus ya...
+select,,見習いたいな,Aku pengin\nmencontohmu.
+select,,コツはあるのか？,Ada\ntriknya?
+select,,どうしてだ？,Kenapa bisa begitu?
+1013001000510030,夏葉,私の真似を？　なら、普段から私のことをよく見てなさい！,"Mencontohku? Kalau begitu, biasakan memperhatikan aku baik-baik!"
+1013001000510040,夏葉,"けど、お手本にされるなら私ももっと気をつけないとね
+うふふ、気が引き締まるわ","Tapi kalau dijadikan contoh, aku juga harus lebih hati-hati.\nUfufu, jadi makin semangat nih."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1013001000510050,夏葉,コツ？　……そうね、あるとすればひとつだけ,"Trik? ...Iya, kalau ada, cuma satu."
+1013001000510060,夏葉,"常に気を付けることよ！　
+いつも人に見られていると思えばいいわ",Selalu berhati-hati!\nAnggap saja kamu selalu diperhatikan orang.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja sih.)"
+1013001000510070,夏葉,当然のことよ,Sudah sewajarnya.
+1013001000510080,夏葉,自分を美しく見せる努力は怠るべきではないと思うわ,"Menurutku, usaha untuk menampilkan diri dengan indah itu nggak boleh diabaikan."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang yang lain...)
+info,produce_communications/101300100051.json,,
+Translator,,,

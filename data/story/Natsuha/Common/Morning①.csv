@@ -1,0 +1,23 @@
+id,name,text,trans
+1013001000110010,夏葉,おはよう、プロデューサー,"Selamat pagi, Produser."
+0000000000000,プロデューサー,ん？　ああ、おはよう,"Hm? Ah, selamat pagi."
+1013001000110020,夏葉,"なんだか気が抜けてるわね？
+１日の始まりなんだから、挨拶はちゃんとした方がいいわよ","Kok kelihatan lemas ya?\nIni awal hari, jadi sapaan sebaiknya dilakukan dengan benar lho."
+0000000000000,プロデューサー,（挨拶か、そうだな……）,"(Sapaan ya, benar juga...)"
+select,,夏葉！　おはよう！,Natsuha! Selamat pagi!
+select,,おはようございます,Selamat pagi.
+select,,グッドモーニング,Good morning.
+1013001000110030,夏葉,ふふっ、いいわね！,"Fufu, bagus!"
+1013001000110040,夏葉,"元気に挨拶もできたことだし
+いい１日になりそうだわ","Sudah menyapa dengan semangat begitu,\nsepertinya hari ini akan jadi hari yang baik."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1013001000110050,夏葉,おはようございます,Selamat pagi.
+1013001000110060,夏葉,"礼儀正しい挨拶もいいわね
+そこは評価に値するわ",Sapaan yang sopan juga bagus.\nItu patut diapresiasi.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja sih.)"
+1013001000110070,夏葉,なぜ英語にしたの？　理由を聞きたいところね,Kenapa pakai bahasa Inggris? Aku jadi pengin tahu alasannya.
+1013001000110080,夏葉,"……まあ、いいわ
+今日の予定はどうなっているのかしら？","...Yah, sudahlah.\nJadwal hari ini bagaimana?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang yang lain...)
+info,produce_communications/101300100011.json,,
+Translator,,,

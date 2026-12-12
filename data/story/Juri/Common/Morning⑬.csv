@@ -1,0 +1,32 @@
+id,name,text,trans
+0000000000000,プロデューサー,それってファッション誌か、樹里？,"Itu majalah fashion, Juri?"
+1011001001310010,樹里,"たまには、普段着ないような服にも
+チャレンジしてみよーと思ってさ","Kadang aku ingin mencoba pakaian yang
+biasanya tidak kupakai."
+1011001001310020,樹里,"プロデューサーだったら、
+アタシにはどんな服が似合うと思う？","Kalau Produser, pakaian apa yang menurutmu
+cocok denganku?"
+0000000000000,プロデューサー,それはもちろん……,Itu tentu...
+select,,花柄フリルのかわいい服,Pakaian imut motif bunga dan renda lipit.
+select,,黒くてレースが付いた服,Pakaian hitam berenda.
+select,,いつも通りが一番！,Seperti biasa yang terbaik!
+1011001001310030,樹里,"ふ、フリル……！？
+そこまで女の子らしーのは考えてなかったな……","R-renda lipit...!?
+Aku tidak memikirkan yang secewek itu..."
+1011001001310040,樹里,"せ、折角だし、
+プロデューサーが言うなら試してみるか……","Y-yah, mumpung,
+kalau Produser bilang begitu coba saja..."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, kami bicara dengan seru.)"
+1011001001310050,樹里,"黒くてレース……それってゴスロリのことか？
+レースはともかく黒っぽいのは悪くねーよなぁ","Hitam berenda... itu goth loli?
+Renda aside, yang hitam tidak buruk."
+1011001001310060,樹里,"でも、アタシに似合うかなぁ……
+お、おかしくても笑うなよ？","Tapi cocok denganku tidak, ya...
+J-jangan tertawa kalau aneh, ya?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bicara biasa saja.)"
+1011001001310070,樹里,"いつものアタシの服装を
+褒めてくれるのは嬉しいけどさ……","Aku senang kamu memuji pakaianku yang biasa, tapi..."
+1011001001310080,樹里,でも、やっぱり挑戦してみたい気がするんだよな,Tapi aku memang ingin mencobanya.
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101100100131.json,,
+Translator,Enzo and Mondo,,

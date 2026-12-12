@@ -1,0 +1,112 @@
+id,name,text,trans
+2013004010010,夏葉,おかえりなさい！　遅かったわね,Selamat datang kembali! Lama juga ya.
+0000000000000,プロデューサー,"ただいま。とりあえず
+近くの本屋にあったものは一通り買ってきたよ","Aku pulang. Pokoknya
+semua yang ada di toko buku dekat sini sudah kubeli."
+2013004010020,夏葉,"見せてみて！
+……ふうん……","Coba lihat!
+...Hmm..."
+2013004010030,夏葉,"これなら今年の流行りは掴めそうね……
+ありがとう、お疲れ様","Dengan ini aku bisa menangkap tren tahun ini...
+Terima kasih, kerja bagus."
+0000000000000,プロデューサー,"もう水着のピックアップか
+用意がいいな","Sudah mulai memilih baju renang ya?
+Persiapanmu matang."
+2013004010040,夏葉,"ええ、いつチャンスが転がってきても良いようにね
+最高の状態にしておかなくちゃ！","Iya, supaya kapan pun kesempatan datang, aku siap.
+Aku harus menjaga kondisiku tetap yang terbaik!"
+0000000000000,プロデューサー,確かに……備えあれば憂い無しだ,Benar... Sedia payung sebelum hujan.
+2013004010050,夏葉,言っておくけどアナタもよ？,"Kubilang ya, kamu juga lho?"
+2013004010060,夏葉,たとえば、急に海外の水着ロケが入っても大丈夫？,"Misalnya, kalau tiba-tiba ada pemotretan baju renang di luar negeri, kamu siap?"
+0000000000000,プロデューサー,"海外か……
+それだと英語が少し不安かな……","Luar negeri ya...
+Kalau begitu bahasa Inggrisku agak mengkhawatirkan..."
+2013004010070,夏葉,あら、文法？　スピーキング？,"Oh, tata bahasanya? Bicara?"
+2013004010080,夏葉,"今のうちに勉強しておきましょう
+私、本ならなんでも持ってるの","Mulai sekarang ayo belajar.
+Soal buku, aku punya semuanya."
+2013004010090,夏葉,"一度、言語体系から学んでみるのも良いかもね！
+世界の言葉は繋がっているってわかるから","Mempelajari sistem bahasanya sekali juga bagus lho!
+Kamu akan paham kalau bahasa-bahasa dunia itu saling terhubung."
+2013004010100,夏葉,"後はVRトレーニング！
+渦巻く英語の中心でエクササイズするマシンなの！","Setelah itu latihan VR!
+Mesin untuk berolahraga di tengah pusaran bahasa Inggris!"
+2013004010110,夏葉,こうやって……！,Begini...!
+0000000000000,プロデューサー,あっ、夏葉。ここは狭いから……！,"Ah, Natsuha. Di sini sempit...!"
+2013004010120,夏葉,あら、そうだったわね,"Oh, iya juga ya."
+2013004010130,夏葉,VRの時はレッスン室を借りることにしましょう,"Untuk VR, ayo pinjam ruang latihan saja."
+0000000000000,プロデューサー,持ってくるのか……！,Kamu benar-benar akan membawanya...!
+2013004010140,夏葉,"もちろんよ？　アナタは私のプロデューサーなんだから
+同じように準備万端でいてもらいたいの","Tentu saja? Kamu Produserku,
+aku ingin kamu juga siap sepenuhnya seperti aku."
+2013004010150,夏葉,"今回で言えば水着ロケね
+状況を具体的にイメージしておくといいわ","Untuk kali ini soal pemotretan baju renang ya.
+Bayangkan situasinya secara konkret, itu bagus."
+0000000000000,プロデューサー,なるほど、イメージか……,"Begitu ya, membayangkan..."
+2013004010160,夏葉,"今、やってみましょう！
+プロデューサーも座って？","Ayo coba sekarang!
+Produser juga duduk ya?"
+2013004010170,夏葉,まず場所を想像してみるの,"Pertama, bayangkan tempatnya."
+2013004010180,夏葉,ニース、カリブ……,"Nice, Karibia..."
+2013004010190,夏葉,"いえ『世界一周ロケツアー』ね！
+スケールが大きいもの！","Tidak, ""Tur Lokasi Keliling Dunia"" ya!
+Skalanya besar!"
+2013004010200,夏葉,次は水着。世界の海に負けられないわ……,Berikutnya baju renang. Kita tidak boleh kalah dari laut dunia...
+2013004010210,夏葉,見て、これはどうかしら？,"Lihat, yang ini bagaimana?"
+select,,似合いそうだ,"Kelihatannya
+cocok."
+select,,"写真だと
+イメージしにくい","Kalau dari foto
+sulit
+membayangkannya."
+select,,こっちはどうだ？,"Yang ini
+bagaimana?"
+2013004010220,夏葉,……足りないわ！,...Kurang!
+2013004010230,夏葉,もっと強くイメージして！,Bayangkan lebih kuat lagi!
+0000000000000,プロデューサー,（うーむ……）,(Hmm...)
+2013004010240,夏葉,"アナタの心の中に
+この水着を着た私は見える！？","Di dalam hatimu,
+apa kamu bisa melihat aku memakai baju renang ini!?"
+0000000000000,プロデューサー,世界の海で水着撮影中の夏葉……,Natsuha saat pemotretan baju renang di laut dunia...
+0000000000000,プロデューサー,（夏葉なら自分のどんな姿をイメージするのだろう）,"(Kalau Natsuha, sosok dirinya yang seperti apa yang dia bayangkan ya)"
+0000000000000,プロデューサー,えーと……,Eh...
+0000000000000,プロデューサー,"全生命が振り向かざるを得ない
+エメラルドブルーに祝福された裸足の人魚……！","Putri duyung bertelanjang kaki yang diberkati biru zamrud,
+yang membuat semua makhluk hidup tak bisa tidak menoleh...!"
+2013004010250,夏葉,……合格よ！！,...Lulus!!
+2013004010260,夏葉,"良くできたわね
+表現力はもっと磨けると思うけれど、そういうことよ！","Kerja bagus.
+Daya ungkapmu masih bisa diasah lagi, tapi maksudnya begitu!"
+2013004010270,夏葉,"現実にできるように一緒に頑張りましょう
+アナタのイメージ通りの姿を見せてあげるわ！","Ayo berusaha bersama supaya jadi nyata.
+Akan kutunjukkan sosok sesuai bayanganmu!"
+2013004010280,夏葉,楽しみにしていなさい！,Nantikan saja!
+2013004010290,夏葉,それなら見に行きましょう！,Kalau begitu ayo pergi melihatnya langsung!
+2013004010300,夏葉,"……ああ、でも今日はレッスンがあるから
+別の日になってしまうけれど……","...Ah, tapi hari ini ada latihan,
+jadi harus hari lain..."
+0000000000000,プロデューサー,夏葉は雑誌で十分なんじゃないのか？,"Bukankah majalah saja cukup untukmu, Natsuha?"
+2013004010310,夏葉,もう！　違うでしょう？,"Duh! Bukan itu maksudku, kan?"
+2013004010320,夏葉,私だけがイメージできていても意味がないわ！,Tidak ada artinya kalau hanya aku yang bisa membayangkannya!
+0000000000000,プロデューサー,"そうだったな、すまん
+空いている日を連絡するよ","Iya juga, maaf.
+Nanti kuhubungi hari yang kosong."
+2013004010330,夏葉,"早めに頂戴ね？
+チャンスは待ってくれないのだから！","Secepatnya ya?
+Kesempatan tidak akan menunggu!"
+0000000000000,プロデューサー,"全然違うタイプだけど
+こういうのも良いんじゃないかな","Tipenya sama sekali berbeda, tapi
+yang seperti ini juga bagus, kan?"
+2013004010340,夏葉,見せてみて？,Coba kulihat?
+2013004010350,夏葉,……！！,......!!
+2013004010360,夏葉,どうしてこの水着を見逃したのかしら,Kenapa baju renang ini bisa kulewatkan ya.
+2013004010370,夏葉,"すごいオーラ……
+まさに世界を目指す為の水着だわ……","Auranya luar biasa...
+Ini benar-benar baju renang untuk menaklukkan dunia..."
+0000000000000,プロデューサー,やったな、夏葉！,"Berhasil ya, Natsuha!"
+2013004010380,夏葉,ええ、いますぐ手に入れましょう！,"Iya, ayo dapatkan sekarang juga!"
+2013004010390,夏葉,"アナタはここにいて
+私、手配してくるから……！","Kamu di sini saja.
+Aku akan mengurusnya...!"
+info,produce_events/201300401.json,,
+Translator,vio,,

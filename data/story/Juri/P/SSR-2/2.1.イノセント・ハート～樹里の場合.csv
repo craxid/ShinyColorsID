@@ -1,0 +1,95 @@
+id,name,text,trans
+2011006010010,樹里,（いぬ、ねこ、くま……）,"(Anjing, kucing, beruang...)"
+2011006010020,樹里,…………,......
+2011006010030,樹里,（……これは──タマネギか……？）,(...Ini——bawang bombai ya...?)
+0000000000000,プロデューサー,"……お、樹里
+そのストラップ、もらってくれるのか！　助かるよ……","...Oh, Juri.\nStrap itu, kamu mau menerimanya! Membantu sekali..."
+2011006010040,樹里,"ちっ……げーーよ！！
+なんでそうなるんだよ！",Bu-bukan!!\nKenapa jadi begitu?!
+0000000000000,プロデューサー,"え？　そうなのか……？
+ずっと見てたから、欲しいのかと……","Eh? Begitu ya...?\nKarena kamu terus melihatnya, kukira kamu menginginkannya..."
+2011006010050,樹里,"や、別にアタシはなんでタマネギなのか
+気になっただけだし──","Ya, aku cuma penasaran kenapa\nbawang bombai saja——"
+2011006010060,樹里,…………まぁいいか……,............Ya sudahlah...
+2011006010070,樹里,"つーか、こんなものなんでアンタが持ってんだよ
+しかも、こんなにたくさん……","Lagipula, kenapa kamu punya barang seperti ini?\nApalagi sebanyak ini..."
+0000000000000,プロデューサー,"コンビニで買った
+栄養ドリンクのおまけについてきたんだよ",Kubeli di minimarket.\nItu bonus yang datang bersama minuman nutrisi.
+0000000000000,プロデューサー,"事務所に置いておいたら
+誰かが持っていってくれるかと思ったんだが──","Kupikir kalau kutinggal di kantor\nseseorang akan membawanya, tapi——"
+0000000000000,プロデューサー,実は、３日もここに放置されてるんだ,Sebenarnya sudah 3 hari dibiarkan di sini.
+2011006010080,樹里,……お、おー,...O-oh.
+0000000000000,プロデューサー,"というわけで樹里
+遠慮せず好きなのを持っていっていいんだぞ","Jadi begitu, Juri.\nJangan sungkan, bawa saja yang kamu suka, lho."
+2011006010090,樹里,え、や……だからいいって,"Eh, ya... jadi nggak usah."
+2011006010100,樹里,"それにこういうキャラクターもののストラップとか……
+アタシには似合わねーし……",Lagipula strap karakter seperti ini...\nnggak cocok untukku...
+0000000000000,プロデューサー,いやいや、そんなことはないぞ,"Nggak, nggak, nggak begitu, kok."
+0000000000000,プロデューサー,"……でも、そうか
+樹里もいらないとなると……","...Tapi, begitu ya.\nKalau Juri juga nggak membutuhkannya..."
+select,,"もう捨てるしか
+ないのか……",Apa nggak ada pilihan\nselain membuangnya...
+select,,樹里にアテはないか？,Juri punya kenalan yang mau?
+select,,責任を持って俺が使おう,Aku akan bertanggung jawab\nmemakainya.
+2011006010110,樹里,"えっ
+捨てるって……マジかよ",Eh.\nMembuangnya... serius?
+0000000000000,プロデューサー,"ああ。もったいないが……
+みんな興味がないみたいだし……","Iya. Sayang sih, tapi...\nsemuanya kelihatan nggak tertarik..."
+2011006010120,樹里,…………！,......!
+2011006010130,樹里,"そんな目で見つめてくるな……！
+タマネギ……っ！",Jangan menatapku dengan mata seperti itu...!\nBawang bombai...!
+0000000000000,プロデューサー,樹里……？,Juri...?
+2011006010140,樹里,"あー……！
+もうっ、仕方ねー！","Aduh...!\nDuh, nggak ada pilihan!"
+2011006010150,樹里,こいつら全員まとめて、アタシが面倒を見る！！,"Semuanya sekaligus, aku yang akan mengurusnya!!"
+0000000000000,プロデューサー,"えっ……！
+樹里、本当か！？","Eh...!\nJuri, serius!?"
+0000000000000,プロデューサー,しかし、なんでそんな心変わりを……,Tapi kenapa kamu berubah pikiran begitu...
+2011006010160,樹里,"困ってるやつらを
+このまま見捨てるのは性に合わねーんだよ！",Menelantarkan mereka yang kesulitan\nbegitu saja nggak sesuai sifatku!
+0000000000000,プロデューサー,困ってる『やつら』……,"""Mereka yang kesulitan""..."
+2011006010170,樹里,……な、なんだよ,...A-apa?
+0000000000000,プロデューサー,あぁいや……気にしないでくれ,"Ah, nggak... jangan pedulikan."
+0000000000000,プロデューサー,"（樹里は本当に、
+優しくて純粋な子だよなぁ……）",(Juri benar-benar\ngadis yang baik dan murni ya...)
+0000000000000,プロデューサー,学校の友達とかで、こういうのが好きな子とか……,"Teman sekolah atau semacamnya, anak yang suka hal seperti ini..."
+2011006010180,樹里,き、急に言われてもな……,Ka-kalau tiba-tiba dibilang begitu...
+2011006010190,樹里,"大体、アタシから
+こんな可愛いもん急に渡されたら……怖いだろ","Lagipula, kalau dariku tiba-tiba diberi\nbarang imut seperti ini... menakutkan, kan?"
+0000000000000,プロデューサー,"そんなことないだろう
+俺は樹里からもらえたら、普通に嬉しいぞ","Nggak begitu, menurutku.\nKalau aku dapat dari Juri, aku senang biasa saja, lho."
+2011006010200,樹里,……それ、マジで言ってんのか……？,"...Itu, kamu serius bilang begitu...?"
+0000000000000,プロデューサー,ああ、もちろん,"Iya, tentu saja."
+2011006010210,樹里,ふ、ふーん。そっか……,H-hmm. Begitu ya...
+2011006010220,樹里,"まぁ……
+探せばいないこともないだろうし",Ya...\nkalau dicari mungkin ada juga.
+2011006010230,樹里,"アンタがそう言うなら
+ちょっとだけ頑張ってみるか","Kalau kamu bilang begitu,\naku coba berjuang sedikit saja ya."
+0000000000000,プロデューサー,"本当か！？
+た、助かるよ……",Serius!?\nMe-membantu sekali...
+0000000000000,プロデューサー,頼んだぞ、樹里……！,"Kuserahkan padamu ya, Juri...!"
+2011006010240,樹里,お、おー……！,O-oh...!
+2011006010250,樹里,結局プロデューサーが使うのかよ！,Ternyata akhirnya Produser yang memakainya ya!
+0000000000000,プロデューサー,"ああ……
+捨てるのはかわいそうだしな……","Iya...\nMembuangnya kasihan juga, sih..."
+0000000000000,プロデューサー,"しかし……こんなにストラップを
+つけるところ、あったかな……","Tapi... strap sebanyak ini,\napa ada tempat memasangnya ya..."
+2011006010260,樹里,"…………
+アンタがその、可愛いやつを……","......\nKamu itu, yang imut itu..."
+2011006010270,樹里,…………,......
+2011006010280,樹里,"──やっぱり……
+アタシがもらう！",——Ternyata...\naku yang menerimanya!
+0000000000000,プロデューサー,……えっ,...Eh.
+0000000000000,プロデューサー,"それは……すごく助かるが……
+急にどうしたんだ……？","Itu... sangat membantu sih, tapi\nkenapa tiba-tiba...?"
+2011006010290,樹里,"別に……アンタがこんな可愛いストラップを
+じゃらじゃらつけてたら","Nggak... kalau kamu memasang strap imut seperti ini\nberbunyi-bunyi,"
+2011006010300,樹里,"おもしろプロデューサーとして
+有名になっちまうと思っただけだよ",kupikir kamu akan terkenal\nsebagai produser lucu saja.
+0000000000000,プロデューサー,"おもしろって……
+そ、そうか……！？",Lucu katamu...\nBe-begitu ya...!?
+2011006010310,樹里,そーだよ,Iya.
+2011006010320,樹里,"……アンタの代わりに、アタシが責任を持って使うから
+安心しろよな","...Sebagai gantimu, aku akan bertanggung jawab memakainya,\njadi tenang saja ya."
+info,produce_events/201100601.json,,
+Translator,,,

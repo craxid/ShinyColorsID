@@ -1,0 +1,39 @@
+id,name,text,trans
+7902001020010,社長,"結果は聞いた
+……ここまでだったようだな","Hasilnya sudah kudengar.
+……Sampai di sini saja, ya."
+0000000000000,プロデューサー,……はい。目標には、届きませんでした,……Iya. Targetnya tidak tercapai.
+7901001020010,はづき,"『W.I.N.G.』はあらゆるアイドルが
+憧れるステージですからね","『W.I.N.G.』 adalah panggung yang
+diimpikan semua idol, soalnya."
+7901001020020,はづき,"道はとっても険しかった、
+ということなのでしょう……","Jalannya sangat terjal,
+begitu, ya……"
+0000000000000,プロデューサー,結果を出せず、申し訳ありませんでした……,Maaf tidak bisa menghasilkan hasil……
+7902001020020,社長,"……私たちに謝っている場合じゃない
+彼女が、お前を待っているだろう？","……Bukan waktunya minta maaf ke kami.
+Dia menunggumu, kan?"
+7902001020030,社長,つらいだろうが、これもプロデューサーの仕事だ,"Pasti berat, tapi ini juga pekerjaan Produser."
+0000000000000,プロデューサー,……行ってきます,……Saya pergi dulu.
+0000000000000,プロデューサー,"凛世、残念だけど、
+今回はダメだったよ……","Rinze, sayang sekali,
+kali ini nggak berhasil……"
+7012001020010,凛世,凛世が、至らないばかりに……,Karena Rinze yang kurang……
+7012001020020,凛世,申し訳、ございません……,Maafkan saya……
+0000000000000,プロデューサー,"いや、これからだ
+一緒にどうすればいいか考えよう","Nggak, mulai sekarang.
+Mari pikirkan bersama apa yang harus dilakukan."
+7012001020030,凛世,"……失敗した、凛世を
+お傍に、置いて……いただけるのですか？","……Rinze yang gagal,
+apa masih boleh…… berada di sisi Anda?"
+0000000000000,プロデューサー,"もちろん
+まだ、始まったばかりだしな。俺は凛世を応援するよ","Tentu saja.
+Ini baru permulaan. Aku mendukung Rinze."
+7012001020040,凛世,"プロデューサーさま……
+ありがとうございます","Produser-sama……
+Terima kasih banyak."
+7012001020050,凛世,"ふつつかものですが、
+どうぞ凛世を、よろしく、お願い致します","Saya masih belum berpengalaman, tetapi
+mohon bimbingannya untuk Rinze."
+info,produce_events/701200102.json,,
+Translator,alice,,

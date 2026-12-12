@@ -1,0 +1,26 @@
+id,name,text,trans
+1013001001210010,夏葉,"プロデューサー、
+アナタ用のトレーニングメニューを考えてきたのだけど……","Produser,\naku sudah memikirkan menu latihan buat kamu sih..."
+0000000000000,プロデューサー,え？　わざわざ考えてきてくれたのか？,Eh? Kamu sampai repot-repot memikirkannya buat aku?
+1013001001210020,夏葉,"なかなか成果が出ないって言ってたじゃない？
+だから何か手伝えないかと思って",Kamu bilang hasilnya nggak kunjung kelihatan kan?\nMakanya aku mikir apa ada yang bisa kubantu.
+0000000000000,プロデューサー,（トレーニングのこと気にしてくれていたのか……）,(Dia sampai memikirkan soal latihanku ya...)
+select,,あれから俺も考えてみた,Sejak itu aku juga\nsudah mikir-mikir.
+select,,早速やってみるよ,Langsung kucoba\ndeh.
+select,,ハードだな,Berat ya.
+1013001001210030,夏葉,"プロデューサーも色々考えていたのね！
+なるほど……悪くないわ、これをベースにしましょうか","Produser juga memikirkan macam-macam ya!\nBegitu ya... nggak buruk, jadikan ini dasarnya yuk."
+1013001001210040,夏葉,"やる気になってくれたみたいでうれしいわ
+この調子で頑張りましょう！",Senang kamu jadi bersemangat.\nSemangat terus dengan ritme ini ya!
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1013001001210050,夏葉,ええ、まずはやってみないと始まらないわ,"Iya, kalau nggak dicoba dulu nggak akan mulai."
+1013001001210060,夏葉,"継続は力なり、よ
+これで必ず成果が出るはず！　頑張ってね",Konsistensi adalah kekuatan lho.\nDengan ini hasilnya pasti kelihatan! Semangat ya.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja sih.)"
+1013001001210070,夏葉,"ハードかしら？
+プロデューサーに合わせてつくったメニューよ",Berat ya?\nIni menu yang kubuat menyesuaikan Produser lho.
+1013001001210080,夏葉,"このくらいなら無理なくできるはずだわ
+弱音はいけないわね",Segini pasti bisa dilakukan tanpa memaksakan diri.\nJangan mengeluh ya.
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang yang lain...)
+info,produce_communications/101300100121.json,,
+Translator,,,

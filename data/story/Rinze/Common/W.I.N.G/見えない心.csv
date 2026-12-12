@@ -1,0 +1,118 @@
+id,name,text,trans
+1012001030010,凛世,またのお運びを、お待ちしております……,Kami menantikan kedatangan Anda lagi……
+0000000000000,プロデューサー,お疲れ、凛世,"Kerja bagus, Rinze."
+1012001030020,凛世,……プロデューサーさま,……Produser-sama.
+0000000000000,プロデューサー,今日もいいステージだったぞ,Hari ini panggungnya juga bagus.
+1012001030030,凛世,"そのようなことは……
+お喜びいただき、うれしい限りです……","Hal seperti itu……
+Saya senang Anda merasa senang……"
+0000000000000,プロデューサー,ああ……,Ya……
+0000000000000,プロデューサー,"（そう、いつも通りだ……歌やダンスはうまくなってるし
+表情は少ないがきちんとファンサービスもする）","(Ya, seperti biasa…… nyanyian dan tariannya makin bagus,
+ekspresinya sedikit tapi fan service-nya dilakukan dengan benar.)"
+0000000000000,プロデューサー,"（厳しいレッスンの効果も出てきたのか
+ファンは着実に増えてきてる……けど）","(Efek pelajaran yang keras juga mulai terlihat, ya.
+Penggemarnya bertambah dengan pasti…… tapi.)"
+1012001030040,凛世,プロデューサーさま……？,Produser-sama……?
+0000000000000,プロデューサー,"（なぜだろう……すべてうまくいってるのに
+何かがひっかかる……）","(Kenapa, ya…… semuanya berjalan baik, tapi
+ada sesuatu yang mengganjal……)"
+1012001030050,凛世,あの……プロデューサーさま……,Anu…… Produser-sama……
+0000000000000,プロデューサー,"え？
+ああ、どうしたんだ、凛世","Eh?
+Ah, ada apa, Rinze?"
+1012001030060,凛世,"難しい顔を、されていましたので……
+何か、気になることでも……？","Wajah Anda terlihat sulit……
+Apa ada yang mengkhawatirkan……?"
+0000000000000,プロデューサー,"い、いや……何でもないよ
+いいライブだった","N, nggak…… nggak ada apa-apa.
+Live-nya bagus."
+1012001030070,凛世,……,……
+1012001030080,凛世,"プロデューサーさま、
+申し訳、ございません……","Produser-sama,
+maafkan saya……"
+1012001030090,凛世,"至らぬ点がございましたら、必ずお直しいたします……
+ですから、凛世を、お見捨てなさいませんよう……","Kalau ada kekurangan, pasti akan saya perbaiki……
+Makanya, tolong jangan tinggalkan Rinze……"
+0000000000000,プロデューサー,"いや、そうじゃないんだが……
+そうだな……","Nggak, bukan begitu……
+Apa, ya……"
+select,,"自分のしたいことは
+何だ？","Apa yang ingin
+kamu lakukan?"
+select,,"何かを直してほしい
+わけじゃない","Bukan berarti aku ingin
+kamu memperbaiki sesuatu."
+select,,"俺の気持ちを聞いて
+くれるか？","Maukah mendengar
+perasaanku?"
+0000000000000,プロデューサー,凛世は自分のやりたいことって何かあるか？,Rinze punya sesuatu yang ingin dilakukan sendiri?
+1012001030100,凛世,やりたい、こと……？,Yang ingin saya lakukan……?
+1012001030110,凛世,"プロデューサーさまのご期待に、お応えする……
+それだけが凛世の、望みです……","Memenuhi harapan Produser-sama……
+hanya itu keinginan Rinze……"
+0000000000000,プロデューサー,"いや……なるほど、凛世はまだ、アイドルとして
+自分のやりたいことが見つかっていないんだな","Nggak…… begitu, ya, Rinze sebagai idol
+belum menemukan yang ingin dilakukan sendiri."
+1012001030120,凛世,"……申し訳ございません
+凛世が、至らないばかりに……","……Maafkan saya.
+Karena Rinze yang kurang……"
+0000000000000,プロデューサー,"いや、大丈夫だ
+謝るようなことじゃない","Nggak, nggak apa-apa.
+Bukan hal yang perlu diminta maafkan."
+0000000000000,プロデューサー,"それに焦って探すものでもない。ゆっくりでいいんだ
+今はそれが見つからなくても、俺と一緒に見つけていこう","Lagipula bukan hal yang dicari dengan terburu-buru. Pelan-pelan saja.
+Meski sekarang belum ketemu, mari temukan bersamaku."
+1012001030130,凛世,プロデューサーさまと、一緒に……？,Bersama Produser-sama……?
+1012001030140,凛世,"ありがとう、ございます……
+ふふ……プロデューサーさまと、一緒に……","Terima kasih banyak……
+Fufu…… bersama Produser-sama……"
+0000000000000,プロデューサー,何かを直してほしいわけじゃないんだ,Bukan berarti aku ingin kamu memperbaiki sesuatu.
+0000000000000,プロデューサー,"今のやり方は、凛世らしくてすごくいいと思ってる
+けど……他にきっと新しい何かが必要なんだと思う","Cara sekarang khas Rinze dan menurutku bagus banget.
+Tapi…… pasti perlu sesuatu yang baru lainnya."
+1012001030160,凛世,新しい、何か……,Sesuatu yang baru……
+0000000000000,プロデューサー,"ああ。それはたぶん……
+凛世がアイドルとしてやりたいこと、なんじゃないかな","Ya. Itu mungkin……
+hal yang ingin Rinze lakukan sebagai idol, kan?"
+1012001030170,凛世,"それは……どうすれば、
+見つかるもの、なのでしょう……？","Itu…… bagaimana caranya
+bisa ditemukan……?"
+0000000000000,プロデューサー,"わからない
+でも、きっと凛世自身が見つけなきゃいけないんだ","Nggak tahu.
+Tapi pasti Rinze sendiri yang harus menemukannya."
+1012001030180,凛世,……凛世に、できるでしょうか……,……Apa Rinze bisa melakukannya……
+0000000000000,プロデューサー,"俺も手伝うから
+一緒に、考えてみないか？","Aku juga akan membantu,
+mari pikirkan bersama?"
+1012001030190,凛世,"……ありがとう、ございます
+プロデューサーさま","……Terima kasih banyak,
+Produser-sama."
+1012001030200,凛世,"凛世がアイドルとして、やりたいこと
+必ずや……","Hal yang ingin Rinze lakukan sebagai idol
+pasti akan……"
+0000000000000,プロデューサー,俺の気持ちを聞いてくれるか？,Maukah mendengar perasaanku?
+1012001030210,凛世,はい……もちろんで、ございます,Iya…… tentu saja.
+0000000000000,プロデューサー,"俺は、凛世に、最高のアイドルになってほしいと思ってる
+一緒にいつか、最高の舞台にたどり着きたい","Aku pengen Rinze jadi idol terbaik.
+Suatu hari bersama sampai ke panggung terbaik."
+0000000000000,プロデューサー,"どんな仕事をやっていても、いつだってそのことを
+一番に考えるんだ。俺は凛世のプロデューサーだから","Pekerjaan apa pun yang kamu lakukan, aku selalu memikirkan itu
+paling utama. Karena aku produser Rinze."
+1012001030220,凛世,プロデューサーさま……,Produser-sama……
+1012001030230,凛世,"凛世も、
+プロデューサーさまの、お望みならば……","Rinze juga,
+kalau itu keinginan Produser-sama……"
+0000000000000,プロデューサー,ああ。でも、アイドルとしての凛世の願いはなんだ？,Ya. Tapi keinginan Rinze sebagai idol apa?
+1012001030240,凛世,凛世の……願い……？,Keinginan…… Rinze……?
+0000000000000,プロデューサー,"凛世がもっと成長するためには、俺のためじゃない、
+凛世自身のやりたいことを見つけなきゃいけないんだ","Agar Rinze lebih bertumbuh, bukan demi aku,
+kamu harus menemukan yang ingin Rinze lakukan sendiri."
+0000000000000,プロデューサー,"だからそれを探そう、凛世
+俺と一緒に","Makanya mari cari itu, Rinze.
+Bersamaku."
+1012001030250,凛世,"……かしこまりました、プロデューサーさま
+それが貴方さまの、お望みなのですね……？","……Baik, Produser-sama.
+Itu keinginan Anda…… ya……?"
+info,produce_events/101200103.json,,
+Translator,alice,,

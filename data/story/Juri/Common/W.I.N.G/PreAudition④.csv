@@ -1,0 +1,24 @@
+id,name,text,trans
+4011001000210010,樹里,"本番前のこのピリピリした空気好きなんだ
+なんか、昔を思い出すっつーかさ……","Suasana tegang sebelum tampil ini kusuka.
+Rasanya mengingatkan masa lalu..."
+0000000000000,プロデューサー,"（この空気感に浸っているようだな……
+なにか送り出す言葉をかけよう）","(Sepertinya dia tenggelam dalam suasana ini...
+ayo beri kata-kata untuk mengantarnya.)"
+select,,楽しんでこい！,Bersenang-senanglah!
+select,,落ち着いていけ,Tenang saja pergi.
+select,,大丈夫か？,Tidak apa-apa?
+4011001000210020,樹里,"ああ……！　目いっぱい楽しんでくるぜ！
+アイドルのアタシ、しっかり目に焼き付けとけよ！","Iya...! Aku akan bersenang-senang habis-habisan!
+Lihat baik-baik aku sebagai idol!"
+0000000000000,プロデューサー,（よし！　しっかりと送り出せたぞ）,(Baik! Aku berhasil mengantarnya dengan baik.)
+4011001000210030,樹里,"おう！　決めてくるぜ
+へへ、試合開始ってな！","Iya! Aku akan menentukannya.
+Hehe, pertandingan dimulai!"
+0000000000000,プロデューサー,（いい感じに送り出せたようだ）,(Sepertinya aku mengantarnya dengan rasa bagus.)
+4011001000210040,樹里,"心配すんな、こういう空気は得意なんだ
+まあ、でも心配してくれてサンキューな","Jangan khawatir, suasana begini keahlianku.
+Yah, tapi makasih sudah khawatir."
+0000000000000,プロデューサー,（逆に気を使わせてしまったな……）,(Aku malah membuatnya perhatian padaku...)
+info,produce_communication_cheers/401100100021.json,,
+Translator,Enzo and Mondo,,

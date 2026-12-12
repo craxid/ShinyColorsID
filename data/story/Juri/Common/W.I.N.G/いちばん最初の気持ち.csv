@@ -1,0 +1,112 @@
+id,name,text,trans
+0000000000000,プロデューサー,"お疲れ、樹里
+今日は特別いいステ－ジだったな！","Kerja bagus, Juri.\nPanggung hari ini bagus sekali!"
+1011001040010,樹里,"……そうか？　別に、いつも通りだろ
+良かったとしたら、ユニットのみんなの活躍じゃね－の？","...Masa? Aku tampil seperti biasanya saja.\nKalau memang bagus, itu berkat semua anggota unit, kan?"
+0000000000000,プロデューサー,"（いや、他のみんなももちろんすごかったけど
+樹里が曲の間奏で見せた、あのダンス……）","(Bukan, yang lain memang hebat, tapi\ntarian Juri di bagian interlude lagu itu...)"
+0000000000000,プロデューサー,"（激しくて、しかもすごく綺麗だった……
+今日のために、かなり練習を積んでたもんな）","(Gerakannya intens, tapi sangat indah...\nDia pasti berlatih keras untuk hari ini.)"
+1011001040020,樹里,"……なんだよ
+人の顔をじろじろ見やがって……",...Apa sih?\nJangan menatap wajah orang begitu...
+0000000000000,プロデューサー,"いや……
+ステ－ジを楽しめたみたいだな、樹里","Maaf...\nKelihatannya kamu menikmati panggungnya ya, Juri."
+1011001040030,樹里,"……
+ま－な……","......\nYa, begitulah..."
+1011001040040,樹里,"目の前にお客さんがいて、すげ－声援が聞こえてきて
+それに負けないくらい、声を張り上げて歌って……","Penonton ada di depan mata, sorakannya terdengar keras,\ndan aku bernyanyi sekeras mungkin agar tak kalah..."
+1011001040050,樹里,"……アンタの言う通りだよ
+多分アタシは、楽しかったんだと思う……",...Seperti katamu.\nKurasa aku memang menikmatinya...
+0000000000000,プロデューサー,"そうか……
+よかったな、樹里","Begitu ya...\nSyukurlah, Juri."
+1011001040060,樹里,お、おう……,I-iya...
+1011001040070,樹里,"なんかすげ－今さらだけどさ……
+アンタって、やっぱプロデュ－サ－なんだな","Rasanya agak terlambat bilang ini, tapi...\nkamu memang benar-benar produser ya."
+0000000000000,プロデューサー,"な、なんだ急に
+出会ったときからそうだっただろ？",A-apa sih tiba-tiba?\nBukannya dari pertama kita bertemu sudah begitu?
+1011001040080,樹里,"まあ、そう言われればそうなんだけどさ
+アタシは最近やっと気付いたっていうか……","Ya, kalau dibilang begitu memang iya sih.\nAku baru menyadarinya belakangan ini, atau semacamnya..."
+1011001040090,樹里,"なあ、プロデュ－サ－からみてどうなんだ？
+今のアタシは……","Hei, menurut Produser gimana?\nAku yang sekarang ini..."
+0000000000000,プロデューサー,"樹里のことを、どう思っているか？
+それは……","Maksudmu, apa pendapatku tentangmu?\nItu..."
+select,,"スカウトして
+正解だったと思う",Keputusanku merekrutmu\nsudah tepat.
+select,,"樹里らしい
+アイドルになってきた",Kamu mulai jadi idol\nyang khas dirimu sendiri.
+select,,"プロ意識が
+身に付いてきてる",Kesadaran profesionalmu\nmulai terbentuk.
+0000000000000,プロデューサー,"スカウトして正解だったと思ってる
+あの時、樹里と出会えて良かったよ",Menurutku keputusanku merekrutmu sudah tepat.\nSyukurlah aku bertemu denganmu saat itu.
+1011001040100,樹里,"そ、そっか……
+まあその……アタシも同じ気持ちだよ","Be-begitu ya...\nYa, anu... aku juga merasakan hal yang sama."
+1011001040110,樹里,"けど、そっか……あの時アンタと偶然出会わなきゃ
+アタシ、今ごろ全然違うことやってたんだろ－な","Tapi, begitu ya... Kalau saat itu aku nggak kebetulan bertemu kamu,\nsekarang aku pasti sedang melakukan hal yang sama sekali berbeda."
+1011001040120,樹里,"あれからあんまり時間は経ってね－はずなのに
+アタシの生活は一気に変わっちまったよ","Padahal belum lama sejak saat itu,\nhidupku langsung berubah total."
+0000000000000,プロデューサー,……もしかして、後悔してるのか？,"...Jangan-jangan, kamu menyesal?"
+1011001040130,樹里,……さあ、どうだろうな,"...Entahlah, gimana ya."
+1011001040140,樹里,"歌やダンスのレッスンはキツいし
+アイドルの世界は知らね－ことばっかりだし","Latihan nyanyi dan menari itu berat,\ndan dunia idol penuh hal yang nggak kukenal."
+1011001040150,樹里,"でも……ユニットの連中と出会えたこととか
+さっきのステ－ジのこととか考えると……",Tapi... kalau memikirkan bisa bertemu anggota unit\ndan panggung barusan...
+1011001040160,樹里,……悪くね－よ。うん……,...Ini nggak buruk. Iya...
+0000000000000,プロデューサー,そうか……それなら何よりだ,Begitu ya... syukurlah kalau begitu.
+1011001040170,樹里,"あのさ……プロデュ－サ－
+アタシに色々教えてくれて……ありがとな",Anu... Produser.\nMakasih ya sudah mengajariku banyak hal.
+1011001040180,樹里,"い、いやその……ほら！　アタシ、アイドルは
+可愛いもんだとか、そのくらいにしか考えてなかったから","Bu-bukan, anu... dengar! Aku dulu cuma berpikir\nidol itu imut, sebatas itu saja."
+1011001040190,樹里,"けど……プロデュ－サ－のお陰で色々知れたよ
+アタシのまま、アイドルになっていいんだってわかった",Tapi... berkat Produser aku jadi tahu banyak hal.\nAku paham kalau aku boleh jadi idol dengan tetap jadi diriku sendiri.
+1011001040200,樹里,"アタシ……やっぱりあの時
+アンタにスカウトされて、正解だったよ",Aku... ternyata saat itu\nkeputusan direkrut olehmu memang tepat.
+0000000000000,,★選択肢②【樹里らしいアイドルになってきた】,★Pilihan ②
+0000000000000,プロデューサー,樹里らしいアイドルになってきたって、そう思うよ,Menurutku kamu mulai jadi idol yang khas dirimu sendiri.
+1011001040210,樹里,アタシらしい、アイドルか……,"Idol yang khas diriku sendiri, ya..."
+1011001040220,樹里,"はじめて聞いた時にはよくわかんなかったけど
+今なら少し、わかる気がするな","Waktu pertama kali dengar aku nggak begitu paham, tapi\nsekarang rasanya aku mulai sedikit mengerti."
+1011001040230,樹里,"というかそれよりもっと前……最初声かけられた時なんて
+正直さ……アイドル？　なんだよそりゃって思ってたんだ","Malah jauh sebelum itu... waktu pertama kali kamu menyapaku,\njujur saja... idol? Apaan itu, pikirku."
+0000000000000,プロデューサー,"ははは……まあ、はじめは俺が
+無理矢理引き入れたようなもんだったからな","Hahaha... ya, awalnya memang aku yang\nmemaksamu masuk, sih."
+1011001040240,樹里,"ホントだよ……けど、アンタに誘われて
+ちょっとワクワクしたのも確かなんだよな","Benar banget... tapi waktu kamu mengajakku,\naku juga sedikit bersemangat, itu pasti."
+1011001040250,樹里,"あの頃はさ、なんでもいいから新しいことに挑戦したくて
+……とにかく、そういう衝動があってさ","Waktu itu aku ingin mencoba hal baru apa pun,\n...pokoknya ada dorongan seperti itu."
+1011001040260,樹里,"それでアタシ自身よくわかんないまま
+なんとなくアイドルを始めたと思ってたんだけど……","Jadi walau aku sendiri nggak begitu paham,\naku merasa mulai jadi idol begitu saja, tapi..."
+1011001040270,樹里,"アタシがなんでアイドルの道を選んだのか
+今なら少し、わかる気がしてきたよ","Kenapa aku memilih jalan idol,\nsekarang rasanya aku mulai sedikit mengerti."
+0000000000000,プロデューサー,"樹里がアイドルになった理由？
+それって……",Alasan Juri jadi idol?\nItu...
+1011001040280,樹里,"……言わね－
+あとは自分で考えなよ、プロデュ－サ－","...Nggak akan kubilang.\nPikirkan sendiri saja, Produser."
+0000000000000,,★選択肢③【プロ意識が身に付いてきてる】,★Pilihan ③
+0000000000000,プロデューサー,プロ意識が身に付いてきてるんじゃないか？,"Kesadaran profesionalmu mulai terbentuk, bukan?"
+1011001040290,樹里,"そ、そう見えるか？
+テキト－なこと言ってんじゃね－だろうな？","Be-begitu kelihatannya?\nKamu nggak asal ngomong, kan?"
+0000000000000,プロデューサー,"言ってないよ
+樹里は間違いなく、アイドルらしくなってきてるよ",Nggak kok.\nKamu jelas mulai terlihat seperti idol sungguhan.
+1011001040300,樹里,"そ、そっか
+ふぅ……それなら良かったよ",Be-begitu ya.\nFuh... syukurlah kalau begitu.
+1011001040310,樹里,"実際、最初のころは衣装を着るだけでも
+恥ずかしかったんだけど、今はちょっと慣れたかもな","Sebenarnya, dulu memakai kostum saja\naku malu, tapi sekarang mungkin sudah agak terbiasa."
+0000000000000,プロデューサー,"確かに、前より堂々と着こなすようになったよな
+……うん、よく似合ってるよ","Memang, kamu jadi lebih percaya diri memakainya dari sebelumnya.\n...Iya, cocok sekali untukmu."
+1011001040320,樹里,なっ……あんまりじろじろ見るんじゃねぇよ！,A-apa... jangan menatapku terus begitu!
+0000000000000,プロデューサー,なんだ、ファンの前ではあんなに堂々としてるのに,Kenapa? Di depan penggemar kamu begitu percaya diri.
+1011001040330,樹里,"それとこれとは、話が違うだろ！
+ファンのために頑張るのは、アイドルとして当然で……","Itu dan ini beda urusan!\nBerjuang demi penggemar itu wajar sebagai idol, dan..."
+0000000000000,プロデューサー,"ファンのため、か
+本当に、すっかりアイドルらしくなったよな","Demi penggemar, ya.\nKamu benar-benar sudah jadi idol sungguhan."
+1011001040340,樹里,はぁ？　別にこのくらい、前から……,Hah? Hal segini sih dari dulu juga...
+1011001040350,樹里,"いや、違うか……前はファンのこと
+ほとんど意識なんてしてなかったよな……","Bukan, beda ya... Dulu aku hampir\nnggak pernah memikirkan penggemar..."
+0000000000000,プロデューサー,"うん。やっぱり樹里は
+立派に成長しているんだよ",Iya. Kamu memang\nsudah berkembang dengan hebat.
+1011001040360,樹里,そ、そうかよ……,Be-begitu ya...
+1011001040370,樹里,"だとしたら……あれだ
+アンタのお陰だよ、プロデュ－サ－","Kalau begitu... anu.\nIni berkat kamu, Produser."
+1011001040380,樹里,その……ありがとな,Itu... makasih ya.
+info,produce_events/101100104.json,,
+Translator,Enzo and Mondo,,

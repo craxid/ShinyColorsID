@@ -1,0 +1,28 @@
+id,name,text,trans
+6009003090010,果穂,……負けちゃいました,……Aku kalah.
+6009003090020,果穂,…………,…………
+6009003090030,果穂,ごめんなさい、プロデューサーさん……,"Maafkan aku, Produser-san……"
+0000000000000,プロデューサー,果穂が謝ることじゃないよ,Kaho tidak perlu minta maaf.
+6009003090040,果穂,……っ！　でも……,……! Tapi……
+6009003090050,果穂,"あたし、もしかしたら勝てるかもって思ったんです……！
+『もしかしたら』って思っちゃったから…………","Aku berpikir mungkin aku bisa menang……!
+Karena aku berpikir 『mungkin』…………"
+6009003090060,果穂,だから……,Karena itu……
+0000000000000,プロデューサー,……勝負っていうのは、何が起こるかわからないんだ,"……Dalam pertandingan, tidak ada yang tahu apa yang akan terjadi."
+0000000000000,プロデューサー,"応援してくれるファンはいっぱいいた
+果穂が優勝できる要素は揃っていたよ","Banyak penggemar yang mendukungmu.
+Semua unsur untuk Kaho menang sudah lengkap."
+6009003090070,果穂,本当ですか……？,Benarkah……?
+0000000000000,プロデューサー,"もちろん。もう一回やったら、
+今度は果穂が優勝すると思ってる","Tentu. Kalau sekali lagi,
+menurutku kali ini Kaho yang menang."
+0000000000000,プロデューサー,"……今回は優勝するために出場したわけじゃないから
+あまり重く受け止め過ぎずにいこう","……Kali ini kita ikut bukan untuk menang,
+jadi jangan terlalu berat memikirkannya."
+6009003090080,果穂,……！　そうですよね……っ,……! Iya juga……
+6009003090090,果穂,"あたし、優勝だけを目標にしてたわけじゃありません……！
+だから──","Aku tidak hanya menargetkan kemenangan……!
+Karena itu──"
+6009003090100,果穂,これを『かて』にします……！,Aku jadikan ini 『bekal』……!
+info,produce_events/600900309.json,,
+Translator,Maribel,,

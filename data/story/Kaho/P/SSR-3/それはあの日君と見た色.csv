@@ -1,0 +1,162 @@
+id,name,text,trans
+2009007030010,果穂,"……えへへ
+きれい……！","...Ehehe.
+Indah...!"
+2009007030020,果穂,"海が作ったビーチグラス……
+あたしも……！","Beach glass yang dibuat laut...
+aku juga...!"
+2009007030030,果穂,──よし！,──Baik!
+2009007030040,果穂,それでは、夏休みの宿題『自由工作』を始めます！,"Kalau begitu aku mulai PR liburan musim panas ""karya bebas""!"
+2009007030050,果穂,"マメ丸も応援してくれるの？
+ありがとう","Mamemaru juga menyemangatiku?
+Terima kasih."
+2009007030060,果穂,なんだかスッゴく元気だね,Kamu semangat sekali ya.
+2009007030061,果穂,──あっ！？,──Ah!?
+2009007030070,果穂,"マメ丸！
+それで遊んじゃダメっ","Mamemaru!
+Jangan main dengan itu."
+2009007030080,果穂,"こらっ
+ダメだってば……！","Hei.
+Sudah kubilang tidak boleh...!"
+2009007030090,果穂,"もうっ、マメ丸？　イタズラは、めっ！
+わかった？","Duh, Mamemaru? Iseng itu tidak boleh!
+Mengerti?"
+2009007030100,果穂,"えへへ、お利口さんだね
+わかったならいいの","Ehehe, anak pintar ya.
+Kalau mengerti tidak apa-apa."
+2009007030110,果穂,"……ごめんね
+ビーチグラス、マメ丸も気になっちゃうよね","...Maaf ya.
+Beach glass memang membuat Mamemaru penasaran ya."
+2009007030120,果穂,"宿題の時間が終わったら、一緒に遊ぼう
+その時だったらゆっくり見せてあげられるから……","Setelah waktu PR selesai, kita main bersama.
+Waktu itu aku bisa memperlihatkannya pelan-pelan..."
+2009007030130,果穂,終わるまで、ケージで待ってて……,"Sampai selesai, tunggu di kandang ya..."
+2009007030140,果穂,ケージで……,Di kandang...
+2009007030150,果穂,……っ,...
+2009007030160,果穂,…………で、できないよ～…………！,…………Ti-tidak bisa~…………!
+2009007030170,果穂,……,...
+2009007030180,果穂,"……こっちは白いから、波……？
+青、こいのもうすいのもほしいかな……？","...Yang ini putih, jadi ombak...?
+Biru, yang pekat dan yang muda juga mau ya...?"
+0000000000000,プロデューサー,（──お、やってるな）,"(──Oh, dia sedang mengerjakan ya.)"
+2009007030190,果穂,"──あっ、プロデューサーさん！
+おはようございますっ","──Ah, Produser-san!
+Selamat pagi."
+2009007030200,果穂,事務所、お借りしています……っ,Aku meminjam kantor...!
+0000000000000,プロデューサー,"はは、おはよう
+それと、気にせずお使いください、だ","Haha, selamat pagi.
+Dan silakan pakai saja, tidak usah sungkan."
+2009007030210,果穂,"はい……！　５枚分の写真立てなので……
+５日間、レッスン前の時間をお借りする予定です……！","Iya...! Karena bingkai fotonya untuk lima lembar...
+rencananya aku meminjam waktu sebelum pelajaran selama lima hari...!"
+0000000000000,プロデューサー,"ちゃんと計画も立ててるんだな
+どんなのを作るつもりなんだ？","Kamu membuat rencana dengan baik ya.
+Kamu mau membuat yang seperti apa?"
+2009007030220,果穂,"はいっ
+青い写真立てにしようと思ってます！","Iya.
+Aku mau membuat bingkai foto biru!"
+0000000000000,プロデューサー,珍しいな、赤じゃないのか,"Tidak biasa ya, bukan merah?"
+2009007030230,果穂,えへへ、海の色にしたくって,"Ehehe, aku ingin warna laut."
+2009007030240,果穂,"海はきらきらできれいだし、
+ビーチグラスもきらきらできれいです","Laut berkilau dan indah,
+beach glass juga berkilau dan indah."
+2009007030250,果穂,"だから、海に行けない時でも
+海にいる感じがすると思うんです！","Makanya walau tidak bisa pergi ke laut,
+rasanya seperti berada di laut!"
+0000000000000,プロデューサー,"なるほど
+順調そうならいいんだ","Begitu ya.
+Kalau lancar syukurlah."
+2009007030260,果穂,……,...
+2009007030270,果穂,"あ、あのっ
+プロデューサーさんっ、相談してもいいですか！？","A-anu.
+Produser-san, boleh konsultasi!?"
+0000000000000,プロデューサー,"うん？
+どうした？","Hm?
+Ada apa?"
+2009007030280,果穂,"ビーチグラス、
+どうやって選んだらいいでしょう……！","Beach glass,
+sebaiknya kupilih bagaimana...!"
+2009007030290,果穂,"きれいに、海みたいにしたいんですけど、
+決められなくて……！","Aku ingin membuatnya indah seperti laut,
+tapi tidak bisa memutuskan...!"
+0000000000000,プロデューサー,"（イメージがしっかりしてる分、
+きちんと反映して作りたいんだろうなぁ）","(Karena bayangannya jelas,
+dia ingin mewujudkannya dengan tepat ya.)"
+0000000000000,プロデューサー,（だとしたら──）,(Kalau begitu──)
+select,,"色で分けると
+いいかもな","Dibagi menurut warna
+mungkin bagus"
+select,,"サイズごとに
+したらどうだ？","Menurut ukuran
+bagaimana?"
+select,,メインを決めよう！,Tentukan yang utama!
+2009007030300,果穂,色、ですか？,Warna?
+0000000000000,プロデューサー,"そうそう。ビーチグラスって、
+同じに見えても、少しずつ色味が違うだろ？","Iya, iya. Beach glass itu
+walau kelihatan sama, nuansa warnanya sedikit beda kan?"
+0000000000000,プロデューサー,"バラバラに見てるより、似た色がある程度
+まとまっていた方が、違いがわかりやすくなると思うんだ","Daripada melihatnya terpencar, kalau warna mirip dikumpulkan
+secukupnya, perbedaannya lebih mudah terlihat menurutku."
+0000000000000,プロデューサー,"そうしたら、
+果穂の作りたい青も形にしやすくなるんじゃないか？","Kalau begitu biru yang ingin kamu buat
+juga lebih mudah diwujudkan kan?"
+2009007030310,果穂,"そっかぁ……！
+プロデューサーさん、スゴいです……！","Begitu ya...!
+Produser-san hebat...!"
+2009007030320,果穂,何事も、準備が大切ってことですね……！,Dalam hal apa pun persiapan itu penting ya...!
+0000000000000,プロデューサー,はは、おう,"Haha, iya."
+2009007030330,果穂,"わかりました！
+まずは色で分けてみます！","Mengerti!
+Pertama-tama kucoba bagi menurut warna!"
+2009007030340,果穂,えっと……こっちは青で、こっちは茶色……,"Anu... ini biru, ini cokelat..."
+2009007030350,果穂,"プロデューサーさん……
+この緑は……青の仲間に入れてもいいでしょうか……？","Produser-san...
+Hijau ini... boleh dimasukkan ke kelompok biru...?"
+0000000000000,プロデューサー,"確かに、悩ましい……
+でも、こういう水面も綺麗そうだよな","Memang membingungkan...
+Tapi permukaan air seperti ini juga kelihatan indah ya."
+2009007030360,果穂,！,!
+2009007030370,果穂,──じゃあ、これは青に入れることにします！,──Kalau begitu ini kumasukkan ke biru!
+0000000000000,プロデューサー,"たくさん選んだのに、
+写真立ての枠に収まりきらなかったら悲しいからさ","Kalau kamu memilih banyak tapi tidak muat
+di bingkai foto, sedih kan."
+0000000000000,プロデューサー,"大きいものからどれを使うか決めていって、
+その間に小さいのを飾るようにしたら、調整がきくぞ","Tentukan yang besar dulu mau pakai yang mana,
+lalu di antaranya hias yang kecil, jadi bisa disesuaikan."
+2009007030380,果穂,プロデューサーさん、スゴいです……！,Produser-san hebat...!
+2009007030390,果穂,そしたら、これと、これも使って……！,Kalau begitu ini dan ini juga kupakai...!
+2009007030400,果穂,……この緑のやつは……,...Yang hijau ini...
+0000000000000,プロデューサー,綺麗だけど、写真立てにはちょっと大きすぎるかもな,"Indah sih, tapi untuk bingkai foto mungkin agak terlalu besar."
+2009007030410,果穂,じゃあ、あたしの部屋にかざる用にします！,Kalau begitu kujadikan hiasan kamarku!
+0000000000000,プロデューサー,"おっ、いいな
+そういう仕分けも大切だ","Oh, bagus.
+Pemilahan seperti itu juga penting."
+2009007030420,果穂,プロデューサーさんのお土産用もいりますか！？,Perlu oleh-oleh untuk Produser-san juga!?
+0000000000000,プロデューサー,そうだな──,Begitu ya──
+0000000000000,プロデューサー,"もし果穂が渡してもいいなって思うものがあったら、
+お願いするよ","Kalau ada yang menurutmu boleh diberikan,
+tolong ya."
+2009007030430,果穂,"はいっ
+わかりましたっ","Iya.
+Mengerti."
+0000000000000,プロデューサー,メインを決めよう！,Tentukan yang utama!
+0000000000000,プロデューサー,"写真立ての海の中で、ここを一番見てもらいたい！
+ってところを最初に作るんだ","Di laut dalam bingkai foto, bagian yang paling ingin dilihat!
+Buat itu dulu."
+0000000000000,プロデューサー,あとはそれに合わせて、全体を整えていくイメージだな,"Setelah itu sesuaikan dan rapikan keseluruhannya, begitu bayangannya."
+2009007030440,果穂,見てもらいたいところ……,Bagian yang ingin dilihat...
+0000000000000,プロデューサー,"大きいビーチグラスをわざと置いてみてもいいし、
+小さいのを集めて何かの形にしてみてもいいと思うぞ","Boleh sengaja menaruh beach glass besar,
+atau mengumpulkan yang kecil jadi bentuk sesuatu menurutku."
+2009007030450,果穂,……,...
+2009007030460,果穂,"──プロデューサーさん！
+あたし、この間の貝がらをつけたいです！","──Produser-san!
+Aku ingin menempel kerang waktu itu!"
+2009007030470,果穂,白いビーチグラスで、貝がらを作ります！,"Dengan beach glass putih, aku buat kerang!"
+0000000000000,プロデューサー,"いいんじゃないか
+夏休みの思い出も入った、いい自由工作だ","Bagus bukan.
+Karya bebas yang berisi kenangan liburan musim panas juga, bagus."
+2009007030480,果穂,えへへっ、はい！,"Ehehe, iya!"
+2009007030490,果穂,思い出、ですっ,Kenangan ya.
+info,produce_events/200900703.json,,
+Translator,W0ps (edited by meri),,

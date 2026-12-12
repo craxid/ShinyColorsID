@@ -1,0 +1,20 @@
+id,name,text,trans
+4901008130010,夏葉,"──ねえ、プロデューサー
+これ受け取ってちょうだい","──Eh, Produser.\nTerima ini ya."
+0000000000000,プロデューサー,おお、なんだ……？,"Oh, apa ini...?"
+4901008130020,夏葉,うふふっ、ハッピーバレンタイン,"Ufufu, selamat Hari Valentine."
+0000000000000,プロデューサー,バレンタインか……！,Valentine ya...!
+0000000000000,プロデューサー,"ありがとう、夏葉
+……開けてもいいか？","Makasih, Natsuha.\n...Boleh kubuka?"
+4901008130030,夏葉,"ええ、もちろん
+紅茶とチョコレートのセットよ","Iya, tentu.\nSet teh hitam dan cokelat."
+4901008130040,夏葉,"実は自分用に買ってすごく美味しかったから
+アナタにも味わってもらいたいと思ってこれにしたの","Sebenarnya aku beli buat diriku sendiri dan enak banget,\njadi kupilih ini karena pengin kamu mencicipinya juga."
+0000000000000,プロデューサー,そうだったのか……！,Begitu ya...!
+0000000000000,プロデューサー,"はは、夏葉が美味しいって言うなら
+間違いないな","Haha, kalau Natsuha bilang enak,\npasti nggak salah."
+4901008130050,夏葉,そうね、間違いないわ,"Iya, pasti nggak salah."
+4901008130060,夏葉,"アナタから『美味しかった』って
+聞けるのが楽しみよ",Aku menantikan mendengar 『Enak banget』\ndari kamu.
+info,special_communications/490100813.json,,
+Translator,,,

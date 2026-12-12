@@ -1,0 +1,31 @@
+id,name,text,trans
+0000000000000,プロデューサー,"おはよう樹里。それ、風船ガムか？
+俺も昔はよく噛んでたな","Selamat pagi, Juri. Itu permen karet balon?
+Dulu aku juga sering mengunyahnya."
+1011001000710010,樹里,あぁ、このガムすっげー膨らむんだぜ？,"Iya, permen karet ini bisa mengembang besar banget!"
+1011001000710020,樹里,アンタも挑戦してみるか？,Kamu mau coba juga?
+0000000000000,プロデューサー,（おっ樹里は嬉しそうだ。さて、どうしようか……）,"(Oh, Juri kelihatan senang. Nah, bagaimana...)"
+select,,３つくれ！,Beri tiga!
+select,,どれくらい膨らむんだ？,"Seberapa besar
+bisa mengembang?"
+select,,手本を見せてほしいな,"Tolong tunjukkan
+contohnya."
+1011001000710030,樹里,"お、３つ一気にか！　プロデューサーやる気だな
+そういうチャレンジ精神、アタシは好きだぜ","Oh, tiga sekaligus! Produser semangat, ya.
+Semangat tantangan seperti itu kusuka."
+1011001000710040,樹里,へへ……だけどアタシも負けねーぞ？,Hehe... tapi aku juga tidak akan kalah.
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, kami bicara dengan seru.)"
+1011001000710050,樹里,"割れたとき、顔がベタベタになるくらい膨らむんだよ
+けっこーすげーだろ？","Mengembang sampai waktu pecah wajah jadi lengket.
+Lumayan hebat, kan?"
+1011001000710060,樹里,できればもっと大きく作ってみたいんだけどな,Kalau bisa aku ingin membuatnya lebih besar lagi.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bicara biasa saja.)"
+1011001000710070,樹里,"なんだよ、男らしくねーな
+まぁ、別にいいけどよ","Apa, tidak jantan.
+Yah, tidak apa-apa."
+1011001000710080,樹里,"こういうのって見たところで、
+やり方がわかるもんとも思えねーんだよな","Hal begini meski dilihat,
+rasanya tidak akan paham caranya."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101100100071.json,,
+Translator,Ruru,,

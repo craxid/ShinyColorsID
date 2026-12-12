@@ -1,0 +1,49 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,"Begitu…… tidak bisa ikut, ya."
+7901001080010,はづき,"……不参加って連絡が来たとき、
+聞き間違いかと思いました","……Saat dapat kabar tidak ikut,
+saya pikir salah dengar."
+7901001080020,はづき,"私には、どうして彼女が参加できないのか
+ちっともわかりません……！","Saya sama sekali tidak paham
+kenapa dia tidak bisa ikut……!"
+7902001080010,社長,"その気持ちはわかるが……これが結果なんだ
+受け入れるより他にあるまい","Aku paham perasaan itu, tapi…… ini hasilnya.
+Tidak ada pilihan selain menerimanya."
+7901001080030,はづき,"……私、きっとあの子のファンだったんですね
+だからこの結果が、悔しくてたまらないんです……","……Saya pasti penggemar anak itu.
+Makanya hasil ini membuat saya kesal sekali……"
+0000000000000,プロデューサー,"俺もです。彼女のプロデューサーである俺自身が、
+誰よりも彼女のファンでしたから","Saya juga. Saya sendiri sebagai produsernya
+adalah penggemarnya yang paling besar."
+0000000000000,プロデューサー,"……社長
+俺、彼女に会いに行ってきます","……Presiden.
+Saya pergi menemuinya."
+7902001080020,社長,ああ、そうするといい,"Iya, lakukan itu."
+0000000000000,プロデューサー,"最終審査、通過ならずだった……
+残念だけれど……『W.I.N.G.』には、出場できない","Seleksi akhir tidak lolos……
+Sayang sekali, tapi…… kamu tidak bisa tampil di 『W.I.N.G.』."
+0000000000000,果穂,"そうですか……
+あたしの力が、まだ足りなかったんですね","Begitu……
+Kekuatanku masih kurang, ya."
+0000000000000,果穂,"みんなから応援されるヒーローに
+なれたかな、って思ってたんですけど……","Kupikir aku sudah bisa jadi hero
+yang didukung semua orang……"
+0000000000000,プロデューサー,"……果穂がヒーローになるために、
+今まで頑張ってきたことは、俺が良く知ってる","……Aku tahu betul Kaho selama ini berusaha
+untuk jadi hero."
+0000000000000,プロデューサー,これまで積み重ねてきたものを、次に活かそう,Ayo manfaatkan yang sudah kita tumpuk sejauh ini untuk berikutnya.
+0000000000000,果穂,はい……,Iya……
+0000000000000,プロデューサー,"ヒーローだって、強敵に出会ったら
+一度引き下がって特訓するだろう？","Hero pun kalau bertemu musuh kuat
+mundur sekali lalu latihan khusus, kan?"
+0000000000000,プロデューサー,"これは果穂がパワーアップするのに、必要な試練なんだよ
+だって果穂のアイドル活動は、まだ続いてるんだからな！","Ini cobaan yang perlu supaya Kaho jadi lebih kuat.
+Karena kegiatan idol Kaho masih berlanjut!"
+0000000000000,果穂,"……そうですよね。ヒーローは諦めたりしませんっ！
+えへへ……","……Iya juga. Hero tidak menyerah!
+Ehehe……"
+0000000000000,プロデューサー,"（果穂の笑顔のためにも、
+これからより一層サポートしていかないとな……！）","(Demi senyum Kaho juga,
+mulai sekarang aku harus mendukungnya lebih lagi……!)"
+info,produce_events/700900108.json,,
+Translator,,,

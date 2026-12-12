@@ -1,0 +1,33 @@
+id,name,text,trans
+1010001000410010,智代子,"う～ん、どうしよっかなー？
+……あっ、プロデューサーさん！　ちょうどいいところに！","Hmm, gimana ya?
+...Ah, Produser-san! Pas banget!"
+0000000000000,プロデューサー,どうした？　何か聞きたいことでもあったか？,Ada apa? Kamu mau tanya sesuatu?
+1010001000410020,智代子,"その通りです！　質問させてください！
+スマホの新しいストラップ、どれがいいと思いますか？","Betul! Izinkan aku bertanya!
+Menurutmu gantungan HP baru yang mana yang bagus?"
+0000000000000,プロデューサー,（この三つの中から選ぶのか）,(Aku harus memilih dari tiga ini ya.)
+select,,キャンディーのヤツ,Yang permen.
+select,,お寿司のヤツ,Yang sushi.
+select,,猫のヤツ,Yang kucing.
+1010001000410030,智代子,"やっぱりキャンディーがいいと思いますか！？
+これ、私も気に入ってるんですよ～","Jadi menurutmu yang permen memang bagus!?
+Aku juga suka yang ini~"
+1010001000410040,智代子,"ほらっ、可愛いですよね？
+……はっ、ユニットのみんなと色違いとかもいいかも！","Lihat, lucu kan?
+...Ah, mungkin seru juga kalau anggota unitku pakai warna berbeda!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1010001000410050,智代子,"プロデューサーさん、お目が高いです！
+これ、友達からプレゼントしてもらったものなんですよ","Produser-san, seleramu bagus!
+Ini hadiah dari temanku lho."
+1010001000410060,智代子,"でも、使ってて傷がついちゃうのも嫌だから、
+なかなか踏み切れないんですよねぇ","Tapi aku nggak mau kalau dipakai lalu lecet,
+jadi aku masih ragu memakainya."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1010001000410070,智代子,"あっ、ごめんなさい！
+これはさっきまでつけてたヤツで……！","Ah, maaf!
+Yang ini baru saja kupakai...!"
+1010001000410080,智代子,えへへ、できたら違うのがいいかなって……,"Ehehe, kalau bisa aku pengin yang berbeda..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101000100041.json,,
+Translator,,,

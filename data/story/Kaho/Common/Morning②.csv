@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,"果穂、何を見つめてるんだ？
+それ……折り紙か？","Kaho, kamu menatap apa?
+Itu…… origami?"
+1009001000210010,果穂,はい！　今学校で、折り紙が流行ってるんです！,"Iya! Sekarang di sekolah, origami sedang tren!"
+1009001000210020,果穂,"それで、何か新しい折り方はないかなーって、
+考えてました","Jadi aku sedang memikirkan, ada cara melipat
+baru apa lagi, ya."
+0000000000000,プロデューサー,そうだったのか、それなら……,"Begitu, kalau begitu……"
+select,,"よく飛ぶ
+紙飛行機はどうだ？","Bagaimana kalau pesawat
+kertas yang terbangnya jauh?"
+select,,"はづきさんに
+聞いてみたら？","Coba tanya ke
+Hazuki-san?"
+select,,"今はどんなものが
+折れるんだ？","Sekarang kamu bisa
+melipat apa saja?"
+1009001000210030,果穂,"わぁ！　折り方を変えただけで、
+紙飛行機ってこんなに飛ぶんですね！スゴいです！","Wah! Hanya dengan mengubah cara melipat,
+pesawat kertas bisa terbang sejauh ini! Hebat!"
+1009001000210040,果穂,"えへへ、今度学校で、
+友だちに自慢しちゃいます！","Ehehe, nanti di sekolah,
+aku pamerkan ke teman-teman!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1009001000210050,果穂,"そうですね！　はづきさんは器用だから、
+スゴい折り方を知ってそうです！","Iya juga! Hazuki-san terampil,
+jadi sepertinya tahu cara melipat yang hebat!"
+1009001000210060,果穂,"よーしっ
+さっそく聞きに行ってきます！","Oke!
+Aku langsung pergi bertanya!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan biasa saja.)"
+1009001000210070,果穂,お家とか鶴とかです！,Rumah dan burung bangau!
+1009001000210080,果穂,"でも、友だちはもっと難しいのも折れるんです
+もっと練習しないと……","Tapi teman-temanku bisa melipat yang lebih sulit.
+Aku harus lebih banyak berlatih……"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/100900100021.json,,
+Translator,,,

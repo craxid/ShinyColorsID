@@ -1,0 +1,19 @@
+id,name,text,trans
+0000000000000,プロデューサー,"At last, the repechage...
+Kaho, are you ready?","Akhirnya pertandingan kebangkitan……
+Kaho, siap?"
+6009003040010,果穂,"……はい！
+負けません……！","……Iya!
+Aku tidak akan kalah……!"
+6009003040020,果穂,やるからには、テッペンをとらないと！　です！,"Kalau sudah melakukannya, harus meraih puncak! Ya!"
+6009003040030,果穂,ここで止まるわけにはいかないんです……！,Kita tidak boleh berhenti di sini……!
+0000000000000,プロデューサー,いいぞ！　その意気だ,Bagus! Semangat itu.
+0000000000000,プロデューサー,"とはいえ、あんまり気負いすぎても、
+いつものパフォーマンスができなくなるからな","Tapi kalau terlalu tegang,
+kamu tidak bisa tampil seperti biasanya."
+0000000000000,プロデューサー,気合いは入れるけど、リラックスしていこう,"Semangat, tapi santai saja."
+6009003040040,果穂,はいっ！,Iya!
+6009003040050,果穂,気持ちは強く！　でも、体に力は入れずに……！,Perasaan kuat! Tapi badan jangan tegang……!
+6009003040060,果穂,いってきます……っ！,Aku berangkat……!
+info,produce_events/600900304.json,,
+Translator,,,

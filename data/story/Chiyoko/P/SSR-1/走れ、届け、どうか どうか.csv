@@ -1,0 +1,147 @@
+id,name,text,trans
+2010004040010,智代子,…………,......
+0000000000000,プロデューサー,"──はい。大変申し訳ございませんでした……
+はい……はい。恐れ入ります、失礼いたします──……！","──Baik. Saya mohon maaf sebesar-besarnya...
+Baik... baik. Terima kasih, permisi──...!"
+0000000000000,プロデューサー,はぁ……,Hah...
+0000000000000,プロデューサー,"（……やらかした……なんであんなミスを……
+……あそこでもっと注意しておけば──……）","(...Aku mengacaukannya... kenapa kesalahan seperti itu...
+...Kalau di sana lebih hati-hati──...)"
+0000000000000,プロデューサー,"（……いや、何を思ったところで今更だよな……
+…………へこむなぁ）","(...Tidak, berpikir apa pun sekarang sudah terlambat ya...
+......Menyedihkan.)"
+2010004040020,智代子,──……プロデューサーさん,──...Produser-san.
+2010004040030,智代子,あの……,Anu...
+0000000000000,プロデューサー,（ああ……智代子にまで気を遣わせて──……）,(Ah... sampai membuat Chiyoko khawatir──...)
+0000000000000,プロデューサー,──ごめんな智代子。変なところを聞かせちゃって,──Maaf ya Chiyoko. Kamu jadi mendengar hal aneh.
+2010004040040,智代子,"いっ、いえ！
+そんなことは、全然──","T-tidak!
+Itu sama sekali──"
+0000000000000,プロデューサー,"いやぁ、まいったよ。ちょっとミスをしちゃってさ
+情けないったらないよなぁ","Yah, aku kacau. Aku membuat kesalahan kecil.
+Memalukan sekali ya."
+2010004040050,智代子,そんな、そんなこと……！,T-tidak begitu...!
+0000000000000,プロデューサー,はは。失敗した分、取り戻さないと,Haha. Aku harus menebus kegagalan ini.
+0000000000000,プロデューサー,"──これから打ち合わせがあるんだ
+少し早いけど出ることにするよ","──Setelah ini ada rapat.
+Agak awal tapi aku berangkat ya."
+0000000000000,プロデューサー,"智代子もすぐ出るんだろ？
+この後のレッスン、頑張ってな","Kamu juga segera berangkat kan, Chiyoko?
+Latihan setelah ini semangat ya."
+2010004040060,智代子,あ……,Ah...
+2010004040070,智代子,はい……,Iya...
+0000000000000,プロデューサー,──うん。じゃあ,──Iya. Sampai jumpa.
+2010004040080,智代子,い、いってらっしゃい……,S-sampai jumpa...
+2010004040090,智代子,……,...
+2010004040100,智代子,……このままじゃダメだよね私……！,...Begini terus tidak boleh ya aku...!
+2010004040110,智代子,──……よしっ……！,──...Baik...!
+0000000000000,プロデューサー,（逃げるように出てきちゃったな……）,(Aku keluar seperti melarikan diri ya...)
+0000000000000,プロデューサー,"（──……ああ、雨……このタイミングで降るなんて
+今日は何をやっても上手くいかない……）","(──...Ah, hujan... turun di saat seperti ini.
+Hari ini apa pun tidak lancar...)"
+2010004040120,智代子,プロデューサーさぁぁんっ！,Produser-saaaan!
+0000000000000,プロデューサー,えっ、な、智代子──！？,"Eh, a-apa, Chiyoko──!?"
+2010004040130,智代子,"はいっ、智代子です！
+追いつけて良かったぁ","Iya, ini Chiyoko!
+Syukurlah bisa menyusul."
+0000000000000,プロデューサー,"なんで、いや、その前に傘は──
+とにかくほら！　とりあえず俺のに入ってくれ","Kenapa, eh sebelum itu payungnya──
+Pokoknya ini! Masuk payungku dulu."
+2010004040140,智代子,えへへ、ありがとうございます,"Ehehe, terima kasih."
+2010004040150,智代子,"降り出す前になんとかなるかなって思ったんですけど、
+間に合いませんでしたね","Kupikir sempat sebelum hujan turun,
+tapi tidak keburu ya."
+2010004040160,智代子,"でもプロデューサーさん！
+それよりもっ、忘れ物ですよ！","Tapi Produser-san!
+Lebih penting, ada barang tertinggal!"
+0000000000000,プロデューサー,"えっ、すまない！
+俺何か忘れて──","Eh, maaf!
+Aku melupakan apa──"
+2010004040170,智代子,──プロデューサーさんは、情けなくなんかありません！,──Produser-san tidak memalukan sama sekali!
+0000000000000,プロデューサー,え──,Eh──
+2010004040180,智代子,聞いてください,Dengarkan aku.
+2010004040190,智代子,"私にとってのプロデューサーさんは、
+頼りになる自慢のプロデューサーさんです","Bagiku Produser-san adalah
+produser andalan yang kubanggakan."
+2010004040200,智代子,"それは、いつでも、どんな時でも変わりません！
+……たとえば、何か失敗をしちゃった時でも","Itu tidak berubah kapan pun, dalam keadaan apa pun!
+...Misalnya saat gagal pun."
+2010004040210,智代子,"私、次のお仕事も応援してますから！
+だから──だから──……","Aku mendukung pekerjaanmu berikutnya!
+Jadi──jadi──..."
+2010004040220,智代子,一緒に頑張りましょうっ、プロデューサーさん！,"Ayo berusaha bersama, Produser-san!"
+0000000000000,プロデューサー,智代子……！,Chiyoko...!
+select,,……ありがとう,...Terima kasih.
+select,,"智代子には元気を
+もらってばかりだ","Aku selalu diberi semangat
+olehmu, Chiyoko."
+select,,"心配かけて
+ごめんな","Maaf membuatmu
+khawatir."
+0000000000000,プロデューサー,"やっぱり智代子は真っ直ぐだな……
+すごく心強いと思ったよ","Kamu memang lurus ya, Chiyoko...
+Rasanya sangat menenangkan."
+2010004040230,智代子,"……本当ですか？
+私、ちゃんと励ませてました……？","...Benarkah?
+Aku berhasil menyemangatimu...?"
+0000000000000,プロデューサー,ああ,Iya.
+2010004040240,智代子,──良かったぁ……,──Syukurlah...
+2010004040250,智代子,"プロデューサーさん、前に、私を見てると
+元気がもらえるって言ってくれたことがあったから","Dulu Produser-san pernah bilang
+melihatku membuatmu bersemangat."
+2010004040260,智代子,だから──上手くいったらいいなって思ったんです,Jadi──kupikir semoga berhasil.
+2010004040270,智代子,励ませてたんだったら──成功ですねっ,Kalau aku berhasil menyemangatimu──sukses ya.
+0000000000000,プロデューサー,"はは……プロデューサーとしても、大人としても
+格好がつかないな","Haha... sebagai produser maupun orang dewasa
+aku tidak keren ya."
+2010004040280,智代子,そんなことないですよ！,Tidak begitu kok!
+2010004040290,智代子,"いつも私がお世話になってるからこそ、
+たまには役に立てたらいいなって思ったんですから！","Karena aku selalu dibantu,
+aku ingin sesekali berguna!"
+0000000000000,プロデューサー,智代子……,Chiyoko...
+2010004040300,智代子,"私がお仕事で不安な時に、
+一番近くにプロデューサーさんがいてくれたみたいに","Seperti saat aku gelisah soal pekerjaan,
+Produser-san ada paling dekat."
+2010004040310,智代子,"今日は私が応援する側にいるってだけです
+──ね？","Hari ini aku saja yang di sisi pendukung.
+──Ya?"
+0000000000000,プロデューサー,──……そうか,──...Begitu ya.
+0000000000000,プロデューサー,"ありがとう、智代子……
+智代子の応援、確かに受け取った","Terima kasih, Chiyoko...
+Dukunganmu benar-benar kuterima."
+0000000000000,プロデューサー,元気が出たよ,Aku jadi bersemangat.
+2010004040320,智代子,！　はいっ,! Iya.
+2010004040330,智代子,元気になってもらえたなら何よりです！,"Kalau kamu jadi bersemangat, itu yang utama!"
+0000000000000,プロデューサー,（何やってるんだか、俺は……）,(Apa yang kulakukan sih...)
+0000000000000,プロデューサー,"（いつまでも引きずってちゃ、智代子にだって
+申し訳が立たないだろ！　切り替え切り替え……！）","(Kalau terus terbawa, aku tidak enak
+pada Chiyoko! Ganti suasana, ganti...!)"
+0000000000000,プロデューサー,"──うん、もう大丈夫だ
+智代子のおかげだよ、ありがとう","──Iya, aku sudah baik-baik saja.
+Berkatmu, Chiyoko, terima kasih."
+2010004040340,智代子,よ、良かった……,S-syukurlah...
+0000000000000,プロデューサー,"雨の中来させちゃってごめんな……？
+帰りはこの傘を使ってくれ","Maaf membuatmu datang di tengah hujan ya...?
+Pulang pakai payung ini."
+2010004040350,智代子,"えっ、だ、ダメですよ！
+それじゃあプロデューサーさんが濡れちゃいます！","Eh, t-tidak boleh!
+Kalau begitu Produser-san basah!"
+0000000000000,プロデューサー,"いいんだ。……今励ましてもらったばかりだしな、
+近くのコンビニまで走るぐらい余裕だよ","Nggak apa-apa. ...Baru saja disemangati,
+lari ke minimarket dekat sini saja mudah."
+2010004040360,智代子,もう、プロデューサーさんってば,"Duh, Produser-san ini."
+2010004040370,智代子,……えへへ。でも、いつも通りですね,...Ehehe. Tapi seperti biasa ya.
+2010004040380,智代子,──じゃあ、遠慮はなしにしちゃいますよ？,──Kalau begitu aku tidak sungkan ya?
+0000000000000,プロデューサー,"ああ、問題ない
+帰り道、気を付けてな","Iya, tidak masalah.
+Hati-hati di jalan pulang ya."
+2010004040390,智代子,"プロデューサーさんも、
+濡れたところはちゃんと拭いてくださいね","Produser-san juga
+lap bagian yang basah dengan benar ya."
+0000000000000,プロデューサー,"ありがとう
+──じゃあ、また明日","Terima kasih.
+──Kalau begitu sampai besok."
+2010004040400,智代子,はいっ,Iya.
+2010004040410,智代子,また明日です、プロデューサーさん,"Sampai besok, Produser-san."
+info,produce_events/201000404.json,,
+Translator,Tamanegi Sensei,,

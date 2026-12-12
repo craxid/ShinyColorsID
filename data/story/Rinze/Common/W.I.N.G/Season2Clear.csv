@@ -1,0 +1,41 @@
+id,name,text,trans
+0000000000000,プロデューサー,"凛世、おめでとう
+第２審査も通過したぞ","Rinze, selamat.
+Penilaian kedua juga lolos."
+7012001030010,凛世,はい、これもプロデューサーさまの、お陰です,"Iya, ini juga berkat Produser-sama."
+0000000000000,プロデューサー,おいおい、そんな謙遜しなくていいんだ,"Hei, hei, nggak perlu merendah begitu."
+0000000000000,プロデューサー,これは、凛世の努力の成果だ,Ini hasil usaha Rinze.
+7012001030020,凛世,はい……,Iya……
+0000000000000,プロデューサー,ダンスも、歌も、どんどん上達しているし……,Tarian dan nyanyianmu makin bagus……
+0000000000000,プロデューサー,"それ以上に、
+何かが変わってきたのかもしれないな","Lebih dari itu,
+ada sesuatu yang berubah, mungkin."
+7012001030030,凛世,何かが……,Sesuatu……
+0000000000000,プロデューサー,"凛世はまだ気づいていないかもしれないけど、
+きっと、少しずつ成長してるんだ","Rinze mungkin belum menyadarinya, tapi
+kamu pasti bertumbuh sedikit demi sedikit."
+0000000000000,プロデューサー,"俺も応援している
+その意気で頑張ってくれ！","Aku juga mendukungmu.
+Semangat terus dengan tekad itu!"
+7012001030040,凛世,"はい……
+プロデューサーさまに、見ていただけるのでしたら……","Iya……
+Kalau Produser-sama melihat saya……"
+7012001030050,凛世,"凛世は、
+身が引き締まる、思いです……","Rinze merasa
+lebih bersemangat……"
+0000000000000,プロデューサー,"ああ、よろしくな！　そうだ、第2審査にも通ったことだし
+俺に、何かしてほしいこととかはないか？","Ya, mohon bantuannya! Oh iya, mumpung lolos penilaian kedua,
+ada yang pengen kulakukan buatmu?"
+7012001030060,凛世,いえ、そのような……,"Tidak, hal seperti itu……"
+7012001030070,凛世,凛世は、ただ……,Rinze hanya……
+7012001030080,凛世,"プロデューサーさまの、お傍にいられれば
+十分で、ございます……","Kalau bisa berada di sisi Produser-sama,
+sudah cukup……"
+7012001030090,凛世,"これからも、お傍で……
+精進してまいります","Ke depannya juga, di sisi Anda……
+saya akan terus berlatih."
+0000000000000,プロデューサー,ああ、そんなことでいいなら……,"Ah, kalau itu saja cukup……"
+7012001030100,凛世,はい……,Iya……
+7012001030110,凛世,それが、何よりの……喜びでございます,Itu adalah…… kebahagiaan terbesar.
+info,produce_events/701200103.json,,
+Translator,alice,,

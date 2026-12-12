@@ -1,0 +1,129 @@
+id,name,text,trans
+0000000000000,プロデューサー,まいったなぁ……こんなに急に降り出すなんて,Waduh…… nggak nyangka tiba-tiba hujan begini.
+2012003020010,凛世,しばらく、雨宿りでしょうか……,"Berteduh sebentar, ya……"
+0000000000000,プロデューサー,"そうだな……俺も折り畳み傘くらい持っておくべきだった
+すまん、凛世","Iya…… aku juga harusnya bawa payung lipat.
+Maaf, Rinze."
+2012003020020,凛世,凛世は、かまいません……,Rinze tidak apa-apa……
+2012003020030,凛世,──くしゅん,──Hatsyi.
+0000000000000,プロデューサー,凛世、着物が濡れてるじゃないか……！,"Rinze, kimonomu basah, kan……!"
+0000000000000,プロデューサー,"気づかなくてすまん！
+とりあえず、この上着を着ててくれ","Maaf nggak menyadarinya!
+Pakai jas ini dulu."
+2012003020040,凛世,"いえ……
+プロデューサーさまに、ご迷惑はかけられません","Tidak……
+Saya tidak bisa merepotkan Produser-sama."
+0000000000000,プロデューサー,"そういう訳にもいかないよ
+……仕方ない、ちょっとコンビニに行ってくるか","Nggak bisa begitu.
+……Apa boleh buat, aku ke minimarket sebentar, ya."
+2012003020050,凛世,"凛世は……
+本当に、かまわないのです……","Rinze……
+benar-benar tidak apa-apa……"
+0000000000000,プロデューサー,"いや、傘を買ってくるよ
+たしか近くに一軒あったはずだから","Nggak, aku beli payung.
+Kalau nggak salah di dekat sini ada satu."
+2012003020060,凛世,"いえ、お心遣いだけで
+充分でございます……","Tidak, perhatian Anda saja
+sudah cukup……"
+0000000000000,プロデューサー,"大丈夫大丈夫
+ちょっと濡れるくらい、なんてこと……","Nggak apa-apa, nggak apa-apa.
+Basah sedikit saja nggak masalah……"
+2012003020070,凛世,ですが……,Tetapi……
+0000000000000,プロデューサー,"（いや……しかし、
+濡れてる凛世を残していくのも心配だ……）","(Nggak…… tapi,
+meninggalkan Rinze yang basah juga khawatir……)"
+0000000000000,プロデューサー,"でも、そうだな……すぐにやむかもしれないし、
+少し様子を見ようか","Tapi iya, ya…… mungkin segera reda,
+kita lihat sebentar, yuk."
+2012003020080,凛世,はい、ぜひ……そのように,"Iya, silakan…… begitu saja."
+0000000000000,プロデューサー,……,……
+2012003020090,凛世,……,……
+0000000000000,プロデューサー,"……なかなか止まないな
+さっきより激しくなってきたような……","……Nggak reda-reda, ya.
+Kayaknya lebih deras dari tadi……"
+2012003020100,凛世,はい……,Iya……
+0000000000000,プロデューサー,"（……うーん……黙ってても何だし
+何か話を振ってみるか）","(……Hmm…… diam saja juga gimana,
+coba ajak ngobrol, ya.)"
+select,,"やっぱり上着を
+貸そうか？","Tetap kupinjamkan
+jas, ya?"
+select,,"……なんか、
+誰もいないな","……Kayaknya
+nggak ada siapa-siapa."
+select,,早く晴れてほしいよな,"Pengen cepat cerah, ya."
+0000000000000,プロデューサー,"冷えてきたし……
+凛世に風邪はひかせられないよ","Mulai dingin……
+Rinze nggak boleh masuk angin."
+2012003020110,凛世,"……プロデューサーさま
+凛世も、同じ気持ちなのでございます","……Produser-sama
+Rinze juga merasakan hal yang sama."
+0000000000000,プロデューサー,え……？,Eh……?
+2012003020120,凛世,"凛世も、プロデューサーさまに
+お風邪をひいてほしくないのです……","Rinze juga tidak ingin Produser-sama
+masuk angin……"
+0000000000000,プロデューサー,（……そうか。凛世も俺を心配してくれていたのか）,"(……Begitu, ya. Rinze juga mengkhawatirkanku.)"
+0000000000000,プロデューサー,……ありがとう、凛世,"……Terima kasih, Rinze."
+2012003020130,凛世,凛世は、何も……,Rinze tidak melakukan apa-apa……
+0000000000000,プロデューサー,"いや、なんていうか、
+凛世の言葉で、体もあたたまったって感じがするよ","Nggak, gimana, ya,
+dengan kata-kata Rinze, badanku juga terasa hangat."
+2012003020140,凛世,"そのような……
+お役に立てたなら、うれしく思います","Hal seperti itu……
+Kalau bisa membantu, saya senang."
+2012003020150,凛世,それに、凛世も……,"Lagipula, Rinze juga……"
+2012003020160,凛世,"とてもあたたかいのです、
+プロデューサーさま","Sangat hangat,
+Produser-sama."
+2012003020170,凛世,プロデューサーさま……,Produser-sama……
+0000000000000,プロデューサー,"あ、いや、べつに深い意味はないんだけど
+こんなに静かだと、みんなの声が聞きたくなるよなって","Ah, nggak, bukan berarti dalam, sih,
+kalau sesunyi ini, jadi pengen dengar suara semua, ya."
+2012003020180,凛世,はい、ですが……,"Iya, tetapi……"
+2012003020190,凛世,"凛世と、プロデューサーさまが、
+この世にふたりきりになったようで……素敵です","Rasanya seperti Rinze dan Produser-sama
+berdua saja di dunia ini…… indah."
+0000000000000,プロデューサー,"ん？　まあ……
+ひとりなら寂しいけど、ふたりだから寂しくはないな","Hm? Yah……
+Kalau sendiri kesepian, tapi karena berdua jadi nggak kesepian."
+2012003020200,凛世,はい……,Iya……
+0000000000000,プロデューサー,"はは。
+よし、せっかくだしもう少し話そうか","Haha.
+Oke, mumpung di sini, ngobrol sedikit lagi, yuk."
+2012003020210,凛世,"はい、
+どのようなお話でも……","Iya,
+cerita apa pun……"
+0000000000000,プロデューサー,"そうか？
+じゃあ、このあいだ読んだ漫画の話なんだが……","Begitu? Kalau begitu, soal manga yang kubaca kemarin……"
+2012003020220,凛世,……ふふ,……Fufu.
+2012003020230,凛世,……プロデューサーさまは、そうなのですね……,"……Produser-sama begitu, ya……"
+0000000000000,プロデューサー,"そりゃ、凛世に風邪をひかせたくないしな
+凛世は、晴れてほしくないのか？","Ya, aku nggak pengen Rinze masuk angin.
+Rinze nggak pengen cerah?"
+2012003020240,凛世,"プロデューサーさまが、お望みならば……
+ですが……","Kalau Produser-sama menginginkannya……
+Tetapi……"
+0000000000000,プロデューサー,（……凛世は雨が好きなのかな？）,"(……Rinze suka hujan, ya?)"
+0000000000000,プロデューサー,"なんにしても、このままだと風邪ひき確定だ
+凛世、もう少し近くに寄ってくれないか？","Pokoknya, kalau begini terus pasti masuk angin.
+Rinze, bisa mendekat sedikit lagi?"
+2012003020250,凛世,"……！
+よろしいの、でしょうか……","……!
+Bolehkah……"
+0000000000000,プロデューサー,"………ち、ちょっと近すぎる……かな……？
+もうちょっと、距離感があってもいいんじゃないか？","………A, agak terlalu dekat…… ya……?
+Jaraknya sedikit lebih jauh juga nggak apa-apa, kan?"
+2012003020260,凛世,"……ご迷惑、でしたでしょうか……
+申し訳ございません……","……Apakah merepotkan……
+Maafkan saya……"
+0000000000000,プロデューサー,"い、いや……
+凛世がいいならべつにいいんだけど……","N, nggak……
+Kalau Rinze nggak apa-apa, aku juga nggak apa-apa……"
+2012003020270,凛世,"お許しいただけるならば……
+凛世は、このまま……","Kalau Anda mengizinkannya……
+Rinze ingin begini saja……"
+2012003020280,凛世,"……このまま、
+雨が、上がらなければよいと、思うのです……","……Begini saja,
+saya pikir hujan tidak reda pun tidak apa-apa……"
+info,produce_events/201200302.json,,
+Translator,,,

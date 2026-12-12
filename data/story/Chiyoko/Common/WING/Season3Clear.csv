@@ -1,0 +1,50 @@
+id,name,text,trans
+0000000000000,プロデューサー,智代子、結果が――,"Chiyoko, hasilnya──"
+7010001050010,智代子,プロデューサーさん！　三次審査、どうでしたか！,Produser-san! Seleksi ketiga bagaimana!
+0000000000000,プロデューサー,"うおっ……落ち着け、智代子
+三次審査は無事通過したぞ","Wah... tenang, Chiyoko.
+Kamu lolos seleksi ketiga dengan aman."
+7010001050020,智代子,"よ……良かったぁ……
+突破できたんだ……","Sy... syukurlah...
+Aku berhasil lolos..."
+7010001050030,智代子,"私、やっぱりチョコアイドルをやめなくて良かったです！
+……って、都合が良すぎですかね？　えへへ……","Aku memang senang tidak berhenti jadi idol cokelat!
+...Eh, terlalu enak ya kedengarannya? Ehehe..."
+0000000000000,プロデューサー,"そんなことはない
+たくさん悩んだから、今の智代子があるんだ","Nggak begitu.
+Karena banyak galau, kamu jadi Chiyoko yang sekarang."
+0000000000000,プロデューサー,"チョコアイドルとして迷いがなくなったからこそ、
+ファンも増えて通過できたのかもな","Justru karena keraguanmu sebagai idol cokelat hilang,
+penggemarmu bertambah dan kamu lolos, mungkin."
+7010001050040,智代子,はい、そうだったら嬉しいです！,"Iya, kalau begitu aku senang!"
+7010001050050,智代子,"やっぱり、ファンのみんなって、
+私のことちゃんと見てくれてるんですねっ……！","Penggemar memang benar-benar
+memperhatikanku ya...!"
+0000000000000,プロデューサー,"ああ、智代子が頑張ってるから
+みんな応援したくなるんだ","Iya, karena kamu berusaha keras,
+semua jadi ingin mendukungmu."
+7010001050060,智代子,……ふふっ、アイドル活動って最高です！,"...Fufu, kegiatan idol itu terbaik!"
+7010001050070,智代子,"頑張ったことが認めてもらえて
+ファンのみんなのおかげでステージに立てて……","Usahaku diakui,
+dan berkat penggemar aku bisa berdiri di panggung..."
+7010001050080,智代子,"……プロデューサーさん
+私、まだまだ先に進みたいです","...Produser-san.
+Aku ingin terus maju lebih jauh."
+7010001050090,智代子,"ここで終わってもいいなんて思えません
+絶対、『W.I.N.G.』に出場したいです……！","Aku tidak merasa berhenti di sini itu boleh.
+Aku benar-benar ingin tampil di W.I.N.G....!"
+0000000000000,プロデューサー,"ああ、俺も智代子が『W.I.N.G.』のステージに
+立つ姿が見たいよ","Iya, aku juga ingin melihatmu berdiri
+di panggung W.I.N.G., Chiyoko."
+7010001050100,智代子,ありがとうございます。私、絶対に立ってみせます！,Terima kasih. Aku pasti akan berdiri di sana!
+7010001050110,智代子,"だから……
+プロデューサーさんも付き合ってくれると嬉しいです！","Jadi...
+aku senang kalau Produser-san mau menemaniku!"
+0000000000000,プロデューサー,"もちろん。断るわけないだろ
+一緒に、『W.I.N.G.』へ行こう！","Tentu saja. Mana mungkin aku menolak.
+Ayo pergi ke W.I.N.G. bersama!"
+7010001050120,智代子,"はい！
+頑張りましょうね、プロデューサーさん！","Iya!
+Ayo berusaha ya, Produser-san!"
+info,produce_events/701000105.json,,
+Translator,,,

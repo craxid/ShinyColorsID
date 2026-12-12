@@ -1,0 +1,47 @@
+id,name,text,trans
+7901001040010,はづき,"残念ですね……。一次審査を突破できたんですし、
+この調子で、と思ったんですけど","Sayang sekali, ya…… Padahal dia bisa melewati seleksi pertama,
+saya pikir akan terus seperti ini."
+7901001040020,はづき,現実は、なかなか厳しいですね……,"Kenyataannya cukup keras, ya……"
+7902001040010,社長,"しかし、新人アイドルと新人プロデューサーにしては、
+悪くない結果だった","Tapi untuk idol baru dan produser baru,
+hasilnya tidak buruk."
+0000000000000,プロデューサー,"でも、まだまだ先にも行けたと思うんです
+俺にもっと力があれば……！","Tapi menurut saya kami bisa pergi lebih jauh.
+Kalau saya lebih kuat……!"
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Aku menghargainya, tapi aku tidak ingin mendengar keluhan."
+7902001040030,社長,"力が足りないのなら、彼女とともに
+これから成長していけばいいだけのことだ","Kalau kekuatanmu kurang, kamu tinggal
+bertumbuh bersama dia mulai sekarang."
+0000000000000,プロデューサー,"……そうですね
+彼女に、会いに行ってきます","……Benar juga.
+Saya pergi menemuinya."
+7902001040040,社長,ああ、行ってこい,"Iya, pergilah."
+0000000000000,プロデューサー,"果穂、残念だけど……
+二次審査は通れなかった","Kaho, sayang sekali, tapi……
+seleksi kedua tidak lolos."
+0000000000000,果穂,そんな……いっぱい頑張ってきたのに……,Padahal aku sudah berusaha banyak……
+0000000000000,プロデューサー,果穂……大丈夫か？,Kaho…… tidak apa-apa?
+0000000000000,果穂,"……あっ！　すみません！
+今のは、なしですっ！","……Ah! Maaf!
+Yang barusan batal!"
+0000000000000,果穂,"えへへっ！　ここで落ちこんでいたら、
+真のヒーローにはなれませんよねっ！","Ehehe! Kalau murung di sini,
+aku tidak bisa jadi hero sejati, kan!"
+0000000000000,プロデューサー,"……そうだな
+ヒーローは倒れたら立ち上がらなくちゃいけないよな！","……Iya juga.
+Kalau hero jatuh, harus bangkit!"
+0000000000000,果穂,"はいっ。それに、あたしが目指しているヒーローは、
+どんな苦難も乗り越えていきました","Iya. Lagi pula hero yang kutuju
+melewati kesulitan apa pun."
+0000000000000,果穂,"あたしも、苦難を乗り越えられるくらいの
+レッスンをしなくちゃいけないんだと思います！","Aku juga harus latihan sampai bisa
+melewati kesulitan!"
+0000000000000,果穂,"みんなを笑顔にするヒーローになるために、
+あたし、もっともっと頑張りますねっ！","Demi jadi hero yang membuat semua orang tersenyum,
+aku akan lebih, lebih berusaha!"
+0000000000000,プロデューサー,"（果穂は転んでもへこたれず、走り続けようとしている……
+今度は、もっと広いステージに立たせてあげないとな！）","(Kaho walau tersandung tidak menyerah, terus berlari……
+Lain kali harus kubuat dia berdiri di panggung lebih luas!)"
+info,produce_events/700900104.json,,
+Translator,,,

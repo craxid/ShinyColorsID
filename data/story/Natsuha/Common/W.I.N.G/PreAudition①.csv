@@ -1,0 +1,19 @@
+id,name,text,trans
+4013001000110010,夏葉,"……いち、にっ……ふぅ
+こんなところかしら","...Satu, dua... fuu.\nSegini cukup kali ya."
+0000000000000,プロデューサー,"(ストレッチをして集中しているみたいだ
+そろそろ、声をかけようか……)",(Dia kelihatannya lagi fokus peregangan.\nSudah waktunya menyapanya kali ya...)
+select,,準備完了だな！,Persiapannya\nsudah selesai\nya!
+select,,調子はよさそうだな,Kondisimu kelihatan\nbagus ya.
+select,,大丈夫そうか？,Nggak apa-apa?
+4013001000110020,夏葉,"ええ。身も心もほぐれたわ
+あとは本番に挑むだけよ！",Iya. Badan dan pikiranku sudah rileks.\nTinggal menghadapi yang sebenarnya!
+0000000000000,プロデューサー,(よし、良い状態で舞台に立てそうだ！),"(Bagus, dia kelihatannya bisa naik panggung dalam kondisi baik!)"
+4013001000110030,夏葉,"コンディションは悪くないわ
+これなら行けそうよ",Kondisiku nggak buruk.\nDengan begini aku bisa jalan.
+0000000000000,プロデューサー,(少し緊張しているが、問題なさそうだ……),"(Dia sedikit gugup, tapi kelihatannya nggak masalah...)"
+4013001000110040,夏葉,"当たり前のことを聞かないでちょうだい
+そうでないと、ここにいるはずないでしょ","Jangan tanya hal yang sudah jelas dong.\nKalau nggak, aku nggak akan ada di sini kan?"
+0000000000000,プロデューサー,(うーん、聞くまでもなかったな……),"(Hmm, nggak perlu ditanya ya...)"
+info,produce_communication_cheers/401300100011.json,,
+Translator,,,

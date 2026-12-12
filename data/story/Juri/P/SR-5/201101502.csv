@@ -1,0 +1,95 @@
+id,name,text,trans
+0000000000000,プロデューサー,ふー……こんなとこかな,Fuh... segini saja ya.
+2011015020010,樹里,おはよ、プロデューサー,"Pagi, Produser."
+2011015020020,樹里,コーヒーのいい匂いだな,Aroma kopinya enak ya.
+0000000000000,プロデューサー,"お、樹里
+どっか行くのか？","Oh, Juri.\nKamu mau pergi ke mana?"
+2011015020030,樹里,"うん。時間空いてるから
+身体でも動かそうかなって","Iya. Karena ada waktu luang,\naku berpikir mau menggerakkan badan."
+0000000000000,プロデューサー,そうか……いい天気だもんな,"Begitu ya... cuacanya bagus, sih."
+0000000000000,プロデューサー,ついて行ってもいいか？,Boleh aku ikut?
+2011015020040,樹里,"ん、いいけど
+仕事してたんじゃないのか？","Hm, boleh sih.\nTapi bukannya kamu sedang kerja?"
+0000000000000,プロデューサー,"ああ、メールチェックは終わったから
+でも、コーヒー飲み終わるまで待ってくれるか？","Iya, cek email sudah selesai.\nTapi maukah kamu menunggu sampai aku selesai minum kopi?"
+2011015020050,樹里,"あははっ
+ごゆっくり",Ahaha.\nSantai saja.
+0000000000000,プロデューサー,"──樹里は偉いなあ
+今日くらい運動もお休みにすればいいのに",——Juri hebat ya.\nPadahal hari ini saja kamu boleh libur olahraga.
+2011015020060,樹里,"アタシだって
+忙しいとか疲れたとかでやらないことはあるよ","Aku juga ada kalanya nggak melakukannya\nkarena sibuk atau capek, lho."
+2011015020070,樹里,"まあ、昨日は移動で座りっぱなしだったし
+調子取り戻したいのもあるんだ","Ya, kemarin aku terus duduk selama perjalanan,\njadi aku juga ingin memulihkan kondisiku."
+0000000000000,プロデューサー,"──そういう心がけを持っていることが
+十分偉いと思うけどな",——Menurutku punya kesadaran seperti itu saja\nsudah cukup hebat.
+2011015020080,樹里,そうかあ？,Begitu ya?
+2011015020090,樹里,うーん……,Hmm...
+2011015020100,樹里,"アタシさ、高校受験の時勉強に集中するぞーって
+習慣だったランニングとか一回全部やめたことあったんだ","Aku waktu ujian masuk SMA, demi fokus belajar,\npernah menghentikan semua kebiasaan lari dan sebagainya sekali."
+0000000000000,プロデューサー,へえ……,Hmm...
+2011015020110,樹里,"一気に時間増えて
+ラッキーって思ったんだけど","Waktuku langsung bertambah,\nkupikir beruntung, tapi"
+2011015020120,樹里,"そのぶん、だらけちゃうことも増えたし
+集中力もなんか落ちた気がして……",sebaliknya aku jadi lebih sering bermalas-malasan\ndan konsentrasiku rasanya menurun...
+2011015020130,樹里,"それでまた運動を再開してみたら、全然ダメになってて……
+ランニングとか、すぐに息が上がっちゃってさ","Terus waktu mulai olahraga lagi, kemampuanku jadi jauh menurun...\nLari saja langsung ngos-ngosan."
+2011015020140,樹里,……体力落ちるのもすぐなんだよな,...Stamina menurun juga cepat ya.
+2011015020150,樹里,"それから、怖いっていったら、変だけど
+なんにもしないのが続くと落ち着かなくなっちゃって","Sejak itu, bilang takut itu aneh sih, tapi\nkalau terus nggak melakukan apa-apa aku jadi gelisah."
+0000000000000,プロデューサー,うん、なるほどなあ……,"Iya, begitu ya..."
+2011015020160,樹里,"向上心っていうより焦りに駆られてって感じだから
+誉められるとなんつーか……","Rasanya aku terdorong kegelisahan, bukan semangat maju,\njadi kalau dipuji rasanya gimana gitu..."
+2011015020170,樹里,ちょっとむずがゆい、かな,"Sedikit geli, mungkin."
+0000000000000,プロデューサー,ははっ、そうか？,"Haha, begitu ya?"
+0000000000000,プロデューサー,"どんな気持ちにしてもさ、
+ちゃんとやってるんだから偉いよ、やっぱり","Apa pun perasaannya,\nkamu tetap hebat karena melakukannya dengan benar."
+2011015020180,樹里,"あはは
+サンキュ",Ahaha.\nMakasih.
+2011015020190,樹里,"まあ、今回はせっかくここまで来たんだし
+外の空気味わいたいっていう気持ちの方が先立つんだけど","Ya, kali ini sayang sudah sampai sini,\nperasaan ingin menikmati udara luar lebih kuat sih."
+0000000000000,プロデューサー,"そうだな
+よし……",Benar juga.\nBaik...
+select,,ご一緒しようかな,Aku ikut saja ya.
+select,,いい場所がある,Ada tempat yang bagus.
+select,,"その前に
+ごはんはどうだ？","Sebelum itu,\ngimana kalau makan?"
+0000000000000,プロデューサー,"体動かすの
+樹里を見習って",Aku mencontoh Juri\nmenggerakkan badan.
+2011015020200,樹里,おっ、やろうやろう,"Oh, ayo ayo."
+0000000000000,プロデューサー,──あっ、でもお手柔らかにお願いします,"——Ah, tapi tolong pelan-pelan ya."
+2011015020210,樹里,"あははっ、オッケー
+このままウォーキングもいいけど……","Ahaha, oke.\nJalan kaki begini terus juga boleh, tapi..."
+2011015020220,樹里,"自転車とかなら気軽にできるのにな
+いろいろ見て回れるし",Kalau sepeda bisa santai ya.\nBisa melihat-lihat macam-macam.
+0000000000000,プロデューサー,そういえば、レンタサイクルやってるところあったな……,"Omong-omong, ada tempat rental sepeda ya..."
+2011015020230,樹里,"ほんとか？
+そこ行ってみようぜ！",Serius?\nAyo ke sana!
+0000000000000,プロデューサー,ああ！,Iya!
+0000000000000,プロデューサー,"お城の跡地なんだけど、公園みたいになってて
+高台だから景色もいいはずだ","Itu bekas kastel, tapi jadi seperti taman\ndan karena di dataran tinggi pemandangannya pasti bagus."
+2011015020240,樹里,"あっ、そっか
+お城って街を見渡せたりするんだよな","Ah, begitu ya.\nKastel memang bisa melihat seluruh kota ya."
+2011015020250,樹里,いいな、そこ行ってみたい,"Bagus, aku ingin ke sana."
+0000000000000,プロデューサー,階段とかけっこうあるんだろうなあ,Tangganya pasti cukup banyak ya.
+2011015020260,樹里,いい運動になるな！,Itu jadi olahraga yang bagus!
+0000000000000,プロデューサー,"……うん
+大変そうだけど",...Iya.\nKelihatannya berat sih.
+2011015020270,樹里,なんだよ、プロデューサーが言い出したんだろ,"Apa sih, Produser yang mengusulkan, kan?"
+2011015020280,樹里,"いい景色がご褒美ってことでさ
+頑張ろうぜ","Anggap pemandangan bagus sebagai hadiah,\nayo berjuang."
+0000000000000,プロデューサー,"ははっ
+そうだな",Haha.\nBenar juga.
+2011015020290,樹里,……あ、そういえばまだだった,"...Ah, omong-omong aku belum makan."
+0000000000000,プロデューサー,運動も大事だけど、食事も大事だから,"Olahraga penting, tapi makan juga penting."
+2011015020300,樹里,"あはは、そうだな
+どこかやってるところあるかな？","Ahaha, benar juga.\nAda tempat yang buka di sekitar sini?"
+0000000000000,プロデューサー,"この先に、美味しそうなパン屋さんがあるんだ
+買って外で食べることになるけど……どうだ？","Di depan sana ada toko roti yang kelihatannya enak.\nKita akan beli dan makan di luar, tapi... gimana?"
+2011015020310,樹里,"うん、いいな
+行ってみよう","Iya, bagus.\nAyo ke sana."
+2011015020320,樹里,"外で食べるごはんって
+なんか美味しいよな",Makanan yang dimakan di luar\nentah kenapa enak ya.
+2011015020330,樹里,あ、でもちゃんとあとで運動な！,"Ah, tapi nanti tetap olahraga ya!"
+0000000000000,プロデューサー,ははっ、もちろん,"Haha, tentu saja."
+info,produce_events/201101502.json,,
+Translator,Ruru,,

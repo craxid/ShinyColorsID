@@ -1,0 +1,26 @@
+id,name,text,trans
+4011001000130010,樹里,"な、なあプロデューサー……
+アタシ、キャラ作ったりしなくていーんだよな……？","H-hei, Produser...
+Aku tidak perlu membuat karakter, kan...?"
+0000000000000,プロデューサー,"（本番前の緊張で
+気にしなくていいところまで気にしてしまっているな）","(Karena tegang sebelum tampil, dia memikirkan
+hal yang tidak perlu dipikirkan.)"
+select,,素顔の樹里でいい,Juri yang apa adanya saja bagus.
+select,,"樹里、
+1回深呼吸だ","Juri,
+tarik napas dalam sekali."
+select,,"自分の個性を
+出せば良い","Tunjukkan saja
+keunikanmu."
+4011001000130020,樹里,"そ、そうだよな
+へへ、こんなこと気にするなんてアタシらしくなかったな","B-betul juga.
+Hehe, memikirkan hal begini tidak khas aku."
+0000000000000,プロデューサー,（いつもの樹里に戻ったようだな）,(Sepertinya dia kembali jadi Juri yang biasa.)
+4011001000130030,樹里,"わりぃな、プロデューサー。少しテンパってた
+ふぅ、よしっ！　お陰で、落ち着いたぜ","Maaf, Produser. Aku agak panik.
+Fuh, baik! Berkatmu aku tenang."
+0000000000000,プロデューサー,（落ち着きを取り戻してくれたようだな）,(Sepertinya dia mendapatkan kembali ketenangannya.)
+4011001000130040,樹里,き、急に個性って言われてもよ……,M-mendadak dibilang keunikan juga...
+0000000000000,プロデューサー,（かえって混乱させてしまったな……）,(Aku malah membuatnya bingung...)
+info,produce_communication_cheers/401100100013.json,,
+Translator,Enzo and Mondo,,

@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000,プロデューサー,"おはよう、樹里
+何の曲を聞いているんだ？","Selamat pagi, Juri.
+Kamu dengar lagu apa?"
+1011001000610010,樹里,ああ、音楽じゃなくて英語のリスニングだよ,"Ah, bukan musik, ini latihan mendengarkan bahasa Inggris."
+1011001000610020,樹里,"最近、仕事が忙しくなってきただろ？
+あまり勉強時間が取れなくなってきたんだよなぁ","Akhir-akhir ini pekerjaan makin sibuk, kan?
+Waktu belajar jadi sulit kudapat."
+0000000000000,プロデューサー,たしかに仕事が増えると勉強が大変になるよな……,"Memang kalau pekerjaan bertambah, belajar jadi berat..."
+select,,俺が教えようか？,Mau kuajari?
+select,,"いつも勉強は
+欠かさないのか？","Kamu selalu
+tidak melewatkan belajar?"
+select,,"テスト前の日程、
+調整しようか？","Jadwal sebelum ujian,
+mau kuatur?"
+1011001000610030,樹里,"教えるって、プロデューサー勉強できるのか？
+期待はしてねーけど、試しにお願いしてみようかな","Mengajari, Produser bisa belajar?
+Aku tidak berharap, tapi coba minta tolong, deh."
+1011001000610040,樹里,へへ、アタシのことガッカリさせんなよ？,"Hehe, jangan kecewakan aku, ya?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, kami bicara dengan seru.)"
+1011001000610050,樹里,"まぁ、欠かさねーっていうか、ほどほどだよ
+しない理由も特になかったし","Yah, bukan tidak pernah melewatkan, secukupnya saja.
+Tidak ada alasan khusus untuk tidak belajar."
+1011001000610060,樹里,"それにアイドル始めたからって、
+成績落ちるのもかっこわりーからな","Lagipula kalau nilai turun hanya karena mulai jadi
+idol, itu tidak keren."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bicara biasa saja.)"
+1011001000610070,樹里,"いや、調整なんていいって
+アタシの都合で仕事とかを動かすわけにはいかねーしな","Nggak, tidak perlu diatur.
+Pekerjaan tidak bisa digeser demi kepentinganku."
+1011001000610080,樹里,これくらいアタシの力で乗り越えてみせるさ,Segini akan kuatasi dengan kekuatanku sendiri.
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101100100061.json,,
+Translator,Ruru,,

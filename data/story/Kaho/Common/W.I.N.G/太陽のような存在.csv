@@ -1,0 +1,117 @@
+id,name,text,trans
+0000000000000,プロデューサー,果穂ー、そろそろレッスンの時間……,"Kaho, sebentar lagi waktu pelajaran……"
+1009001020010,果穂,わぁっ……！,Wah……!
+0000000000000,プロデューサー,どうしたんだ？,Ada apa?
+1009001020020,果穂,"あっ、プロデューサーさん！
+やっぱり事務所ってスゴいですねっ","Ah, Produser-san!
+Kantor memang hebat, ya."
+1009001020030,果穂,ヒーローの秘密基地に来たみたいで楽しいです！,"Rasanya seperti datang ke markas rahasia hero, seru!"
+0000000000000,プロデューサー,"そ、そうか
+たしかに果穂には珍しいかもな","B-begitu.
+Memang untuk Kaho mungkin jarang, ya."
+1009001020040,果穂,"はい！
+……あっ！　プロデューサーさん、見てくださいっ！","Iya!
+……Ah! Produser-san, lihat!"
+1009001020260,はづき,……,……
+0000000000000,プロデューサー,……はづきさんがどうかしたのか？,……Hazuki-san kenapa?
+1009001020050,果穂,スゴいスピードでパソコンを使ってますっ,Dia memakai komputer dengan kecepatan hebat.
+1009001020060,果穂,いつも眠そうにしてるのに、すごいです！,"Padahal selalu kelihatan mengantuk, hebat!"
+1009001020070,果穂,"なんだか……ピンチのヒーローを助ける、
+正義の味方って感じがします！","Rasanya…… seperti sekutu keadilan
+yang membantu hero dalam krisis!"
+0000000000000,プロデューサー,"なるほど……
+それは俺もわかるよ","Begitu……
+Aku juga paham itu."
+1009001020080,果穂,ですよねっ。カッコいいなーっ,"Iya, kan? Keren, ya."
+1009001020090,果穂,"ここでなら、
+本当にヒーローになれる気がしてきました！","Kalau di sini,
+rasanya aku benar-benar bisa jadi hero!"
+0000000000000,プロデューサー,"果穂はヒーローじゃなくて、
+アイドルなんだけどな……","Kaho bukan hero,
+tapi idol, sih……"
+1009001020270,はづき,ふふっ,Hehe.
+0000000000000,プロデューサー,"あ、はづきさん
+お疲れ様です","Ah, Hazuki-san.
+Kerja bagus."
+1009001020280,はづき,"お疲れ様です、プロデューサーさん。……果穂さんを
+見てると、あたしたちまで元気がもらえますね","Kerja bagus, Produser-san. ……Melihat Kaho-san,
+kita juga dapat semangat, ya."
+0000000000000,プロデューサー,"そうですね。
+あの元気いっぱいさなら……",Benar. Kalau semangatnya sebesar itu……
+0000000000000,プロデューサー,"世の中に旋風を巻き起こすヒーローみたいな……
+本当に、そんなアイドルになれるかもしれません","Seperti hero yang membuat pusaran di dunia……
+dia benar-benar mungkin bisa jadi idol seperti itu."
+1009001020100,果穂,えっ、ヒーローですか！？,"Eh, hero!?"
+0000000000000,プロデューサー,"うん。今、果穂がヒーローみたいに
+なれるかもって話してたんだよ","Iya. Tadi kami bicara mungkin Kaho bisa
+jadi seperti hero."
+1009001020110,果穂,"あたしもいつか、
+ヒーローみたいになれるんですか！？","Aku juga suatu hari
+bisa jadi seperti hero!?"
+0000000000000,プロデューサー,そうだな……,Iya juga……
+select,,"なれるから
+スカウトしたんだ","Karena bisa,
+aku merekrutmu."
+select,,果穂はなりたいんだろ？,"Kaho ingin jadi, kan?"
+select,,レッスンあるのみだ！,Hanya pelajaran!
+0000000000000,プロデューサー,"果穂は、ヒーローみたいにみんなを笑顔にできる……
+そんなアイドルになれると思うよ","Kaho bisa membuat semua orang tersenyum seperti hero……
+menurutku kamu bisa jadi idol seperti itu."
+1009001020120,果穂,本当ですか！？,Benarkah!?
+0000000000000,プロデューサー,"ああ。そのためにも
+しっかりプロデュースしてやるからな","Iya. Demi itu juga
+aku akan memproduserimu dengan benar."
+1009001020130,果穂,"あたしがヒーローみたいに……
+じゃあ、カッコいいポーズとかも必要ですよね！！","Aku seperti hero……
+kalau begitu pose keren juga perlu!!"
+1009001020140,果穂,"今から考えておかないとっ
+どんなポーズがカッコいいかなー","Aku harus memikirkannya sekarang.
+Pose apa yang keren, ya?"
+0000000000000,プロデューサー,"はは。ポーズも大事だけど、
+まずはレッスンからだな","Haha. Pose juga penting, tapi
+pertama pelajaran dulu."
+0000000000000,プロデューサー,これから、一緒に頑張っていこう,"Mulai sekarang, ayo berusaha bersama."
+1009001020150,果穂,"はいっ。えへへ！
+ヒーローみたいになれるように、頑張りますっ！","Iya. Ehehe!
+Supaya bisa jadi seperti hero, aku akan berusaha!"
+1009001020160,果穂,はい、なりたいです！,"Iya, aku ingin jadi!"
+0000000000000,プロデューサー,"うん、いい返事だ
+そういう気持ちの強さが大事なんだ","Iya, jawaban bagus.
+Kekuatan perasaan seperti itu penting."
+1009001020170,果穂,あっ。それ、聞いたことがありますっ,Ah. Aku pernah mendengarnya.
+1009001020180,果穂,"好きな特撮番組でも、
+こーじょーしんが大事だ、って言ってました！","Di acara tokusatsu kesukaanku juga bilang,
+semangat maju itu penting!"
+1009001020190,果穂,"やっぱりアイドルとヒーローって
+似てるんですね！","Idol dan hero memang
+mirip, ya!"
+0000000000000,プロデューサー,"たしかにそうだな。アイドルもヒーローも、
+みんなを笑顔にし続けるには向上心が必要だ","Memang. Idol dan hero,
+demi terus membuat semua orang tersenyum, perlu semangat maju."
+0000000000000,プロデューサー,だから上を目指して、一緒に戦っていこうな,Jadi ayo menargetkan atas dan bertarung bersama.
+1009001020200,果穂,"はいっ。あたし、プロデューサーさんと戦います！
+とぉっ！","Iya. Aku bertarung bersama Produser-san!
+Hiat!"
+0000000000000,プロデューサー,"ヒーローみたいになるには、
+毎日のレッスンは欠かせないぞ","Demi jadi seperti hero,
+pelajaran setiap hari tidak boleh dilewatkan."
+1009001020210,果穂,"ヒーローも毎日の特訓が大事だって言ってました
+みんなの笑顔を守るには、日々のたんれんが必要だって！","Hero juga bilang latihan khusus setiap hari penting.
+Demi melindungi senyum semua orang, perlu latihan harian!"
+1009001020220,果穂,"みんなの笑顔を守るために、アイドルも
+毎日のレッスンが大事なんですねっ","Demi melindungi senyum semua orang, idol juga
+pelajaran setiap hari penting, ya."
+0000000000000,プロデューサー,"ああ。それに、
+果穂にはすごい潜在能力が眠ってるはずだからな","Iya. Lagi pula
+potensi hebat pasti tidur di dalam Kaho."
+1009001020230,果穂,"せんざいのーりょく！
+あたし、知ってます！　眠れる力です！",Potensi! Aku tahu! Kekuatan yang tidur!
+0000000000000,プロデューサー,"そうだ。その力を解放するためにも、
+まずはレッスンだ","Benar. Demi melepaskan kekuatan itu juga,
+pertama pelajaran."
+1009001020240,果穂,"はいっ！　みんなを笑顔にできる、
+ヒーローみたいなアイドルになるために……","Iya! Demi jadi idol seperti hero
+yang bisa membuat semua orang tersenyum……"
+1009001020250,果穂,今日もレッスン、頑張ります！,Hari ini juga aku berusaha di pelajaran!
+info,produce_events/100900102.json,,
+Translator,,,

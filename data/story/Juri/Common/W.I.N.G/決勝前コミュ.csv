@@ -1,0 +1,20 @@
+id,name,text,trans
+6011001040010,樹里,"あとちょっとで、決勝のステ－ジか
+アタシ、本当にここまで来たんだな",Sebentar lagi panggung final ya.\nAku benar-benar sampai sejauh ini.
+0000000000000,プロデューサー,不安なのか？,Kamu cemas?
+6011001040020,樹里,"いや、逆にワクワクしてる気がする
+早くステ－ジに出て、踊りたいっつ－か……","Nggak, malah rasanya bersemangat.\nSeperti ingin cepat tampil di panggung dan menari..."
+6011001040030,樹里,"さっきまで緊張が残ってたけど、今は全然ね－んだ
+ヘンだと思うか？","Tadi keteganganku masih tersisa, tapi sekarang sama sekali nggak.\nMenurutmu aneh?"
+0000000000000,プロデューサー,"変じゃないさ
+むしろ、度胸があっていいと思うぞ",Nggak aneh.\nMalah menurutku bagus kamu punya keberanian.
+6011001040040,樹里,"そっか。まあ、こういう大舞台に出るのは目標だったから、
+嬉しさの方が勝ってるのかもな","Begitu ya. Ya, tampil di panggung besar seperti ini memang tujuanku,\njadi mungkin rasa senangnya yang menang."
+0000000000000,プロデューサー,"気持ちはわかるが、喜ぶのはまだ早いぞ、樹里
+泣いても笑っても、これで全部決まるんだ","Aku paham perasaanmu, tapi masih terlalu cepat untuk senang, Juri.\nMenangis atau tertawa, semua ditentukan di sini."
+0000000000000,プロデューサー,"全力でやって、悔いが残らないような
+最高のステ－ジを見せてくれ！",Berjuanglah habis-habisan dan tunjukkan panggung terbaik\nyang nggak menyisakan penyesalan!
+6011001040050,樹里,"よし、わかった
+行ってくるから、最後まで見てろよな！","Baik, paham.\nAku pergi dulu, lihat sampai akhir ya!"
+info,produce_events/601100104.json,,
+Translator,Enzo and Mondo,,

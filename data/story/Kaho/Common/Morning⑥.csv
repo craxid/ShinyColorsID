@@ -1,0 +1,38 @@
+id,name,text,trans
+0000000000000,プロデューサー,"どうしたんだ、果穂？
+俺の仕事で、何か気になることでもあったか？","Ada apa, Kaho?
+Ada yang mengganjal dari pekerjaanku?"
+1009001000610010,果穂,あの、プロデューサーさんって、いつも忙しそうですよね,"Anu, Produser-san selalu kelihatan sibuk, ya."
+1009001000610020,果穂,"そうだ！　あたしがお手伝いします！
+できることがあったら言ってください！","Oh iya! Aku bantu!
+Kalau ada yang bisa kulakukan, bilang saja!"
+0000000000000,プロデューサー,"（果穂はやる気満々だ
+果穂に言うべきことは……）","(Kaho penuh semangat.
+Apa yang harus kukatakan padanya……)"
+select,,"打ち合わせの資料を
+見てもらおうかな","Minta tolong lihat
+dokumen rapat, ya."
+select,,"アイドルを
+頑張ってくれるのが
+一番だよ","Yang paling penting,
+berusahalah sebagai
+idol."
+select,,今は力を蓄えてくれ,"Sekarang simpan dulu
+tenagamu."
+1009001000610030,果穂,りょーかいです！　任せてください！,Siap! Serahkan padaku!
+1009001000610040,果穂,"あっ！　これ、あたしのお仕事ですね！
+しっかりチェックして、お仕事頑張りますっ","Ah! Ini pekerjaanku, ya!
+Aku periksa baik-baik dan berusaha bekerja!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1009001000610050,果穂,そっかぁ。自分のお仕事を頑張るほうが大事ですよね,"Begitu, ya. Lebih penting berusaha di pekerjaanku sendiri, ya."
+1009001000610060,果穂,"わかりました！　プロデューサーさんのためにも、
+あたし、アイドル頑張ります！","Mengerti! Demi Produser-san juga,
+aku akan berusaha sebagai idol!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan biasa saja.)"
+1009001000610070,果穂,戦うためのエネルギーチャージですね、わかりました！,"Mengisi energi untuk bertarung, ya, mengerti!"
+1009001000610080,果穂,"でも、あたしにできることがあったら、
+なんでも言ってください！","Tapi kalau ada yang bisa kulakukan,
+bilang apa saja, ya!"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/100900100061.json,,
+Translator,Batsu,,

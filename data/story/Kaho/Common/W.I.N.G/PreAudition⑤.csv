@@ -1,0 +1,25 @@
+id,name,text,trans
+4009001000220010,果穂,"プロデューサーさん！
+あたしの全力、審査員のみなさんに見せてきますっ！","Produser-san!
+Aku tunjukkan segenap kekuatanku ke para juri!"
+0,プロデューサー,"（充分に気合が入ってるな
+送り出す言葉は……）","(Semangatnya cukup.
+Kata pengantarnya……)"
+select,,闘志を燃やせ！,Bakar semangat bertarungmu!
+select,,失敗しないように！,Jangan sampai gagal!
+select,,頑張れ、ヒーロー！,"Berusahalah, hero!"
+4009001000220020,果穂,"はいっ！　燃えてこそヒーローです！
+みんなの笑顔のために……頑張ってきますっ！","Iya! Hero harus membara!
+Demi senyum semua orang…… aku akan berusaha!"
+0,プロデューサー,（燃えるようなやる気が見える……！）,(Semangat membaranya terlihat……!)
+4009001000220030,果穂,"そうですねっ！失敗してたら、ヒーローにはなれません！
+みんなに、カッコいいところを見せてきますっ！","Iya juga! Kalau gagal, tidak bisa jadi hero!
+Aku tunjukkan sisi kerenku ke semua orang!"
+0,プロデューサー,（ステージをばっちり盛り上げてくれそうだ）,(Dia akan memeriahkan panggung dengan sempurna.)
+4009001000220040,果穂,"任せてください！　みんなが笑顔になれるように、
+頑張りますっ！","Serahkan padaku!
+Supaya semua orang bisa tersenyum,
+aku akan berusaha!"
+0,プロデューサー,（順調にいけそうだな）,(Sepertinya akan lancar.)
+info,produce_communication_cheers/400900100022.json,,
+Translator,六しっくすP,,

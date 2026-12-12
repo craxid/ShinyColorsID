@@ -1,0 +1,22 @@
+id,name,text,trans
+5010001000220010,智代子,"プロデューサーさんごめんなさい！
+原因は、思い切りのなさだったと思うんです……！","Produser-san, maaf!
+Menurutku penyebabnya aku kurang berani lepas...!"
+5010001000220020,智代子,"私、失敗しないようにって思って、
+動きが小さくなってたかもしれなくて……！","Aku berpikir jangan sampai gagal,
+jadi gerakanku mungkin jadi kecil...!"
+5010001000220030,智代子,"合格することが目標になっちゃってました
+まずはいいステージにすることが大事なのに……","Tujuanku malah jadi lulus,
+padahal yang penting membuat panggung yang bagus dulu..."
+0000000000000,プロデューサー,"自力でそこまで反省してるんだ、
+智代子はしっかり、今回のことを糧に成長しようとしてる","Kamu sudah merenung sejauh itu sendiri,
+Chiyoko benar-benar berusaha menjadikan ini bekal untuk tumbuh."
+0000000000000,プロデューサー,その気持ちを忘れずにいれば、次はきっと大丈夫だ,"Selama kamu tidak melupakan perasaan itu, berikutnya pasti aman."
+5010001000220040,智代子,──はい！,──Iya!
+5010001000220050,智代子,"……あの、プロデューサーさん
+私、今から帰ってレッスンがしたいです！","...Anu, Produser-san.
+Aku mau pulang dan latihan sekarang!"
+5010001000220060,智代子,お願いできますか？,Bisa tolong aturkan?
+0000000000000,プロデューサー,ああ、もちろんだ！,"Iya, tentu saja!"
+info,produce_communication_auditions/501000100022.json,,
+Translator,,,

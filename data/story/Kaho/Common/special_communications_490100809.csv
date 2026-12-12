@@ -1,0 +1,27 @@
+id,name,text,trans
+4901008090010,果穂,"プロデューサーさーん！
+これから休けいですかっ！？","Produser-saan!
+Sekarang istirahat, ya!?"
+0000000000000,プロデューサー,"うん、一段落ついたから、ちょっとだけな
+どうかしたのか？","Iya, sudah selesai satu tahap, sebentar saja.
+Ada apa?"
+4901008090020,果穂,"えへへっ……
+プロデューサーさんにわたしたいものがあるんです！","Ehehe……
+Ada yang ingin kuberikan ke Produser-san!"
+0000000000000,プロデューサー,俺に？　なんだろう……,"Untukku? Apa, ya……"
+4901008090030,果穂,"じゃーん！　チョコスコーンです！
+プロデューサーさんにあげたくて、作りました……！","Ta-da! Scone cokelat!
+Aku membuatnya karena ingin memberikannya ke Produser-san……!"
+4901008090040,果穂,ハッピーバレンタイン！　ですっ！,Selamat Hari Valentine!
+0000000000000,プロデューサー,"そうか、バレンタイン……！
+ありがとうな！　これ、今食べてもいいか？","Oh, Valentine……!
+Terima kasih! Ini boleh kumakan sekarang?"
+4901008090050,果穂,はいっ！　──あっ！,Iya! ──Ah!
+4901008090060,果穂,"チョコ、あまいのを使ったんです！
+だから──","Aku memakai cokelat yang manis!
+Jadi──"
+4901008090070,果穂,"コーヒーと一緒に
+食べてくれたらうれしいですっ！","Kalau dimakan bersama kopi,
+aku senang!"
+info,special_communications/490100809.json,,
+Translator,,,

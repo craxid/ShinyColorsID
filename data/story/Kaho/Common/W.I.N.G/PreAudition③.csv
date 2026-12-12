@@ -1,0 +1,26 @@
+id,name,text,trans
+4009001000130010,果穂,"みなさん、スゴすぎて緊張しちゃいます……
+プロデューサーさんっ！　アドバイスをください！","Semuanya hebat banget, aku gugup……
+Produser-san! Beri aku saran!"
+0000000000000,プロデューサー,（そうだな……）,(Iya juga……)
+select,,"正義のヒーローなら
+大丈夫だ","Kalau hero keadilan,
+tidak apa-apa."
+select,,俺がついてる,Aku bersamamu.
+select,,"他の人のことなんて
+気にするな","Jangan pedulikan
+orang lain."
+4009001000130020,果穂,"はいっ、そうですよねっ！
+正義のヒーローなら、きっとうまくいきますっ！","Iya, benar juga!
+Kalau hero keadilan, pasti berhasil!"
+0000000000000,プロデューサー,（笑顔が見れて良かった）,(Syukurlah bisa melihat senyumnya.)
+4009001000130030,果穂,"はいっ！
+プロデューサーさんがいれば、きっと大丈夫ですっ！","Iya!
+Kalau ada Produser-san, pasti tidak apa-apa!"
+0000000000000,プロデューサー,（元気を取り戻せたようだ）,(Sepertinya semangatnya kembali.)
+4009001000130040,果穂,"は、はいっ！　そうですよね……
+ちゃ、ちゃんと集中しなくちゃっ！","I-iya! Benar juga……
+A-aku harus fokus dengan benar!"
+0000000000000,プロデューサー,（逆に、緊張させてしまっただろうか？）,(Malah membuatnya gugup?)
+info,produce_communication_cheers/400900100013.json,,
+Translator,,,

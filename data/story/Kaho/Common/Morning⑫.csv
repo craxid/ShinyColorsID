@@ -1,0 +1,31 @@
+id,name,text,trans
+1009001001210010,果穂,プロデューサーさーん！,Produser-saan!
+0000000000000,プロデューサー,おっと、ずいぶん元気がいいな。どうしたんだ？,"Ups, semangat sekali. Ada apa?"
+1009001001210020,果穂,"えへへ、事務所に来る前に、友だちと遊んでたんです！
+スッゴく楽しかったんですよ！","Ehehe, sebelum ke kantor, aku bermain dengan teman!
+Seru banget!"
+0000000000000,プロデューサー,"（遊ぶか……
+たまには俺も一緒に遊んだら、理解が深まるかもな）","(Bermain, ya……
+Sesekali kalau aku ikut bermain, mungkin makin saling memahami.)"
+select,,かくれんぼをしないか,"Main petak umpet, yuk?"
+select,,トランプで遊ぼう,"Main kartu, yuk."
+select,,鬼ごっこをしよう,"Main kejar-kejaran, yuk."
+1009001001210030,果穂,"わぁ！　こんな秘密基地みたいなところで、
+かくれんぼしてもいいんですか！？","Wah! Di tempat seperti markas rahasia ini,
+boleh main petak umpet!?"
+1009001001210040,果穂,じゃあさっそく、鬼を決めるジャンケンをしましょうっ！,Kalau begitu langsung suit untuk menentukan yang jaga!
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1009001001210050,果穂,"わぁ！　プロデューサーさん、トランプ切るの、
+スッゴく上手です！","Wah! Produser-san mengocok kartunya
+jago banget!"
+1009001001210060,果穂,"あたし、いつも上手くできなくてバラバラに
+なっちゃうんです。どうやるか、教えてください！","Aku selalu tidak bisa dan kartunya berantakan.
+Ajari caranya, dong!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan biasa saja.)"
+1009001001210070,果穂,あたしも学校で、よく友だちと鬼ごっこします！,Aku juga sering main kejar-kejaran dengan teman di sekolah!
+1009001001210080,果穂,"……あ、でも……
+事務所の中だと走れないですよね……","……Ah, tapi……
+di dalam kantor tidak bisa berlari, ya……"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/100900100121.json,,
+Translator,Maribel,,

@@ -1,0 +1,26 @@
+id,name,text,trans
+4011001000120010,樹里,"ほかの奴らはすげーよな……堂々としてて
+アタシなんかよりずっと可愛いし、アイドルって感じだ……","Orang lain hebat, ya... mereka percaya diri,
+jauh lebih imut dariku, terasa seperti idol..."
+0000000000000,プロデューサー,"（どうやら他の参加者の様子が気になって
+不安になってるようだ……不安を和らげないと）","(Sepertinya dia cemas memikirkan peserta lain...
+aku harus meredakan kecemasannya.)"
+select,,樹里らしくいけばいい,"Jadilah dirimu sendiri, Juri."
+select,,自分に自信を持て,Percaya pada dirimu.
+select,,樹里が一番輝いてるよ,Juri yang paling bersinar.
+4011001000120020,樹里,"確かに周りを気にしてもしょうがねーよな
+よしっ！　アタシらしく全力で行ってくるぜ！","Memang memikirkan sekitar tidak ada gunanya.
+Baik! Aku akan pergi habis-habisan sebagai diriku!"
+0000000000000,プロデューサー,（よし、しっかり不安を拭えたようだな）,"(Baik, kecemasannya sepertinya benar-benar hilang.)"
+4011001000120030,樹里,"急にそんなこと言われてもよ……
+けど、努力した時間は裏切らねーか。よしっ！","Mendadak dibilang begitu...
+Tapi waktu usahaku tidak akan mengkhianati. Baik!"
+0000000000000,プロデューサー,（なんとか前向きになってくれたようだな）,(Bagaimanapun dia jadi lebih positif.)
+4011001000120040,樹里,"はぁ？　いきなり何言ってんだよ……
+そんな風に褒められても、お世辞にしか聞こえねーよ","Hah? Mendadak ngomong apa...
+Dipuji begitu hanya terdengar seperti basa-basi."
+0000000000000,プロデューサー,"（本心のつもりだったんだが
+不信感を抱かせてしまったようだ……）","(Padahal itu isi hatiku, tapi
+sepertinya aku membuatnya tidak percaya...)"
+info,produce_communication_cheers/401100100012.json,,
+Translator,Enzo and Mondo,,

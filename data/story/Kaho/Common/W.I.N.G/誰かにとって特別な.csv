@@ -1,0 +1,132 @@
+id,name,text,trans
+0000000000000,果穂,"わぁー！　ほんとにあたし、
+ヒーローショーに出れるんですね！","Wah! Aku benar-benar
+bisa tampil di pertunjukan hero!"
+0000000000000,プロデューサー,"司会だけどな
+果穂はたくさん見てきたんじゃないか？","Pembawa acara, sih.
+Kaho sudah banyak menonton, kan?"
+0000000000000,果穂,"はいっ！　いろんなヒーローショーを見てきました！
+そのステージに立てるなんて……スゴいですっ！","Iya! Aku menonton macam-macam pertunjukan hero!
+Bisa berdiri di panggung itu…… hebat!"
+0000000000000,プロデューサー,"果穂にお願いしたいってオファーだったから、
+ヒーローに憧れるまっすぐな心が見込まれたんだろうな","Tawaran itu meminta Kaho,
+jadi hati lurus yang mengimpikan hero yang dinilai."
+0000000000000,果穂,"えへへ！　……ヒーローと一緒のステージに
+立てるんだから、頑張らなくちゃっ","Ehehe! ……Karena bisa berdiri di panggung
+bersama hero, aku harus berusaha."
+0000000000000,果穂,"……みんなでヒーローを呼びましょうー！
+せーの……助けてー、ユニバースG！","……Ayo panggil hero bersama!
+Siap…… tolong, Universe G!"
+0000000000000,果穂,"みんなー！　ユニバースGに、力を送ってあげてー！
+……頑張れー！","Semua! Kirim kekuatan ke Universe G!
+……Semangat!"
+0000000000000,プロデューサー,"（うん、ヒーロー好きなだけあって、パワーを送る
+動作が力強い……いい司会ぶりだ！）","(Iya, karena suka hero, gerakan mengirim kekuatan
+kuat…… pembawa acara yang bagus!)"
+0000000000000,果穂,"……これで、本日のイベントは終了になります！
+ありがとうございましたーっ！","……Dengan ini acara hari ini selesai!
+Terima kasih!"
+0000000000000,プロデューサー,"お疲れ様！
+会場、すごい盛り上がってたぞ！","Kerja bagus!
+Tempat acara meriah banget!"
+0000000000000,果穂,"はい。ありがとうございますっ
+でも……","Iya. Terima kasih.
+Tapi……"
+0000000000000,プロデューサー,果穂、どうかしたのか？,"Kaho, ada apa?"
+0000000000000,果穂,"あ、すみません！　……あの、さっき、小さい女の子の
+お客さんがあたしに話しかけてくれたんです","Ah, maaf! ……Anu, tadi penonton anak perempuan kecil
+mengajakku bicara."
+0000000000000,果穂,"今日、あたしに会えることを
+とっても楽しみにしてたって","Katanya dia sangat menantikan
+bertemu aku hari ini."
+0000000000000,果穂,"その子はヒーローショーじゃなくて、
+あたしのことを観に来たって言ってくれたんですっ","Anak itu bilang datang bukan untuk pertunjukan hero,
+tapi untuk menonton aku."
+0000000000000,プロデューサー,おお、すごいじゃないか！,"Oh, hebat!"
+0000000000000,果穂,"はい！
+あたしもスゴくうれしいんですけど、よくわからなくて……","Iya!
+Aku juga senang banget, tapi tidak begitu paham……"
+0000000000000,プロデューサー,何がだ？,Apa?
+0000000000000,果穂,"あたしずっと、ヒーローショーってカッコいいヒーローを
+見るところだって思ってたんです","Aku selalu pikir pertunjukan hero adalah tempat
+melihat hero keren."
+0000000000000,果穂,"でも、ヒーローじゃなくてあたしを観に来た、
+ってどういうことなんでしょう？","Tapi datang menonton aku, bukan hero,
+itu artinya apa?"
+select,,"果穂のことが
+好きだからだ","Karena dia
+suka Kaho."
+select,,"果穂に憧れているん
+じゃないかな","Mungkin dia
+mengimpikan Kaho."
+select,,"俺も果穂から目が
+離せなかったからな","Aku juga tidak bisa
+melepas mata dari Kaho."
+0000000000000,果穂,"でもヒーローショーなのに、
+ヒーローじゃなくてよかったんでしょうか？","Tapi padahal pertunjukan hero,
+tidak apa-apa bukan hero?"
+0000000000000,プロデューサー,"いいと思うぞ。例えば……果穂はヒーローが好きで、
+ヒーローショーを見に行ってたんだろう","Menurutku tidak apa-apa. Misalnya…… Kaho suka hero,
+dan pergi menonton pertunjukan hero, kan?"
+0000000000000,果穂,"はい！　カッコいいヒーローを見ると
+元気がもらえますからっ","Iya! Melihat hero keren
+memberiku semangat."
+0000000000000,プロデューサー,"果穂に話しかけてくれた女の子も、
+きっと果穂と一緒なんだよ","Anak perempuan yang mengajak Kaho bicara juga
+pasti sama seperti Kaho."
+0000000000000,プロデューサー,"その子はアイドルの果穂が好きで
+見に来てくれたんだ","Anak itu suka Kaho sang idol
+dan datang menonton."
+0000000000000,果穂,"そうなんですね！　……あたし、自分がそんな風に
+思われてるなんて、考えてもいませんでした！","Begitu! ……Aku tidak pernah berpikir
+aku dianggap seperti itu!"
+0000000000000,プロデューサー,"果穂はもう、ヒーローみたいな……
+誰かにとっての、憧れの存在になってるんだよ","Kaho sudah seperti hero……
+jadi sosok impian bagi seseorang."
+0000000000000,果穂,"そっか……えへへ！
+じゃあ、もっともっと頑張らないとですね！","Begitu ya... ehehe!
+Kalau begitu, aku harus berusaha lebih keras lagi!"
+0000000000000,果穂,あたしの好きなヒーローはいっつもカッコいいんです！,Hero yang aku suka selalu keren!
+0000000000000,果穂,"だからあたしもアイドルとして、
+もっと憧れてもらえるようにならなくちゃっ","Makanya aku juga harus jadi idol
+yang lebih dikagumi lagi!"
+0000000000000,果穂,"あたしに憧れ……
+ヒーローよりも、ですか？","Dia mengagumi aku...
+lebih dari hero?"
+0000000000000,プロデューサー,"ああ。小学生の果穂が、ステージの上でアイドルを
+しているのは、その小さな女の子にとっての憧れなんだよ","Iya. Bagi gadis kecil itu, Kaho yang masih SD
+tapi sudah jadi idol di atas panggung adalah sosok yang dia kagumi."
+0000000000000,果穂,あたしがヒーローに憧れるみたいに、ですか？,Seperti aku yang mengagumi hero?
+0000000000000,プロデューサー,"うん。その女の子はアイドル「小宮果穂」みたいに
+なりたいのかもな",Iya. Gadis itu mungkin ingin jadi seperti idol Kaho Komiya.
+0000000000000,果穂,アイドル、小宮果穂……,"Idol, Kaho Komiya..."
+0000000000000,果穂,"……プロデューサーさんっ。あたし、
+もっと憧れられるようなアイドルになりたいです！","...Produser-san. Aku ingin jadi idol
+yang lebih dikagumi lagi!"
+0000000000000,果穂,"それで、あたしがヒーローに元気をもらったみたいに、
+もっといろんな人に元気をあげられたらいいなって！","Terus, seperti hero memberiku semangat,
+aku ingin bisa memberi semangat ke lebih banyak orang!"
+0000000000000,果穂,"なので、いろんな人の憧れになれるように、
+これからもっと頑張りますっ！","Makanya, supaya bisa dikagumi banyak orang,
+aku akan berusaha lebih keras lagi mulai sekarang!"
+0000000000000,果穂,プロデューサーさんは、いつもちゃんと見てくれてますっ,Produser-san selalu memperhatikan aku dengan baik.
+0000000000000,プロデューサー,"いや。今日はそうじゃなくて、
+果穂を見ていたら笑顔が止まらなかったんだ","Bukan begitu. Hari ini, waktu melihatmu,
+aku tidak bisa berhenti tersenyum."
+0000000000000,プロデューサー,"果穂がアイドルとして……お客さんから笑顔をもらって
+キラキラ輝いていた……だから目も離せなかったんだよ","Kamu bersinar sebagai idol... menerima senyuman
+dari penonton... makanya aku tidak bisa mengalihkan mata darimu."
+0000000000000,果穂,"アイドルとしての輝きですか……
+なんだか、強そうですっ！","Bersinar sebagai idol ya...
+kedengarannya kuat sekali!"
+0000000000000,プロデューサー,"果穂の輝きと強さは
+みんなを笑顔にする力があるんだ","Cahaya dan kekuatanmu punya kekuatan
+untuk membuat semua orang tersenyum."
+0000000000000,果穂,"えへへ！　それってなんだか、ヒーローの力みたいですっ！
+……アイドルの強さも、みんなを笑顔にできるんですね","Ehehe! Itu seperti kekuatan hero!
+...Kekuatan idol juga bisa membuat semua orang tersenyum ya."
+0000000000000,果穂,"あたし、みんなをもっと笑顔にできる、
+強いアイドルになりたいです！","Aku ingin jadi idol yang kuat
+yang bisa membuat semua orang lebih banyak tersenyum!"
+info,produce_events/100900104.json,,
+Translator,,,

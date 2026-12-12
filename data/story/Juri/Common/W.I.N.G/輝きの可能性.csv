@@ -1,0 +1,129 @@
+id,name,text,trans
+0000000000000,プロデューサー,"樹里、レッスンお疲れ様
+ずいぶん頑張ってたみたいだな","Juri, kerja bagus latihannya.\nKelihatannya kamu berjuang keras ya."
+1011001030010,樹里,"……そうか？
+別に、このくらい普通じゃね－の？","...Masa?\nSegini biasa saja, kan?"
+0000000000000,プロデューサー,"その普通が中々できないから言ってるんだよ
+真面目にレッスンしてくれてるみたいで、うれしいぞ","Justru yang biasa itu nggak mudah dilakukan, makanya kubilang.\nAku senang kamu latihan dengan serius."
+1011001030020,樹里,"なんだそりゃ……
+やるって決めたんだ、ちゃんとやるっての","Apa sih itu...\nAku sudah memutuskan melakukannya, jadi akan kulakukan dengan benar."
+1011001030030,樹里,"それにレッスン……練習って聞くと
+しっかりやるぞって気になるんだよな","Lagipula kalau dengar kata latihan... atau berlatih,\naku jadi merasa harus melakukannya dengan sungguh-sungguh."
+0000000000000,プロデューサー,"へぇ……それにしても、ダンスを見てると
+樹里の動きにはキレがあるよな","Hmm... tapi kalau melihat tarianmu,\ngerakan Juri tajam ya."
+0000000000000,プロデューサー,前に何かスポ－ツでもやってたのか？,Dulu kamu pernah olahraga sesuatu?
+1011001030040,樹里,"ん－……
+まぁ、バスケをちょっとな","Hm...\nYa, basket sedikit."
+0000000000000,プロデューサー,"なるほどな
+樹里のダンスのキレや体力は、バスケから来てたんだな",Begitu ya.\nKetajaman tarian dan staminamu berasal dari basket ya.
+1011001030050,樹里,"ああ、そうかもな
+あの頃は、けっこ－必死にやってたし……","Iya, mungkin begitu.\nWaktu itu aku cukup mati-matian melakukannya..."
+0000000000000,プロデューサー,へぇ、そうかそうか……,"Hmm, begitu ya begitu ya..."
+1011001030060,樹里,"……なんだよ。必死にやってたなんて
+アタシには似合わね－とでも言いて－のか？",...Apa sih? Kamu mau bilang\nmati-matian itu nggak cocok untukku?
+0000000000000,プロデューサー,"いやいや、そんなこと言ってないだろ
+むしろ俺は、しっくり来ると考えてたくらいだ","Nggak, nggak, aku nggak bilang begitu, kan?\nMalah menurutku itu sangat cocok denganmu."
+0000000000000,プロデューサー,"樹里が真面目なのはよく知ってるし
+バスケをやってたころも、さぞ頑張ってたんだろうな","Aku tahu betul kamu serius,\nwaktu main basket dulu pun pasti berjuang keras."
+1011001030070,樹里,……まあ、昔の話だけどな,"...Ya, itu cerita lama sih."
+0000000000000,プロデューサー,（ん？珍しく歯切れが悪いな）,(Hm? Tumben dia nggak lancar bicara.)
+1011001030080,樹里,"で、話は終わりかよ？
+だったらアタシは、もうちょっとレッスンしてくるけど……","Terus, obrolannya selesai?\nKalau begitu aku mau latihan sedikit lagi..."
+0000000000000,プロデューサー,"あ、ああ、引き留めたみたいで悪かったな
+いろいろ話を聞かせてくれて、ありがとう","Ah, iya, maaf kalau menahanmu.\nMakasih sudah menceritakan banyak hal."
+0000000000000,プロデューサー,"……だけど、運動経験があるってのは大きな武器になるな
+今後はその運動能力を活かしてアイドルしていければ……",...Tapi punya pengalaman olahraga itu senjata besar ya.\nKalau ke depannya kamu bisa memanfaatkan kemampuan fisik itu sebagai idol...
+1011001030090,樹里,あ？どういうことだよ,Hah? Maksudnya gimana?
+0000000000000,プロデューサー,"ん？　ああ、思い付きで言っただけだから
+具体的なところまで決めてるわけじゃないが……","Hm? Iya, aku cuma bilang yang terlintas saja,\nbukan berarti sudah kuputuskan detailnya..."
+0000000000000,プロデューサー,"けど、そうだな……
+樹里に似合いそうな方向性か……","Tapi, begitu ya...\nArah yang cocok untuk Juri ya..."
+select,,"歌って踊れる
+スーパーアイドル",Super idol yang bisa\nbernyanyi dan menari.
+select,,"スポ－ティな
+爽やかアイドル",Idol segar yang\nsporty.
+select,,"ちょっと柄の悪い
+ク－ルアイドル",Idol keren yang\nsedikit berandalan.
+0000000000000,プロデューサー,歌って踊れるス－パ－アイドル……とか？,Super idol yang bisa bernyanyi dan menari... misalnya?
+1011001030100,樹里,"はあ？　歌って踊れるって……
+アイドルはみんなそういうもんだろ？",Hah? Bisa bernyanyi dan menari itu...\nbukannya semua idol begitu?
+0000000000000,プロデューサー,"いや、樹里の持っている身体能力は
+簡単に真似できるものじゃないからな","Nggak, kemampuan fisik yang kamu miliki\nnggak mudah ditiru begitu saja."
+0000000000000,プロデューサー,"キレのあるダンス、それに歌いながら踊るために
+必要なスタミナが、樹里には備わっているんだ","Tarian yang tajam, dan stamina yang diperlukan untuk\nmenari sambil bernyanyi, kamu memilikinya."
+0000000000000,プロデューサー,"これは大きな強みだぞ。きっと樹里なら
+他のアイドルよりもっと上にいけるはずだ","Ini kekuatan besar, lho. Pasti kamu bisa\nnaik lebih tinggi daripada idol lain."
+1011001030110,樹里,ふ－ん……,Hmm...
+1011001030120,樹里,"まあ、本当にそうなれるかどうかは置いといて
+それなら、踊れるだけじゃなくて歌えね－とダメだよな？","Ya, soal benar-benar bisa begitu atau nggak dikesampingkan dulu,\nkalau begitu aku nggak cuma harus bisa menari, tapi juga bernyanyi, kan?"
+1011001030130,樹里,"ってことはアタシ
+もっと歌のレッスンもしたほうがいいんじゃね－か？","Berarti aku sebaiknya\nlebih banyak latihan vokal juga, bukan?"
+0000000000000,プロデューサー,"（おお……！
+樹里の方からレッスンの提案をしてくれるなんて……）",(Wah...!\nNggak kusangka Juri sendiri yang mengusulkan latihan...)
+0000000000000,プロデューサー,"よし、わかった！
+それじゃあ今すぐ歌のレッスンの予約をしてこよう！","Baik, paham!\nKalau begitu aku akan segera memesan latihan vokal!"
+1011001030140,樹里,"はあっ！？　今すぐって……
+アンタ、なんでそんなにやる気なんだよ！",Hah!? Segera itu...\nKenapa kamu sesemangat itu?!
+0000000000000,プロデューサー,"そんなの決まってるだろ。せっかく樹里がやる気なんだ
+俺もできる限りのサポ－トをしないとだろ？","Itu sudah jelas, kan? Kamu sudah bersemangat,\naku juga harus mendukung sebisaku, kan?"
+1011001030150,樹里,べ、別にアタシはやる気とかじゃ……,Bu-bukan berarti aku bersemangat atau apa...
+1011001030160,樹里,けど、アタシのために動いてくれてんだよな……,Tapi kamu bergerak demi aku ya...
+0000000000000,プロデューサー,"どうした？
+俺の顔をじっと見て？",Ada apa?\nKamu menatap wajahku terus?
+1011001030170,樹里,"……なんでもね－よ
+アンタもけっこ－やる気あるヤツなんだなって思っただけ",...Nggak ada apa-apa.\nAku cuma berpikir kamu juga orang yang cukup bersemangat.
+0000000000000,プロデューサー,"スポ－ティな爽やかアイドルなんて
+似合いそうじゃないか？","Idol segar yang sporty\nkelihatannya cocok untukmu, bukan?"
+1011001030180,樹里,"はあ？　何言ってんだよ
+アタシのどこが爽やかなんだよ",Hah? Kamu ngomong apa?\nBagian mana dariku yang segar?
+0000000000000,プロデューサー,"ん？
+そんなに違和感があるか？",Hm?\nSegitu anehnya?
+0000000000000,プロデューサー,"ショ－トカットだし、ダンスもキレがあるし、
+スポ－ツ少女って感じで爽やかじゃないか","Rambutmu pendek, tarianmu tajam,\nkesannya gadis olahraga dan segar, bukan?"
+1011001030190,樹里,"いや……この金髪で爽やかはね－だろ
+……まさか、黒髪に染め直せって言うのか？","Nggak... dengan rambut pirang ini nggak segar, kan?\n...Jangan-jangan kamu menyuruhku mengecatnya hitam lagi?"
+0000000000000,プロデューサー,"そんなこと言わないさ
+樹里には今の髪型が似合ってると思うし",Aku nggak akan bilang begitu.\nMenurutku gaya rambutmu sekarang cocok untukmu.
+1011001030200,樹里,"……ふぅん。そういや
+初めて会ったときにもそんなこと言ってたっけ","...Hmm. Omong-omong,\nwaktu pertama bertemu kamu juga bilang begitu ya."
+0000000000000,プロデューサー,どうした、樹里？,"Ada apa, Juri?"
+1011001030210,樹里,……別に、どうもしね－よ,"...Nggak, nggak ada apa-apa."
+1011001030220,樹里,"ま、髪が気になんね－なら、アタシはかまわね－よ
+スポ－ティな爽やかアイドルだっけか？","Ya, kalau rambutku nggak masalah, aku nggak keberatan.\nIdol segar yang sporty, katamu?"
+1011001030230,樹里,"もともと、体を動かすのは嫌いじゃね－しな
+アンタの案に乗ってやるよ",Dari dulu aku nggak benci menggerakkan badan.\nAku ikuti idemu.
+0000000000000,プロデューサー,"そうか……！
+ありがとう、樹里！","Begitu ya...!\nMakasih, Juri!"
+1011001030240,樹里,感謝されても、爽やかにできる自信はね－からな？,"Meski kamu berterima kasih, aku nggak yakin bisa tampil segar, lho?"
+0000000000000,プロデューサー,"大丈夫さ。俺もアドバイスするし、
+まずはやってみることが大切だからな","Nggak apa-apa. Aku juga akan memberi saran,\nyang penting pertama mencobanya dulu."
+1011001030250,樹里,"はいはい
+……頼りにしてるぜ、プロデュ－サ－","Iya iya.\n...Aku mengandalkanmu, Produser."
+0000000000000,プロデューサー,ちょっと柄の悪いク－ルアイドルって感じかな,Rasanya seperti idol keren yang sedikit berandalan ya.
+1011001030260,樹里,"待て待て待て！
+それ、アイドルとして大丈夫なのかよ！？",Tunggu tunggu tunggu!\nItu nggak apa-apa sebagai idol?!
+0000000000000,プロデューサー,"大丈夫だ。むしろ、アイドルをやっていく上では
+強烈な個性が必要なんだよ","Nggak apa-apa. Malah untuk menjalani idol,\nkepribadian yang kuat itu perlu."
+1011001030270,樹里,強烈な個性……？,Kepribadian yang kuat...?
+1011001030280,樹里,"んなこと言われても、
+アイドルと柄の悪さって相性悪いんじゃね－のか？","Meski kamu bilang begitu,\nidol dan berandalan itu nggak cocok, kan?"
+0000000000000,プロデューサー,"そんなことないさ
+アイドルにはギャップも大切だからな","Nggak juga.\nUntuk idol, kesenjangan juga penting."
+0000000000000,プロデューサー,"見た目でちょっと柄が悪そうに見えても、
+根が優しければ、ちゃんとファンもついてくれるんだよ","Meski penampilanmu terlihat sedikit berandalan,\nkalau hatimu baik, penggemar akan tetap mendukungmu."
+1011001030290,樹里,ふ－ん……そういうもんなのか,Hmm... begitu ya.
+0000000000000,プロデューサー,わかってくれたか？,Kamu paham?
+1011001030300,樹里,"いまいち納得できね－けど、
+個性があった方がいいってのはわかった","Aku nggak begitu yakin, tapi\naku paham lebih baik punya kepribadian."
+1011001030310,樹里,"ユニットのみんなだって
+それぞれ違った強い個性を持ってるし……",Semua anggota unit juga\nmasing-masing punya kepribadian kuat yang berbeda...
+0000000000000,プロデューサー,"そうだろ？　だから樹里も樹里だけの
+アイドルの道を進めばいいと思うんだ","Benar, kan? Jadi menurutku Juri juga sebaiknya\nmenempuh jalan idol yang hanya milik Juri."
+1011001030320,樹里,"で、アンタが考えるアタシの道が
+柄の悪いアイドル、か……","Terus, jalanku menurutmu adalah\nidol berandalan, ya..."
+0000000000000,プロデューサー,"い、いや……あくまで「ちょっと柄の悪い」だからな
+あんまり俺を睨むなよ……","Bu-bukan... ini sebatas ""sedikit berandalan"" saja, lho.\nJangan menatapku segitu..."
+1011001030330,樹里,"……まぁいいや。けっこ－自由にやれそうだし
+プロデュ－サ－の提案に乗ってみるかな","...Ya sudahlah. Kelihatannya aku bisa cukup bebas,\naku coba ikuti usulan Produser saja."
+info,produce_events/101100103.json,,
+Translator,Enzo and Mondo,,

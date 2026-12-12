@@ -1,0 +1,23 @@
+id,name,text,trans
+5010001000110010,智代子,"プロデューサーさん！　私、合格できましたよ！
+すっごく緊張しましたけど、ほんとにほんとに嬉しいです！","Produser-san! Aku lulus!
+Aku gugup banget, tapi senang banget, sungguh!"
+0000000000000,プロデューサー,ああ、よく頑張ったな。お疲れ様,"Iya, kamu sudah berusaha keras. Kerja bagus."
+5010001000110020,智代子,はい！　ありがとうございます！,Iya! Terima kasih!
+5010001000110030,智代子,"……あ。で、でも、本番はこれからなんですよね……！
+ど、どうしよう……！　上手くできるでしょうか……！","...Ah. T-tapi penampilan sebenarnya baru mulai ya...!
+Gi-gimana nih...! Apa aku bisa melakukannya dengan baik...!"
+0000000000000,プロデューサー,笑ったりおどおどしたり、智代子は表情豊かだな,"Tertawa atau gugup, ekspresimu kaya ya, Chiyoko."
+5010001000110040,智代子,"えっ？　あっ、ひどい！
+笑わないでくださいよプロデューサーさん！","Eh? Ah, jahat!
+Jangan tertawa dong, Produser-san!"
+0000000000000,プロデューサー,"悪かった
+でもその元気があれば、本番もきっと大丈夫だから","Maaf.
+Tapi dengan semangat itu, penampilanmu pasti aman."
+5010001000110050,智代子,……もう、プロデューサーさんってば荒療治すぎです,"...Duh, Produser-san terlalu keras caranya."
+5010001000110060,智代子,"でも、おかげで落ち着きました
+……ありがとうございます","Tapi berkat itu aku jadi tenang.
+...Terima kasih."
+5010001000110070,智代子,やっぱり緊張はしますけど、本番も頑張りますねっ！,"Aku memang tetap gugup, tapi akan berusaha di penampilan nanti!"
+info,produce_communication_auditions/501000100011.json,,
+Translator,,,

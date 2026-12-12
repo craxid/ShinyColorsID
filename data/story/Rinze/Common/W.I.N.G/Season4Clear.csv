@@ -1,0 +1,43 @@
+id,name,text,trans
+0000000000000,プロデューサー,"凛世、おめでとう
+『W.I.N.G.』の参加がきまったぞ！","Rinze, selamat.
+Keikutsertaanmu di 『W.I.N.G.』 sudah diputuskan!"
+7012001070010,凛世,……本当で、ございますか……？,……Benarkah……?
+0000000000000,プロデューサー,もちろん、本当に決まってるだろ！,"Tentu saja, sudah benar-benar diputuskan!"
+7012001070020,凛世,"それは……
+とても……うれしいです","Itu……
+saya sangat…… senang."
+0000000000000,プロデューサー,"ああ、よくやった
+一緒に頑張ってきたもんな！","Ya, kerja bagus.
+Kita sudah berusaha bersama!"
+7012001070030,凛世,はい……,Iya……
+7012001070040,凛世,"凛世を、応援してくださる、
+ファンのみなさまと……","Para penggemar yang mendukung Rinze……
+dan……"
+7012001070050,凛世,プロデューサーさまの、おかげです……,Berkat Produser-sama……
+0000000000000,プロデューサー,何言っているんだ、凛世,"Kamu bilang apa, Rinze."
+7012001070060,凛世,……？,……?
+0000000000000,プロデューサー,俺たちが凛世を連れてきたんじゃない,Bukan kami yang membawa Rinze ke sini.
+0000000000000,プロデューサー,凛世が、俺たちをここまで連れてきてくれたんだよ！,Rinze yang membawa kami sampai sejauh ini!
+7012001070070,凛世,"プロデューサーさま方を、
+凛世が……？","Produser-sama sekalian,
+Rinze yang……?"
+7012001070080,凛世,"そのようなこと、考えたことも、
+ございませんでした……","Hal seperti itu, belum pernah
+saya pikirkan……"
+0000000000000,プロデューサー,はは。凛世らしいな,Haha. Khas Rinze banget.
+7012001070090,凛世,"ならば、凛世は……
+優勝しなければ、なりません","Kalau begitu, Rinze……
+harus jadi juara."
+7012001070100,凛世,"凛世を、応援してくださる、
+みなさまのためにも……","Demi semua orang yang
+mendukung Rinze juga……"
+0000000000000,プロデューサー,"ああ、その意気だ！
+凛世ならきっと、優勝できる！","Ya, itu semangatnya!
+Kalau Rinze, pasti bisa juara!"
+0000000000000,プロデューサー,最後まで、一緒に頑張ろうな！,"Sampai akhir, mari berusaha bersama!"
+7012001070110,凛世,"プロデューサーさま……
+はい……！","Produser-sama……
+Iya……!"
+info,produce_events/701200107.json,,
+Translator,alice,,

@@ -1,0 +1,40 @@
+id,name,text,trans
+0000000000000,プロデューサー,"どうした樹里
+表情が険しいぞ","Kenapa, Juri?
+Ekspresimu tegang."
+1011001000810010,樹里,"ああ、プロデューサー
+今日来る時、やたらチラチラ見てくる人がいたんだよ","Ah, Produser.
+Waktu datang hari ini, ada orang yang terus
+melirikku."
+1011001000810020,樹里,ったく、いったい何なんだろうな？,"Ya ampun, sebenarnya apa, sih?"
+0000000000000,プロデューサー,チラチラ見てくる人か……,"Orang yang melirik, ya..."
+select,,樹里のファンかもな,Mungkin penggemar Juri.
+select,,"他事務所の
+スカウトじゃないか？","Bukankah pencari bakat
+dari kantor lain?"
+select,,"樹里に
+見惚れてたのかもな","Mungkin dia terpukau
+oleh Juri."
+1011001000810030,樹里,"アタシのファン！？
+……そ、そっか、そういう可能性もあるんだよな","Penggemarku!?
+...B-begitu, kemungkinan itu juga ada."
+1011001000810040,樹里,"へへっ。次会った時は
+ちょっとだけ愛想よくしてみっか","Hehe. Lain kali bertemu,
+coba agak ramah, deh."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, kami bicara dengan seru.)"
+1011001000810050,樹里,"ははっ、そーいやアンタにスカウトされて、
+アイドルになったんだよな","Haha, oh iya, aku jadi idol karena kamu
+menemukan bakatku."
+1011001000810060,樹里,"でも、もし他で声がかかっても、ぜってー断るから！
+そこは安心していいぜ","Tapi kalau ada tawaran dari tempat lain, pasti kutolak!
+Soal itu tenang saja."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bicara biasa saja.)"
+1011001000810070,樹里,"バ、バカヤロー！
+そんなわけねーだろ！","B-bodoh!
+Tidak mungkin begitu!"
+1011001000810080,樹里,"てか、
+向こうはアタシとタメくらいの女だったし！","Lagipula,
+dia perempuan seumuranku!"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101100100081.json,,
+Translator,Enzo and Mondo,,

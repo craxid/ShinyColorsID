@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000,プロデューサー,"どうした樹里
+難しい顔して……何か悩みごとか？","Kenapa, Juri?
+Wajahmu sulit... ada yang kamu khawatirkan?"
+1011001000910010,樹里,"なぁ、プロデューサー……
+やっぱアイドルはこう、可愛い感じのタイプの方がいいよな？","Hei, Produser...
+Idol itu memang tipe yang imut lebih bagus, ya?"
+1011001000910020,樹里,ウチのユニットにもそーゆーのがいるけどよ……,Di unitku juga ada yang seperti itu...
+0000000000000,プロデューサー,（樹里はアイドルの可愛さについて悩んでいるようだ）,(Juri sepertinya khawatir soal keimutan idol.)
+select,,"アイドルそれぞれの
+強みがある","Setiap idol punya
+kelebihannya masing-masing."
+select,,"樹里には樹里の
+可愛さがある","Juri punya keimutan
+khas Juri."
+select,,"今から可愛さを
+出してみよう","Sekarang coba
+tunjukkan keimutanmu."
+1011001000910030,樹里,"なるほど
+アタシはアタシの強みを、見つければいいのか","Begitu.
+Aku cukup menemukan kelebihanku sendiri."
+1011001000910040,樹里,なあ、アンタも見つけるの、手伝ってくれよな？,"Hei, kamu juga bantu menemukannya, ya?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, kami bicara dengan seru.)"
+1011001000910050,樹里,"か、可愛さって、なんだよ……
+真顔でヘンなこと言うなよな！","K-keimutan itu apa...
+Jangan bilang hal aneh dengan wajah serius!"
+1011001000910060,樹里,"でもまぁ……参考までに、その……
+もうちょい詳しく聞かせてもらっていいか？","Tapi yah... untuk referensi, itu...
+boleh ceritakan lebih detail?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bicara biasa saja.)"
+1011001000910070,樹里,はぁ！？　アタシにかわいこぶれってか？,Hah!? Kamu menyuruhku sok imut?
+1011001000910080,樹里,そんなのぜってー似合わねぇって！,Itu pasti tidak cocok denganku!
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101100100091.json,,
+Translator,Enzo and Mondo,,

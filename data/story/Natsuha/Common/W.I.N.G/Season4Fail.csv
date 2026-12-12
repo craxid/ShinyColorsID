@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,Begitu ya... jadi tidak bisa ikut ya.
+7901001080010,はづき,"……不参加って連絡が来たとき、
+聞き間違いかと思いました","...Saat dapat kabar tidak ikut,\nsaya pikir saya salah dengar."
+7901001080020,はづき,"私には、どうして彼女が参加できないのか
+ちっともわかりません……！",Saya sama sekali tidak paham\nkenapa dia tidak bisa ikut...!
+7902001080010,社長,"その気持ちはわかるが……これが結果なんだ
+受け入れるより他にあるまい","Perasaan itu kupahami, tapi... ini hasilnya.\nTidak ada pilihan selain menerimanya."
+7901001080030,はづき,"……私、きっとあの子のファンだったんですね
+だからこの結果が、悔しくてたまらないんです……",...Saya pasti penggemar anak itu ya.\nMakanya hasil ini membuat saya kesal sekali...
+0000000000000,プロデューサー,"俺もです。彼女のプロデューサーである俺自身が、
+誰よりも彼女のファンでしたから","Saya juga. Saya sendiri sebagai produsernya,\nlebih dari siapa pun adalah penggemarnya."
+0000000000000,プロデューサー,"……社長
+俺、彼女に会いに行ってきます",...Presiden.\nSaya akan menemuinya.
+7902001080020,社長,ああ、そうするといい,"Iya, lakukanlah."
+0000000000000,プロデューサー,『W.I.N.G.』には出場できない……ごめんな,Kamu nggak bisa tampil di 『W.I.N.G.』... maaf ya.
+7013001080010,夏葉,"……分かったわ
+全力でやったから悔いはないわ！","...Paham.\nAku sudah melakukannya sepenuh tenaga, jadi nggak ada penyesalan!"
+0000000000000,プロデューサー,"（さすが夏葉だな……
+冷静に自分の状況を受け止めている）",(Hebat memang Natsuha...\nDia menerima situasinya dengan tenang.)
+7013001080020,夏葉,"ほら、何ボーっとしてるの！
+今すぐ反省会よ！","Nah, kenapa kamu melamun!\nSekarang juga rapat evaluasi!"
+0000000000000,プロデューサー,……あ、ああ、わかった,"...Ah, iya, paham."
+7013001080030,夏葉,"なら早く準備しなさい、プロデューサーにも一緒に
+今後の課題を考えてもらわないといけないんだから！","Kalau begitu cepat bersiap, Produser juga harus\nmemikirkan tantangan ke depan bersamaku!"
+7013001080040,夏葉,"そして、次はもっとファンが喜んで楽しめるような
+完璧なパフォーマンスをしてみせるのよ！","Dan berikutnya, aku akan menunjukkan penampilan sempurna\nyang membuat penggemar lebih senang dan menikmati!"
+0000000000000,プロデューサー,"そうだな！
+一緒にもっともっと頑張ろう！",Iya ya!\nAyo berusaha lebih keras lagi bersama!
+7013001080050,夏葉,"その意気よ、プロデューサー！
+しっかり私についてきなさい！","Semangat itu, Produser!\nIkuti aku baik-baik ya!"
+7013001080060,夏葉,"世界一のアイドルを目指すなら、
+こんなところで立ち止まってなんていられないもの！","Kalau mengincar idol nomor satu di dunia,\nnggak bisa berhenti di tempat seperti ini!"
+info,produce_events/701300108.json,,
+Translator,,,

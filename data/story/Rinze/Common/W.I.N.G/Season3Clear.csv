@@ -1,0 +1,45 @@
+id,name,text,trans
+0000000000000,プロデューサー,"凛世、やったな
+三次審査、通過だ","Rinze, berhasil.
+Penilaian ketiga, lolos."
+7012001050010,凛世,はい……,Iya……
+0000000000000,プロデューサー,どうしたんだ？,Ada apa?
+7012001050020,凛世,いえ……,Tidak……
+7012001050030,凛世,"凛世も、
+嬉しく……思います","Rinze juga
+merasa…… senang."
+7012001050040,凛世,"『W.I.N.G.』に……
+近づいて、いるのですね……","Kita makin dekat……
+dengan 『W.I.N.G.』…… ya……"
+0000000000000,プロデューサー,ああ。凛世はここまで来たんだ,Ya. Rinze sudah sampai sejauh ini.
+7012001050050,凛世,"プロデューサーさま
+凛世は、少し、変なのです……","Produser-sama
+Rinze merasa sedikit aneh……"
+0000000000000,プロデューサー,変？,Aneh?
+7012001050060,凛世,"ご期待に、応えられることが
+凛世の、喜びだと、思っておりましたが……","Saya kira memenuhi harapan Anda
+adalah kebahagiaan Rinze, tetapi……"
+7012001050070,凛世,それだけではなく……,Bukan hanya itu……
+7012001050080,凛世,"その、申し訳ありません
+この気持ちを、どう表現すれば……","Itu, maafkan saya.
+Perasaan ini, bagaimana mengungkapkannya……"
+0000000000000,プロデューサー,ああ。うん……たぶん、俺にもわかるよ,Ah. Ya…… mungkin aku juga paham.
+7012001050090,凛世,おわかりに、なるのですね,"Anda memahaminya, ya."
+0000000000000,プロデューサー,"嫌な気持ちじゃないんだよな？
+こう……","Bukan perasaan yang nggak enak, kan?
+Kayak……"
+7012001050100,凛世,"はい……胸の奥にぽっと、
+ろうそくの、火が灯るような……","Iya…… di lubuk dada, menyala kecil,
+seperti api lilin yang menyala……"
+7012001050110,凛世,"あのステージでは、
+きっと、この気持ちも……","Di panggung itu,
+perasaan ini juga pasti……"
+7012001050120,凛世,"プロデューサーさま、凛世は……
+凛世を見ていてくださる方々のために、励みます","Produser-sama, Rinze……
+akan berusaha demi orang-orang yang melihat Rinze."
+7012001050130,凛世,ご指導を、お願い申し上げます,Mohon bimbingannya.
+0000000000000,プロデューサー,"ああ、もちろん！
+こちらこそ、これからもよろしくな、凛世","Ya, tentu saja!
+Aku juga, ke depannya mohon bantuannya, Rinze."
+info,produce_events/701200105.json,,
+Translator,alice,,

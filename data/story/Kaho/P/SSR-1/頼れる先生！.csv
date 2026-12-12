@@ -1,0 +1,126 @@
+id,name,text,trans
+0000000000000,プロデューサー,"お疲れ、果穂
+待たせてごめんな","Kerja bagus, Kaho.
+Maaf membuatmu menunggu."
+2009004010010,果穂,"あ、プロデューサーさんっ！
+お疲れさまですっ！","Ah, Produser-san!
+Kerja bagus!"
+0000000000000,プロデューサー,"……ん？
+何してるんだ？","...Hm?
+Kamu sedang apa?"
+2009004010020,果穂,宿題、やってましたっ,Aku mengerjakan PR.
+0000000000000,プロデューサー,"宿題、か……
+なんだか懐かしい響きだな","PR ya...
+Kedengarannya nostalgia."
+2009004010030,果穂,さっき、はづきさんに今日の学校の話をしてて……,Tadi aku cerita soal sekolah hari ini ke Hazuki-san...
+2009004010040,果穂,"宿題がいっぱい出ちゃったんですって言ったら、
+プロデューサーさんが来るまでしててもいいって！","Waktu kubilang PR-ku banyak,
+dia bilang boleh mengerjakannya sampai Produser-san datang!"
+0000000000000,プロデューサー,そうか、えらいな,"Begitu ya, kamu rajin."
+2009004010050,果穂,"えへへ……
+あ、今からお仕事ですよね","Ehehe...
+Ah, sekarang waktunya kerja ya."
+2009004010060,果穂,"教科書広げちゃってごめんなさいっ
+すぐ片づけますっ！","Maaf aku membuka buku pelajaran.
+Aku bereskan sekarang!"
+0000000000000,プロデューサー,"いや、急がなくていいよ。俺も少し準備があるし、
+キリのいいところまでやってみたらどうだ？","Tidak, tidak usah buru-buru. Aku juga ada sedikit persiapan,
+kerjakan sampai bagian yang pas saja bagaimana?"
+2009004010070,果穂,"本当ですか？　ありがとうございますっ！
+じゃあ、あとちょっとだけやっちゃいます！","Benarkah? Terima kasih banyak!
+Kalau begitu aku kerjakan sedikit lagi!"
+2009004010080,果穂,"…………
+……うーん……","…………
+...Hmm..."
+0000000000000,プロデューサー,"どうしたんだ？
+……あ","Ada apa?
+...Ah."
+0000000000000,プロデューサー,（算数の問題でつまずいているのか……）,(Dia tersangkut di soal matematika ya...)
+2009004010090,果穂,"……うー
+わかりそうで、わかりません……","...Uu.
+Rasanya hampir paham, tapi tidak paham..."
+0000000000000,プロデューサー,"ああ、それなら……
+ここに補助線を引くと、どうかな？","Ah, kalau begitu...
+Kalau tarik garis bantu di sini, bagaimana?"
+2009004010100,果穂,"あ……
+そっか、それだとこうなって……","Ah...
+Begitu ya, kalau begitu jadi begini..."
+0000000000000,プロデューサー,"そうそう
+……ああ、そこはこうして……","Iya, iya.
+...Ah, yang itu begini..."
+2009004010110,果穂,"それで……
+こうして……あっ！","Terus...
+begini... ah!"
+2009004010120,果穂,解けましたー！,Terpecahkan!
+0000000000000,プロデューサー,おお、やったな！,"Oh, berhasil!"
+2009004010130,果穂,"ありがとうございます！
+プロデューサーさんのおかげですっ","Terima kasih banyak!
+Ini berkat Produser-san."
+2009004010140,果穂,"スゴくわかりやすくって……
+プロデューサーさん、なんだか先生みたいでしたっ","Penjelasannya mudah dipahami sekali...
+Produser-san seperti guru."
+0000000000000,プロデューサー,はは、そうか？,"Haha, begitu ya?"
+2009004010150,果穂,"はいっ。お仕事だけじゃなくて
+勉強も教えてくれるなんて……","Iya. Bukan cuma pekerjaan,
+kamu juga mengajariku belajar..."
+2009004010160,果穂,プロデューサーさんって、なんでもできるんですねっ,Produser-san bisa melakukan apa saja ya.
+0000000000000,プロデューサー,そ、そこまで大したものじゃ……,Ti-tidak sehebat itu...
+2009004010170,果穂,プロデューサーさんはやっぱりスゴいですっ……！,Produser-san memang hebat...!
+2009004010180,果穂,良かったら、また今度あたしに勉強教えてください！,"Kalau boleh, lain kali ajari aku belajar lagi ya!"
+select,,もちろんだ,Tentu saja
+select,,"わからないところを
+教えるよ","Aku ajari bagian
+yang tidak kamu pahami"
+select,,俺も勉強しておくよ,"Aku juga akan
+belajar dulu"
+2009004010190,果穂,"わあっ……うれしいですっ！
+あ！　じゃあまた、事務所で宿題してもいいんでしょうかっ","Wah... aku senang!
+Ah! Kalau begitu boleh aku mengerjakan PR di kantor lagi?"
+0000000000000,プロデューサー,ああ、いつでもいいぞ,"Iya, kapan saja boleh."
+2009004010200,果穂,"やったー！　プロデューサーさんがいてくれたら
+どんな宿題でも怖いものなしです！","Hore! Kalau ada Produser-san,
+PR apa pun tidak menakutkan!"
+0000000000000,プロデューサー,"はは、そこまで期待されると、
+俺も少し気合い入れないとな","Haha, kalau diharapkan segitunya,
+aku juga harus lebih semangat."
+0000000000000,プロデューサー,"果穂がもっと大きくなって、
+俺には解けない問題をどんどん解くかもしれないから","Soalnya saat kamu makin besar,
+kamu mungkin bisa memecahkan soal yang tidak bisa kupecahkan."
+2009004010210,果穂,"プロデューサーさんにも解けない問題を……？
+なんだか、想像できません……","Soal yang Produser-san pun tidak bisa pecahkan...?
+Rasanya tidak terbayangkan..."
+0000000000000,プロデューサー,"でも、果穂にはそんな可能性があるんだからな
+勉強もアイドルも、精一杯頑張ろう","Tapi kamu punya kemungkinan seperti itu.
+Ayo berusaha sekuat tenaga di belajar dan idol."
+2009004010220,果穂,"プロデューサーさん……
+はい！　あたし、どっちも頑張ります！","Produser-san...
+Iya! Aku akan berusaha di dua-duanya!"
+0000000000000,プロデューサー,"まずは果穂自身が問題と向き合わないとな
+すぐに諦めない気持ちも大切だ","Pertama-tama kamu sendiri harus menghadapi soalnya.
+Perasaan untuk tidak cepat menyerah juga penting."
+2009004010230,果穂,"……そっか！　あたしの宿題ですもんねっ！
+ヒーローも、すぐには諦めません！","...Begitu ya! Ini PR-ku sih!
+Hero juga tidak cepat menyerah!"
+0000000000000,プロデューサー,"自分で考えて解くのが、１番身につくからな
+テストの時は、ひとりで頑張らないといけないし","Memecahkan dengan berpikir sendiri itu paling melekat.
+Saat tes kamu harus berusaha sendiri juga."
+2009004010240,果穂,はいっ。まずは自分で、頑張ってみます！,Iya. Pertama-tama aku coba berusaha sendiri!
+0000000000000,プロデューサー,その意気だ！,Semangat itu bagus!
+0000000000000,プロデューサー,"でも、本当にわからないことがあったら……
+すぐ声をかけてくれ。手助けするよ","Tapi kalau ada yang benar-benar tidak kamu pahami...
+langsung panggil aku. Aku akan membantu."
+2009004010250,果穂,はいっ！　……えへへ、うれしいですっ！,"Iya! ...Ehehe, aku senang!"
+2009004010260,果穂,"えっ……！？
+どうして、プロデューサーさんまで勉強するんですか？","Eh...!?
+Kenapa Produser-san ikut belajar juga?"
+0000000000000,プロデューサー,果穂にわかりやすく教えてあげたいからな,Soalnya aku ingin mengajarimu dengan cara yang mudah dipahami.
+2009004010270,果穂,"あたしのためにですか……！？
+プロデューサーさん、ありがとうございますっ！","Demi aku...!?
+Produser-san, terima kasih banyak!"
+2009004010280,果穂,"大人になっても勉強するなんて……カッコいいです！
+あたしも、もっと勉強頑張りますっ！","Sudah dewasa pun tetap belajar... keren sekali!
+Aku juga akan lebih berusaha belajar!"
+0000000000000,プロデューサー,ああ、一緒に頑張ろうな,"Iya, ayo berusaha bersama."
+2009004010290,果穂,はいっ……！,Iya...!
+info,produce_events/200900401.json,,
+Translator,W0ps (edited by meri),,

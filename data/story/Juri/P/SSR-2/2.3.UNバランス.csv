@@ -1,0 +1,127 @@
+id,name,text,trans
+2011006030010,樹里,"あー……
+やっ……と決まったぁ……",Ah...\nakhirnya... diputuskan...
+0000000000000,プロデューサー,"はは、お疲れ様
+これでとりあえず一番の目的は達成だな","Haha, kerja bagus.\nDengan ini tujuan utama untuk sementara tercapai ya."
+2011006030020,樹里,"ん
+けど……",Hm.\nTapi...
+2011006030030,樹里,"ほんとに着んのか……
+……アタシが、あの服を……","Aku benar-benar akan memakainya...\n...aku, baju itu..."
+2011006030040,樹里,"しかも……ファンの前で……
+生放送でっ……！",Apalagi... di depan penggemar...\ndi siaran langsung...!
+0000000000000,プロデューサー,"心配いらないよ
+試着した時、あんなに似合ってただろう","Jangan khawatir.\nWaktu mencobanya, baju itu segitu cocok untukmu, kan?"
+2011006030050,樹里,"いや、それはただのアンタだけの
+感想っつーか……","Nggak, itu cuma kesanmu saja,\natau semacamnya..."
+2011006030060,樹里,"……はぁ……
+アタシ、浮かれてるって思われねーかな……",...Hah...\nApa aku akan dianggap terlalu bersemangat ya...
+0000000000000,プロデューサー,"大丈夫。もうすぐクリスマスなんだ、
+少し浮かれてるくらいに見える方がいいさ","Nggak apa-apa. Sebentar lagi Natal,\nlebih baik terlihat sedikit bersemangat."
+2011006030070,樹里,"そ、そーかぁ……？
+だったら……いーんだけどなぁ……",Be-begitu ya...?\nKalau begitu... nggak apa-apa sih...
+0000000000000,プロデューサー,"ああ
+自信を持って、特別な樹里をファンに見せよう",Iya.\nPercaya dirilah dan tunjukkan Juri yang spesial pada penggemar.
+0000000000000,プロデューサー,"（後は、できれば衣装に合うアクセサリーも
+見つかればいいんだが……）",(Kalau bisa menemukan aksesori yang cocok dengan kostumnya juga\nbagus sih...)
+0000000000000,プロデューサー,（お、あのお店になら……）,"(Oh, kalau di toko itu...)"
+0000000000000,プロデューサー,…………,......
+0000000000000,プロデューサー,"樹里。この耳飾りなんか
+結構いい感じなんじゃ──",Juri. Anting ini\nkelihatannya cukup bagus——
+0000000000000,プロデューサー,"……あれ？
+樹里、どこに……","...Eh?\nJuri, di mana..."
+0000000000000,店員,"──いらっしゃいませ
+プレゼント用でしょうか？",——Selamat datang.\nUntuk hadiah ya?
+0000000000000,プロデューサー,"あ、いえ！　そうではなくて……はは
+……すみません、また来ます！","Ah, nggak! Bukan begitu... haha.\n...Maaf, aku akan datang lagi!"
+0000000000000,プロデューサー,"（樹里……どこだ……？
+人が多くてはぐれてしまっ──）",(Juri... di mana...?\nOrang banyak jadi kami terpisah——)
+0000000000000,プロデューサー,うわっ……！,Wah...!
+2011006030080,樹里,"おい……
+勝手にどっか行くなって",Hei...\nJangan pergi ke mana-mana seenaknya.
+0000000000000,プロデューサー,"じ、樹里か……！
+急に腕を引っ張られたから、何事かと……","Ju-Juri ya...!\nKarena lenganku tiba-tiba ditarik, kukira ada apa..."
+2011006030090,樹里,"……ったく
+よそ見しないでアタシだけ見てろよ","...Duh.\nJangan melihat ke tempat lain, lihat aku saja."
+0000000000000,プロデューサー,"す、すまん……
+樹里だけを……そうだな……",Ma-maaf...\nHanya Juri... benar juga ya...
+2011006030100,樹里,…………あ！,............Ah!
+2011006030110,樹里,いや、今のは別に変な意味じゃなくて……！,"Nggak, tadi itu bukan berarti aneh...!"
+2011006030120,樹里,"っあー……！
+えっと、そうだ","Aduh...!\nHmm, oh iya."
+2011006030130,樹里,"な、なぁ、アタシたち
+朝からずっと歩きっぱなしだったろ","He-hei, kita\nsejak pagi terus berjalan, kan?"
+2011006030140,樹里,そろそろどっかで休みたいんだけど……,Aku ingin istirahat di suatu tempat sebentar lagi...
+select,,フードコートはどうだ？,Gimana kalau\nfood court?
+select,,"あのお洒落な
+カフェにしよう",Ayo ke kafe\nstylish itu.
+select,,"アクセサリーを
+見てから……",Setelah melihat\naksesorinya...
+2011006030150,樹里,"お、賛成
+じゃー行こうぜ","Oh, setuju.\nKalau begitu ayo pergi."
+0000000000000,プロデューサー,──あ,——Ah.
+2011006030160,樹里,……プロデューサー？,...Produser?
+0000000000000,プロデューサー,"……いや、すまん
+自分で提案しておいてなんだが……","...Nggak, maaf.\nMeski aku sendiri yang mengusulkan..."
+0000000000000,プロデューサー,"せっかくなんだし、
+もっとちゃんとした店に入った方がいいよな","Sayang sudah sampai sini,\nlebih baik masuk toko yang lebih pantas ya."
+2011006030170,樹里,……え,...Eh.
+0000000000000,プロデューサー,"うん、そうしよう
+フードコートも、座れるかわからないしな","Iya, begitu saja.\nFood court pun belum tentu bisa duduk."
+2011006030180,樹里,"まー、そうだろーな
+店もこんなに混んでるんだし","Ya, benar juga ya.\nTokonya juga seramai ini."
+2011006030190,樹里,"……けど、アタシに気を遣ってるなら
+そんなんいらねーからな","...Tapi kalau kamu sungkan padaku,\nitu nggak perlu, lho."
+2011006030200,樹里,"プロデューサーが行きたいところに
+連れてってくれよ",Bawa aku ke tempat\nProduser ingin pergi saja.
+0000000000000,プロデューサー,樹里……,Juri...
+2011006030210,樹里,"……そ、それに
+アタシはどこでだって楽しいし……",...La-lagipula\naku senang di mana pun...
+2011006030220,樹里,"……あー……ほら、突っ立ってないで
+とりあえずフードコート、向かうぞ！","...Ah... nih, jangan berdiri saja,\nuntuk sementara ayo menuju food court!"
+2011006030230,樹里,"なっ……！
+あの店って……",A-apa...!\nToko itu...
+0000000000000,プロデューサー,"ああ
+今度こそ、完璧な注文をしてみせる……！",Iya.\nKali ini aku akan memesan dengan sempurna...!
+2011006030240,樹里,"や、確かに前よりはマシにできるだろうけどさ……
+まだそのレベルじゃないっつーか","Ya, memang mungkin bisa lebih baik dari sebelumnya sih...\nTapi rasanya belum level itu, atau semacamnya."
+2011006030250,樹里,休めるもんも休めないっつーか……,"Yang mau istirahat malah nggak bisa istirahat, atau semacamnya..."
+0000000000000,プロデューサー,"……お、クリスマス時期限定の飲み物もあるらしいぞ！
+これは行くしかないな……！","...Oh, katanya ada minuman terbatas musim Natal juga!\nIni harus pergi ya...!"
+2011006030260,樹里,……おい……人の話聞けって……,...Hei... dengarkan omongan orang dong...
+0000000000000,プロデューサー,"──樹里
+あれからあの店に入ったこと、あるか？",——Juri.\nSejak saat itu kamu pernah masuk toko itu lagi?
+2011006030270,樹里,"え？
+いや、あれ以来行ってねーけど……","Eh?\nNggak, sejak saat itu aku nggak pergi lagi sih..."
+0000000000000,プロデューサー,"俺もなんだ。ひとりで入るには勇気が足りなくて……
+……だから樹里、力を貸してくれると嬉しい","Aku juga. Masuk sendirian keberanianku kurang...\n...Jadi Juri, aku senang kalau kamu mau membantuku."
+2011006030280,樹里,"ち、力って……大げさだな
+…………わかったよ、じゃー行ってみるか","Ba-bantuan katamu... berlebihan ya.\n............Paham, kalau begitu ayo coba pergi."
+0000000000000,プロデューサー,"そうか！
+ありがとうな……！",Begitu ya!\nMakasih ya...!
+0000000000000,プロデューサー,"俺も樹里も、一緒に慣れていって
+そのうち気軽に寄れるようになるといいよな！","Aku dan Juri sama-sama terbiasa bersama,\ndan semoga suatu saat bisa mampir dengan santai ya!"
+2011006030290,樹里,お、おー……,O-oh...
+2011006030300,樹里,"……ったく
+今回はコーヒーのサイズ、間違えんなよな",...Duh.\nKali ini jangan salah ukuran kopi ya.
+2011006030310,樹里,アクセサリー？,Aksesori?
+0000000000000,プロデューサー,"ああ
+さっき買った衣装に似合うものがあればと思ってな……",Iya.\nKupikir kalau ada yang cocok dengan kostum yang tadi dibeli...
+2011006030320,樹里,ま……また探さなきゃなんないのか……,Ha... harus mencari lagi ya...
+0000000000000,プロデューサー,"絶対ってわけじゃないが……
+せっかくなんだし、あった方がいいと思うぞ","Bukan berarti wajib sih, tapi...\nsayang sudah sampai sini, menurutku lebih baik ada."
+0000000000000,プロデューサー,"この機会に、普段はしないようなアクセサリーに
+挑戦してみるとかな……！","Kesempatan ini, coba aksesori yang biasanya nggak kamu pakai,\natau semacamnya...!"
+0000000000000,プロデューサー,"こう……なんだ、キラキラしたものとか……
+とびきり大人っぽい雰囲気のものも……","Begini... apa ya, yang berkilau atau semacamnya...\nyang suasananya sangat dewasa juga..."
+2011006030330,樹里,…………,......
+0000000000000,プロデューサー,"そうそう、さっき
+良い感じの耳飾りもあったんだ、だから──","Oh iya, tadi\nada anting yang bagus juga, jadi——"
+2011006030340,樹里,…………わかったよ,............Paham.
+2011006030350,樹里,"……なら、アンタが思う
+『特別なアタシ』に一番ぴったりなやつ、選んでくれ","...Kalau begitu, pilihkan yang paling cocok untuk\n""diriku yang spesial"" menurutmu."
+0000000000000,プロデューサー,"……ああ！
+任せてくれ！",...Iya!\nSerahkan padaku!
+2011006030360,樹里,"おー……良いアクセサリーが見つかったら、
+今度こそ休憩だからな！","Oh... kalau aksesori yang bagus ketemu,\nkali ini benar-benar istirahat ya!"
+info,produce_events/201100603.json,,
+Translator,,,

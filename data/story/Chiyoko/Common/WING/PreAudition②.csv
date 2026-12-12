@@ -1,0 +1,28 @@
+id,name,text,trans
+4010001000120010,智代子,"大丈夫、大丈夫……いつも通りやればへっちゃら……
+チョコアイドルはヤワじゃない。大丈夫……！","Nggak apa-apa, nggak apa-apa... kalau seperti biasa pasti aman...
+Idol cokelat tidak lemah. Nggak apa-apa...!"
+0000000000000,プロデューサー,（不安になっているみたいだな）,(Kelihatannya dia gelisah.)
+select,,"絶対に大丈夫だって
+信じてるからな","Aku percaya kamu pasti
+baik-baik saja."
+select,,"智代子の武器は
+笑顔だよ","Senjatamu adalah
+senyummu."
+select,,"これまでの努力は、
+無駄じゃないからな","Usahamu selama ini
+tidak sia-sia."
+4010001000120020,智代子,"あ、ありがとうございます！　……えへへ、元気出ました
+プロデューサーさんが信じてくれる、私を信じますね！","T-terima kasih! ...Ehehe, aku jadi semangat.
+Aku akan percaya pada diriku yang dipercaya Produser-san!"
+0000000000000,プロデューサー,（いつもの智代子に戻ったな）,(Dia kembali seperti Chiyoko biasanya.)
+4010001000120030,智代子,"私が笑ってないと、みんなも楽しめないですもんね……！
+……武器、ちゃんと使えるように頑張ります！","Kalau aku tidak tersenyum, semua juga tidak bisa senang ya...!
+...Aku akan berusaha memakai senjataku dengan benar!"
+0000000000000,プロデューサー,（いい笑顔だな……これなら大丈夫だ）,(Senyum yang bagus... kalau begini aman.)
+4010001000120040,智代子,"は、はい！
+無駄にしないように、精一杯やってきます……！","I-iya!
+Aku akan berusaha sepenuh hati supaya tidak sia-sia...!"
+0000000000000,プロデューサー,（焦らせてしまったか……？）,(Apa aku malah membuatnya panik...?)
+info,produce_communication_cheers/401000100012.json,,
+Translator,,,

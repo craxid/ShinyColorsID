@@ -1,0 +1,28 @@
+id,name,text,trans
+4012001000210010,凛世,……,……
+0000000000000,プロデューサー,"（凛世、ずっとうつむいてるな……
+励ましてあげられたらいいんだが……）","(Rinze menunduk terus……
+Kalau bisa menyemangatinya……)"
+select,,"今日は、何のために
+頑張るんだ？","Hari ini, demi apa
+kamu berusaha?"
+select,,"一緒にがんばった成果を
+見せような","Mari tunjukkan hasil
+usaha kita bersama."
+select,,"トップアイドルを
+目指そうな","Mari bidik
+Top Idol."
+4012001000210020,凛世,"それは……プロデューサーさまやファンのみなさまのため
+……そして、凛世自身のためでございます","Itu…… demi Produser-sama dan para penggemar
+……dan juga demi Rinze sendiri."
+0000000000000,プロデューサー,（よし、覚悟は決まっているようだな）,"(Oke, tekadnya kayaknya sudah mantap.)"
+4012001000210030,凛世,"はい……。プロデューサーさまとのこれまで……
+……無駄にはいたしません","Iya…… Apa yang sudah kita lalui bersama Produser-sama……
+……tidak akan saya sia-siakan."
+0000000000000,プロデューサー,（うん。心配いらないみたいだな）,(Ya. Kayaknya nggak perlu khawatir.)
+4012001000210040,凛世,"はい……貴方さまが……
+トップを、望まれるのでしたら……","Iya…… kalau Anda……
+menginginkan saya mencapai puncak……"
+0000000000000,プロデューサー,（……あまり反応がよくないな）,(……Reaksinya nggak terlalu bagus.)
+info,produce_communication_cheers/401200100021.json,,
+Translator,,,

@@ -1,0 +1,149 @@
+id,name,text,trans
+0000000000000,プロデューサー,"（ようやく一段落ついたな……
+そろそろ事務所に戻るか）","(Akhirnya beres juga...
+sebaiknya kembali ke kantor.)"
+2009004040010,果穂,──プロデューサーさんっ！,──Produser-san!
+0000000000000,プロデューサー,ん？　……ああ、果穂,"Hm? ...Oh, Kaho."
+2009004040020,果穂,"プロデューサーさん、お疲れさまですっ！
+今ちょうど、事務所に行くところだったんです","Produser-san, kerja bagus!
+Aku baru mau pergi ke kantor."
+0000000000000,プロデューサー,"そうか……偶然だな、俺も事務所に戻るところだったんだ
+果穂は学校からそのまま行くところだったのか？","Begitu ya... kebetulan, aku juga mau kembali ke kantor.
+Kamu langsung dari sekolah?"
+2009004040030,果穂,"はいっ！　早くプロデューサーさんに会いたくて
+急いで事務所に行こうとしてたんですけど……","Iya! Aku ingin cepat bertemu Produser-san,
+jadi buru-buru mau ke kantor sih..."
+2009004040040,果穂,"そしたら、プロデューサーさんの背中が見えました！
+ここで会えるなんて、ラッキーです！","Lalu aku melihat punggung Produser-san!
+Beruntung bisa bertemu di sini!"
+0000000000000,プロデューサー,"俺に……？
+何か用事があったのか？","Bertemu aku...?
+Ada keperluan apa?"
+2009004040050,果穂,"はいっ……じゃーん！
+これを早く渡したかったんです！","Iya... tara!
+Aku ingin cepat memberikan ini!"
+0000000000000,プロデューサー,ん？　その包みは……？,Hm? Bungkusan itu...?
+2009004040060,果穂,学校で作ったクッキーですっ,Kue yang kubuat di sekolah.
+2009004040070,果穂,"これ……
+プロデューサーさん、食べてくださいっ！","Ini...
+Produser-san, silakan makan!"
+0000000000000,プロデューサー,"おお、果穂が作ったのか！
+ありがとう、いただくよ","Oh, kamu yang membuat!
+Terima kasih, kumakan ya."
+0000000000000,プロデューサー,"せっかくだから……そこの公園で食べていこうか
+夕日が綺麗だし","Mumpung di sini... kita makan di taman itu saja?
+Matahari terbenamnya indah."
+2009004040080,果穂,"はいっ！
+行きましょう、プロデューサーさんっ！","Iya!
+Ayo pergi, Produser-san!"
+2009004040090,果穂,"プロデューサーさん、どうぞ！
+開けてみてくださいっ","Produser-san, silakan!
+Coba buka ya."
+0000000000000,プロデューサー,"ああ……お、色んな形があるんだな
+いただきます","Iya... oh, bentuknya macam-macam ya.
+Selamat makan."
+2009004040100,果穂,はいっ！　めしあがれ、です！,Iya! Silakan dinikmati!
+0000000000000,プロデューサー,ん……,Hm...
+2009004040110,果穂,どうですか……？,Bagaimana...?
+select,,美味いな！,Enak!
+select,,上手に焼けたな,"Matangnya
+bagus ya"
+select,,何か入ってる？,"Ada isinya
+sesuatu?"
+2009004040120,果穂,"……！
+やったーっ！","...!
+Hore!"
+2009004040130,果穂,喜んでもらえて、スゴくうれしいですっ,Aku senang sekali kamu menyukainya.
+0000000000000,プロデューサー,"ああ、本当に美味しいよ
+でも、こんなにもらっちゃって良かったのか？","Iya, benar-benar enak.
+Tapi tidak apa-apa aku menerima sebanyak ini?"
+2009004040140,果穂,"はい、もちろんですっ。今日のクッキーは
+プロデューサーさんに渡したかったんです！","Iya, tentu saja. Kue hari ini
+memang ingin kuberikan ke Produser-san!"
+0000000000000,プロデューサー,"そうか、うれしいよ
+家庭科の時間に作ったのか？","Begitu ya, aku senang.
+Kamu membuatnya di jam tata boga?"
+2009004040150,果穂,"はいっ！　……クッキーを焼いてる間
+学校のみんなと誰に渡すのかって話で盛り上がりました","Iya! ...Selagi kue dipanggang,
+kami heboh ngobrol mau memberikan ke siapa."
+2009004040160,果穂,みんなは、大切な人に渡す……って、言ってました,Semua bilang mau memberikan ke orang yang berharga...
+2009004040170,果穂,"それならあたしが渡す人はプロデューサーさんだって
+──そう思ったんです！","Kalau begitu orang yang akan kuberikan adalah Produser-san,
+──begitu pikirku!"
+0000000000000,プロデューサー,"果穂……
+そんなこと考えてくれたのか","Kaho...
+Kamu memikirkan hal seperti itu ya."
+2009004040180,果穂,"はいっ。プロデューサーさんのおかげで
+あたしは色んなアイドルのお仕事ができて……","Iya. Berkat Produser-san,
+aku bisa melakukan berbagai pekerjaan idol..."
+2009004040190,果穂,"毎日スッゴく楽しいんですっ！
+だから、あたしの１番大切な人はプロデューサーさんですっ","Setiap hari menyenangkan sekali!
+Makanya orang paling berharga bagiku adalah Produser-san."
+0000000000000,プロデューサー,"……ありがとう。全部大事に食べさせてもらうよ
+果穂の想いがこもったクッキーだからな！","...Terima kasih. Akan kumakan semuanya dengan baik.
+Soalnya ini kue yang berisi perasaanmu!"
+0000000000000,プロデューサー,"どれどれ……うん、疲れた身体に染みわたる甘さだ
+何枚でも食べられそうだよ","Mana, mana... iya, manisnya meresap ke badan yang lelah.
+Rasanya bisa makan berapa pun."
+2009004040200,果穂,"本当ですか！？
+えへへ、良かったです！","Benarkah!?
+Ehehe, syukurlah!"
+0000000000000,プロデューサー,ああ。ほら、果穂も一緒に食べよう,"Iya. Sini, kamu juga makan bersama."
+2009004040210,果穂,"はいっ……
+はむっ……あれ？","Iya...
+Hap... lho?"
+0000000000000,プロデューサー,どうかしたのか？,Ada apa?
+2009004040220,果穂,"学校で焼きたてを味見したんですけど……
+なんだか……ちょっとちがう感じがします","Di sekolah aku mencicipi yang baru matang sih...
+Entah kenapa... rasanya agak beda."
+0000000000000,プロデューサー,"それは多分……焼きたてと今とで
+食感が違うんだろうな","Itu mungkin... teksturnya beda
+antara baru matang dan sekarang."
+2009004040230,果穂,そうなんですか？,Begitu ya?
+0000000000000,プロデューサー,"ああ。冷めてサクサク感が増したんじゃないかな
+甘さだけじゃなくて、歯応えもあってうまいぞ","Iya. Setelah dingin jadi lebih renyah mungkin.
+Bukan cuma manis, teksturnya juga enak."
+2009004040240,果穂,"はい！
+それなら良かったですっ！","Iya!
+Kalau begitu syukurlah!"
+2009004040250,果穂,"でも、学校で食べた焼きたてでほくほくなクッキーも
+スゴく美味しかったんです！","Tapi kue baru matang yang empuk yang kumakan di sekolah
+juga enak sekali!"
+2009004040260,果穂,"だからあたし……いつか焼きたても
+プロデューサーさんに食べてもらいたいですっ！","Makanya aku... suatu hari ingin Produser-san
+makan yang baru matang juga!"
+0000000000000,プロデューサー,"はは、そっか
+話を聞いてたら、焼きたても食べたくなってきたな","Haha, begitu ya.
+Mendengar ceritanya, aku jadi ingin makan yang baru matang juga."
+2009004040270,果穂,"はいっ！　あたし、頑張って作りますっ！
+だから楽しみに待っててくださいっ","Iya! Aku akan berusaha membuatnya!
+Jadi nantikan ya."
+2009004040280,果穂,"わかりますか！？　色んな味のクッキーが作りたくて
+チョコやナッツを入れたんです！","Ketahuan ya!? Aku ingin membuat kue berbagai rasa,
+jadi kumasukkan cokelat dan kacang!"
+0000000000000,プロデューサー,"なるほど……
+うん、それぞれに違う美味しさがあっていいな","Begitu ya...
+Iya, masing-masing punya kelezatan berbeda, bagus."
+2009004040290,果穂,"同じ生地でも色んな味にできるから
+作ってて面白かったです","Dengan adonan yang sama bisa jadi berbagai rasa,
+jadi membuatnya menarik."
+2009004040300,果穂,"お菓子って……食べるだけじゃなくて
+作るのも楽しいんですねっ！","Kue itu... bukan cuma makan,
+membuatnya juga menyenangkan ya!"
+0000000000000,プロデューサー,"はは、果穂はすっかりお菓子作りに
+はまったみたいだな","Haha, kamu sepertinya sudah kecanduan
+membuat kue ya."
+2009004040310,果穂,はい、また作りたいなって思いましたっ,"Iya, aku jadi ingin membuat lagi."
+2009004040320,果穂,"──そうだ！
+プロデューサーさんも、今度一緒に作りませんか？","──Oh iya!
+Produser-san juga, lain kali mau membuat bersama?"
+0000000000000,プロデューサー,俺も……？,Aku juga...?
+2009004040330,果穂,はいっ！　一緒に作ったら絶対楽しいですっ！,Iya! Kalau membuat bersama pasti menyenangkan!
+0000000000000,プロデューサー,"そうだな……やってみるか！
+はづきさんに言えば、事務所の台所が使えるだろうし","Begitu ya... ayo coba!
+Kalau bilang ke Hazuki-san, dapur kantor bisa dipakai."
+2009004040340,果穂,"わあっ……ありがとうございます！
+じゃあ事務所で一緒に作りましょう！　約束ですっ","Wah... terima kasih banyak!
+Kalau begitu kita buat bersama di kantor! Janji ya."
+info,produce_events/200900404.json,,
+Translator,W0ps (edited by meri),,

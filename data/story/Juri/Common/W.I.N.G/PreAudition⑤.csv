@@ -1,0 +1,22 @@
+id,name,text,trans
+4011001000220010,樹里,"思えば、こういうアイドルっぽい衣装にも慣れてきたな
+プロデューサー……今日のアタシは……ど、どうだ？","Kalau dipikir, aku sudah terbiasa kostum idol begini.
+Produser... aku hari ini... b-bagaimana?"
+0000000000000,プロデューサー,ああ、そうだな……,"Iya, begitu..."
+select,,最高に格好いいぞ,Paling keren.
+select,,衣装が様になってきた,Kostumnya mulai cocok denganmu.
+select,,可愛いと思うぞ,Menurutku imut.
+4011001000220020,樹里,"へへ、アタシらしく着こなしてみたんだけど、良かったぜ
+それじゃ、キッチリ決めてくるか！","Hehe, kucoba memakainya dengan gayaku, syukurlah.
+Kalau begitu ayo tentukan dengan rapi!"
+0000000000000,プロデューサー,（よし、自信に満ちあふれてるな）,"(Baik, dia penuh percaya diri.)"
+4011001000220030,樹里,"へへ、そうか。少しはアイドルらしくなったのかもな
+それじゃ、行ってくるよ","Hehe, begitu. Mungkin aku agak jadi seperti idol.
+Kalau begitu aku pergi."
+0000000000000,プロデューサー,（満足した様子だな）,(Dia kelihatan puas.)
+4011001000220040,樹里,"そ、そう言ってくれるのは嬉しいんだけどよ……
+あんまりアタシらしさ出てなかったか？","S-senangnya dibilang begitu, tapi...
+khasku kurang keluar?"
+0000000000000,プロデューサー,（どうも釈然としてないようだな……）,(Sepertinya dia tidak puas...)
+info,produce_communication_cheers/401100100022.json,,
+Translator,Enzo and Mondo,,

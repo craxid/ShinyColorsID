@@ -1,0 +1,52 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──夏葉が着替えている間に
+飲み物でも買ってくるよ","--Selagi Natsuha berganti pakaian,
+aku beli minuman ya."
+0000000000000,プロデューサー,他に何か必要なものはあるか？,Ada hal lain yang kamu butuhkan?
+2013006030010,夏葉,大丈夫よ、ありがとう,"Tidak apa-apa, terima kasih."
+0000000000000,プロデューサー,じゃあ、着替え終わったら連絡してくれ,Kalau begitu hubungi aku setelah selesai berganti.
+2013006030020,夏葉,ええ、わかったわ,"Iya, paham."
+2013006030030,夏葉,…………,......
+2013006030040,夏葉,メイド服って、こんな感じだったかしら……,Seragam maid itu seperti ini ya...
+2013006030050,夏葉,"──いいえ、例えどんな衣装でも
+完璧に着こなしてみせるわ……！","--Tidak, kostum apa pun
+akan kupakai dengan sempurna...!"
+2013006030060,夏葉,……うん、いいじゃない！,"...Ya, bagus juga!"
+2013006030070,夏葉,"ステージで着る衣装とは
+また違った感じだけど……","Rasanya berbeda dari
+kostum yang dipakai di panggung, tapi..."
+2013006030080,夏葉,うふふっ,Ufufu.
+2013006030090,夏葉,ふふふ～……♪,Fufufu~...♪
+2013006030100,夏葉,"あっ、そうだわ
+プロデューサーに連絡しなくちゃ！","Ah, iya.
+Aku harus menghubungi Produser!"
+2013006030110,夏葉,『プロデューサー』,"""Produser"""
+2013006030120,夏葉,『着替え終わったわよ』,"""Aku sudah selesai berganti."""
+2013006030130,夏葉,……,...
+2013006030140,夏葉,…………,......
+2013006030150,夏葉,プロデューサー、遅いわね,Produser lama ya.
+2013006030160,夏葉,はやく戻ってこないかしら……,Cepat kembali tidak ya...
+2013006030170,夏葉,…………,......
+2013006030180,夏葉,あら、リボンが曲がっているわね……,"Oh, pitanya miring ya..."
+2013006030190,夏葉,……よしっ！　うふふっ,...Baik! Ufufu.
+2013006030200,夏葉,ふふふ～……♪,Fufufu~...♪
+0000000000000,プロデューサー,……夏葉？,...Natsuha?
+0000000000000,プロデューサー,"夏葉、いるのか？
+入るぞ──……","Natsuha, kamu di dalam?
+Aku masuk ya--..."
+2013006030210,夏葉,プロデューサー！　いつからそこに……！,Produser! Sejak kapan di sana...!
+0000000000000,プロデューサー,すまん夏葉、ノックはしたんだが……,"Maaf, Natsuha, aku sudah mengetuk, tapi..."
+0000000000000,プロデューサー,返事が無いから何かあったのかと……,"Tidak ada jawaban, jadi kupikir ada apa-apa..."
+2013006030220,夏葉,…………,......
+0000000000000,プロデューサー,いや、でもすごく似合ってるぞ！,"Tidak, tapi itu sangat cocok untukmu!"
+2013006030230,夏葉,…………,......
+0000000000000,プロデューサー,夏葉はこういう感じも似合うんだな！,Gaya seperti ini juga cocok untuk Natsuha ya!
+2013006030240,夏葉,……本当に？,...Benarkah?
+0000000000000,プロデューサー,"ああ！　もちろん！
+収録本番も期待してるぞ！","Iya! Tentu saja!
+Aku menantikan rekaman aslinya!"
+2013006030250,夏葉,……うふふっ,...Ufufu.
+2013006030260,夏葉,それならいいのよ、ふふっ,"Kalau begitu tidak apa-apa, fufu."
+2013006030270,夏葉,プロデューサー、私頑張るわね！,"Produser, aku akan berusaha!"
+info,produce_events/201300603.json,,
+Translator,Vio,,

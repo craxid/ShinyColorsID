@@ -1,0 +1,45 @@
+id,name,text,trans
+0000000000000,プロデューサー,"凛世、やったな
+最初の審査を突破したぞ","Rinze, berhasil, ya.
+Kamu lolos penilaian pertama."
+7012001010010,凛世,はい……,Iya……
+7012001010020,凛世,"プロデューサーさまの
+ご鞭撻の賜物で、ございます……","Ini berkat dorongan
+Produser-sama……"
+0000000000000,プロデューサー,"何を言うんだ
+凛世が頑張ってくれたからこそだ","Kamu bilang apa.
+Ini karena Rinze sudah berusaha."
+7012001010030,凛世,そう、なのでしょうか……,Begitu…… ya……
+0000000000000,プロデューサー,ああ、そうに決まっているだろ,"Ya, sudah pasti begitu."
+0000000000000,プロデューサー,"毎日、真剣にレッスンをこなしている姿
+俺はちゃんと見ていたからな","Sosokmu yang tiap hari serius menjalani pelajaran
+aku lihat dengan benar, kok."
+0000000000000,プロデューサー,"だからこの結果は、
+凛世の努力の賜物だよ","Makanya hasil ini adalah
+buah usaha Rinze."
+7012001010040,凛世,"プロデューサーさまが、
+そう、おっしゃるのでしたら……","Kalau Produser-sama
+berkata begitu……"
+0000000000000,プロデューサー,ああ、だからもっと喜んでいいんだぞ,"Ya, makanya kamu boleh lebih senang lagi."
+0000000000000,プロデューサー,"よくやったな、凛世
+この調子でどんどん進んでいこう","Kerja bagus, Rinze.
+Dengan ritme ini, mari terus maju."
+7012001010050,凛世,"はい、貴方さまが、
+お傍にいてくださるなら……","Iya, kalau Anda
+ada di sisi saya……"
+7012001010060,凛世,……ふふ,……Fufu.
+0000000000000,プロデューサー,どうしたんだ……？,Ada apa……?
+7012001010070,凛世,"いえ……
+プロデューサーさまに、喜んで頂けたのが……","Tidak……
+Produser-sama merasa senang……"
+7012001010080,凛世,凛世には、嬉しかったのでございます……,"Bagi Rinze, itu membahagiakan……"
+0000000000000,プロデューサー,そりゃ、喜ぶに決まっているだろ,"Ya jelas aku senang, kan."
+7012001010090,凛世,ありがたく、存じます……,Terima kasih banyak……
+7012001010100,凛世,"これからも、ご期待に応えられるよう……
+努力してまいります","Ke depannya juga, agar bisa memenuhi harapan Anda……
+saya akan berusaha."
+7012001010110,凛世,"プロデューサーさま
+どうか、末永く……お傍に置いてくださいませ","Produser-sama
+Tolong, untuk selamanya…… tempatkan saya di sisi Anda."
+info,produce_events/701200101.json,,
+Translator,alice,,

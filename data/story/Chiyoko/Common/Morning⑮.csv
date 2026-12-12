@@ -1,0 +1,35 @@
+id,name,text,trans
+1010001001510010,智代子,ああ……！　あああ……！,Aah...! Aaah...!
+0000000000000,プロデューサー,ど、どうした智代子！？　そんな声を出して……,"A-ada apa, Chiyoko!? Suaramu itu..."
+1010001001510020,智代子,"楽しみにしてた、とっておきのチョコ……
+落としちゃったんです……！","Cokelat istimewa yang kutunggu-tunggu...
+jatuh...!"
+0000000000000,プロデューサー,それは……,Itu...
+select,,なんてことだ……！,Astaga...!
+select,,"代わりのチョコなら
+あるぞ","Kalau cokelat pengganti,
+aku punya lho."
+select,,"同じチョコを
+買ってこようか？","Mau kubelikan cokelat
+yang sama?"
+1010001001510030,智代子,"……っ、あはは！
+プロデューサーさんのほうが落ち込んでるじゃないですかっ","...Ahaha!
+Produser-san malah lebih murung dari aku."
+1010001001510040,智代子,"もー、面白すぎです！
+……でも、ありがとうございます","Duh, lucu banget!
+...Tapi terima kasih ya."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1010001001510050,智代子,"……え？　代わりの……？
+あ、ほんとだぁ！","...Eh? Pengganti...?
+Ah, benar juga!"
+1010001001510060,智代子,もらっていいんですか？　ありがとうございます！,Boleh aku terima? Terima kasih!
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1010001001510070,智代子,"ダメなんです……！
+限定10個で、毎日すぐに売り切れちゃうので……！","Nggak bisa...!
+Terbatas 10 buah, dan tiap hari langsung habis...!"
+1010001001510080,智代子,"……悔しいですけど、また朝から並んで、
+今度こそ買ってきたいと思います……！","...Kesal sih, tapi aku akan antre lagi dari pagi,
+dan kali ini pasti kubeli...!"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101000100151.json,,
+Translator,,,

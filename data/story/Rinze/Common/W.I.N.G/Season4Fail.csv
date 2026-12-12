@@ -1,0 +1,43 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,"Begitu, ya…… jadi tidak bisa ikut."
+7901001080010,はづき,"……不参加って連絡が来たとき、
+聞き間違いかと思いました","……Waktu menerima kabar tidak ikut,
+saya kira salah dengar."
+7901001080020,はづき,"私には、どうして彼女が参加できないのか
+ちっともわかりません……！","Saya sama sekali tidak paham
+kenapa dia tidak bisa ikut……!"
+7902001080010,社長,"その気持ちはわかるが……これが結果なんだ
+受け入れるより他にあるまい","Aku paham perasaan itu…… tapi ini hasilnya.
+Tidak ada pilihan selain menerimanya."
+7901001080030,はづき,"……私、きっとあの子のファンだったんですね
+だからこの結果が、悔しくてたまらないんです……","……Saya pasti penggemar anak itu.
+Makanya hasil ini terasa sangat menyebalkan……"
+0000000000000,プロデューサー,"俺もです。彼女のプロデューサーである俺自身が、
+誰よりも彼女のファンでしたから","Saya juga. Saya sendiri sebagai produsernya
+adalah penggemarnya yang paling besar."
+0000000000000,プロデューサー,"……社長
+俺、彼女に会いに行ってきます","……Presiden
+Saya pergi menemuinya."
+7902001080020,社長,ああ、そうするといい,"Ya, lakukan saja."
+0000000000000,プロデューサー,"凛世、すまない
+ここまできたのに……『W.I.N.G.』には参加できなかった","Rinze, maaf.
+Sudah sampai sejauh ini…… tapi nggak bisa ikut 『W.I.N.G.』."
+7012001080010,凛世,はい……,Iya……
+7012001080020,凛世,"不思議で……ございます
+こんなにも、凛世は……","Aneh…… ya.
+Sampai sejauh ini, Rinze……"
+7012001080030,凛世,"……プロデューサーさま
+凛世は、まだやれます","……Produser-sama
+Rinze masih bisa melakukannya."
+7012001080040,凛世,"貴方さまや、ファンの皆さまが、
+凛世のことを……信じて、くださいましたから","Karena Anda dan para penggemar
+percaya pada Rinze."
+0000000000000,プロデューサー,ああ、その通りだ,"Ya, betul."
+0000000000000,プロデューサー,"凛世は必ず、もっといいアイドルになる
+ここから、一緒に新しいスタートを切ろう！","Rinze pasti jadi idol yang lebih baik.
+Dari sini, mari mulai awal yang baru bersama!"
+7012001080050,凛世,"はい……凛世は、引きません
+プロデューサーさまの、皆さまの、お気持ちのためにも……","Iya…… Rinze tidak akan mundur.
+Demi perasaan Produser-sama dan semuanya juga……"
+info,produce_events/701200108.json,,
+Translator,,,

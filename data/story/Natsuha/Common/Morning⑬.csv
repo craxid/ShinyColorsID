@@ -1,0 +1,26 @@
+id,name,text,trans
+1013001001310010,夏葉,"プロデューサー
+ちょっといいかしら？","Produser,\nboleh minta waktumu sebentar?"
+0000000000000,プロデューサー,どうした？,Ada apa?
+1013001001310020,夏葉,"新しいことに挑戦したいと思うんだけど……
+何がいいかしら？",Aku pengin mencoba hal baru sih...\napa yang bagus ya?
+0000000000000,プロデューサー,（新しいことか……何があるだろう？）,(Hal baru ya... apa ya?)
+select,,宇宙旅行だ,Perjalanan luar angkasa.
+select,,武術とか,Beladiri\ngimana?
+select,,お笑いかな,Komedi kali ya.
+1013001001310030,夏葉,"えっ宇宙旅行！？　
+さすがにそれは無理よ！","Eh, perjalanan luar angkasa!?\nItu sih mustahil!"
+1013001001310040,夏葉,"でもスケールの大きさとしては最大級ね！
+できるものならいつかやりたいわ！","Tapi skalanya yang paling besar ya!\nKalau bisa, suatu hari aku pengin mencobanya!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1013001001310050,夏葉,武術……なるほど、新しい方向性の鍛え方ね,"Beladiri... begitu ya, cara melatih diri dari arah baru."
+1013001001310060,夏葉,"悪くはないけど
+ただ、もうちょっと別のことをしてみたいわ","Nggak buruk sih,\ntapi aku pengin mencoba hal yang sedikit berbeda."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja sih.)"
+1013001001310070,夏葉,"お、お笑い？
+うーん……",K-komedi?\nHmm...
+1013001001310080,夏葉,"ごめんなさい
+私、お笑いはあまりよくわからないわ",Maaf ya.\nAku nggak terlalu paham komedi.
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang yang lain...)
+info,produce_communications/101300100131.json,,
+Translator,,,

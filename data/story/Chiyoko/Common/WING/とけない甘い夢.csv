@@ -1,0 +1,49 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,"Kau, bagaimana pendapatmu tentang idol yang kau tangani?"
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","...Memang kami kalah, tapi
+saya rasa dialah idol terbaik."
+6902001070020,社長,……！　そうか……,...! Begitu ya...
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね","Fufu.
+Kata yang ingin didengar Presiden keluar persis seperti itu ya."
+6901001070020,はづき,"もし違う言葉が出てきたら、
+説教してやるって言って聞かなかったのに","Kalau kata lain yang keluar,
+beliau bersikeras akan menceramahimu."
+6902001070030,社長,"……うるさいぞ。とにかく、
+そういうことなら私から言うことはない","...Berisik. Pokoknya,
+kalau begitu tidak ada yang perlu kukatakan."
+6902001070040,社長,"さあ、早くその最高のアイドルに
+会いに行ってこい","Ayo, cepat temui idol terbaik itu."
+0000000000000,プロデューサー,……はい！,...Baik!
+6010001070010,智代子,あっ、プロデューサーさん、お疲れ様です！,"Ah, Produser-san, kerja bagus!"
+6010001070020,智代子,"あの！　私、今後のために色々と考えたんです！
+まずですね、チョコアイドルとしては──","Anu! Aku sudah memikirkan banyak hal untuk ke depan!
+Pertama, sebagai idol cokelat──"
+0000000000000,プロデューサー,"ち、智代子……？
+その……大丈夫、なのか？","Ch-Chiyoko...?
+Anu... kamu nggak apa-apa?"
+6010001070030,智代子,"はい！　ずっと落ち込んだままではいられません！
+また頑張らなきゃですから！","Iya! Aku tidak boleh terus murung!
+Aku harus berusaha lagi!"
+0000000000000,プロデューサー,"……そうか
+さすが、智代子だな","...Begitu ya.
+Memang Chiyoko sekali."
+6010001070040,智代子,……えへへ、プロデューサーさんは、やっぱり優しいです,"...Ehehe, Produser-san memang baik ya."
+6010001070050,智代子,"あの、私、もっと成長できるように、
+まだまだ挑戦してみてもいいですか？","Anu, supaya bisa lebih tumbuh,
+bolehkah aku terus mencoba?"
+0000000000000,プロデューサー,"智代子なら、そう言ってくれると思ってた
+くじけているヒマなんてないよな","Aku sudah menduga kamu akan bilang begitu, Chiyoko.
+Tidak ada waktu untuk patah semangat ya."
+6010001070060,智代子,"はい！　チョコアイドル園田智代子は、永久に不滅なので！
+……って、こういう台詞は勝ったときに言うべきですよね","Iya! Idol cokelat Sonoda Chiyoko abadi selamanya!
+...Eh, kalimat seperti ini harusnya diucapkan saat menang ya."
+6010001070070,智代子,"とにかく、アイドル活動はすっごくすっごく楽しいので、
+こんなところで止まるなんてありえないです！","Pokoknya kegiatan idol itu sangat, sangat menyenangkan,
+jadi tidak mungkin aku berhenti di sini!"
+6010001070080,智代子,"もっと輝いた姿を、ファンのみんなにも
+プロデューサーさんにも、絶対見てもらいますから！","Aku pasti akan menunjukkan sosokku yang lebih bersinar
+kepada semua penggemar dan Produser-san!"
+info,produce_events/601000107.json,,
+Translator,,,

@@ -1,0 +1,26 @@
+id,name,text,trans
+1013001000810010,夏葉,"おはよう、プロデューサー
+トレーニング、始めたらしいじゃない","Selamat pagi, Produser.\nKatanya kamu sudah mulai latihan ya."
+0000000000000,プロデューサー,"ああ、そうなんだ
+だけどなかなか成果が出なくてね","Iya, begitu.\nTapi hasilnya belum kelihatan juga."
+1013001000810020,夏葉,"そうなのね
+どうしてかしら……",Begitu ya.\nKenapa ya...
+0000000000000,プロデューサー,うーん……,Hmm...
+select,,とにかく続けるよ,Pokoknya\naku lanjutkan.
+select,,やり方がまずい？,Caranya\nkurang tepat ya?
+select,,そろそろ潮時かな,Sudah waktunya\nberhenti kali ya.
+1013001000810030,夏葉,ええ、努力していれば結果はついてくるものよ,"Iya, kalau berusaha, hasil pasti menyusul."
+1013001000810040,夏葉,"とにかくと言わず
+とことん続けましょう！","Jangan cuma bilang pokoknya,\nlanjutkan sampai tuntas!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1013001000810050,夏葉,"確かに……
+もしかしたら何かやり方に問題があるのかもしれないわ",Benar juga...\nMungkin ada masalah di caranya.
+1013001000810060,夏葉,少し、一緒に見直してみましょうか？,Mau kita tinjau ulang bareng sebentar?
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja sih.)"
+1013001000810070,夏葉,"潮時……ねぇ
+途中で諦めてしまうの？",Waktunya berhenti... ya.\nKamu mau menyerah di tengah jalan?
+1013001000810080,夏葉,"今まで頑張ってきたんでしょう？
+ここでやめたらダメよ！",Padahal sudah berusaha sampai sejauh ini kan?\nBerhenti di sini nggak boleh!
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang yang lain...)
+info,produce_communications/101300100081.json,,
+Translator,,,

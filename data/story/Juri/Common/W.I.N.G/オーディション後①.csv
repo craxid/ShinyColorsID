@@ -1,0 +1,21 @@
+id,name,text,trans
+5011001000110010,樹里,"はぁっ……や、やったな、プロデューサー……
+なんとか合格できたぜ","Fuh... a-aku berhasil ya, Produser...\nAku berhasil lolos entah bagaimana."
+0000000000000,プロデューサー,"ああ、おめでとう樹里！
+それで、オーディションを受けてみてどう感じた？","Iya, selamat, Juri!\nTerus, gimana rasanya mengikuti audisi?"
+5011001000110020,樹里,"ん……まあ、緊張したけど
+……でも、結構楽しかったかもな","Hm... ya, aku tegang, tapi\n...ternyata cukup menyenangkan juga."
+0000000000000,プロデューサー,おお、そうか！,"Wah, begitu ya!"
+5011001000110030,樹里,な、なんだよその反応は……,A-apa sih reaksi itu...
+0000000000000,プロデューサー,"いや、樹里もアイドルとしての活動に
+前向きになってきたんだなと思ってな","Nggak, aku cuma berpikir kamu mulai\nlebih positif soal aktivitas sebagai idol."
+5011001000110040,樹里,"はあ……？　別にそんなんじゃねぇっての
+勝手にアタシの気持ちを決めつけてんじゃねーよ",Hah...? Nggak begitu kok.\nJangan seenaknya menentukan perasaanku.
+5011001000110050,樹里,"けど、合格か……
+へへ、なんかまだ信じらんねーな","Tapi, lolos ya...\nHehe, rasanya masih nggak percaya."
+5011001000110060,樹里,"でも、きっとこっからが本番なんだよな
+まだまだ立ち止まってらんねーか！",Tapi pasti dari sinilah yang sesungguhnya dimulai.\nAku belum bisa berhenti di sini!
+0000000000000,プロデューサー,"ああ、そうだな
+今後も気合を入れて頑張っていこう！","Iya, benar.\nAyo semangat dan berjuang ke depannya!"
+info,produce_communication_auditions/501100100011.json,,
+Translator,Enzo and Mondo,,

@@ -1,0 +1,33 @@
+id,name,text,trans
+1010001001210010,智代子,"昨日テレビで、無人島に持って行くなら何がいいかって
+やってたんです！","Kemarin di TV ada acara soal apa yang sebaiknya dibawa
+ke pulau tak berpenghuni!"
+0000000000000,プロデューサー,智代子はチョコだろ？,"Kamu pasti cokelat kan, Chiyoko?"
+1010001001210020,智代子,"もちろんですよ！　ちなみにプロデューサーさんは？
+無人島にひとつだけお菓子を持って行くなら何にします？","Tentu saja! Ngomong-ngomong Produser-san bagaimana?
+Kalau cuma boleh bawa satu camilan manis ke pulau itu, pilih apa?"
+0000000000000,プロデューサー,そうだなぁ……,Hmm...
+select,,甘いチョコ,Cokelat manis.
+select,,かなり悩むな,Aku bingung banget nih.
+select,,"お菓子じゃなきゃ、
+ダメか？","Harus camilan manis,
+ya?"
+1010001001210030,智代子,"やっぱりチョコですよね！
+プロデューサーさんはわかってます！","Memang cokelat ya!
+Produser-san paham banget!"
+1010001001210040,智代子,"甘いし美味しいし、万能の食べ物なんですよ
+無人島生活でも役立つこと間違いなしです！","Manis, enak, makanan serbaguna lho.
+Pasti berguna juga buat hidup di pulau tak berpenghuni!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1010001001210050,智代子,え？　あれ？　プロデューサーさん？,Eh? Lho? Produser-san?
+1010001001210060,智代子,"ひとつだけなら決まってるじゃないですか！
+ね？　ねっ？　ほら、あのお菓子ですよぅ","Kalau cuma satu, sudah jelas kan!
+Ya? Ya kan? Ayo, camilan yang itu lho."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1010001001210070,智代子,"？
+お菓子じゃなかったら何を持って行くんですか？","Eh?
+Kalau bukan camilan manis, kamu mau bawa apa?"
+1010001001210080,智代子,他に何か、あります……？,Memangnya ada yang lain...?
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101000100121.json,,
+Translator,,,

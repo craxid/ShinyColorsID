@@ -1,0 +1,121 @@
+id,name,text,trans
+2009006020010,果穂,～～～♪,～～～♪
+0000000000000,プロデューサー,"あれ……？
+果穂。ホウキなんて持って何してるんだ？","Lho...?
+Kaho. Kamu pegang sapu, sedang apa?"
+0000000000000,プロデューサー,"それに、こんな早い時間から……
+今日のレッスンは、もう少し後からだと思うけど……","Lagipula sepagi ini...
+Pelajaran hari ini sepertinya masih agak nanti..."
+2009006020020,果穂,おはようございます、プロデューサーさんっ！,"Selamat pagi, Produser-san!"
+2009006020030,果穂,"今日は、いつもお世話になってる事務所に
+お礼がしたくてっ！","Hari ini aku ingin berterima kasih ke kantor
+yang selalu merawatku!"
+2009006020040,果穂,事務所のおそうじをお手伝いしたいなって思ったんです！,Aku ingin membantu membersihkan kantor!
+2009006020050,果穂,"それで、はづきさんにお話しをして、
+手伝わせてもらいました！","Lalu aku bicara ke Hazuki-san,
+dan diizinkan membantu!"
+2009006020060,果穂,"お外をおそうじして、
+葉っぱとかゴミとかを集めてました！","Aku membersihkan bagian luar,
+mengumpulkan daun dan sampah!"
+0000000000000,プロデューサー,"そういうことか……
+果穂は本当に偉いな","Begitu ya...
+Kamu benar-benar rajin."
+2009006020070,果穂,えへへ、ありがとうございますっ,"Ehehe, terima kasih banyak."
+2009006020080,果穂,"でも、事務所の外のおそうじ、
+思ったより大変で時間がかかっちゃって……","Tapi membersihkan luar kantor
+ternyata lebih berat dan makan waktu dari yang kukira..."
+2009006020090,果穂,"外が終わったら、事務所の中もおそうじしたいなって
+思ってたんですけど……","Setelah luar selesai, aku ingin membersihkan
+bagian dalam kantor juga sih..."
+2009006020100,果穂,今日は、外のおそうじしかできなそうです……,Hari ini sepertinya hanya bisa membersihkan bagian luar...
+0000000000000,プロデューサー,"そうか……よし！
+じゃあ、俺も手伝おうかな","Begitu ya... baik!
+Kalau begitu aku bantu juga ya."
+2009006020110,果穂,"いいんですかっ！？
+プロデューサーさんはお仕事が……","Boleh!?
+Pekerjaan Produser-san..."
+0000000000000,プロデューサー,"いや、朝一の仕事は終わらせてきたし、
+それに……","Tidak, pekerjaan pagi sudah kuselesaikan,
+lagipula..."
+select,,協力技だ！,Jurus kerja sama!
+select,,果穂と同じ気持ちなんだ,"Perasaanku sama
+seperti kamu"
+select,,果穂を手伝いたい,"Aku ingin
+membantumu"
+0000000000000,プロデューサー,協力すれば、きっとあっという間に終わるはずだぞ！,"Kalau bekerja sama, pasti selesai dalam sekejap!"
+2009006020120,果穂,"きょう・りょく・わざ……！
+カッコいいです！","Ke-rja sa-ma...!
+Keren sekali!"
+0000000000000,プロデューサー,それじゃあ早速役割分担だ！,Kalau begitu langsung bagi tugas!
+2009006020130,果穂,"はい！
+じゃあ、あたしがホウキでもっとゴミを集めて……","Iya!
+Kalau begitu aku kumpulkan sampah lagi dengan sapu..."
+0000000000000,プロデューサー,"俺がちりとりを固定しておこう
+そうすれば、丈の長いホウキでも掃きやすいだろ？","Aku pegang pengki-nya tetap di tempat.
+Begitu menyapu dengan sapu panjang juga lebih mudah kan?"
+2009006020140,果穂,"はいっ！　ありがとうございます！
+プロデューサーさん……お願いします！","Iya! Terima kasih banyak!
+Produser-san... tolong ya!"
+0000000000000,プロデューサー,ふぅ、これでいいかな,"Fuh, begini cukup ya."
+2009006020150,果穂,"スゴいです！
+あっという間に終わっちゃいました！","Hebat sekali!
+Selesai dalam sekejap!"
+0000000000000,プロデューサー,"汚れの見落としもないから、
+すごく綺麗になったな","Tidak ada kotoran yang terlewat,
+jadi bersih sekali."
+0000000000000,プロデューサー,これなら、事務所の中の掃除もできそうだな,"Kalau begini, membersihkan bagian dalam kantor juga bisa ya."
+2009006020160,果穂,"はいっ！　協力技は早いだけじゃなくて
+ぴっかぴかにもなりますねっ！","Iya! Jurus kerja sama bukan cuma cepat,
+tapi juga jadi mengkilap ya!"
+2009006020170,果穂,"プロデューサーさんとの協力技なら、
+どんな強敵も乗り越えていけちゃいそうです！","Kalau jurus kerja sama dengan Produser-san,
+musuh kuat apa pun sepertinya bisa kita lewati!"
+2009006020180,果穂,あたしと……ですか？,Sama seperti aku...?
+0000000000000,プロデューサー,果穂にとって、この事務所は大事な場所なんだろう？,"Bagimu, kantor ini tempat yang penting kan?"
+2009006020190,果穂,"はい！
+ここは、アイドルのお仕事をするための秘密基地です！","Iya!
+Ini markas rahasia untuk bekerja sebagai idol!"
+2009006020200,果穂,"打ち合わせをしたり、お喋りをしたり、
+色んなワクワクが詰まってます！","Rapat, ngobrol,
+penuh berbagai hal yang mendebarkan!"
+0000000000000,プロデューサー,"俺にとっても、ここは大事な場所なんだ
+だから、綺麗になってほしい気持ちは果穂と一緒だ","Bagiku juga ini tempat yang penting.
+Makanya perasaan ingin membuatnya bersih sama seperti kamu."
+2009006020210,果穂,"えへへ……それじゃあ……
+プロデューサーさん、一緒におそうじしちゃいましょう！","Ehehe... kalau begitu...
+Produser-san, ayo bersihkan bersama!"
+0000000000000,プロデューサー,ああ、そうだな！,"Iya, ayo!"
+2009006020220,果穂,"この事務所はあたしだけの基地じゃなくて、
+みんなの基地です！","Kantor ini bukan cuma markasku,
+tapi markas semua orang!"
+2009006020230,果穂,"みんなが、アイドルのお仕事を
+いっぱいがんばれるように……","Supaya semua orang bisa
+berusaha keras di pekerjaan idol..."
+2009006020240,果穂,"プロデューサーさんと一緒に、
+みんなのやる気が満々になる事務所にしてみせますっ","Bersama Produser-san,
+aku akan membuat kantor yang membuat semangat semua orang penuh!"
+0000000000000,プロデューサー,果穂だって、いつも俺の仕事を手伝ってくれるだろ？,Kamu juga selalu membantuku bekerja kan?
+2009006020250,果穂,"で、でも、あたしはいっつも、
+プロデューサーさんのお世話になってるから……","Ta-tapi aku selalu
+merepotkan Produser-san..."
+0000000000000,プロデューサー,"それは俺も同じだよ
+だから、俺にも果穂の手伝いをさせてくれ","Aku juga sama.
+Makanya biarkan aku membantumu juga."
+2009006020260,果穂,"プロデューサーさん……
+はい！　それじゃあ……よろしくお願いします！","Produser-san...
+Iya! Kalau begitu... mohon bantuannya!"
+0000000000000,プロデューサー,"よし！
+じゃあ、決まりだな","Baik!
+Kalau begitu sudah diputuskan ya."
+2009006020270,果穂,"はいっ！
+――えへへ","Iya!
+――Ehehe."
+0000000000000,プロデューサー,はは、なんだか楽しそうだな,"Haha, kelihatannya menyenangkan ya."
+2009006020280,果穂,"そうなんです。さっきまでおそうじをして
+きれいになっていくのが楽しかったのに","Memang. Tadi saja membersihkan dan
+melihatnya jadi bersih itu menyenangkan,"
+2009006020290,果穂,"今はプロデューサーさんが一緒で、
+もっともっと楽しいんです！　えへへ","sekarang ada Produser-san bersama,
+jadi jauh lebih menyenangkan! Ehehe."
+info,produce_events/200900602.json,,
+Translator,W0ps (edited by meri),,

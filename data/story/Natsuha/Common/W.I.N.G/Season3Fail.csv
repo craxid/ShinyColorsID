@@ -1,0 +1,39 @@
+id,name,text,trans
+7902001060010,社長,"やはりここまで来ると、
+乗り越えるべき壁も高かったな……","Memang kalau sudah sampai sejauh ini,\ndinding yang harus dilewati juga tinggi ya..."
+7901001060010,はづき,"結果は残念でしたけど……
+おふたりは立派にやってましたよ！","Hasilnya memang disayangkan, tapi...\nAnda berdua sudah melakukannya dengan hebat!"
+7901001060020,はづき,"ここまで来れただけでも、
+胸を張って誇れることだと私は思います",Saya rasa bisa sampai sejauh ini saja\nsudah patut dibanggakan dengan dada tegak.
+7902001060020,社長,"ああ、良い活躍だった
+それはたしかだ","Iya, usaha yang bagus.\nItu pasti."
+0000000000000,プロデューサー,"……俺もそう思います
+彼女はよくやってくれました",...Saya juga berpikir begitu.\nDia sudah melakukannya dengan baik.
+7901001060030,はづき,"その言葉を、彼女に直接
+言ってあげましょう？",Bagaimana kalau kata-kata itu\nAnda sampaikan langsung kepadanya?
+0000000000000,プロデューサー,……はい,...Iya.
+0000000000000,プロデューサー,"……すまない
+三次審査は通らなかった",...Maaf.\nKamu nggak lolos seleksi ketiga.
+7013001060010,夏葉,"……っ！
+…………",...!\n......
+0000000000000,プロデューサー,"……な、夏葉、大丈夫か？　『W.I.N.G.』のことは
+残念だけど、夏葉はまだまだ――","...N-Natsuha, nggak apa-apa? Soal 『W.I.N.G.』\nmemang disayangkan, tapi Natsuha masih――"
+7013001060020,夏葉,プロデューサー、今の私には何が足りなかったのかしら,"Produser, apa yang kurang dari diriku sekarang?"
+0000000000000,プロデューサー,"……今は何も気にしなくていいぞ
+夏葉は誰にも負けないくらい頑張ってたからな",...Sekarang kamu nggak perlu memikirkan apa-apa.\nSoalnya Natsuha sudah berusaha nggak kalah dari siapa pun.
+7013001060030,夏葉,"大丈夫よ、本当のことを言って
+決して落ち込んでいるわけじゃないの","Nggak apa-apa, bilang yang sebenarnya.\nAku sama sekali nggak terpuruk kok."
+7013001060040,夏葉,"審査を突破できなかったのは悲しいけど、
+結果が全てを物語ってるって、理解してるつもりよ","Nggak bisa melewati seleksi memang menyedihkan,\ntapi aku paham hasil menceritakan segalanya."
+0000000000000,プロデューサー,分かった。事務所に戻ってしっかり反省をしよう,Paham. Kita kembali ke kantor dan evaluasi baik-baik yuk.
+7013001060050,夏葉,ありがとう、プロデューサー,"Makasih, Produser."
+7013001060060,夏葉,こんなところで私、諦めたくないわ！,Aku nggak mau menyerah di tempat seperti ini!
+0000000000000,プロデューサー,（強い心だ……夏葉ならまだまだ成長できる！）,(Hatinya kuat... Natsuha pasti masih bisa berkembang!)
+0000000000000,プロデューサー,"わかった。夏葉の良さをもっと生かせるように
+今後をしっかり考えて行こう！","Paham. Biar kelebihan Natsuha makin terpakai,\nayo pikirkan langkah ke depan baik-baik!"
+0000000000000,プロデューサー,明日からトレーニングが厳しくなるぞ！,Mulai besok latihan akan jadi lebih keras lho!
+7013001060070,夏葉,構わないわ！　プロデューサー,Nggak masalah! Produser.
+7013001060080,夏葉,"世界一のアイドルを目指すのに必要な事なら
+私はどんなことでもこなして見せるわ！","Kalau itu yang diperlukan buat mengincar idol nomor satu di dunia,\naku akan menyelesaikan apa pun!"
+info,produce_events/701300106.json,,
+Translator,,,

@@ -1,0 +1,21 @@
+id,name,text,trans
+5011001000220010,樹里,"すまねー、プロデューサー……
+あんなにレッスンしたのに……結果を出せなかった","Maaf ya, Produser...\nPadahal sudah latihan sebanyak itu... aku nggak bisa menghasilkan hasil."
+0000000000000,プロデューサー,樹里……,Juri...
+0000000000000,プロデューサー,"（落ち込む必要はない、なんて軽くは言ってやれないよな
+樹里はそれだけ、本気で取り組んできたんだから……）",(Aku nggak bisa bilang ringan-ringan saja kalau dia nggak perlu murung.\nJuri sudah seserius itu menghadapinya...)
+5011001000220020,樹里,"……ふぅ
+うしっ、行くかプロデューサー","...Fuh.\nBaik, ayo pergi, Produser."
+0000000000000,プロデューサー,"え……？
+樹里、もう大丈夫なのか？","Eh...?\nJuri, kamu sudah baik-baik saja?"
+5011001000220030,樹里,"……正直、合格できなかったことはすげー悔しい
+けど、こんなところで終われねーからな","...Jujur, nggak lolos itu kesal sekali.\nTapi aku nggak bisa berakhir di tempat seperti ini."
+5011001000220040,樹里,"それに、アンタとやってきたレッスンは
+決して無駄じゃない。そうだろ？","Lagipula, latihan yang kujalani bersamamu\npasti nggak sia-sia. Benar, kan?"
+0000000000000,プロデューサー,ああ、その通りだ！,"Iya, benar sekali!"
+5011001000220050,樹里,"よしっ、次こそはぜってー合格してやるよ
+期待しててくれよな、プロデューサー","Baik, lain kali pasti akan kuloloskan.\nNantikan saja ya, Produser."
+0000000000000,プロデューサー,"（成長したな、樹里
+今の樹里ならきっと大丈夫だろう）","(Kamu sudah berkembang ya, Juri.\nKalau kamu yang sekarang, pasti baik-baik saja.)"
+info,produce_communication_auditions/501100100022.json,,
+Translator,Enzo and Mondo,,

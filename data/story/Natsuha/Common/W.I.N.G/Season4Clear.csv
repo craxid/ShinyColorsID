@@ -1,0 +1,36 @@
+id,name,text,trans
+0000000000000,プロデューサー,"夏葉！　すごいぞ！
+『W.I.N.G.』に出場できる！",Natsuha! Hebat!\nKamu bisa tampil di 『W.I.N.G.』!
+7013001070010,夏葉,……本当？　本当に私、『W.I.N.G.』に出られるの？,...Benarkah? Aku benar-benar bisa tampil di 『W.I.N.G.』?
+0000000000000,プロデューサー,"ああ、そうだ！　夏葉の日々の積み重ねと、
+努力があったからこそ、今ここに繋がったんだ","Iya, betul! Berkat tumpukan usaha hari demi hari\ndan kerja keras Natsuha, kita sampai di sini."
+7013001070020,夏葉,……ありがとう,...Makasih.
+7013001070030,夏葉,"プロデューサーにそう言ってもらえて、すごくうれしい
+なんだかホッとしたわ……","Dibilang begitu oleh Produser, aku senang banget.\nRasanya lega..."
+0000000000000,プロデューサー,"なんだ、自信がなかったのか？　自分のやり方については
+とっくに覚悟を決めたんだろ？","Apa, kamu nggak percaya diri ya? Soal caramu sendiri\nkamu sudah memutuskan tekadmu dari dulu kan?"
+7013001070040,夏葉,"ええ、確かにあの迷いは乗り越えたわ
+でも……不安に思ってしまうことも……あるのよ","Iya, keraguan itu memang sudah kulewati.\nTapi... ada juga saat aku merasa cemas..."
+7013001070050,夏葉,"だから、今でもやっぱり……努力をしても
+頑張ったことが上手くいかなかったら、とか……","Jadi, sampai sekarang pun... kalau sudah berusaha\ntapi yang kuusahakan nggak berjalan baik, gimana..."
+7013001070060,夏葉,"たまによ？
+たまにだけど……そう考えて不安になったりもするの",Kadang-kadang ya?\nCuma kadang-kadang sih... aku berpikir begitu dan jadi cemas.
+0000000000000,プロデューサー,そういうときは、俺をもっと頼ってくれてもいいんだぞ,"Kalau saat seperti itu, kamu boleh lebih mengandalkanku lho."
+7013001070070,夏葉,弱音を吐く暇なんて私にはないのよ,Aku nggak punya waktu buat mengeluh.
+7013001070080,夏葉,……まあでも、今度何かあったらそうするわ,"...Yah, tapi kalau nanti ada apa-apa, akan kulakukan."
+0000000000000,プロデューサー,"ああ、必ず力になるよ。『W.I.N.G.』を
+全力で挑めるように不安は解消していこう","Iya, aku pasti akan membantumu. Biar bisa menghadapi 『W.I.N.G.』\nsepenuh tenaga, ayo hilangkan kecemasannya."
+7013001070090,夏葉,"そうね
+後悔するなんて、絶対に嫌だもの",Iya ya.\nSoalnya aku sama sekali nggak mau menyesal.
+7013001070100,夏葉,……でも、良かった,"...Tapi, syukurlah."
+7013001070110,夏葉,"これで私のしてきたことは間違いじゃないって、
+また自信が持てた気がする",Dengan ini aku merasa bisa percaya diri lagi\nkalau yang kulakukan selama ini nggak salah.
+0000000000000,プロデューサー,まだ本番はこれからだぞ、気を引き締めていこう,"Yang sebenarnya masih mulai dari sekarang lho, ayo kencangkan semangat."
+7013001070120,夏葉,"……私が弱みを見せるなんて
+あまりしないんだから",...Aku kan jarang\nmenunjukkan kelemahanku.
+7013001070130,夏葉,優しくしといて損はないと思うけど？,Nggak rugi bersikap lembut padaku lho?
+0000000000000,プロデューサー,"ははは、すっかりいつもの夏葉じゃないか
+このまま優勝を狙って行くぞ！","Hahaha, ini Natsuha yang biasanya banget.\nAyo incar kemenangan dengan ritme ini!"
+7013001070140,夏葉,ええ、私とプロデューサーならきっと大丈夫ね！,"Iya, kalau aku dan Produser pasti nggak apa-apa ya!"
+info,produce_events/701300107.json,,
+Translator,,,

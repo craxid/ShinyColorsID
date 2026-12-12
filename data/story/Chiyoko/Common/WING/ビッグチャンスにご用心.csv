@@ -1,0 +1,158 @@
+id,name,text,trans
+0000000000000,プロデューサー,"智代子、あれからツイスタ
+頑張ってるみたいだな","Chiyoko, sejak itu kamu kelihatan
+berusaha di Twesta ya."
+1010001030010,智代子,"はい！　毎日投稿するようにしてるんですけど
+みんな反応してくれて、とっても嬉しいです！","Iya! Aku berusaha mengunggah tiap hari,
+semua menanggapi dan aku senang sekali!"
+1010001030020,智代子,少しずつですけど、アイドルって感じがしてきました！,"Sedikit demi sedikit, rasanya mulai seperti idol!"
+0000000000000,プロデューサー,"いいことじゃないか
+これからも頑張っていこうな","Bagus dong.
+Ayo terus berusaha ya."
+1010001030030,智代子,はい！,Iya!
+0000000000000,プロデューサー,"……ん？　すまん。電話が……
+悪いけど、ちょっと外すな","...Hm? Maaf. Teleponku...
+Maaf, aku keluar sebentar ya."
+1010001030040,智代子,はい、いってらっしゃい！,"Iya, silakan!"
+0000000000000,プロデューサー,ち、智代子！,Ch-Chiyoko!
+1010001030050,智代子,は、はい！　どうかしましたか？,I-iya! Ada apa?
+0000000000000,プロデューサー,"小さいコーナーだけど、
+智代子のバラエティ番組の出演が決まった！","Segmennya kecil, tapi
+penampilanmu di acara variety sudah diputuskan, Chiyoko!"
+1010001030060,智代子,"ええっ！？
+本当ですか！？","Eh!?
+Benarkah!?"
+0000000000000,プロデューサー,"ああ。番組のディレクターが
+智代子のツイスタを見てくれているらしい","Iya. Sutradara acaranya
+kelihatannya melihat Twesta-mu."
+0000000000000,プロデューサー,それで声をかけてもらえたんだ,Makanya mereka mengajakmu tampil.
+1010001030070,智代子,"う、うわわ……！　すごい、すごい！
+ど、どうしましょう！？","W-wawa...! Hebat, hebat!
+Gi-gimana nih!?"
+1010001030080,智代子,"バラエティなんて初めてですっ
+チョコアイドルの面白さがついに地上波に……！？","Acara variety ini pertama kaliku.
+Keseruan idol cokelat akhirnya masuk TV terestrial...!?"
+0000000000000,プロデューサー,智代子、慌てすぎだ,"Chiyoko, kamu terlalu panik."
+1010001030090,智代子,"す、すみません、嬉しくて……！
+でもっ、ビッグチャンスですよね！","M-maaf, aku senang...!
+Tapi ini kesempatan besar ya!"
+1010001030100,智代子,どんなふうに挑めばいいのか迷います！,Aku bingung bagaimana harus menghadapinya!
+1010001030110,智代子,"語尾にチョコってつけるとか……！
+番組中、ずっとチョコ食べてるとか……！","Menambah 'cokelat' di akhir kalimat...!
+Makan cokelat terus selama acara...!"
+1010001030120,智代子,"チョコ色の服を着てるとか……！？
+うう、どうしよう……！","Memakai baju warna cokelat...!?
+Uh, gimana nih...!"
+1010001030130,智代子,"プロデューサーさん！
+アドバイスをもらえませんか！？","Produser-san!
+Boleh minta saran!?"
+0000000000000,プロデューサー,"ア、アドバイスか……
+そうだな……","S-saran ya...
+Begini..."
+select,,"いつも通りで
+いこう！","Ayo seperti biasa
+saja!"
+select,,楽しくやろう！,Ayo bersenang-senang!
+select,,"元気いっぱいに
+いこう！",Ayo penuh semangat!
+0000000000000,プロデューサー,"いつも通りで
+いこう！","Ayo seperti biasa
+saja!"
+1010001030140,智代子,"いつも通り……！
+いつも通りってなんですか……！？","Seperti biasa...!
+Seperti biasa itu bagaimana...!?"
+0000000000000,プロデューサー,"普段事務所や学校にいる時みたいに
+素直で明るい、そのままの智代子でいこうってことだ","Seperti saat di kantor atau sekolah,
+apa adanya yang jujur dan ceria, Chiyoko."
+1010001030150,智代子,"でも、それでいいんでしょうか……？
+私、普通ですし……","Tapi apa itu boleh...?
+Aku biasa saja..."
+0000000000000,プロデューサー,"自然体がいい。それが一番だ
+普段の智代子を見て、先方はオファーしてくれたんだから","Alami itu bagus. Itu yang terbaik.
+Pihak sana menawarkan setelah melihat dirimu yang biasa."
+1010001030160,智代子,そっか……そうですね、そうですよねっ,"Begitu ya... iya juga, iya juga."
+1010001030170,智代子,"プロデューサーさんにそう言ってもらえて
+ちょっと安心してきました","Dibilang begitu oleh Produser-san,
+aku jadi agak tenang."
+1010001030180,智代子,リラックスして、いつもの私で頑張ってきます！,Aku akan rileks dan berusaha sebagai diriku yang biasa!
+0000000000000,プロデューサー,智代子、お疲れ様,"Chiyoko, kerja bagus."
+1010001030190,智代子,"あ、プロデューサーさん！
+お疲れ様です！　聞いてください！","Ah, Produser-san!
+Kerja bagus juga! Dengarkan ini!"
+1010001030200,智代子,"さっき、司会の人に褒めてもらえたんです！
+話しやすくて良かったって……えへへ","Tadi aku dipuji pembawa acara!
+Katanya enak diajak bicara dan bagus... ehehe."
+0000000000000,プロデューサー,"ああ。俺から見てもすごく良かったと思うよ
+よく頑張ったな","Iya. Dari yang kulihat juga sangat bagus.
+Kamu berusaha keras ya."
+1010001030210,智代子,はい！　ありがとうございます！,Iya! Terima kasih!
+0000000000000,プロデューサー,"（智代子の魅力はチョコアイドルだけじゃない……
+もっと、良さを引き出せるように頑張ろう！）","(Pesona Chiyoko bukan cuma idol cokelat...
+Aku akan berusaha mengeluarkan lebih banyak kebaikannya!)"
+0000000000000,プロデューサー,楽しくやろう！,Ayo bersenang-senang!
+1010001030220,智代子,"楽しく、ですか……？
+でも、せっかくのチャンスですし、お仕事ですし……","Bersenang-senang ya...?
+Tapi ini kesempatan langka, dan ini pekerjaan..."
+0000000000000,プロデューサー,"仕事なのはもちろんだけど
+まずは智代子自身が楽しんでないと、見る側も楽しめないよ","Pekerjaan memang, tapi
+kalau kamu sendiri tidak senang, penonton juga tidak bisa senang."
+1010001030230,智代子,"楽しむ心を忘れちゃいけないんですね……！
+わかりました、肝に銘じます！","Aku tidak boleh lupa hati yang menikmati ya...!
+Baik, akan kuingat!"
+1010001030240,智代子,"プロデューサーさん！
+アドバイス、ありがとうございました！","Produser-san!
+Terima kasih sarannya!"
+1010001030250,智代子,収録、すごく楽しめました！,Rekamannya sangat menyenangkan!
+0000000000000,プロデューサー,"ああ、見てたぞ
+会場も盛り上がってたな！","Iya, aku melihatnya.
+Suasana lokasi juga meriah ya!"
+1010001030260,智代子,"はい！
+みんなに楽しんでもらえたみたいで良かったです……！","Iya!
+Syukurlah kelihatannya semua senang...!"
+1010001030270,智代子,"ファンになりましたって言ってくれた人もいて……
+嬉しくて握手もしちゃいました！　えへへ","Ada yang bilang jadi penggemarku...
+Aku senang sampai berjabat tangan! Ehehe."
+0000000000000,プロデューサー,"そうか
+これからもその気持ちを忘れないように頑張ろうな","Begitu ya.
+Ayo berusaha tanpa melupakan perasaan itu ya."
+1010001030280,智代子,……はい！,...Iya!
+0000000000000,プロデューサー,"（智代子の笑顔は誰かを笑顔にできる
+これからも、楽しんでアイドル活動をやってほしいな）","(Senyum Chiyoko bisa membuat orang lain tersenyum.
+Aku ingin dia terus menikmati kegiatan idol.)"
+0000000000000,プロデューサー,"元気いっぱいに
+いこう！",Ayo penuh semangat!
+0000000000000,プロデューサー,"色々考えていてもしょうがない
+まずは、元気に明るく、だ！","Memikirkan banyak hal tidak ada gunanya.
+Pertama-tama semangat dan ceria!"
+1010001030290,智代子,元気に明るく……,Semangat dan ceria...
+1010001030300,智代子,"それなら得意です！
+思いっきり、力いっぱいやってみます！","Kalau itu keahlianku!
+Aku akan melakukannya sepenuh tenaga!"
+1010001030310,智代子,……はい！　ありがとうございました！,...Iya! Terima kasih banyak!
+0000000000000,プロデューサー,"智代子、お疲れ様
+スタッフの人と、何話してたんだ？","Chiyoko, kerja bagus.
+Kamu bicara apa dengan staf?"
+1010001030320,智代子,"あ、プロデューサーさん！
+お疲れ様です！","Ah, Produser-san!
+Kerja bagus juga!"
+1010001030330,智代子,"えへへ、スタッフさんに
+元気いっぱいで良かったって褒められちゃいました","Ehehe, staf memujiku
+katanya penuh semangat dan bagus."
+0000000000000,プロデューサー,"そうだったのか
+良かったな","Begitu ya.
+Syukurlah."
+1010001030340,智代子,"はい！　ディレクターさんにも
+見てると明るくなれる気がするって言ってもらえて……","Iya! Sutradara juga bilang
+melihatku membuat perasaan ceria..."
+1010001030350,智代子,"私、もっともっといろんな人に
+元気を分けられるようなアイドルになりたいです！","Aku ingin jadi idol yang bisa membagikan
+semangat ke lebih banyak orang!"
+0000000000000,プロデューサー,"智代子ならきっとなれるよ
+そのためにも頑張ろうな","Kamu pasti bisa, Chiyoko.
+Demi itu ayo berusaha ya."
+1010001030360,智代子,はい！,Iya!
+0000000000000,プロデューサー,"（智代子のいろんな魅力を見てもらえるよう
+俺も、今まで以上に頑張らなくては……！）","(Supaya berbagai pesona Chiyoko bisa dilihat orang,
+aku juga harus berusaha lebih dari sebelumnya...!)"
+info,produce_events/101000103.json,,
+Translator,Tamanegi Sensei,,

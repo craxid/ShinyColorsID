@@ -1,0 +1,23 @@
+id,name,text,trans
+1013001000710010,夏葉,"おはよう、プロデューサー
+……この間、お風呂に入っていたらつい長湯してしまったわ","Selamat pagi, Produser.\n...Kemarin pas mandi, aku nggak sengaja berendam terlalu lama."
+0000000000000,プロデューサー,"大丈夫か？　
+ゆっくりと風呂に入るのは好きだから気持ちは分かるけど","Nggak apa-apa?\nAku suka berendam santai sih, jadi paham rasanya."
+1013001000710020,夏葉,あら、プロデューサーも！？,"Wah, Produser juga!?"
+0000000000000,プロデューサー,（よし、もう少し話題を広げてみよう）,"(Bagus, kembangkan topiknya sedikit lagi.)"
+select,,健康にもいいしな,Bagus buat\nkesehatan juga kan.
+select,,リフレッシュできるよな,Bisa bikin\nsegar lagi ya.
+select,,広そうだな,Pasti luas\nya.
+1013001000710030,夏葉,"そう！　お風呂は健康にも役立つの
+わかってるじゃない！",Betul! Berendam itu bermanfaat buat kesehatan juga.\nKamu paham juga ya!
+1013001000710040,夏葉,あとは入浴後にストレッチもすれば完璧ね！,"Terus kalau sesudah mandi peregangan juga, sempurna deh!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1013001000710050,夏葉,そうね、お風呂は手軽にリフレッシュできていいわ,"Iya, berendam itu cara praktis buat menyegarkan diri, bagus ya."
+1013001000710060,夏葉,"身体の汚れだけじゃなくて、
+いろいろなものが洗い流されていく気がするの","Bukan cuma kotoran di badan,\nrasanya berbagai hal lain juga ikut terbasuh."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja sih.)"
+1013001000710070,夏葉,え？　私の家のお風呂？,Eh? Kamar mandi di rumahku?
+1013001000710080,夏葉,どうなのかしら？　実家のよりは狭いと思うけれど……？,Gimana ya? Rasanya lebih sempit dari yang di rumah orang tuaku sih...?
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang yang lain...)
+info,produce_communications/101300100071.json,,
+Translator,,,

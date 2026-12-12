@@ -1,0 +1,147 @@
+id,name,text,trans
+0000000000000,プロデューサー,（ふう。やっとひと段落ついたな……あれは……？）,"(Fuh. Akhirnya bisa istirahat... lho, itu...?)"
+0000000000000,果穂,"あっ、プロデューサーさんっ！
+こんにちは！　お仕事中ですか？","Ah, Produser-san!
+Halo! Sedang bekerja?"
+0000000000000,プロデューサー,"いや、終わったから事務所に戻るところだったんだ
+果穂はどうしたんだ？","Tidak, sudah selesai dan mau kembali ke kantor.
+Kamu sendiri bagaimana?"
+0000000000000,果穂,"下校中ですっ！　あ、でも掃除当番で遅くなっちゃったから
+家じゃなくて、そのまま事務所に行こうと思ってます！","Baru pulang sekolah! Ah, tapi karena piket bersih-bersih
+jadi terlambat, jadi aku mau langsung ke kantor, bukan pulang!"
+0000000000000,プロデューサー,"そうだったのか
+じゃあ、一緒に行こうか","Begitu ya.
+Kalau begitu kita pergi bersama saja."
+0000000000000,果穂,"はいっ！
+えへへ、プロデューサーさんと一緒でうれしいです","Iya!
+Ehehe, aku senang bisa bersama Produser-san."
+0000000000000,プロデューサー,"俺もうれしいよ
+今日は、学校で何があったんだ？","Aku juga senang.
+Hari ini ada apa di sekolah?"
+0000000000000,果穂,"朝から、友達とテレビの話をしてました
+みんな、ヒーローはあんまり見てないんですけど……","Dari pagi aku ngobrol soal TV dengan teman-teman.
+Mereka tidak terlalu menonton hero sih..."
+0000000000000,果穂,"でもでもっ、ここがカッコいいとか面白いって、
+お話したら、興味を持ってくれたみたいで！","Tapi waktu kuceritakan bagian yang keren dan seru,
+mereka jadi tertarik!"
+0000000000000,果穂,"今度あたしのお家に集まって、
+ヒーローの名シーン特集を見るんですよ！","Nanti kami akan kumpul di rumahku dan
+menonton acara spesial adegan terkenal hero!"
+0000000000000,プロデューサー,それは楽しみだな,Pasti menyenangkan ya.
+0000000000000,果穂,"はいっ。あと、今日の給食はカレーライスでした
+とっても美味しかったです","Iya. Terus, makan siang hari ini nasi kari.
+Enak sekali."
+0000000000000,果穂,"でもつい食べすぎちゃって
+その後の体育は、いつもより動けませんでした……","Tapi aku makan kebanyakan sampai
+olahraga sesudahnya tidak bisa bergerak seperti biasa..."
+0000000000000,プロデューサー,"ははは
+まあ、次頑張ればいいさ","Hahaha.
+Ya, lain kali berusaha lagi saja."
+0000000000000,果穂,はい！　……くしゅん！,Iya! ...hatsyih!
+0000000000000,プロデューサー,（ん？　なんだか様子が……）,(Hm? Kok kelihatannya...)
+0000000000000,プロデューサー,"果穂、もしかして体調悪くないか？
+大丈夫か……？","Kaho, jangan-jangan badanmu tidak enak?
+Kamu baik-baik saja...?"
+0000000000000,果穂,"……え？　大丈夫ですよ？
+あたしは元気ですっ","...Eh? Aku baik-baik saja kok?
+Aku sehat."
+0000000000000,プロデューサー,（ちょっと様子がおかしいな……）,(Dia kelihatan agak aneh......)
+0000000000000,プロデューサー,"今日は事務所に寄らずに、帰った方がいいと思う
+元々、ちょっとした予定だけだったしな","Hari ini lebih baik kamu pulang saja, tidak usah mampir ke kantor.
+Lagipula rencananya cuma sedikit."
+0000000000000,果穂,えっ？　どうしてですか？,Eh? Kenapa?
+0000000000000,プロデューサー,それは……,Itu...
+select,,"熱があるんじゃないか
+と思って","Kupikir kamu mungkin
+demam"
+select,,"疲れがたまってるか
+と思って","Kupikir kamu mungkin
+kelelahan"
+select,,"マメ丸に会いに
+行きたいから","Karena aku ingin
+bertemu Mamemaru"
+0000000000000,果穂,熱、ですか？　うーん、自分ではよくわからないです,"Demam? Hmm, aku sendiri tidak tahu."
+0000000000000,果穂,プロデューサーさん、確かめてみてくださいっ,"Produser-san, tolong periksa dong."
+0000000000000,off,off,off
+0000000000000,プロデューサー,"……うん。やっぱり ちょっと熱いな
+微熱程度かもしれないが……","...Iya. Memang agak panas.
+Mungkin demam ringan..."
+0000000000000,果穂,"あたし、自分で気づかなかったのに……
+スゴいですっ、プロデューサーさん！","Aku sendiri tidak sadar...
+Hebat sekali, Produser-san!"
+0000000000000,果穂,"プロデューサーさんは、あたしのこと……
+よく見てくれてるんですね。えへへっ","Produser-san memperhatikan aku
+dengan baik ya. Ehehe."
+0000000000000,プロデューサー,"いや、もっと早く気づけたら良かったんだが……
+とにかく今日は帰ろう","Tidak, seandainya aku sadar lebih awal...
+Pokoknya hari ini pulang saja."
+0000000000000,プロデューサー,"アイドルはハードスケジュールだからな
+休める時にしっかり休んでおいたほうがいい","Jadwal idol itu padat, jadi istirahatlah
+dengan baik selagi bisa."
+0000000000000,果穂,"そっか……ヒーローだって、
+いっつも戦ってるわけじゃないですもんね！","Begitu ya... hero juga
+tidak selalu bertarung ya!"
+0000000000000,プロデューサー,"ああ。さあ、家へ帰ろう
+送っていくよ","Iya. Ayo, pulang ke rumah.
+Aku antar."
+0000000000000,果穂,"ありがとうございますっ
+じゃあ今日はゆっくり休んで……また明日、頑張りますっ","Terima kasih banyak.
+Kalau begitu hari ini aku istirahat yang cukup... besok berusaha lagi."
+0000000000000,果穂,"うーん……
+自分では、そんな感じしないですけど……","Hmm...
+Aku sendiri tidak merasa begitu sih..."
+0000000000000,プロデューサー,"最近は少しずつアイドルの仕事も増えてきたし……
+学校も毎日ちゃんと通ってるんだろう？","Belakangan pekerjaan idolmu perlahan bertambah...
+dan sekolah juga setiap hari kan?"
+0000000000000,果穂,"はい。でも、ぜんぜん大変じゃないですよ？
+お仕事も学校も、大好きですからっ","Iya. Tapi tidak berat sama sekali kok?
+Aku suka pekerjaan dan sekolah."
+0000000000000,プロデューサー,"それは何よりだ……でも疲れてるんなら
+無理はしちゃいけない","Syukurlah... tapi kalau lelah,
+jangan memaksakan diri."
+0000000000000,プロデューサー,"これからもっとアイドルとして成長できるように、
+今日はしっかり休むべきだ","Supaya bisa tumbuh lebih lagi sebagai idol,
+hari ini kamu harus istirahat dengan baik."
+0000000000000,果穂,"成長するために、休む……なるほど！
+全然思いつきませんでした！　そんな考え方もあるんですね","Istirahat supaya bisa tumbuh... begitu ya!
+Aku tidak pernah kepikiran! Ada cara berpikir seperti itu ya."
+0000000000000,果穂,プロデューサーさんはやっぱりオトナで、スゴいですね！,Produser-san memang orang dewasa yang hebat ya!
+0000000000000,プロデューサー,"そんなことはないさ
+それじゃあ今日は、もう家に帰ろうか","Tidak juga.
+Kalau begitu hari ini pulang saja ya."
+0000000000000,果穂,はい、わかりました！,"Iya, mengerti!"
+0000000000000,果穂,"プロデューサーさん！　これからもたくさん、
+あたしにアドバイスしてくださいねっ","Produser-san! Mulai sekarang tolong
+beri aku banyak saran ya."
+0000000000000,果穂,"わあっ！　本当ですか？　そういえば、
+まだ一度も会ったことなかったですね","Wah! Benarkah? Iya juga,
+kita belum pernah bertemu ya."
+0000000000000,プロデューサー,"ああ。だから果穂を送るついでに、
+マメ丸と会えたら、と思ってな","Iya. Makanya kupikir sekalian mengantarmu,
+aku bisa bertemu Mamemaru."
+0000000000000,果穂,"それはすごくうれしいんですけど……でも
+事務所でお仕事の話があったんじゃないですか？","Aku senang sekali sih... tapi
+bukannya ada pembicaraan pekerjaan di kantor?"
+0000000000000,プロデューサー,"仕事の話なら、歩きながらでもいい
+別に、事務所じゃなくてもできるさ","Pembicaraan pekerjaan sambil jalan juga bisa.
+Tidak harus di kantor."
+0000000000000,果穂,"わかりました
+じゃあ、あたしの家まで案内しますねっ","Mengerti.
+Kalau begitu aku tunjukkan jalan ke rumahku ya."
+0000000000000,プロデューサー,ああ、頼んだよ,"Iya, tolong ya."
+0000000000000,果穂,"はいっ。こうやって、プロデューサーさんと
+家まで一緒に歩くなんて……","Iya. Berjalan pulang bersama Produser-san
+seperti ini..."
+0000000000000,果穂,えへへ、なんだか新鮮で楽しいです,"Ehehe, rasanya segar dan menyenangkan."
+0000000000000,果穂,"そうだ、お父さんとかお母さんにしてもらうみたいに、
+手をつないでてもいいですか？","Oh iya, boleh pegangan tangan seperti
+kalau bersama Ayah dan Ibu?"
+0000000000000,プロデューサー,えっ？　俺は、かまわないが……,Eh? Aku tidak keberatan sih...
+0000000000000,果穂,"えへへっ！　わあっ……プロデューサーさんの手って、
+大きいんですね。なんだか落ち着きます","Ehehe! Wah... tangan Produser-san
+besar ya. Rasanya tenang."
+0000000000000,プロデューサー,"（うれしそうな笑顔だな……
+今のこの時間が、いい気分転換になるといいな）","(Senyumnya bahagia sekali...
+semoga waktu ini jadi penyegaran yang baik untuknya.)"
+info,produce_events/200900302.json,,
+Translator,Ruru,,

@@ -1,0 +1,20 @@
+id,name,text,trans
+0000000000000,プロデューサー,"いよいよ準決勝か……
+緊張してるか？","Akhirnya semifinal, ya……
+Kamu tegang?"
+6012001010010,凛世,"少しだけ……
+ですが、プロデューサーさまと、一緒なら……","Sedikit saja……
+Tetapi, kalau bersama Produser-sama……"
+0000000000000,プロデューサー,そうか……頼もしいな,"Begitu, ya…… bisa diandalkan."
+6012001010020,凛世,プロデューサーさま、あの……,"Produser-sama, anu……"
+0000000000000,プロデューサー,ん、どうしたんだ？,"Hm, ada apa?"
+6012001010030,凛世,"あの、凛世の手を、
+少しだけ……握って欲しいのです","Anu, tangan Rinze,
+saya ingin Anda menggenggamnya…… sedikit saja."
+0000000000000,プロデューサー,こうか？,Begini?
+6012001010040,凛世,"ありがとう、ございます
+……もう、大丈夫です","Terima kasih banyak.
+……Sudah, tidak apa-apa."
+6012001010050,凛世,行って参ります、プロデューサーさま,"Saya pergi dulu, Produser-sama."
+info,produce_events/601200101.json,,
+Translator,alice,,

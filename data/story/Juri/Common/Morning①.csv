@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,樹里、髪をいじってどうかしたのか？,"Juri, kamu memainkan rambut, ada apa?"
+1011001000110010,樹里,"いや、最近、髪伸びてきたんだけどさ、
+アイドルになったわけだし、髪型も考えないとなって","Nggak, akhir-akhir ini rambutku memanjang, dan
+karena sudah jadi idol, aku harus memikirkan
+gaya rambut juga."
+1011001000110020,樹里,……どうすりゃいいと思う？,...Menurutmu bagaimana?
+0000000000000,プロデューサー,樹里の髪型か……,"Gaya rambut Juri, ya..."
+select,,"短い方が、
+樹里らしいかもな","Yang pendek mungkin
+lebih khas Juri."
+select,,"今の髪型も
+似合ってるぞ？","Gaya rambutmu sekarang
+juga cocok, lho?"
+select,,"髪を伸ばしても
+良いかもな","Memanjangkan rambut
+juga mungkin bagus."
+1011001000110030,樹里,"アンタもそう思う？
+やっぱ、アタシはショートだよな","Kamu juga berpikir begitu?
+Memang aku itu rambut pendek, ya."
+1011001000110040,樹里,"じゃあ、意見は同じってことで髪はカットするよ
+相談乗ってくれて、ありがとな！","Kalau begitu pendapat kita sama, rambutku kupotong.
+Makasih sudah mau diajak konsultasi!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, kami bicara dengan seru.)"
+1011001000110050,樹里,"へへ、そうか？
+今の髪型は長すぎる気がしてたんだけどな……","Hehe, benarkah?
+Kupikir gaya rambutku sekarang terlalu panjang..."
+1011001000110060,樹里,ま、アンタがそう言うなら、しばらくこのままにしとくか,"Yah, kalau kamu bilang begitu, untuk sementara
+biar begini saja."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bicara biasa saja.)"
+1011001000110070,樹里,"はぁ？　髪を伸ばすなんてアタシには似合わねーよ
+それに動きにくそうだし……","Hah? Memanjangkan rambut tidak cocok denganku.
+Lagipula kelihatannya sulit bergerak..."
+1011001000110080,樹里,ま、まぁ、いつか試してもいいかもな……,"Y-yah, suatu hari mungkin boleh kucoba..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101100100011.json,,
+Translator,Ruru,,

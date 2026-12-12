@@ -1,0 +1,33 @@
+id,name,text,trans
+0000000000000,プロデューサー,智代子、学校の様子はどうだ？,"Chiyoko, bagaimana sekolahmu?"
+1010001001110010,智代子,楽しいですよ！　みんな優しいですし、面白いですし！,Seru kok! Semuanya baik dan lucu!
+1010001001110020,智代子,"でも私、昔からクラスの友達にからかわれやすいんです
+……どうしてなんでしょうか？","Tapi dari dulu aku gampang digoda teman sekelas.
+...Kenapa ya?"
+0000000000000,プロデューサー,そうだな……,Hmm...
+select,,好かれているからだ,Karena mereka menyukaimu.
+select,,素直だからだろう,Mungkin karena kamu jujur dan apa adanya.
+select,,親しみやすいから？,Karena kamu mudah akrab?
+1010001001110030,智代子,"えへへ、そうだったらすっごく嬉しいです！
+アイドルとしても役に立ちますよねっ","Ehehe, kalau begitu aku senang banget!
+Itu juga berguna sebagai idol ya."
+1010001001110040,智代子,"プロデューサーさんが言ってくれたみたいに、
+ポジティブに考えておくことにします！","Aku akan berpikir positif,
+seperti yang Produser-san bilang!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1010001001110050,智代子,"考えてることとか、わかりやすいんですかね……？
+顔に出ちゃう……？","Apa isi pikiranku gampang ditebak ya...?
+Kelihatan di wajahku...?"
+1010001001110060,智代子,"自分では結構しっかりしてるつもりなんですけど……
+うーん……","Padahal menurutku aku cukup bisa diandalkan, tapi...
+Hmm..."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1010001001110070,智代子,"そう言ってもらえるのは嬉しいんです、
+嬉しいんですけど……！","Senang sih dibilang begitu,
+senang, tapi...!"
+1010001001110080,智代子,"みんなお手軽にちょっかいかけすぎなのでは
+ないでしょうか……！","Jangan-jangan semua orang terlalu gampang
+menggodaku...!"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101000100111.json,,
+Translator,,,

@@ -1,0 +1,19 @@
+id,name,text,trans
+4013001000210010,夏葉,ふぅ……この緊張感は気持ちいいものね……,Fuu... ketegangan ini terasa menyenangkan ya...
+0000000000000,プロデューサー,"(堂々としていて頼もしいな……
+よし、気合を入れてやる気を高めるぞ)","(Dia percaya diri dan bisa diandalkan...\nOke, kuberi semangat biar makin termotivasi.)"
+select,,"今回も全力で
+勝ちに行こう！","Kali ini juga dengan\nsepenuh tenaga,\nayo menang!"
+select,,いい表情だ,Ekspresi yang\nbagus.
+select,,リラックスしよう,Rileks yuk.
+4013001000210020,夏葉,"ええ、プロデューサーのお陰でさらに燃えてきたわ
+結果を楽しみにしていてちょうだい！","Iya, berkat Produser aku jadi makin membara.\nNantikan hasilnya ya!"
+0000000000000,プロデューサー,(よし、いいカンジだぞ！),"(Bagus, rasanya oke nih!)"
+4013001000210030,夏葉,"そう？　……ふふっ、ありがとう
+おかげでいつも通りやれそうよ","Begitu? ...Fufu, makasih.\nBerkat itu aku bisa melakukannya seperti biasa."
+0000000000000,プロデューサー,(この様子だと、心配は無用だな),"(Kalau begini, nggak perlu khawatir.)"
+4013001000210040,夏葉,"そんなに緊張しているように見えたの？
+うーん、もっと表情に気を付けるべきかしら","Aku kelihatan segugup itu ya?\nHmm, sebaiknya aku lebih memperhatikan ekspresiku ya."
+0000000000000,プロデューサー,(夏葉にはあまり効果のないアドバイスだったか……),(Nasihat itu nggak terlalu efektif buat Natsuha ya...)
+info,produce_communication_cheers/401300100021.json,,
+Translator,,,

@@ -1,0 +1,24 @@
+id,name,text,trans
+4010001000110010,智代子,"どうしよう……！　みんな可愛いし、オーラあるし、
+個性がまぶしい……！","Gimana nih...! Semuanya imut, punya aura,
+karakternya menyilaukan...!"
+0000000000000,プロデューサー,（弱気になっているな……元気づけないと）,(Dia jadi minder... aku harus menyemangatinya.)
+select,,チョコを渡す,Berikan cokelat.
+select,,"智代子も充分
+個性がある","Kamu juga cukup berkarakter,
+Chiyoko."
+select,,そのままでいい,Apa adanya saja sudah bagus.
+4010001000110020,智代子,"これは……！　私らしく頑張れってことですよね……！
+チョコアイドル園田智代子、いつも通り行ってきます！","Ini...! Maksudnya aku harus berusaha jadi diriku ya...!
+Idol cokelat Sonoda Chiyoko, berangkat seperti biasa!"
+0000000000000,プロデューサー,（よし、ネガティブな気持ちは消えたな）,"(Bagus, perasaan negatifnya hilang.)"
+4010001000110030,智代子,"そうですよね……！　私の個性、発揮してこなきゃ
+だって、プロデューサーさんと一緒に考えてきたんですから","Iya juga ya...! Aku harus menunjukkan karakterku.
+Soalnya itu yang sudah kupikirkan bersama Produser-san."
+0000000000000,プロデューサー,（元気づけられたみたいだ）,(Kelihatannya dia jadi semangat.)
+4010001000110040,智代子,"そ、そのままで……？
+わかりました……ちょっと怖いですけど、頑張ります","A-apa adanya...?
+Baik... agak takut sih, tapi aku akan berusaha."
+0000000000000,プロデューサー,（少しは前向きになってくれた……のか……？）,(Dia jadi sedikit lebih positif... kan...?)
+info,produce_communication_cheers/401000100011.json,,
+Translator,Batsu,,

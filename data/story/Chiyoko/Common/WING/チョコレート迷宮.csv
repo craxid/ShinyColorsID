@@ -1,0 +1,167 @@
+id,name,text,trans
+0000000000000,プロデューサー,（おお、真面目に頑張ってるみたいだな）,"(Oh, kelihatannya dia berusaha dengan serius.)"
+1010001020010,智代子,……チョコ……チョコ……,...Cokelat... cokelat...
+0000000000000,プロデューサー,"（……ん？　ダンスに合わせて歌も練習してるのか……？
+振りの合間に何か……）","(...Hm? Apa dia latihan nyanyi sambil menari...?
+Di sela gerakan dia melakukan sesuatu...)"
+1010001020020,智代子,"あなたにあまーい愛を届けるよ♪
+……チョコだけに！","Aku kirim cinta yang maniiis untukmu♪
+...Soalnya cokelat!"
+0000000000000,プロデューサー,……,......
+1010001020030,智代子,"チョコアイドルは、おっチョコちょい！
+……チョコだけに！","Idol cokelat itu ceroboh cokelat!
+...Soalnya cokelat!"
+0000000000000,プロデューサー,……何やってるんだ？　智代子……,...Kamu sedang apa? Chiyoko...
+1010001020040,智代子,"あ！　プロデューサーさん！
+おはようございます！","Ah! Produser-san!
+Selamat pagi!"
+1010001020050,智代子,"今、チョコアイドルっぽいことをすぐに言えるよう、
+練習中だったんです！","Aku sedang latihan supaya bisa langsung mengucapkan
+hal khas idol cokelat!"
+0000000000000,プロデューサー,……なるほど。智代子なりに頑張っているんだな,"...Begitu ya. Kamu berusaha dengan caramu sendiri, Chiyoko."
+1010001020060,智代子,"はい！
+もっともっとチョコアイドルらしくなりたくって！","Iya!
+Aku ingin makin mirip idol cokelat!"
+1010001020070,智代子,"ぜひっ、プロデューサーさんの意見も聞かせてくださいっ
+私、次は何をしたらいいでしょうか？","Tolong dengarkan pendapat Produser-san juga.
+Berikutnya aku sebaiknya melakukan apa?"
+0000000000000,プロデューサー,"ん、俺の意見か？
+そうだな……","Hm, pendapatku ya?
+Begini..."
+select,,"チョコをたくさん
+食べないとな","Kamu harus makan
+banyak cokelat."
+select,,"チョコの知識を
+深めないとな","Kamu harus memperdalam
+pengetahuan cokelat."
+select,,"チョコとは何かを
+考えよう","Ayo pikirkan apa itu
+cokelat."
+0000000000000,プロデューサー,"チョコをたくさん
+食べないとな","Kamu harus makan
+banyak cokelat."
+1010001020080,智代子,"チョコをたくさん……ですか……
+なるほど、チョコアイドルには必要不可欠ですもんね……！","Banyak cokelat... ya...
+Begitu ya, itu wajib buat idol cokelat ya...!"
+1010001020090,智代子,"わかりました！
+やってみます！","Baik!
+Aku coba!"
+0000000000000,プロデューサー,"ああ。でも、食事のバランスには気をつけるんだぞ
+もし大変そうなら……","Iya. Tapi perhatikan keseimbangan makananmu ya.
+Kalau kelihatan berat..."
+1010001020100,智代子,"いえ、大丈夫です！
+私、チョコを買いに行ってきますね！","Nggak, aku baik-baik saja!
+Aku pergi beli cokelat dulu ya!"
+0000000000000,プロデューサー,"智代子？　今すぐじゃなくてもいいんじゃ……！
+……こうと決めたら速いな、さすが智代子","Chiyoko? Nggak harus sekarang juga...!
+...Kalau sudah memutuskan dia cepat ya, memang Chiyoko."
+1010001020110,智代子,買ってきました！,Aku sudah beli!
+0000000000000,プロデューサー,"こ、こんなに……！？
+食べきれるのか……？","Se-sebanyak ini...!?
+Bisa kamu habiskan...?"
+1010001020120,智代子,甘いものは大好きだから平気です♪,"Aku suka yang manis-manis, jadi aman♪"
+1010001020130,智代子,"ん～！
+どれも美味しくて、幸せですー……！","Hmm~!
+Semuanya enak, bahagia...!"
+0000000000000,プロデューサー,（本当に幸せそうな、いい笑顔だな）,"(Dia benar-benar kelihatan bahagia, senyum yang bagus.)"
+0000000000000,プロデューサー,写真撮って、ツイスタにあげてもいいか？,Boleh kufoto dan kuunggah ke Twesta?
+1010001020140,智代子,"あ、はい！　もちろんですっ
+よろしくお願いします！","Ah, iya! Tentu saja.
+Silakan!"
+0000000000000,プロデューサー,"智代子！　
+さっきあげた写真、結構反応もらえてるぞ！","Chiyoko! 
+Foto yang tadi kuunggah dapat banyak tanggapan lho!"
+1010001020150,智代子,"ほ、本当ですか！？
+……わぁ……！　みんな、可愛いって言ってくれてる……！","Be-benarkah!?
+...Wah...! Semua bilang aku imut...!"
+1010001020160,智代子,"えへへ、嬉しいです！　私、この調子なら
+チョコアイドルやっていけると思いますっ！","Ehehe, aku senang! Kalau begini terus
+aku rasa bisa jadi idol cokelat!"
+0000000000000,プロデューサー,"チョコの知識を
+深めないとな","Kamu harus memperdalam
+pengetahuan cokelat."
+1010001020170,智代子,"そういえば、私、食べてばっかりで
+チョコのこと全然知りませんでした……！","Kalau dipikir-pikir, aku cuma makan terus
+dan tidak tahu apa-apa soal cokelat...!"
+0000000000000,プロデューサー,"チョコを売りにするなら
+詳しくなっておくといいかもしれないな","Kalau mau menjual cokelat sebagai ciri khas,
+sebaiknya kamu paham detailnya."
+1010001020180,智代子,"そうですよね！
+チョコの本、借りてきます！","Iya juga ya!
+Aku pinjam buku cokelat dulu!"
+0000000000000,プロデューサー,今行くのか？,Kamu pergi sekarang?
+1010001020190,智代子,"はい！　善は急げですから！
+図書館、行ってきますね！","Iya! Kebaikan jangan ditunda!
+Aku ke perpustakaan dulu ya!"
+1010001020200,智代子,う～ん……,Hmm...
+0000000000000,プロデューサー,どうした？　智代子,Ada apa? Chiyoko.
+1010001020210,智代子,"さっき借りてきた本なんですけど
+結構難しくて……","Buku yang tadi kupinjam
+lumayan susah..."
+0000000000000,プロデューサー,"どれどれ……チョコの歴史、か
+なるほど、割と堅い本を借りてきたんだな","Mana coba... sejarah cokelat ya.
+Begitu ya, kamu meminjam buku yang cukup berat."
+1010001020220,智代子,"はい。普段本をたくさん読むわけじゃないので、
+なかなかの強敵です……！","Iya. Aku biasanya tidak banyak membaca buku,
+jadi ini lawan yang tangguh...!"
+1010001020230,智代子,"でも、ちょっとずつ読んで勉強します！
+すぐにチョコ知識を披露するのは難しそうですけど……","Tapi aku akan membacanya sedikit demi sedikit dan belajar!
+Sepertinya belum bisa segera memamerkan pengetahuan cokelat sih..."
+1010001020240,智代子,きちんと覚えないと意味がないですもんね！,"Kalau tidak diingat dengan benar, tidak ada artinya ya!"
+0000000000000,プロデューサー,"……せっかくなら、
+勉強しているところも発信してみたらどうだ？","...Sekalian saja,
+gimana kalau kamu bagikan juga proses belajarmu?"
+1010001020250,智代子,"あ、なるほど！
+チョコアイドル勉強中って感じですか！","Ah, begitu ya!
+Rasanya seperti idol cokelat sedang belajar ya!"
+1010001020260,智代子,"ちょっとやってみます！
+うーん……面白いチョコネタ、ためになるチョコネタ……","Aku coba sebentar!
+Hmm... fakta cokelat menarik, fakta cokelat bermanfaat..."
+1010001020270,智代子,"プロデューサーさん！
+これ、見てください！","Produser-san!
+Lihat ini!"
+0000000000000,プロデューサー,"ああ、智代子のツイスタか
+……すごいな、コメントがいっぱいじゃないか！","Iya, Twesta-mu ya, Chiyoko.
+...Hebat, komentarnya banyak sekali!"
+1010001020280,智代子,"チョコネタ、ヒットです！
+頑張ってるんだねって、たくさんの人が見てくれましたっ","Fakta cokelatnya sukses!
+Banyak orang melihat dan bilang aku sedang berusaha."
+0000000000000,プロデューサー,おお！　よかったな！,Oh! Syukurlah ya!
+1010001020290,智代子,"はい！　誰かのためになれて嬉しいです！
+もっともっと勉強して、役に立つアイドルになりますっ！","Iya! Aku senang bisa berguna bagi seseorang!
+Aku akan makin belajar dan jadi idol yang bermanfaat!"
+0000000000000,プロデューサー,"チョコとは何かを
+考えよう","Ayo pikirkan apa itu
+cokelat."
+1010001020300,智代子,"ちょ、チョコとは何か……ですか？
+……ああ、哲学ってヤツですね！","A-apa itu cokelat... ya?
+...Ah, itu yang namanya filsafat ya!"
+1010001020310,智代子,う～ん……チョコとは……,Hmm... cokelat itu...
+1010001020320,智代子,チョコ……甘いあなたは魅惑的……,Cokelat... kemanisanmu memikat...
+0000000000000,プロデューサー,ち、智代子……？,Ch-Chiyoko...?
+1010001020330,智代子,"……あ！　すみません
+ちょっと脱線しちゃいました","...Ah! Maaf.
+Aku agak melantur."
+0000000000000,プロデューサー,"いや、俺も抽象的すぎたかもしれない……
+もっとじっくり考える必要があるのかもな","Nggak, mungkin aku juga terlalu abstrak...
+Mungkin kita perlu memikirkannya lebih dalam."
+1010001020340,智代子,"難しいですもんね……
+……とろけて美味しい茶色の宝石……？","Susah ya...
+...Permata cokelat yang meleleh dan enak...?"
+1010001020350,智代子,"……思いついたことから
+ツイスタにアップしてみようかな……？","...Apa yang terpikir kuunggah
+ke Twesta saja kali ya...?"
+1010001020360,智代子,"プロデューサーさん！　見てください！
+ツイスタで反応もらえちゃいました！","Produser-san! Lihat!
+Aku dapat tanggapan di Twesta!"
+0000000000000,プロデューサー,"本当か！？　よかったじゃないか！
+って、これ……チョコポエム面白いですね！　って……","Benarkah!? Bagus dong!
+Eh, ini... 'Puisi cokelatnya lucu ya!' katanya..."
+1010001020370,智代子,"なんだか予想外でしたが、
+注目してもらえて嬉しいです！","Agak di luar dugaan,
+tapi aku senang dapat perhatian!"
+1010001020380,智代子,"本当は、ポエマーじゃなくてチョコアイドルですけど……
+ちゃんと知ってもらえるように、これから頑張ります！","Padahal aku idol cokelat, bukan penyair...
+Aku akan berusaha supaya orang benar-benar mengenalku!"
+info,produce_events/101000102.json,,
+Translator,Tamanegi Sensei,,

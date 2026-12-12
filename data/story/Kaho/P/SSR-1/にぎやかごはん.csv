@@ -1,0 +1,169 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──で、来週のロケの段取りはこんな感じだ
+ここまでで、わからないことはないか？","──Jadi, persiapan syuting lokasi minggu depan seperti ini.
+Sampai sini ada yang tidak dimengerti?"
+2009004020010,果穂,"………………
+……あっ、はい！　大丈夫ですっ","………………
+...Ah, iya! Tidak apa-apa."
+0000000000000,プロデューサー,"ん……？　果穂、どうかしたのか？
+もしかして、具合が悪いとか……？","Hm...? Kaho, ada apa?
+Jangan-jangan kamu tidak enak badan...?"
+2009004020020,果穂,えっと、あの……,"Anu, itu..."
+0000000000000,プロデューサー,"無理はしない方がいい
+今日はここまでにして、もう帰ろうか？","Lebih baik jangan memaksakan diri.
+Hari ini sampai sini saja, kita pulang?"
+2009004020030,果穂,ちがうんです、その……,"Bukan begitu, itu..."
+2009004020040,果穂,……おなかが空いちゃったんですっ！,...Aku lapar!
+2009004020050,果穂,"でも、なかなか言い出せなくて……
+ごめんなさい……","Tapi aku sulit mengatakannya...
+Maaf..."
+0000000000000,プロデューサー,あ……そうか、もうこんな時間か……,"Ah... begitu ya, sudah jam segini ya..."
+0000000000000,プロデューサー,"気づかなくてごめん
+そろそろ昼ごはんを食べようか","Maaf aku tidak sadar.
+Kita makan siang sekarang?"
+2009004020060,果穂,"わあ、いいんですかっ！？
+えへへ、どれにしようかな～","Wah, boleh!?
+Ehehe, pilih yang mana ya~"
+0000000000000,プロデューサー,ああ……ファミレスはメニューが多いから悩むよなあ,"Iya... menu restoran keluarga banyak, jadi bingung ya."
+2009004020070,果穂,はいっ！　あたし、いっつも悩んじゃいます,Iya! Aku selalu bingung.
+2009004020080,果穂,"どれもスゴく美味しそうに見えます……
+おなかが空いてるからでしょうか？","Semuanya kelihatan enak sekali...
+Apa karena aku lapar ya?"
+0000000000000,プロデューサー,ははっ。そうかもな,Haha. Mungkin saja.
+0000000000000,プロデューサー,"ゆっくりメニュー見て
+果穂が１番食べたいものを選べばいいよ","Lihat menunya pelan-pelan,
+pilih yang paling ingin kamu makan saja."
+2009004020090,果穂,"はいっ。じゃあ……えっとえっと、
+これ、かなぁ……あ、でも、これもこれもいいなぁ……","Iya. Kalau begitu... anu, anu,
+ini kali ya... ah, tapi ini dan ini juga bagus..."
+2009004020100,果穂,"プロデューサーさんっ。この３つの中なら
+どれが１番いいと思いますか？","Produser-san. Dari tiga ini,
+menurutmu mana yang paling bagus?"
+0000000000000,プロデューサー,ん？　そうだな……,Hm? Begitu ya...
+select,,カレーかな,Kari kali ya
+select,,ドリアは？,Doria bagaimana?
+select,,ハンバーグ、いいな,"Hamburg, bagus tuh"
+0000000000000,プロデューサー,"あ、でもこれはちょっと……
+果穂には早いかもしれないな","Ah, tapi ini agak...
+Mungkin terlalu dini untukmu, Kaho."
+2009004020110,果穂,"あたしには早い……
+プロデューサーさん、それってどういうことですか？","Terlalu dini untukku...
+Produser-san, maksudnya apa?"
+0000000000000,プロデューサー,"そうだな……
+大人の味、ってことかな","Begitu ya...
+Rasa orang dewasa, mungkin."
+2009004020120,果穂,"大人の味ですか！？
+あたし、大人のカレー、食べてみたいですっ！","Rasa orang dewasa!?
+Aku ingin coba makan kari orang dewasa!"
+2009004020130,果穂,"わあっ！　あたし、給食のカレーが大好きなんですけど……
+このカレーも美味しそうです！","Wah! Aku suka kari makan siang sekolah sih...
+tapi kari ini juga kelihatan enak!"
+2009004020140,果穂,"いただきますっ
+……っ！？","Selamat makan.
+...!?"
+0000000000000,プロデューサー,（あ……もしかして……）,(Ah... jangan-jangan...)
+2009004020150,果穂,"か……からいですー……
+し、舌がヒリヒリしますっ……","Pe... pedas...
+Li-lidahku perih..."
+2009004020160,果穂,"大人の味……やっぱり、あたしには無理でした……
+給食のと……全然ちがいます……","Rasa orang dewasa... ternyata aku tidak sanggup...
+Beda sekali dengan kari sekolah..."
+0000000000000,プロデューサー,とりあえず水飲んで……,Minum air dulu...
+2009004020170,果穂,"はっはい……
+……ふうー","I-iya...
+...Fuh."
+0000000000000,プロデューサー,"果穂、俺が頼んだナポリタンと交換するか？
+まだ手をつけてないから……","Kaho, mau tukar dengan Napolitan pesananku?
+Belum kusentuh kok..."
+2009004020180,果穂,え……でも……,Eh... tapi...
+0000000000000,プロデューサー,"いいよ、カレーも好きだから
+無理に食べる方がよくないだろ？","Tidak apa-apa, aku juga suka kari.
+Memaksakan makan malah tidak baik kan?"
+2009004020190,果穂,"ありがとうございますっ……！
+あ、美味しい！","Terima kasih banyak...!
+Ah, enak!"
+0000000000000,プロデューサー,"うん、良かった
+……お、カレーも美味いな","Iya, syukurlah.
+...Oh, karinya juga enak."
+2009004020200,果穂,"本当ですかっ！？　あたしにはあんなにからかったのに……
+やっぱり大人ってスゴいです！","Benarkah!? Padahal untukku pedas sekali...
+Orang dewasa memang hebat!"
+2009004020210,果穂,"はい、このドリア、チーズがいっぱいのってて……
+スゴく美味しそうですっ！　あたし、これにします！","Iya, doria ini kejunya banyak...
+kelihatan enak sekali! Aku pilih ini!"
+0000000000000,プロデューサー,おお、グツグツしてるな……,"Wah, mendidih ya..."
+2009004020220,果穂,"……はいっ。スゴく熱そうですっ……！
+ゆっくり食べます！","...Iya. Kelihatan panas sekali...!
+Aku makan pelan-pelan!"
+0000000000000,プロデューサー,そうだな、やけどしないように気を付けて,"Iya, hati-hati jangan sampai terbakar."
+2009004020230,果穂,"はいっ……
+ふうー……ふうー……","Iya...
+Fuh... fuh..."
+2009004020240,果穂,"はむっ……
+あっ……あついれすっ……！","Hap...
+Ah... panash...!"
+0000000000000,プロデューサー,"だ、大丈夫か！？　えーっと……
+そうだ。店員さんに取り皿を持ってきてもらおう","Ka-kamu baik-baik saja!? Anu...
+Oh iya. Minta piring kecil ke pelayan saja."
+2009004020250,果穂,…………？,…………?
+0000000000000,プロデューサー,"皿にドリアをちょっとのせておくと、
+早く冷めるんだよ","Kalau doria ditaruh sedikit di piring,
+cepet dingin lho."
+2009004020260,果穂,"なるほど……そんなことすぐ思いつくなんて
+プロデューサーさんはやっぱりスゴいです！","Begitu ya... bisa langsung kepikiran begitu,
+Produser-san memang hebat!"
+2009004020270,果穂,"……ごちそうさまでしたっ！
+ドリア、スッゴく美味しかったです！","...Terima kasih makanannya!
+Dorianya enak sekali!"
+0000000000000,プロデューサー,"おお、良かったな
+……そうだ、デザートは食べるか？","Oh, syukurlah.
+...Oh iya, mau makan pencuci mulut?"
+2009004020280,果穂,"えっ？
+いいんですか？","Eh?
+Boleh?"
+0000000000000,プロデューサー,"ああ
+美味そうなケーキやパフェがあるからな","Iya.
+Ada kue dan parfait yang kelihatan enak."
+2009004020290,果穂,"プロデューサーさん……
+ありがとうございますっ！","Produser-san...
+terima kasih banyak!"
+2009004020300,果穂,"あたしも美味しそうだなって思ってましたっ！
+これにしますっ！","Aku juga merasa itu kelihatan enak!
+Aku pilih ini!"
+2009004020310,果穂,"いただきますっ……
+わあっ……とっても美味しいですっ！","Selamat makan...
+wah... enak sekali!"
+0000000000000,プロデューサー,"ははっそうか
+分厚くて食べ応えもありそうだな","Haha, begitu ya.
+Tebal dan mengenyangkan ya."
+2009004020320,果穂,"はいっ……
+…………","Iya...
+…………"
+0000000000000,プロデューサー,あれ、どうかしたのか？,"Lho, ada apa?"
+2009004020330,果穂,"あ……前に、お母さんのお手伝いで
+ハンバーグを作った時のこと思い出してましたっ","Ah... aku teringat waktu membantu Ibu
+membuat hamburg dulu."
+2009004020340,果穂,"お店のハンバーグって……
+どうしてこんなにきれいな形をしてるんでしょう？","Hamburg di toko...
+kenapa bentuknya rapi sekali ya?"
+2009004020350,果穂,あたしが丸めた時は変な形になっちゃって……,"Waktu aku membulatkannya, bentuknya jadi aneh..."
+0000000000000,プロデューサー,"そうか……
+味はどうだったんだ？","Begitu ya...
+Rasanya bagaimana?"
+2009004020360,果穂,"あ、美味しかったですっ。でも、形がやっぱり気になって
+……こんなふうに、きれいに作れたらいいのになぁ","Ah, enak kok. Tapi bentuknya tetap kepikiran.
+...Seandainya aku bisa membuat serapi ini."
+0000000000000,プロデューサー,"……これからもたくさんお手伝いしていけば
+きっと上手になれるさ","...Kalau terus sering membantu,
+kamu pasti jadi mahir."
+0000000000000,プロデューサー,"何度も練習して上手になったこと
+果穂にはたくさんあるだろう？","Ada banyak hal yang kamu jadi mahir
+setelah berlatih berkali-kali kan?"
+2009004020370,果穂,"あ、そういえば……いっぱいありました！
+プロデューサーさん、ありがとうございますっ！","Ah, iya juga... banyak!
+Produser-san, terima kasih banyak!"
+2009004020380,果穂,"あたし、もっともっとお手伝いして
+上手にハンバーグ、作れるようになりますっ！","Aku akan lebih banyak membantu
+supaya bisa membuat hamburg dengan bagus!"
+info,produce_events/200900402.json,,
+Translator,W0ps (edited by meri),,

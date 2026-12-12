@@ -1,0 +1,26 @@
+id,name,text,trans
+1013001001410010,夏葉,……うーん……,...Hmm...
+0000000000000,プロデューサー,ん？　夏葉、なんでそんなに俺を見てるんだ？,"Hm? Natsuha, kenapa kamu menatapku segitunya?"
+1013001001410020,夏葉,"プロデューサー
+良かったら私にコーディネートさせてくれない？","Produser,\nkalau boleh, biar aku yang memadukan pakaianmu ya?"
+0000000000000,プロデューサー,（夏葉はそういうの得意そうだな……）,(Natsuha kelihatannya jago soal begituan...)
+select,,"夏葉先生！
+お願いします！",Guru Natsuha!\nMohon bantuannya!
+select,,高い物は買えないぞ,Aku nggak bisa\nbeli yang mahal lho.
+select,,"いつもはスーツしか
+着ないからなあ",Soalnya aku biasanya\ncuma pakai jas sih.
+1013001001410030,夏葉,"ふふっ、まかせなさい♪
+友達にもよくやってあげるのよ","Fufu, serahkan padaku♪\nAku juga sering melakukannya buat teman-teman."
+1013001001410040,夏葉,"さて、プロデューサーには何が似合うかしら……？
+わくわくしてきたわ！","Nah, apa yang cocok buat Produser ya...?\nJadi bersemangat nih!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1013001001410050,夏葉,ええ、分かっているわ、そこは心配しないで,"Iya, aku paham, soal itu jangan khawatir."
+1013001001410060,夏葉,"高い物だけを使うんじゃなくて、
+身の丈にあったコーディネートをしなくちゃ意味ないもの！","Bukan cuma memakai barang mahal,\nkalau nggak memadukan sesuai kemampuan nggak ada artinya!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja sih.)"
+1013001001410070,夏葉,"確かにそうだけど……
+少しはファッションにも興味を持った方がいいわよ？",Memang sih...\nTapi sebaiknya kamu sedikit tertarik sama fashion lho?
+1013001001410080,夏葉,あのね、おしゃれっていうのは……,"Dengar ya, yang namanya bergaya itu..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang yang lain...)
+info,produce_communications/101300100141.json,,
+Translator,,,

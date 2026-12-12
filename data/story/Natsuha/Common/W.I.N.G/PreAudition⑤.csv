@@ -1,0 +1,19 @@
+id,name,text,trans
+4013001000220010,夏葉,"いち、にっ……と……あら、表情が硬いわよ？
+私のこと、心配してくれてるのかしら？","Satu, dua... dan... wah, ekspresimu kaku lho?\nKamu mengkhawatirkanku ya?"
+0000000000000,プロデューサー,(夏葉は余裕そうだな……どう答えよう……),(Natsuha kelihatannya santai banget... gimana jawabnya...)
+select,,夏葉なら心配ない,Kalau Natsuha\nnggak perlu khawatir.
+select,,"いつだって
+心配はしてるさ",Aku selalu\nmengkhawatirkanmu kok.
+select,,油断大敵だ,Jangan lengah.
+4013001000220020,夏葉,"ふふっ、ありがとう
+必ずその期待に応えるわ！","Fufu, makasih.\nAku pasti akan memenuhi harapan itu!"
+0000000000000,プロデューサー,(夏葉から、確かな自信を感じるな),(Aku merasakan kepercayaan diri yang pasti dari Natsuha.)
+4013001000220030,夏葉,"私ってそんなに信頼されてない？　……なんてね
+それもアナタの仕事だもの、分かっているわ","Aku nggak dipercaya segitunya ya? ...Bercanda kok.\nItu juga pekerjaanmu, aku paham."
+0000000000000,プロデューサー,(夏葉の返事からも余裕がうかがえるな……),(Dari jawaban Natsuha juga terasa santainya...)
+4013001000220040,夏葉,"分かっているわ
+いつだって、全力を尽くすだけよ","Aku paham kok.\nKapan pun, aku cuma akan berusaha sepenuh tenaga."
+0000000000000,プロデューサー,(聞くまでもないことだったな……),(Itu hal yang nggak perlu ditanyakan ya...)
+info,produce_communication_cheers/401300100022.json,,
+Translator,,,

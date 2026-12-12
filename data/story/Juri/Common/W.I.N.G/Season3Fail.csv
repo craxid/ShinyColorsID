@@ -1,0 +1,31 @@
+id,name,text,trans
+7902001060010,社長,"やはりここまで来ると、
+乗り越えるべき壁も高かったな……","Sampai sejauh ini, dinding yang harus dilewati\nmemang tinggi juga ya..."
+7901001060010,はづき,"結果は残念でしたけど……
+おふたりは立派にやってましたよ！","Hasilnya memang mengecewakan, tapi...\nkalian berdua sudah melakukannya dengan sangat baik!"
+7901001060020,はづき,"ここまで来れただけでも、
+胸を張って誇れることだと私は思います","Menurut saya, bisa sampai sejauh ini saja sudah\nsesuatu yang patut dibanggakan dengan kepala tegak."
+7902001060020,社長,"ああ、良い活躍だった
+それはたしかだ","Iya, penampilannya bagus.\nItu memang benar."
+0000000000000,プロデューサー,"……俺もそう思います
+彼女はよくやってくれました",...Saya juga berpikir begitu.\nDia sudah berjuang dengan sangat baik.
+7901001060030,はづき,"その言葉を、彼女に直接
+言ってあげましょう？",Bagaimana kalau Anda mengatakan itu langsung\nkepadanya?
+0000000000000,プロデューサー,……はい,...Baik.
+0000000000000,プロデューサー,"『W.I.N.G.』の三次審査だが……
+落選だった",Soal seleksi ketiga W.I.N.G....\nkamu tidak lolos.
+7011001060010,樹里,……そっか,...Begitu ya.
+0000000000000,プロデューサー,"なあ、樹里……
+今回は残念な結果だったかもしれないが……","Hei, Juri...\nHasil kali ini mungkin mengecewakan, tapi..."
+7011001060020,樹里,"……そんな心配しなくても大丈夫だ
+アタシのアイドル活動はまだ終わったわけじゃね－からな","...Nggak usah sekhawatir itu, aku baik-baik saja.\nAktivitas idolku belum berakhir, kok."
+7011001060030,樹里,"これからもひたすら練習して、
+上を目指してやるっ",Mulai sekarang aku akan terus berlatih\ndan membidik posisi yang lebih tinggi!
+0000000000000,プロデューサー,"ああ、俺も全力でサポ－トする
+一緒に頑張ろう！","Iya, aku juga akan mendukungmu habis-habisan.\nAyo berjuang bersama!"
+7011001060040,樹里,"へへ……
+アンタみて－にここまで支えてくれるヤツも珍し－な",Hehe...\nJarang ada orang yang mendukungku sampai sejauh ini kayak kamu.
+7011001060050,樹里,……その……あれだ,...Itu... anu.
+7011001060060,樹里,あっ、ありがと……な,Ma-makasih... ya.
+info,produce_events/701100106.json,,
+Translator,Enzo and Mondo,,

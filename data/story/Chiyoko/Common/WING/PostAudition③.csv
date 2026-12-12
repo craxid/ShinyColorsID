@@ -1,0 +1,22 @@
+id,name,text,trans
+5010001000210010,智代子,"プロデューサーさん、ただいまです！
+私やりましたっ！　合格しましたよっ！","Produser-san, aku kembali!
+Aku berhasil! Aku lulus!"
+0000000000000,プロデューサー,"よく頑張ったな。おめでとう、智代子
+本番もこの調子でいこう","Kamu sudah berusaha keras. Selamat, Chiyoko.
+Ayo pertahankan semangat ini untuk penampilan nanti."
+5010001000210020,智代子,"はい！　チョコアイドルの名に恥じない、
+甘くて幸せなステージにできるよう、頑張ります！","Iya! Aku akan berusaha membuat panggung yang manis dan membahagiakan,
+yang tidak memalukan nama idol cokelat!"
+5010001000210030,智代子,"そしたらきっと、みんな楽しんでくれますよね……！
+見てくれた人たち、喜んでくれますよね……！","Kalau begitu semua pasti senang ya...!
+Orang yang menonton pasti gembira ya...!"
+0000000000000,プロデューサー,"もちろんだ。智代子ならそういうステージが作れるよ
+自信を持っていこうな","Tentu saja. Kamu pasti bisa membuat panggung seperti itu, Chiyoko.
+Percaya dirilah."
+5010001000210040,智代子,えへへ。応援、ありがとうございます,Ehehe. Terima kasih dukungannya.
+5010001000210050,智代子,"──見ててくださいね！　チョコアイドル園田智代子、
+全力以上で頑張っちゃいますから！","──Lihat aku ya! Idol cokelat Sonoda Chiyoko
+akan berusaha melebihi kemampuan penuhku!"
+info,produce_communication_auditions/501000100021.json,,
+Translator,,,

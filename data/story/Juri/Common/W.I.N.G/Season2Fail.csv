@@ -1,0 +1,43 @@
+id,name,text,trans
+7901001040010,はづき,"残念ですね……。一次審査を突破できたんですし、
+この調子で、と思ったんですけど","Sayang, ya... Padahal dia bisa melewati seleksi
+pertama, saya pikir akan lanjut seperti itu."
+7901001040020,はづき,現実は、なかなか厳しいですね……,"Kenyataan memang cukup keras, ya..."
+7902001040010,社長,"しかし、新人アイドルと新人プロデューサーにしては、
+悪くない結果だった","Namun untuk idol baru dan produser baru,
+hasilnya tidak buruk."
+0000000000000,プロデューサー,"でも、まだまだ先にも行けたと思うんです
+俺にもっと力があれば……！","Tapi menurut saya kami bisa pergi lebih jauh.
+Kalau saya punya lebih banyak kekuatan...!"
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Aku menilai kalian, tapi aku tidak ingin dengar keluhan."
+7902001040030,社長,"力が足りないのなら、彼女とともに
+これから成長していけばいいだけのことだ","Kalau kekuatanmu kurang, kamu cukup tumbuh
+bersamanya mulai sekarang."
+0000000000000,プロデューサー,"……そうですね
+彼女に、会いに行ってきます","...Betul.
+Saya akan menemuinya."
+7902001040040,社長,ああ、行ってこい,"Iya, pergilah."
+0000000000000,プロデューサー,樹里、二次審査は通過できなかった……,"Juri, kamu tidak lolos seleksi kedua..."
+7011001040010,樹里,そっか……,Begitu...
+0000000000000,プロデューサー,"……すまない
+全部、俺の力が足りなかったせいだ","...Maaf.
+Semuanya karena kekuatanku kurang."
+7011001040020,樹里,"……アンタのせいじゃね－よ
+アタシの力が足りなかったんだ","...Bukan salahmu.
+Kekuatanku yang kurang."
+7011001040030,樹里,"それに……アタシがアイドルとしての目標を作れたのは
+アンタのおかげなんだ。簡単に頭を下げんじゃね－よ","Lagipula... aku bisa membuat target sebagai idol
+berkat kamu. Jangan mudah menundukkan kepala."
+0000000000000,プロデューサー,樹里……,Juri...
+7011001040040,樹里,"それより、アタシが上に行くまで
+アンタには付き合ってもらうからな","Daripada itu, sampai aku naik ke atas,
+kamu harus menemaniku."
+0000000000000,プロデューサー,ああ、もちろんだ……！,"Iya, tentu...!"
+0000000000000,プロデューサー,"それにしても、目標を見つけてから
+樹里はキラキラしてるな","Meski begitu, sejak menemukan target,
+Juri berkilau."
+7011001040050,樹里,"な……う、うっせ－よ！
+ほら、いいから反省会するぞ！","A-apa... b-berisik!
+Ayo, rapat evaluasi!"
+info,produce_events/701100104.json,,
+Translator,Enzo and Mondo,,

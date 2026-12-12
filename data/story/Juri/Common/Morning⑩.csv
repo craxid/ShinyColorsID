@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,なんだか楽しそうだな、樹里,"Kamu kelihatan senang, Juri."
+1011001001010010,樹里,"それがさ、ユニットのメンバーで軽くスポーツでもしよーぜ
+って話になってるんだよな","Itu, anggota unit membicarakan ayo olahraga ringan."
+1011001001010020,樹里,"プロデューサーがやるとしたら、
+どんなスポーツがいいと思う？","Kalau Produser melakukannya,
+olahraga apa yang bagus menurutmu?"
+0000000000000,プロデューサー,そうだな、スポーツだったら……,"Begitu, kalau olahraga..."
+select,,フットサル,Futsal.
+select,,卓球,Tenis meja.
+select,,将棋,Shogi.
+1011001001010030,樹里,"いいな！　フットサルなら激しく勝負しても楽しいけど、
+軽く遊んだりもできるし","Bagus! Futsal seru meski bertanding sengit,
+bisa juga main santai."
+1011001001010040,樹里,"なあ、アンタも一緒にやらねーか？
+一緒にいい汗流そうぜ！","Hei, kamu ikut juga?
+Ayo berkeringat bareng!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, kami bicara dengan seru.)"
+1011001001010050,樹里,"おっ、いいな
+卓球は駆け引きが楽しいスポーツだよな","Oh, bagus.
+Tenis meja olahraga yang strateginya seru."
+1011001001010060,樹里,"あー、でもアタシの場合、
+熱くなりすぎるかもしれねーな","Ah, tapi kalau aku,
+mungkin terlalu bersemangat."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bicara biasa saja.)"
+1011001001010070,樹里,"将棋？
+……あれも一種のスポーツなのか？","Shogi?
+...Itu juga sejenis olahraga?"
+1011001001010080,樹里,"でも、頭を使うのも悪くねーけど、
+皆では楽しめないんじゃねーか……？","Tapi memakai otak juga tidak buruk,
+namun tidak bisa dinikmati bareng semuanya, kan...?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101100100101.json,,
+Translator,Enzo and Mondo,,

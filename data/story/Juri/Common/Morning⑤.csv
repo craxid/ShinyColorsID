@@ -1,0 +1,33 @@
+id,name,text,trans
+0000000000000,プロデューサー,"樹里、スマホの画面をジッと見て……
+どうかしたのか？","Juri, kamu menatap layar ponsel...
+Ada apa?"
+1011001000510010,樹里,"あ、プロデューサー
+ケータイの設定変えてーんだけどよ、よくわかんねーんだよ","Ah, Produser.
+Aku ingin mengubah pengaturan ponsel, tapi tidak paham."
+1011001000510020,樹里,ワリーんだけど、何とかしてくんねぇか？,"Maaf, bisa tolong lakukan sesuatu?"
+0000000000000,プロデューサー,（樹里はとても困っているみたいだ）,(Juri kelihatan sangat kesulitan.)
+select,,"任せとけ、
+機械は得意だ","Serahkan padaku,
+aku jago mesin."
+select,,"壁紙は
+俺の写真でいいか？","Wallpaper-nya
+fotoku saja boleh?"
+select,,"説明書を見ながら
+やってみれば？","Coba lakukan sambil
+lihat buku manual?"
+1011001000510030,樹里,お、サンキュ！　アタシ機械はよくわかんなくてさ……,"Oh, makasih! Aku tidak paham mesin..."
+1011001000510040,樹里,へへ、アンタって意外に頼りになるよな,"Hehe, kamu ternyata bisa diandalkan."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, kami bicara dengan seru.)"
+1011001000510050,樹里,"はあ？
+朝から冗談キツいぜプロデューサー","Hah?
+Candaanmu pagi-pagi kejam, Produser."
+1011001000510060,樹里,"あっ
+でも、壁紙変更のやり方は教えてくれるか？","Ah.
+Tapi cara mengubah wallpaper bisa kamu ajari?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bicara biasa saja.)"
+1011001000510070,樹里,説明書なんて持って来てねーよ,Buku manual tidak kubawa.
+1011001000510080,樹里,はぁ、他の子にでも聞いてみるか……,"Hah, coba tanya anak lain saja..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101100100051.json,,
+Translator,Ruru,,

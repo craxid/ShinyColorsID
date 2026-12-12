@@ -1,0 +1,18 @@
+id,name,text,trans
+4009001000110010,果穂,"わぁ……っ！　ステージの見えないところって
+こんなふうになってるんですねー。思ってたより広いです","Wah……! Bagian panggung yang tidak terlihat
+seperti ini, ya. Lebih luas dari bayanganku."
+0000000000000,プロデューサー,（見慣れない舞台袖に、落ち着かないみたいだな……）,"(Di sayap panggung yang asing, dia kelihatan gelisah……)"
+select,,楽しんでいこう,Ayo bersenang-senang.
+select,,いつも通りやろう,Lakukan seperti biasanya.
+select,,落ち着いていこう,Ayo tenang.
+4009001000110020,果穂,はいっ！　張り切って行ってきますっ！,Iya! Aku berangkat dengan semangat!
+0000000000000,プロデューサー,（よし。やる気満々だな……！）,(Bagus. Penuh semangat……!)
+4009001000110030,果穂,そうですね……いつも通りやれば、大丈夫ですよねっ！,"Iya juga…… kalau seperti biasanya, tidak apa-apa, kan!"
+0000000000000,プロデューサー,（少し安心したみたいだな）,(Sepertinya dia agak tenang.)
+4009001000110040,果穂,"あっ、ごめんなさいっ！
+も、もう少し落ち着きますっ！","Ah, maaf!
+A-aku akan sedikit lebih tenang!"
+0000000000000,プロデューサー,（逆に焦らせてしまったか……？）,(Malah membuatnya panik……?)
+info,produce_communication_cheers/400900100011.json,,
+Translator,,,

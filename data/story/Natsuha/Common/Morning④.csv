@@ -1,0 +1,24 @@
+id,name,text,trans
+1013001000410010,夏葉,"あら、プロデューサー
+……考え事？","Wah, Produser.\n...Lagi mikirin sesuatu?"
+0000000000000,プロデューサー,"おはよう、夏葉
+今度の休みの日は何をしようかと思って","Selamat pagi, Natsuha.\nAku lagi mikir mau ngapain di hari libur berikutnya."
+1013001000410020,夏葉,することがないなら、トレーニングでもしなさい？,"Kalau nggak ada yang dilakukan, latihan aja gimana?"
+0000000000000,プロデューサー,そうだな……,Iya juga ya...
+select,,何をすればいい？,Sebaiknya\nngapain?
+select,,やってみるか！,Coba deh!
+select,,俺にできるかな,Kira-kira aku\nbisa nggak ya.
+1013001000410030,夏葉,"まずは、ランニングね！
+全身を使う運動は欠かせないわ！","Pertama-tama, lari!\nOlahraga yang memakai seluruh tubuh itu penting!"
+1013001000410040,夏葉,"ジムに通うのもいいとは思うんだけど
+時間を考えれば……いえ、やっぱり……","Ke gym juga bagus sih menurutku,\ntapi kalau mempertimbangkan waktu... nggak, tetap saja..."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1013001000410050,夏葉,"気持ちのいい返事ね
+その意気よ！",Jawaban yang menyenangkan.\nSemangat itu yang penting!
+1013001000410060,夏葉,やる前からあれこれ考えていたって、仕方ないものね,Mikirin macam-macam sebelum mulai juga percuma kan.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja sih.)"
+1013001000410070,夏葉,そういうことは、考えてもどうにもならないわ,"Hal seperti itu, dipikirkan pun nggak akan berubah."
+1013001000410080,夏葉,プロデューサーがやりたいかやりたくないか、よ,Soalnya ini soal Produser mau melakukannya atau tidak.
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang yang lain...)
+info,produce_communications/101300100041.json,,
+Translator,,,

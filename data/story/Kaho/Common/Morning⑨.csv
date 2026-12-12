@@ -1,0 +1,34 @@
+id,name,text,trans
+1009001000910010,果穂,プロデューサーさん、相談があるんです,"Produser-san, aku mau konsultasi."
+0000000000000,プロデューサー,どうしたんだ、果穂,"Ada apa, Kaho?"
+1009001000910020,果穂,"あたし、牛乳がどうしても苦手なんです……
+強くなるために、飲まなくちゃって思うんですけど……","Aku benar-benar tidak suka susu……
+Padahal kupikir harus minum supaya kuat……"
+0000000000000,プロデューサー,そうか、牛乳が苦手か……,"Begitu, kamu tidak suka susu……"
+select,,果物を入れてみよう,Coba masukkan buah.
+select,,"高級な牛乳を
+飲んでみよう","Coba minum
+susu premium."
+select,,"牛乳の
+代わりになるものを
+探そう","Cari pengganti
+susu."
+1009001000910030,果穂,"果物を牛乳に……
+わぁっ！　それなら美味しく飲めそうです！","Buah ke dalam susu……
+Wah! Kalau begitu sepertinya enak diminum!"
+1009001000910040,果穂,"やっぱりプロデューサーさんはスゴいです！
+あたし、いろいろ試してみますっ！","Produser-san memang hebat!
+Aku coba macam-macam!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1009001000910050,果穂,"高級……
+高いものだと、やっぱり美味しいんでしょうか？","Premium……
+Kalau mahal, memang lebih enak, ya?"
+1009001000910060,果穂,今度、探して飲んでみますっ,Nanti aku cari dan coba minum.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan biasa saja.)"
+1009001000910070,果穂,そっか、栄養が一緒なら大丈夫ですよね！,"Oh, kalau nutrisinya sama, tidak apa-apa, kan!"
+1009001000910080,果穂,"んー、でも苦手なものは
+克服したいなって思います","Hmm, tapi aku ingin mengatasi
+hal yang tidak kusuka."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/100900100091.json,,
+Translator,Maribel,,

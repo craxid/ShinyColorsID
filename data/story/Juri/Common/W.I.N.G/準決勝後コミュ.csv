@@ -1,0 +1,19 @@
+id,name,text,trans
+6011001030010,樹里,"よし、勝ったぞ、プロデュ－サ－！
+ちゃんと見ててくれたよな？","Baik, aku menang, Produser!\nKamu melihatnya baik-baik, kan?"
+0000000000000,プロデューサー,"ああ、しっかり見てたぞ
+いいパフォ－マンスだった、本当に","Iya, aku melihatnya dengan saksama.\nPenampilan yang bagus, sungguh."
+0000000000000,プロデューサー,"ステ－ジに出る前は緊張してるように見えたけど、
+それもまったく感じなかったぞ","Sebelum naik panggung kamu terlihat tegang, tapi\nsetelahnya sama sekali nggak terasa, lho."
+6011001030020,樹里,"最初は客席のファンに圧倒されちまったけど、
+歌ってる内に段々テンションが上がってきたんだ","Awalnya aku kewalahan oleh penggemar di tribun, tapi\nselama bernyanyi semangatku makin naik."
+6011001030030,樹里,"それで、いつの間にか緊張もなくなってて、
+楽しんでやれた気がするんだよ","Terus tanpa sadar keteganganku hilang,\ndan rasanya aku bisa menikmatinya."
+0000000000000,プロデューサー,"なるほどな。緊張しなかったお陰で、
+いつもの格好いい樹里が出せてたと思う","Begitu ya. Berkat nggak tegang,\nJuri yang keren seperti biasanya bisa keluar, menurutku."
+0000000000000,プロデューサー,"でも、まだ安心できないぞ
+後ひとつ、最後に残ってるからな","Tapi kita belum bisa santai, lho.\nMasih ada satu yang terakhir."
+6011001030040,樹里,"ああ、次は決勝だ
+ここまで来たからには、ぜって－勝つ！","Iya, berikutnya final.\nSudah sampai sejauh ini, pasti akan kumenangkan!"
+info,produce_events/601100103.json,,
+Translator,Enzo and Mondo,,

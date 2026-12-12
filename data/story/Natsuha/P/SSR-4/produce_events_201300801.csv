@@ -1,0 +1,109 @@
+id,name,text,trans
+2013008010010,夏葉,…………,......
+2013008010020,夏葉,"──残念、
+……失敗だわ","--Sayang sekali,
+...gagal ya."
+0000000000000,プロデューサー,──夏葉,--Natsuha.
+2013008010030,夏葉,あら、プロデューサー,"Oh, Produser."
+0000000000000,プロデューサー,"……それ、今度の
+ゲームのイベントの練習か？","...Itu latihan untuk acara game
+berikutnya?"
+2013008010040,夏葉,ええ、そうよ！,"Iya, betul!"
+2013008010050,夏葉,"あのゲームアプリは、
+ポーカーを題材にしているでしょう？","Aplikasi game itu
+bertema poker, kan?"
+2013008010060,夏葉,だからこうやって……,Jadi begini...
+2013008010070,夏葉,"トランプを使った……
+パフォーマンスの練習を……しているけれど","Latihan pertunjukan
+memakai kartu... sedang kulakukan, tapi"
+2013008010080,夏葉,"……ごめんなさい、うるさかった？
+ここでやっていたらまずかったかしら","...Maaf, apa aku berisik?
+Apa tidak boleh melakukannya di sini?"
+0000000000000,プロデューサー,いや、それはいいけど,"Tidak, itu tidak apa-apa."
+2013008010090,夏葉,そう？　よかった,Begitu? Syukurlah.
+2013008010100,夏葉,"やるからには完璧にしなくちゃって……
+空き時間には練習するようにしているけれど","Kalau mau melakukannya harus sempurna...
+jadi aku latihan di waktu kosong, tapi"
+2013008010110,夏葉,でも……まだ全然だめね,Tapi... masih sama sekali belum bisa.
+0000000000000,プロデューサー,"そうか……
+衣装を着てやるとなると一層難しいだろうしな","Begitu ya...
+Kalau memakai kostum pasti lebih sulit lagi."
+2013008010120,夏葉,"そうね
+でも、失敗出来ないわ","Iya.
+Tapi aku tidak boleh gagal."
+2013008010130,夏葉,"キャラクターに扮して
+ステージに立つんだから","Karena aku naik panggung
+berperan sebagai karakter."
+2013008010140,夏葉,"……このキャラクターのファンを
+裏切らないようにしないと","...Aku harus tidak mengkhianati
+penggemar karakter ini."
+0000000000000,プロデューサー,"そうだな
+ああでも、ビジュアル面では大丈夫じゃないか？","Iya.
+Ah tapi dari segi visual tidak apa-apa, kan?"
+0000000000000,プロデューサー,"このキャラクターと夏葉が似てるって
+ネット上で話題になったらしいし","Katanya di internet ramai dibicarakan
+karakter ini mirip Natsuha."
+0000000000000,プロデューサー,"それでキャンペーンガールとして
+イベントに出てほしいって直々の依頼なんだからさ","Jadi ada permintaan langsung supaya kamu tampil di acara
+sebagai gadis kampanye."
+2013008010150,夏葉,それなら尚更ね,Kalau begitu justru lebih lagi.
+2013008010160,夏葉,"そういう評判を聞いた人を
+がっかりさせないようにしないといけないし……","Aku harus tidak mengecewakan orang yang
+mendengar reputasi itu..."
+2013008010170,夏葉,"いくら外見を似せられたって
+中身がともなってなきゃ、話にならないわ","Sebagus apa pun penampilan luar dimiripkan,
+kalau isinya tidak menyertai, tidak ada gunanya."
+0000000000000,プロデューサー,……うん,...Ya.
+0000000000000,プロデューサー,"夏葉のそういう姿勢も含めて、
+見てもらえたらいいんだけどな…………","Kalau sikap Natsuha seperti itu juga
+bisa dilihat orang, bagus sih..."
+2013008010180,夏葉,…………,......
+2013008010190,夏葉,……プロデューサーは私に甘すぎるわ,...Produser terlalu memanjakanku.
+0000000000000,プロデューサー,え？,Eh?
+2013008010200,夏葉,"頑張ったけど出来ませんでした、なんて
+言えるわけないでしょう？","""Sudah berusaha tapi tidak bisa"", masa
+bisa kukatakan, kan?"
+0000000000000,プロデューサー,それは、そうだけど……,"Itu memang benar, tapi..."
+2013008010210,夏葉,"大丈夫、どんなことだって
+必ず成功させてみせるわ","Tidak apa-apa, hal apa pun
+pasti akan kubuat berhasil."
+2013008010220,夏葉,"見てくれる人、
+みんなに楽しんでもらいたいし……","Aku ingin semua orang yang menonton
+menikmatinya..."
+2013008010230,夏葉,"私や、放課後クライマックスガールズを
+知らなかった人がこの機会に知ってくれるかもしれない","Orang yang belum tahu aku dan Hokago Climax Girls
+mungkin jadi tahu lewat kesempatan ini."
+2013008010240,夏葉,……チャンスだもの,...Ini kesempatan.
+0000000000000,プロデューサー,"──ああ……
+だけど無理だけはしないようにな","--Iya...
+Tapi jangan memaksakan diri ya."
+2013008010250,夏葉,"……私に甘すぎる、に
+私を心配しすぎも追加ね","...Tambahkan juga terlalu mengkhawatirkanku
+ke terlalu memanjakanku."
+0000000000000,プロデューサー,はは、そうかもしれないな,"Haha, mungkin benar."
+0000000000000,プロデューサー,…………夏葉,......Natsuha.
+select,,頼んだぞ,Kuserahkan padamu.
+select,,頑張ろうな,Ayo berusaha.
+select,,大丈夫か？,Kamu baik-baik saja?
+2013008010260,夏葉,ええ、そう言ってもらえたほうが嬉しいわ,"Iya, dikatakan begitu aku lebih senang."
+2013008010270,夏葉,"……期待していてちょうだいね
+プロデューサー","...Nantikan ya,
+Produser."
+0000000000000,プロデューサー,夏葉にはいつも、期待してるよ,"Aku selalu menantikanmu, Natsuha."
+2013008010280,夏葉,"うふふ、そうよね
+知ってるわ","Ufufu, iya ya.
+Aku tahu."
+2013008010290,夏葉,ええ、アナタがいてくれるんだもの,"Iya, karena kamu ada untukku."
+2013008010300,夏葉,頑張らないわけがないわ,Tidak mungkin aku tidak berusaha.
+0000000000000,プロデューサー,"……そうだよな
+夏葉はいつも頑張ってる、今だって十分","...Iya juga ya.
+Natsuha selalu berusaha, sekarang pun sudah cukup."
+2013008010310,夏葉,"だから、そう言っているでしょう？
+もう、本当に心配性ね","Makanya kubilang begitu, kan?
+Duh, benar-benar pencemas ya."
+0000000000000,プロデューサー,だけど……,Tapi...
+2013008010320,夏葉,私は大丈夫よ,Aku baik-baik saja.
+2013008010330,夏葉,……アナタがそう信じてくれていれば,"...Kalau kamu percaya begitu padaku,"
+2013008010340,夏葉,私きっと、いつだって大丈夫になれるわ,"aku pasti, kapan pun bisa jadi baik-baik saja."
+info,produce_events/201300801.json,,
+Translator,vio,,

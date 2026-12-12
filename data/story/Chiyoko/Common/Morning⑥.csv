@@ -1,0 +1,27 @@
+id,name,text,trans
+1010001000610010,智代子,今日はどんなお菓子が出てくるかなー？,Camilan manis apa ya yang keluar hari ini?
+0000000000000,プロデューサー,そんなにカバンをあさって、探し物か？,"Kamu mengaduk tas begitu, lagi cari sesuatu?"
+1010001000610020,智代子,"違いますよー。中のお菓子を、パッケージを見ないで
+選んでるんです！　くじ引きみたいで楽しいんですよ？","Bukan kok. Aku memilih camilan di dalamnya tanpa melihat
+kemasannya! Seru kayak undian lho?"
+0000000000000,プロデューサー,なるほど……,Oh begitu...
+select,,どのお菓子が一番？,Camilan apa yang paling enak?
+select,,面白そうだな,Kelihatannya seru.
+select,,引いてみたい,Aku mau coba ambil juga.
+1010001000610030,智代子,その質問への答えはひとつです！　……もちろんチョコ！,Jawaban pertanyaan itu cuma satu! ...Tentu saja cokelat!
+1010001000610040,智代子,"たまに、ご褒美用の少し高いチョコも入れてるんです
+……ここだけの話なんですけどねっ","Kadang aku masukkan cokelat agak mahal buat hadiah diri sendiri.
+...Ini rahasia kita saja ya."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1010001000610050,智代子,"はい！　学校で友達と一緒にやるのも盛り上がります！
+お昼休みの主役になれちゃうんですよ","Iya! Seru juga melakukannya bareng teman di sekolah!
+Aku bisa jadi bintang istirahat makan siang lho."
+1010001000610060,智代子,……あ、今度、果穂にも引いてもらおうかな？,"...Ah, lain kali Kaho juga kuminta ambil ya?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1010001000610070,智代子,"わわっ！？
+プロデューサーさんはダメですっ、待ってください！","Wawa!?
+Produser-san jangan, tunggu dulu!"
+1010001000610080,智代子,カ、カバンの中を綺麗にしたいので……！,"A-aku mau merapikan isi tasku dulu, jadi...!"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101000100061.json,,
+Translator,,,

@@ -1,0 +1,105 @@
+id,name,text,trans
+2011003020010,樹里,"撮影、まだ始まんね－のかよ？
+もう結構待ってんぞ？","Pemotretannya belum mulai juga?\nAku sudah menunggu cukup lama, lho?"
+0000000000000,プロデューサー,"他の子の撮影が押してるみたいなんだ……
+悪いけどもう少し待ってくれないかな","Pemotretan anak lain kelihatannya molor...\nMaaf, tapi maukah kamu menunggu sedikit lagi?"
+2011003020020,樹里,"まぁ、いいけどよ……
+ふぁぁ～","Ya, nggak apa-apa sih...\nHoam~"
+0000000000000,プロデューサー,"そうだ、せっかくの空き時間だし
+ファンレタ－でも読まないか？","Oh iya, mumpung ada waktu luang,\ngimana kalau membaca surat penggemar?"
+2011003020030,樹里,えっ、あ、アタシ宛のやつか……？,"Eh, ya-yang untukku...?"
+0000000000000,プロデューサー,"もちろん
+ほら、これだよ","Tentu saja.\nNih, ini."
+2011003020040,樹里,"お、おう
+さんきゅ",O-oh.\nMakasih.
+2011003020050,樹里,…………,............
+0000000000000,プロデューサー,……どうしたんだ、読まないのか？,"...Ada apa, kamu nggak membacanya?"
+2011003020060,樹里,"……ファンレタ－開ける度に、
+思うことがあるんだ","...Setiap membuka surat penggemar,\nada hal yang kupikirkan."
+2011003020070,樹里,"アタシのことを好きって言ってくれる人が、
+本当にいるんだなって",Bahwa benar-benar ada orang yang\nbilang menyukaiku.
+2011003020080,樹里,"ちゃんとアイドルに近づけてる実感があるっつ－か
+なんかこう……胸の辺りがむずむずしてくるんだよ","Rasanya aku benar-benar makin dekat jadi idol, atau semacamnya,\natau... sekitar dadaku jadi geli."
+0000000000000,プロデューサー,"近づいてるんじゃなくて、
+樹里はもう立派なアイドルだよ","Bukan makin dekat,\nJuri sudah jadi idol yang hebat, lho."
+2011003020090,樹里,"そ、そう言われても……自分じゃわかんね－よ
+アンタのペ－スに合わせてるだけだし……",Me-meski kamu bilang begitu... aku sendiri nggak tahu.\nAku cuma mengikuti ritmemu saja...
+0000000000000,プロデューサー,"はは、じゃあもっと実感するために
+ファンレタ－をちゃんと読まないとな","Haha, kalau begitu supaya lebih merasakannya\nkamu harus membaca surat penggemar dengan benar ya."
+2011003020100,樹里,"……わかったよ
+えっと、まずはこの手紙から……","...Aku tahu.\nHmm, pertama dari surat ini..."
+2011003020110,樹里,……！,......!
+0000000000000,プロデューサー,……そんなに驚いて、何が書いてあったんだ？,"...Kamu sekaget itu, apa yang tertulis?"
+2011003020120,樹里,"ボ－イッシュなアタシも、
+キュ－トな衣装のアタシもどっちも可愛いって……","Katanya aku yang boyish maupun\nyang berkostum imut, dua-duanya imut..."
+0000000000000,プロデューサー,"可愛いって言ってくれてるんだ
+素直に喜ぶところだろ？","Dia bilang kamu imut.\nItu hal yang patut disyukuri dengan jujur, kan?"
+2011003020130,樹里,"わ、わかってる
+わかってるんだけどな……","A-aku tahu.\nAku tahu, tapi..."
+2011003020140,樹里,"アイドル活動には前より慣れたと思うけど
+キュ－ト……なアイドルの衣装には、まだなんかなぁ","Aktivitas idol rasanya sudah lebih terbiasa dari sebelumnya, tapi\nkostum idol yang imut... masih agak gimana ya."
+0000000000000,プロデューサー,抵抗があって、素直に喜べないのか,"Kamu merasa menolak, jadi nggak bisa senang dengan jujur ya."
+2011003020150,樹里,"まあな……でもファンのみんなは、
+もっと可愛い衣装を着て欲しいって思ってんのかな",Ya... tapi semua penggemar mungkin berpikir\ningin aku memakai kostum yang lebih imut ya.
+2011003020160,樹里,"アンタ、アイドルの色んな表情を引き出すのが、
+プロデューサーの務めだって前に言ってたよな？","Kamu dulu bilang mengeluarkan berbagai ekspresi idol\nadalah tugas produser, kan?"
+2011003020170,樹里,"てことはやっぱり……アタシはこれからも
+可愛い衣装を着てった方がいいって思ってるのか？",Berarti... kamu berpikir aku sebaiknya\nterus memakai kostum imut mulai sekarang juga?
+select,,"樹里には、
+樹里らしさがあるよ","Juri punya\nciri khas Juri sendiri, lho."
+select,,"仕事で必要なら、
+やらなくちゃいけない","Kalau perlu untuk pekerjaan,\nkamu harus melakukannya."
+select,,本当にそれでいいのか？,Benarkah itu\nnggak apa-apa?
+0000000000000,,★選択肢①【樹里には、樹里らしさがあるよ】,★Pilihan ①
+0000000000000,プロデューサー,樹里には、樹里らしさがあるよ,"Juri punya ciri khas Juri sendiri, lho."
+2011003020180,樹里,どういうことだよ？,Maksudnya gimana?
+0000000000000,プロデューサー,"ファンのみんなは、樹里の見た目だけじゃなくて、
+樹里そのものに惚れてるんだ","Semua penggemar bukan cuma jatuh cinta pada penampilan Juri,\ntapi pada Juri itu sendiri."
+2011003020190,樹里,アタシ……そのものに？,Diriku sendiri...?
+0000000000000,プロデューサー,"ああ、つまりファンのみんなは、
+樹里のこと全部合わせて好きってことだ","Iya, artinya semua penggemar menyukai\nseluruh dirimu apa adanya."
+0000000000000,プロデューサー,"だから、ボ－イッシュな樹里も、
+キュ－トな樹里も好きになってくれてるんだろ？","Jadi mereka menyukai Juri yang boyish maupun\nJuri yang imut, kan?"
+0000000000000,プロデューサー,もっと、自分に自信を持ってもいいんだぞ,"Kamu boleh lebih percaya diri pada dirimu, lho."
+2011003020200,樹里,"そ、そうか……
+ファンのみんなは、そこまで見てたんだな",Be-begitu ya...\nTernyata semua penggemar melihat sejauh itu ya.
+2011003020210,樹里,"アンタの言葉聞いてると、
+なんつ－か自信がつくよ","Mendengar kata-katamu,\nrasanya aku jadi percaya diri."
+2011003020220,樹里,……ありがとな,...Makasih ya.
+0000000000000,,★選択肢②【仕事で必要なら、やらなくちゃいけない】,★Pilihan ②
+0000000000000,プロデューサー,仕事で必要なら、やらなくちゃいけない,"Kalau perlu untuk pekerjaan, kamu harus melakukannya."
+2011003020230,樹里,……やっぱ、そうなのかよ,...Ternyata memang begitu ya.
+0000000000000,プロデューサー,樹里は遊びでアイドルをやってるわけじゃないだろ？,"Juri nggak jadi idol cuma untuk main-main, kan?"
+2011003020240,樹里,あ、当たり前だろ！,Te-tentu saja nggak!
+2011003020250,樹里,"ここまでアイドルやってきたんだ、
+半端な気持ちでやってるわけね－！","Aku sudah jadi idol sampai sejauh ini,\nnggak mungkin melakukannya setengah hati!"
+0000000000000,プロデューサー,"その気持ちがあれば、
+どんな仕事でもやっていけるさ","Kalau punya perasaan itu,\nkamu bisa menjalani pekerjaan apa pun."
+2011003020260,樹里,そ、そうかな？,Be-begitu ya?
+2011003020270,樹里,"いや、そうだな
+アンタの言うとおりだ！","Nggak, benar juga.\nSeperti katamu!"
+2011003020280,樹里,"アタシはこれからもっと頑張ってく
+アンタはしっかりサポ－トしてくれよ！","Aku akan berjuang lebih keras mulai sekarang,\nkamu dukung aku dengan sungguh-sungguh ya!"
+0000000000000,プロデューサー,ああ、そのつもりだ！,"Iya, memang itu niatku!"
+0000000000000,,★選択肢③【本当にそれでいいのか？】,★Pilihan ③
+0000000000000,プロデューサー,本当にそれでいいのか？,Benarkah itu nggak apa-apa?
+2011003020290,樹里,ど、どういうことだよ……？,Ma-maksudnya gimana...?
+0000000000000,プロデューサー,"最初の頃は、
+慣れないから着たくないって気持ちがあっただろう","Dulu kamu merasa nggak mau memakainya\nkarena belum terbiasa, kan?"
+0000000000000,プロデューサー,"けど、今はもうだいぶ経つ
+アイドルには慣れてきたってさっき言ってたろ？","Tapi sekarang sudah cukup lama.\nTadi kamu bilang sudah terbiasa jadi idol, kan?"
+0000000000000,プロデューサー,樹里の中で、何か引っ掛かりがあるんだと思う,Menurutku ada sesuatu yang mengganjal di dalam dirimu.
+2011003020300,樹里,引っ掛かり、か……,"Yang mengganjal, ya..."
+2011003020310,樹里,"可愛らしい衣装はアタシには似合わねぇ
+どう褒められても、そう思っちまう……","Kostum yang imut nggak cocok untukku.\nSeberapa pun dipuji, aku tetap berpikir begitu..."
+0000000000000,プロデューサー,"でも似合ってなかったら、ファンから
+「キュ－トな衣装の樹里も好き」なんて言われないだろ？","Tapi kalau nggak cocok, penggemar nggak akan bilang\n""aku suka Juri berkostum imut juga"", kan?"
+0000000000000,プロデューサー,"それに、似合ってない衣装を、
+俺がアイドルに着せるわけがないだろ？","Lagipula aku nggak mungkin memakaikan kostum\nyang nggak cocok pada idol, kan?"
+2011003020320,樹里,"わ、わ－ったよ！
+これからもいっぱい、可愛い衣装着てやるって！",A-aku paham!\nMulai sekarang aku akan memakai banyak kostum imut!
+2011003020330,樹里,"けど、それでアタシのファンがいなくなったら、
+アンタのせいだかんな！？","Tapi kalau karena itu penggemarku hilang,\nitu salahmu, lho!?"
+2011003020340,樹里,言ったからには、責任取れよっ！,"Sudah bilang begitu, tanggung jawab ya!"
+info,produce_events/201100302.json,,
+Translator,Ruru,,

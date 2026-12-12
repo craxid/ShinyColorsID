@@ -1,0 +1,33 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,Apa pendapatmu tentang idol yang kamu tangani?
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","...Memang kami kalah, tapi\nmenurut saya dialah idol terbaik."
+6902001070020,社長,……！　そうか……,...! Begitu ya...
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね",Hihi.\nKata yang ingin didengar Presiden keluar persis seperti itu ya.
+6901001070020,はづき,"もし違う言葉が出てきたら、
+説教してやるって言って聞かなかったのに","Kalau kata yang keluar berbeda,\nbeliau bilang akan menceramahi Anda habis-habisan, padahal."
+6902001070030,社長,"……うるさいぞ。とにかく、
+そういうことなら私から言うことはない","...Berisik. Pokoknya,\nkalau begitu tidak ada yang perlu kukatakan."
+6902001070040,社長,"さあ、早くその最高のアイドルに
+会いに行ってこい","Nah, cepat temui idol terbaik itu."
+0000000000000,プロデューサー,……はい！,...Baik!
+0000000000000,プロデューサー,"樹里……
+『W.I.N.G.』の結果は……残念だったな",Juri...\nHasil W.I.N.G.... mengecewakan ya.
+6011001070010,樹里,"……ああ
+久しぶりだよ、こんなに悔しいの",...Iya.\nSudah lama aku nggak sekesal ini.
+6011001070020,樹里,"……バスケの大事な試合で負けた時も、
+今みたいな気持ちだったよ……","...Waktu kalah di pertandingan basket penting pun,\nperasaanku seperti sekarang..."
+0000000000000,プロデューサー,"樹里……大丈夫か？
+辛いことを思い出させてしまったな",Juri... kamu baik-baik saja?\nAku membuatmu teringat hal menyakitkan ya.
+6011001070030,樹里,"……心配すんじゃね－よ
+全力でやったからこそ、こんなに悔しがれるんだ",...Jangan khawatir.\nJustru karena berjuang habis-habisan aku bisa sekesal ini.
+6011001070040,樹里,"プロデューサーとここまで全力で挑んできたのは
+無駄じゃねえし、無駄にしねえよ","Berjuang habis-habisan sampai sejauh ini bersama Produser\nnggak sia-sia, dan nggak akan kubuat sia-sia."
+6011001070050,樹里,"また次の目標を見つけて、アイドルに全力を注ぐ
+だから安心しろ",Aku akan menemukan target berikutnya dan mencurahkan tenaga sebagai idol.\nJadi tenang saja.
+0000000000000,プロデューサー,ああ、これからも期待してるぞ,"Iya, aku menantikanmu ke depannya."
+6011001070060,樹里,"へへ、アタシを支えてくれるファンのみんなや
+プロデュ－サ－のために、これからも走り抜けてやるぜ","Hehe, demi semua penggemar yang mendukungku dan\nProduser, aku akan terus berlari ke depannya."
+info,produce_events/601100107.json,,
+Translator,Enzo and Mondo,,

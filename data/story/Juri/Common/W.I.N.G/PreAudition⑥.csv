@@ -1,0 +1,24 @@
+id,name,text,trans
+4011001000230010,樹里,"何か最近調子が良くてさ
+オーディション受けんのが、すげーワクワクするんだよな","Akhir-akhir ini kondisiku bagus,
+ikut audisi rasanya sangat mendebarkan."
+0000000000000,プロデューサー,いいぞ、樹里。  その意気だ……,"Bagus, Juri. Semangat itu..."
+select,,全力で楽しんでこい,Bersenang-senanglah habis-habisan.
+select,,"努力の成果を
+見せてやろう","Ayo tunjukkan
+hasil usaha kita."
+select,,気を抜かないようにな,Jangan lengah.
+4011001000230020,樹里,"おう、そうだな！
+全力で楽しんでくるぜ！","Iya, betul!
+Aku akan bersenang-senang habis-habisan!"
+0000000000000,プロデューサー,（よし、気合い十分みたいだ）,"(Baik, semangatnya cukup.)"
+4011001000230030,樹里,"だな！　やれることはやったんだ
+全部ぶつけてくるぜ！","Betul! Yang bisa kulakukan sudah kulakukan.
+Semuanya akan kubenturkan!"
+0000000000000,プロデューサー,（いい感じに勢いがついたな）,(Momentumnya bagus.)
+4011001000230040,樹里,"当たり前だろ！　こんなとこでヘマなんてするかよ
+もう少しアタシを信用しろよな！","Tentu saja! Aku tidak akan gagal di tempat begini.
+Percaya padaku sedikit lagi!"
+0000000000000,プロデューサー,（もう少し、信用してあげるべきだったな……）,(Harusnya aku lebih percaya padanya...)
+info,produce_communication_cheers/401100100023.json,,
+Translator,Enzo and Mondo,,

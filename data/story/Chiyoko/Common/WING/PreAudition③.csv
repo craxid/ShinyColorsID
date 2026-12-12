@@ -1,0 +1,25 @@
+id,name,text,trans
+4010001000130010,智代子,"きっ、緊張した時は、深呼吸ですよねっ！　いきますよー！
+すぅー……はぁー……！","Ka-kalau gugup, tarik napas dalam ya! Aku mulai!
+Huu... haa...!"
+0000000000000,プロデューサー,（まだまだ固いな……）,(Dia masih kaku...)
+select,,一緒に深呼吸する,"Tarik napas dalam
+bersama."
+select,,わっ！,Wah!
+select,,"みんなが、智代子を
+応援しているぞ","Semua orang mendukungmu,
+Chiyoko."
+4010001000130020,智代子,"すぅー……はぁー……
+えへへ。おんなじことしてると、なんだか安心しますね","Huu... haa...
+Ehehe. Melakukan hal yang sama terasa menenangkan ya."
+0000000000000,プロデューサー,（よし、リラックスできたみたいだな）,"(Bagus, kelihatannya dia bisa rileks.)"
+4010001000130030,智代子,"わああ！？　び、びっくりした……！
+……あれ？　緊張、どっかいっちゃったかも……？","Waaa!? A-aku kaget...!
+...Lho? Gugupku mungkin hilang...?"
+0000000000000,プロデューサー,（荒業だったけど、上手くいったな）,"(Cara kasar sih, tapi berhasil.)"
+4010001000130040,智代子,"はい！　もちろん、期待は裏切りません！
+……失敗しないようにしなきゃ……！","Iya! Tentu saja aku tidak akan mengecewakan harapan!
+...Aku harus jangan sampai gagal...!"
+0000000000000,プロデューサー,（かえって緊張させたか……？）,(Apa aku malah membuatnya gugup...?)
+info,produce_communication_cheers/401000100013.json,,
+Translator,,,

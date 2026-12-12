@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,"あっ、いたいた！
+お－い、樹里！","Ah, ketemu juga!\nHei, Juri!"
+7011001070010,樹里,な、なんだよ、デカイ声出して,"A-apa sih, teriak-teriak begitu?"
+0000000000000,プロデューサー,"デカイ声も出すさ！
+ 『W.I.N.G.』の最終審査の結果が出たんだぞ！","Ya jelas aku teriak!\nHasil seleksi terakhir W.I.N.G. sudah keluar, lho!"
+7011001070020,樹里,……ふぅん、なるほどね,"...Hmm, begitu ya."
+0000000000000,プロデューサー,なんだ、結果が聞きたくないのか？,"Kenapa, kamu nggak mau dengar hasilnya?"
+7011001070030,樹里,"聞かなくたって
+その態度見たら大体想像ついちまうだろ","Nggak usah dengar pun,\nlihat sikapmu aku sudah bisa menebaknya."
+0000000000000,プロデューサー,そ、それもそうか……,I-iya juga sih...
+7011001070040,樹里,……で、結果はどうだったんだよ？,"...Terus, hasilnya gimana?"
+0000000000000,プロデューサー,ん？,Hm?
+7011001070050,樹里,"アタシはアンタの口から聞きたいんだよ
+……それで？",Aku mau dengar langsung dari mulutmu.\n...Jadi?
+0000000000000,プロデューサー,ああ。結果はな……,Iya. Hasilnya...
+0000000000000,プロデューサー,"おめでとう、樹里！
+見事 『W.I.N.G.』の最終審査を突破した！","Selamat, Juri!\nKamu berhasil menembus seleksi terakhir W.I.N.G.!"
+0000000000000,プロデューサー,これで晴れて 『W.I.N.G.』に出場できるぞ！,Dengan ini kamu resmi bisa tampil di W.I.N.G.!
+7011001070060,樹里,そっか……無事に通過、できたんだな,Begitu ya... aku berhasil lolos dengan selamat.
+7011001070070,樹里,"……まだあんまり実感ね－けど
+とりあえず、喜んでいいんだよな？","...Aku masih belum terlalu merasakannya, tapi\nuntuk sekarang aku boleh senang, kan?"
+0000000000000,プロデューサー,"もちろんだ！
+『W.I.N.G.』への出場は新人アイドル最高の名誉だ！",Tentu saja! Tampil di W.I.N.G. adalah kehormatan\ntertinggi bagi idol pemula!
+0000000000000,プロデューサー,樹里は、すごいことをやったんだよ！,"Juri, kamu sudah melakukan hal yang luar biasa!"
+7011001070080,樹里,"そうか……それじゃ、これまで支えてくれたファンに
+ようやく恩返しができるんだな","Begitu ya... Kalau begitu, akhirnya aku bisa membalas\npara penggemar yang sudah mendukungku sampai sejauh ini."
+7011001070090,樹里,"よし……みんなに良いところ見せられるように
+これからももっともっと頑張らね－とな！","Baik... Supaya bisa menunjukkan sisi terbaikku ke semua orang,\naku harus berjuang lebih dan lebih lagi mulai sekarang!"
+0000000000000,プロデューサー,"そうだな
+けど今は……本当におめでとう、樹里","Benar juga.\nTapi untuk sekarang... selamat ya, Juri."
+7011001070100,樹里,"ああ……アタシを一番傍で支えてくれた
+アンタのお陰だよ",Iya... Ini semua berkat kamu yang selalu\nmendukungku dari jarak paling dekat.
+0000000000000,プロデューサー,樹里……,Juri...
+7011001070110,樹里,"プロデュ－サ－……なに湿っぽくなってんだよ
+気を抜くには早過ぎんじゃね－のか？",Produser... kenapa jadi melankolis begitu?\nBukannya masih terlalu cepat untuk lengah?
+7011001070120,樹里,ここからが本当の戦い、だろ？,"Pertarungan yang sesungguhnya baru dimulai dari sini, kan?"
+info,produce_events/701100107.json,,
+Translator,Enzo and Mondo,,

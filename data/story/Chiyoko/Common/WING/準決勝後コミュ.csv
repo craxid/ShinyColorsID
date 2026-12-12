@@ -1,0 +1,24 @@
+id,name,text,trans
+0000000000000,智代子,"勝ちました！
+プロデューサーさん、勝ちましたよ！","Aku menang!
+Produser-san, aku menang!"
+0000000000000,プロデューサー,"あぁ、見てたよ。おめでとう、智代子
+よく頑張ったな","Iya, aku melihatnya. Selamat, Chiyoko.
+Kamu berusaha keras ya."
+0000000000000,智代子,ありがとうございます！,Terima kasih!
+0000000000000,智代子,"でも、なんだか嘘みたいです
+本当に『W.I.N.G.』の舞台に立ってたんですね、私……","Tapi rasanya seperti bohong.
+Aku benar-benar berdiri di panggung W.I.N.G. ya..."
+0000000000000,プロデューサー,嘘みたいって……ははっ,Seperti bohong katamu... haha.
+0000000000000,智代子,"えっ、なんで笑うんですか！？
+私、今変なこと言ってませんよね？","Eh, kenapa tertawa!?
+Aku tidak bilang hal aneh kan?"
+0000000000000,プロデューサー,"ごめんごめん
+……ただ、次も大丈夫そうだと思っただけだよ","Maaf maaf.
+...Aku cuma berpikir berikutnya juga pasti aman."
+0000000000000,智代子,え？　……えへへ、そうですかね,"Eh? ...Ehehe, begitu ya."
+0000000000000,智代子,"それじゃあ、次も同じように、いつもの私で行きますよ！
+見ててくださいね、プロデューサーさん！","Kalau begitu berikutnya juga sama, aku tampil sebagai diriku biasa!
+Lihat aku ya, Produser-san!"
+info,produce_events/601000103.json,,
+Translator,,,

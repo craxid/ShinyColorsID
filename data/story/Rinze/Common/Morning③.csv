@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,"凛世は、着物が多いよな
+よく似合ってるよ","Rinze, kamu sering pakai kimono, ya.
+Cocok banget sama kamu."
+1012001000310010,凛世,"……ありがとうございます
+着なれて……おりますので……","……Terima kasih banyak.
+Saya sudah terbiasa…… memakainya……"
+1012001000310020,凛世,"プロデューサーさま……
+洋服のほうが……よいでしょうか……？","Produser-sama……
+Apakah pakaian Barat…… lebih baik……?"
+0000000000000,プロデューサー,（うーん、そうだな……）,"(Hmm, gimana, ya……)"
+select,,洋服も似合うと思う,"Pakaian Barat juga
+kayaknya cocok."
+select,,着物が一番だ,Kimono yang paling bagus.
+select,,"凛世なら、
+何を着ても大丈夫","Kalau Rinze,
+pakai apa saja
+nggak masalah."
+1012001000310030,凛世,ふふ……,Fufu……
+1012001000310040,凛世,"プロデューサーさまが……おっしゃるのでしたら……
+もう少し……調えてみます……","Kalau Produser-sama…… berkata begitu……
+saya akan coba menyesuaikan…… sedikit lagi……"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, ngobrolnya menyenangkan.)"
+1012001000310050,凛世,"ありがとうございます
+プロデューサーさま……","Terima kasih banyak,
+Produser-sama……"
+1012001000310060,凛世,"凛世にも……
+これが一番でございます……","Bagi Rinze juga……
+ini yang paling bagus……"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, ngobrolnya biasa saja, ya.)"
+1012001000310070,凛世,プロデューサーさま……,Produser-sama……
+1012001000310080,凛世,"プロデューサーさまの
+お好きな服を……着てみたいのですが……","Saya ingin mencoba memakai pakaian
+kesukaan Produser-sama……"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya kubilang hal lain……)
+info,produce_communications/101200100031.json,,
+Translator,alice,,

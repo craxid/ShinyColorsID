@@ -1,0 +1,33 @@
+id,name,text,trans
+1010001000310010,智代子,ふんっふ～ん♪　ふんふふ～ん♪,Hmm hmm~♪ hmm hmm hmm~♪
+0000000000000,プロデューサー,"ずいぶん嬉しそうだな
+何かいいことでもあったのか？","Kamu kelihatan senang sekali.
+Ada hal baik apa?"
+1010001000310020,智代子,"実はですね、近くにあるチョコレートカフェに
+ユニットのみんなと行くことになったんです！","Sebenarnya, aku akan pergi ke kafe cokelat
+dekat sini bersama semua anggota unitku!"
+0000000000000,プロデューサー,（なるほど、それは楽しみだろうな）,"(Oh begitu, pasti menyenangkan ya.)"
+select,,"チョコの研究会が
+できるな","Kalian bisa jadi kelompok
+riset cokelat nih."
+select,,チョコの専門店か？,Toko khusus cokelat ya?
+select,,お土産頼むな,Bawakan oleh-oleh ya.
+1010001000310030,智代子,"そうなんです！　しかもみんなと一緒に！
+これは全メニュー制覇しなきゃだなって思ってて！","Iya! Apalagi bareng semuanya!
+Aku kepikiran kami harus menaklukkan semua menunya!"
+1010001000310040,智代子,"楽しみすぎておやつも止まらないんです……！
+……ってあれ！？　なんで笑ってるんですか！？","Aku terlalu nggak sabar sampai nggak bisa berhenti ngemil...!
+...Eh, lho!? Kenapa kamu tertawa!?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1010001000310050,智代子,もちろんです！　今、チョコってすごく人気なんですよ！,Tentu saja! Sekarang cokelat lagi populer banget lho!
+1010001000310060,智代子,"チョコを使ったパスタとか、
+ドレッシングもあるくらいですから！","Sampai ada pasta pakai cokelat,
+dan saus salad cokelat juga!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1010001000310070,智代子,"あっ……ごめんなさい……
+お土産買いたいのはやまやまなんですけど……","Ah... maaf...
+Aku pengin banget membelikan oleh-oleh, tapi..."
+1010001000310080,智代子,そのお店、テイクアウトがないんです……,Toko itu nggak menyediakan takeaway...
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101000100031.json,,
+Translator,,,

@@ -1,0 +1,20 @@
+id,name,text,trans
+4012001000230010,凛世,"プロデューサーさま……
+もうすぐ、凛世の……出番でございますね……","Produser-sama……
+Sebentar lagi giliran Rinze…… ya……"
+0000000000000,プロデューサー,（何か言って欲しそうだな……）,(Dia kayaknya pengen dibilang sesuatu……)
+select,,信じてるぞ,Aku percaya padamu.
+select,,客席は味方だぞ,"Penonton ada
+di pihakmu."
+select,,悔いの残らないように,"Jangan sampai
+ada penyesalan."
+4012001000230020,凛世,"はい……！
+この上なき……お言葉です……","Iya……!
+Kata-kata yang…… tiada bandingnya……"
+0000000000000,プロデューサー,（よし！　気合は充分だな）,(Oke! Semangatnya sudah cukup.)
+4012001000230030,凛世,はい……力が、入りすぎていたようです,Iya…… saya sepertinya terlalu tegang.
+0000000000000,プロデューサー,(いい声かけができたみたいだ）,(Kayaknya ucapan yang bagus.)
+4012001000230040,凛世,はい……凛世は、やり遂げてみせます,Iya…… Rinze akan menyelesaikannya.
+0000000000000,プロデューサー,(……余計に力が入ってしまったかな）,"(……Apa malah makin tegang, ya.)"
+info,produce_communication_cheers/401200100023.json,,
+Translator,alice,,

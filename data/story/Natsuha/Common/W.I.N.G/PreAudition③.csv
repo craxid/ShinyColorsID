@@ -1,0 +1,18 @@
+id,name,text,trans
+4013001000130010,夏葉,"オーディションの空気って不思議よね
+独特の雰囲気で……",Suasana audisi itu aneh ya.\nAtmosfernya khas banget...
+0000000000000,プロデューサー,(重い空気に、夏葉も少し緊張しているみたいだ……),(Suasana yang berat bikin Natsuha sedikit gugup juga kelihatannya...)
+select,,緊張を楽しもう！,Nikmati\nketegangannya yuk!
+select,,夏葉なら大丈夫,Kalau Natsuha\npasti bisa.
+select,,まずは落ち着こう,Pertama-tama\ntenang dulu yuk.
+4013001000130020,夏葉,"そうね！　貴重な体験だもの
+全部自分の糧にするつもりで行ってくるわ！",Iya ya! Ini pengalaman berharga.\nAku akan pergi dengan niat menjadikan semuanya bekal buatku!
+0000000000000,プロデューサー,(よし、いつも以上にやる気に溢れてるようだ！),"(Bagus, dia kelihatannya lebih bersemangat dari biasanya!)"
+4013001000130030,夏葉,"ありがとう……
+よし！　自分のやるべきことを、やってくるわ",Makasih...\nOke! Aku akan melakukan yang harus kulakukan.
+0000000000000,プロデューサー,(どうやら、普段の自信を取り戻せたみたいだ),(Kelihatannya dia sudah mendapatkan kembali kepercayaan diri biasanya.)
+4013001000130040,夏葉,"そうね、それも１つの手だけれど
+集中まで途切れてしまいそうだから……","Iya, itu juga salah satu cara sih,\ntapi konsentrasiku bisa ikut buyar..."
+0000000000000,プロデューサー,(今１つしっくり来ていないみたいだ……),(Kelihatannya belum terlalu pas buat dia...)
+info,produce_communication_cheers/401300100013.json,,
+Translator,,,

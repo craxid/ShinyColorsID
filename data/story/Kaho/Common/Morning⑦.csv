@@ -1,0 +1,38 @@
+id,name,text,trans
+0000000000000,プロデューサー,お、今日はなんだかうれしそうだな、果穂,"Oh, hari ini kamu kelihatan senang, Kaho."
+1009001000710010,果穂,"はいっプロデューサーさん！
+体育のときに、先生にダンスを褒められたんです！","Iya, Produser-san!
+Saat olahraga, guru memuji tarianku!"
+1009001000710020,果穂,えへへ、レッスンを頑張ってて良かったです！,"Ehehe, syukurlah aku berusaha di pelajaran!"
+0000000000000,プロデューサー,そうだな。それだけ頑張ってるんなら……,Iya. Kalau kamu berusaha sejauh itu……
+select,,"どんどん
+上手くなりそうだな","Kamu akan makin
+mahir."
+select,,"誰かに教えることも
+できるんじゃないか","Kamu juga bisa
+mengajari orang lain."
+select,,"もっと
+褒めてもらえるように
+なろうな！","Ayo buat kamu makin
+banyak dipuji!"
+1009001000710030,果穂,"えへへっ、先生にも言われました！
+プロデューサーさんも、そう思ってくれますか？","Ehehe, guru juga bilang begitu!
+Produser-san juga berpikir begitu?"
+1009001000710040,果穂,"あたし、もっとレッスン頑張って、
+もっとカッコよく踊れるようになりたいです！","Aku ingin lebih berusaha di pelajaran,
+dan bisa menari lebih keren!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1009001000710050,果穂,"そうなんです！
+同じ班の子が教えてほしいって言ってくれました！","Iya!
+Teman sekelompokku minta diajari!"
+1009001000710060,果穂,"いつも教えてもらってるあたしが教えるなんて、
+不思議で、ちょっと照れちゃいました。えへへ","Aku yang selalu diajari malah mengajar,
+rasanya aneh dan agak malu. Ehehe."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan biasa saja.)"
+1009001000710070,果穂,"はい！　あ、でもその後のかけっこでは、
+１番になれなかったんです","Iya! Ah, tapi di lomba lari setelah itu,
+aku tidak jadi nomor satu."
+1009001000710080,果穂,だからもっと、足も速くなりたいなって思います,Karena itu aku ingin kakiku juga lebih cepat.
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/100900100071.json,,
+Translator,Maribel,,

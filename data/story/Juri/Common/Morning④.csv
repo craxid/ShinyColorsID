@@ -1,0 +1,35 @@
+id,name,text,trans
+1011001000410010,樹里,"なぁ……アンタって
+毎日スーツでネクタイしてるよな","Hei... kamu setiap hari
+pakai jas dan dasi, ya."
+0000000000000,プロデューサー,まあ、俺の制服みたいなものだからな,"Yah, itu seperti seragamku."
+1011001000410020,樹里,"アタシはどうも制服のネクタイが苦手でさー
+つけないことが多いんだよ","Aku tidak suka dasi seragam,
+jadi sering tidak memakainya."
+0000000000000,プロデューサー,（そういえば樹里は普段、ネクタイをしていないな）,(Memang Juri biasanya tidak memakai dasi.)
+select,,"ラフな着こなしも
+雰囲気あるぞ","Cara berpakaian santai juga
+ada suasananya."
+select,,"樹里はネクタイも
+似合うと思う","Menurutku Juri cocok
+dengan dasi juga."
+select,,"毎日してれば
+慣れるぞ","Kalau setiap hari
+akan terbiasa."
+1011001000410030,樹里,"着こなしってほど意識はしてねーよ
+ただ、一番上までボタンしめると、窮屈だからな","Aku tidak sadar soal cara berpakaian sampai segitu.
+Hanya saja mengancingkan sampai paling atas itu sesak."
+1011001000410040,樹里,でも、アンタはこういうアタシも受け止めてくれるんだな……,Tapi kamu menerima aku yang seperti ini juga...
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, kami bicara dengan seru.)"
+1011001000410050,樹里,"友達にもネクタイ似合うって言われたことあるけどさ
+ネクタイって結ぶのむずかしいんだよな","Temanku juga pernah bilang aku cocok dengan dasi,
+tapi mengikat dasi itu sulit."
+1011001000410060,樹里,……今度、アンタに教えてもらおうかな,...Lain kali mungkin minta kamu ajari.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bicara biasa saja.)"
+1011001000410070,樹里,"慣れるか……そーゆーもんなのか？
+でも、どーもネクタイって窮屈で苦手なんだよなー","Terbiasa... begitu, ya?
+Tapi dasi itu sesak dan aku tidak suka."
+1011001000410080,樹里,まぁ、それも慣れでどーにかなるのかもな？,"Yah, itu juga mungkin bisa diatasi dengan terbiasa?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101100100041.json,,
+Translator,Ruru,,

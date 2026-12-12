@@ -1,0 +1,18 @@
+id,name,text,trans
+4013001000230010,夏葉,"プロデューサー。なんとしても勝ちたいの！
+何を意識して臨めばいいかアドバイスを貰えるかしら？","Produser. Aku pengin menang bagaimanapun caranya!\nBoleh minta nasihat, apa yang harus kuperhatikan saat menghadapinya?"
+0000000000000,プロデューサー,そうだな……,Iya ya...
+select,,全部だ,Semuanya.
+select,,笑顔だ,Senyummu.
+select,,余裕を持て,Jaga ketenanganmu.
+4013001000230020,夏葉,"ふふっ、そうよね。いつも私が言ってることじゃない
+バカなことを聞いてしまったわ","Fufu, iya ya. Itu kan yang selalu kubilang.\nAku malah menanyakan hal bodoh."
+0000000000000,プロデューサー,(いい表情だ！　問題なさそうだな),(Ekspresi yang bagus! Kelihatannya nggak masalah.)
+4013001000230030,夏葉,"そうね、基本中の基本よね
+……気がはやって見落とすところだったわ","Iya, itu dasar dari yang paling dasar ya.\n...Aku terlalu bersemangat sampai hampir melewatkannya."
+0000000000000,プロデューサー,(アドバイスを素直に受け入れたみたいだ),(Kelihatannya dia menerima nasihatku dengan lapang dada.)
+4013001000230040,夏葉,"あら、流石に少しは余裕を持っているわよ？
+そう見えなかった？","Wah, aku sudah cukup tenang lho?\nNggak kelihatan ya?"
+0000000000000,プロデューサー,(余裕を見抜けなかったか……),(Aku nggak bisa melihat ketenangannya ya...)
+info,produce_communication_cheers/401300100023.json,,
+Translator,,,

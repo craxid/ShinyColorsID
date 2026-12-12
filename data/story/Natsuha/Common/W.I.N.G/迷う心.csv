@@ -1,0 +1,84 @@
+id,name,text,trans
+0000000000000,プロデューサー,"……夏葉も少しずつ
+グレードの高いイベントに出られるようになってきたな",...Natsuha juga sedikit demi sedikit\nsudah bisa tampil di acara tingkat tinggi ya.
+1013001030010,夏葉,"……そうね。今日のリハーサル
+まわりの子たちのレベルも高かったわ",...Iya ya. Gladi bersih hari ini\nlevel anak-anak di sekitar juga tinggi.
+0000000000000,プロデューサー,確かに俺たちも負けちゃいられないよな,Memang kita juga nggak boleh kalah ya.
+0000000000000,プロデューサー,でも、今日のところはゆっくり休んでくれ,Tapi hari ini istirahatlah dengan santai.
+1013001030020,夏葉,"……いいえ、私は今から
+レッスンスタジオへ行くわ","...Nggak, aku sekarang\npergi ke studio latihan."
+0000000000000,プロデューサー,"でも、今日も全力でリハーサルに
+挑んでいたじゃないか。本当に大丈夫か？",Tapi hari ini juga kamu menghadapi gladi bersih\nsepenuh tenaga kan. Benar-benar nggak apa-apa?
+1013001030030,夏葉,"この位平気よ
+それより今は、確かめたいことがあるの",Segini santai saja kok.\nDaripada itu sekarang ada yang pengin kupastikan.
+0000000000000,プロデューサー,"（うーん……今日は何か上手くいかなかった
+ことでもあるのかもしれないな……）",(Hmm... hari ini mungkin ada yang\nnggak berjalan baik ya...)
+0000000000000,プロデューサー,わかった。そういうことなら俺も一緒に行こう,Paham. Kalau begitu aku juga ikut pergi.
+1013001030040,夏葉,"……ええ
+プロデューサーに見てもらえると助かるわ","...Iya.\nKalau Produser melihatnya, aku terbantu."
+1013001030050,夏葉,それじゃあ、歌のレッスンから始めるわね,"Kalau begitu, mulai dari latihan lagu ya."
+1013001030060,夏葉,"ラーララーラー……～～～♪♪
+違う、こうじゃないわ","La-la-la-la...～～～♪♪\nSalah, bukan begini."
+1013001030070,夏葉,"ラーララーラー……～～～♪♪
+もう、そうじゃないのよ","La-la-la-la...～～～♪♪\nDuh, bukan begitu."
+1013001030080,夏葉,"ラーララーラー……～～～♪♪
+ダメ、全然違うでしょ……","La-la-la-la...～～～♪♪\nNggak bisa, sama sekali beda kan..."
+0000000000000,プロデューサー,"……夏葉、今日のリハーサルは
+上手くいかなかったのか？","...Natsuha, gladi bersih hari ini\nnggak berjalan baik ya?"
+1013001030090,夏葉,いいえ、特に問題はなかったわ,"Nggak, nggak ada masalah khusus kok."
+0000000000000,プロデューサー,（……なら、いったい何が引っかかってるんだ？）,"(...Kalau begitu, sebenarnya apa yang mengganjal?)"
+1013001030100,夏葉,"別に何か失敗したとかじゃなくて
+他の子の歌を聞いててわからなくなってしまったのよ","Bukan karena aku gagal sesuatu,\ntapi saat mendengar lagu anak lain aku jadi nggak paham."
+1013001030110,夏葉,本当に今の歌い方でいいのかって……,Apa cara bernyanyiku sekarang benar-benar sudah oke...
+0000000000000,プロデューサー,"（なるほど……確かにさっきから
+誰かの真似をするような歌い方をしていたな）",(Begitu ya... memang dari tadi\ndia bernyanyi seperti meniru seseorang.)
+0000000000000,プロデューサー,そうだな……,Iya ya...
+select,,夏葉らしいのが一番だ,Yang khas Natsuha\nitu yang terbaik.
+select,,"誰かの真似を
+しなくていい",Kamu nggak perlu\nmeniru seseorang.
+select,,"それが夏葉の
+やりたいこと？",Itu yang pengin\nNatsuha lakukan?
+0000000000000,プロデューサー,"ただそれを突き詰めていけば
+いいんじゃないか？","Tinggal mendalami itu saja,\nbukannya sudah oke?"
+1013001030120,夏葉,私らしさを……,Kekhasanku...
+0000000000000,プロデューサー,"何があっても一生懸命に突っ走れる
+それは誰にでもできることじゃない","Bisa menerjang dengan sungguh-sungguh apa pun yang terjadi,\nitu bukan hal yang bisa dilakukan siapa saja."
+0000000000000,プロデューサー,"だから夏葉はそんな自分らしさを信じて
+今まで通りに頑張っていけばいいと俺は思うぞ",Jadi menurutku Natsuha percaya saja pada kekhasanmu itu\ndan berusaha seperti selama ini.
+1013001030130,夏葉,"私は私……
+確かに、そうかもしれないわね","Aku adalah aku...\nmemang, mungkin begitu ya."
+1013001030140,夏葉,でも、私らしさを引き出すにはいったいどうしたら……,"Tapi, buat mengeluarkan kekhasanku sebenarnya gimana..."
+1013001030150,夏葉,…………そもそも、私って何……,"......Sebenarnya, aku itu apa..."
+1013001030160,夏葉,"有栖川家の……いえ、そうじゃないわ……
+これは……私の、私だけの問題…………","Keluarga Arisugawa... nggak, bukan begitu...\nIni... masalahku, hanya masalahku sendiri..."
+0000000000000,プロデューサー,"（夏葉はいつも頑張ってるし、それに見合うだけの自信も
+持ってると思っていたが、悩むこともあるんだな……）","(Natsuha selalu berusaha, dan kupikir dia punya kepercayaan diri\nyang sepadan, tapi ternyata ada juga saat dia bingung ya...)"
+0000000000000,プロデューサー,"（これからはそういった面も含めて、
+ちゃんと見守っていくことにしよう）","(Mulai sekarang, termasuk sisi seperti itu,\naku akan mengawasinya baik-baik.)"
+0000000000000,プロデューサー,ありのままでもいいんじゃないか？,Apa adanya juga bukannya oke?
+1013001030170,夏葉,……でも、何かが違う気がするの,"...Tapi, rasanya ada yang beda."
+0000000000000,プロデューサー,そうか……,Begitu ya...
+0000000000000,プロデューサー,けど、何もかも変える必要なんてないんじゃないか？,"Tapi, kamu nggak perlu mengubah semuanya kan?"
+1013001030180,夏葉,そう…………,Iya...
+1013001030190,夏葉,"……ねぇ、プロデューサーは私の歌、
+どう思ってるのかしら？","...Eh, Produser menurutmu laguku\ngimana?"
+0000000000000,プロデューサー,夏葉の歌は――,Lagu Natsuha itu――
+1013001030200,夏葉,待って！　やっぱり今のはなし……,Tunggu! Yang barusan nggak jadi...
+0000000000000,プロデューサー,……本当にいいのか？,...Benar-benar nggak apa-apa?
+1013001030210,夏葉,"……ええ、いいのよ
+それを聞いちゃうとダメな気がするから","...Iya, nggak apa-apa.\nSoalnya kalau mendengarnya rasanya akan nggak baik."
+1013001030220,夏葉,"でも、ありがとう、プロデューサー
+……私、もう少し自分について考えてみるわ","Tapi makasih, Produser.\n...Aku akan memikirkan diriku sedikit lagi."
+0000000000000,プロデューサー,自分の目指す形を、思い描いてみてくれ,Coba bayangkan bentuk yang kamu incar sendiri.
+1013001030230,夏葉,"自分の目指す形……
+他のアイドルの真似をしてもそこには辿り着けないわ……",Bentuk yang kuincar sendiri...\nmeniru idol lain pun nggak akan sampai ke sana...
+1013001030240,夏葉,じゃあ私は、なんで……,"Kalau begitu aku, kenapa..."
+1013001030250,夏葉,……,......
+0000000000000,プロデューサー,"別に難しく考える必要はないんだぞ
+夏葉はどんなふうに歌いたいんだ？",Kamu nggak perlu memikirkannya sulit-sulit lho.\nNatsuha pengin bernyanyi seperti apa?
+1013001030260,夏葉,……私は,...Aku
+1013001030270,夏葉,ダメ、わからないわ……,"Nggak bisa, aku nggak tahu..."
+0000000000000,プロデューサー,"（壁にぶつかったみたいだな……でもこの悩みは
+今後のためにもきっと必要なものだ。頑張れよ、夏葉）","(Kelihatannya dia menabrak dinding... tapi kebingungan ini\npasti diperlukan buat ke depan juga. Semangat ya, Natsuha.)"
+info,produce_events/101300103.json,,
+Translator,,,

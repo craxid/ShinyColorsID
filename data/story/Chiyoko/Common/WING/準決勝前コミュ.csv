@@ -1,0 +1,31 @@
+id,name,text,trans
+0000000000000,智代子,"ど、どうしましょう、プロデューサーさん！
+なんだか落ち着きません……！","Gi-gimana nih, Produser-san!
+Aku tidak bisa tenang...!"
+0000000000000,プロデューサー,"智代子なら大丈夫だ
+深呼吸でもして落ち着いてごらん","Kamu pasti aman, Chiyoko.
+Coba tarik napas dalam dan tenang."
+0000000000000,智代子,"は、はい！　
+……すぅ……はぁ……","I-iya! 
+...Huu... haa..."
+0000000000000,智代子,"だ、だめです～っ！
+全然落ち着けません！　どきどきしちゃって……！","Ti-tidak bisa~!
+Sama sekali tidak tenang! Jantungku berdebar...!"
+0000000000000,プロデューサー,"それじゃあ、普段通りのことをやってみよう
+ちょっとは落ち着くかもしれないぞ","Kalau begitu coba lakukan hal yang biasa.
+Mungkin kamu agak tenang."
+0000000000000,智代子,"普段通りのこと……
+じゃ、じゃあ、チョコを食べます！","Hal yang biasa...
+Ka-kalau begitu aku makan cokelat!"
+0000000000000,プロデューサー,ああ、いい案だ,"Iya, ide bagus."
+0000000000000,智代子,"……はぁ……
+あ……なんだか、少し落ち着いてきました","...Hah...
+Ah... rasanya aku agak tenang."
+0000000000000,プロデューサー,"その調子で、いつも通りにやれば大丈夫だ！
+頑張れ、智代子！","Dengan begitu, kalau seperti biasa pasti aman!
+Semangat, Chiyoko!"
+0000000000000,智代子,"……わかりました！
+それじゃあ、行ってきます！","...Baik!
+Kalau begitu aku berangkat!"
+info,produce_events/601000101.json,,
+Translator,,,

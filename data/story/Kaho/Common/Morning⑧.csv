@@ -1,0 +1,35 @@
+id,name,text,trans
+1009001000810010,果穂,プロデューサーさん、あの、あの！,"Produser-san, anu, anu!"
+0000000000000,プロデューサー,どうしたんだ果穂。そんなに興奮して,"Ada apa, Kaho. Semangat sekali."
+1009001000810020,果穂,先週の『ジャスティスV』見ましたか！,Produser-san menonton 『Justice V』 minggu lalu tidak!
+0000000000000,プロデューサー,"（『ジャスティスV』……
+果穂の好きな特撮番組だな）","(『Justice V』……
+acara tokusatsu kesukaan Kaho, ya.)"
+select,,すごい回だったな！,"Episode yang hebat, ya!"
+select,,"録画したが
+まだ見てないんだ","Aku merekamnya, tapi
+belum menonton."
+select,,見逃しちゃったんだ,Aku melewatkannya.
+1009001000810030,果穂,"そうなんですっ！　レッドが……
+まさかあんな展開になるなんて思いませんでした！","Iya! Red……
+aku tidak menyangka ceritanya akan jadi seperti itu!"
+1009001000810040,果穂,"うーーー……！
+このあとのお話がスゴく気になります！","Uuuuh……!
+Aku penasaran banget dengan cerita selanjutnya!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1009001000810050,果穂,"そうなんですね！　じゃあ、あんまり内容を
+話さないようにしておきます","Begitu, ya! Kalau begitu, aku usahakan
+tidak banyak menceritakan isinya."
+1009001000810060,果穂,"でも、とにかくスゴい回だったので、
+楽しみにしていてくださいね！","Tapi pokoknya episodenya hebat banget,
+jadi nantikan, ya!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan biasa saja.)"
+1009001000810070,果穂,"そうなんですか……
+スゴく大事な回だったんですよー","Begitu, ya……
+Padahal itu episode yang sangat penting, lho."
+1009001000810080,果穂,"でも、見逃しちゃったんだったら、
+仕方ないですよね","Tapi kalau terlewat,
+mau bagaimana lagi, ya."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/100900100081.json,,
+Translator,Maribel,,

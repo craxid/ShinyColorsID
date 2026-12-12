@@ -1,0 +1,30 @@
+id,name,text,trans
+1011001001410010,樹里,"なぁプロデューサー、
+事務所にいる時、昼ごはんはどーしてんだ？","Hei Produser,
+waktu di kantor makan siangnya bagaimana?"
+0000000000000,プロデューサー,どうしたんだ、急に,Kenapa mendadak?
+1011001001410020,樹里,"いや、なんか気になってさ
+やっぱ外に食べに行くのか？","Nggak, aku penasaran saja.
+Kamu makan di luar, kan?"
+0000000000000,プロデューサー,俺は昼ごはんはいつも……,Makan siangku selalu...
+select,,屋上でお弁当！,Bekal di atap!
+select,,定食屋へ行く,Pergi ke warung set menu.
+select,,健康的にバナナ！,Pisang yang sehat!
+1011001001410030,樹里,お、実はアタシも学校の屋上で弁当食べること多いんだ,"Oh, sebenarnya aku juga sering makan bekal
+di atap sekolah."
+1011001001410040,樹里,"いつもはひとりだけど、
+プロデューサーとなら一緒してもいいかもな！","Biasanya sendiri, tapi kalau dengan Produser
+mungkin boleh bareng!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, kami bicara dengan seru.)"
+1011001001410050,樹里,おー、定食屋か。なんだか男って感じがするな,"Oh, warung set menu. Rasanya laki-laki banget."
+1011001001410060,樹里,"今度プロデューサーがよく行く定食屋に
+連れてってくれよ","Lain kali ajak aku ke warung set menu
+yang sering Produser datangi."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bicara biasa saja.)"
+1011001001410070,樹里,"はあ？　バナナだけ？
+朝じゃなくて昼だぞ？","Hah? Cuma pisang?
+Ini siang, bukan pagi, lho?"
+1011001001410080,樹里,それ、健康って言えんのか？,Itu bisa dibilang sehat?
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101100100141.json,,
+Translator,Enzo and Mondo,,

@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,"よくやった、１次審査突破だ！
+さすがだな、夏葉！","Kerja bagus, kamu lolos seleksi pertama!\nHebat memang, Natsuha!"
+7013001010010,夏葉,"何をはしゃいでいるの、まだ１次審査よ
+これぐらい通って当然でしょう？","Kenapa kamu heboh begitu, ini baru seleksi pertama.\nLolos segini sudah sewajarnya kan?"
+0000000000000,プロデューサー,"そうだな
+でも、やっぱりすごいものはすごいよ、おめでとう","Iya juga sih.\nTapi yang hebat tetap hebat, selamat ya."
+7013001010020,夏葉,"これからまだまだ先へ進まなくてはいけないというのに、
+のん気なものね？","Padahal kita masih harus melangkah jauh ke depan,\nkamu santai banget ya?"
+7013001010030,夏葉,次の審査通過に向けて改善すべき点はたくさんあるわ,Ada banyak hal yang harus diperbaiki buat lolos seleksi berikutnya.
+7013001010040,夏葉,私には立ち止まる時間なんていらないの！,Aku nggak butuh waktu buat berhenti!
+0000000000000,プロデューサー,"さすがだな
+そのやる気は夏葉の魅力の１つだよ",Hebat memang.\nSemangat itu salah satu pesona Natsuha lho.
+7013001010050,夏葉,"まったく……そんなことを言っている暇があるのなら、
+レッスンに付き合いなさい！","Duh... kalau ada waktu buat bilang begitu,\ntemani aku latihan!"
+7013001010060,夏葉,行くわよ！,Ayo pergi!
+0000000000000,プロデューサー,ん、どうした？,"Hm, ada apa?"
+7013001010070,夏葉,"……でも
+やっぱり努力が認められるっていうのは、うれしいことね",...Tapi\nternyata usaha yang diakui itu memang menyenangkan ya.
+0000000000000,プロデューサー,（本当は１次審査通過したのが嬉しかったんだな……）,(Sebenarnya dia senang lolos seleksi pertama ya...)
+0000000000000,プロデューサー,"夏葉は人１倍努力していたからな、
+それが多くの人にも伝わった……当然の結果だよ","Natsuha sudah berusaha lebih keras dari orang lain,\ndan itu tersampaikan ke banyak orang... hasil yang wajar."
+7013001010080,夏葉,……いいえ！　まだまだ、これからよ！,"...Nggak! Masih jauh, ini baru mulai!"
+7013001010090,夏葉,"世界一になるためには、トレーニングもレッスンも
+もっともっと頑張らないといけないわ！","Buat jadi nomor satu di dunia, latihan dan pelajaran\nharus kuusahakan lebih keras lagi!"
+0000000000000,プロデューサー,"わかった、夏葉がトップアイドルになれるように
+俺も全力でサポートするよ","Paham, biar Natsuha bisa jadi idol papan atas,\naku juga akan mendukung sepenuh tenaga."
+7013001010100,夏葉,"そうよ、プロデューサーにも
+もっとこれまで以上に頑張ってもらわないと！","Iya, Produser juga\nharus berusaha lebih keras dari sebelumnya!"
+7013001010110,夏葉,でも、１番大切なのは私自身の努力だわ,Tapi yang paling penting adalah usahaku sendiri.
+0000000000000,プロデューサー,夏葉はこれまでどおり頑張れば大丈夫だ,Natsuha akan baik-baik saja kalau berusaha seperti selama ini.
+7013001010120,夏葉,"いいえ、高みを目指す為には、これまで以上に
+もっと自分を磨かないといけないのよ！","Nggak, buat mengincar tempat yang lebih tinggi,\naku harus mengasah diriku lebih dari sebelumnya!"
+7013001010130,夏葉,プロデューサー、これからもっと私、頑張るから！,"Produser, mulai sekarang aku akan berusaha lebih keras!"
+7013001010140,夏葉,絶対、世界一のアイドルになってみせるわ！,Aku pasti akan jadi idol nomor satu di dunia!
+info,produce_events/701300101.json,,
+Translator,,,

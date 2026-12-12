@@ -1,0 +1,29 @@
+id,name,text,trans
+0000000000000,プロデューサー,ん？　さっきから俺を見てどうかしたのか？,"Hm? Dari tadi kamu melihatku, ada apa?"
+1011001001510010,樹里,あ……いや、ふと思ったんだけどよ,"Ah... nggak, aku tiba-tiba kepikiran."
+1011001001510020,樹里,"感謝ってのは、後々後悔しねーためにも
+ちゃんと口に出したほうがいいと思ってよ","Rasa terima kasih itu, agar tidak menyesal nanti,
+lebih baik diucapkan dengan benar."
+0000000000000,プロデューサー,感謝か、そうだな……,"Terima kasih, ya, memang..."
+select,,いつもありがとう、樹里,"Selalu makasih, Juri."
+select,,口にしなくても伝わるぞ,"Meski tidak diucapkan,
+aku paham."
+select,,好きなだけ言ってくれ,"Bilang saja
+sepuasmu."
+1011001001510030,樹里,"違うって！　アタシが感謝されるんじゃなくて、
+アタシが伝えたかったんだよ","Bukan begitu! Bukan aku yang diberi terima kasih,
+aku yang ingin menyampaikannya."
+1011001001510040,樹里,あー、その……プロデューサー、いつもありがとな,"Ah, itu... Produser, selalu makasih."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, kami bicara dengan seru.)"
+1011001001510050,樹里,なるほど、口にしなくても態度でってことだよな,"Begitu, meski tidak diucapkan, dengan sikap, ya."
+1011001001510060,樹里,"じゃあ、アタシも態度で示すことにするぜ！
+さ、今日は何するプロデューサー？","Kalau begitu aku juga akan menunjukkannya dengan sikap!
+Nah, hari ini ngapain, Produser?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bicara biasa saja.)"
+1011001001510070,樹里,む……そういう感じで言われるとよ……,Hmm... kalau dibilang begitu...
+1011001001510080,樹里,"……はぁ、もういいや
+さっき言ったことは忘れてくれ","...Hah, sudahlah.
+Lupakan yang barusan kubilang."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101100100151.json,,
+Translator,Enzo and Mondo,,

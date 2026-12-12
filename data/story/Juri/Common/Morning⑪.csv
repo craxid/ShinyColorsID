@@ -1,0 +1,33 @@
+id,name,text,trans
+0000000000000,プロデューサー,"おっ、樹里が読んでいるのは、
+ゲーム雑誌じゃないか？","Oh, yang Juri baca itu
+majalah game, bukan?"
+1011001001110010,樹里,"ああ、面白そうな新作が多くて、
+どれ買おうか悩んでてさ……","Iya, banyak rilisan baru yang menarik,
+aku bingung mau beli yang mana..."
+1011001001110020,樹里,プロデューサーは何がいいと思う？,Menurut Produser apa yang bagus?
+0000000000000,プロデューサー,新作のゲームか……,"Game baru, ya..."
+select,,"激しい格闘ゲーム
+はどうだ？","Game pertarungan sengit
+bagaimana?"
+select,,"太鼓の
+リズムゲームは？","Game ritme
+taiko bagaimana?"
+select,,"のんびり
+牧場ゲームは？","Game peternakan
+santai bagaimana?"
+1011001001110030,樹里,"お、わかってんじゃん！
+やっぱ格闘ゲームは燃えるよな！","Oh, kamu paham!
+Game pertarungan memang membara!"
+1011001001110040,樹里,もし買ったらプロデューサーも一緒に対戦しようぜ！,"Kalau kubeli, Produser juga bertanding denganku!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, kami bicara dengan seru.)"
+1011001001110050,樹里,リズムゲームは得意分野だ,Game ritme itu bidang keahlianku.
+1011001001110060,樹里,結構ゲーセンとかでもやってたんだぜ,Aku cukup sering main di arcade juga.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bicara biasa saja.)"
+1011001001110070,樹里,"牧場か
+なんかすぐ眠くなっちまいそうだなー","Peternakan, ya.
+Kayaknya aku akan cepat mengantuk."
+1011001001110080,樹里,ま、候補として考えとくよ,"Yah, akan kupertimbangkan sebagai kandidat."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101100100111.json,,
+Translator,Enzo and Mondo,,

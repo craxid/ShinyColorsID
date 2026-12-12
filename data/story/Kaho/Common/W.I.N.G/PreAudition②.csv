@@ -1,0 +1,24 @@
+id,name,text,trans
+4009001000120010,果穂,"見てください、プロデューサーさんっ！
+あの子、スッゴくかわいいです！　あ、あっちの子も！","Lihat, Produser-san!
+Anak itu lucu banget! Ah, anak di sana juga!"
+0000000000000,プロデューサー,（他のアイドルが気になるみたいだな……）,(Dia penasaran dengan idol lain……)
+select,,"あとで一緒に
+挨拶に行こうか","Nanti ayo pergi menyapa
+bersama?"
+select,,果穂が一番だよ,Kaho nomor satu.
+select,,気にしなくてもいい,Tidak usah dipedulikan.
+4009001000120020,果穂,"えっ、いいんですかっ？
+わぁ……やったー！　約束ですっ！","Eh, boleh?
+Wah…… hore! Janji!"
+0000000000000,プロデューサー,（喜んでくれたみたいだな）,(Dia kelihatan senang.)
+4009001000120030,果穂,"わぁ、本当ですかっ！？
+えへへ、ありがとうございますっ！","Wah, benarkah!?
+Ehehe, terima kasih!"
+0000000000000,プロデューサー,（自信がついたみたいだ）,(Sepertinya dia jadi percaya diri.)
+4009001000120040,果穂,"そ、そうですよねっ
+あたしはあたし、ですもんねっ！","I-iya juga.
+Aku adalah aku, kan!"
+0000000000000,プロデューサー,（少し、落ち着いたようだ）,(Dia kelihatan agak tenang.)
+info,produce_communication_cheers/400900100012.json,,
+Translator,,,

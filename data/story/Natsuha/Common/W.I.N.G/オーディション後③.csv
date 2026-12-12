@@ -1,0 +1,13 @@
+id,name,text,trans
+0000000000000,プロデューサー,やったな、夏葉。無事……合格だ！,"Berhasil ya, Natsuha. Dengan selamat... lulus!"
+5013001000210010,夏葉,うふふ、今までの成果が出たわね,"Ufufu, hasil selama ini kelihatan ya."
+0000000000000,プロデューサー,ああ、心にも余裕を持てているようだな,"Iya, hatimu juga kelihatan tenang ya."
+5013001000210020,夏葉,"そうね
+でも、これは私ひとりの力じゃない",Iya ya.\nTapi ini bukan kekuatanku sendiri.
+5013001000210030,夏葉,アナタのサポートがあるからよ,Karena ada dukunganmu.
+0000000000000,プロデューサー,"そう言ってくれると嬉しいよ
+これからも一緒に頑張っていこう",Dibilang begitu aku senang.\nMulai sekarang pun ayo berusaha bersama.
+5013001000210040,夏葉,"……ありがとう、プロデューサー
+頼りにしているわ。これからもよろしくね","...Makasih, Produser.\nAku mengandalkanmu. Mohon bantuannya terus ya."
+info,produce_communication_auditions/501300100021.json,,
+Translator,,,vio

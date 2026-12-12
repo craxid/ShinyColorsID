@@ -1,0 +1,35 @@
+id,name,text,trans
+7901001040010,はづき,"残念ですね……。一次審査を突破できたんですし、
+この調子で、と思ったんですけど","Sayang sekali ya... Padahal dia sudah bisa melewati seleksi pertama,\nsaya pikir dia bisa melanjutkan dengan ritme ini."
+7901001040020,はづき,現実は、なかなか厳しいですね……,Kenyataan memang cukup keras ya...
+7902001040010,社長,"しかし、新人アイドルと新人プロデューサーにしては、
+悪くない結果だった","Tapi, untuk idol pemula dan produser pemula,\nhasilnya nggak buruk."
+0000000000000,プロデューサー,"でも、まだまだ先にも行けたと思うんです
+俺にもっと力があれば……！",Tapi saya rasa kami masih bisa melangkah lebih jauh.\nKalau saja saya punya lebih banyak kemampuan...!
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Aku memang mengapresiasimu, tapi aku nggak mau mendengar keluhan."
+7902001040030,社長,"力が足りないのなら、彼女とともに
+これから成長していけばいいだけのことだ","Kalau kemampuanmu kurang, tinggal tumbuh\nbersamanya mulai sekarang."
+0000000000000,プロデューサー,"……そうですね
+彼女に、会いに行ってきます",...Benar juga.\nSaya akan menemuinya.
+7902001040040,社長,ああ、行ってこい,"Iya, pergilah."
+0000000000000,プロデューサー,"すまない
+２次審査は通過できなかった……",Maaf.\nKamu nggak bisa lolos seleksi kedua...
+7013001040010,夏葉,……そう,...Begitu ya.
+7013001040020,夏葉,"……早く、早く帰ってレッスンしましょう、
+プロデューサー！","...Cepat, cepat pulang dan latihan yuk,\nProduser!"
+0000000000000,プロデューサー,ま、待て、どうしたんだ？,"T-tunggu, ada apa?"
+7013001040030,夏葉,"私の努力が足りなかったのよ、余計なことに気を取られて
+……もっと頑張れたはずだったのに――","Usahaku yang kurang, aku teralihkan hal yang nggak perlu\n...Padahal aku bisa berusaha lebih keras――"
+0000000000000,プロデューサー,"いいか、落ち着くんだ。『W.I.N.G.』に出られないのは
+残念だけど、それがすべてじゃない","Dengar, tenang dulu. Nggak bisa tampil di 『W.I.N.G.』\nmemang disayangkan, tapi itu bukan segalanya."
+7013001040040,夏葉,"……そうね
+ありがとうプロデューサー","...Iya ya.\nMakasih, Produser."
+7013001040050,夏葉,"大丈夫、もう落ち着いたわ
+取り乱したりしてごめんなさい……","Nggak apa-apa, aku sudah tenang.\nMaaf sudah panik..."
+7013001040060,夏葉,私の実力が、まだ足りなかっただけ,Kemampuanku saja yang masih kurang.
+7013001040070,夏葉,"……
+お願い、プロデューサー。今からレッスンに付き合って","......\nKumohon, Produser. Temani aku latihan sekarang."
+7013001040080,夏葉,"……私は、もっともっと努力をして
+魅力的なアイドルになるわ！",...Aku akan berusaha lebih keras lagi\ndan jadi idol yang memikat!
+info,produce_events/701300104.json,,
+Translator,,,

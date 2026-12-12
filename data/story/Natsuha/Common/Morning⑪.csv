@@ -1,0 +1,25 @@
+id,name,text,trans
+1013001001110010,夏葉,"あっ、プロデューサー
+コンビニのご飯ばかりじゃ健康的とは言えないわね","Ah, Produser.\nKalau cuma makan makanan minimarket, nggak bisa dibilang sehat lho."
+0000000000000,プロデューサー,……確かにそうだな……,...Memang benar sih...
+1013001001110020,夏葉,自分で作ると健康にいいものも作れるし、オススメよ？,"Kalau masak sendiri, kamu bisa bikin yang sehat juga, kurekomendasikan lho?"
+0000000000000,プロデューサー,（自炊か……）,(Masak sendiri ya...)
+select,,作り方を教えてくれ,Ajarin aku\ncaranya dong.
+select,,"やっぱり
+いい材料を使うのか？",Memang harus pakai\nbahan yang bagus\nya?
+select,,大変そうだな,Kelihatannya\nrepot ya.
+1013001001110030,夏葉,"作り方ね、もちろんいいわ♪
+教えたらちゃんと毎日作るのよ？","Cara masaknya ya, tentu boleh♪\nKalau sudah kuajari, masak sendiri tiap hari ya?"
+1013001001110040,夏葉,"アナタが身体を壊すと私たちみんな困るんだから
+体調管理はしっかりね？","Kalau badanmu rusak, kami semua yang repot,\njadi jaga kondisi tubuhmu baik-baik ya?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1013001001110050,夏葉,"確かにいいものを使えばおいしいものはできるけど
+そればかりじゃ栄養が偏るわ","Memang kalau pakai bahan bagus hasilnya enak,\ntapi kalau cuma itu gizinya jadi nggak seimbang."
+1013001001110060,夏葉,"そういうバランスに気を付けるためにも
+自分で作るのが１番！　外食じゃそうはいかないわよ","Buat memperhatikan keseimbangan seperti itu,\nmasak sendiri itu yang terbaik! Makan di luar nggak bisa begitu lho."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja sih.)"
+1013001001110070,夏葉,何を言っているの？　身体を壊すほうがよっぽど大変だわ,Apa yang kamu bilang? Merusak badan itu jauh lebih repot.
+1013001001110080,夏葉,体調管理の為には自炊を選択するのが当然よ,"Buat menjaga kondisi tubuh, memilih masak sendiri itu sudah sewajarnya."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang yang lain...)
+info,produce_communications/101300100111.json,,
+Translator,,,

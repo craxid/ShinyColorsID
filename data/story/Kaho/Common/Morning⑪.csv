@@ -1,0 +1,25 @@
+id,name,text,trans
+1009001001110010,果穂,プロデューサーさん、大変です！,"Produser-san, gawat!"
+0000000000000,プロデューサー,どうした、そんなに慌てて,"Ada apa, panik begitu?"
+1009001001110020,果穂,"ここに来る途中で空に光る何かをみたんです！
+あれはなんだったんでしょうか？","Dalam perjalanan ke sini, aku melihat sesuatu bercahaya di langit!
+Itu apa, ya?"
+0000000000000,プロデューサー,んー、そうだなぁ。果穂が見た光は……,"Hmm, begitu, ya. Cahaya yang Kaho lihat……"
+select,,ヒーローに違いない,Pasti hero.
+select,,UFOだったのかも,Mungkin UFO.
+select,,飛行機じゃないかな,Mungkin pesawat.
+1009001001110030,果穂,"プロデューサーさんもそう思いますかっ！
+ヒーローは街の平和を守るため、パトロールをするんですっ","Produser-san juga berpikir begitu!
+Hero berpatroli demi menjaga kedamaian kota!"
+1009001001110040,果穂,"人知れずみんなを守る。ヒーローはカッコいいです！
+あたしも、ヒーローみたいに頑張らなくっちゃ！","Melindungi semua orang tanpa diketahui. Hero keren!
+Aku juga harus berusaha seperti hero!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1009001001110050,果穂,UFO！？　地球を侵略しに来た宇宙人でしょうか？,UFO!? Alien yang datang menyerang Bumi?
+1009001001110060,果穂,あたしがヒーローとして、地球を守らないと！,Aku sebagai hero harus melindungi Bumi!
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan biasa saja.)"
+1009001001110070,果穂,うーん、そうかもしれません……,"Hmm, mungkin saja……"
+1009001001110080,果穂,でも、あの動きは飛行機じゃなかったような……,Tapi gerakannya seperti bukan pesawat……
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/100900100111.json,,
+Translator,Maribel,,

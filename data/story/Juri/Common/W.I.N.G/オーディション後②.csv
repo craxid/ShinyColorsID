@@ -1,0 +1,19 @@
+id,name,text,trans
+5011001000120010,樹里,"……すまねー、プロデューサー
+オーディション、落ちちまった","...Maaf ya, Produser.\nAku gagal audisi."
+5011001000120020,樹里,"なんつーか、もう少しどうにかなると思ってたんだけどさ
+自分の力不足を思い知らされたよ……","Rasanya kupikir masih bisa kuusahakan sedikit lagi,\ntapi aku jadi sadar kemampuanku masih kurang..."
+0000000000000,プロデューサー,"樹里……
+今回の結果は、残念だったな",Juri...\nHasil kali ini memang mengecewakan.
+0000000000000,プロデューサー,"だけど、自分の力不足に気づけたことは大きな収穫だぞ
+次にやるべきことも、見えてくるはずだ","Tapi menyadari kekuranganmu itu hasil yang besar, lho.\nKamu pasti jadi bisa melihat apa yang harus dilakukan berikutnya."
+5011001000120030,樹里,"……！　ああ、わかってる
+このままじゃ終われねーよな……","...! Iya, aku paham.\nAku nggak bisa berakhir begini saja..."
+5011001000120040,樹里,"よし、次こそは
+ぜってーオーディションに合格してやるぜ！","Baik, lain kali\npasti akan kuloloskan audisinya!"
+5011001000120050,樹里,"プロデューサー
+さっそくレッスンに付き合ってくれねーか？","Produser,\nmaukah kamu langsung menemaniku latihan?"
+0000000000000,プロデューサー,"ああ、その意気だ！
+その気持ちがあるなら、次こそはきっとうまくいくさ！","Iya, semangat itu bagus!\nKalau punya perasaan itu, lain kali pasti berhasil!"
+info,produce_communication_auditions/501100100012.json,,
+Translator,Enzo and Mondo,,

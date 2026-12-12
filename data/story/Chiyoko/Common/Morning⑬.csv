@@ -1,0 +1,33 @@
+id,name,text,trans
+1010001001310010,智代子,プロデューサーさん、この写真見てください！,"Produser-san, lihat foto ini!"
+0000000000000,プロデューサー,どうしたんだ、これ。智代子が作ったのか？,"Ini apa? Kamu yang membuat, Chiyoko?"
+1010001001310020,智代子,"違います違います！　このはっぴとハチマキは、
+両親がイベントの度に手作りしてくれてるんです！","Bukan, bukan! Happi dan hachimaki ini dibuatkan orang tuaku
+dengan tangan setiap ada acara!"
+0000000000000,プロデューサー,そうなのか、すごいな！,"Begitu ya, hebat!"
+select,,愛情たっぷりだな,Penuh kasih sayang ya.
+select,,仲がいいんだな,Kalian akrab ya.
+select,,"茶色のハチマキ
+……？","Hachimaki cokelat
+...?"
+1010001001310030,智代子,"はい！　私にとっては自慢の応援グッズです！
+これ、とっても目立つんですよ！","Iya! Buatku ini perlengkapan dukungan yang kubanggakan!
+Ini sangat mencolok lho!"
+1010001001310040,智代子,"だからイベント会場でも、
+家族はすぐに見つけられるんです","Jadi di lokasi acara pun,
+keluargaku bisa langsung ketemu."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1010001001310050,智代子,"えへへ、そうなんです
+私のお仕事も、ずっと応援してくれてますし","Ehehe, iya.
+Pekerjaanku juga selalu mereka dukung."
+1010001001310060,智代子,"だからもっと頑張って、家族にもっと
+喜んでもらいたいなって思ってます！","Makanya aku ingin lebih berusaha,
+supaya keluargaku makin senang!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1010001001310070,智代子,こ、これは茶色じゃなくてチョコ色です！,"I-ini bukan cokelat muda, ini warna cokelat!"
+1010001001310080,智代子,"こっちはビターチョコ色で、
+こっちはいちごチョコ色なんですっ","Yang ini warna cokelat pahit,
+yang ini warna cokelat stroberi."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101000100131.json,,
+Translator,,,

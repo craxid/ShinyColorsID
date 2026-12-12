@@ -1,0 +1,20 @@
+id,name,text,trans
+6009003020010,果穂,プロデューサーさん！　見ててくれましたか！？,Produser-san! Produser-san melihatku!?
+0000000000000,プロデューサー,"おう、見てたよ！
+やったな……！","Iya, aku melihat!
+Kamu berhasil……!"
+6009003020020,果穂,はいっ！,Iya!
+6009003020030,果穂,"プロデューサーさんが言ってた、
+『観客の人たちは味方』って、本当でした！","Kata Produser-san,
+『penonton adalah sekutu』, ternyata benar!"
+6009003020040,果穂,スッゴく心強かったです！,Rasanya menenangkan banget!
+0000000000000,プロデューサー,それは、きっと果穂が頑張ってたからだな,Itu pasti karena Kaho berusaha.
+0000000000000,プロデューサー,"見てる人も、果穂の頑張りを見て、
+きっと応援したいって思ってくれたんだ","Orang yang menonton melihat usaha Kaho,
+pasti jadi ingin mendukung."
+6009003020050,果穂,そうだったらうれしいです……っ！,Kalau begitu aku senang……!
+6009003020060,果穂,"決勝も、おうえんしてもらえるように、
+がんばりますっ！","Di final juga, supaya didukung,
+aku akan berusaha!"
+info,produce_events/600900302.json,,
+Translator,Maribel,,

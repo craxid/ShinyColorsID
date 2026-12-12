@@ -1,0 +1,38 @@
+id,name,text,trans
+7010001070010,智代子,ふーっ……,Fuh...
+0000000000000,プロデューサー,智代子、結果が出たぞ！,"Chiyoko, hasilnya sudah keluar!"
+7010001070020,智代子,あっ、プロデューサーさん、お帰りなさい！,"Ah, Produser-san, selamat datang kembali!"
+7010001070030,智代子,……どうでしたか……？,...Bagaimana hasilnya...?
+0000000000000,プロデューサー,"――おめでとう、智代子！
+『W.I.N.G.』出場決定だ！","──Selamat, Chiyoko!
+Kamu dipastikan tampil di W.I.N.G.!"
+7010001070040,智代子,"……ほ、本当ですか！　本当ですよね！？
+やったぁあ！　嬉しい！","...Be-benarkah! Benar kan!?
+Yeay! Senang!"
+7010001070050,智代子,"こ、これ……
+夢じゃないんですよね……？","I-ini...
+bukan mimpi kan...?"
+0000000000000,プロデューサー,"ああ。夢なんかじゃないぞ
+正真正銘、智代子が掴み取った結果だ！","Iya. Ini bukan mimpi.
+Ini hasil asli yang kamu raih, Chiyoko!"
+7010001070060,智代子,"……はい！
+私、ついにここまで来れたんですね！","...Iya!
+Aku akhirnya bisa sampai sejauh ini ya!"
+0000000000000,プロデューサー,ああ、よく頑張ったな,"Iya, kamu sudah berusaha keras."
+7010001070070,智代子,はい……はい！,Iya... iya!
+7010001070080,智代子,"……でも、私が頑張れたのは
+ファンのみんなとプロデューサーさんのおかげです","...Tapi aku bisa berusaha karena
+semua penggemar dan Produser-san."
+7010001070090,智代子,今の私でいいんだって、みんなが教えてくれたから！,Karena semua mengajarkanku bahwa diriku yang sekarang sudah cukup!
+0000000000000,プロデューサー,"ああ
+智代子は、ファンの期待にしっかり応えたんだ","Iya.
+Kamu benar-benar menjawab harapan penggemar, Chiyoko."
+7010001070100,智代子,プロデューサーさん……！,Produser-san...!
+7010001070110,智代子,私を応援してくれた人たちのためにも……,Demi orang-orang yang mendukungku...
+7010001070120,智代子,"そして、私を支えてくれたプロデューサーさんのためにも、
+優勝したいです！","Dan demi Produser-san yang menopangku,
+aku ingin menang!"
+0000000000000,プロデューサー,……あぁ、絶対に優勝しよう！,"...Iya, ayo pasti menang!"
+7010001070130,智代子,はい！,Iya!
+info,produce_events/701000107.json,,
+Translator,,,

@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,あくびをしているが……寝不足か、樹里？,"Kamu menguap... kurang tidur, Juri?"
+1011001000210010,樹里,あ、見られたか……,"Ah, ketahuan..."
+1011001000210020,樹里,"昔の習慣のせいなのか、
+早く目が覚めちまう日があるんだよな","Mungkin karena kebiasaan lama,
+ada hari aku bangun cepat."
+0000000000000,プロデューサー,（樹里はまだ眠そうだ）,(Juri masih mengantuk.)
+select,,"体調管理には
+気を付けろよ？","Jaga kesehatanmu,
+ya?"
+select,,まだ少し寝てていいよ,"Tidur sebentar lagi
+boleh."
+select,,"気合だ！
+気合を入れろ！","Semangat!
+Keluarkan semangatmu!"
+1011001000210030,樹里,"へへっ、体調管理が大事なことくらいわかってるよ
+言われるまでもないって","Hehe, aku tahu menjaga kesehatan itu penting.
+Tidak perlu dibilang."
+1011001000210040,樹里,でも、心配してくれてありがとな,Tapi makasih sudah khawatir.
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, kami bicara dengan seru.)"
+1011001000210050,樹里,"気を遣ってくれてありがとよ
+アンタ、意外と優しいよな","Makasih sudah perhatian.
+Kamu ternyata baik, ya."
+1011001000210060,樹里,"ま、でも気にしないでくれ
+これくらい気合で何とかするよ","Yah, tapi jangan khawatir.
+Segini akan kuatasi dengan semangat."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bicara biasa saja.)"
+1011001000210070,樹里,"あ～、大声だすなよな
+気合い入れないといけないことくらい、わかってるよ","Ah, jangan bersuara keras.
+Aku tahu harus semangat."
+1011001000210080,樹里,ったく、アタシの根性、見損なうなよな,"Ya ampun, jangan remehkan tekadku."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101100100021.json,,
+Translator,Ruru,,

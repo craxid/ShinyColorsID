@@ -1,0 +1,34 @@
+id,name,text,trans
+1010001000210010,智代子,"園田智代子です！　……違うかなぁ……？
+みんなこんにちは！　えへへ、チョコですっ！　……うーん","Aku Sonoda Chiyoko! ...Bukan begitu ya...?
+Halo semuanya! Ehehe, aku Choco! ...Hmm."
+0000000000000,プロデューサー,鏡とにらめっこして、どうしたんだ？,Kenapa kamu menatap cermin begitu?
+1010001000210020,智代子,"あっ、プロデューサーさん！　おはようございます！
+挨拶と笑顔の練習をしていました！","Ah, Produser-san! Selamat pagi!
+Aku sedang latihan salam dan senyum!"
+0000000000000,プロデューサー,（こういう積み重ねは大事だよな）,(Kebiasaan kecil seperti ini penting ya.)
+select,,いい笑顔だったよ,Senyummu tadi bagus.
+select,,いい心がけだ,Semangatmu bagus.
+select,,もっと口角を上げて,"Naikkan sudut bibirmu
+sedikit lagi."
+1010001000210030,智代子,本当ですか！？　わーい！　練習の成果ですねっ,Benarkah!? Yeay! Hasil latihanku nih.
+1010001000210040,智代子,"でもまだ油断しませんよ、最高の笑顔を追求していきます！
+チョコアイドルは進化し続けるアイドルですから！","Tapi aku belum boleh lengah, aku akan mengejar senyum terbaik!
+Soalnya idol cokelat adalah idol yang terus berevolusi!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1010001000210050,智代子,"えへへ、ありがとうございます！
+きっとこれ、ちりも積もればっていうヤツですよね！","Ehehe, terima kasih!
+Ini pasti yang namanya sedikit demi sedikit jadi bukit, ya!"
+1010001000210060,智代子,"いつでも笑顔を届けられるように、
+私、これからも頑張ります！","Aku akan terus berusaha,
+supaya bisa menyampaikan senyum kapan pun!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1010001000210070,智代子,"な、なるほど！　アドバイスありがとうございます……！
+……にー……？","O-oh begitu! Terima kasih sarannya...!
+...Nii...?"
+1010001000210080,智代子,"うぅ、変にならないようにするの、難しいですね……
+ぷるぷるしちゃいます……","Uh, susah ya supaya tidak terlihat aneh...
+Senyumku bergetar..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101000100021.json,,
+Translator,,,

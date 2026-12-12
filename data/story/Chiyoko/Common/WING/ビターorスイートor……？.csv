@@ -1,0 +1,165 @@
+id,name,text,trans
+1010001040010,智代子,うぅ……オーディション……ダメでしたね……,Uh... audisinya... gagal ya...
+0000000000000,プロデューサー,"智代子……そんなに落ち込むな
+参加者も多かったし、こういう時もある","Chiyoko... jangan terlalu murung.
+Pesertanya banyak, hal seperti ini memang terjadi."
+1010001040020,智代子,プロデューサーさん……でも……,Produser-san... tapi...
+1010001040030,智代子,"……はっ！　も、もしかして、
+みんな、チョコアイドルに飽きちゃったんじゃ……！","...Ah! J-jangan-jangan
+semua bosan dengan idol cokelat...!"
+0000000000000,プロデューサー,いや、そんなことは……,"Nggak, itu tidak..."
+1010001040040,智代子,"このままじゃダメですよね！？
+停滞はよくないって聞きました！","Begini terus tidak boleh ya!?
+Kudengar stagnan itu tidak baik!"
+1010001040050,智代子,"路線変更、してみます！
+チョコアイドル以外のアイドルになります！","Aku coba ubah arah!
+Aku akan jadi idol selain idol cokelat!"
+1010001040060,智代子,"プロデューサーさん、ちょっと
+練習させてもらってもいいですか？","Produser-san, bolehkah aku
+latihan sebentar?"
+0000000000000,プロデューサー,あ、ああ……,I-iya...
+1010001040070,智代子,"じゃあいきますね！
+こほんっ","Kalau begitu aku mulai ya!
+Ehem."
+1010001040080,智代子,"……私は園田智代子よ。会えて光栄に思うことね
+だって私は将来、世界一になるアイドルなんだから","...Aku Sonoda Chiyoko. Merasa terhormatlah bertemu denganku.
+Soalnya aku idol yang kelak jadi nomor satu dunia."
+0000000000000,プロデューサー,……えっと、それは……,"...Anu, itu..."
+1010001040090,智代子,"キリッとしたお嬢様キャラです、どうですか！？
+それから、えっと……！","Karakter nona tegas, bagaimana!?
+Lalu, anu...!"
+1010001040100,智代子,"……園田……智代子……です
+好きなもの、は……お菓子と、ご飯……です……","...Sonoda... Chiyoko...
+Yang kusuka... camilan manis dan... nasi..."
+0000000000000,プロデューサー,それは、寡黙キャラ……とか？,Itu karakter pendiam... ya?
+1010001040110,智代子,わあ、プロデューサーさん、アタリです！,"Wah, Produser-san, tepat!"
+1010001040120,智代子,"……でもな、こんなんでアタシを分かった気になってたら
+痛い目見んぞ。気ぃつけろよ","...Tapi kalau kau merasa sudah paham aku cuma dari ini,
+kau akan celaka. Hati-hati ya."
+0000000000000,プロデューサー,次はヤンキーキャラ、と……,"Berikutnya karakter yankee, ya..."
+1010001040130,智代子,"これだけあったら、飽きられちゃったりしないですよねっ
+……今度の握手会で、色々チャレンジしてみます！","Kalau sebanyak ini, tidak akan bosan ya.
+...Di acara jabat tangan berikutnya aku coba berbagai tantangan!"
+0000000000000,プロデューサー,"……そうだな。せっかく考えたんだから、
+きちんと試しておいで","...Iya. Sudah susah payah kamu pikirkan,
+coba dengan benar ya."
+1010001040140,智代子,うぅ～……全然しっくりきませんでした……！,Uh~... sama sekali tidak terasa pas...!
+1010001040150,智代子,"ファンのみんなや、メンバーのみんなにも
+心配されたり笑われたりしちゃいましたし……","Penggemar dan anggota lain
+mengkhawatirkanku dan menertawakanku..."
+0000000000000,プロデューサー,とりあえず、お疲れ様,"Pokoknya, kerja bagus."
+1010001040160,智代子,"いろんなキャラを試したのに……
+一体何がダメだったんでしょう……","Padahal aku mencoba berbagai karakter...
+apanya yang salah ya..."
+0000000000000,プロデューサー,智代子……,Chiyoko...
+select,,"智代子が落ち着く
+スタイルは？","Gaya apa yang membuatmu
+nyaman?"
+select,,"ファンはなんて
+言ってた？","Penggemar bilang
+apa?"
+select,,"本当は気づいてるん
+じゃないか？","Kamu sebenarnya sudah sadar,
+kan?"
+0000000000000,プロデューサー,"智代子が落ち着く
+スタイルは？","Gaya apa yang membuatmu
+nyaman?"
+1010001040170,智代子,"え？　えっと……私が落ち着くのは、
+甘いものを持って、チョコのことを話して……","Eh? Anu... yang membuatku nyaman itu
+memegang yang manis-manis dan ngomongin cokelat..."
+1010001040180,智代子,あ……これって……,Ah... ini...
+1010001040190,智代子,"そっか……やっぱり、私、チョコアイドルなんですね
+チョコが一番、ぴったりに思えました！","Begitu ya... memang aku idol cokelat ya.
+Cokelat terasa paling pas!"
+0000000000000,プロデューサー,"ああ、俺もそう思うよ
+そのほうが智代子らしい","Iya, aku juga berpikir begitu.
+Itu lebih seperti kamu, Chiyoko."
+1010001040200,智代子,えへへ……ありがとうございます,Ehehe... terima kasih.
+1010001040210,智代子,"なんだか遠回りしちゃいましたけど
+自分に嘘ついてもしょうがないですもんね！","Aku sempat memutar jauh,
+tapi berbohong pada diri sendiri tidak ada gunanya ya!"
+1010001040220,智代子,もう迷わないで、チョコアイドルをやっていきます！,"Aku tidak akan ragu lagi, akan terus jadi idol cokelat!"
+0000000000000,プロデューサー,ああ、その意気だ！,"Iya, itu semangatnya!"
+1010001040230,智代子,"チョコアイドル園田智代子、再始動！
+っていうか……","Idol cokelat Sonoda Chiyoko, mulai lagi!
+Atau lebih tepatnya..."
+1010001040240,智代子,"園田智代子がチョコアイドル、なので！
+これからはもう、トップアイドルになるまでまっしぐらです","Sonoda Chiyoko adalah idol cokelat!
+Mulai sekarang aku melaju lurus sampai jadi idol papan atas."
+0000000000000,プロデューサー,"ファンは
+なんて言ってた？","Penggemar bilang
+apa?"
+1010001040250,智代子,"握手会で、ですか？
+えっと……今日の智代子ちゃん変～とか","Di acara jabat tangan ya?
+Anu... 'Chiyoko-chan hari ini aneh' dan semacamnya."
+1010001040260,智代子,いつものチョコちゃんがいい、とか……あっ,'Choco-chan yang biasa lebih bagus' dan... ah.
+1010001040270,智代子,"……そっか、ファンの人たちは
+チョコアイドルの私を応援してくれてるんですよね","...Begitu ya, penggemar
+mendukung aku sebagai idol cokelat ya."
+0000000000000,プロデューサー,"いや、それだけじゃない
+みんなは、そのままの智代子のファンなんだ","Nggak, bukan cuma itu.
+Semua penggemar dirimu apa adanya, Chiyoko."
+0000000000000,プロデューサー,"無理してキャラを作ってるんじゃない、
+ありのままの姿が見たいんだよ","Bukan karakter yang dipaksakan,
+mereka ingin melihat sosokmu apa adanya."
+1010001040280,智代子,"た、たしかに私、別のキャラをやるときは、
+かなり無理してたかもしれないです……！","Me-memang saat memerankan karakter lain,
+aku mungkin sangat memaksakan diri...!"
+0000000000000,プロデューサー,"キャラも大事だけど、ファンが望むものを見せることが、
+アイドルとしての一番の仕事なんじゃないか？","Karakter juga penting, tapi menunjukkan yang diinginkan penggemar
+adalah pekerjaan terpenting idol, bukan?"
+1010001040290,智代子,"そうでした……大事なことを忘れていました……
+私は、応援してくれるみんなのためにアイドルをやりたい","Iya juga... aku melupakan hal penting...
+Aku ingin jadi idol demi semua yang mendukungku."
+1010001040300,智代子,"ファンのみんなが好きになってくれた、
+無理しないでいられる、そのままの私……","Diriku apa adanya yang disukai penggemar,
+yang bisa tanpa memaksakan diri..."
+1010001040310,智代子,"チョコアイドル園田智代子として、
+これからも、また頑張ります！","Sebagai idol cokelat Sonoda Chiyoko,
+aku akan berusaha lagi mulai sekarang!"
+0000000000000,プロデューサー,"本当は気づいてるんじゃ
+ないか？","Kamu sebenarnya sudah sadar,
+kan?"
+1010001040320,智代子,うっ……,Uh...
+1010001040330,智代子,"……プロデューサーさんは
+なんでもお見通しなんですね……","...Produser-san
+bisa melihat semuanya ya..."
+1010001040340,智代子,"……私も、チョコアイドルしかないってことは
+わかってるんです","...Aku juga tahu hanya idol cokelat
+pilihanku."
+1010001040350,智代子,"でもあのオーディションに落ちたのが悔しくて、
+ちょっと他のキャラを試したくなっちゃって……","Tapi gagal audisi itu membuatku kesal,
+jadi aku ingin mencoba karakter lain sebentar..."
+0000000000000,プロデューサー,智代子……,Chiyoko...
+1010001040360,智代子,"……これじゃダメですよねっ
+きっと今の私を見ても、ファンのみんなは喜んでくれません","...Begini tidak boleh ya.
+Kalau penggemar melihatku sekarang, mereka pasti tidak senang."
+1010001040370,智代子,"私、チョコアイドルを続けます！
+オーディションには、また次合格します！","Aku akan meneruskan idol cokelat!
+Audisi berikutnya aku lulus!"
+0000000000000,プロデューサー,"ああ。さすが智代子だ
+そう言うと思ってこれを用意しておいたぞ","Iya. Memang Chiyoko.
+Kuduga kamu bilang begitu, jadi kusiapkan ini."
+1010001040380,智代子,"新しいオーディションの資料と、チョコ……！
+ありがとうございます！","Dokumen audisi baru dan cokelat...!
+Terima kasih!"
+1010001040390,智代子,"はむっ……うん
+チョコ、甘くておいしいです！","Hap... iya.
+Cokelat manis dan enak!"
+1010001040400,智代子,"やっぱり私には、
+チョコアイドルが一番しっくりくる気がします！","Memang buatku,
+idol cokelat terasa paling pas!"
+1010001040410,智代子,"こんなに大好きになれるなんて……
+はっ！　まさに棚からチョコ餅です！","Sampai bisa sesuka ini...
+Ah! Ini benar-benar rezeki cokelat nomplok!"
+1010001040420,智代子,"えへへ……いつの間にか私、
+ちゃんとチョコアイドルになれてたんですね","Ehehe... tanpa sadar aku
+sudah jadi idol cokelat yang benar ya."
+0000000000000,プロデューサー,"そうだな
+これからも、一緒に頑張ろう！","Iya.
+Ayo terus berusaha bersama!"
+1010001040430,智代子,"はい！　まずは、次のオーディションからですね！
+チョコアイドル園田智代子、今度こそ決めちゃいますっ！","Iya! Pertama dari audisi berikutnya ya!
+Idol cokelat Sonoda Chiyoko, kali ini pasti berhasil!"
+info,produce_events/101000104.json,,
+Translator,Tamanegi Sensei,,

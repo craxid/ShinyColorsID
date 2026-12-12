@@ -1,0 +1,32 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,"Begitu ya... jadi tidak bisa ikut, ya."
+7901001080010,はづき,"……不参加って連絡が来たとき、
+聞き間違いかと思いました","...Waktu menerima kabar tidak bisa ikut,\nsaya kira saya salah dengar."
+7901001080020,はづき,"私には、どうして彼女が参加できないのか
+ちっともわかりません……！",Saya sama sekali tidak mengerti kenapa dia\ntidak bisa ikut...!
+7902001080010,社長,"その気持ちはわかるが……これが結果なんだ
+受け入れるより他にあるまい",Aku paham perasaanmu... tapi inilah hasilnya.\nTidak ada pilihan selain menerimanya.
+7901001080030,はづき,"……私、きっとあの子のファンだったんですね
+だからこの結果が、悔しくてたまらないんです……","...Saya ini ternyata penggemar anak itu, ya.\nMakanya hasil ini membuat saya kesal sekali..."
+0000000000000,プロデューサー,"俺もです。彼女のプロデューサーである俺自身が、
+誰よりも彼女のファンでしたから","Saya juga. Sebagai produsernya, saya sendiri\nadalah penggemar terbesarnya."
+0000000000000,プロデューサー,"……社長
+俺、彼女に会いに行ってきます",...Presiden.\nSaya akan pergi menemuinya.
+7902001080020,社長,ああ、そうするといい,"Iya, lakukanlah."
+0000000000000,プロデューサー,"樹里……
+残念だが、『W.I.N.G.』には参加できない……","Juri...\nSayang sekali, tapi kamu tidak bisa tampil di W.I.N.G...."
+7011001080010,樹里,……そうか、ダメだったか,"...Begitu ya, nggak bisa ya."
+0000000000000,プロデューサー,"（毎日あれだけ真剣にレッスンしてたのにな……
+俺にできることがもっとあったはずなんだ）",(Setiap hari dia latihan seserius itu...\nPasti ada hal lain yang bisa kulakukan.)
+7011001080020,樹里,……さすがにヘコむぜ,...Ini sih jelas bikin down.
+0000000000000,プロデューサー,"そうだろうな……
+でもここでへこたれずに……",Iya juga ya...\nTapi jangan menyerah di sini...
+7011001080030,樹里,わかってるっての！,"Aku sudah paham, kok!"
+7011001080040,樹里,"アタシには、支えてくれるたくさんのファンがいて、
+……プロデュ－サ－もいるからな","Aku punya banyak penggemar yang mendukungku,\n...dan ada Produser juga."
+0000000000000,プロデューサー,やっぱり成長したな……樹里,Kamu benar-benar sudah berkembang ya... Juri.
+7011001080050,樹里,ま、ま－な,"Ya, begitulah."
+7011001080060,樹里,"アイドルとして上に行く目標は変わらね－
+……これからも頼むぜ、プロデュ－サ－","Tujuanku untuk naik lebih tinggi sebagai idol nggak berubah.\n...Mohon bantuannya lagi ya, Produser."
+info,produce_events/701100108.json,,
+Translator,Enzo and Mondo,,

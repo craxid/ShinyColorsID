@@ -1,0 +1,66 @@
+id,name,text,trans
+0,プロデューサー,"──お、樹里
+おはよう。ちょうど良いところに来たな！","——Oh, Juri.\nSelamat pagi. Kamu datang di saat yang tepat!"
+2011004110010,樹里,"おはよ
+……朝から大荷物持って……どーしたんだ？",Pagi.\n...Pagi-pagi membawa barang besar... ada apa?
+0,プロデューサー,"樹里に届いたプレゼントとファンレターだよ
+中身、今確認するか？",Ini hadiah dan surat penggemar yang datang untuk Juri.\nMau memeriksa isinya sekarang?
+2011004110020,樹里,"おー……
+じゃあ、ちょっと見てみるかな","Oh...\nKalau begitu, kulihat sebentar ya."
+2011004110030,樹里,"ぬいぐるみか……
+『樹里ちゃんにそっくりだから送ります！』って……","Boneka ya...\nKatanya ""Karena mirip sekali dengan Juri-chan, kukirim ya!"""
+2011004110040,樹里,"言うほど似てるか……？
+アタシ、こんなツリ目かな……",Semirip itu ya...?\nMataku semiring ini ya...
+0,プロデューサー,"……いや、結構似てると思うぞ
+樹里に似て可愛いじゃないか","...Nggak, menurutku cukup mirip, lho.\nMirip Juri dan imut, bukan?"
+2011004110050,樹里,"あ、アタシに似てって……！
+や、やめろよそういうの！","Mi-mirip aku katamu...!\nHe-hei, jangan begitu!"
+0,プロデューサー,"うーん、なんというか……
+雰囲気が似てるのかな……黄色いし","Hmm, gimana ya...\nAuranya mirip mungkin... dan warnanya kuning."
+2011004110060,樹里,色かよ……,Warnanya ya...
+2011004110070,樹里,でもまぁ、プロデューサーも言うならそうなのかもな……,"Tapi ya, kalau Produser juga bilang begitu mungkin memang begitu..."
+2011004110080,樹里,"……ん、こっちは……
+服まで届いてんのか","...Hm, yang ini...\nSampai baju pun dikirim ya."
+2011004110090,樹里,"アタシに似合いそうな部屋着……って
+これはさすがに可愛すぎだろ……","Baju rumah yang kelihatannya cocok untukku... katanya,\nini sih terlalu imut, kan..."
+0,プロデューサー,"いやいや、
+やっぱりファンはよく見てくれてるんだな","Nggak, nggak,\npenggemar memang memperhatikanmu dengan baik ya."
+2011004110100,樹里,はぁ？,Hah?
+0,プロデューサー,"樹里の潜在的な部分というか……
+しっかりポイントを抑えたデザインの部屋着だと思うぞ！","Bagian potensial Juri, atau semacamnya...\nMenurutku ini baju rumah dengan desain yang menangkap poinnya dengan tepat!"
+0,プロデューサー,"うーん……
+俺も負けてられないな……",Hmm...\nAku juga nggak boleh kalah ya...
+2011004110110,樹里,ったく……,Duh...
+0,プロデューサー,……,......
+2011004110120,樹里,"プロデューサー？
+何ニヤニヤしてんだ？",Produser?\nKenapa senyum-senyum?
+0,プロデューサー,……良かったな,...Syukurlah ya.
+2011004110130,樹里,"……？
+何がだよ",...?\nApanya?
+0,プロデューサー,"……樹里を応援する人たちがこれだけ……
+これ以上にいる──",...Orang yang mendukung Juri sebanyak ini...\nbahkan lebih dari ini——
+0,プロデューサー,いつの間にか、そんな場所に来てたんだ,"Tanpa sadar, kamu sudah sampai di tempat seperti itu."
+2011004110140,樹里,……！,...!
+2011004110150,樹里,……そーだなぁ,...Benar juga ya.
+2011004110160,樹里,"なんつーか……今更だけどよ……
+最近、よく思うんだよな","Gimana ya... ini memang terlambat, tapi...\nbelakangan ini aku sering berpikir."
+2011004110170,樹里,"アンタにスカウトされて、アイドルになって……
+レッスンしたり、ユニットのやつらと話したり……","Direkrut olehmu, jadi idol...\nlatihan, bicara dengan anggota unit..."
+2011004110180,樹里,それで、ステージに立って──,"Terus, berdiri di panggung——"
+2011004110190,樹里,青春ってこんな感じなのかなー……って,Masa muda itu seperti ini ya... begitu pikirku.
+0,プロデューサー,…………,............
+2011004110200,樹里,"──じ、自分でも変なこと言ってるのはわかってんだよ！
+笑いたきゃ笑え！","——A-aku sendiri tahu aku bilang hal aneh!\nKalau mau tertawa, tertawalah!"
+0,プロデューサー,……いや、変なんかじゃないよ,"...Nggak, itu nggak aneh sama sekali."
+0,プロデューサー,"俺も時々、プロデューサーとして
+青春してるなって思うくらいだし……はは",Aku pun kadang berpikir sebagai produser\naku sedang menjalani masa muda... haha.
+2011004110210,樹里,……なんだよそれ,...Apa sih itu?
+2011004110220,樹里,"でも……
+……そっか",Tapi...\n...begitu ya.
+2011004110230,樹里,……今からでも、遅くねーんだよな,"...Mulai sekarang pun belum terlambat, kan?"
+0,プロデューサー,"あぁ
+いつからでも、遅くないさ","Iya.\nMulai kapan pun, nggak terlambat."
+2011004110240,樹里,……っふふ,...Hihi.
+2011004110250,樹里,……ありがとな、プロデューサー,"...Makasih ya, Produser."
+info,produce_events/201100411.json,,
+Translator,,,

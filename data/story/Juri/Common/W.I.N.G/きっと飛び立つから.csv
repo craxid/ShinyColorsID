@@ -1,0 +1,118 @@
+id,name,text,trans
+0000000000000,プロデューサー,"おーい、樹里
+そろそろ出番だぞ――って、あれ？","Hei, Juri.\nSebentar lagi giliranmu——eh, lho?"
+0000000000000,プロデューサー,（いないな、どこいったんだ）,"(Dia nggak ada, pergi ke mana ya?)"
+0000000000000,プロデューサー,"（……そろそろ出番だし、
+もしかして早めに待機してるかもしれないな）","(...Sebentar lagi gilirannya, mungkin\ndia sudah bersiap lebih awal.)"
+1011001050010,樹里,…………,......
+0000000000000,プロデューサー,"（お、いたいた
+ん、真剣な顔してなに見てるんだ）","(Oh, ketemu.\nHm, dia menatap apa dengan wajah serius begitu?)"
+1011001050020,樹里,"……ワン、ツ－
+タ－ンの後タメてから、ポ－ズっと","...Satu, dua,\nsetelah berputar tahan sebentar, lalu pose."
+1011001050030,樹里,"あいつの間の取り方、綺麗に見えるな……
+あれならすぐにでも――",Cara dia mengambil jeda terlihat indah...\nKalau begitu sekarang pun aku bisa——
+0000000000000,プロデューサー,探したぞ、樹里,"Aku mencarimu, Juri."
+1011001050040,樹里,"うわっ！　……って、なんだアンタか
+いきなり話しかけんなよ、ビックリするだろ","Wah!...Oh, ternyata kamu.\nJangan tiba-tiba ngajak ngomong, bikin kaget saja."
+0000000000000,プロデューサー,"おっと、すまん。それに邪魔して悪かったな
+他のアイドルのステ－ジを研究してたんだろ？","Ups, maaf. Maaf juga sudah mengganggu.\nKamu sedang mempelajari panggung idol lain, kan?"
+1011001050050,樹里,"研究ってほどじゃね－よ
+ただ、盗めるもんは盗んどきたいって思ってな",Mempelajari itu terlalu berlebihan.\nAku cuma berpikir mau mencuri apa pun yang bisa kucuri.
+0000000000000,プロデューサー,"なるほど
+それで、成果はあったか？","Begitu ya.\nTerus, ada hasilnya?"
+1011001050060,樹里,"ま－な
+すぐに実践できそうなもんがあったよ","Ya, lumayan.\nAda yang bisa langsung kupraktikkan."
+0000000000000,プロデューサー,"はは、樹里は頼もしくなったな
+アイドルとして成長してくれて、本当に嬉しいよ","Haha, kamu jadi bisa diandalkan ya.\nAku senang sekali kamu berkembang sebagai idol."
+0000000000000,プロデューサー,"さ、そろそろ出番だ
+思う存分――ん？","Nah, sebentar lagi giliranmu.\nTampilkan habis-habisan——hm?"
+1011001050070,樹里,……あん？　どうした,...Hah? Ada apa?
+0000000000000,プロデューサー,"緊張してるのか？
+指先、震えてるぞ","Kamu tegang?\nUjung jarimu gemetar, lho."
+1011001050080,樹里,……アンタ、ホントよく見てんな,...Kamu benar-benar memperhatikan ya.
+1011001050090,樹里,"こんな大きなステージだし、
+お客さんがいっぱい見にきてんだ","Panggungnya sebesar ini,\ndan banyak penonton yang datang melihat."
+1011001050100,樹里,そりゃ、いつもよりドキドキすんに決まってんだろ……,Ya jelas jantungku berdebar lebih dari biasanya...
+select,,お客さんは味方だ,Penonton itu\ntemanmu.
+select,,"大きな舞台に
+立ちたかったんじゃ
+ないのか",Bukannya kamu ingin\nberdiri di panggung\nyang besar?
+select,,"いつもみたいに
+自信を持て",Percaya dirilah\nseperti biasanya.
+0000000000000,,★選択肢①【お客さんは味方だ】,★Pilihan ①
+0000000000000,プロデューサー,お客さんは味方だ,Penonton itu temanmu.
+1011001050110,樹里,"味方……ね
+まあ、敵じゃないってのは、わかるけどよ","Teman... ya.\nYa, aku paham mereka bukan musuh sih."
+0000000000000,プロデューサー,ほら、目を閉じて耳を澄ませてみろ,Coba pejamkan mata dan dengarkan baik-baik.
+1011001050120,樹里,"ん、こんな騒がしいところで……？　
+精神統一ってやつか？　
+まぁ、アンタがそういうなら、やってみるけどよ","Hm, di tempat seramai ini...?\nIni semacam memusatkan pikiran?\nYa, kalau kamu bilang begitu, akan kucoba."
+0000000000000,プロデューサー,"どうだ
+ステ－ジの向こうから一筋の声が聞こえてこないか","Gimana?\nDari seberang panggung, terdengar suara yang jelas nggak?"
+1011001050130,樹里,"…………
+……へへ",......\n...Hehe.
+1011001050140,樹里,"聞こえたぜ……
+アタシの名前を呼ぶ、ファンの声が",Terdengar...\nSuara penggemar yang memanggil namaku.
+1011001050150,樹里,"なあプロデュ－サ－、
+アタシ……思い出したよ","Hei Produser,\naku... jadi teringat sesuatu."
+1011001050160,樹里,"バスケの試合中さ、
+客席の声援に元気づけられてたんだよな","Waktu pertandingan basket dulu,\nsorakan dari tribun penonton membuatku bersemangat."
+1011001050170,樹里,"バスケやめて、ずっと忘れてた
+応援してくれる人がいたから、勝てた試合もあったってな",Sejak berhenti basket aku lupa terus.\nAda pertandingan yang bisa kumenangkan karena ada orang yang mendukungku.
+1011001050180,樹里,"アタシがアイドル始めたのには色々理由があるけど、
+この声援が聞きて－ってのもあったんだ","Alasanku mulai jadi idol ada macam-macam, tapi\nsalah satunya karena aku ingin mendengar sorakan ini."
+0000000000000,プロデューサー,その願い、叶ったか？,Keinginan itu terkabul?
+1011001050190,樹里,"ああ、ファンのために、応援してくれる人のために、
+アタシはステージに全力で立てる","Iya, demi penggemar dan orang-orang yang mendukungku,\naku bisa berdiri di panggung dengan segenap tenaga."
+1011001050200,樹里,じゃあ行ってくるぜ、プロデュ－サ－！,"Kalau begitu aku pergi dulu ya, Produser!"
+0000000000000,,★選択肢②【大きな舞台に立ちたかったんじゃないのか】,★Pilihan ②
+0000000000000,プロデューサー,大きな舞台に立ちたかったんじゃないのか？,Bukannya kamu ingin berdiri di panggung yang besar?
+1011001050210,樹里,"……ったく、どれだけ良く見てんだよ
+いつから気付いてたんだ？","...Duh, seberapa teliti sih kamu memperhatikan?\nSejak kapan kamu sadar?"
+0000000000000,プロデューサー,"いつからだっけな
+普段のレッスンやステ－ジを見ているうちにな",Sejak kapan ya.\nSelama melihat latihan dan panggungmu biasanya.
+1011001050220,樹里,"そっか……実はさ、アンタにスカウトされる前は、
+心にぽっかり穴が開いてるみて－だったんだ","Begitu ya... Sebenarnya, sebelum kamu merekrutku,\nrasanya ada lubang kosong di hatiku."
+1011001050230,樹里,"何をしてもさ、物足んね－し、満たされね－
+つまんね－し、わらえね－……","Apa pun yang kulakukan terasa kurang dan nggak terpenuhi.\nMembosankan, nggak bisa tertawa..."
+1011001050240,樹里,"……ずっと、探してたんだろうな
+バスケをしてた頃よりも、大きなところへ続く道を","...Aku terus mencarinya, mungkin.\nJalan menuju tempat yang lebih besar daripada saat aku bermain basket dulu."
+0000000000000,プロデューサー,今、樹里がいる新しい道はどうだ？,Jalan baru tempatmu sekarang ini gimana?
+1011001050250,樹里,"アンタが連れてきたんだ、聞くまでもね－だろ
+……まぁ、想像以上だったよ","Kamu yang membawaku ke sini, nggak usah ditanya lagi, kan?\n...Ya, ternyata melebihi bayanganku."
+1011001050260,樹里,アタシ、マジでアイドルとしての道を突っ走ってるよ,Aku benar-benar melaju kencang di jalan sebagai idol.
+0000000000000,プロデューサー,ああ、今の樹里は光り輝いてる,"Iya, kamu sekarang bersinar terang."
+1011001050270,樹里,"へへ
+まだまだだけどな……",Hehe.\nAku masih jauh sih...
+1011001050280,樹里,"心の穴は満たされてきたはずなのに、物足りね－んだ
+もっと、高いところに行きたくなる","Lubang di hatiku seharusnya sudah mulai terisi, tapi tetap terasa kurang.\nAku jadi ingin pergi ke tempat yang lebih tinggi lagi."
+1011001050290,樹里,"んでよ、いつまでたってもゴ－ルが見えね－のが
+おもしれ－ところだよな","Dan ya, menariknya adalah tujuannya nggak terlihat\nseberapa jauh pun aku pergi."
+0000000000000,プロデューサー,ふふ、緊張が解けてきたみたいだな,"Haha, keteganganmu kelihatannya sudah reda ya."
+1011001050300,樹里,……ホントだ、震えが止まってる,"...Benar juga, gemetarku berhenti."
+1011001050310,樹里,"アンタ、本当にやり手のプロデュ－サ－だな
+じゃ、ステ－ジ行ってくるぜ！","Kamu benar-benar produser yang hebat ya.\nKalau begitu, aku ke panggung dulu!"
+0000000000000,,★選択肢③【いつもみたいに自信を持て】,★Pilihan ③
+0000000000000,プロデューサー,いつもみたいに自信を持て,Percaya dirilah seperti biasanya.
+1011001050320,樹里,"そうだな、
+いつもみたいに派手に踊ってみせてやる","Benar juga,\naku akan menari dengan mencolok seperti biasanya."
+1011001050330,樹里,"今からステ－ジに立つのが楽しみだ
+武者震いが止まらね－よ",Aku nggak sabar berdiri di panggung sekarang.\nGemetar semangatku nggak berhenti.
+0000000000000,プロデューサー,震えてるのは武者震いなのか？,Gemetarmu itu karena semangat?
+1011001050340,樹里,"ったりめ－だろ？
+緊張してるからとかじゃね－し",Jelas dong?\nBukan karena aku tegang atau apa.
+0000000000000,プロデューサー,そうだったのか……？,Begitu ya...?
+1011001050350,樹里,"へへ
+よけいな心配、するんじゃね－よ",Hehe.\nJangan khawatir yang nggak perlu.
+1011001050360,樹里,……なぁ、プロデュ－サ－？,"...Hei, Produser?"
+0000000000000,プロデューサー,ん、どうした,"Hm, ada apa?"
+1011001050370,樹里,"こんな大舞台で踊れるとこまで連れてきてくれて
+……その、なんだ","Kamu membawaku sampai bisa menari di panggung besar seperti ini,\n...anu, itu."
+1011001050380,樹里,ありがとな,Makasih ya.
+0000000000000,プロデューサー,"いいや、樹里自身が真剣にレッスンして、
+アイドルとして活動してきたから、樹里はここにいるんだ","Bukan, kamu sendiri yang serius latihan dan\nberaktivitas sebagai idol, makanya kamu ada di sini."
+0000000000000,プロデューサー,今日もその成果を見せてこい！,Hari ini tunjukkan lagi hasil itu!
+1011001050390,樹里,"ああ、分かった
+アンタはそこでしっかり見ててくれよな！","Iya, paham.\nKamu lihat baik-baik dari sana ya!"
+info,produce_events/101100105.json,,
+Translator,Enzo and Mondo,,

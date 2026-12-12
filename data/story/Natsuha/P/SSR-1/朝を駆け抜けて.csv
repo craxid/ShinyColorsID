@@ -1,0 +1,126 @@
+id,name,text,trans
+2013004030010,夏葉,"プロデューサー！
+アナタ、早起きは得意？","Produser!
+Kamu jago bangun pagi tidak?"
+2013004030020,夏葉,"よかったら、明日の朝、
+ランニングに付き合ってもらえないかしら","Kalau boleh, besok pagi
+mau menemaniku lari tidak?"
+0000000000000,プロデューサー,"ああ、いいよ
+そういえば最近運動不足だし","Iya, boleh.
+Ngomong-ngomong akhir-akhir ini aku kurang gerak juga."
+2013004030030,夏葉,"良かったわ！
+詳しいことは後で連絡するから","Syukurlah!
+Detailnya kuhubungi nanti."
+2013004030040,夏葉,"今日は先に失礼するわね
+……明日、楽しみにしているわ！","Hari ini aku pamit duluan ya.
+...Besok, aku menantikannya!"
+0000000000000,プロデューサー,（待ち合わせの時間に間に合ったな。夏葉は……）,(Sudah sampai tepat waktu janjiannya. Natsuha di mana...)
+2013004030050,夏葉,……プロデューサー！,...Produser!
+2013004030060,夏葉,おはよう！　寝坊しなかったのね、感心だわ！,"Selamat pagi! Kamu tidak bangun kesiangan, hebat!"
+0000000000000,プロデューサー,"おはよう
+今日はすっきり目が覚めたよ","Selamat pagi.
+Hari ini aku bangun dengan segar."
+2013004030070,夏葉,"あら、それなら遠くから
+大きなあくびが見えたのは気のせいかしら？","Oh, kalau begitu uap besar yang kulihat dari jauh
+itu cuma perasaanku saja ya?"
+2013004030080,夏葉,"まあいいわ
+身体をあたためたら早速行きましょう！","Ya sudah, tidak apa-apa.
+Setelah pemanasan, langsung berangkat!"
+0000000000000,プロデューサー,はあ……はあ……,Hah... hah...
+2013004030090,夏葉,大丈夫？,Kamu baik-baik saja?
+0000000000000,プロデューサー,思ったよりもなんとか……！,Ternyata lebih kuat dari yang kukira...!
+0000000000000,プロデューサー,（夏葉ならもっと速く走ると思っていたが……）,"(Kukira Natsuha akan berlari lebih cepat, tapi...)"
+2013004030100,夏葉,"頼もしいわね
+その調子でしっかりついてきて頂戴！","Bisa diandalkan juga ya.
+Terus ikuti aku dengan ritme itu!"
+2013004030110,夏葉,"ちょっと雲が出てきたかしら？
+ねえ……","Awan mulai muncul ya?
+Hei..."
+0000000000000,プロデューサー,はあ……はあ……,Hah... hah...
+2013004030120,夏葉,プロデューサー！,Produser!
+0000000000000,プロデューサー,"えっ……ああ、本当だ……
+雨が降るかもしれないな","Eh... ah, benar juga...
+Mungkin akan hujan."
+0000000000000,プロデューサー,ペースを上げようか？,Kita percepat temponya?
+2013004030130,夏葉,そうね……,Iya...
+2013004030140,夏葉,"いえ、もう少しでゴールだから大丈夫よ
+ペースは崩さない方が良いわ","Tidak, sebentar lagi sampai tujuan, jadi aman.
+Lebih baik jangan merusak tempo."
+2013004030150,夏葉,"お疲れ様……！
+飲み物とってくるわね","Kerja bagus...!
+Aku ambilkan minuman ya."
+0000000000000,プロデューサー,"はあ……お疲れさま
+夏葉には物足りなかったんじゃないか？","Hah... kerja bagus.
+Untukmu ini kurang, kan, Natsuha?"
+2013004030160,夏葉,"まだ走れるくらいがちょうど良いのよ
+スポーツドリンクでいい？","Titik berhenti saat masih bisa lari itu pas.
+Minuman olahraga tidak apa-apa?"
+0000000000000,プロデューサー,ありがとう──,Terima kasih--
+0000000000000,プロデューサー,（ごくごく……）,"(Gluk, gluk...)"
+2013004030170,夏葉,"久しぶりに走ってみてどう？
+疲れたでしょう？","Bagaimana rasanya lari lagi setelah lama?
+Capek, kan?"
+select,,すっきりした,Rasanya segar.
+select,,少し疲れた,Sedikit capek.
+select,,また走りたいな,"Aku ingin lari
+lagi."
+0000000000000,プロデューサー,"最近、デスクワークばかりで
+だいぶ身体が縮こまっていたんだ","Akhir-akhir ini aku cuma kerja di meja,
+badanku jadi kaku sekali."
+2013004030180,夏葉,……本当？　無理していない？,...Benarkah? Kamu tidak memaksakan diri?
+0000000000000,プロデューサー,"ああ！　朝の空気も気持ち良かったし
+こんなに清々しい気持ちは久しぶりだよ","Iya! Udara paginya juga enak,
+sudah lama aku tidak merasa sesegar ini."
+2013004030190,夏葉,そう、なら良かったわ！　うふふ……！,"Begitu, kalau begitu syukurlah! Ufufu...!"
+2013004030200,夏葉,あら、雨の音……？　降ってきたみたいね,"Oh, suara hujan...? Sepertinya mulai turun."
+0000000000000,プロデューサー,"通り雨みたいだから
+すぐに止むんじゃないかな","Sepertinya hujan lewat,
+jadi sebentar lagi berhenti, kan?"
+0000000000000,プロデューサー,あ、そうしたら……,"Ah, kalau begitu..."
+2013004030210,夏葉,虹が見られたりするかしら！？,Mungkin kita bisa melihat pelangi!?
+2013004030220,夏葉,"ねえ、雨が上がったら
+もう１度、走ってみない？","Hei, setelah hujan berhenti,
+mau lari sekali lagi tidak?"
+2013004030230,夏葉,"川の方に行ってみたら
+水面にまあるく映った虹を見られるかもしれないわ","Kalau pergi ke arah sungai,
+mungkin kita bisa melihat pelangi melingkar yang terpantul di permukaan air."
+2013004030240,夏葉,"アナタさえ良ければだけれど、
+どうかしら！？","Kalau kamu tidak keberatan sih,
+bagaimana!?"
+2013004030250,夏葉,ほら、普段運動しないからよ？,"Makanya, itu karena kamu biasanya tidak berolahraga."
+2013004030260,夏葉,"もう、アナタが自分を気遣う暇もないくらい
+忙しいのはわかっているけれど……","Duh, aku tahu kamu sibuk sampai tidak sempat
+memedulikan diri sendiri, tapi..."
+2013004030270,夏葉,もう少し自分にも優しくしてあげて,Bersikaplah sedikit lebih baik pada dirimu sendiri.
+0000000000000,プロデューサー,"ありがとう……
+わかったよ","Terima kasih...
+Aku paham."
+2013004030280,夏葉,ええ,Iya.
+2013004030290,夏葉,"でも今日は運動より先に休ませるべきだったわね
+失敗したわ……","Tapi hari ini seharusnya kamu istirahat dulu sebelum olahraga ya.
+Aku gagal..."
+2013004030300,夏葉,"少しゆっくりしていて
+しばらくしたら起こしてあげる","Istirahatlah sebentar.
+Nanti kubangunkan."
+2013004030310,夏葉,またあとでね,Sampai nanti ya.
+2013004030320,夏葉,そう！？,Benarkah!?
+2013004030330,夏葉,それなら、ちゃんとトレーニングしてみる？,"Kalau begitu, mau latihan sungguhan?"
+0000000000000,プロデューサー,"やってみようかな
+健康にも良さそうだ","Mungkin kucoba ya.
+Kelihatannya bagus untuk kesehatan juga."
+2013004030340,夏葉,"その言葉を待っていたわ！
+実はもうアナタのためのメニューを考えてあるのよ！","Aku menunggu kata-kata itu!
+Sebenarnya menu untukmu sudah kupikirkan lho!"
+2013004030350,夏葉,まずは水泳でしょ、それにダンベル、加圧、スパーリング……,"Pertama renang, lalu dumbbell, latihan tekanan, sparring..."
+0000000000000,プロデューサー,"い、いきなりハードじゃないか？
+もっと気楽なものでも……","I-itu langsung berat, kan?
+Yang lebih santai saja..."
+2013004030360,夏葉,"ダメ！　やるならとことんよ！
+アナタは『有栖川夏葉』のプロデューサーでしょ？","Tidak boleh! Kalau mau, harus total!
+Kamu Produsernya ""Arisugawa Natsuha"", kan?"
+2013004030370,夏葉,数ヶ月後、どうなっているかしら……,Beberapa bulan lagi akan jadi seperti apa ya...
+2013004030380,夏葉,"とっても楽しみね！
+うふふ……！","Aku sangat menantikannya!
+Ufufu...!"
+info,produce_events/201300403.json,,
+Translator,vio,,

@@ -1,0 +1,87 @@
+id,name,text,trans
+0000000000000,プロデューサー,"うーん……先方の都合もあるから仕方がないが、
+急に予定が空いてしまったな……","Hmm... ada urusan pihak sana juga jadi nggak bisa dihindari sih,\njadwalnya tiba-tiba kosong ya..."
+0000000000000,プロデューサー,さて、どうしようか……,"Nah, gimana ya..."
+2013003020010,夏葉,"……そうだわ、この近くだとアレがあるわね
+行くわよ、プロデューサー","...Iya, di dekat sini ada itu ya.\nAyo pergi, Produser."
+0000000000000,プロデューサー,アレって、ジムでも近くにあるのか？,"Itu maksudnya, ada gym di dekat sini?"
+2013003020020,夏葉,いいえ、違うわ,"Nggak, bukan."
+2013003020030,夏葉,ショッピングへ行くのよ！,Kita pergi belanja!
+2013003020040,夏葉,"最近は仕事場とジムの往復ばかりで忙しくて、
+なかなかショッピングに来れてなかったのよね","Belakangan ini aku sibuk bolak-balik tempat kerja dan gym,\njadi nggak bisa datang belanja."
+0000000000000,プロデューサー,"（ん？　今さらっと言ったけど
+普通は仕事場と家の往復なんじゃ……）","(Hm? Dia barusan bilang santai sih,\nbiasanya bolak-balik tempat kerja dan rumah kan...)"
+2013003020050,夏葉,"普段来れない分、今日は思い切り
+お洋服を買い込むんだから！","Sebagai ganti biasanya nggak bisa datang, hari ini aku akan\nmemborong baju sepuasnya!"
+2013003020060,夏葉,"あら、何をボーっとしているのかしら？
+疲れているのなら、先に帰ってくれてもいいのよ？","Wah, kenapa kamu melamun?\nKalau capek, pulang duluan juga boleh lho?"
+0000000000000,プロデューサー,"いやまあ、せっかくの息抜きだしな
+俺も付き合わせてもらうよ","Nggak, ini kesempatan istirahat juga,\naku ikut menemanimu deh."
+2013003020070,夏葉,"あらそう？
+じゃあ、まずはあっちのお店から行きましょう","Wah begitu?\nKalau begitu, pertama-tama ke toko sana yuk."
+2013003020080,夏葉,"このワンピースのデザインいいわね
+買うわ",Desain gaun terusan ini bagus ya.\nAku beli.
+0000000000000,プロデューサー,"うん、色もいいと思うぞ
+良く似合ってる","Iya, warnanya juga bagus menurutku.\nCocok banget buatmu."
+0000000000000,プロデューサー,"おーい夏葉、
+こういうのはどうなんだ？","Hei Natsuha,\nyang seperti ini gimana?"
+2013003020090,夏葉,"そうね
+やめておくわ",Iya ya.\nNggak jadi deh.
+0000000000000,プロデューサー,"夏葉は選ぶとき、
+全然悩まないんだな……","Natsuha saat memilih,\nsama sekali nggak bingung ya..."
+2013003020100,夏葉,"当然よ
+自分に似合うものぐらい、見たらすぐにわかるわ","Sudah sewajarnya.\nYang cocok buatku, lihat saja langsung tahu."
+2013003020110,夏葉,"それより、時間は有限なんだから
+早く次の店にいきましょう","Daripada itu, waktu itu terbatas,\ncepat ke toko berikutnya yuk."
+0000000000000,プロデューサー,"てっきり荷物持ちを任されると思ってたんだが、
+重いようだったら俺が持つぞ？","Aku kira akan disuruh membawa barang,\nkalau berat biar aku yang bawa lho?"
+2013003020120,夏葉,"大丈夫よ、プロデューサー
+この重みがちょうどいいの","Nggak apa-apa, Produser.\nBerat ini pas banget."
+2013003020130,夏葉,"あの素敵な服が、
+今私の手元にあるって感じられるから――",Soalnya aku bisa merasakan baju indah itu\nsekarang ada di tanganku――
+0000000000000,プロデューサー,（女の子らしいことも言うんだな……）,(Dia bilang hal yang feminin juga ya...)
+2013003020140,夏葉,それに、荷物持ちもトレーニングになるでしょう？,"Lagipula, membawa barang juga jadi latihan kan?"
+0000000000000,プロデューサー,まぁ、そ、そうだな,"Yah, i-iya ya."
+2013003020150,夏葉,"でも、私が持てなくなったら
+プロデューサーにも持ってもらおうかしら","Tapi kalau aku nggak bisa membawanya,\nProduser juga bantu bawa ya."
+2013003020160,夏葉,そのほうがたくさん服、買えるしね？,Dengan begitu bisa beli baju lebih banyak kan?
+0000000000000,プロデューサー,"……あ、ああ！
+夏葉の心行くまで買うといいよ","...I-iya!\nBelilah sampai puas, Natsuha."
+2013003020170,夏葉,"今日は楽しかったわ
+付き合ってくれてありがとう、プロデューサー","Hari ini menyenangkan.\nMakasih sudah menemani, Produser."
+select,,俺は何もしてないよ,Aku nggak melakukan\napa-apa lho.
+select,,"夏葉が楽しそうで
+よかった",Syukurlah Natsuha\nkelihatan senang.
+select,,息抜きになったか？,Jadi istirahat\nnggak?
+2013003020180,夏葉,"でも、帰ってもよかったのに
+付き合ってくれたじゃない","Tapi, padahal kamu boleh pulang,\nkamu menemaniku kan."
+2013003020190,夏葉,"プロデューサーがいたから、自分の判断だけじゃなく
+客観的な意見も聞くことができたのよ","Karena ada Produser, bukan cuma penilaianku sendiri,\naku juga bisa mendengar pendapat objektif."
+2013003020200,夏葉,"たまには誰かとショッピングを楽しむのもいいものね
+今度は果穂たちを誘ってみようかしら",Kadang menikmati belanja dengan seseorang juga enak ya.\nLain kali ajak Kaho dan yang lain kali ya.
+0000000000000,プロデューサー,ああ、いいんじゃないか,"Iya, bagus tuh."
+2013003020210,夏葉,"そうと決まれば計画を立てないといけないわね
+うふふ、また新しい楽しみができたわ！","Kalau sudah diputuskan, harus membuat rencana ya.\nUfufu, ada kesenangan baru lagi!"
+2013003020220,夏葉,"プロデューサーのおかげよ
+帰ってもよかったのに、一緒に買い物してくれたでしょう？","Berkat Produser.\nPadahal kamu boleh pulang, kamu belanja bersamaku kan?"
+2013003020230,夏葉,"おかげで、今日はすごく楽しめたわ
+誰かとするショッピングというのも、いいものね","Berkat itu, hari ini aku sangat menikmatinya.\nBelanja dengan seseorang itu enak juga ya."
+2013003020240,夏葉,"また、時間ができたら……
+今日みたいに付き合ってくれるかしら？",Nanti kalau ada waktu lagi...\nmau menemaniku seperti hari ini?
+0000000000000,プロデューサー,ああ、もちろん構わないぞ,"Iya, tentu nggak masalah."
+2013003020250,夏葉,"……よかった
+そのときはまたよろしくお願いするわね、プロデューサー","...Syukurlah.\nSaat itu mohon bantuannya lagi ya, Produser."
+2013003020260,夏葉,ええ、とても,"Iya, sangat."
+2013003020270,夏葉,"ひとりでする買い物もいいけど、
+誰かと一緒に、というのも新鮮で楽しかったわ","Belanja sendiri juga enak sih,\ntapi bersama seseorang itu segar dan menyenangkan."
+0000000000000,プロデューサー,"役に立てたならよかった
+今日買ってたもの、夏葉によく似合ってたぞ",Syukurlah kalau aku bisa membantu.\nYang kamu beli hari ini cocok banget buat Natsuha lho.
+2013003020280,夏葉,"と、当然よ
+自分に何が似合うかなんてわかりきってるもの",T-tentu saja.\nApa yang cocok buatku sudah jelas.
+2013003020290,夏葉,でも……ありがとう、うれしいわ,"Tapi... makasih, aku senang."
+2013003020300,夏葉,"急にフリーになったときはどうしようかと思ったけど、
+プロデューサーのおかげでリフレッシュできたわ","Waktu tiba-tiba jadi bebas aku bingung mau gimana, tapi\nberkat Produser aku bisa menyegarkan diri."
+2013003020310,夏葉,"さあ、明日からは
+また仕事に全力を出していくわよ","Nah, mulai besok\naku akan mengeluarkan sepenuh tenaga lagi buat pekerjaan."
+info,produce_events/201300302.json,,
+Translator,,,

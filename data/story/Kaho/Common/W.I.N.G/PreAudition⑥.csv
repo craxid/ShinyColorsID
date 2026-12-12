@@ -1,0 +1,24 @@
+id,name,text,trans
+4009001000230010,果穂,"プロデューサーさん！
+最後の笑顔チェック、お願いしますっ！","Produser-san!
+Cek senyum terakhir, tolong!"
+0000000000000,プロデューサー,（よし、それなら……）,"(Bagus, kalau begitu……)"
+select,,最高の笑顔だ,Senyum terbaik.
+select,,"ステージ上の
+果穂が一番","Kaho di atas panggung
+paling bagus."
+select,,肩の力を抜こう,Lepaskan ketegangan bahumu.
+4009001000230020,果穂,"えへへ、ありがとうございますっ！
+いっぱい頑張れそうですっ！","Ehehe, terima kasih!
+Rasanya aku bisa berusaha banyak!"
+0000000000000,プロデューサー,（良い顔をしてるな。これなら安心だ）,(Wajahnya bagus. Kalau begini tenang.)
+4009001000230030,果穂,"さすがプロデューサーさんです！
+ステージでは、もっと笑顔になりますっ！","Memang Produser-san!
+Di panggung, aku akan lebih tersenyum!"
+0000000000000,プロデューサー,（やる気が出たようだ）,(Semangatnya muncul.)
+4009001000230040,果穂,"緊張してるの、わかっちゃいますかっ？
+気をつけますねっ！","Kelihatan aku gugup, ya?
+Aku hati-hati!"
+0000000000000,プロデューサー,（ちょっとはリラックスできたかな）,"(Dia bisa agak santai, ya?)"
+info,produce_communication_cheers/400900100023.json,,
+Translator,,,

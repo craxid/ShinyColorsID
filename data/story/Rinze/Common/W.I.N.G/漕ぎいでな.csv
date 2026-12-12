@@ -1,0 +1,42 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,"Kamu, bagaimana pendapatmu tentang idol yang kamu tangani?"
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","……Memang kami kalah, tetapi
+saya rasa dialah idol terbaik."
+6902001070020,社長,……！　そうか……,"……! Begitu, ya……"
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね","Fufu
+Kata-kata yang ingin Presiden dengar keluar persis begitu, ya."
+6901001070020,はづき,"もし違う言葉が出てきたら、
+説教してやるって言って聞かなかったのに","Padahal kalau kata lain yang keluar,
+beliau bilang akan menceramahi Anda dan tidak mau dengar."
+6902001070030,社長,"……うるさいぞ。とにかく、
+そういうことなら私から言うことはない","……Berisik. Pokoknya,
+kalau begitu tidak ada yang perlu kukatakan."
+6902001070040,社長,"さあ、早くその最高のアイドルに
+会いに行ってこい","Ayo, cepat temui
+idol terbaik itu."
+0000000000000,プロデューサー,……はい！,……Iya!
+0000000000000,プロデューサー,残念だったな……,"Sayang sekali, ya……"
+6012001070010,凛世,……プロデューサーさまの、おかげです,……Berkat Produser-sama.
+6012001070020,凛世,"何も知らない凛世が、
+ここまで……こられたのは","Rinze yang tidak tahu apa-apa
+bisa sampai…… sejauh ini."
+6012001070030,凛世,"ありがとう、ございました……
+申し訳、ございません……","Terima kasih banyak……
+Maafkan saya……"
+0000000000000,プロデューサー,……凛世,……Rinze.
+6012001070040,凛世,"プロデューサーさま
+凛世は、まだまだ、至らぬ身です……","Produser-sama
+Rinze masih sangat kurang……"
+6012001070050,凛世,"ですが、もっと……
+もっと、先を見てみたいのです","Tetapi, saya ingin melihat lebih……
+lebih jauh ke depan."
+0000000000000,プロデューサー,"……ああ、一緒に見に行こう
+もっと広い世界を","……Ya, mari lihat bersama.
+Dunia yang lebih luas."
+6012001070060,凛世,"はい。これからも、共に──
+……凛世は、果報者でございます","Iya. Ke depannya juga, bersama──
+……Rinze adalah orang yang beruntung."
+info,produce_events/601200107.json,,
+Translator,alice,,

@@ -1,0 +1,99 @@
+id,name,text,trans
+2013006040010,夏葉,『質問１、好きな食べ物をおしえてください』ね……,"""Pertanyaan 1, tolong beritahu makanan kesukaanmu"" ya..."
+2013006040020,夏葉,…………,......
+0000000000000,プロデューサー,"確かに、夏葉の好きな食べ物って
+ぱっと思い浮かばないな","Memang, makanan kesukaan Natsuha
+tidak langsung terpikir ya."
+2013006040030,夏葉,あら、そうかしら,"Oh, begitu ya?"
+2013006040040,夏葉,次は……『質問２、休日の過ごし方は？』,"Berikutnya... ""Pertanyaan 2, bagaimana menghabiskan hari libur?"""
+2013006040050,夏葉,…………,......
+0000000000000,プロデューサー,休日か……最近忙しいからな……,Hari libur ya... akhir-akhir ini sibuk sih...
+2013006040060,夏葉,"いいのよ
+私、忙しいほうが好きだから","Tidak apa-apa.
+Aku lebih suka sibuk."
+2013006040070,夏葉,"それに、プロデューサーが
+しっかりスケジュール管理してくれているもの","Lagipula Produser
+mengatur jadwalku dengan baik."
+2013006040080,夏葉,十分休ませてもらっているわ,Aku diberi istirahat yang cukup.
+0000000000000,プロデューサー,それならいいんだが……,Kalau begitu bagus sih...
+2013006040090,夏葉,次ね、『質問３、ファッションのこだわりは？』,"Berikutnya, ""Pertanyaan 3, apa yang kamu perhatikan soal fashion?"""
+2013006040100,夏葉,……そうね,...Begitu ya.
+2013006040110,夏葉,"トレンドを把握すること……
+それから自分に似合うものを知ることが重要、かしら……","Memahami tren...
+lalu tahu apa yang cocok untuk diri sendiri itu penting, mungkin..."
+2013006040120,夏葉,"……できたわ！
+これでどうかしら、プロデューサー","...Selesai!
+Bagaimana ini, Produser?"
+0000000000000,プロデューサー,ああ、確認するよ,"Iya, kuperiksa ya."
+0000000000000,プロデューサー,……夏葉の回答って──,...Jawaban Natsuha itu--
+select,,夏葉らしい答えだよな,Jawaban yang khas Natsuha ya.
+select,,"かなり詳しく
+答えているよな","Kamu menjawab
+cukup detail ya."
+select,,"質問の答えになって
+ないんじゃないか……？","Jawabannya tidak
+nyambung dengan
+pertanyaannya, kan...?"
+2013006040130,夏葉,本当？　嬉しいわ,Benarkah? Aku senang.
+2013006040140,夏葉,"普段実践していることを書いているつもりでは
+あるけれど",Aku bermaksud menulis hal yang biasa kupraktikkan sih.
+2013006040150,夏葉,少しだけ……ほんの少しだけ,Sedikit saja... hanya sedikit saja
+2013006040160,夏葉,"こうありたいっていう願望を答えてしまっているような
+気もするのよ","Aku merasa seperti menjawab dengan keinginan
+ingin jadi seperti apa."
+0000000000000,プロデューサー,夏葉……,Natsuha...
+2013006040170,夏葉,"でも、理想の自分を追いかけるのって
+本当に楽しいわ！","Tapi mengejar diri yang ideal itu
+benar-benar menyenangkan!"
+2013006040180,夏葉,"うふふ、これからも一緒に……目指すはトップよ！
+プロデューサー！","Ufufu, mulai sekarang juga bersama... target kita puncak!
+Produser!"
+2013006040190,夏葉,"そうね、こういう質問ってきっと
+読んで、参考にしてくれる人もいると思うの","Iya, pertanyaan seperti ini pasti
+ada orang yang membaca dan menjadikannya referensi."
+2013006040200,夏葉,"だから出来るだけ詳しく、
+実践しやすいように答えるようにしているわ","Jadi sebisa mungkin kujawab detail
+dan mudah dipraktikkan."
+0000000000000,プロデューサー,なるほどな,Begitu ya.
+0000000000000,プロデューサー,"夏葉のファンは、夏葉に憧れて……
+夏葉みたいになりたいって人もたくさんいるもんな","Penggemar Natsuha mengagumimu...
+banyak juga yang ingin jadi seperti Natsuha."
+2013006040210,夏葉,"うふふ、そうね
+とっても嬉しいことだわ","Ufufu, iya.
+Itu hal yang sangat membahagiakan."
+2013006040220,夏葉,"だからこそ……そう言ってもらえる自分で
+あり続けるために","Justru karena itu... agar aku terus menjadi diri yang
+pantas dikatakan seperti itu,"
+2013006040230,夏葉,頑張らなくちゃ！　って思うのよ,"""Aku harus berusaha!"" pikirku."
+2013006040240,夏葉,"そのためには、アナタの力が必要不可欠なんだから！
+プロデューサー！","Untuk itu, bantuanmu mutlak diperlukan!
+Produser!"
+0000000000000,プロデューサー,好きなものとかこだわりを答えているというより……,Daripada menjawab hal kesukaan atau yang kamu perhatikan...
+0000000000000,プロデューサー,夏葉が実践していることを勧めているというか……,"Ini seperti kamu menganjurkan hal yang kamu praktikkan, Natsuha..."
+2013006040250,夏葉,……あえてそうしてみたの,...Aku sengaja melakukannya.
+2013006040260,夏葉,"こういう質問ってきっと
+読んで、参考にしてくれる人もいると思うし","Pertanyaan seperti ini pasti
+ada orang yang membaca dan menjadikannya referensi."
+2013006040270,夏葉,"実践しやすいように答えられたらって、
+思って考えたのだけれど……",Aku berpikir supaya bisa menjawab dengan cara yang mudah dipraktikkan...
+0000000000000,プロデューサー,そうだったのか……！,Begitu ya...!
+2013006040280,夏葉,"でも、少しだけ
+大袈裟に答えてしまっているかもしれないわ","Tapi mungkin aku menjawabnya
+sedikit berlebihan."
+2013006040290,夏葉,こうありたいっていう自分の理想を……,"Diriku yang ideal, yang ingin kujadi..."
+0000000000000,プロデューサー,夏葉……,Natsuha...
+2013006040300,夏葉,……書き直すわね、ええと──,"...Aku tulis ulang ya, eh--"
+0000000000000,プロデューサー,いや、このままいこう！,"Tidak, lanjutkan seperti ini saja!"
+0000000000000,プロデューサー,"きっとファンが知りたいのは、
+夏葉が今、書いてくれたことだと思う","Pasti yang ingin diketahui penggemar adalah
+hal yang baru saja kamu tulis, Natsuha."
+2013006040310,夏葉,プロデューサー……,Produser...
+0000000000000,プロデューサー,"それに理想……、いいじゃないか
+なろう！　今よりもっと理想の夏葉に","Lagipula ideal... bagus, kan?
+Ayo jadi! Natsuha yang lebih ideal dari sekarang."
+2013006040320,夏葉,"……そうね、そうよね！
+これでお願いするわ！","...Iya, benar ya!
+Tolong pakai yang ini!"
+2013006040330,夏葉,ありがとう、プロデューサー,"Terima kasih, Produser."
+info,produce_events/201300604.json,,
+Translator,Vio,,

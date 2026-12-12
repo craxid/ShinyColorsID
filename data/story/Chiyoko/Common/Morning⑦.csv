@@ -1,0 +1,29 @@
+id,name,text,trans
+0000000000000,プロデューサー,今日は機嫌が良さそうだな。どうしたんだ？,Hari ini kamu kelihatan senang. Ada apa?
+1010001000710010,智代子,"えへへ、わかりますか？
+朝、ランニングをしてきたんです！","Ehehe, kelihatan ya?
+Pagi ini aku habis lari!"
+1010001000710020,智代子,"いつもは寝てる時間に何かするのって
+ちょっとドキドキしますね","Melakukan sesuatu di jam yang biasanya masih tidur itu
+agak mendebarkan ya."
+0000000000000,プロデューサー,（適度にリラックスできてる感じだな）,(Kelihatannya dia cukup rileks.)
+select,,毎日続けてみたら？,Coba lanjutkan tiap hari?
+select,,ケガしないようにな,Hati-hati jangan sampai cedera.
+select,,ダイエットか？,Buat diet ya?
+1010001000710030,智代子,"……険しい道のりですけど、何事も挑戦ですよねっ
+ランニングが生活の一部になってるってかっこいいかも……","...Jalannya berat, tapi semua hal memang harus dicoba ya.
+Kalau lari jadi bagian hidupku, mungkin keren juga..."
+1010001000710040,智代子,……続けてたら、ダイエットにもなったりして……？,"...Kalau diteruskan, bisa sekalian diet juga ya...?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1010001000710050,智代子,"はい、ありがとうございます！　気をつけます！
+準備運動とか、しっかりやらなきゃですよね！","Iya, terima kasih! Aku akan hati-hati!
+Pemanasan dan semacamnya harus benar-benar dilakukan ya!"
+1010001000710060,智代子,ちょうど今日も転びそうになったので……えへへ……,Soalnya hari ini aku juga hampir jatuh... ehehe...
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1010001000710070,智代子,"……やっぱりそう思いますよね
+ダイエット、必要そうだなって感じ、しますよね……？","...Kamu memang berpikir begitu ya.
+Kelihatannya aku perlu diet, ya...?"
+1010001000710080,智代子,うぅ……頑張らなくちゃなぁ,Uh... aku harus berusaha nih.
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101000100071.json,,
+Translator,,,

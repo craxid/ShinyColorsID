@@ -1,0 +1,28 @@
+id,name,text,trans
+4010001000230010,智代子,"チョコアイドルをたくさんの人に知ってもらうためには、
+このチャンス、絶対に逃せないと思うんです……！","Supaya idol cokelat dikenal banyak orang,
+kesempatan ini benar-benar tidak boleh kulewatkan...!"
+0000000000000,プロデューサー,（かなり張り切ってるな）,(Dia semangat sekali.)
+select,,"その熱意を
+表現してこい","Ekspresikan semangat
+itu di sana."
+select,,"上手く見せ場を
+作るんだ","Buat momen puncaknya
+dengan bagus."
+select,,"誰よりも強く願えば、
+掴めるさ","Kalau keinginanmu paling kuat,
+kamu bisa meraihnya."
+4010001000230020,智代子,"はい！　３時のおやつより幸せなステージにしちゃいます！
+見ててくださいね、プロデューサーさん！","Iya! Akan kubuat panggung yang lebih membahagiakan dari camilan jam tiga!
+Lihat aku ya, Produser-san!"
+0000000000000,プロデューサー,（よし、この気合いがあれば大丈夫だ！）,"(Bagus, dengan semangat ini pasti aman!)"
+4010001000230030,智代子,"わかりました！　気合い、入れ直します！
+ダンスも歌も、完璧にこなしてみせますから！","Baik! Aku akan menyalakan lagi semangatku!
+Tarian dan lagu akan kulakukan dengan sempurna!"
+0000000000000,プロデューサー,（少し肩に力が入ったけど……いい緊張感だな）,(Bahunya agak tegang... tapi ketegangan ini bagus.)
+4010001000230040,智代子,"え。あれ？　願うだけで大丈夫でしょうか……？
+あっ、でも、この想いは誰にも負けない！　はずですよ！","Eh. Lho? Apa cukup hanya berharap...?
+Ah, tapi perasaan ini tidak kalah dari siapa pun! Harusnya sih!"
+0000000000000,プロデューサー,（しまった、水を差してしまったか……）,"(Gawat, apa aku merusak suasana...?)"
+info,produce_communication_cheers/401000100023.json,,
+Translator,,,

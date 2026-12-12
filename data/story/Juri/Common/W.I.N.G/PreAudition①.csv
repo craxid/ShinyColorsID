@@ -1,0 +1,28 @@
+id,name,text,trans
+4011001000110010,樹里,"な、なぁ……アタシの衣装、変じゃねーよな？
+やっぱこの格好で人前に出るのは恥ずかしいっつーか……","H-hei... kostumku tidak aneh, kan?
+Keluar di depan orang dengan pakaian ini malu..."
+0000000000000,プロデューサー,"（慣れないアイドル衣装を着て人前に出ることに
+不安を感じているようだ……なんとか励ましてあげよう）","(Dia sepertinya cemas keluar di depan orang memakai
+kostum idol yang tidak biasa... ayo semangati dia.)"
+select,,良く似合っているよ,Cocok banget denganmu.
+select,,"大丈夫だ。
+俺を信じろ","Tidak apa-apa.
+Percaya padaku."
+select,,ギャップがいい感じだ,Celahnya terasa bagus.
+4011001000110020,樹里,"そ、そうか？
+なら、アンタの言葉を信じるぜ","B-benarkah?
+Kalau begitu kupercaya kata-katamu."
+0000000000000,プロデューサー,（自信を取り戻せたようだ）,(Sepertinya dia mendapatkan kembali percaya dirinya.)
+4011001000110030,樹里,"ほ、本当だろうな？
+その言葉、信じるからな","B-benar, kan?
+Kata-kata itu akan kupercaya."
+0000000000000,プロデューサー,"（まだ少し恥ずかしそうだが…
+さっきよりは不安を取り除けたみたいだ）","(Masih agak malu, tapi...
+kecemasannya sepertinya berkurang dari tadi.)"
+4011001000110040,樹里,"おい、マジメに答えやがれ
+こっちはマジで気にしてんだぞ？","Oi, jawab serius.
+Aku benar-benar memikirkannya, lho?"
+0000000000000,プロデューサー,（樹里を怒らせてしまったみたいだ…）,(Sepertinya aku membuat Juri marah...)
+info,produce_communication_cheers/401100100011.json,,
+Translator,Enzo and Mondo,,

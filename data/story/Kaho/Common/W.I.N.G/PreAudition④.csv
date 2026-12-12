@@ -1,0 +1,22 @@
+id,name,text,trans
+4009001000210010,果穂,"あー。あー。あー……
+んー……あんまり上手に声が出せません……","Aa. Aa. Aa……
+Hmm…… suaraku tidak keluar dengan baik……"
+0000000000000,プロデューサー,（果穂、少し不安そうだな……）,(Kaho kelihatan agak cemas……)
+select,,特訓を思い出すんだ,Ingat latihan khususmu.
+select,,飲み物を渡す,Berikan minuman.
+select,,深呼吸をしてごらん,Coba tarik napas dalam.
+4009001000210020,果穂,"はっ……そうでした！　この時のために、
+たっくさん特訓しましたもんね！　必ず合格してきますっ！","Ah…… iya juga! Demi saat ini,
+aku latihan khusus banyaaak! Aku pasti lolos!"
+0000000000000,プロデューサー,（よし、力が湧いてきたみたいだな）,"(Bagus, kekuatannya muncul.)"
+4009001000210030,果穂,"わわっ、ありがとうございます！
+ちょうど、のどが渇いてたんです！","Wah, terima kasih!
+Pas tenggorokanku haus!"
+0000000000000,プロデューサー,（いいタイミングでサポートできたかな）,"(Dukunganku tepat waktu, ya.)"
+4009001000210040,果穂,"は、はい。すー……はー……あ、ちょっと落ちつきました！
+プロデューサーさんは、やっぱりスゴいですっ！","I-iya. Hmm…… haa…… ah, agak tenang!
+Produser-san memang hebat!"
+0000000000000,プロデューサー,（これで、本来の力を発揮できそうかな）,(Dengan ini dia bisa mengeluarkan kekuatan aslinya.)
+info,produce_communication_cheers/400900100021.json,,
+Translator,,,

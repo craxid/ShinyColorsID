@@ -1,0 +1,23 @@
+id,name,text,trans
+0000000000000,プロデューサー,"お疲れ様
+特別作戦はどうだった？","Kerja bagus.
+Operasi khususnya bagaimana?"
+6009002020010,果穂,プロデューサーさん！　お疲れ様です！,Produser-san! Kerja bagus!
+6009002020020,果穂,作戦は困難を極めました……っ！,Operasinya sangat sulit……!
+6009002020030,果穂,"でもっ、見に来てくれた人にどうしたら喜んでもらえるか、
+アドバイスももらいました！","Tapi aku juga dapat saran bagaimana membuat orang
+yang datang menonton senang!"
+6009002020040,果穂,だから、この作戦は感謝祭本番まで継続です……！,Jadi operasi ini berlanjut sampai festival syukur sebenarnya……!
+6009002020050,果穂,"もっともっと喜んでもらえるように、
+いっぱい考えて、いっぱい練習をするんです！","Supaya makin membuat mereka senang,
+aku banyak berpikir dan banyak berlatih!"
+0000000000000,プロデューサー,そうだな、その意気だ,"Iya, semangat itu."
+0000000000000,プロデューサー,"──それじゃあ果穂、この後の作戦会議で、
+思ったことを詳しく教えてくれるか？","──Kalau begitu Kaho, di rapat strategi setelah ini,
+ceritakan yang kamu pikirkan dengan rinci?"
+6009002020060,果穂,はいっ、了解しました！,"Iya, siap!"
+6009002020070,果穂,"それじゃあプロデューサーさん！
+早く行きましょうっ！","Kalau begitu Produser-san!
+Ayo cepat pergi!"
+info,produce_events/600900202.json,,
+Translator,Maribel,,

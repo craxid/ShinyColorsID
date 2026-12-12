@@ -1,0 +1,107 @@
+id,name,text,trans
+2013006010010,夏葉,──プロデューサー！,--Produser!
+0000000000000,プロデューサー,……夏葉,...Natsuha.
+2013006010020,夏葉,ごめんなさい、待たせてしまって……,Maaf sudah membuatmu menunggu...
+0000000000000,プロデューサー,大丈夫だ、そんなに待ってないよ,"Tidak apa-apa, aku tidak menunggu lama kok."
+2013006010030,夏葉,"でも、寒かったでしょう？
+……車の中で待っていてくれればよかったのに","Tapi dingin, kan?
+...Padahal menunggu di dalam mobil saja tidak apa-apa."
+0000000000000,プロデューサー,それじゃあ、夏葉がわからないかと思って,Kalau begitu kupikir kamu tidak akan tahu aku di sini.
+2013006010040,夏葉,でも……連絡だってできるんだし……,Tapi... kamu bisa menghubungiku juga...
+2013006010050,夏葉,"プロデューサーに風邪なんて引かれたら
+困るのは──……","Kalau Produser sampai masuk angin,
+yang repot itu--..."
+2013006010060,夏葉,くしゅん,Hatsyi!
+2013006010070,夏葉,…………私の方なんだから,............aku sendiri.
+0000000000000,プロデューサー,"はは、たしかに俺も
+夏葉に風邪を引かれたら困るな","Haha, memang aku juga repot
+kalau Natsuha masuk angin."
+2013006010080,夏葉,……そうね、気をつけるわ,"...Iya, aku akan hati-hati."
+0000000000000,プロデューサー,"ほら、乗ってくれ
+さっき買っておいた飲み物もまだ温かいはずだから","Ayo, naiklah.
+Minuman yang tadi kubeli seharusnya masih hangat."
+2013006010090,夏葉,"大学まで迎えに来てもらうなんて
+久しぶりね","Sudah lama ya kamu menjemputku
+sampai ke kampus."
+0000000000000,プロデューサー,"そうだな
+夏葉は自分の車もあるから","Iya.
+Kamu juga punya mobil sendiri."
+2013006010100,夏葉,あら、最近はバスとか、電車にも乗るのよ？,"Oh, akhir-akhir ini aku naik bus dan kereta juga lho?"
+0000000000000,プロデューサー,えっ、そうなのか？,"Eh, benarkah?"
+2013006010110,夏葉,ええ、ICカードも持っているわ！,"Iya, aku punya kartu IC juga!"
+0000000000000,プロデューサー,"そうか……
+じゃあもうあまり迎えの出番は無さそうかな","Begitu ya...
+Kalau begitu giliranku menjemput sepertinya sudah jarang ya."
+2013006010120,夏葉,いいえ、そんなことはないわよ！,"Tidak, bukan begitu!"
+2013006010130,夏葉,"それにほら、仕事でバスとか電車で移動する時は
+プロデューサーも一緒でしょう？","Lagipula, lihat, saat bepergian untuk kerja naik bus atau kereta,
+Produser juga ikut, kan?"
+0000000000000,プロデューサー,"そうだな、じゃあ今度は
+夏葉に乗り換え案内してもらおうか","Iya juga. Kalau begitu lain kali
+minta Natsuha memandu transit ya."
+2013006010140,夏葉,いいわよ！　任せてちょうだい,Boleh! Serahkan padaku.
+2013006010150,夏葉,完璧なルートで、目的地まで連れて行ってあげるわ！,Akan kubawa kamu ke tujuan lewat rute yang sempurna!
+0000000000000,プロデューサー,はは、楽しみにしてるな,"Haha, aku menantikannya."
+0000000000000,プロデューサー,"──さて、車出すぞ
+シートベルトはしてるよな","--Baik, mobilnya jalan ya.
+Sabuk pengaman sudah dipakai, kan?"
+2013006010160,夏葉,ええ！　もちろんよ！,Iya! Tentu saja!
+0000000000000,プロデューサー,あ、夏葉──……,"Ah, Natsuha--..."
+select,,"着くまで
+寝ててもいいぞ","Sampai tiba,
+tidur saja
+tidak apa-apa."
+select,,ラジオつけるか？,"Mau kunyalakan
+radionya?"
+select,,しりとりでもするか！,"Main shiritori
+yuk!"
+0000000000000,プロデューサー,疲れてるだろうし、着いたら起こすから,"Kamu pasti capek, nanti kubangunkan saat sampai."
+2013006010170,夏葉,いいえ、大丈夫よ,"Tidak, aku baik-baik saja."
+0000000000000,プロデューサー,遠慮しなくてもいいんだぞ？,Tidak perlu sungkan lho?
+2013006010180,夏葉,……してないわ、いいのよ,"...Aku tidak sungkan, tidak apa-apa."
+2013006010190,夏葉,せっかくなんだから、話をしたいじゃない,"Mumpung begini, kita ingin mengobrol, kan?"
+0000000000000,プロデューサー,……ああ、そうだな！,"...Iya, benar juga!"
+2013006010200,夏葉,うふふっ、そうこなくちゃ！,"Ufufu, begitu dong!"
+2013006010210,夏葉,"もちろん
+議題はトップアイドルへの道について、よ！","Tentu saja
+topiknya jalan menuju idol papan atas, ya!"
+0000000000000,プロデューサー,"もうすぐラジオのゲストで収録もあるし
+何か参考になるかもしれない","Sebentar lagi ada rekaman sebagai bintang tamu radio juga,
+mungkin bisa jadi referensi."
+2013006010220,夏葉,そうね、聞くだけでも勉強になるわよね,"Iya, mendengarkan saja pun bisa belajar ya."
+0000000000000,プロデューサー,あれ……つかないな,Eh... tidak menyala ya.
+2013006010230,夏葉,"……ふふっ、代わりに有栖川夏葉の車内ラジオ、
+やったほうがいいかしら？","...Fufu, sebagai gantinya, radio di mobil Arisugawa Natsuha,
+sebaiknya kulakukan tidak ya?"
+0000000000000,プロデューサー,えっ……あ、ああ！,Eh... i-iya!
+2013006010240,夏葉,"それならゲストは２８３プロの
+プロデューサーね！","Kalau begitu bintang tamunya Produser
+283 Pro ya!"
+2013006010250,夏葉,"今日はとことん、有栖川夏葉の魅力について
+解説してもらいたいと思います！","Hari ini aku ingin kamu menjelaskan tuntas
+pesona Arisugawa Natsuha!"
+2013006010260,夏葉,うふふ、良い番組になりそうね！,"Ufufu, sepertinya jadi acara yang bagus!"
+0000000000000,プロデューサー,なんて──……,Apa--...
+2013006010270,夏葉,"ええ、いいわよ
+それじゃあしりとりの「り」ね！","Iya, boleh.
+Kalau begitu shiritori mulai dari ""ri"" ya!"
+2013006010280,夏葉,り……、リリースイベント！,"Ri..., release event!"
+0000000000000,プロデューサー,"と、か……
+トレーニング、とかか？","To, ya...
+Training, bagaimana?"
+2013006010290,夏葉,ぐ！？　ぐって何かあるかしら……,Gu!? Apa ya yang mulai dengan gu...
+2013006010300,夏葉,あっ、グッズ！　グッズよ！,"Ah, goods! Goods!"
+0000000000000,プロデューサー,"ず！？　ずって……何かあるか？
+図鑑……、あっ、いや、図鑑を読む！","Zu!? Zu itu... ada tidak ya?
+Zukan..., ah, tidak, zukan wo yomu!"
+2013006010310,夏葉,"ええっ、それってアリなのかしら！？
+動作じゃない！","Eh, itu boleh tidak ya!?
+Itu bukan kata benda!"
+0000000000000,プロデューサー,いいだろ、アリにしてくれ,"Boleh dong, anggap saja boleh."
+2013006010320,夏葉,"もう、仕方ないわね……！
+む、ね……む……","Duh, apa boleh buat...!
+Mu, ya... mu..."
+2013006010330,夏葉,む！　あったわ！,Mu! Ada!
+2013006010340,夏葉,迎えに来てくれてありがとう、プロデューサー！,"Mukae ni kite kurete arigatou, Produser!"
+info,produce_events/201300601.json,,
+Translator,Vio,,
