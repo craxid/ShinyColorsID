@@ -1,0 +1,21 @@
+id,name,text,trans
+6025003060010,美琴,"……ごめんね
+プロデューサー","……Maaf ya
+Produser"
+0000000000000,プロデューサー,いや、美琴が謝ることじゃないよ,"Nggak, bukan hal yang perlu Mikoto minta maaf"
+0000000000000,プロデューサー,"それに、俺は良いステージだったと思う
+美琴はどう思った？","Lagipula, menurutku panggung yang bagus
+Mikoto bagaimana menurutmu?"
+6025003060020,美琴,私は──…………,Aku──………………
+6025003060030,美琴,"…………
+どうかな、わからないや","………………
+Gimana ya, nggak tahu deh"
+0000000000000,プロデューサー,……そうか,……Begitu ya
+6025003060040,美琴,…………,………………
+0000000000000,プロデューサー,じゃあ、また頑張っていこう,"Kalau begitu, mari berusaha lagi"
+0000000000000,プロデューサー,"美琴が良かったって思えるステージが
+できるように","Agar bisa panggung yang Mikoto
+rasa bagus"
+0000000000000,プロデューサー,一緒にさ,Bareng ya
+info,produce_events/602500306.json,
+Translator,Ruru,

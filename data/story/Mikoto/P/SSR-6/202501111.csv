@@ -1,0 +1,73 @@
+id,name,text,trans
+0000000000000,プロデューサー,"────美琴、これからレッスンだよな
+よかったら送っていこうか？","────Mikoto, setelah ini latihan ya
+Kalau boleh kuantar？"
+2025011110010,美琴,"うん、ありがとう
+お願いしようかな","Iya, terima kasih
+Kuminta tolong ya"
+2025011110020,美琴,あ……,Ah……
+2025011110030,美琴,"その前に飲み物を買ってくるね
+申し訳ないけど、少しだけ待っていてくれる？","Sebelum itu aku beli minuman dulu ya
+Maaf, bisa tunggu sebentar？"
+0000000000000,プロデューサー,"おう、わかった
+急がなくていいからな","Oke, paham
+Nggak perlu buru-buru"
+2025011110040,美琴,うん,Iya
+0000000000000,プロデューサー,……,……
+0000000000000,学生１,"……あー、このウエディングドレス！
+シーズの美琴さんが着てたやつだよね！","……Ahー, gaun pengantin ini！
+Yang dipakai Mikoto-san dari SHHis, kan！"
+0000000000000,学生２,ほんとだー！,Benarー！
+0000000000000,学生２,"わー、実物はやっぱすごいねー
+きれー……","Wah, aslinya memang hebat yaー
+Indahー……"
+0000000000000,学生２,"────ていうかあれだよねぇ
+結婚しなきゃ着れないとか、ハードル高すぎ","────Eh, itu ya
+Kalau nggak menikah nggak bisa pakai, hambatannya terlalu tinggi"
+0000000000000,学生１,"ほんとそれ～！
+このドレス着て美琴さんみたいに笑ってみたーい","Benar banget～！
+Memakai gaun ini dan tersenyum seperti Mikoto-san, ingin kucobaー"
+0000000000000,プロデューサー,…………,…………
+2025011110050,美琴,お待たせ、プロデューサー,"Maaf menunggu, Produser"
+0000000000000,プロデューサー,おう、早かったな,"Oke, cepat ya"
+2025011110060,美琴,すぐそこに自販機があったから,Karena ada mesin penjual otomatis di dekat sana
+2025011110070,美琴,……どうしたの？,……Ada apa？
+0000000000000,プロデューサー,え,Eh
+2025011110080,美琴,なんだか、幸せそうに笑っていたから,"Entah kenapa, kamu tersenyum bahagia"
+0000000000000,プロデューサー,"いや……
+そこにさ、美琴が着たドレス、飾られてるだろ？","Nggak……
+Di sana gaun yang dipakai Mikoto dipajang, kan？"
+2025011110090,美琴,……本当だ,……Benar
+0000000000000,プロデューサー,"ついさっきさ、通りすがりの学生さんが
+『美琴みたいに笑ってみたい』って、言ってたんだ","Barusan siswa yang lewat bilang
+『ingin tersenyum seperti Mikoto』"
+2025011110100,美琴,……そうなんだ,……Begitu ya
+0000000000000,プロデューサー,俺、嬉しくて,Aku senang
+2025011110110,美琴,……うん,……Iya
+0000000000000,プロデューサー,…………,…………
+0000000000000,プロデューサー,"結婚もドレスも、
+ひとつの要素に過ぎないのかもしれないな","Pernikahan dan gaun juga
+mungkin cuma satu unsur"
+0000000000000,プロデューサー,大切なのは、きっと……,Yang penting pasti……
+2025011110120,美琴,『私』が幸せにしたいっていう、気持ち？,Perasaan 『aku』 ingin membuatnya bahagia？
+0000000000000,プロデューサー,"ははっ
+ああ、その気持ちだ","Haha
+Iya, perasaan itu"
+2025011110130,美琴,それなら──,Kalau begitu──
+2025011110140,美琴,"ちゃんと伝えるためにも……
+練習、しないとね","Untuk menyampaikannya dengan benar pun……
+harus berlatih ya"
+0000000000000,プロデューサー,…………,…………
+0000000000000,プロデューサー,はははっ,Hahaha
+2025011110150,美琴,……どうして笑っているの？,……Kenapa tertawa？
+0000000000000,プロデューサー,"いや、すまん……
+美琴らしいなって思ってさ……ははっ","Nggak, maaf……
+Kupikir ini seperti Mikoto……haha"
+2025011110160,美琴,そうなんだ,Begitu ya
+2025011110170,美琴,──……,──……
+2025011110180,美琴,…………,…………
+2025011110190,美琴,"……変なの
+私もおかしい","……Aneh
+Aku juga aneh"
+info,produce_events/202501111.json,
+Translator,pygoscelis,

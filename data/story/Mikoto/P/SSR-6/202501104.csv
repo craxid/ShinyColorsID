@@ -1,0 +1,72 @@
+id,name,text,trans
+0000000000000,撮影スタッフ,──それでは、緋田さん入られまーす！,"──Kalau begitu, Aketa-san masukー！"
+2025011040010,美琴,"緋田美琴です
+よろしくお願いします","Saya Aketa Mikoto
+Mohon bantuannya"
+0000000000000,撮影監督,はい、よろしくお願いします……！,"Baik, mohon bantuannya……！"
+0000000000000,撮影監督,"いや～、思った通り
+ドレス、すごくお似合いですね","Eh～, seperti yang kupikirkan
+Gaunnya sangat cocok ya"
+2025011040020,美琴,ありがとうございます,Terima kasih
+0000000000000,撮影監督,"それでは早速、説明させていただきますね
+まずはあちらのドアからゆっくり入ってきていただいて……","Kalau begitu segera saya jelaskan ya
+Pertama masuk perlahan dari pintu sana……"
+2025011040030,美琴,はい,Baik
+0000000000000,撮影監督,"で、その後
+ゆったり、一歩ずつ進んでいく感じで────","Lalu setelah itu
+perlahan, maju selangkah demi selangkah────"
+0000000000000,プロデューサー,"（美琴のなかで、
+表情のイメージは落とし込めたのだろうか）","(Di dalam Mikoto,
+citra ekspresinya sudah terbentuk nggak ya)"
+0000000000000,プロデューサー,"（……ここで心配していてもしょうがないな
+それに、きっと美琴なら────）","(……Khawatir di sini pun nggak ada gunanya ya
+Dan lagi, Mikoto pasti────)"
+0000000000000,撮影監督,………………,……………………
+0000000000000,撮影スタッフ,"……あの、監督
+カットかけないで大丈夫ですか？","……Anu, Sutradara
+Nggak apa-apa nggak memotongnya？"
+0000000000000,撮影監督,"あ……
+失礼しました……！","Ah……
+Maaf……！"
+0000000000000,撮影監督,────カット！,────Cut！
+0000000000000,撮影監督,"いやー、緋田さん……
+素晴らしかったです！","Ehー, Aketa-san……
+Luar biasa！"
+2025011040040,美琴,本当ですか？,Sungguh？
+0000000000000,撮影監督,"はい……想像を超える画が撮れました！
+クライアントさんにもきっとご納得いただけると思います","Baik……Gambar melampaui bayangan berhasil diambil！
+Klien-san juga pasti akan puas menurut saya"
+2025011040050,美琴,そうですか,Begitu ya
+2025011040060,美琴,ご期待に添えられたのなら、よかったです,"Kalau bisa memenuhi harapan, syukurlah"
+0000000000000,撮影監督,では、この調子で別カットも撮っていきましょう……！,Kalau begitu dengan kondisi ini kita ambil cut lain juga yuk……！
+2025011040070,美琴,はい,Baik
+0000000000000,撮影スタッフ,"──それでは、本日の撮影は以上になります！
+ありがとうございましたー！","──Kalau begitu, pemotretan hari ini selesai！
+Terima kasihー！"
+2025011040080,美琴,"お疲れ様でした
+ありがとうございました","Kerja bagus
+Terima kasih"
+0000000000000,プロデューサー,美琴、お疲れ！,"Mikoto, kerja bagus！"
+2025011040090,美琴,プロデューサー,Produser
+2025011040100,美琴,"うん
+お疲れ様","Iya
+Kerja bagus"
+2025011040110,美琴,私、ちゃんと出来ていたかな,Apa aku melakukannya dengan benar ya
+2025011040120,美琴,……幸せそうだった？,……Apa aku kelihatan bahagia？
+0000000000000,プロデューサー,もちろんだ,Tentu saja
+0000000000000,プロデューサー,"こっちまで幸せな気持ちになるような、
+すごく素敵な笑顔だった","Sampai sini pun jadi perasaan bahagia,
+senyum yang sangat indah"
+2025011040130,美琴,そっか……,Begitu ya……
+2025011040140,美琴,…………,…………
+0000000000000,プロデューサー,ん？　どうした、美琴,"Hm？ Ada apa, Mikoto"
+2025011040150,美琴,"プロデューサー
+すごく幸せそうだなって、思って","Produser
+kelihatan sangat bahagia, pikirku"
+0000000000000,プロデューサー,"ああ
+すごく幸せだ","Iya
+Aku sangat bahagia"
+0000000000000,プロデューサー,俺のことを幸せにしてくれて、ありがとうな,Terima kasih sudah membuatku bahagia
+2025011040160,美琴,……どういたしまして,……Sama-sama
+info,produce_events/202501104.json,
+Translator,pygoscelis,

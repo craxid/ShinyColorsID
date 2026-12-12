@@ -1,0 +1,41 @@
+id,name,text,trans
+7901001040010,はづき,"残念ですね……。一次審査を突破できたんですし、
+この調子で、と思ったんですけど","Sayang ya……. Padahal penilaian pertama bisa ditembus,
+saya kira akan terus begini"
+7901001040020,はづき,現実は、なかなか厳しいですね……,Kenyataan memang keras ya……
+7902001040010,社長,"しかし、新人アイドルと新人プロデューサーにしては、
+悪くない結果だった","Tapi, buat idol baru dan produser baru,
+hasil yang nggak buruk"
+0000000000000,プロデューサー,"でも、まだまだ先にも行けたと思うんです
+俺にもっと力があれば……！","Tapi, masih bisa melangkah lebih jauh menurut saya
+Kalau saya punya lebih banyak kemampuan……!"
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Kuhargai sih, bukan ingin dengar keluhan lho"
+7902001040030,社長,"力が足りないのなら、彼女とともに
+これから成長していけばいいだけのことだ","Kalau kemampuan kurang, bersama dia
+tinggal tumbuh mulai sekarang saja"
+0000000000000,プロデューサー,"……そうですね
+彼女に、会いに行ってきます","……Betul juga
+Saya akan menemuinya"
+7902001040040,社長,ああ、行ってこい,"Iya, pergilah"
+0000000000000,プロデューサー,──美琴、二次審査は突破できなかった,"──Mikoto, penilaian kedua nggak bisa ditembus"
+7025001040010,美琴,"…………
+……そう","………………
+……Begitu"
+0000000000000,プロデューサー,"結果は、納得できるものじゃないけど
+……美琴はよくやったよ","Hasilnya, bukan yang memuaskan sih
+……Mikoto sudah berusaha lho"
+0000000000000,プロデューサー,"毎日見てきたんだ
+美琴が、努力してきた姿を","Tiap hari kulihat
+sosok Mikoto, berusaha"
+7025001040020,美琴,"…………
+努力が必ず、報われるとは限らないと思うの","………………
+Usaha pasti, terbayar belum tentu menurutku"
+7025001040030,美琴,"それを、今まで
+もう何度も何度も思い知って……","Itu, sampai sekarang
+sudah berkali-kali kusadari……"
+0000000000000,プロデューサー,………うん,………Iya
+7025001040040,美琴,だけど私…………,Tapi aku………………
+7025001040050,美琴,私には、もうこれ以外はないの,"Aku, sudah nggak ada selain ini"
+7025001040060,美琴,……レッスン室、行ってくる,"……Ruang les, aku pergi"
+info,produce_events/702500104.json,
+Translator,Pluie,

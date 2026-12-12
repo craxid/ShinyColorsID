@@ -1,0 +1,41 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,"Kamu, bagaimana pendapatmu tentang idol yang kamu tangani？"
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","……Memang kami kalah, tapi
+saya pikir dialah idol terbaik"
+6902001070020,社長,……！　そうか……,……！ Begitu ya……
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね","Fufu
+Kata-kata yang ingin didengar Shachou keluar persis seperti itu ya"
+6901001070020,はづき,"もし違う言葉が出てきたら、
+説教してやるって言って聞かなかったのに","Kalau kata-kata lain yang keluar,
+katanya dia akan memarahi Anda, nggak mau dengar yang lain"
+6902001070030,社長,"……うるさいぞ。とにかく、
+そういうことなら私から言うことはない","……Berisik. Pokoknya,
+kalau begitu nggak ada yang perlu kukatakan"
+6902001070040,社長,"さあ、早くその最高のアイドルに
+会いに行ってこい","Nah, cepat pergi temui
+idol terbaik itu"
+0000000000000,プロデューサー,……はい！,……Baik！
+0000000000000,プロデューサー,……美琴……,……Mikoto……
+6025001070010,美琴,そんな顔しないの、プロデューサー,"Jangan pasang wajah seperti itu, Produser"
+0000000000000,プロデューサー,だって……,Tapi……
+6025001070020,美琴,"結果を聞いた時、応援してくれてた人たちとか
+……プロデューサーの顔が思い浮かんだの","Saat mendengar hasilnya, orang-orang yang mendukungku dan
+……wajah Produser terbayang"
+6025001070030,美琴,"もっと頑張っていればって、
+みんなに、申し訳なくて……","Kalau saja aku berusaha lebih keras,
+aku merasa bersalah pada semua orang……"
+0000000000000,プロデューサー,………………,……………………
+6025001070040,美琴,"だけど、みんなが私と同じような気持ちに
+なっていないといいなって思うの","Tapi aku berharap semua orang nggak
+merasakan hal yang sama denganku"
+6025001070050,美琴,"たくさん練習して、たくさんサポートしてもらって
+……たくさん、応援してもらった","Aku banyak berlatih, banyak dibantu
+……dan banyak didukung"
+0000000000000,プロデューサー,……うん、そうだな,"……Iya, benar"
+6025001070060,美琴,"私たちみんな、よくやったと思う
+だから……ありがとう","Kita semua sudah berusaha dengan baik menurutku
+Jadi……terima kasih"
+info,produce_events/602500107.json,
+Translator,Pluie,

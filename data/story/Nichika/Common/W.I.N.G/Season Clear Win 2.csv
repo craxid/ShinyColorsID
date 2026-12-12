@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,"おーい、にちか！
+結果なんだけど────","Hei, Nichika!
+Hasilnya sih────."
+7024001030010,にちか,"────
+パ・ダ・ダ────！","────
+Pa da da────！"
+0000000000000,プロデューサー,────だ！,────Da!
+7024001030020,にちか,"えっ……！
+ど、どっちですかっ……！","Eh……！
+Ma-manaっ……！"
+0000000000000,プロデューサー,にちか……ちゃんと聞いてくれ,Nichika……dengar baik-baik tolong.
+0000000000000,プロデューサー,────突破だ！,────Lolos!
+7024001030030,にちか,────────！,────────！
+0000000000000,プロデューサー,"はは、すごいよ
+にちかのこと、ちゃんと見てもらえてるん────","Haha, hebat lho.
+Nichika, dilihat dengan benar────."
+7024001030040,にちか,"や、やっぱり……！
+やっぱりなみちゃんのこと信じててよかった……！","Me-memang……！
+Memang percaya Nami-chan syukurlah……！"
+0000000000000,プロデューサー,──え？,──Eh?
+7024001030050,にちか,"なみちゃんみたいにやろうって意識してて、最近
+だから……！","Berusaha seperti Nami-chan, belakangan ini.
+Jadi……！"
+0000000000000,プロデューサー,"…………
+そっか、にちかの知識が生きたのかもしれないな","…………
+Begitu, pengetahuan Nichika hidup mungkin ya."
+7024001030060,にちか,"やっぱり、合ってるんですよこれで……！
+振りとか色々、なみちゃんみたいにして──────","Memang, cocok lho dengan ini……！
+Gerakan dan macam-macam, seperti Nami-chan──────."
+0000000000000,プロデューサー,……にちか,……Nichika.
+7024001030070,にちか,"もう……ラッキーの時間は終わりですよね
+もっともっと……もっとやらないと……！","Sudah……waktu lucky selesai ya.
+Lebih lebih……lebih harus lakukan……！"
+7024001030080,にちか,"だって
+次がダメなら、もう──────","Soalnya.
+Kalau berikutnya gagal, sudah──────."
+info,produce_events/702400103.json,
+Translator,alice,

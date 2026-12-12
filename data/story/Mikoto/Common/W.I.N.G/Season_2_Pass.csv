@@ -1,0 +1,49 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──美琴、二次審査も無事突破だ
+おめでとう","──Mikoto, penilaian kedua juga tembus dengan selamat
+Selamat"
+7025001030010,美琴,"……そう、よかった
+ありがとう","……Begitu, syukurlah
+makasih"
+7025001030020,美琴,"これも毎日レッスン室に
+差し入れしてくれるプロデューサーのお陰かな？","Ini juga tiap hari ke ruang les
+berkat Produser yang bawa oleh-oleh mungkin?"
+0000000000000,プロデューサー,はは、力になれたなら良かった,"Haha, kalau bisa membantu syukurlah"
+0000000000000,プロデューサー,"でもそれを言うなら、
+毎日練習を怠らない美琴の、努力の結果だよ","Tapi kalau bilang itu,
+hasil usaha Mikoto yang tiap hari nggak lalai latihan lho"
+0000000000000,プロデューサー,"……とは言え、
+最初に言ったとおり、無理は禁物だからな","……Walau begitu,
+seperti kubilang awal, memaksakan diri dilarang ya"
+7025001030030,美琴,"わかってる
+毎日会っているんだから、わかるでしょ？","Paham
+Tiap hari ketemu sih, paham kan?"
+7025001030040,美琴,無理なんかしてないって,Nggak memaksakan diri kok
+0000000000000,プロデューサー,…………うん,………………Iya
+0000000000000,プロデューサー,"美琴、何かあったら、
+いつでも話してくれよ","Mikoto, kalau ada apa-apa,
+cerita kapan saja ya"
+7025001030050,美琴,"……？　どうしたの、急に
+そんなに改まって","……? Kenapa, tiba-tiba
+seserius itu"
+0000000000000,プロデューサー,いや、そう思ったからさ,"Nggak, kupikir begitu sih"
+0000000000000,プロデューサー,"美琴は、前に『当たり前のことなんてない』
+って言ってたけど","Mikoto, dulu 『hal wajar nggak ada』
+bilang begitu sih"
+0000000000000,プロデューサー,"俺が、美琴を応援するのは
+当たり前だと思ってくれて、いいからな","Aku, mendukung Mikoto
+anggap wajar, boleh ya"
+7025001030060,美琴,…………！,………………!
+0000000000000,プロデューサー,さあ、今日もこの後練習するんだろ？,"Baik, hari ini sesudah ini latihan kan?"
+0000000000000,プロデューサー,"美琴の好きなドリンク買っておいたんだ
+持っていってくれ","Minuman kesukaan Mikoto kubeli
+bawa ya"
+7025001030070,美琴,……ありがとう、プロデューサー,"……Makasih, Produser"
+7025001030080,美琴,"こんなふうにしてもらうのが
+当たり前、なんて","Diperlakukan begini
+wajar, segala"
+7025001030090,美琴,"……そう思うのは、今はまだ
+少し怖いかもしれない","……Mikir begitu, sekarang masih
+sedikit takut mungkin"
+info,produce_events/702500103.json,
+Translator,Pluie,

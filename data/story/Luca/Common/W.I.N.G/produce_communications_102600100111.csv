@@ -1,0 +1,31 @@
+id,name,text,trans
+0000000000000000,プロデューサー,"たとえばの話だけど
+クイズ番組への出演オファーがあったらどうする？","Ini cuma misal ya
+Kalau ada tawaran tampil di acara kuis, kamu gimana?"
+1026001001110010,ルカ,は……？,Hah……?
+0000000000000000,プロデューサー,"クイズとか得意だったりするか？
+例題があるんだが試しに……","Kamu jago kuis nggak?
+Ada contoh soalnya, coba deh……"
+1026001001110020,ルカ,…………,…………
+select,,ドラム３点とは？,Apa saja 3 bagian drum itu?
+select,,"キュウリが好きな
+妖怪は？","Yokai yang suka
+mentimun itu apa?"
+select,,カーナビのナビとは？,Navi di car navigation itu singkatan apa?
+1026001001110030,ルカ,"ハイハット、バスドラ、スネア
+舐めてんのかよ","Hi-hat, bass drum, snare
+Kamu ngeremehin aku ya"
+0000000000000000,プロデューサー,いや、さすがだ……,"Nggak, memang hebat……"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+1026001001110040,ルカ,"んなもん知るかよ
+オメェだろ……！","Mana kutahu yang begituan
+Itu kamu kan……!"
+0000000000000000,プロデューサー,"いや
+俺は妖怪じゃないんだ……","Nggak
+Aku bukan yokai……"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+1026001001110050,ルカ,…………,…………
+1026001001110060,ルカ,…………うるせェ,…………Berisik
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102600100111.json,
+Translator,Burbur,

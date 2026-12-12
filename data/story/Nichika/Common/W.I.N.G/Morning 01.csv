@@ -1,0 +1,44 @@
+id,name,text,trans
+0000000000000,プロデューサー,"────あれ、えーっと……
+……すまん、にちか。ペン貸してくれないか？","────Lho, eeーtto……
+……Maaf, Nichika. Boleh pinjam pulpen?"
+1024001000110010,にちか,えーっ,Eeーっ.
+0000000000000,プロデューサー,……っ,……っ
+1024001000110020,にちか,"いいですけど、
+手とかベタベタしてませんかねー？","Boleh sih,
+tangan atau lengket tidak yaー？"
+select,,"……ちょっと、
+洗ってこようかな","……Sedikit,
+cuci dulu ah."
+select,,"……そんなふうに
+見えるか、俺","……Seperti itu
+terlihat ya, aku."
+select,,"いや、ベタベタは
+してないと思うよ","Tidak, lengket
+tidak saya rasa lho."
+1024001000110030,にちか,"はい
+お願いしまーす！","Baik.
+Tolong yaー！"
+0000000000000,プロデューサー,"お、おう……
+いってきます","O-oh……
+Saya pergi dulu."
+1024001000110040,にちか,"──あはっ
+プロデューサーさん、素直でいいですねー！","──Ahaっ.
+Produser-san, jujur bagus yaー！"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa bicara menyenangkan ya.)"
+1024001000110050,にちか,"えっ
+だって、アイドルからペン借りるんですよー？","Eh.
+Soalnya, pinjam pulpen dari idol lhoー？"
+1024001000110060,にちか,"もうちょっと緊張感持ってもらわないと
+困るじゃないですかー","Sedikit lagi harus punya rasa tegang.
+Merepotkan kanー."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, bisa bicara normal ya.)"
+1024001000110070,にちか,"えー！　超うそです！！
+だってさっきなんか食べてたじゃないですかー！！","Eeー！ Bohong banget!!
+Soalnya barusan makan sesuatu kanー！！"
+1024001000110080,にちか,"そういうのほんと無理なので……！
+はい、洗ってきてくださいお願いしまーす！！","Hal seperti itu benar-benar tidak bisa……！
+Baik, cuci dulu tolong yaー！！"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uっ……gawat. Harusnya bilang hal lain ya……)
+info,produce_communications/102400100011.json,
+Translator,Tuna/Doodle,

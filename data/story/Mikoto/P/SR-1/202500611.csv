@@ -1,0 +1,96 @@
+id,name,text,trans
+0000000000000,プロデューサー,………………,……………………
+0000000000000,プロデューサー,美琴、やっぱり練習に来ちゃってるのか,"Mikoto, memang datang berlatih ya"
+0000000000000,プロデューサー,……少しは休んでもらいたかったんだけどな,……Padahal aku ingin kamu istirahat sedikit
+0000000000000,プロデューサー,美琴ー……,Mikotoー……
+0000000000000,プロデューサー,……気付かないか,……Nggak menyadarinya ya
+0000000000000,プロデューサー,"────あ
+明けた","────Ah
+Sudah berganti"
+2025006110010,美琴,え？,Eh？
+2025006110020,美琴,"あれ、プロデューサー
+……いつ来たの？","Oh, Produser
+……Kapan datang？"
+0000000000000,プロデューサー,はは、結構前だよ,"Haha, sudah cukup lama"
+0000000000000,プロデューサー,"美琴、全然気が付かないからさ
+しばらく見させてもらったよ","Mikoto sama sekali nggak menyadari
+Jadi aku menonton sebentar"
+2025006110030,美琴,"そうだったんだ
+ごめん","Begitu ya
+Maaf"
+2025006110040,美琴,"それで、今
+何か言った？","Lalu, barusan
+kamu bilang apa？"
+0000000000000,プロデューサー,ああ、『明けた』って,"Iya, 『aketa』"
+2025006110050,美琴,"…………？
+何を開けたの？","…………？
+Apa yang kamu buka？"
+2025006110060,美琴,……あ、もしかして『緋田』？,"……Ah, jangan-jangan 『Aketa』？"
+2025006110070,美琴,"珍しいね
+名字で呼ぶなんて","Jarang ya
+Memanggilku dengan nama keluarga"
+0000000000000,プロデューサー,はは、違うよ,"Haha, bukan"
+0000000000000,プロデューサー,年が明けたって言ったんだ,Kubilang tahunnya sudah berganti
+2025006110080,美琴,え…………,Eh…………
+2025006110090,美琴,"……本当だ
+もう０時、回ってる","……Benar
+Sudah lewat jam 0"
+0000000000000,プロデューサー,気が付かないうちに年、越しちゃったな,Tanpa sadar tahunnya sudah berganti ya
+2025006110100,美琴,"うん
+そんなに時間が経っていると思わなくて……","Iya
+Aku nggak menyangka waktu sudah berlalu sebanyak itu……"
+0000000000000,プロデューサー,"集中してたからな
+相変わらず","Karena kamu berkonsentrasi
+Seperti biasa"
+0000000000000,プロデューサー,"そうだ
+年越し用にって、そば買ってきたんだ","Oh iya
+Aku beli soba untuk malam tahun baru"
+0000000000000,プロデューサー,"って言っても、ただの
+インスタントなんだけどさ","Meski begitu, cuma
+instan sih"
+0000000000000,プロデューサー,"本当は年の最後の差し入れに……って
+つもりだったけど","Padahal niatnya sebagai oleh-oleh terakhir tahun ini……
+begitu, tapi"
+0000000000000,プロデューサー,最初の差し入れになっちゃったな,Jadi oleh-oleh pertama ya
+2025006110110,美琴,……ありがとう,……Terima kasih
+2025006110120,美琴,"せっかくだし
+頂こうかな","Mumpung ada
+aku makan ya"
+0000000000000,プロデューサー,"おう
+じゃあお湯入れてくるよ","Oke
+Kalau begitu aku ambilkan air panas"
+0000000000000,プロデューサー,"その他にも袋の中色々入ってるから
+好きに食べて待っててくれ","Di dalam kantong juga ada macam-macam
+Makan saja sesukamu sambil menunggu"
+2025006110130,美琴,"うん、ありがとう
+お願いします","Iya, terima kasih
+Tolong ya"
+0000000000000,プロデューサー,じゃ、すぐ戻ってくるから,"Kalau begitu, aku segera kembali"
+2025006110140,美琴,ねぇ、プロデューサー,"Hei, Produser"
+0000000000000,プロデューサー,うん？,Iya？
+2025006110150,美琴,──あけましておめでとう,──Selamat tahun baru
+2025006110160,美琴,……って、まだ言ってなかったよね,"……Aku belum mengatakannya, kan"
+0000000000000,プロデューサー,"あ、ああ
+そうだったな……！","A-iya
+Benar juga……！"
+0000000000000,プロデューサー,あけましておめでとう,Selamat tahun baru
+0000000000000,プロデューサー,今年もよろしくな,Tahun ini juga mohon bantuannya
+2025006110170,美琴,"……うん
+こちらこそ、よろしくね","……Iya
+Aku juga, mohon bantuannya"
+0000000000000,プロデューサー,おう！,Oke！
+0000000000000,プロデューサー,"今まで以上に気合を入れて
+美琴をプロデュースしていくからな！","Dengan semangat lebih dari sebelumnya
+aku akan memproduseri Mikoto！"
+2025006110180,美琴,…………っ,…………h
+0000000000000,プロデューサー,"なんだ
+俺何か変なこと言ったか……？","Ada apa
+Apa aku bilang sesuatu yang aneh……？"
+2025006110190,美琴,"ううん
+違うの","Nggak
+Bukan itu"
+2025006110200,美琴,"なんだか
+すごく良い一年になりそうな気がしたから","Entah kenapa
+Rasanya akan jadi tahun yang sangat baik"
+info,produce_events/202500611.json,
+Translator,,

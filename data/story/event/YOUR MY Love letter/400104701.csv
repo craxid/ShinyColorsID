@@ -1,0 +1,138 @@
+id,name,text,trans
+game_event_communications4001047018,女将,……でね、旅館組合の若いもんが言うんですよ,"……lalu ya, anak muda asosiasi penginapan bilang lho"
+game_event_communications4001047019,女将,"今のままじゃ駄目だ
+もっと力を入れるべきだ～って",Kalau begini saja tidak boleh\nharus lebih berusaha katanya
+game_event_communications40010470112,眼鏡の男性,なるほど,Begitu ya
+game_event_communications40010470114,女将,"自分たちで予約を取れるようになった方が、
+中間マージン取られないからいいって","Kalau bisa menerima reservasi sendiri,\nlebih baik karena tidak kena margin tengah katanya"
+game_event_communications40010470115,眼鏡の男性,なるほどなるほど,Begitu ya begitu ya
+game_event_communications40010470118,ピアスの女性,………………,……………………
+game_event_communications40010470120,ピアスの女性,（……女将さん）,（……okami-san）
+game_event_communications40010470122,ピアスの女性,（……私の方、全然見ないな）,（……sama sekali tidak melihat ke arahku ya）
+game_event_communications40010470124,女将,"──で、いつも来てくれる代理店の営業さんに、
+そういうの相談できる会社ある？ って聞いたらね","──lalu, saat kutanya ke sales agen yang selalu datang,\nada perusahaan yang bisa diajak konsultasi hal seperti itu?"
+game_event_communications40010470125,女将,おたくを紹介されたものだから,Saya diperkenalkan perusahaan Anda soalnya
+game_event_communications40010470126,眼鏡の男性,あー、そういうことでしたか,"Ah, begitu ya"
+game_event_communications40010470127,女将,"いやね、ITってなんかこう若い人たちの技術じゃない
+めまぐるしく変わるでしょ","Tidak ya, IT itu teknologi anak muda kan\nberubah dengan cepat kan"
+game_event_communications40010470128,女将,"私も苦手なつもりはなかったんですけどね
+若手の話に全然ついていけなくなって",Saya juga tidak bermaksud buruk sih\ntapi sama sekali tidak bisa mengikuti pembicaraan anak muda
+game_event_communications40010470129,眼鏡の男性,ほうほう,Hoo hoo
+game_event_communications40010470130,女将,こりゃもうプロを頼るしかないかって,Ini sudah hanya bisa mengandalkan profesional ya pikirku
+game_event_communications40010470132,ピアスの女性,（……あなたが目を向けてる人、新人なんですけど）,"（……orang yang Anda lihat itu, karyawan baru lho）"
+game_event_communications40010470133,ピアスの女性,（……話、半分もわかってないですよ）,"（……pembicaraannya, separuh pun tidak paham lho）"
+game_event_communications40010470135,ピアスの女性,（……眼鏡のせいでデキる風に見えるのかもだけど）,（……mungkin karena kacamata terlihat kompeten sih）
+game_event_communications40010470137,眼鏡の男性,"つまり、自社のWebサイトに
+予約システムの導入をご希望ってことですね","Artinya, di situs web perusahaan sendiri\nAnda ingin memasukkan sistem reservasi maksudnya ya"
+game_event_communications40010470138,眼鏡の男性,"それは全然できるんですが、
+サイトリニューアルとセットの方がいいですよ","Itu sama sekali bisa sih,\ntapi lebih baik satu set dengan pembaruan situs lho"
+game_event_communications40010470140,ピアスの女性,（……うわ、言い方……！）,"（……uwa, cara bicaranya……!）"
+game_event_communications40010470142,眼鏡の男性,予約数を増やすためにはアクセス数も増やさないとでしょ？,Untuk menambah jumlah reservasi harus menambah jumlah akses juga kan?
+game_event_communications40010470143,眼鏡の男性,"わかりにくいからって
+すぐにページ閉じられちゃったら終わりすから","Karena sulit dipahami\nkalau halaman langsung ditutup, selesai soalnya"
+game_event_communications40010470144,眼鏡の男性,"トップからの回遊率を高めて、
+滞在時間を増やすようにして……","Tingkatkan tingkat penjelajahan dari halaman utama,\ntambah waktu tinggal……"
+game_event_communications40010470145,女将,はあ……トップから……,Haa…… dari halaman utama……
+game_event_communications40010470146,眼鏡の男性,"あ、トップから見始めるとも限らないんすよ？
+検索結果から詳細ページへ流入することも当然────","Ah, belum tentu mulai melihat dari halaman utama lho?\nDari hasil pencarian masuk ke halaman detail juga tentu────"
+game_event_communications40010470148,ピアスの女性,（ああ、待って待って）,"（Ah, tunggu tunggu）"
+game_event_communications40010470149,ピアスの女性,（そんな言い方じゃ女将さんには伝わらないって）,（Cara bicara seperti itu tidak akan sampai ke okami-san）
+game_event_communications40010470150,ピアスの女性,（もっと言葉を選ばないと……！）,（Harus lebih memilih kata……!）
+game_event_communications40010470152,ピアスの女性,……そうなんです,……betul
+game_event_communications40010470153,ピアスの女性,"予約システムを入れるだけでも
+間違いなく効果は出ます",Hanya memasukkan sistem reservasi pun\npasti akan ada efeknya
+game_event_communications40010470154,ピアスの女性,"そこから試してみようということでも、
+十分、お力になれるかと思いますが","Mencoba dari sana pun,\nkurasa cukup bisa membantu sih"
+game_event_communications40010470156,ピアスの女性,"本当に必要なのはシステムではなく、
+大手ポータルに頼らない運用手段ですよね","Yang sungguh diperlukan bukan sistem,\ntapi cara operasi yang tidak bergantung portal besar, kan"
+game_event_communications40010470157,ピアスの女性,"よろしければ、
+それを実現するためのご提案を────","Kalau berkenan,\nusulan untuk mewujudkan itu────"
+game_event_communications40010470164,眼鏡の男性,"よかったですね
+今日のミーティング！",Syukurlah ya\nrapat hari ini!
+game_event_communications40010470165,眼鏡の男性,"フルリニューアルへの誘導！
+先輩の作戦通り！",Pengarahan ke pembaruan penuh!\nSesuai strategi senpai!
+game_event_communications40010470166,ピアスの女性,"あ、あはは……
+具体的な提案はこれからだけどね……","Ah, ahaha……\nusulan konkretnya baru setelah ini sih……"
+game_event_communications40010470168,眼鏡の男性,"でも緊張したぁ……
+オレ、ちゃんと喋れてましたか！？","Tapi aku gugup……\naku, bisa bicara dengan benar!?"
+game_event_communications40010470169,ピアスの女性,……！,……!
+game_event_communications40010470172,ピアスの女性,（いや、喋れてないが！？）,"（Tidak, kamu tidak bisa bicara!?）"
+game_event_communications40010470173,ピアスの女性,（ひやひやした場面いっぱいあったが！？）,（Banyak adegan menegangkan!?）
+game_event_communications40010470174,ピアスの女性,（私がフォローしたからなんとかなったんじゃん！？）,（Karena aku menindaklanjuti jadi entah bagaimana berhasil bukan!?）
+game_event_communications40010470176,ピアスの女性,（だけど……）,（Tapi……）
+game_event_communications40010470180,ピアスの女性,（だけど、この言葉じゃ伝わらないから）,"（Tapi, kata-kata ini tidak akan sampai soalnya）"
+game_event_communications40010470182,ピアスの女性,……うん,……iya
+game_event_communications40010470183,ピアスの女性,"この前よりも堂々と喋れてた
+さすがだね",Kamu bisa bicara lebih percaya diri dari sebelumnya\nmemang hebat ya
+game_event_communications40010470184,眼鏡の男性,よっしゃ……！,Hore……!
+game_event_communications40010470187,ピアスの女性,"喋りは頑張れてるから、
+次は相手の言葉に耳を傾けてみよう","Karena bicaramu sudah berusaha,\nberikutnya ayo dengarkan kata lawan bicara"
+game_event_communications40010470188,ピアスの女性,"表に出てこない本当の気持ちが、
+はしばしに隠れていたりするから","Perasaan sebenarnya yang tidak muncul ke permukaan,\nkadang tersembunyi di sela-sela soalnya"
+game_event_communications40010470189,ピアスの女性,"そこを察して提案できるようになると、
+もっといけてる感じになると思う！","Kalau bisa merasakan itu dan mengusulkan,\nkurasa akan jadi kesan yang lebih keren!"
+game_event_communications40010470190,眼鏡の男性,いけてる感じ、すか……！,"Kesan keren, ya……!"
+game_event_communications40010470195,眼鏡の男性,"わかりました！
+頑張ります！",Baik!\nSaya akan berusaha!
+game_event_communications40010470196,ピアスの女性,"うん
+よろしくね",Iya\nkumohon ya
+game_event_communications40010470199,ピアスの女性,（早く一人前になれるようにサポートしてあげなくちゃ）,（Aku harus mendukungnya supaya cepat jadi mandiri）
+game_event_communications400104701100,ピアスの女性,（信じて、見守って、たまにほんの少しだけ軌道修正）,"（Percaya, mengawasi, kadang sedikit saja mengoreksi arah）"
+game_event_communications400104701101,ピアスの女性,（しばらく脇役になるけど、仕方ない──────）,"（Untuk sementara jadi peran pendukung sih, tidak bisa dihindari──────）"
+game_event_communications400104701105,ピアスの女性,（もう柔軟剤ないな）,（Pelembut pakaian sudah habis ya）
+game_event_communications400104701108,ピアスの女性,（買ってこないと）,（Harus beli）
+game_event_communications400104701117,ピアスの女性,（そろそろ洗い物も放置できないな）,（Sebentar lagi cucian piring juga tidak bisa ditinggal ya）
+game_event_communications400104701118,ピアスの女性,（寝る前にこれだけ、頑張ろう……）,"（Sebelum tidur ini saja, ayo berusaha……）"
+game_event_communications400104701123,ピアスの女性,（えっ、ああ～～～～～）,"（Eh, ah~~~~~）"
+game_event_communications400104701124,ピアスの女性,（フライパン水つけてなかった……）,（Wajan penggorengannya tidak kurendam air……）
+game_event_communications400104701125,ピアスの女性,（焦げつき、やばいが……）,"（Gosongnya, gawat sih……）"
+game_event_communications400104701127,バラエティ司会,"『えーと、今日のゲストは
+甘奈ちゃんが連れてきてくれた大切な人なんだって？』","『Anu, tamu hari ini katanya\norang penting yang dibawa Amana-chan?』"
+game_event_communications400104701128,甘奈,"『はいはーい！　
+甘奈のめっちゃ大切な人たちで～す☆』",『Iya iya!\nOrang-orang yang sangat penting bagi Amana☆』
+game_event_communications400104701129,甘奈,『もう呼んじゃっていいですか！？』,『Boleh kupanggil sekarang!?』
+game_event_communications400104701130,バラエティ司会,『えっ、そりゃまあ……』,"『Eh, ya……』"
+game_event_communications400104701131,バラエティ司会,『ていうか呼んじゃだめって言っても呼ぶでしょ？』,『Maksudku kalau dibilang tidak boleh panggil pun kamu akan memanggil kan?』
+game_event_communications400104701132,甘奈,『えへへ……！』,『Ehehe……!』
+game_event_communications400104701133,甘奈,『じゃあ、早速……！』,"『Kalau begitu, segera……!』"
+game_event_communications400104701135,ピアスの女性,（………………）,（………………）
+game_event_communications400104701136,ピアスの女性,（このアイドル、他の番組でも見た気がするな……）,"（Idol ini, rasanya pernah kulihat di program lain ya……）"
+game_event_communications400104701138,甘奈,"『甜花ちゃーん！　千雪さーん！
+どうぞ～！』",『Tenka-chan! Chiyuki-san!\nSilakan~!』
+game_event_communications400104701140,ピアスの女性,（なんかのユニットの……）,（Unit entah apa……）
+game_event_communications400104701141,甘奈,『それでは！　あらためてご挨拶させていただきます』,『Kalau begitu! Izinkan kami menyapa sekali lagi』
+game_event_communications400104701142,一同,『甘奈！　甜花！　千雪！』,『Amana! Tenka! Chiyuki!』
+game_event_communications400104701143,甘奈,『３人合わせて～～～～？』,『Bertiga digabung~~~~?』
+game_event_communications400104701144,一同,『アルストロメリア、です！』,『ALSTROEMERIA!』
+game_event_communications400104701146,ピアスの女性,（あーそうそう、アルストロメリアね）,"（Ah betul betul, ALSTROEMERIA ya）"
+game_event_communications400104701148,バラエティ司会,『どうぞ、よろしく～～～』,"『Silakan, mohon bantuannya~~~』"
+game_event_communications400104701149,バラエティ司会,『ていうか待って！　何、今の挨拶！？』,"『Maksudku tunggu! Apa, sapaan barusan!?』"
+game_event_communications400104701150,バラエティ司会,『キミたちそんな芸風だったっけ！？』,『Kalian gaya seninya seperti itu ya!?』
+game_event_communications400104701151,甜花,『練習、してきました……！』,『Kami sudah latihan……!』
+game_event_communications400104701152,バラエティ司会,『いや、練習したかどうかは聞いてないから』,"『Tidak, aku tidak tanya apa latihan atau tidak soalnya』"
+game_event_communications400104701153,千雪,"『私たち、甘奈ちゃんが頑張ってる番組に
+呼んでいただいたので』","『Kami, karena diundang ke program\ntempat Amana-chan berusaha』"
+game_event_communications400104701154,千雪,『少しでも盛り上げたいなあって』,『Kami ingin memeriahkannya sedikit saja』
+game_event_communications400104701155,千雪,『それで……ね？』,『Jadi…… ya?』
+game_event_communications400104701156,甜花,『うん……！』,『Iya……!』
+game_event_communications400104701157,雛壇芸人,"『まあまあかな』
+『すべってたけど』",『Lumayan lah』\n『Tapi gagal sih』
+game_event_communications400104701158,バラエティ司会,『こらー！』,『Hei!』
+game_event_communications400104701161,ピアスの女性,（流行りのアーティストとかわからなくなってきたなあ……）,（Aku jadi tidak tahu artis yang sedang tren ya……）
+game_event_communications400104701162,ピアスの女性,（…………）,（…………）
+game_event_communications400104701163,ピアスの女性,（私も、女将さんと一緒だわ）,"（Aku juga, sama dengan okami-san）"
+game_event_communications400104701165,バラエティ司会,『はいはい、雛壇の人たち立ち上がらないで』,"『Iya iya, orang-orang di bangku bertingkat jangan berdiri』"
+game_event_communications400104701166,バラエティ司会,『盛り上げ方を競いにきたわけじゃないから！』,『Kita bukan datang untuk bertanding cara memeriahkan soalnya!』
+game_event_communications400104701167,雛壇芸人,『えー！？』,『Eh!?』
+game_event_communications400104701168,雛壇芸人,『いちばんウケた人が主役になれるんじゃないの！？』,『Orang yang paling lucu bisa jadi pemeran utama bukan!?』
+game_event_communications400104701169,バラエティ司会,『そういう番組じゃない！』,『Bukan program seperti itu!』
+game_event_communications400104701171,一同,『ふふ……！』,『Hihi……!』
+game_event_communications400104701172,バラエティ司会,『はいはい、仕切り直すよー』,"『Iya iya, kita ulang ya』"
+game_event_communications400104701173,バラエティ司会,『本日の主役はアルストロメリアさんでーす！』,『Pemeran utama hari ini ALSTROEMERIA!』
+game_event_communications400104701176,テレビの音声,『……、────────』,"『……, ────────』"
+game_event_communications400104701182,ピアスの女性,…………,………………
+game_event_communications400104701184,ピアスの女性,フライパンの焦げ,Gosong wajan penggorengan
+game_event_communications400104701186,ピアスの女性,………………………………,……………………………………
+game_event_communications400104701188,ピアスの女性,落ちないが,Tidak lepas
+info,game_event_communications/400104701.json,
+Translator,Ruru,

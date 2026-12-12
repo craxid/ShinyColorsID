@@ -1,0 +1,50 @@
+id,name,text,trans
+0000000000000,プロデューサー,──美琴、やったぞ！,"──Mikoto, berhasil lho!"
+7025001050010,美琴,"どうしたの？　プロデューサー
+そんなにはしゃいで","Kenapa? Produser
+segitu gembira"
+0000000000000,プロデューサー,"三次審査も突破だ！
+おめでとう！","Penilaian ketiga juga tembus!
+Selamat!"
+7025001050020,美琴,"……そっか、ありがとう
+よかった……","……Begitu ya, makasih
+syukurlah……"
+7025001050030,美琴,"プロデューサーも、
+すごく喜んでくれているみたいだし、嬉しい","Produser juga,
+kayaknya senang banget, aku senang"
+0000000000000,プロデューサー,それはそうだよ,Itu jelas lho
+0000000000000,プロデューサー,"だって、美琴がいつも
+頑張ってるのを知ってるから","Soalnya, Mikoto selalu
+berusaha aku tahu sih"
+0000000000000,プロデューサー,"……それから、これまでずっと頑張ってきたことも
+聞かせてもらったから","……Lalu, sampai sekarang terus berusaha juga
+kudengar sih"
+7025001050040,美琴,…………,………………
+0000000000000,プロデューサー,"だから、美琴がすごいんだぞって
+認められるのが嬉しくてさ","Makanya, Mikoto hebat lho
+ diakui itu senang dan"
+0000000000000,プロデューサー,"もちろん、これからもっと美琴の実力が
+評価されてほしいし、そうじゃなきゃおかしい","Tentu, ke depan kemampuan Mikoto lebih
+dinilai inginnya, kalau nggak begitu aneh"
+0000000000000,プロデューサー,"……そうなるように、
+プロデューサーとして頑張るからな","……Begitu agar jadi,
+sebagai produser akan berusaha ya"
+7025001050050,美琴,"ありがとう
+……ごめんね、これ言ってばっかりで","Makasih
+……maaf ya, bilang ini terus"
+7025001050060,美琴,"本当に…………
+結果で返せるようにしないとね",Benar-benar………………
+0000000000000,プロデューサー,"大丈夫だ美琴
+行けるよ、絶対に",hasil harus kubalas ya
+0000000000000,プロデューサー,──大きくて眩しい、ステージ,"Nggak apa-apa Mikoto
+Bisa pergi lho, pasti"
+7025001050070,美琴,…………！,──Panggung besar dan menyilaukan
+7025001050080,美琴,"うん、そうだね
+行こう、絶対に",………………!
+7025001050090,美琴,"それじゃあ、まずは
+レッスン室に行かないとね","Iya, begitu ya
+Pergi yuk, pasti"
+0000000000000,プロデューサー,はは……流石だな,"Kalau begitu, pertama
+ruang les harus pergi ya"
+info,produce_events/702500105.json,
+Translator,Pluie,

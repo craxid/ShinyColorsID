@@ -1,0 +1,81 @@
+id,name,text,trans
+1025005020010,美琴,"壁を隔てた先から
+何かが聞こえてきた","Dari balik dinding
+sesuatu terdengar"
+1025005020020,美琴,"それは歓声だったり、笑い声だったり
+歌声だったり──","Itu sorakan, tawa
+nyanyian──"
+1025005020030,美琴,見えないけど、わかる,"Nggak terlihat, tapi tahu"
+1025005020040,美琴,"きっとこの壁の向こうには
+素晴らしい世界が広がっている","Pasti di balik dinding ini
+dunia luar biasa terbentang"
+1025005020050,美琴,──向こう側に行ってみたい,──Ingin pergi ke seberang
+1025005020060,美琴,"でも、私はいつまでも
+壁に取り囲まれたまま","Tapi, aku selamanya
+dikelilingi dinding"
+1025005020070,美琴,"時間が経つにつれて
+声が聞こえなくなる","Seiring waktu
+suara nggak terdengar"
+1025005020080,美琴,"この狭くて真っ暗な世界に
+私はひとり取り残されている","Di dunia sempit dan hitam pekat ini
+aku tertinggal sendiri"
+0000000000000,コメンテーター,"いやー、すごいね～
+斑鳩ルカ","Wah, hebat ya~
+Ikaruga Luca"
+1025005020090,美琴,ワン、ツー、スリー、フォ──っ,"One, two, three, four──!"
+0000000000000,コメンテーター,なんていうか、カリスマ性？,"Gimana ya, karisma?"
+0000000000000,コメンテーター,見てると引き込まれるよね,Melihatnya tertarik ya
+1025005020100,美琴,はぁ……はぁ……はぁ……,Haa…… haa…… haa……
+0000000000000,コメンテーター,"最近はどんどん露出も増えてるし
+これ、ブレイクしちゃうんじゃない？","Akhir-akhir ini eksposur makin bertambah dan
+ini, akan meledak kan?"
+0000000000000,コメンテーター,"今度会ったら
+サイン頼んじゃおうかな、なんつって","Nanti ketemu
+minta tanda tangan yuk, bercanda"
+1025005020110,美琴,……うん,……Iya
+1025005020120,美琴,良い感じにできた,Bisa dengan rasa bagus
+1025005020130,美琴,"次はもう少し難易度を
+上げてみよう","Berikutnya tingkat kesulitannya sedikit
+naikkan yuk"
+1025005020140,美琴,────！,────!
+0000000000000,マネージャー,────,────
+1025005020150,美琴,……？,……?
+1025005020160,美琴,（声……誰かと話をしている？）,(Suara…… bicara sama seseorang?)
+0000000000000,マネージャー,"ええ、わかっています
+そのためにも──","Iya, saya paham
+Demi itu juga──"
+1025005020170,美琴,…………,………………
+1025005020180,美琴,（……電話が終わった後に入ろう）,(……Masuk sesudah telepon selesai)
+0000000000000,マネージャー,"ちょっと待ってください！
+本気ですか！？","Tunggu sebentar!
+Serius!?"
+0000000000000,マネージャー,それは美琴がやりたいことでは──！,Itu bukan yang ingin Mikoto lakukan──!
+1025005020190,美琴,…………！,………………!
+0000000000000,マネージャー,そ、それは、そうですが……,"I, itu, betul sih……"
+0000000000000,マネージャー,いえ……はい、その通りです……,"Nggak…… iya, betul begitu……"
+0000000000000,マネージャー,…………わかり、ました,………………Paham
+0000000000000,マネージャー,…………,………………
+1025005020200,美琴,……マネージャー,……Manajer
+0000000000000,マネージャー,！？　み、美琴！？,"!? Mi, Mikoto!?"
+1025005020210,美琴,入ってもいい？,Boleh masuk?
+0000000000000,マネージャー,"う、うん
+もちろん","I, iya
+tentu"
+0000000000000,マネージャー,お疲れ様、美琴,"Kerja bagus, Mikoto"
+0000000000000,マネージャー,ちょっと早かったね,Agak pagi ya
+1025005020220,美琴,うん,Iya
+1025005020230,美琴,何か大事な話をしていた？,Bicara hal penting?
+0000000000000,マネージャー,"え！？
+き、聞こえてたの……？","Eh!?
+Ke, kedengaran……?"
+1025005020240,美琴,少しだけ,Sedikit saja
+1025005020250,美琴,詳しくは聞こえていないから,Detailnya nggak kedengaran sih
+0000000000000,マネージャー,そ、そう……,"Be, begitu……"
+0000000000000,マネージャー,…………,………………
+1025005020260,美琴,……話があるんじゃないの？,……Ada pembicaraan kan?
+0000000000000,マネージャー,う、うん……そうなんだよね,"I, iya…… begitu ya"
+0000000000000,マネージャー,"えっとね、美琴に伝えておかないと
+いけないことがあるんだ──","Eh ya, ada hal yang harus kusampaikan
+ke Mikoto──"
+info,produce_events/102500502.json,
+Translator,pygoscelis,

@@ -1,0 +1,29 @@
+id,name,text,trans
+7902001060010,社長,"やはりここまで来ると、
+乗り越えるべき壁も高かったな……","Sudah sampai sini,
+dinding yang harus dilewati memang tinggi ya……"
+7026001060020,はづき,"結果は残念でしたけど……
+立派にやってましたよ","Hasilnya sayang sih……
+tapi kalian melakukannya dengan hebat lho"
+7901001060020,はづき,"ここまで来れただけでも、
+胸を張って誇れることだと私は思います","Bisa sampai sini saja,
+sudah bisa dibanggakan dengan dada tegak menurut saya"
+7026001060040,社長,…………そうだな,………………Betul juga
+0000000000000,プロデューサー,"……すみません、俺の力不足です
+彼女は精一杯やってくれました","……Maaf, ini kekurangan kemampuan saya
+Dia sudah berusaha sekuat tenaga"
+7901001060030,はづき,"その言葉を、彼女に直接
+言ってあげましょう？","Kata-kata itu, katakan langsung
+padanya yuk?"
+0000000000000,プロデューサー,……はい,……Baik
+7026001060060,ルカ,────────…………,────────…………
+7026001060070,ルカ,は…………？,Hah…………?
+0000000000000,プロデューサー,俺も、信じられない結果だが……,"Aku juga, hasilnya nggak bisa dipercaya sih……"
+7026001060080,ルカ,…………,…………
+7026001060090,ルカ,そうかよ……,Begitu ya……
+7026001060100,ルカ,どいつもこいつも……！,Semuanya sama saja……!
+0000000000000,プロデューサー,ルカ……,Luca……
+7026001060110,ルカ,なんだよその目……,Kenapa tatapanmu begitu……
+7026001060120,ルカ,その目で見んじゃねェ……！,Jangan lihat aku dengan mata itu……!
+info,produce_events/702600106.json,
+Translator,Burbur,

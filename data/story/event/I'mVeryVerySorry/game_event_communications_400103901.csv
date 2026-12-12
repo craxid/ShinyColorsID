@@ -1,0 +1,144 @@
+id,name,text,trans
+4001039010010,真乃,"あの人は、
+どうやら何か探し物をしているらしい","Orang itu,\nsepertinya sedang mencari sesuatu"
+4001039010020,摩美々,"静かな海辺の町で
+人々はそう口を揃えた",Di kota tepi laut yang tenang\norang-orang berkata serempak
+4001039010030,霧子,"町の外れで骨董商を営む
+ミステリアスな寡婦",Di pinggir kota menjalankan toko barang antik\njanda misterius
+4001039010040,智代子,ねえ、何を探しているの,"Hei, mencari apa"
+4001039010050,智代子,なぜ探しているの,Kenapa mencarinya
+4001039010060,真乃,"どう見ても価値のなさそうなものに
+しかし彼女はしばしば驚くような値を付けて買い取った",Barang yang terlihat tidak berharga\nnamun dia sering membeli dengan harga mengejutkan
+4001039010070,摩美々,答えて、美しい人,"Jawab, orang cantik"
+4001039010080,霧子,それはまだ見つかっていないんだね？,Itu masih belum ketemu ya?
+4001039010090,智代子,それはそんなに、手に入りにくいもの？,Itu sebegitu sulit didapat?
+4001039010100,off,『わからないの、私にも』,"『Tidak tahu, aku juga』"
+4001039010110,off,"『何を探していたのかさえ、
+もう忘れてしまいそう』","『Apa yang kucari saja,\nhampir kulupakan』"
+4001039010120,摩美々,"────自分でも、どうしてそんな探し物に
+付き合おうという気になったのかわからない","────Aku sendiri, kenapa pencarian seperti itu\njadi ingin menemani tidak tahu"
+4001039010130,off,"『どこかにあると思うんだけれど
+ちょうど、こんな季節の────』","『Kurasa ada di suatu tempat\ntepat, musim seperti ini────』"
+4001039010140,off,『────夏のどこかに』,『────Di suatu tempat musim panas』
+4001039010150,霧子,けれど、もう僕は引き寄せられていた,"Tapi, aku sudah tertarik"
+4001039010160,智代子,"そんなふうに言う彼女の
+洞のような瞳に",Dia yang bilang begitu\nmata seperti gua
+4001039010170,霧子,────え、と……,────E-anu……
+4001039010180,摩美々,"そうー
+それ打ったら、先に小計ボタンー","Begitu\nKalau tekan itu, sebelumnya tombol subtotal"
+4001039010190,真乃,……っ,……!
+4001039010200,智代子,"そっか！
+これで金額が表示されるって言ってたもんね……！",Begitu ya!\nDengan ini jumlah tampil katanya ya……!
+4001039010210,摩美々,"そうー
+……じゃあ、どうぞー","Begitu\n……Kalau begitu, silakan"
+4001039010220,真乃,"はい……っ
+『1320円になります』……っ",Siap……!\n『1320 yen』……!
+4001039010230,智代子,"はい！
+じゃあお客さん役やります！",Siap!\nKalau begitu aku jadi pelanggan!
+4001039010240,智代子,"えーっと財布──
+『2000円でお願いします！』",Anu dompet──\n『2000 yen mohon!』
+4001039010250,霧子,"はい……
+2000円……お預かりします……",Siap……\n2000 yen…… kuterima……
+4001039010260,摩美々,……そしたら『2000』って打ち込んで現計ボタンー,……Lalu ketik 『2000』 tombol kas
+4001039010270,真乃,うん……っ,Iya……!
+4001039010280,真乃,"────『2000』……
+現計……っ",────『2000』……\nKas……!
+4001039010281,真乃＆霧子,…………っ,………………!
+4001039010290,霧子,おつり……表示されてる……,Kembalian…… tampil……
+4001039010300,真乃,"うん……っ
+『それでは、680円のお返しです』……っ","Iya……!\n『Kalau begitu, kembali 680 yen』……!"
+4001039010310,智代子,"はいっ
+680円、確かに受け取りました！","Siap!\n680 yen, sudah kuterima dengan benar!"
+0000000000000,店長,"いいわねぇ
+レジの操作はもうばっちり。合格点！",Bagus ya\nOperasi kasir sudah sempurna. Nilai lulus!
+0000000000000,店長,"おつりを渡す時に、小銭が落ちないように
+手を添えてあげると、もっとベターかな","Saat memberi kembalian, agar koin tidak jatuh\ntangan ditempelkan, lebih baik ya"
+4001039010320,真乃,は、はい……っ,S-siap……!
+4001039010330,霧子,メモ……しなきゃ……,Catat…… harus……
+4001039010340,智代子,"レジの人って、
+一瞬でこんなに色々操作してるんだなぁ……","Orang kasir,\ndalam sekejap mengoperasikan berbagai hal begini ya……"
+0000000000000,店長,"あはは、今はどうなのかなぁ？
+ウチのは古い機械だから、よそとは勝手が違うかも","Ahaha, sekarang bagaimana ya?\nPunya kami mesin lama, mungkin beda dengan tempat lain"
+0000000000000,店長,"そこは『職場体験』ってことで、
+雰囲気だけで許してちょうだいね！","Itu sebagai 『pengalaman kerja』,\nsuasana saja maafkan ya!"
+4001039010350,智代子,"ええっ、そんな！
+こういうこと、全然知らなくって──","Eeh, tidak!\nHal seperti ini, sama sekali tidak tahu──"
+4001039010360,智代子,"今、すっごく学ばせてもらってる……！
+って感じです……！","Sekarang, sangat belajar……!\nrasanya……!"
+4001039010370,真乃,はい……っ,Iya……!
+4001039010380,摩美々,"ふふー
+そういうわけで、レジだけはどうにかなりそうですー","Fufu\nKarena itu, kasir saja sepertinya bisa diatasi"
+0000000000000,店長,"心強いわぁ。でも、みんなはアイドルさんだから
+店頭でお仕事するのは控えめにしなきゃね","Menenangkan. Tapi, kalian idol\nkerja di depan toko harus hemat ya"
+0000000000000,店長,"表の方が面白いと思うんだけど、みんなのメインは裏
+お掃除とか色々あるから、頑張ってね～？","Depan lebih menarik kurasa, tapi utama kalian belakang\nBersih-bersih dan sebagainya ada, semangat ya~?"
+4001039010381,一同,はい……っ,Siap……!
+0000000000000,プロデューサー,"────おお、そうか。了解
+終了連絡ありがとな","────Oo, begitu. Paham\nMakasih laporan selesai"
+0000000000000,プロデューサー,"どうだった……？
+……はは、すごいじゃないか","Bagaimana……?\n……Haha, hebat bukan"
+4001039010390,真乃,"はい……っ
+レジを打てるようになりました……っ",Iya……!\nBisa mengoperasikan kasir……!
+4001039010400,摩美々,"まぁ
+これからは物販もセルフでやれちゃう感じですねー",Yah\nMulai sekarang penjualan barang juga bisa self ya
+0000000000000,プロデューサー,"ははは、それはありがたいスキルアップだ
+よし、アンティーカはレジスタッフさん不要、と────","Hahaha, itu peningkatan skill yang membantu\nBaik, L'Antica tidak perlu staf kasir, begitu────"
+4001039010410,霧子,"わ……！
+が、頑張らなきゃ……！",Wa……!\nH-harus berusaha……!
+4001039010420,智代子,"待って待って霧子ちゃん！？
+それはプロデューサーさんに考え直してもらおう……！？",Tunggu tunggu Kiriko-chan!?\nItu minta Produser-san pikir ulang……!?
+4001039010430,真乃,"あ、あの……っ
+お手伝いが必要だったら、私も────","A-anu……!\nKalau perlu bantuan, saya juga────"
+4001039010440,智代子,真乃ちゃんまで！？,Mano-chan juga!?
+0000000000000,プロデューサー,"『いや、すまんすまん！
+冗談だよ、あくまでこれは職場体験の研修だから……！』","『Tidak, maaf maaf!\nBercanda, ini cuma pelatihan pengalaman kerja……!』"
+4001039010450,摩美々,ふふー,Fufu
+0000000000000,プロデューサー,"うん。物販でレジ打ってくれてる人が、
+こんなことしてたんだって……","Iya. Orang yang mengoperasikan kasir di penjualan barang,\nmelakukan hal seperti ini……"
+0000000000000,プロデューサー,"もしそういうことを考えてくれたんだったら、
+それで十分なんだ","Kalau memikirkan hal seperti itu,\nitu cukup"
+0000000000000,プロデューサー,"『よし
+それじゃ、解散』","『Baik\nKalau begitu, bubar』"
+0000000000000,プロデューサー,"『せっかくの夏休みだ。予定が合ったのは４人だけだけど
+何か少しでも学んできてくれたら嬉しいよ』",『Liburan musim panas sayang. Jadwal cocok cuma 4 orang tapi\nkalau belajar sedikit saja aku senang』
+4001039010460,霧子,──────……,──────……
+4001039010470,真乃,"────……
+……ん────",────……\n……Mm────
+4001039010480,真乃,"……ほわ
+ご、ごめんなさい……っ",……Hwa\nM-maaf……!
+4001039010490,真乃,私、寝ちゃってたんだね……,"Saya, tidur ya……"
+4001039010500,霧子,"ふふ……
+５分……くらいだよ……",Fufu……\n5 menit…… sekitar lho……
+4001039010510,霧子,"昨日も……
+一日中……お仕事だったって……",Kemarin juga……\nsepanjang hari…… kerja katanya……
+4001039010520,真乃,う、うん……,I-iya……
+4001039010530,真乃,"でも……
+楽しくって……っ",Tapi……\nmenyenangkan……!
+4001039010540,真乃,"こんなふうに、みんなでお花屋さんをやれて
+その……夏休みなんだな、って……","Begini, bersama semua orang menjalankan toko bunga\nanu…… liburan musim panas ya, begitu……"
+4001039010550,真乃,"楽しくって、
+ちょっと興奮しすぎちゃったのかも……っ","Menyenangkan,\nmungkin sedikit terlalu bersemangat……!"
+4001039010551,真乃＆霧子,ふふふ……っ,Fufufu……!
+4001039010560,真乃,────わ……,────Wa……
+4001039010570,真乃,ゲーム……！,Game……!
+4001039010580,霧子,"うん……
+待ってね……終わるから……",Iya……\nTunggu ya…… sebentar selesai……
+4001039010590,真乃,"う、ううん……っ
+私が寝ちゃってたから……",T-tidak……!\nKarena saya tidur……
+4001039010600,霧子,"そしたら……
+カモメさんに……食べものをあげるまで……",Kalau begitu……\nsampai memberi makanan ke camar-san……
+4001039010610,霧子,"ふふ……食べものをあげるの……
+こうやって……",Fufu…… memberi makanan……\nbegini……
+4001039010620,真乃,"ほわ……っ
+うん……っ",Hwa……!\niya……!
+4001039010630,霧子,"真乃ちゃんも……
+ここ……タップしてくれますか……？",Mano-chan juga……\ndi sini…… boleh ketuk……?
+4001039010640,真乃,"はい……っ
+────",Siap……!\n────
+4001039010650,off,『ふふふっ……！』,『Fufufu……!』
+4001039010660,真乃,『そしたら、降ってきたんだ』,"『Lalu, turun』"
+4001039010670,真乃,『あいが』,『Cinta』
+4001039010680,真乃,"『夏の空から、
+あいが降ってきたんだ』","『Dari langit musim panas,\ncinta turun』"
+info,game_event_communications/400103901.json,
+Translator,Batsu,

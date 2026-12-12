@@ -1,0 +1,172 @@
+id,name,text,trans
+game_event_communications4001047043,店内BGM,『────────♪』,『────────♪』
+game_event_communications4001047044,店内BGM,『コンビニへご来店のみなさま、こんばんはー』,『Selamat malam untuk semua pelanggan yang datang ke minimarket』
+game_event_communications4001047045,店内BGM,『アルストロメリアです！』,『Kami Alstroemeria!』
+game_event_communications4001047048,店内BGM,『夜遅くても、おなかいっぱい食べた～い！』,"『Meski sudah larut malam, tetap ingin makan sampai kenyang!』"
+game_event_communications4001047049,店内BGM,『そんなあなたにおすすめなのがいろどりパワーサラダ！』,"『Untuk kamu, kami rekomendasikan Irodori Power Salad!』"
+game_event_communications40010470412,店内BGM,『チキン、ビーンズ、ふわたま……そして、菜の花！』,"『Ayam, kacang, telur lembut... lalu nanohana!』"
+game_event_communications40010470413,店内BGM,『春の味わい、ぜひお試しください！』,『Silakan coba cita rasa musim semi ini!』
+game_event_communications40010470416,店内BGM,『それでは────』,『Kalau begitu────』
+game_event_communications40010470417,店内BGM,『ご来店のみなさまに、午後10時をお知らせします』,"『Kami beritahukan kepada para pelanggan, sekarang pukul 10 malam』"
+game_event_communications40010470419,コンビニ店員,"────じゃ、シフト交換については、
+俺から店長に話しときますんで","────Kalau begitu, soal tukar shift,
+biar aku yang bicara ke manajer."
+game_event_communications40010470420,バイト仲間,"マジでありがと
+助かるよ","Makasih banget.
+Ngebantu banget."
+game_event_communications40010470423,バイト仲間,"ささやかだけどお礼な
+これ、よかったら","Ini tanda terima kasih kecil.
+Kalau berkenan, ambil saja."
+game_event_communications40010470425,コンビニ店員,"……？
+なんですか、これ","...?
+Apa ini?"
+game_event_communications40010470426,バイト仲間,"何って……
+見たまんまだよ","Apa...
+ya seperti yang kamu lihat."
+game_event_communications40010470427,バイト仲間,"アルストロメリアの店内POP
+まあ店の取っといただけだけど……まあまあレアらしいぜ","POP toko Alstroemeria.
+Aku cuma menyimpan yang dari toko, sih... tapi katanya lumayan langka."
+game_event_communications40010470428,コンビニ店員,"はあ、なるほど……
+ありがとうございます","Ah, begitu...
+Terima kasih."
+game_event_communications40010470429,バイト仲間,"誰が推しなんだよ
+甘奈か？　甜花か？　千雪か？","Oshi-mu siapa?
+Amana? Tenka? Chiyuki?"
+game_event_communications40010470430,コンビニ店員,"いえ……
+別にファンじゃないので","Nggak...
+Aku bukan penggemar, kok."
+game_event_communications40010470431,バイト仲間,"…………？
+アルスト、好きだって言ってなかったっけ","............?
+Bukannya kamu bilang suka Alstro?"
+game_event_communications40010470432,コンビニ店員,"曲はいいなと思いますけど
+歌っている人は別に","Menurutku lagunya bagus,
+tapi orang yang menyanyikannya biasa saja."
+game_event_communications40010470433,コンビニ店員,顔も知らないですし,Aku bahkan nggak tahu wajah mereka.
+game_event_communications40010470434,バイト仲間,え、そういう感じなんだ……,"Eh, begitu, ya..."
+game_event_communications40010470436,バイト仲間,"まあいいや
+なんか適当に飾ってくれ","Yah, sudahlah.
+Pajang saja di tempat yang pantas."
+game_event_communications40010470438,バイト仲間,"じゃ、お疲れ
+夜勤頑張ってな","Kalau begitu, kerja bagus hari ini.
+Semangat shift malamnya."
+game_event_communications40010470439,コンビニ店員,お疲れ様です────,Kerja bagus hari ini────
+game_event_communications40010470442,コンビニ店員,…………,............
+game_event_communications40010470446,コンビニ店員,バイトの顔ぶれは移り変わりが早くて,Wajah rekan kerja paruh waktu cepat sekali berganti.
+game_event_communications40010470447,コンビニ店員,俺も気がついたら古株になっていたけど,Tanpa sadar aku juga sudah jadi karyawan lama.
+game_event_communications40010470448,コンビニ店員,彼は俺よりも長くここで働いている,Tapi dia sudah bekerja di sini lebih lama dariku.
+game_event_communications40010470449,コンビニ店員,"これから先もずっと
+ここで働き続けるのだろうか","Apakah dia akan terus bekerja di sini
+selamanya nanti?"
+game_event_communications40010470451,コンビニ店員,それから俺も,Lalu aku juga.
+game_event_communications40010470456,コンビニ店員,（余裕はないのに、単調な毎日────）,(Hari-hari monoton tanpa kelonggaran────)
+game_event_communications40010470457,コンビニ店員,……慣れの問題,...Ini soal terbiasa.
+game_event_communications40010470459,コンビニ店員,…………なのか？,............kan?
+game_event_communications40010470478,メール,『Subject：』,『Subject:』
+game_event_communications40010470480,メール,『ドキュメンタリー番組出演のご相談』,『Konsultasi penampilan di acara dokumenter』
+game_event_communications40010470482,プロデューサー,"あああ……
+本当に依頼が…………","Aaa...
+Permintaannya beneran..."
+game_event_communications40010470484,プロデューサー,冗談じゃなかったのか…………,Ternyata bukan bercanda...
+game_event_communications40010470486,プロデューサー,…………,............
+game_event_communications40010470494,メール,『……ヶ月間、密着取材させていただき────』,『...Kami ingin meliput Anda secara dekat selama beberapa bulan────』
+game_event_communications40010470495,メール,『────スタジオトーク……インタビュー…………』,『────perbincangan di studio... wawancara...』
+game_event_communications40010470497,メール,『ご質問の例────』,『Contoh pertanyaan────』
+game_event_communications40010470499,メール,『仕事のやりがい、座右の銘、今後挑戦したいこと』,"『Kepuasan dalam pekerjaan, moto hidup, hal yang ingin dicoba ke depan』"
+game_event_communications400104704101,メール,『過去の自分に伝えたいこと』,『Hal yang ingin disampaikan kepada diri sendiri di masa lalu』
+game_event_communications400104704103,プロデューサー,…………,............
+game_event_communications400104704107,off,────これだけは覚えておいてください,────Ingatlah satu hal ini saja.
+game_event_communications400104704109,off,あなたも、脚光を浴びていい,Kamu juga boleh berada dalam sorotan.
+game_event_communications400104704111,プロデューサー,……っ！,...!
+game_event_communications400104704113,プロデューサー,誰か…………？,Siapa...?
+game_event_communications400104704117,プロデューサー,"……なんだ……
+…………風の音か────","...Apa...
+...Suara angin, ya────"
+game_event_communications400104704121,メール,『もし別の道を歩んでいたら』,『Kalau Anda menempuh jalan yang berbeda』
+game_event_communications400104704124,プロデューサー,この仕事以外の道を歩んでいたら？,Kalau aku menempuh jalan selain pekerjaan ini?
+game_event_communications400104704127,プロデューサー,今頃、どんな自分になっていただろう,"Sekarang aku akan jadi orang seperti apa, ya?"
+game_event_communications400104704128,プロデューサー,"──それこそ、
+自分に光が当たる人生だったのだろうか","──Justru,
+apakah hidupku akan jadi hidup yang tersorot cahaya?"
+game_event_communications400104704133,女子高生,（か、買ってしまった──！）,(A-aku membelinya──!)
+game_event_communications400104704134,女子高生,（まなプロデュースの、リップ……！）,(Lipstik yang diproduksi Mana...!)
+game_event_communications400104704137,女子高生,（み、見た目から、めっちゃかわい～……）,(Da-dari tampilannya saja sudah imut banget~...)
+game_event_communications400104704143,女子高生,（これはお守りってことにしよう）,(Ini akan kujadikan jimat)
+game_event_communications400104704144,女子高生,（いつか、なりたい自分になれますように、って）,(Semoga suatu hari aku bisa jadi diriku yang kuinginkan)
+game_event_communications400104704147,女子高生,使えなくても、持ってるだけで強くなれる気がする,"Meski belum bisa memakainya, cuma memilikinya saja rasanya membuatku lebih kuat."
+game_event_communications400104704148,女子高生,そうだよね、まな……？,"Iya, kan, Mana...?"
+game_event_communications400104704153,司会,『MV、見ましたよ』,『Aku sudah menonton MV-nya』
+game_event_communications400104704154,千雪,『わ、ありがとうございます……！』,"『Wah, terima kasih banyak...!』"
+game_event_communications400104704157,司会,『すっ………………ごかった』,『Luar... biasa』
+game_event_communications400104704158,千雪,『ですよね──！』,"『Iya, kan──!』"
+game_event_communications400104704159,千雪,『私も初めて見た時、同じことを思いました』,"『Waktu pertama kali menontonnya, saya juga berpikir begitu』"
+game_event_communications400104704160,千雪,『すっ………………ごい、って！』,『Luar... biasa!』
+game_event_communications400104704161,千雪,"『とても素敵な曲をいただいたんですが、
+MVも本当に……』","『Kami mendapat lagu yang sangat indah, dan
+MV-nya juga benar-benar...』"
+game_event_communications400104704162,千雪,『ひとつひとつの音まで、表現してくださっているんです』,『mengekspresikan sampai setiap bunyinya』
+game_event_communications400104704163,司会,"『監督さんによると、
+桑山さんもいろいろ提案してくれた、ってことだけど……？』","『Kata sutradaranya,
+Kuwayama-san juga memberi banyak usulan, ya...?』"
+game_event_communications400104704164,千雪,『えっ、いえいえ。私はそんな────』,"『Eh, nggak, nggak. Saya tidak sampai────』"
+game_event_communications400104704166,同級生,────やっほー、聞こえる……？,"────Yo, kedengaran...?"
+game_event_communications400104704170,同級生,自習室、空いたみたいだよー,Ruang belajar mandirinya sepertinya sudah kosong.
+game_event_communications400104704171,女子高生,"あっ、ありがとう……！
+今、行くから……！","Ah, makasih...!
+Aku ke sana sekarang...!"
+game_event_communications400104704174,千雪,『制作スタッフのみなさんに感謝しています』,『Saya berterima kasih kepada semua staf produksi』
+game_event_communications400104704175,千雪,"『曲とあわせたひとつの作品として……
+楽しんでいただけたら、嬉しいです』","『Saya akan senang kalau Anda menikmatinya sebagai satu karya
+yang menyatu dengan lagunya』"
+game_event_communications400104704176,司会,"『はーい、では視聴者のみなさんにも
+ご覧いただきましょう』","『Baik, kalau begitu mari kita tunjukkan juga
+kepada para penonton』"
+game_event_communications400104704177,司会,『アルストロメリアのスペシャルMV、どうぞ────』,"『MV spesial Alstroemeria, silakan────』"
+game_event_communications400104704179,女子高生,（本当だ、たくさんの音がきらきらしてる）,"(Benar, banyak bunyi yang berkilauan)"
+game_event_communications400104704180,女子高生,（でも、やっぱり一番輝いているのは歌声）,(Tapi yang paling bersinar tetap suara nyanyiannya)
+game_event_communications400104704181,女子高生,（アルストロメリアの歌声）,(Suara nyanyian Alstroemeria)
+game_event_communications400104704184,女子高生,いつか、私も,"Suatu hari nanti, aku juga"
+game_event_communications400104704186,女子高生,たくさんの光のひとつじゃなくて,"bukan jadi salah satu dari banyak cahaya,"
+game_event_communications400104704188,女子高生,たったひとつの、まばゆい光に────,melainkan satu-satunya cahaya yang menyilaukan────
+game_event_communications400104704191,ピアスの女性,……え、どういうことですか,"...Eh, maksudnya bagaimana?"
+game_event_communications400104704192,ピアスの女性,フルリニューアルの提案書は、私が────,Proposal renovasi totalnya sedang saya────
+game_event_communications400104704193,グループ長,いや、だって急ぎって言ってたからさ,"Soalnya kamu bilang mendesak, kan."
+game_event_communications400104704197,ピアスの女性,でも、私も途中まで作って…………,Tapi saya juga sudah membuatnya sampai tengah jalan...
+game_event_communications400104704198,グループ長,"あ～～～～すまん
+そうだったんだ、知らなくて","Aaaah, maaf.
+Begitu, ya. Saya tidak tahu."
+game_event_communications400104704199,ピアスの女性,…………,............
+game_event_communications400104704200,グループ長,"高熱で倒れたっていうからさ
+しっかり休んでもらいたかったんだよ","Katanya kamu tumbang karena demam tinggi,
+jadi kami ingin kamu istirahat dengan benar."
+game_event_communications400104704201,グループ長,"代わりにやっておくから心配するなって……
+言った気になっていた、すまん",Saya kira sudah bilang jangan khawatir karena kami akan mengerjakannya menggantikanmu... Maaf.
+game_event_communications400104704203,ピアスの女性,"……すみません
+確かに、そうですよね","...Maaf.
+Memang benar, ya."
+game_event_communications400104704205,ピアスの女性,２日間も休んでしまって申し訳ありませんでした,Saya juga mohon maaf karena libur sampai dua hari.
+game_event_communications400104704207,ピアスの女性,"提案書、ありがたくいただきます
+先方にアポ取りますね","Proposalnya saya terima dengan terima kasih.
+Saya akan membuat janji dengan pihak klien, ya."
+game_event_communications400104704208,グループ長,"あっ……
+それも、もう────","Ah...
+Itu juga sudah────"
+game_event_communications400104704210,眼鏡の男性,"オレ、行ってきました
+先輩いなくて不安でしたけど……！","Saya sudah pergi ke sana.
+Saya cemas karena senpai tidak ada, tapi...!"
+game_event_communications400104704212,眼鏡の男性,"さっき電話もらって、
+無事、受注できましたんで……！","Barusan ada telepon masuk,
+proyeknya berhasil kami dapatkan...!"
+game_event_communications400104704213,ピアスの女性,……,...
+game_event_communications400104704214,グループ長,…………,............
+game_event_communications400104704217,グループ長,"まだ体調万全じゃないんだろ？
+治るまで、ちゃんと休んでくれていいから","Kondisimu belum pulih sepenuhnya, kan?
+Istirahat saja yang benar sampai sembuh."
+game_event_communications400104704219,グループ長,……無理しないで,...Jangan memaksakan diri.
+game_event_communications400104704221,ピアスの女性,────その言葉は、優しさではなかった,────Kata-kata itu bukanlah kebaikan.
+game_event_communications400104704223,ピアスの女性,本当に、無理をしなくてよかったのだ,Saya memang benar-benar tidak perlu memaksakan diri.
+game_event_communications400104704224,ピアスの女性,私の代わりにできる人がいる,Ada orang yang bisa menggantikan saya.
+game_event_communications400104704225,ピアスの女性,私がいなくてもまわる,Tanpa saya pun semuanya tetap berjalan.
+game_event_communications400104704226,ピアスの女性,私の代わりは,Pengganti saya
+game_event_communications400104704228,ピアスの女性,いる,ada.
+info,game_event_communications/400104704.json,
+Translator,Ruru,

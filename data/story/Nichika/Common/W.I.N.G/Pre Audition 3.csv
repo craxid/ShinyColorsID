@@ -1,0 +1,24 @@
+id,name,text,trans
+4024001000130010,にちか,"こう……お願いできますか！
+ステージ袖の、熱いのを……！","Seperti……boleh minta tolong!
+Di sisi panggung, yang panas……！"
+0000000000000,プロデューサー,"え？
+おう、もちろんだ","Eh?
+Oh, tentu saja."
+select,,あっと言わせてやろう,Buat terkejut yuk.
+select,,いけるぞ、にちか,"Bisa lho, Nichika."
+select,,きっと大丈夫だ,Pasti tidak apa-apa.
+4024001000130020,にちか,"……！　はい……！
+そうですよね…………！","……！ Baik……！
+Betul ya…………！"
+0000000000000,プロデューサー,（うん……いい顔をしてる）,(Iya……wajah bagus.)
+4024001000130030,にちか,"はい……
+そのつもりです！","Baik……
+Memang begitu niatnya!"
+0000000000000,プロデューサー,（よし……頑張ろうな）,(Baik……ayo berusaha ya.)
+4024001000130040,にちか,"……はい！
+まぁ、『きっと』って感じですよね……！","……Baik!
+Yah, rasa『pasti』ya……！"
+0000000000000,プロデューサー,（ち、違う……そういう意味じゃないんだ……）,(Bu-bukan……bukan maksud begitu……)
+info,produce_communication_cheers/402400100013.json,
+Translator,Ruru,

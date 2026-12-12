@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,"笑ってる
+いい顔になってるぞ、にちか","Senyum.
+Jadi wajah bagus lho, Nichika."
+6024001010010,にちか,"……
+作りました。さっき、トイレで","……
+Saya buat. Barusan, di toilet."
+0000000000000,プロデューサー,……にちか────,……Nichika────.
+6024001010020,にちか,"────予言してください
+……上手くいくって","────Ramalkan tolong.
+……Akan berhasil."
+0000000000000,プロデューサー,いくよ,Berhasil lho.
+6024001010030,にちか,"────言ってください
+可愛いって","────Bilang tolong.
+Lucu."
+0000000000000,プロデューサー,"可愛いよ、にちか
+大丈夫だ","Lucu lho, Nichika.
+Tidak apa-apa."
+6024001010040,にちか,"──────可愛い、上手くいく、大丈夫
+可愛い、上手くいく、大丈夫………………","──────Lucu, berhasil, tidak apa-apa.
+Lucu, berhasil, tidak apa-apa………………."
+0000000000000,プロデューサー,"……
+優勝させてください……もう苦しまなくて済むように……","……
+Juarakan tolong……supaya tidak menderita lagi……"
+0000000000000,プロデューサー,"何度そう思ったか
+わからないよ","Berapa kali berpikir begitu.
+Tidak tahu lho."
+0000000000000,プロデューサー,────でも,────Tapi.
+0000000000000,プロデューサー,"違うよな
+苦しまないためにじゃない","Bukan ya.
+Bukan supaya tidak menderita."
+0000000000000,プロデューサー,笑うための戦いなんだ────,Pertarungan untuk senyum────.
+info,produce_events/602400101.json,
+Translator,alice,

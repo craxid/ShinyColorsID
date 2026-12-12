@@ -1,0 +1,111 @@
+id,name,text,trans
+2024016020010,にちか,"──はーい、こちらが道の駅に
+併設されているお食事処でーす！","──Baik, ini adalah tempat makan yang\nberdampingan dengan michi-no-eki!"
+2024016020020,にちか,"なんか……
+めっちゃ落ち着く雰囲気ですねー……！",Entah kenapa……\nsuasana yang super menenangkan ya……!
+2024016020030,にちか,"こういうほっとできるお店があるの、
+かなりポイント高いです……！","Ada toko yang bisa bikin rileks kayak gini,\npoinnya cukup tinggi loh……!"
+2024016020040,にちか,"──あの、おすすめのメニューがあると
+お聞きしたんですが……","──Anu, katanya ada menu rekomendasi\nboleh saya tahu……"
+0000000000000,店員,"はい！
+こちらの……冷やし山菜そばです",Baik!\nIni…… hiyashi sansai soba
+2024016020050,にちか,"わー……！
+え……ちょっとこれ山菜盛りすぎじゃないです？",Wah……!\nEh…… ini sansai-nya kebanyakan bukan?
+0000000000000,店員,"お客様に楽しんでいただけるよう、たっぷり載せています！
+ちなみに採れたての山菜は道の駅でも販売しております～","Supaya pelanggan bisa menikmati, kami taruh banyak!\nNgomong-ngomong sansai yang baru dipetik juga dijual di michi-no-eki~"
+2024016020060,にちか,"うわー
+おそば食べた流れでお土産も買っちゃうやつー",Wah\nYang habis makan soba lalu beli oleh-oleh juga ya
+2024016020070,にちか,"でも、地のもの使ってるからって美味しいとは限らないので
+正直にいかせていただきますねー","Tapi, meski pakai bahan lokal belum tentu enak\njadi akan kubilang jujur ya"
+0000000000000,道の駅広報担当,"お店の魅力を
+たくさん伝えてくださってありがとうございました！",Terima kasih sudah menyampaikan\nbanyak daya tarik tokonya!
+0000000000000,道の駅広報担当,"事前にご相談していた通り、
+来月、こちらで開業イベントを行います","Seperti yang sudah dibicarakan sebelumnya,\nbulan depan, di sini akan diadakan acara pembukaan"
+0000000000000,道の駅広報担当,"その際は、またよろしくお願いいたします……
+本日はお疲れ様でしたー……！","Saat itu, mohon kerja samanya lagi……\nHari ini terima kasih atas kerja kerasnya……!"
+2024016020071,にちか＆プロデューサー,お疲れさまでした！,Terima kasih atas kerja kerasnya!
+0000000000000,道の駅広報担当,"はい……！
+それでは、失礼いたしますー","Baik……!\nKalau begitu, saya permisi dulu"
+0000000000000,プロデューサー,……美味しそうだったな、山菜そば,"……Kelihatan enak ya, sansai soba-nya"
+2024016020080,にちか,次来た時、食べれるんじゃないですー？,"Lain kali datang, Produser-san bisa makan kan?"
+0000000000000,プロデューサー,"さっき撮った動画は……
+開業前にHPと動画サイトで流れる予定だ",Video yang barusan diambil……\nrencananya ditayangkan di HP dan situs video sebelum pembukaan
+0000000000000,プロデューサー,"動画を見たらみんな食べたいって思うだろうし、
+開業日にはたくさんのお客さんが来るんじゃないかな……","Kalau lihat videonya semua orang pasti pengen makan,\ndi hari pembukaan pasti banyak pelanggan datang ya……"
+2024016020090,にちか,"じゃあ──食べれないかもですねー
+当然、お客さん優先ですし","Kalau begitu──mungkin nggak bisa makan ya\nTentu saja, pelanggan prioritas sih"
+0000000000000,プロデューサー,うん、たくさん来てくれるといいな,"Iya, semoga banyak yang datang ya"
+2024016020100,にちか,ですねー,Iya ya
+0000000000000,プロデューサー,"……電車のチケット予約してたんだけど、
+大分──巻いて終わったからさ……","……Tiket kereta sudah kupesan sih,\njauh──selesainya lebih cepat sih……"
+0000000000000,プロデューサー,"時間までちょっとのんびりしないか？
+……散歩とか",Sampai waktunya santai sebentar yuk?\n……Jalan-jalan gitu
+2024016020110,にちか,えー……,Eh……
+0000000000000,プロデューサー,"ぶらぶら歩くのとかどうだ？
+何も決めずに、気ままにさ","Jalan-jalan santai gimana?\nTanpa menentukan apa pun, sesukanya saja"
+2024016020120,にちか,…………,…………
+0000000000000,プロデューサー,──天気いいな……,──Cuacanya bagus ya……
+0000000000000,プロデューサー,"あ、散歩コースがあるみたいだな
+──所要時間30分……少し歩いてみるか？","Ah, kayaknya ada rute jalan-jalan\n──Waktu tempuh 30 menit…… mau jalan sedikit?"
+2024016020130,にちか,はーい,Baik
+2024016020140,off,"なんなんだろ、
+この時間……","Apa sih,\nwaktu ini……"
+2024016020150,off,舗装された、景色の綺麗な道,"Jalan beraspal, pemandangannya indah"
+2024016020160,off,"でも、ちゃんと苦しくて──
+選ばれ続けなきゃ、歩くことすら……できない","Tapi, tetap menyakitkan──\nkalau nggak terus dipilih, jalan saja pun…… nggak bisa"
+2024016020170,off,"──わかってる、
+結局、歩き続けなきゃいけないってこと","──Aku tahu,\npada akhirnya, harus terus berjalan"
+2024016020180,off,"でも、私はもう『わかる』
+──時間の重さも、形も","Tapi, aku sudah 『tahu』\n──Beratnya waktu, bentuknya juga"
+2024016020190,off,味方してくれるか、どうかも,"Apakah waktu akan berpihak, atau nggak juga"
+0000000000000,プロデューサー,……お,……Oh
+2024016020200,にちか,……？,……?
+0000000000000,プロデューサー,"あ──
+この花……可愛らしいなと思ってさ",Ah──\nBunga ini…… kupikir imut deh
+2024016020210,にちか,花……,Bunga……
+2024016020220,にちか,あ……,Ah……
+0000000000000,プロデューサー,にちか、知ってるのか？,"Kamu tahu, Nichika?"
+2024016020230,にちか,"えっと……
+えー……──",Ehm……\nEh……──
+2024016020240,にちか,"昔……
+家族でピクニック来た時に、見た気がして","Dulu……\nwaktu piknik bareng keluarga, rasanya pernah lihat"
+2024016020250,にちか,名前、教えてもらったんだけどな……,"Namanya, pernah diberitahu sih……"
+2024016020260,off,なんで、忘れちゃうんだろ,"Kenapa, aku lupa ya"
+0000000000000,プロデューサー,…………,…………
+2024016020270,にちか,──なんです？,──Ada apa?
+0000000000000,プロデューサー,"あ、いや──もしかしたら……だけど、
+大事な思い出とともにある花、なのかなって……","Ah, enggak──mungkin saja…… sih,\nbunga yang ada bersama kenangan penting, ya……"
+2024016020280,にちか,……忘れました,……Aku lupa
+0000000000000,プロデューサー,"その──今は……時間があると、思うからさ
+その思い出を手繰り寄せてみないか？",Itu──sekarang…… kupikir ada waktu sih\nmau coba mengingat kenangan itu?
+2024016020290,にちか,……いいです,……Nggak usah
+2024016020300,にちか,"もう、戻りません？
+この道、どこまで続いてるかわからないし","Sudah, kembali yuk?\nJalan ini, nggak tahu sampai mana sih"
+select,,"ああ……
+そうだな",Ah……\nIya ya
+select,,行けるとこまで……,Sampai sejauh yang bisa……
+select,,──この先には,──Di depan ini
+0000000000000,プロデューサー,"でも──いい気分転換になった……！
+付き合ってくれてありがとうな、にちか","Tapi──jadi penyegaran yang bagus……!\nTerima kasih sudah nemenin, Nichika"
+2024016020310,にちか,"……『ありがとう』って言われるより、
+それ相応の対価がほしいですねー","……Daripada dibilang 『terima kasih』,\naku pengen imbalan yang sepadan ya"
+0000000000000,プロデューサー,"そ、そうか……
+でも確かにそうだな……じゃあ──",B-begitu ya……\nTapi memang begitu sih…… kalau begitu──
+0000000000000,プロデューサー,"昼食、食べて帰るか
+──デザート付きで","Makan siang, makan lalu pulang yuk\n──Dengan dessert"
+2024016020320,にちか,……はい,……Baik
+0000000000000,プロデューサー,行ってみる、っていうのはどうだ？,"Mencoba pergi, gimana?"
+2024016020330,にちか,ひとりで、お好きに、どこへでもどうぞ,"Sendiri saja, sesukanya, ke mana pun silakan"
+0000000000000,プロデューサー,"………………
+いや、帰る──うん、帰ろう","………………\nEnggak, pulang──iya, pulang yuk"
+2024016020340,にちか,──はい……,──Baik……
+0000000000000,プロデューサー,何が、あるんだろうな……,"Ada apa ya, di sana……"
+2024016020350,にちか,行けば分かると思いますけど,Kalau pergi pasti tahu kupikir
+0000000000000,プロデューサー,"そうだよな、
+そうなんだよな……──","Iya ya,\nmemang begitu ya……──"
+0000000000000,プロデューサー,な、にちか──,"Hei, Nichika──"
+2024016020360,にちか,行きません,Aku nggak pergi
+0000000000000,プロデューサー,"ははは……
+わかった、今日のところはな","Hahaha……\nPaham, untuk hari ini ya"
+info,produce_events/202401602.json,
+Translator,pygoscelis,

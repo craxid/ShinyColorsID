@@ -1,0 +1,247 @@
+id,name,text,trans
+game_event_communications4001047062,ピアスの女性,仕事はチームプレイだ,Pekerjaan adalah kerja tim.
+game_event_communications4001047064,ピアスの女性,当然、私の代わりはいるよ,Tentu saja ada pengganti saya.
+game_event_communications4001047066,ピアスの女性,社会はそうやって回っている,Begitulah masyarakat berjalan.
+game_event_communications4001047068,ピアスの女性,それが正しい,Itulah yang benar.
+game_event_communications40010470610,ピアスの女性,正しいんだ,Memang benar.
+game_event_communications40010470613,バラエティ司会,『では次のコーナーは────』,『Segmen berikutnya adalah────』
+game_event_communications40010470618,バラエティ司会,『#水曜日のア・ラ・モード～～～～！』,『#Wednesday_A_La_Mode~~~~!』
+game_event_communications40010470620,バラエティ司会,『こちらはトレンドファッションを紹介するコーナー……』,『Ini segmen yang memperkenalkan fashion tren...』
+game_event_communications40010470621,バラエティ司会,『……なんですが……』,『...Namun...』
+game_event_communications40010470622,バラエティ司会,『今回はおやすみとなります』,『Kali ini segmennya libur』
+game_event_communications40010470623,バラエティ司会,『ガイドの甘奈ちゃんが風邪気味ということでね』,"『Karena pemandunya, Amana-chan, sedang agak flu』"
+game_event_communications40010470624,雛壇芸人,『甘奈ちゃんのコーナーがないなんてやだやだ～！』,"『Nggak mau, nggak mau kalau nggak ada segmen Amana-chan~!』"
+game_event_communications40010470625,バラエティ司会,『そこ、野太い声で駄々こねないでもらっていいですかね』,"『Yang di sana, tolong jangan merengek dengan suara berat begitu, ya』"
+game_event_communications40010470626,雛壇芸人,『にへへ……甜花の出番……！』,『Nihehe... giliran Tenka...!』
+game_event_communications40010470627,バラエティ司会,『ああ、甘奈ちゃんの双子の甜花ちゃんね』,"『Ah, Tenka-chan, kembarannya Amana-chan, ya』"
+game_event_communications40010470628,バラエティ司会,"『じゃ、ちょっと電話してみましょうか
+……ものまねにはツッコミませんよ～……』","『Kalau begitu, ayo kita telepon dia
+...Saya tidak akan menanggapi tiruanmu, lho~...』"
+game_event_communications40010470632,バラエティ司会,『……こういうのね、ライブ感あるでしょ────』,"『...Begini ini terasa seperti siaran langsung, kan────』"
+game_event_communications40010470634,バラエティ司会,"『出ないっていうのもね、うん
+生放送ならではだよね』","『Tidak diangkat pun, ya,
+memang khas siaran langsung』"
+game_event_communications40010470637,甜花,『あ…………』,『Ah............』
+game_event_communications40010470638,バラエティ司会,『あ、もしもし！　甜花ちゃん！？』,"『Ah, halo! Tenka-chan!?』"
+game_event_communications40010470639,甜花,"『ひ、ひゃいっ……！
+て……甜花です……！』","『I-iya...!
+Te... Tenka di sini...!』"
+game_event_communications40010470640,バラエティ司会,『ごめんね、電話しちゃって～』,『Maaf ya meneleponmu~』
+game_event_communications40010470641,バラエティ司会,『甘奈ちゃんの様子はどう？』,『Bagaimana keadaan Amana-chan?』
+game_event_communications40010470642,甜花,『あ……えと……』,『Ah... anu...』
+game_event_communications40010470643,甜花,『……、…………』,"『..., ............』"
+game_event_communications40010470644,バラエティ司会,『……………………』,『........................』
+game_event_communications40010470645,バラエティ司会,『あれ、どうしたのかな……？』,"『Eh, ada apa...?』"
+game_event_communications40010470646,甜花,『……げ、元気……だそうです……！』,『...Ka-katanya dia... sehat...!』
+game_event_communications40010470647,バラエティ司会,『あれっ、そうなの？』,"『Eh, begitu?』"
+game_event_communications40010470648,バラエティ司会,『それだと仮病ってことになっちゃうけど……』,"『Kalau begitu jadinya dia pura-pura sakit, dong...』"
+game_event_communications40010470650,甜花,"『あ……ち、違くて……
+ちょっと……声が出ないだけ、って……！』","『Ah... bu-bukan begitu...
+Dia cuma... suaranya agak tidak keluar...!』"
+game_event_communications40010470651,バラエティ司会,『えっ、大変じゃない。早く治してねって伝えて……！？』,"『Eh, itu gawat, dong. Tolong sampaikan semoga cepat sembuh, ya...!?』"
+game_event_communications40010470652,甜花,『はい……！』,『Baik...!』
+game_event_communications40010470653,バラエティ司会,『よかったら甜花ちゃんスタジオに来ない？』,"『Kalau berkenan, Tenka-chan mau datang ke studio?』"
+game_event_communications40010470654,バラエティ司会,『甘奈ちゃんのコーナー、回してほしいんだけど！』,『Kami ingin kamu membawakan segmen Amana-chan!』
+game_event_communications40010470655,甜花,『あ……』,『Ah...』
+game_event_communications40010470656,甜花,『えと……』,『Anu...』
+game_event_communications40010470657,甜花,『ご、ごめんなさい……』,『Ma-maaf...』
+game_event_communications40010470658,甜花,『無理です……』,『Tidak bisa...』
+game_event_communications40010470659,甜花,"『甜花、なーちゃんの代わりは……
+できない、から……』","『Tenka... tidak bisa menggantikan Naa-chan,
+jadi...』"
+game_event_communications40010470660,バラエティ司会,『そっかあ、残念だなあ…………』,"『Begitu, ya. Sayang sekali...』"
+game_event_communications40010470663,ピアスの女性,………………………………,............................
+game_event_communications40010470664,ピアスの女性,…………っ！,............h!
+game_event_communications40010470665,ピアスの女性,（ああ……）,(Ah...)
+game_event_communications40010470666,ピアスの女性,（ああ、だめだ）,"(Ah, gawat)"
+game_event_communications40010470667,ピアスの女性,（泣いたらだめだ、こんなことで）,(Tidak boleh menangis karena hal seperti ini)
+game_event_communications40010470668,甜花,"『えと……じゃあ、甜花から……
+えっと……』","『Anu... kalau begitu, Tenka akan...
+anu...』"
+game_event_communications40010470669,甜花,『最新トレンドのスイーツを……送ります！』,『Mengirimkan... manisan tren terbaru!』
+game_event_communications40010470670,甜花,"『それではスタジオのみなさん、どうぞおめしが……
+おめしがり……──食べてください……！』","『Kalau begitu, semua yang di studio, silakan dinikma...
+dinikmati...──silakan dimakan...!』"
+game_event_communications40010470672,バラエティ司会,"『────ということで、
+こちらに甜花ちゃんからのスイーツが届いておりまーす』","『────Dengan begitu,
+di sini sudah tiba manisan dari Tenka-chan』"
+game_event_communications40010470673,雛壇芸人,『し、仕込み～～！』,『I-ini sudah diatur~!』
+game_event_communications40010470674,雛壇芸人,『さっき、これがライブ感って言ってたじゃないですかー！』,"『Tadi katanya ini terasa seperti siaran langsung, kan!』"
+game_event_communications40010470675,バラエティ司会,『うるさい！　つべこべ言わない！』,『Berisik! Jangan banyak protes!』
+game_event_communications40010470676,バラエティ司会,『さーて、どんなスイーツか見てみましょう────』,"『Nah, mari kita lihat manisan apa ini────』"
+game_event_communications40010470681,ピアスの女性,……………………………………,..................................
+game_event_communications40010470683,ピアスの女性,……っ…………,......h............
+game_event_communications40010470685,ピアスの女性,"………………っ
+ふ…………っ、く────────","..............h
+Hiks............h────────"
+game_event_communications40010470687,ピアスの女性,（……くそ……泣きたくなんかないのに）,(...Sial... padahal saya tidak ingin menangis)
+game_event_communications40010470689,ピアスの女性,（いいなぁ……）,"(Enak, ya...)"
+game_event_communications40010470691,ピアスの女性,（……いいなぁ……）,"(...Enak, ya...)"
+game_event_communications40010470694,ピアスの女性,"あなたじゃないと駄目、って言ってもらえて
+………………いいなぁ………………","Dibilang ""harus kamu, tidak bisa orang lain""
+............enak, ya............"
+game_event_communications40010470698,年配の男性,もう、親が必要ない歳だということは,"Bahwa kamu sudah di usia yang tidak membutuhkan orang tua lagi,"
+game_event_communications400104706100,年配の男性,わかっているが,"aku tahu, tapi..."
+game_event_communications400104706104,自分,『最近は音楽がオンラインで買えるんだよな』,"『Akhir-akhir ini musik bisa dibeli online, ya』"
+game_event_communications400104706105,自分,『やり方、教えてくれ』,『Ajari aku caranya』
+game_event_communications400104706108,年配の男性,……既読がつかないまま,"...Tanpa dibaca,"
+game_event_communications400104706109,年配の男性,10日経った,sudah lewat 10 hari.
+game_event_communications400104706112,自分,『今度、家に荷物取りに来るんだよな』,"『Lain kali kamu datang ke rumah untuk mengambil barang, kan』"
+game_event_communications400104706114,自分,『その時でいいから』,『Saat itu saja tidak apa-apa』
+game_event_communications400104706116,チェインの表示,『──既読──』,『──Dibaca──』
+game_event_communications400104706117,年配の男性,あ……,Ah...
+game_event_communications400104706123,娘,『当分、帰るの無理になった』,『Untuk sementara aku nggak bisa pulang』
+game_event_communications400104706124,娘,『ごめん』,『Maaf』
+game_event_communications400104706125,自分,『仕事？』,『Kerja?』
+game_event_communications400104706126,娘,『うん』,『Iya』
+game_event_communications400104706127,年配の男性,……うん,...Iya.
+game_event_communications400104706129,年配の男性,もう、俺が必要ないってことはわかっているが,"Aku tahu kamu sudah tidak membutuhkanku lagi, tapi..."
+game_event_communications400104706134,高校教師,必要とされているのは,Yang dibutuhkan adalah
+game_event_communications400104706135,高校教師,先生としての、私,diriku sebagai guru.
+game_event_communications400104706142,高校教師,"わ……このフェス、
+うちのすぐ近くでやるんだぁ……！","Wah... festival ini
+diadakan dekat sekali dari rumahku...!"
+game_event_communications400104706147,高校教師,近くに来るんだ、アルストロメリア……！,Alstroemeria akan datang ke dekat sini...!
+game_event_communications400104706153,高校教師,行くしか────！,Harus pergi────!
+game_event_communications400104706157,off,あれ、先生……？,"Eh, sensei...?"
+game_event_communications400104706158,off,"やっぱ先生じゃん！
+こんちはー！","Beneran sensei!
+Halo!"
+game_event_communications400104706162,高校教師,……！,...!
+game_event_communications400104706166,高校教師,………………,..............
+game_event_communications400104706168,バスのアナウンス,『────お客さーん、乗りませんか』,"『────Penumpang, mau naik tidak?』"
+game_event_communications400104706169,高校教師,あっ……,Ah...
+game_event_communications400104706172,高校教師,"の、乗りません
+この経路じゃないので……！","Ti-tidak naik.
+Ini bukan rute saya...!"
+game_event_communications400104706173,高校教師,すみません……,Maaf...
+game_event_communications400104706177,高校教師,……………………,..................
+game_event_communications400104706179,高校教師,（……やめよう）,(...Sudahlah)
+game_event_communications400104706180,高校教師,（今は『先生』にならなくちゃ）,(Sekarang aku harus jadi 『guru』)
+game_event_communications400104706181,高校教師,"…………
+……………………","............
+........................"
+game_event_communications400104706183,高校教師,頑張ろう,Ayo berusaha.
+game_event_communications400104706187,甘奈,頑張ったら結果が出るわけじゃない,Berusaha bukan berarti hasilnya akan keluar.
+game_event_communications400104706188,甘奈,"どんなに努力しても
+欲しいものに手が届かないこともある","Sebesar apa pun usahanya,
+ada kalanya hal yang diinginkan tetap tidak terjangkau."
+game_event_communications400104706189,甘奈,でも、だからこそやらなくちゃ,Tapi justru karena itu Amana harus melakukannya.
+game_event_communications400104706192,甘奈,……やらなくちゃ,...Harus melakukannya.
+game_event_communications400104706195,甘奈,"日常って、
+どうしてこんなに追い立ててくるのかな","Keseharian itu,
+kenapa rasanya terus mengejar seperti ini, ya?"
+game_event_communications400104706200,甜花,（もう２時間……）,(Sudah 2 jam...)
+game_event_communications400104706201,甜花,（ちょっと出かけるって……言ってから……）,(Sejak dia bilang mau keluar sebentar...)
+game_event_communications400104706202,甜花,帰ってこない……,Dia belum pulang...
+game_event_communications400104706203,甜花,…………………………,........................
+game_event_communications400104706207,甜花,（どこ、行ったのかな）,"(Dia pergi ke mana, ya?)"
+game_event_communications400104706209,甜花,（無理して、ないかな……）,"(Dia nggak memaksakan diri, kan...?)"
+game_event_communications400104706211,甜花,………………,..............
+game_event_communications400104706214,甜花,"頑張れって言葉は、
+元気が出てくる魔法の呪文","Kata ""semangat"" adalah
+mantra ajaib yang membuat hati bersemangat."
+game_event_communications400104706218,甜花,頑張れ、頑張れ……って────,"Semangat, semangat...────"
+game_event_communications400104706223,甜花,"甜花……
+たくさん、言ってきたけど……","Tenka...
+sudah banyak mengatakannya, tapi..."
+game_event_communications400104706228,甜花,"本当に、頑張るのは……
+甜花、じゃなくて──────","Yang benar-benar berusaha itu...
+bukan Tenka──────"
+game_event_communications400104706231,甜花,……………………,..................
+game_event_communications400104706232,甜花,"想いって……
+どこまで、届くのかな…………","Perasaan itu...
+sejauh apa bisa sampai, ya..."
+game_event_communications400104706238,店内アナウンス,『──────♪』,『──────♪』
+game_event_communications400104706239,店内アナウンス,『ご来店いただき、ありがとうございます』,『Terima kasih sudah datang ke toko kami』
+game_event_communications400104706240,店内アナウンス,『当店は、まもなく閉店のお時間でございます』,『Toko kami sebentar lagi akan tutup』
+game_event_communications400104706241,店内アナウンス,『どなた様も、お忘れ物ございませんよう────』,『Mohon jangan sampai ada barang yang tertinggal────』
+game_event_communications400104706242,千雪,（え、ええっと……）,"(Eh, anu...)"
+game_event_communications400104706244,千雪,（何、買おうとしてたんだったかな、私……）,"(Aku tadi mau beli apa, ya...?)"
+game_event_communications400104706246,千雪,（思い出せー、千雪……！）,"(Ingat-ingat, Chiyuki...!)"
+game_event_communications400104706247,千雪,（そう、朝、確か──）,"(Benar, pagi tadi, kalau tidak salah──)"
+game_event_communications400104706248,千雪,（歯磨きして、顔を洗って……）,"(Aku menyikat gigi, mencuci muka...)"
+game_event_communications400104706249,千雪,（化粧水のポンプを押しながら……）,(Sambil menekan pompa toner...)
+game_event_communications400104706250,千雪,（帰りにドラッグストアに寄らなくちゃ、って……）,(Aku berpikir harus mampir ke drugstore dalam perjalanan pulang...)
+game_event_communications400104706251,千雪,（…………）,(............)
+game_event_communications400104706252,千雪,"（んーーー……
+なんだったっけ………！？）","(Hmm...
+Apa, ya...!?)"
+game_event_communications400104706253,店内アナウンス,『またのご来店を、心よりお待ちいたしております』,『Kami menantikan kedatangan Anda kembali』
+game_event_communications400104706262,千雪,あー……,Ah...
+game_event_communications400104706263,千雪,"桑山千雪……
+本日の営業は終了いたしました──","Chiyuki Kuwayama...
+operasional hari ini telah berakhir──"
+game_event_communications400104706268,千雪,またのご来店を、お待ちしております……,Kami menantikan kedatangan Anda kembali...
+game_event_communications400104706270,千雪,あーー────……,Aah────...
+game_event_communications400104706273,千雪,んー…………,Hmm............
+game_event_communications400104706276,千雪,（鞄からいらないものを出して……）,(Keluarkan barang yang tidak perlu dari tas...)
+game_event_communications400104706277,千雪,（明日の準備、して……）,(Siapkan untuk besok...)
+game_event_communications400104706278,千雪,（あ……お洗濯もしなくちゃ……）,(Ah... harus mencuci juga...)
+game_event_communications400104706279,千雪,"（コート……クリーニングに出してるの……
+そろそろ取りに行かないと……）","(Mantel... yang di laundry...
+sudah waktunya diambil...)"
+game_event_communications400104706280,千雪,（それから……）,(Lalu...)
+game_event_communications400104706282,千雪,（それから…………）,(Lalu............)
+game_event_communications400104706285,千雪,"あ……っ
+あー……思い出した……！","Ah...
+Aah... ingat...!"
+game_event_communications400104706286,千雪,買わなきゃいけなかったの,Yang harus kubeli adalah
+game_event_communications400104706288,千雪,歯磨き粉────！,pasta gigi────!
+game_event_communications400104706295,unknown,────,────
+game_event_communications400104706296,unknown,身体が重い,Badanku berat.
+game_event_communications400104706298,unknown,やらなくてはいけないことが,Hal yang harus kulakukan
+game_event_communications400104706299,unknown,たくさんあるのに,"banyak sekali, tapi"
+game_event_communications400104706301,unknown,疲れた,aku lelah.
+game_event_communications400104706303,unknown,"もう
+疲れた","Aku sudah
+lelah."
+game_event_communications400104706305,unknown,もう,Sudah
+game_event_communications400104706307,unknown,"動きたく
+ない","Aku tidak ingin
+bergerak."
+game_event_communications400104706311,雛壇芸人,『なにこれ、うま……！』,"『Apa ini, enak...!』"
+game_event_communications400104706312,雛壇芸人,『これが最新トレンドのスイーツ……！　スイーツ……』,『Ini manisan tren terbaru...! Manisan...』
+game_event_communications400104706313,雛壇芸人,『スイーーーーーーーーツ！！！！』,『Manisaaaaaaan!!!!』
+game_event_communications400104706314,雛壇芸人,『水曜だけにね♪』,『Karena hari Rabu♪』
+game_event_communications400104706315,バラエティ司会,『やかましいわ』,『Berisik sekali』
+game_event_communications400104706319,ピアスの女性,…………っ,............h
+game_event_communications400104706320,ピアスの女性,………………ひっく……,..................hiks...
+game_event_communications400104706322,ピアスの女性,（涙って生産性皆無でしょ……）,"(Air mata itu sama sekali tidak produktif, kan...)"
+game_event_communications400104706324,ピアスの女性,（目が腫れるとやばい……）,"(Kalau mata bengkak, gawat...)"
+game_event_communications400104706325,ピアスの女性,（明日も仕事なんだから）,(Besok juga kerja)
+game_event_communications400104706327,ピアスの女性,（立ち上がれ…………）,(Berdiri............)
+game_event_communications400104706329,ピアスの女性,"……………………
+はぁ──……","........................
+Hah──..."
+game_event_communications400104706331,テレビの音声,『アルストロメリアさんが出演するフェスがもうすぐ──』,『Festival yang akan dihadiri Alstroemeria sebentar lagi──』
+game_event_communications400104706340,ピアスの女性,（この間、買ったもやしはもう駄目かな）,"(Tauge yang kubeli kemarin sudah tidak bisa dipakai, ya?)"
+game_event_communications400104706341,ピアスの女性,（自炊で節約だか、無駄遣いなんだかわからんな……）,"(Entah memasak sendiri itu hemat atau buang-buang uang, aku tidak tahu...)"
+game_event_communications400104706342,ピアスの女性,（フライパンも焦げたままだし……）,(Wajannya juga masih gosong...)
+game_event_communications400104706344,ピアスの女性,………………,..................
+game_event_communications400104706360,ピアスの女性,……………………,........................
+game_event_communications400104706361,ピアスの女性,（寝よ）,(Tidur saja)
+game_event_communications400104706372,ピアスの女性,"（あ……
+歯磨き粉……）","(Ah...
+Pasta gigi...)"
+game_event_communications400104706373,ピアスの女性,（……買い忘れてた）,(...Aku lupa membelinya)
+game_event_communications400104706375,ピアスの女性,（でもまだ絞り出せば──────）,(Tapi kalau diperas masih──────)
+game_event_communications400104706378,ピアスの女性,（駄目だ）,(Tidak bisa)
+game_event_communications400104706379,ピアスの女性,（もう、少しも出てこない）,(Sudah tidak keluar sedikit pun)
+game_event_communications400104706381,ピアスの女性,（からっぽだ）,(Kosong)
+game_event_communications400104706386,unknown,疲れた,Aku lelah.
+game_event_communications400104706388,unknown,もう疲れたんだ,Aku sudah lelah.
+game_event_communications400104706390,unknown,動きたくない,Aku tidak ingin bergerak.
+game_event_communications400104706391,unknown,というより,"Atau lebih tepatnya,"
+game_event_communications400104706394,unknown,動けない,aku tidak bisa bergerak.
+game_event_communications400104706396,unknown,指の先すら,Bahkan ujung jariku pun.
+game_event_communications400104706398,unknown,もう疲れた,Aku sudah lelah.
+game_event_communications400104706400,unknown,眠りたいのに,"Padahal ingin tidur,"
+game_event_communications400104706402,unknown,眠れない──────,tapi tidak bisa tidur──────
+game_event_communications400104706405,ラジオの音,『ぴ、ぴ、ぴ』,"『Pi, pi, pi』"
+game_event_communications400104706406,ラジオの音,『ぴーん』,『Piiing』
+game_event_communications400104706408,ラジオの音,『────今夜は、ゴージャス版……です！』,『────Malam ini adalah edisi mewah...!』
+game_event_communications400104706411,ラジオの音,『アルストロメリアの────』,『Alstroemeria no────』
+game_event_communications400104706413,ラジオの音,『グッド・ネムレナイト』,『Good Nemurenight』
+info,game_event_communications/400104706.json,
+Translator,Ruru,

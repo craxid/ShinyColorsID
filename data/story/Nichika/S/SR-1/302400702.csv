@@ -1,0 +1,103 @@
+id,name,text,trans
+0000000000000,ドラッグストア店員,……えー、日用雑貨４点に飲料１点ですねー,"……Eh, barang kebutuhan harian 4 item dan minuman 1 item ya"
+3024007020010,にちか,────……,────……
+0000000000000,ドラッグストア店員,"……こちら洗剤と歯ブラシ、湿布に
+割り引き入りまして────","……Ini deterjen dan sikat gigi, koyo\nada diskonnya────"
+3024007020020,美琴,────……,────……
+0000000000000,ドラッグストア店員,"────ではポイントカードお返しと……
+こちら商店街の夏祭の200円券になってますー",────Kalau begitu pengembalian kartu poin dan……\nini kupon 200 yen festival musim panas kawasan pertokoan
+3024007020030,にちか,……,……
+3024007020040,にちか,え？,Eh?
+3024007020050,にちか,"あー……
+お祭かー",Ah……\nFestival ya
+3024007020060,にちか,"……
+こんな券……",……\nKupon kayak gini……
+0000000000000,夏祭の客１,"────うちフランクフルトー
+あ、チーズドッグも寄ってー！","────Frankfurter kami\nAh, cheese dog juga mampir!"
+3024007020070,にちか,……いらないし,……Nggak perlu sih
+3024007020080,美琴,────……,────……
+0000000000000,夏祭のスタッフ１,────はーい、こちら抽選会やってまーす,"────Baik, di sini ada undian ya"
+0000000000000,夏祭のスタッフ２,商店会の焼き鳥ブース、お立ち寄りくださいー,"Booth yakitori asosiasi pertokoan, silakan mampir"
+3024007020090,美琴,……,……
+0000000000000,夏祭の客２,うぇーい、神社で２組のやつらと合流なー！！,"Yeay, di kuil gabung sama anak kelas 2 ya!!"
+0000000000000,夏祭の客３,"なー、クジやった？　クジやった？　クジやった？
+マジ交換してこれー！","Hei, sudah undian? Sudah undian? Sudah undian?\nSerius tukar ini dong!"
+3024007020100,にちか,"……うるさいなー
+邪魔……",……Berisik deh\nMengganggu……
+0000000000000,夏祭の客４,"俺自転車置きてぇー！
+てかあっちの中学のやつら来てんだけど────",Aku mau taruh sepeda!\nLagian anak SMP sebelah datang loh────
+3024007020110,美琴,……,……
+0000000000000,夏祭のスタッフ３,"こら、ボクたちー。そこ溜まってると人通れないよー
+────ねぇ？　どうぞー","Hei, kalian. Kalau berkumpul di situ orang nggak bisa lewat loh\n────Ya? Silakan"
+3024007020120,美琴,"────大丈夫……
+ありがとうございます",────Nggak apa-apa……\nTerima kasih banyak
+3024007020130,にちか,────えっ,────Eh
+3024007020140,にちか,美琴さん…………？,Mikoto-san…………?
+3024007020150,美琴,"……？
+あ────",……?\nAh────
+3024007020160,にちか,"美琴さん……！　お疲れ様です……！
+あの……",Mikoto-san……! Terima kasih atas kerja kerasnya……!\nAnu……
+3024007020170,美琴,"……お疲れ様
+事務所に寄ったところなの",……Terima kasih atas kerja kerasnya\nAku baru mampir kantor
+3024007020180,にちか,"あーっ、そうなんですねー……！
+────それで、あの、お祭を見に……？","Ah, begitu ya……!\n────Terus, anu, lihat festival……?"
+3024007020190,美琴,……そこのドラッグストアに行きたかったんだけど,……Aku pengen pergi ke drugstore di sana sih
+3024007020200,にちか,あ、ああー……！,A-ah……!
+3024007020210,にちか,"あははっ、めっちゃめちゃ混んでますよねー……！
+迷惑だなー……","Ahaha, ramai banget ya……!\nMengganggu deh……"
+3024007020220,美琴,……賑やかだね,……Meriah ya
+3024007020230,美琴,それじゃ、お疲れ様,"Kalau begitu, terima kasih atas kerja kerasnya"
+3024007020240,にちか,あ、はいー……！　────────,"Ah, baik……! ────────"
+3024007020250,にちか,──────あ、あのっ…………,──────A-anu…………
+3024007020260,にちか,あの、私もドラッグストア、寄るとこで────,"Anu, aku juga mau mampir drugstore────"
+3024007020270,美琴,"……そうなんだ
+じゃ……",……Begitu ya\nKalau begitu……
+3024007020280,美琴,行こう,Ayo pergi
+3024007020290,にちか,"…………！
+はい…………！",…………!\nBaik…………!
+0000000000000,夏祭のスタッフ４,"いらっしゃいいらっしゃい、はい焼きそば……！
+ソース多め……！","Silakan silakan, ini yakisoba……!\nSausnya banyak……!"
+3024007020300,美琴,……,……
+0000000000000,夏祭の客５,"パパー……
+ヨーヨー、ピンクのがよかったー……","Papa……\nYo-yo, yang pink pengennya……"
+3024007020310,にちか,……,……
+0000000000000,夏祭の客６,りんご飴、ひと口ちょうだい,"Permen apel, minta segigit"
+3024007020320,にちか,お祭だ,Festival ya
+0000000000000,ドラッグストア店員,"────健康補助食品２点ですねー
+お会計こちらの端末でお願いいたしますー",────Makanan suplemen kesehatan 2 item ya\nPembayaran di terminal ini tolong
+3024007020330,美琴,はい,Baik
+0000000000000,ドラッグストア店員,"それとこちら
+商店街の夏祭の200円券になってますー",Terus ini\nkupon 200 yen festival musim panas kawasan pertokoan
+3024007020340,美琴,"はい
+……ありがとう",Baik\n……Terima kasih
+3024007020350,にちか,……,……
+3024007020360,美琴,お祭の券、もらっちゃった,"Kupon festival, kudapat"
+3024007020370,にちか,"あ、で、ですね……！
+私も１枚もらって……","Ah, i-iya……!\nAku juga dapat 1 lembar……"
+3024007020380,にちか,"────スポーツドリンクとか
+売ってたらいいんですけどねー……！",────Minuman olahraga gitu\nkalau dijual enak ya……!
+3024007020390,美琴,そういう屋台もあるの？,Ada stan kayak gitu?
+3024007020400,にちか,……えっ,……Eh
+3024007020410,にちか,"……あ、あははっ
+ありますかねー……どうだろー…………！",……A-ahaha\nAda nggak ya…… gimana ya…………!
+3024007020420,にちか,…………そしたら、あの,"…………Kalau begitu, anu"
+3024007020430,にちか,あったら……つ、使いましょうか,Kalau ada…… p-pakai yuk?
+3024007020440,にちか,200円と200円,200 yen dan 200 yen
+3024007020450,にちか,お祭の券……！,Kupon festival……!
+3024007020460,にちか,400円分の券,Kupon senilai 400 yen
+3024007020470,美琴,うん,Iya
+3024007020480,にちか,"じゃ、じゃあ、じゃあ通りに出るまでちょっとのぞく
+感じでいきましょう────！","Ka-kalau begitu, kalau begitu sampai keluar jalan sedikit intip\nrasanya pergi yuk────!"
+3024007020490,美琴,うん,Iya
+3024007020500,にちか,さっきの１枚が残ってたら,Kalau 1 lembar tadi tersisa
+3024007020510,にちか,"りんご飴か焼きそばかベビーカステラ
+買えたでしょ",Permen apel atau yakisoba atau baby castella\nbisa kubeli kan
+3024007020520,にちか,でも,Tapi
+3024007020530,にちか,────やっぱり、こっちがいい,"────Memang, yang ini lebih bagus"
+3024007020540,美琴,……え？,……Eh?
+3024007020550,にちか,あ、いえ……！,"Ah, enggak……!"
+3024007020560,にちか,絶対ないスポーツドリンクがいい,Minuman olahraga yang jelas nggak ada lebih bagus
+3024007020570,にちか,……スポーツドリンク、あったらいいなーって,"……Minuman olahraga, kalau ada enak ya"
+3024007020580,にちか,あははっ,Ahaha
+info,produce_events/302400702.json,
+Translator,pygoscelis,

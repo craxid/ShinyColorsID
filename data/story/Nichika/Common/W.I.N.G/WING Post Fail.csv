@@ -1,0 +1,51 @@
+id,name,text,trans
+6024001070080,社長,"────
+ご苦労だった","────
+Terima kasih atas kerja kerasnya."
+0000000000000,プロデューサー,"俺は……
+彼女こそが最高のアイドルだと思っています","Aku……
+Saya pikir dia idol terbaik."
+6024001070090,社長,"……思うだけではどうにもならないものにぶち当たった、
+そうじゃないのか","……Menabrak hal yang cuma berpikir tidak bisa apa-apa,
+bukan begitu?"
+0000000000000,プロデューサー,"……
+それは…………","……
+Itu…………."
+6024001070100,はづき,"……私も、ここまで来て
+わからなくなってしまいそうで","……Saya juga, sampai sini.
+Sepertinya jadi tidak paham."
+6024001070110,はづき,"ここで……条件を譲らない方が残酷なのか
+譲る方が……残酷なのか","Di sini……tidak menyerahkan syarat lebih kejam.
+Menyerahkan lebih……kejam."
+0000000000000,プロデューサー,……はづきさん,……Hazuki-san.
+0000000000000,プロデューサー,はづきさんが迷うんなら、俺は迷いませんよ……！,"Kalau Hazuki-san bimbang, aku tidak bimbang lho……！"
+6024001070120,はづき,"……
+プロデューサーさん……","……
+Produser-san……"
+6024001070130,社長,"────行ってこい
+どうするべきか理解しているのなら……","────Pergi sana.
+Kalau paham harus gimana……"
+6024001070010,にちか,"そ、そっかー……！
+あはは、もうダメってことですかねー……！","Be-begituー……！
+Ahaha, sudah gagal maksudnya yaー……！"
+0000000000000,プロデューサー,"……にちか
+ダメってことないよ。この後のこと、俺からも────","……Nichika.
+Bukan gagal lho. Setelah ini, dariku juga────."
+6024001070020,にちか,よかったんです…………,Syukurlah………….
+6024001070030,にちか,"これで……これで元に戻って…………
+なんにもなくなって…………","Dengan ini……dengan ini kembali semula…………
+Tidak ada apa-apa…………."
+0000000000000,プロデューサー,────…………,────………….
+6024001070040,にちか,"もう……
+自分がなみちゃんでもアイドルでもないって────","Sudah……
+Diri bukan Nami-chan bukan idol────."
+6024001070050,にちか,思わなくって、すむんだもん,"Tidak berpikir, selesai."
+0000000000000,プロデューサー,…………にちか──────,…………Nichika──────.
+6024001070060,にちか,"あはは……
+なんだろう、なんか、なんにも考えられないや…………","Ahaha……
+Apa ya, entah kenapa, tidak bisa pikir apa-apa…………."
+6024001070070,にちか,"…………ロッカーとかも片付けなきゃですねー
+シューズも、捨てちゃおっかなー……！","…………Locker juga harus rapikan yaー.
+Shoes juga, buang saja ahー……！"
+info,produce_events/602400107.json,
+Translator,alice,

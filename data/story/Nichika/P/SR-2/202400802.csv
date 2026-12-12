@@ -1,0 +1,114 @@
+id,name,text,trans
+0000000000000,プロデューサー,────……,────……
+0000000000000,スーパー店員,飲料が１点────,Minuman 1 item────
+0000000000000,プロデューサー,……,……
+2024008020010,にちか,お疲れ様でしたー！,Terima kasih atas kerja kerasnya!
+0000000000000,現場スタッフ１,"お疲れ様ー！
+イイ感じよー",Kerja bagus!\nRasanya bagus loh
+2024008020020,にちか,えー！　ほんとですかー,Eh! Beneran?
+0000000000000,現場スタッフ２,"ほんとほんと。でも結構巻いちゃったね？
+お迎え、待っちゃうかな","Beneran beneran. Tapi kita selesai lebih cepat ya?\nJemputannya, bakal nunggu nggak ya"
+2024008020030,にちか,"あっ、大丈夫だと思いますー
+たぶんもうそろそろ────","Ah, kayaknya nggak apa-apa\nMungkin sebentar lagi────"
+0000000000000,スーパー店員,総菜が２点────,Lauk 2 item────
+0000000000000,にちか,なんで入ってきたんです,Kenapa Produser-san masuk
+0000000000000,プロデューサー,……あっ,……Ah
+0000000000000,プロデューサー,あの、すみません……！,"Anu, maaf……!"
+0000000000000,プロデューサー,"１個、あそこのやつ足していいですか……！
+すみません、また並びます……！","Satu, boleh tambah yang di sana……!\nMaaf, saya antre lagi……!"
+0000000000000,スーパー店員,"……えっ
+あっ、お客様────","……Eh\nAh, Bapak────"
+2024008020050,にちか,たぶんもうそろそろ着くのかなーって感じだし,Mungkin sebentar lagi sampai deh rasanya
+2024008020060,にちか,"次、現場わりとすぐなので
+ごはん食べる時間できてラッキーです！","Berikutnya, lokasi syutingnya cukup segera\njadi beruntung ada waktu buat makan!"
+0000000000000,現場スタッフ２,"あ、そう？
+それならいいんだけど","Ah, begitu?\nKalau begitu nggak apa-apa sih"
+0000000000000,現場スタッフ１,"えっ、七草ちゃんお腹減っちゃってるの～？
+あっちお弁当余ってるんだけど、いっとく？","Eh, Nanakusa-chan lapar ya~?\nDi sana ada bento sisa loh, mau?"
+2024008020070,にちか,"えーっ
+やばーい！　何系ありますー？",Eh\nGawat! Ada jenis apa saja?
+0000000000000,ディレクター,"あははっ
+あっちのは豪華だよー",Ahaha\nYang di sana mewah loh
+0000000000000,スーパー店員,"お客様……！　あの、大丈夫ですよー？
+商品お預かりしてますから、どうぞ慌てずに────","Bapak……! Anu, nggak apa-apa loh?\nBarangnya kami jaga kok, silakan jangan buru-buru────"
+0000000000000,プロデューサー,あぁ……！,Ah……!
+0000000000000,プロデューサー,ごめんなさい、助かります……！,"Maaf, sangat membantu……!"
+0000000000000,プロデューサー,────えーと、低糖質のやつがよかったよな……,"────Ehm, yang rendah karbo bagus ya……"
+2024008020080,にちか,"あっ、ナッツとマンゴーのサラダ……！
+めっっちゃめちゃSNSで見るやつ！！","Ah, salad kacang dan mangga……!\nYang sering banget kulihat di SNS!!"
+0000000000000,現場スタッフ１,"そうそう。お肉は鴨かな
+いいでしょー",Iya iya. Dagingnya bebek mungkin\nBagus kan
+2024008020090,にちか,"わー、えっ
+これスムージーももらっちゃえる感じですかねー！？","Wah, eh\nIni smoothie-nya juga boleh kuambil ya!?"
+0000000000000,プロデューサー,"────すみません、お待たせして……！
+これでお願いします","────Maaf, sudah membuat menunggu……!\nIni saja tolong"
+0000000000000,スーパー店員,"いいえー。そうしましたら、こちらのお惣菜とスムージーに
+パンが１点加わりまして、お会計が────","Nggak kok. Kalau begitu, lauk dan smoothie ini\nditambah roti 1 item, totalnya────"
+2024008020100,にちか,"いただきますー
+────ん……",Selamat makan\n────Hm……
+0000000000000,現場スタッフ１,"じゃさ、ここずっと使ってもらっててだいじょぶだから
+またねー","Kalau begitu, tempat ini boleh kamu pakai terus kok\nsampai jumpa ya"
+2024008020110,にちか,"……んっ
+はいー！　お疲れ様でしたー",……Hm\nBaik! Terima kasih atas kerja kerasnya
+2024008020120,にちか,"…………んー
+思ったより微妙ー……少っくな",…………Hmm\nLebih biasa dari yang kukira─…… sedikit banget
+2024008020130,にちか,パッケージおしゃれなだけのやつじゃん,Cuma kemasannya saja yang stylish ya
+2024008020140,にちか,"……
+パン食べたいなー……",……\nPengen makan roti deh─……
+2024008020150,にちか,────えっ,────Eh
+0000000000000,プロデューサー,"……あ、それ。メシ
+車で食べるかなって思ってさ","……Ah, itu. Makanan\nKupikir mungkin kamu makan di mobil"
+0000000000000,プロデューサー,食べられそうなもの買って────,Kubelikan yang kayaknya bisa kamu makan────
+2024008020160,にちか,"えー！　こんなの買ってくるならもっと早く
+迎えきてくれたらよかったじゃないですかー",Eh! Kalau mau membelikan kayak gini harusnya\njemput aku lebih awal saja kan
+0000000000000,プロデューサー,……,……
+2024008020170,にちか,"はぁー……
+収録巻いたからお弁当もらって食べちゃったんですよねー",Hah─……\nSyutingnya selesai lebih cepat jadi aku dapat bento dan sudah kumakan
+0000000000000,プロデューサー,"えっ、そうだったのか……！
+それは……","Eh, begitu ya……!\nItu……"
+2024008020180,にちか,"しかもサラダかー。サラダだったんですよ、もらったの
+めっっちゃめちゃ人気店のやつでスムージーもついてて──",Lagipula salad ya. Yang kudapat itu salad loh\ndari toko yang super populer dan ada smoothie-nya juga──
+0000000000000,プロデューサー,ああ……,Ah……
+2024008020190,にちか,────うーわ、スムージーもかぶってるー,"────Wah, smoothie-nya juga sama"
+0000000000000,プロデューサー,"……すまん
+連絡入れればよかったな",……Maaf\nHarusnya kuhubungi dulu ya
+0000000000000,にちか,なんで入ってきたんです,Kenapa Produser-san masuk
+0000000000000,プロデューサー,"────
+なんでだろうな",────\nKenapa ya
+0000000000000,プロデューサー,"勝手に戸を開けて
+余計なことばかりして",Membuka pintu seenaknya\ndan cuma melakukan hal yang nggak perlu
+2024008020210,にちか,……あ、パン────,"……Ah, rotinya────"
+0000000000000,プロデューサー,────……はは、悪い悪い,"────……Haha, maaf maaf"
+select,,"にちかのお腹が
+いっぱいなら……",Kalau perutmu\nsudah kenyang……
+select,,俺が食べるよ,Aku yang makan ya
+select,,"そんなに
+かぶっちゃったか",Segitu samanya\nya
+0000000000000,プロデューサー,"にちかのお腹がいっぱいで……
+美味しいもの食べてくれたんなら、いいんだ","Kalau perutmu sudah kenyang……\ndan kamu sudah makan yang enak, nggak apa-apa kok"
+2024008020220,にちか,"────なんなんです……なんか
+なんか、私が悪いみたいな────","────Apa sih…… entah kenapa\nentah kenapa, rasanya kayak aku yang salah────"
+0000000000000,プロデューサー,こんな顔をさせて,Membuatnya memasang wajah kayak gini
+0000000000000,プロデューサー,"悪いのは俺だよ、確認不足なんだから
+……置いといて、少し眠るといい","Yang salah aku kok, karena kurang memastikan\n……Taruh saja di situ, tidurlah sebentar"
+2024008020230,にちか,……っ──────,……h──────
+2024008020240,にちか,"……っ
+え、べつにパンは────","……h\nEh, rotinya sih────"
+2024008020250,にちか,──────……,──────……
+0000000000000,プロデューサー,少しでも笑顔になってもらえないかって,Apa aku bisa membuatnya tersenyum sedikit saja
+0000000000000,プロデューサー,それだけなのに,Cuma itu saja padahal
+2024008020260,にちか,"…………ですね
+無駄になるのでお願いしますー",…………Iya ya\nSayang kalau terbuang jadi tolong dimakan ya
+0000000000000,プロデューサー,"……センスないよな
+すまん。パンも持って帰るよ",……Aku nggak punya selera ya\nMaaf. Rotinya juga kubawa pulang ya
+2024008020270,にちか,"あっ……
+あ、でもパン……くらいは…………","Ah……\nAh, tapi rotinya…… setidaknya…………"
+0000000000000,プロデューサー,"こんなところでさえ
+戸惑わせて",Bahkan di tempat kayak gini\nmembuatnya bingung
+0000000000000,プロデューサー,"いいんだ、ごめんな……！
+無理しないでくれ","Nggak apa-apa, maaf ya……!\nJangan memaksakan diri"
+2024008020280,にちか,"……あははっ
+まぁ、無理ですねー……","……Ahaha\nYa, memang nggak bisa sih─……"
+2024008020290,にちか,────置いときますー,────Kutaruh di sini ya
+info,produce_events/202400802.json,
+Translator,Ruru,

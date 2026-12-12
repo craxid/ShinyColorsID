@@ -1,0 +1,29 @@
+id,name,text,trans
+0000000000000000,プロデューサー,ルカ、レッスン室使ったか？,"Luca, kamu pakai ruang les ya?"
+1026001001310010,ルカ,レッスン室……？,Ruang les……?
+1026001001310020,ルカ,だったらどうなんだよ,Kalau iya memang kenapa
+0000000000000000,プロデューサー,いや……,Nggak……
+select,,鍵がないんだが……,Kuncinya nggak ada……
+select,,"使う時は
+ひと声かけてほしい","Kalau mau pakai
+tolong bilang dulu ya"
+select,,問題はないが……,Nggak ada masalah sih……
+1026001001310030,ルカ,"鍵？　んなもん……
+あ…………","Kunci? Yang begituan……
+Ah…………"
+1026001001310040,ルカ,"なんだよその目……
+今返すんだから問題ねぇだろ","Kenapa tatapanmu begitu……
+Ini mau kukembalikan, jadi nggak masalah kan"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+1026001001310050,ルカ,……わかってるよ,……Aku tahu kok
+0000000000000000,プロデューサー,うん、空いてる時はいつでも使っていいからな,"Iya, kalau kosong boleh pakai kapan saja ya"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+0000000000000000,プロデューサー,"使う時は
+いつも戸締りを忘れないようにな","Kalau pakai
+jangan lupa selalu kunci pintunya ya"
+1026001001310060,ルカ,"うるせェな
+ちゃんとかけただろ","Berisik
+Sudah kukunci kok"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102600100131.json,
+Translator,Burbur,

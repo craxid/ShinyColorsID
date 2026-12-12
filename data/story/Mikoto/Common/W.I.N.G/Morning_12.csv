@@ -1,0 +1,33 @@
+id,name,text,trans
+1025001001210010,美琴,…………──,………………──
+0000000000000,プロデューサー,それ、なんの曲だ？,"Itu, lagu apa?"
+1025001001210020,美琴,"え……
+プロデューサー、居たの？","Eh……
+Produser, di sini ya?"
+0000000000000,プロデューサー,"すまん、盗み聴きするつもりは
+なかったんだが……","Maaf, niat menguping
+nggak ada sih……"
+select,,綺麗な曲だな,Lagu indah ya
+select,,寂しい曲だな,Lagu sepi ya
+select,,"聴いたこと
+ない曲だな","Belum pernah dengar
+lagu ini ya"
+1025001001210030,美琴,"そう？
+ありがとう","Begitu?
+Makasih"
+1025001001210040,美琴,"プロデューサーにそう言ってもらえて
+よかった","Produser bilang begitu
+syukurlah"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+1025001001210050,美琴,"…………！
+うん、そうだね","………………!
+Iya, begitu ya"
+1025001001210060,美琴,すごい、どうしてわかったの？,"Hebat, kenapa tahu?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+1025001001210070,美琴,……うん、そうなの,"……Iya, begitu"
+1025001001210080,美琴,"…………
+そういう曲だから","………………
+Lagu begitu sih"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102500100121.json,
+Translator,Pluie,

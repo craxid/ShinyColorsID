@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,"うわ……この教科書誰のだ？
+忘れ物か……？","Wah…… buku pelajaran ini punya siapa?
+Barang ketinggalan ya……?"
+1025001001310010,美琴,"……ここでよく
+宿題とかしている子、いるからね","……Di sini sering
+anak yang mengerjakan PR, ada sih ya"
+0000000000000,プロデューサー,"そうなんだよ
+それはいいんだけどな……","Begitu lho
+Itu bagus sih ya……"
+1025001001310020,美琴,"事務所っていうより、家のリビングみたいね
+ここは","Daripada agensi, seperti ruang keluarga rumah ya
+di sini"
+select,,"……うるさくして
+たらすまん","……Kalau berisik
+maaf ya"
+select,,"美琴も自由に
+使ってくれ","Mikoto juga bebas
+pakai ya"
+select,,"美琴も家だと
+思っていいぞ","Mikoto juga rumah
+anggap boleh lho"
+1025001001310030,美琴,"ううん、いいの
+気にしないで","Nggak, nggak apa-apa
+Jangan dipikirkan"
+1025001001310040,美琴,使いたい子が、使った方がいいから,"Anak yang ingin pakai, pakai lebih baik sih"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+1025001001310050,美琴,……うん、ありがとう,"……Iya, makasih"
+1025001001310060,美琴,"でも、今も十分
+使わせてもらっているから","Tapi, sekarang juga cukup
+kupakai sih"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+1025001001310070,美琴,……うん、そうだね,"……Iya, begitu ya"
+1025001001310080,美琴,まあ……、そのうちにね,"Ya……, suatu saat ya"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102500100131.json,
+Translator,Pluie,

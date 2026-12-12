@@ -1,0 +1,24 @@
+id,name,text,trans
+4024001000110010,にちか,"──────！
+ステージだ…………","──────！
+Panggung…………."
+0000000000000,プロデューサー,"────
+うん、ステージだ","────
+Iya, panggung."
+select,,しっかり見てるぞ,Aku lihat dengan benar lho.
+select,,広いな,Luas ya.
+select,,緊張しなくていい,Tidak usah tegang.
+4024001000110020,にちか,"あははっ
+お客さんに見てもらえなきゃ意味ないじゃないですかー！","Ahaha.
+Kalau tidak ditonton penonton tidak berarti kanー！"
+0000000000000,プロデューサー,（……緊張、ほぐれたんだったらいいけど）,"(……Tegangnya, kalau reda bagus sih.)"
+4024001000110030,にちか,"そんなの、見ればわかりますよ……！
+歴史を生んできた場所です────","Hal seperti itu, lihat saja paham lho……！
+Tempat yang melahirkan sejarah────."
+0000000000000,プロデューサー,（うん……大丈夫そうだ）,(Iya……sepertinya tidak apa-apa.)
+4024001000110040,にちか,"えー！
+適当にやれってことですかー？","Eeー！
+Artinya lakukan seenaknyaー？"
+0000000000000,プロデューサー,（しまった、そういう意味じゃなかったんだが……！）,"(Gawat, bukan maksud begitu sih……！)"
+info,produce_communication_cheers/402400100011.json,
+Translator,Tuna/Doodle,

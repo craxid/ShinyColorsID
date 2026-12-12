@@ -1,0 +1,43 @@
+id,name,text,trans
+0000000000000,プロデューサー,美琴、おはよう！,"Mikoto, selamat pagi!"
+1025001000810010,美琴,"……！　びっくりした……
+プロデューサーか……","……! Kaget……
+Produser ya……"
+0000000000000,プロデューサー,"はは、驚かせてすまん
+──あれ、テレビ、消しちゃったのか？","Haha, maaf mengejutkan
+──Eh, TV, dimatikan ya?"
+0000000000000,プロデューサー,"見てても良かったのに
+この時間なら多分……","Nonton pun boleh padahal
+Jam segini mungkin……"
+select,,"天気予報
+やってるよな","Prakiraan cuaca
+ada kan"
+select,,"占いコーナー
+やってるよな","Segmen ramalan
+ada kan"
+select,,"芸能ニュース
+やってるよな","Berita hiburan
+ada kan"
+0000000000000,プロデューサー,"今週のスケジュール的に
+晴れてくれると助かるんだが……","Jadwal minggu ini
+kalau cerah membantu sih……"
+1025001000810020,美琴,"それじゃあ、
+ちょっと見てみようか","Kalau begitu,
+lihat sebentar yuk"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+1025001000810030,美琴,"プロデューサー、
+そういうの気にするの？","Produser,
+begituan peduli ya?"
+1025001000810040,美琴,"……ちょっと意外だね
+なんだか可愛いけど","……Sedikit tak terduga ya
+Entah kenapa lucu sih"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+1025001000810050,美琴,"うん……でも
+ちょうどさっき終わったところ","Iya…… tapi
+baru saja selesai"
+1025001000810060,美琴,"そんなに気になるものは
+無かったけど","Yang begitu menarik
+nggak ada sih"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102500100081.json,
+Translator,Pluie,

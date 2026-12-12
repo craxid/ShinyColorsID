@@ -1,0 +1,44 @@
+id,name,text,trans
+0000000000000,プロデューサー,──美琴,──Mikoto
+0000000000000,プロデューサー,美琴ー！,Mikoto!
+1025002010010,美琴,…………,………………
+1025002010020,美琴,"──あ……
+プロデューサー、来てたの？","──Ah……
+Produser, datang ya?"
+0000000000000,プロデューサー,"ああ、練習の邪魔してすまん！
+伝えておきたいことがあって……","Iya, maaf mengganggu latihan!
+Ada yang ingin kusampaikan……"
+1025002010030,美琴,…………？,………………?
+0000000000000,プロデューサー,"急で悪いんだけど
+明日の朝、CDのサイン入れお願いしてもいいかな","Mendadak maaf sih
+Besok pagi, tanda tangan CD boleh minta?"
+0000000000000,プロデューサー,"ショップの中で書かせてもらえるって
+ことらしいんだけど……","Di dalam toko menulis
+katanya sih……"
+1025002010040,美琴,明日…………,Besok………………
+1025002010050,美琴,"うん
+構わないけど","Iya
+Nggak apa-apa sih"
+0000000000000,プロデューサー,"そうか
+ありがとう","Begitu ya
+Makasih"
+0000000000000,プロデューサー,"午後は別件あるから、10時に店に行ってもらって……
+終わったらそのまま次に向かってくれ","Siang ada urusan lain sih, jam 10 pergi ke toko dan……
+selesai langsung ke berikutnya ya"
+1025002010060,美琴,"わかった
+わざわざ言いに来てくれてありがとう","Paham
+Makasih sudah sengaja datang bilang"
+0000000000000,プロデューサー,"だって、練習中は連絡しても
+気が付かないだろ？　美琴","Soalnya, waktu latihan dihubungi pun
+nggak sadar kan? Mikoto"
+1025002010070,美琴,……うん、ごめんね,"……Iya, maaf ya"
+1025002010080,美琴,"それじゃあ、私はもう少し練習していくから
+……お疲れ様","Kalau begitu, aku latihan sedikit lagi sih
+……kerja bagus"
+0000000000000,プロデューサー,"え……！　いや、明日の朝に予定入れちゃったし
+今日はもう……","Eh……! Nggak, besok pagi jadwal masuk dan
+hari ini sudah……"
+1025002010090,美琴,……？,……?
+0000000000000,プロデューサー,………………,……………………
+info,produce_events/102500211.json,
+Translator,Belvera,

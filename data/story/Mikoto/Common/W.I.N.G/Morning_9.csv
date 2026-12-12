@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,おーい、美琴ー！,"Hei, Mikoto!"
+0000000000000,プロデューサー,美琴、聞こえてるかー？,"Mikoto, dengar?"
+1025001000910010,美琴,"…………！
+ごめん、音楽聴いてて","………………!
+Maaf, dengar musik"
+1025001000910020,美琴,"今気付いた、ごめんね
+何か用だった？","Baru sadar, maaf ya
+Ada urusan?"
+select,,おはよう！,Selamat pagi!
+select,,"大丈夫かな
+と思って","Nggak apa-apa ya
+kupikir"
+select,,"呼んでみた
+だけだ","Coba panggil
+saja"
+0000000000000,プロデューサー,"って、言ったんだけど
+返事が無かったからさ……","begitu, kubilang sih
+nggak ada jawaban sih……"
+1025001000910030,美琴,"そうだったの？　ごめんね
+おはよう、プロデューサー","Begitu rupanya? Maaf ya
+Selamat pagi, Produser"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+0000000000000,プロデューサー,"聞こえてないみたいだから
+何か悩んで考え込んでるのかと……","Kayaknya nggak dengar sih
+apa khawatir dan berpikir……"
+1025001000910040,美琴,"ううん、全然
+ただ聞こえていなかっただけ","Nggak, sama sekali
+cuma nggak dengar saja"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+1025001000910050,美琴,"え……じゃあ
+特に用は無いってこと？","Eh…… kalau begitu
+nggak ada urusan khusus maksudnya?"
+0000000000000,プロデューサー,ああ、すまん……,"Iya, maaf……"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102500100091.json,
+Translator,Pluie,

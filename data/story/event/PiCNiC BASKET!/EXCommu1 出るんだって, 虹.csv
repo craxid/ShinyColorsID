@@ -1,0 +1,77 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──で、これが
+そのピクニックの時の写真","──Lalu ini
+foto saat piknik itu."
+4001011090010,透,"へぇ……
+これ、本物？","Hee……
+Ini asli?"
+4001011090020,透,"霧吹きで
+虹できるんだ","Dengan semprotan
+bisa membuat pelangi ya."
+0000000000000,プロデューサー,"──え？　ああ……
+感想、そこか……？","──Eh? Ah……
+Kesanmu di situ ya……?"
+4001011090030,小糸,"み、みなさん……
+や、やっぱりプライベートの写真も可愛いんですね……","Se-semuanya……
+me-memang foto privat pun manis ya……"
+4001011090040,円香,『アイドル』なんだから、それくらい当然でしょ,"Karena 『idol』, segitu wajar kan."
+4001011090050,雛菜,"え～～～
+でも透先輩もすっごいかわいいよ～～～？","Eh~~~.
+Tapi Toru-senpai juga sangat manis lho~~~?"
+0000000000000,プロデューサー,"こら、みんなもうお客さんじゃないんだぞ？
+これは一緒に頑張っていく仲間たちなんだ","Hei, kalian semua bukan penonton lagi lho?
+Ini rekan yang akan berusaha bersama."
+0000000000000,プロデューサー,"たくさんの人の心に虹をかけられるような
+アイドル活動を、な？","Aktivitas idol yang bisa memasang pelangi
+di hati banyak orang, ya?"
+4001011090051,透＆円香＆小糸＆雛菜,…………,…………
+4001011090060,透,"──え、ていうか
+ほんとにできるかな","──Eh, ngomong-ngomong
+benar-benar bisa ya."
+4001011090070,雛菜,"ん～……
+どうだろ～～～？","Hm~……
+Gimana ya~~~?"
+4001011090080,円香,別に、それっぽくならできるでしょ,Kalau yang mirip-mirip bisa kan.
+4001011090090,小糸,"ぴぇ……！
+で、でも……み、みなさんは加工とかじゃ……","Pye……!
+Ta-tapi…… se-semuanya bukan hasil edit……"
+0000000000000,プロデューサー,みんな……────,Semuanya……────
+0000000000000,プロデューサー,"──そうだよな、みんなの気持ちはわかる
+だけどそうやって後ろ向きになる前に、やってみなきゃな","──Benar juga, aku paham perasaan kalian.
+Tapi sebelum jadi pesimis begitu, harus mencoba dulu."
+4001011090100,透,"──あ、うん
+じゃ……やってみよっか","──Ah, ya.
+Kalau begitu…… coba yuk?"
+0000000000000,プロデューサー,"──！？
+えっ、ちょっ……何────","──!?
+Eh, tun…… apa────"
+4001011090110,雛菜,"あは～
+透先輩、雛菜もやる～～～♡","Aha~
+Toru-senpai, Hinana juga melakukannya~~~♡"
+4001011090120,小糸,"うわぁ……！
+透ちゃん……雛菜ちゃん……！","Uwaa……!
+Toru-chan…… Hinana-chan……!"
+4001011090121,円香＆プロデューサー,…………,…………
+0000000000000,プロデューサー,……な、なぁ、円香────！,"……He-hei, Madoka────!"
+4001011090130,円香,"──あなたと同じ反応
+しているわけじゃないですから","──Aku tidak bereaksi sama
+seperti kamu kok."
+4001011090140,雛菜,"円香先輩、頭に虹かかっちゃうかも～！
+あは～～～！","Madoka-senpai, di kepala bisa kena pelangi lho~!
+Aha~~~!"
+4001011090150,円香,"ちょ……
+貸して","Tun……
+Pinjamkan."
+4001011090160,小糸,"──って、わ……！
+ま、円香ちゃんまで……！？","──Eh, wah……!
+Ma-Madoka-chan juga……!?"
+4001011090170,透,あはは,Ahaha.
+0000000000000,プロデューサー,"──ま、待った待った……！！
+どうしたんだみんな、急に────","──Tu-tunggu tunggu……!!
+Ada apa semuanya, tiba-tiba────"
+4001011090180,透,"……ん？
+やってみなきゃでしょ？","……Hm?
+Harus mencoba kan?"
+4001011090190,透,虹がかかるかどうか,Apakah pelangi bisa terpasang.
+info,game_event_communications/400101109.json,
+Translator,,

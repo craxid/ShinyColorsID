@@ -1,0 +1,126 @@
+id,name,text,trans
+0000000000000,プロデューサー,"美琴、その……
+年末なんだけどさ","Mikoto, itu……
+Soal akhir tahun"
+0000000000000,プロデューサー,"まとまった休みを取れそうにないんだ
+細かい仕事が入ってしまって……","Sepertinya nggak bisa mengambil libur panjang
+Karena ada pekerjaan kecil yang masuk……"
+2025006010010,美琴,そうなんだ,Begitu ya
+0000000000000,プロデューサー,"すまん
+本当は年末くらいゆっくりしてほしいし","Maaf
+Padahal aku ingin kamu santai setidaknya di akhir tahun"
+0000000000000,プロデューサー,"帰省できるくらいの時間は
+作ろうと思ってたんだけど──……","Waktu yang cukup untuk pulang kampung
+ingin kubuat, tapi──……"
+2025006010020,美琴,……どうして？,……Kenapa？
+2025006010030,美琴,"ありがたいことじゃない？
+仕事があるなら","Bukankah itu hal yang patut disyukuri？
+Kalau ada pekerjaan"
+0000000000000,プロデューサー,それは、そうなんだが……,"Itu memang benar, tapi……"
+0000000000000,プロデューサー,"美琴、あんまり積極的には休んでくれないから
+こういう時にでもって……","Mikoto nggak terlalu aktif mau beristirahat,
+jadi setidaknya di saat seperti ini……"
+2025006010040,美琴,"プロデューサー
+私たち、こんな仕事だから","Produser
+Kita ini pekerjaan seperti ini"
+2025006010050,美琴,"時間があるってことの方が
+忙しいよりよっぽど怖いよ","Adanya waktu luang itu
+jauh lebih menakutkan daripada sibuk"
+0000000000000,プロデューサー,……そうだな,……Benar juga
+2025006010060,美琴,"それに、まとまった休みをもらっても
+多分帰省はしないから","Lagi pula, meski dapat libur panjang
+mungkin aku nggak akan pulang kampung"
+2025006010070,美琴,そういうの、気を遣わなくて大丈夫だよ,Hal seperti itu nggak perlu kamu khawatirkan
+2025006010080,美琴,"そんなに休みが必要っていうタイプでも無いから
+私","Aku bukan tipe yang butuh
+libur sebanyak itu"
+2025006010090,美琴,"プロデューサーは
+知っていると思ったんだけど","Produser
+kupikir kamu tahu"
+0000000000000,プロデューサー,…………わかった,…………Paham
+0000000000000,プロデューサー,"でも、大晦日はさすがに
+午後から空けたからな","Tapi malam tahun baru setidaknya
+sudah kukosongkan dari siang"
+0000000000000,プロデューサー,そこはしっかり休んでくれ！,Di situ istirahatlah dengan benar！
+2025006010100,美琴,…………,…………
+2025006010110,美琴,"そっか
+31日、午後からオフなんだ……","Begitu ya
+Tanggal 31, libur dari siang ya……"
+0000000000000,プロデューサー,"ああ、ゆっくり休んで
+リフレッシュしてくれ！","Iya, istirahatlah dengan santai
+dan segarkan diri！"
+2025006010120,美琴,じゃあそこ練習、入れられるね,Kalau begitu di situ bisa kumasukkan latihan ya
+0000000000000,プロデューサー,えっ……！,Eh……！
+select,,さすがに休もう,Setidaknya istirahatlah
+select,,"じゃあ
+差し入れしに行くよ","Kalau begitu
+aku akan membawakan oleh-oleh"
+select,,"レッスン場
+空いてるかな","Ruang latihan
+kosong nggak ya"
+0000000000000,プロデューサー,"せめてその時間くらいは
+家でゆっくりしてもいいんじゃないか","Setidaknya selama waktu itu
+santai di rumah saja bukannya nggak apa-apa"
+2025006010130,美琴,"だけど、時間があるのに家にいたら
+余計に落ち着かないから","Tapi kalau ada waktu dan aku di rumah
+malah makin nggak tenang"
+2025006010140,美琴,"練習していた方が
+むしろ私にはいいの","Berlatih itu
+justru lebih baik bagiku"
+0000000000000,プロデューサー,……言っても聞いてくれそうにないな,……Sepertinya nggak akan didengarkan meski kubilang ya
+2025006010150,美琴,"ごめんね
+プロデューサー","Maaf ya
+Produser"
+2025006010160,美琴,"私のことは気にしないで
+プロデューサーはゆっくり休んでくれていいから","Jangan khawatirkan aku
+Produser boleh istirahat dengan santai"
+0000000000000,プロデューサー,そういうわけにもいかないよ,Nggak bisa begitu juga
+0000000000000,プロデューサー,"……というか、俺も
+それまでにちゃんと仕事が片付いているかどうか……","……Atau lebih tepatnya, aku pun
+apakah pekerjaanku bisa selesai dengan benar sebelum itu……"
+2025006010170,美琴,"…………
+なんだか","…………
+Entah kenapa"
+2025006010180,美琴,慌ただしい年末になりそうだね,Sepertinya akan jadi akhir tahun yang sibuk ya
+0000000000000,プロデューサー,"美琴なら、そう言うだろうと
+思ってたしな","Mikoto pasti akan bilang begitu,
+itu sudah kupikirkan"
+2025006010190,美琴,……ありがとう,……Terima kasih
+2025006010200,美琴,でも、いいよ,Tapi nggak usah
+2025006010210,美琴,"せっかくだから、
+プロデューサーこそゆっくりしたら？","Mumpung ada kesempatan,
+Produser saja yang santai, bagaimana？"
+0000000000000,プロデューサー,"美琴が練習してるっていうなら
+多分気になって俺もゆっくりできないよ","Kalau Mikoto berlatih
+mungkin aku kepikiran dan nggak bisa santai juga"
+2025006010220,美琴,……そうなの？,……Begitu？
+0000000000000,プロデューサー,"ああ、年越しそばすすりながら
+美琴、まだ練習してるのかなーって","Iya, sambil menyeruput soba malam tahun baru
+Mikoto masih berlatih nggak yaー, begitu"
+0000000000000,プロデューサー,考えちゃうだろ？,"Aku akan memikirkannya, kan？"
+2025006010230,美琴,"……そうなんだ
+…………","……Begitu ya
+…………"
+2025006010240,美琴,想像したら、ちょっと面白いね,"Kalau dibayangkan, agak lucu ya"
+2025006010250,美琴,"え……
+やっぱりみんなも練習しに来るかな","Eh……
+Apa semua orang juga akan datang berlatih"
+2025006010260,美琴,それなら別に場所、探さないと,Kalau begitu harus cari tempat lain
+0000000000000,プロデューサー,いや、そうじゃなくて,"Nggak, bukan begitu maksudku"
+0000000000000,プロデューサー,"年末だからレッスン場も
+閉められてるかもって思ってさ","Karena akhir tahun, ruang latihan juga
+mungkin ditutup, pikirku"
+2025006010270,美琴,"あ……そっか
+そういう可能性もあるんだ","Ah……begitu ya
+Kemungkinan seperti itu juga ada"
+2025006010280,美琴,ちゃんと確認してみないとだね,Harus kupastikan dengan benar ya
+2025006010290,美琴,"ありがとう、プロデューサー
+教えてくれて","Terima kasih, Produser
+sudah memberitahuku"
+0000000000000,プロデューサー,本当は休んでもらいたいんだけどな……！,Padahal aku ingin kamu beristirahat……！
+2025006010300,美琴,"忘れないうちに確認しておこう
+……ちょっとこの後聞いてみるね","Sebelum lupa, kupastikan dulu
+……Sebentar lagi setelah ini akan kutanyakan"
+0000000000000,プロデューサー,……はは……！,……Haha……！
+info,produce_events/202500601.json,
+Translator,Ruru,

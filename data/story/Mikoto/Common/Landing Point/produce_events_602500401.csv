@@ -1,0 +1,17 @@
+id,name,text,trans
+6025004010010,美琴,…………いよいよなんだね,………………Akhirnya ya
+0000000000000,プロデューサー,"ああ、美琴が探して、つかんだものを
+ファンのみんなに見てもらう時だ","Iya, yang Mikoto cari dan tangkap
+waktunya diperlihatkan ke semua penggemar"
+6025004010020,美琴,ファンのみんな、だけ？,"Semua penggemar, saja?"
+0000000000000,プロデューサー,……もちろん、俺も見てるよ,"……Tentu, aku juga lihat lho"
+0000000000000,プロデューサー,"美琴が頑張ってきたことを知ってるから
+楽しみでもあるしな！","Aku tahu Mikoto sudah berusaha sih
+menantikannya juga!"
+6025004010030,美琴,"うん、私のことを見てもらう……
+ちゃんとつかんだから","Iya, diriku diperlihatkan……
+sudah kutangkap dengan benar sih"
+6025004010040,美琴,私、絶対に成功させる,"Aku, pasti menyukseskannya"
+0000000000000,プロデューサー,ああ、行っておいで！,"Iya, pergilah!"
+info,produce_events/602500401.json,
+Translator,pygoscelis,

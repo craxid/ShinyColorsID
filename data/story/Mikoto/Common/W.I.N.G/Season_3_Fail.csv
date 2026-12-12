@@ -1,0 +1,44 @@
+id,name,text,trans
+7902001060010,社長,"やはりここまで来ると、
+乗り越えるべき壁も高かったな……","Sudah sampai sini,
+dinding yang harus dilewati memang tinggi ya……"
+7901001060010,はづき,"結果は残念でしたけど……
+おふたりは立派にやってましたよ！","Hasilnya sayang sih……
+kalian berdua melakukannya dengan hebat lho!"
+7901001060020,はづき,"ここまで来れただけでも、
+胸を張って誇れることだと私は思います","Bisa sampai sini saja,
+sudah bisa dibanggakan dengan dada tegak menurut saya"
+7902001060020,社長,"ああ、良い活躍だった
+それはたしかだ","Iya, aktivitas yang bagus
+itu pasti"
+0000000000000,プロデューサー,"……俺もそう思います
+彼女はよくやってくれました","……Saya juga begitu menurut saya
+Dia sudah berusaha"
+7901001060030,はづき,"その言葉を、彼女に直接
+言ってあげましょう？","Kata-kata itu, katakan langsung
+padanya yuk?"
+0000000000000,プロデューサー,……はい,……Baik
+0000000000000,プロデューサー,"──美琴、三次審査
+突破できなかった","──Mikoto, penilaian ketiga
+nggak bisa ditembus"
+7025001060010,美琴,……プロデューサーは、どう思う？,"……Produser, bagaimana menurutmu?"
+0000000000000,プロデューサー,え……？,Eh……?
+7025001060020,美琴,"この結果、納得してる？
+してない？","Hasil ini, puas?
+Nggak?"
+0000000000000,プロデューサー,……してないよ,……Nggak puas lho
+0000000000000,プロデューサー,"美琴は十分、三次審査を突破できる実力を持ってるし、
+それ以上に努力してる","Mikoto cukup, kemampuan menembus penilaian ketiga punya dan
+lebih dari itu berusaha"
+0000000000000,プロデューサー,納得なんて、できないよ,"Puas, nggak bisa lho"
+7025001060030,美琴,"……そう、ありがとう
+プロデューサーなら、そう言ってくれると思って","……Begitu, makasih
+Kalau Produser, kupikir akan bilang begitu"
+7025001060040,美琴,"……わかっていたのに、聞いちゃった
+だけど、聞いてよかった","……Tahu padahal, kutanya
+tapi, syukurlah bertanya"
+7025001060050,美琴,"……それじゃあ
+レッスン室、行ってくるね","……Kalau begitu
+ruang les, aku pergi ya"
+info,produce_events/702500106.json,
+Translator,Pluie,

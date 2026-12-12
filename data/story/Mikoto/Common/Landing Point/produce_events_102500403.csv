@@ -1,0 +1,125 @@
+id,name,text,trans
+1025004030010,美琴,……………………,……………………
+1025004030020,美琴,自然体……,Apa adanya……
+1025004030030,美琴,"笑っているけど
+これは……私の自然体？","Aku senyum sih
+ini…… diriku apa adanya?"
+1025004030040,美琴,……………────,……………────
+0000000000000,プロデューサー,美琴、少し休憩したらどうだ？,"Mikoto, istirahat sebentar gimana?"
+0000000000000,プロデューサー,"もう結構な時間テレビに集中してるだろ？
+そろそろ目を休めた方がいい","Sudah lumayan lama fokus ke TV kan?
+Sudah waktunya istirahatkan mata lebih baik"
+0000000000000,プロデューサー,ほら、コーヒーもいれたしさ,"Lihat, kopi juga kubuat lho"
+1025004030050,美琴,"うん、そうだね……
+ありがとう、プロデューサー","Iya, begitu ya……
+Makasih, Produser"
+1025004030060,美琴,………………,……………………
+0000000000000,プロデューサー,"どうだ？　今までのライブ映像で
+何かつかめそうか？","Gimana? Dari video konser selama ini
+ada yang bisa ditangkap?"
+1025004030070,美琴,…………どうだろう,…………Gimana ya
+1025004030080,美琴,"私……
+今までステージを楽しんでいたと思うんだけど","Aku……
+selama ini menikmati panggung menurutku sih"
+1025004030090,美琴,"魅せ方を中心に
+意識してきたこともあると思う","Berpusat pada cara menampilkan
+ada yang kusadari juga menurutku"
+1025004030100,美琴,"実際、トレーナーからはいつも笑顔、笑顔で、って
+言われてきていたし……","Sebenarnya, dari trainer selalu senyum, senyum,
+dibilang begitu dan……"
+1025004030110,美琴,"だから、ライブに映っている自分が
+自然体かと言われたら、わからない","Makanya, diriku yang terpantul di konser
+kalau dibilang apa adanya, nggak tahu"
+1025004030120,美琴,"自然に出た笑顔なのか
+魅せ方を意識した笑顔なのか","Senyum yang keluar alami
+atau senyum yang sadar cara menampilkan"
+1025004030130,美琴,……わからないの,……nggak tahu
+0000000000000,プロデューサー,そうか……,Begitu ya……
+0000000000000,プロデューサー,"美琴は自分の笑顔が、パフォーマンスとして
+笑ってるだけなのかもしれないと思ってるんだな","Mikoto mikir senyumnya sendiri, sebagai performa
+mungkin cuma senyum saja ya"
+1025004030140,美琴,うん……,Iya……
+1025004030150,美琴,……これじゃあ、ダメだよね,"……Begini, nggak bagus ya"
+0000000000000,プロデューサー,"いや……
+ダメなんかじゃないぞ","Nggak……
+Nggak buruk kok"
+0000000000000,プロデューサー,"これまでの美琴の笑顔は、美琴が
+パフォーマンスについて真剣に考えてきた結果なんだからさ","Senyum Mikoto selama ini, hasil Mikoto
+memikirkan performa dengan serius sih"
+1025004030160,美琴,……ありがとう,……Makasih
+1025004030170,美琴,"でも、今回のテーマはその笑顔じゃない
+……そうでしょ？","Tapi, tema kali ini bukan senyum itu
+……begitu kan?"
+0000000000000,プロデューサー,……まぁ……そうだな…………,……Ya…… begitu ya………………
+1025004030180,美琴,"本当に難しいんだね
+自然体……自然な笑顔って","Benar-benar sulit ya
+Apa adanya…… senyum alami itu"
+0000000000000,プロデューサー,（美琴、深く考えすぎているのかもな……）,"(Mikoto, mungkin terlalu dalam memikirkannya ya……)"
+0000000000000,プロデューサー,"（真面目な美琴らしいといえばらしいけど、
+考えすぎるのもよくないし）","(Kalau dibilang khas Mikoto yang serius sih khas,
+terlalu memikirkan juga nggak bagus)"
+0000000000000,プロデューサー,（俺が何か助言できれば……）,(Kalau aku bisa memberi saran sesuatu……)
+select,,──たとえば,──Misalnya
+select,,"考えすぎ
+かもしれないな","Terlalu memikirkan
+mungkin ya"
+select,,"もう少し肩の力を
+抜いてみよう","Sedikit lagi bahunya
+rileks yuk"
+0000000000000,プロデューサー,"自然体であることを
+あまり深く考えすぎないで……","Jadi apa adanya
+jangan terlalu dalam dipikirkan……"
+0000000000000,プロデューサー,"まずは美琴がもっともっと楽しむことに
+専念したらどうかな？","Pertama Mikoto lebih lebih menikmati
+fokus gimana?"
+1025004030190,美琴,……私が楽しむこと……？,……Aku menikmati……?
+0000000000000,プロデューサー,"ああ、ステージに立ってパフォーマンスすることを
+楽しむんだ","Iya, berdiri di panggung dan performa
+nikmati"
+1025004030200,美琴,……そっか……,……Begitu ya……
+1025004030210,美琴,……そうかな？,……Begitu ya?
+0000000000000,プロデューサー,"ああ
+自然体ということにとらわれすぎず……","Iya
+Jangan terlalu terikat jadi apa adanya……"
+0000000000000,プロデューサー,もっと、美琴の心に向き合ってみるのはどうだろう,"Lebih, hadapi hati Mikoto gimana"
+0000000000000,プロデューサー,"……美琴は今まで
+ステージの上で、楽しいって思いながら笑ってたか？","……Mikoto selama ini
+di atas panggung, senyum sambil mikir menyenangkan?"
+1025004030220,美琴,…………どうだろう,…………Gimana ya
+0000000000000,プロデューサー,"笑顔は、楽しいって気持ちの時に
+自然と生まれてくるものだと思うんだ","Senyum itu, waktu perasaan menyenangkan
+alami lahir menurutku"
+0000000000000,プロデューサー,"だから、自然体についてあまり考えすぎないで
+楽しむことに集中してみるのはどうだろう","Makanya, soal apa adanya jangan terlalu dipikirkan
+fokus menikmati gimana"
+1025004030230,美琴,楽しむことに、集中──,"Fokus, menikmati──"
+1025004030240,美琴,……難しいね,……Sulit ya
+0000000000000,プロデューサー,"うーん、そうだよな……
+考えて解決する問題でもないしなぁ……","Hmm, begitu ya……
+Bukan masalah yang selesai dipikirkan juga ya……"
+0000000000000,プロデューサー,……そうだ,……Oh iya
+0000000000000,プロデューサー,"美琴、さっきは美琴自身の
+過去のライブ映像を見てたけどさ","Mikoto, tadi video konser masa lalu
+Mikoto sendiri yang ditonton sih"
+0000000000000,プロデューサー,"今度は、別の誰かを
+参考にしてみるのはどうかな？","Kali ini, orang lain
+jadi referensi gimana?"
+1025004030250,美琴,……誰か？,……Seseorang?
+0000000000000,プロデューサー,ああ,Iya
+0000000000000,プロデューサー,"路上で楽しんでパフォーマンスをしてる人たちを
+見てみる……とかな","Orang yang menikmati performa di jalan
+lihat…… gitu"
+0000000000000,プロデューサー,"カメラや観客を気にせずパフォーマンスする人たちを
+見ることで、何かヒントを得られるかもしれないぞ？","Orang yang performa tanpa peduli kamera dan penonton
+dengan melihat, mungkin dapat petunjuk lho?"
+1025004030260,美琴,………………,……………………
+1025004030270,美琴,……そっか,……Begitu ya
+1025004030280,美琴,"カメラや観客を気にせず……
+歌って、踊る──","Tanpa peduli kamera dan penonton……
+nyanyi, menari──"
+1025004030290,美琴,…………うん、考えてみる,"………………Iya, akan kupikirkan"
+1025004030300,美琴,ありがとう、プロデューサー,"Makasih, Produser"
+0000000000000,プロデューサー,（……美琴……）,(……Mikoto……)
+0000000000000,プロデューサー,（……何かつかんでくれると、信じてるからな）,(……Aku percaya kamu akan menangkap sesuatu ya)
+info,produce_events/102500403.json,
+Translator,pygoscelis,

@@ -1,0 +1,80 @@
+id,name,text,trans
+1025005040010,美琴,窮屈だ,Sempit
+1025005040020,美琴,"時間が経つにつれて
+身体はどんどん大きくなっていく","Seiring waktu
+tubuh makin besar"
+1025005040030,美琴,"このままだと自分に
+押し潰されてしまいそうだ","Begini terus diriku sendiri
+akan remuk kayaknya"
+1025005040040,美琴,私はひとりで消えてしまうのだろうか,Aku akan hilang sendiri ya
+1025005040050,美琴,"青空も、風の感触も
+草の匂いも知らずに……","Tanpa tahu langit biru, rasa angin
+bau rumput pun……"
+1025005040060,美琴,そんなことは耐えられない,Begitu nggak bisa kutahan
+1025005040070,美琴,"壁が壊れないのなら
+自分で壊すしかない","Kalau dinding nggak rusak
+aku sendiri yang menghancurkan"
+1025005040080,美琴,"ほとんど身動きがとれない身体で
+頭を動かす","Dengan tubuh yang hampir nggak bisa bergerak
+kugerakkan kepala"
+1025005040090,美琴,必死に叩き続ける,Terus kupukul mati-matian
+1025005040100,美琴,"けれど、私がどれだけ頑張っても
+壁は崩れない","Tapi, seberapa pun aku berusaha
+dinding nggak runtuh"
+1025005040110,美琴,……時間、作ってくれてありがとう,……Makasih sudah meluangkan waktu
+0000000000000,マネージャー,"ううん
+それは全然構わないよ","Nggak
+itu sama sekali nggak apa-apa"
+0000000000000,マネージャー,それで、話って……,"Lalu, pembicaraannya……"
+0000000000000,マネージャー,"こないだの──
+トレーナーの件について？","Yang kemarin──
+soal trainer?"
+1025005040120,美琴,……ううん,……Nggak
+1025005040130,美琴,私、事務所を辞めようと思っているの,"Aku, berpikir keluar dari agensi"
+0000000000000,マネージャー,…………え？,………………Eh?
+0000000000000,マネージャー,辞める……？,Keluar……?
+1025005040140,美琴,うん,Iya
+1025005040150,美琴,"大事なことだから、まずは
+マネージャーに伝えようと思って","Hal penting sih, pertama
+kupikir sampaikan ke Manajer"
+0000000000000,マネージャー,……ち、ちょっと待って！,"……Tu, tunggu sebentar!"
+1025005040160,美琴,……？,……?
+0000000000000,マネージャー,"いきなりそんな……
+辞めるなんて……","Tiba-tiba begitu……
+keluar segala……"
+1025005040170,美琴,急だとは思う,Mendadak menurutku
+1025005040180,美琴,それはごめんなさい,Itu maaf
+1025005040190,美琴,でも、決めたことだから,"Tapi, sudah kuputuskan sih"
+0000000000000,マネージャー,……ルカとのユニットは……？,……Unit sama Luca……?
+1025005040200,美琴,……活動の再開は未定でしょう？,……Mulai lagi aktivitas belum ditentukan kan?
+1025005040210,美琴,"だったら
+解散しても問題はないんじゃないかな","Kalau begitu
+bubar pun nggak ada masalah kan"
+0000000000000,マネージャー,"……で、でも
+ルカは────","……Ta, tapi
+Luca────"
+1025005040220,美琴,ルカは、大丈夫だと思う,"Luca, nggak apa-apa menurutku"
+0000000000000,マネージャー,え？,Eh?
+1025005040230,美琴,"私がいなくても
+ルカはひとりで活動できているし","Walau nggak ada aku
+Luca bisa aktivitas sendiri dan"
+0000000000000,マネージャー,それ、は……,"Itu, sih……"
+1025005040240,美琴,──だけど、私は,"──Tapi, aku"
+1025005040250,美琴,"ここにいたままだと
+きっと、どこにも行けなくなるから","Begini terus di sini
+pasti, nggak bisa ke mana pun sih"
+0000000000000,マネージャー,──……,──……
+1025005040260,美琴,……話はこれで終わり,……Pembicaraannya selesai
+0000000000000,マネージャー,…………美琴の考えは、変わらない？,"………………Pikiran Mikoto, nggak berubah?"
+1025005040270,美琴,うん,Iya
+0000000000000,マネージャー,……………………そっか,……………………Begitu ya
+1025005040280,美琴,手間をかけさせてごめんなさい,Maaf merepotkan
+1025005040290,美琴,それじゃあ、よろしくお願いします,"Kalau begitu, mohon bantuannya"
+0000000000000,マネージャー,"…………アイドルにしてあげられなくて
+ごめんね、美琴","………………Nggak bisa menjadikanmu idol
+maaf ya, Mikoto"
+1025005040300,美琴,……そうだ,……Oh iya
+1025005040310,美琴,『ユニット解散するから』,『Unit akan bubar』
+1025005040320,美琴,……これでいい,……Begini cukup
+info,produce_events/102500504.json,
+Translator,pygoscelis,

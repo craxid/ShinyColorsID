@@ -1,0 +1,80 @@
+id,name,text,trans
+1025003010010,美琴,…………,………………
+1025003010020,美琴,……！,……!
+1025003010030,美琴,──もしもし、プロデューサー？,"──Halo, Produser?"
+0000000000000,プロデューサー,おう、美琴か？,"Oh, Mikoto ya?"
+0000000000000,プロデューサー,"よかった
+ちょうどそっち、着いた頃かと思ってさ","Syukurlah
+Aku baru mikir kamu sudah sampai sana belum"
+1025003010040,美琴,"『うん
+さっき到着したところ』","『Iya
+Baru saja tiba』"
+0000000000000,プロデューサー,"そうか、無事着いてよかったよ
+ゆっくりしてきてくれ","Begitu ya, syukurlah tiba dengan selamat
+Bersantailah di sana"
+1025003010050,美琴,『…………』,『………………』
+0000000000000,プロデューサー,美琴……？,Mikoto……?
+1025003010060,美琴,"『プロデューサー
+……前にも言ったけど』","『Produser
+……Sudah pernah kubilang sih』"
+1025003010070,美琴,"『『G.R.A.D.』の予選には、
+間に合うようにするから』","『Penyisihan 『G.R.A.D.』,
+akan kuusahakan tepat waktu』"
+0000000000000,プロデューサー,"え……いや、だからそれは
+しばらく、ゆっくりしてから考えようって話しただろ？","Eh…… nggak, makanya itu
+kita sudah bicara istirahat sebentar dulu baru pikirkan kan?"
+1025003010080,美琴,"『……それは、
+私に辞退しろってこと？』","『……Itu artinya,
+kamu menyuruhku mundur?』"
+0000000000000,プロデューサー,"いや、そうじゃないよ
+だけど、今のままでは出場していいとも言えない","Nggak, bukan begitu
+Tapi, dengan keadaan sekarang aku juga nggak bisa bilang boleh tampil"
+0000000000000,プロデューサー,"ステージに立つには
+万全の状態でいないとだろ？","Buat berdiri di panggung
+harus dalam keadaan sempurna kan?"
+0000000000000,プロデューサー,それに何より、美琴の身体が大事だ,"Lagipula yang terpenting, tubuh Mikoto yang utama"
+1025003010090,美琴,『…………そうかな』,『………………Begitu ya』
+0000000000000,プロデューサー,ああ、そうだよ,"Iya, begitu"
+0000000000000,プロデューサー,…………,………………
+0000000000000,プロデューサー,"美琴、しばらく休んで
+ご実家の方に帰ってみるのはどうだ？","Mikoto, istirahat sebentar dan
+pulang ke rumah orang tuamu gimana?"
+1025003010100,美琴,え……,Eh……
+0000000000000,プロデューサー,"スケジュールの調整ならするし
+……ほら、美琴のご実家の方は空気も綺麗だろ？","Penyesuaian jadwal akan kulakukan dan
+……lihat, di rumah orang tua Mikoto udaranya bersih kan?"
+0000000000000,プロデューサー,咳も、少しはよくなるんじゃないか──……,"Batukmu juga, mungkin agak membaik──……"
+1025003010110,美琴,"…………
+そうかな、わからないけど","………………
+Begitu ya, nggak tahu sih"
+1025003010120,美琴,"私は
+別に、来たくなかった","Aku
+sebenarnya nggak ingin datang"
+1025003010130,美琴,……帰ってなんて,……Pulang segala
+0000000000000,プロデューサー,『……美琴……』,『……Mikoto……』
+1025003010140,美琴,こんな所に来たって──……,Datang ke tempat begini pun──……
+1025003010150,美琴,"『──……っ
+ごほっ……』","『──……!
+Uhuk……』"
+0000000000000,プロデューサー,"だ、大丈夫か……！？
+とにかく、しばらくの間はしっかり休んでくれ","Ka, kamu nggak apa-apa……!?
+Pokoknya, istirahat yang benar untuk sementara ya"
+0000000000000,プロデューサー,それで、良くなってきたら考えよう,"Lalu, kalau sudah membaik kita pikirkan"
+1025003010160,美琴,『……そう』,『……Begitu』
+0000000000000,プロデューサー,"また、連絡するから
+美琴も、何かあれば……","Nanti kuhubungi lagi
+Mikoto juga, kalau ada apa-apa……"
+0000000000000,プロデューサー,"いや、何もなくてもいい
+いつでも連絡してくれ","Nggak, nggak ada apa-apa pun boleh
+Hubungi kapan saja ya"
+1025003010170,美琴,"『…………うん
+わかった』","『………………Iya
+Paham』"
+1025003010180,美琴,『……じゃあね』,『……Sampai jumpa ya』
+0000000000000,プロデューサー,…………,………………
+0000000000000,プロデューサー,"『G.R.A.D.』……
+見送るべきなんだろうな","『G.R.A.D.』……
+Harusnya dilewatkan ya"
+0000000000000,プロデューサー,だけど──……,Tapi──……
+info,produce_events/102500301.json,
+Translator,,

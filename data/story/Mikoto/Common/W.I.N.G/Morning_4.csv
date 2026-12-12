@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──お、美琴
+冷蔵庫におやつあるってさ","──Oh, Mikoto
+Di kulkas ada camilan katanya"
+1025001000410010,美琴,……おやつ……？,……Camilan……?
+0000000000000,プロデューサー,"いつもはづきさんが準備してくれてるんだけど
+美琴、手を付けてないみたいだからさ","Biasanya Hazuki-san yang menyiapkan sih
+Mikoto, kayaknya nggak menyentuhnya sih"
+1025001000410020,美琴,"そうなの？
+ここって本当、変わってる事務所","Begitu ya?
+Di sini benar-benar, agensi aneh"
+select,,"今日は
+ゼリーだ","Hari ini
+jeli"
+select,,"今日は
+アイスだ","Hari ini
+es krim"
+select,,"今日は
+特大エクレアだ","Hari ini
+eclair raksasa"
+1025001000410030,美琴,"いいね
+ちょうど今、食べたかったかも","Bagus ya
+Pas sekarang, ingin makan mungkin"
+1025001000410040,美琴,早速いただいてもいいかな？,Langsung kumakan boleh?
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+1025001000410050,美琴,"アイスか……
+それなら、食べられそうかも","Es krim ya……
+Kalau itu, bisa makan mungkin"
+1025001000410060,美琴,ちょっと見てこようかな,Lihat sebentar yuk
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+1025001000410070,美琴,"うわ……あ、ごめんね
+嫌いではないんだけど","Wah…… ah, maaf ya
+Bukan nggak suka sih"
+1025001000410080,美琴,今はちょっと、いいかな……,"Sekarang agak, nggak usah ya……"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102500100041.json,
+Translator,Pluie,

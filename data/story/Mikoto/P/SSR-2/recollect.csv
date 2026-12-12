@@ -1,0 +1,137 @@
+id,name,text,trans
+2025005010010,美琴,はぁ…………,Hah…………
+2025005010020,美琴,寒…………,Dingin…………
+2025005010030,美琴,…………,…………
+0,テレビの音,"『続いてお天気です
+東京には本格的な冬が到来！』","『Berikutnya cuaca
+Musim dingin sungguhan tiba di Tokyo！』"
+0,テレビの音,『今週も寒い日が続きそうです』──……,『Minggu ini juga sepertinya hari dingin akan berlanjut』──……
+2025005010040,美琴,…………,…………
+0,プロデューサー,"……あれ、美琴？
+もう来てたのか","……Eh, Mikoto？
+Sudah datang ya"
+2025005010050,美琴,"あ……うん
+早く来すぎちゃった？","Ah……iya
+Apa aku datang terlalu awal？"
+0,プロデューサー,いや、大丈夫だよ,"Nggak, nggak apa-apa"
+0,プロデューサー,"寒かっただろ
+温かいコーヒーあるけど、飲むか？","Pasti dingin ya
+Ada kopi hangat, mau minum？"
+2025005010060,美琴,"……いいの？
+じゃあ、頂こうかな","……Boleh？
+Kalau begitu, aku minta ya"
+0,プロデューサー,おう！,Oke！
+0,テレビの音,"『関東では
+雪のちらつく所もあるかもしれません』","『Di Kanto
+ada tempat yang mungkin turun salju tipis』"
+0,テレビの音,『暖かい格好でお出かけください』──……,『Silakan keluar dengan pakaian hangat』──……
+2025005010070,美琴,…………,…………
+2025005010080,美琴,"ありがとう
+……いただきます","Terima kasih
+……Selamat minum"
+0,プロデューサー,ああ、熱いから気を付けてくれ,"Iya, panas jadi hati-hati ya"
+2025005010090,美琴,"……ふー……
+────……","……Fuー……
+────……"
+2025005010100,美琴,──……熱……,──……Panas……
+0,プロデューサー,"はは、やっぱり熱かったか
+少し冷ましてからの方がよさそうだ","Haha, memang panas ya
+Sebaiknya dinginkan sebentar dulu"
+2025005010110,美琴,"……うん
+そうだね","……Iya
+Benar juga"
+2025005010120,美琴,"外、寒かったから
+余計に熱く感じるのかも","Di luar dingin, jadi
+mungkin terasa makin panas"
+2025005010130,美琴,……唇も、冷たくなっていたから,……Bibirku juga jadi dingin
+0,プロデューサー,"そうかもな
+もうすっかり冬って感じだもんな……","Mungkin begitu
+Sudah benar-benar terasa musim dingin ya……"
+2025005010140,美琴,"さっき天気予報でも
+今週、雪が降るかもって","Di ramalan cuaca barusan juga
+minggu ini mungkin turun salju, katanya"
+0,プロデューサー,うわ、そうか……！,"Wah, begitu……！"
+0,プロデューサー,"じゃあもっと厚手のコートも
+出しておかないとか……？","Kalau begitu mantel yang lebih tebal juga
+harus kukeluarkan……？"
+2025005010150,美琴,その方がいいかもね,Sebaiknya begitu mungkin
+2025005010160,美琴,"風邪、引かないようにして
+プロデューサー","Jangan sampai flu ya
+Produser"
+0,プロデューサー,"それはお互い様だぞ
+美琴も気を付けてくれ","Itu sama-sama
+Mikoto juga hati-hati ya"
+0,プロデューサー,"暖かい格好して、
+手洗いうがいもしっかりな！","Pakai pakaian hangat, dan
+cuci tangan serta berkumur dengan benar！"
+2025005010170,美琴,……うん、わかってる,"……Iya, aku paham"
+0,プロデューサー,──あ、でも,"──Ah, tapi"
+0,プロデューサー,"美琴は寒いのは慣れてるのか
+寒い地方の出身だし","Mikoto terbiasa dingin ya
+Karena berasal dari daerah dingin"
+2025005010180,美琴,"…………
+どうかな","…………
+Bagaimana ya"
+2025005010190,美琴,"もう随分帰っていないから
+忘れちゃったかも","Sudah lama sekali aku nggak pulang
+mungkin sudah lupa"
+2025005010200,美琴,どのくらい、寒かったのか,Seberapa dinginnya
+0,プロデューサー,え……,Eh……
+2025005010210,美琴,………………,……………………
+2025005010220,美琴,──ううん、だけど,"──Nggak, tapi"
+2025005010230,美琴,東京の方がずっと寒いよ,Tokyo jauh lebih dingin
+select,,そうなのか,Begitukah
+select,,知らなかった,Aku nggak tahu
+select,,そんなはずない,Nggak mungkin begitu
+0,プロデューサー,"いつか行ってみたいな
+美琴の地元の方にも","Suatu hari aku ingin pergi
+ke kampung halaman Mikoto juga"
+2025005010240,美琴,え……？,Eh……？
+0,プロデューサー,"凱旋ライブって言ったらいいのかな
+できたらいいよな","Live kepulangan, bisa dibilang begitu ya
+Kalau bisa terwujud, bagus ya"
+2025005010250,美琴,……そうだね,……Benar juga
+0,プロデューサー,"その時には俺も比べてみるよ
+どっちが寒いのか","Saat itu aku juga akan membandingkannya
+Mana yang lebih dingin"
+2025005010260,美琴,"うん
+聞かせてね","Iya
+Ceritakan padaku ya"
+2025005010270,美琴,プロデューサーは、どう感じたのか,Produser merasakannya bagaimana
+0,プロデューサー,"まあ確かに、東京も毎年
+寒くはなるけど……","Ya memang, Tokyo juga setiap tahun
+jadi dingin sih……"
+2025005010280,美琴,そうでしょ？,"Begitu, kan？"
+0,プロデューサー,"少し旅行に行ったりするのと
+住んでみるのとでは感じ方も違うだろうしな","Pergi wisata sebentar dan
+tinggal di sana, rasanya juga berbeda ya"
+2025005010290,美琴,……うん,……Iya
+0,プロデューサー,"何にせよ、
+寒くなりすぎないといいよな……！","Apa pun itu,
+semoga nggak jadi terlalu dingin ya……！"
+0,プロデューサー,布団から出づらくなるしさ……,Jadi susah keluar dari futon……
+2025005010300,美琴,"…………
+そうだね……","…………
+Benar juga……"
+2025005010310,美琴,"ちゃんと仕事に来ないとだから
+プロデューサー","Kamu harus datang bekerja dengan benar
+Produser"
+2025005010320,美琴,え……？,Eh……？
+0,プロデューサー,"だって、テレビとかで見ると
+毎年すごいじゃないか","Karena kalau lihat di TV dan sebagainya
+setiap tahun luar biasa, bukan？"
+0,プロデューサー,雪が積もって……！,Saljunya menumpuk……！
+2025005010330,美琴,"……そうだね
+私の地元も、そんな感じ","……Benar juga
+Kampung halamanku juga seperti itu"
+0,プロデューサー,"ああいうの、
+見てるだけで寒そうじゃないか","Yang seperti itu,
+dilihat saja kelihatan dingin, bukan？"
+2025005010340,美琴,"うん
+もちろん、寒くないわけじゃないけど","Iya
+Tentu saja bukan berarti nggak dingin sih"
+2025005010350,美琴,"……私は、東京の方が
+ずっと寒く感じるの","……Bagiku, Tokyo
+terasa jauh lebih dingin"
+info,produce_events/202500501.json,
+Translator,Ruru,

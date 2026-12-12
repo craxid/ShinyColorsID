@@ -1,0 +1,66 @@
+id,name,text,trans
+1025005010010,off,"私が自分を自覚してから
+初めて見たのは黒だった","Sejak aku sadar diri
+pertama kulihat hitam"
+1025005010020,off,自分の姿さえ塗り潰すくらいの、黒,Hitam yang sampai menutupi sosokku sendiri
+1025005010030,off,"ここはどこで
+私は──何者なんだろうか","Di mana ini dan
+aku──siapa ya"
+1025005010040,off,"何もわからないまま
+私は生まれた","Tanpa tahu apa-apa
+aku lahir"
+1025005010050,美琴,……朝,……Pagi
+1025005010060,美琴,今日のスケジュール────,Jadwal hari ini────
+1025005010070,美琴,…………,………………
+1025005010080,美琴,…………真っ白,………………Putih kosong
+1025005010090,美琴,雨……,Hujan……
+1025005010100,美琴,傘……どこに置いたかな,Payung…… kutaruh di mana ya
+1025005010110,美琴,…………いいか,………………Nggak apa-apa deh
+0000000000000,スタッフ,おはようございます！,Selamat pagi!
+1025005010120,美琴,あ……おはようございます,Ah…… selamat pagi
+0000000000000,スタッフ,"早いですね
+今日も緋田さんが一番乗りですよ","Pagi ya
+Hari ini juga Aketa-san yang pertama lho"
+1025005010130,美琴,あなたも早いね,Kamu juga pagi ya
+0000000000000,スタッフ,"あはは
+私はこれが仕事ですからね","Ahaha
+Saya ini pekerjaan sih ya"
+1025005010140,美琴,……そっか,……Begitu ya
+0000000000000,スタッフ,あ、引き止めてしまってすみません！,"Ah, maaf menahanmu!"
+0000000000000,スタッフ,練習、頑張ってください！,"Latihannya, semangat ya!"
+1025005010150,美琴,……うん,……Iya
+1025005010160,美琴,…………,………………
+1025005010170,美琴,今のステップ……ぎこちなかった,Langkah barusan…… kaku
+1025005010180,美琴,もう一度──,Sekali lagi──
+0000000000000,スタッフ,緋田さーん,Aketa-saan
+1025005010190,美琴,────……,────……
+0000000000000,スタッフ,"すみませーん
+そろそろレッスン室を閉めるお時間なので……","Maaf ya
+Sebentar lagi waktu menutup ruang les jadi……"
+1025005010200,美琴,──あ,──Ah
+1025005010210,美琴,"ごめん
+気づいてなかった","Maaf
+Nggak sadar"
+0000000000000,スタッフ,すごく集中されてましたね,Sangat fokus ya
+0000000000000,スタッフ,見惚れちゃうくらい素敵なダンスでしたよ！,Menari yang indah sampai terpesona lho!
+1025005010220,美琴,……ありがとう,……Makasih
+1025005010230,美琴,"すぐに出るから
+少しだけ待っていてもらってもいい？","Segera keluar sih
+boleh tunggu sebentar?"
+0000000000000,スタッフ,あ、ゆっくりで構いませんよ！,"Ah, santai nggak apa-apa lho!"
+0000000000000,スタッフ,しっかりクールダウンしてください,Pendinginan dengan benar ya
+1025005010240,美琴,"……それじゃあ
+お言葉に甘えてさせてもらおうかな","……Kalau begitu
+kuturuti kata-katamu ya"
+0000000000000,マネージャー,"『ごめん、美琴
+差し込みでルカの仕事が決まったんだ』","『Maaf, Mikoto
+kerja Luca mendadak diputuskan』"
+0000000000000,マネージャー,"『ルカ
+明日のレッスンに参加できなさそう』","『Luca
+les besok kayaknya nggak bisa ikut』"
+1025005010250,美琴,…………また,………………Lagi
+1025005010260,美琴,『了解』,『Paham』
+1025005010270,美琴,…………仕事,………………Kerja
+1025005010280,美琴,最後に仕事をしたのって──いつだっけ,Terakhir kerja itu──kapan ya
+info,produce_events/102500501.json,
+Translator,pygoscelis,

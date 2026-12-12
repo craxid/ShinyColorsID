@@ -1,0 +1,136 @@
+id,name,text,trans
+0000000000000,プロデューサー,……暑くなる前に……って思ったけど,"……Sebelum jadi panas……pikirku, tapi"
+0000000000000,プロデューサー,もうだいぶ日差し、強いな……,Sinar mataharinya sudah cukup kuat ya……
+2025008010010,美琴,────プロデューサー？,────Produser？
+0000000000000,プロデューサー,え……？,Eh……？
+2025008010020,美琴,"ずいぶん早い出勤じゃない？
+どうしたの？","Kamu berangkat kerja sangat awal, bukan？
+Ada apa？"
+0000000000000,プロデューサー,美琴……！,Mikoto……！
+0000000000000,プロデューサー,"おはよう
+早く目が覚めたからさ","Selamat pagi
+Karena aku bangun lebih awal"
+0000000000000,プロデューサー,"暑くなる前に事務所に行って
+事務仕事でも片付けようかと……","Sebelum jadi panas pergi ke kantor
+dan menyelesaikan pekerjaan administrasi……"
+2025008010030,美琴,そうなんだ,Begitu ya
+0000000000000,プロデューサー,"美琴こそどうしたんだ？
+こんな時間に","Mikoto sendiri ada apa？
+Di jam seperti ini"
+0000000000000,プロデューサー,朝からレッスン、入れてたか？,Apa kamu memasukkan latihan dari pagi？
+2025008010040,美琴,"ううん
+今、切り上げてきたところなの","Nggak
+Aku baru saja selesai sekarang"
+0000000000000,プロデューサー,え……！,Eh……！
+2025008010050,美琴,昨日は夜にレッスン室取ってたから,Kemarin aku memesan ruang latihan di malam hari
+2025008010060,美琴,"どうしても気になる振りがあって……
+気付いたらこの時間だったの","Ada gerakan yang sangat mengganjal……
+Tanpa sadar sudah jam segini"
+0000000000000,プロデューサー,そうだったのか……,Begitu ya……
+2025008010070,美琴,"最近は暑いし
+夜から朝の方が、集中しやすくて","Belakangan ini panas, dan
+dari malam sampai pagi lebih mudah berkonsentrasi"
+0000000000000,プロデューサー,"ま、まあ
+それはそうかもしれないけど……","Y-ya
+Itu mungkin benar, tapi……"
+2025008010080,美琴,"それで、帰る前に
+コンビニに寄っていこうと思ったんだけど","Lalu, sebelum pulang
+aku berniat mampir ke minimarket, tapi"
+2025008010090,美琴,まさかプロデューサーに会うとは思わなかったな,Nggak menyangka akan bertemu Produser
+0000000000000,プロデューサー,"それはこっちのセリフだよ
+まさか美琴が今帰りだとは……","Itu kalimatku
+Nggak menyangka Mikoto baru pulang sekarang……"
+2025008010100,美琴,"……うん
+そうだよね","……Iya
+Benar juga ya"
+0000000000000,プロデューサー,────はは……,────Haha……
+select,,眩しいな,Silau ya
+select,,眠くないのか,Nggak ngantuk？
+select,,何を買うんだ？,Mau beli apa？
+2025008010110,美琴,え……？,Eh……？
+0000000000000,プロデューサー,"ほら、だいぶ日差し
+強くなってきただろ？","Itu, sinar mataharinya sudah
+cukup kuat, kan？"
+2025008010120,美琴,"……うん
+眩しいけど……","……Iya
+Silau sih……"
+2025008010130,美琴,……綺麗な空……,……Langit yang indah……
+0000000000000,プロデューサー,………………,……………………
+2025008010140,美琴,"いい天気だからとか、さっきまで室内にいたから
+っていうのもあると思うけど","Mungkin karena cuacanya bagus, atau karena barusan di dalam ruangan
+itu juga ada, pikirku, tapi"
+2025008010150,美琴,"一晩かけて振りがクリアにできたと思うから
+……余計にそう見えるのかもしれないね","Karena semalaman aku berhasil menguasai gerakannya dengan jelas
+……Mungkin jadi terlihat lebih begitu"
+0000000000000,プロデューサー,ああ、そうだな,"Iya, benar juga"
+0000000000000,プロデューサー,"そういう日の空は、特に眩しく感じるの
+わかる気がするよ","Langit di hari seperti itu terasa sangat menyilaukan
+aku merasa paham"
+2025008010160,美琴,……,……
+2025008010170,美琴,"……そう
+プロデューサーも、わかるんだ","……Begitu
+Produser juga paham ya"
+0000000000000,プロデューサー,…………,…………
+0000000000000,プロデューサー,……眩しいな,……Silau ya
+2025008010180,美琴,"ううん、今は
+むしろ目が冴えているくらい","Nggak, sekarang
+justru mataku terasa segar"
+0000000000000,プロデューサー,"はは……
+まあ、こんな日差しの中じゃなあ","Haha……
+Ya, di bawah sinar matahari seperti ini ya"
+2025008010190,美琴,……そうだね,……Benar juga
+2025008010200,美琴,"ごめんね、事務所に行くところだったのに
+足止めしちゃって","Maaf ya, padahal kamu mau pergi ke kantor
+aku malah menghentikanmu"
+0000000000000,プロデューサー,いや、いいんだ,"Nggak, nggak apa-apa"
+0000000000000,プロデューサー,"たまたま早く目が覚めたから
+早く来ただけだし","Kebetulan bangun lebih awal
+jadi datang lebih awal saja"
+2025008010210,美琴,……そう,……Begitu
+0000000000000,プロデューサー,"というか、こちらこそすまん
+美琴、疲れてるよな","Atau lebih tepatnya, aku yang minta maaf
+Mikoto capek, kan"
+0000000000000,プロデューサー,"昼夜逆転するの、あまり良くないかもしれないけど
+早く戻って休める時に少しでも休んでくれ","Membalik siang dan malam mungkin nggak terlalu baik, tapi
+cepat pulang dan istirahatlah sebisa mungkin saat bisa"
+2025008010220,美琴,……うん、ありがとう,"……Iya, terima kasih"
+0000000000000,プロデューサー,"それじゃあ、えっと……
+お疲れ、おやすみだな","Kalau begitu, eh……
+Kerja bagus, selamat tidur ya"
+2025008010230,美琴,…………！,…………！
+2025008010240,美琴,"……さっきはおはようって言ってたのに
+なんだかおかしいね","……Padahal barusan kamu bilang selamat pagi
+agak aneh ya"
+0000000000000,プロデューサー,コンビニ、寄っていくんだろ？,"Kamu mau mampir ke minimarket, kan？"
+2025008010250,美琴,"ああ……うん
+そうなの","Ah……iya
+Begitu"
+2025008010260,美琴,"家に何もないから……水と
+少し、何か食べる物も買おうかなって","Di rumah nggak ada apa-apa……air dan
+sedikit makanan, mau kubeli"
+0000000000000,プロデューサー,"そうか
+じゃあ、一緒に行ってもいいか？　コンビニ","Begitu ya
+Kalau begitu, boleh pergi bersama？ Ke minimarket"
+2025008010270,美琴,"え？　うん
+それはいいけど……","Eh？ Iya
+Itu boleh sih……"
+2025008010271,美琴,"いいの？　プロデューサー
+事務所に行かなくて","Nggak apa-apa？ Produser
+Nggak pergi ke kantor"
+0000000000000,プロデューサー,"ああ、特に急ぎの用事があるわけでもないんだ
+それに、まだ何も食べてないしさ","Iya, nggak ada urusan mendesak khusus
+Lagi pula aku juga belum makan apa-apa"
+2025008010280,美琴,"そうなんだ
+じゃあ、行こう","Begitu ya
+Kalau begitu, ayo pergi"
+2025008010290,美琴,"これから動くなら
+しっかり食べないと、プロデューサー","Kalau mau bergerak setelah ini
+kamu harus makan dengan benar, Produser"
+0000000000000,プロデューサー,"美琴も、動いた分
+しっかり補給しないとだぞ","Mikoto juga, sebanyak yang sudah bergerak
+harus mengisi ulang dengan benar"
+2025008010300,美琴,"…………
+そうだね","…………
+Benar juga"
+info,produce_events/202500801.json,
+Translator,pygoscelis,

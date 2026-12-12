@@ -1,0 +1,21 @@
+id,name,text,trans
+6025004030010,美琴,……プロデューサー、見ている？,"……Produser, lihat?"
+0000000000000,プロデューサー,ああ、ずっと見てるよ,"Iya, terus kulihat lho"
+0000000000000,プロデューサー,"楽しそうだな、美琴
+こっちまで楽しくなるよ","Kelihatan menyenangkan ya, Mikoto
+Sampai sini ikut menyenangkan lho"
+6025004030020,美琴,そうなんだ……よかった,Begitu ya…… syukurlah
+0000000000000,プロデューサー,"ん？　自分でわからないのか？
+楽しんでるって","Hm? Sendiri nggak tahu?
+Menikmati itu"
+6025004030030,美琴,"最初は楽しんでるってわかっていたけど……
+途中からは考えてもいないの","Awalnya tahu menikmati sih……
+di tengah nggak kupikirkan"
+6025004030040,美琴,何も考えられないくらい、楽しいんだと思う……,"Sampai nggak bisa mikir apa-apa, menyenangkan menurutku……"
+0000000000000,プロデューサー,"はは、そんなこと言っていたな
+実現できたわけだ","Haha, bilang begitu ya
+Terwujud rupanya"
+6025004030050,美琴,……うん、でもまだ終わっていないから,"……Iya, tapi belum berakhir sih"
+6025004030060,美琴,まだまだ……楽しんでくるね,Masih…… akan kunikmati ya
+info,produce_events/602500403.json,
+Translator,pygoscelis,

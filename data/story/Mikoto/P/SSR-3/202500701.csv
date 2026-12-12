@@ -1,0 +1,135 @@
+id,name,text,trans
+2025007010010,美琴,…………,…………
+2025007010020,美琴,……,……
+0000000000000,役者,──見つけた！,──Ketemu！
+0000000000000,役者,もう逃げられませんよ,Anda sudah nggak bisa kabur
+2025007010030,美琴,………………,……………………
+2025007010040,美琴,……そうみたいだね,……Sepertinya begitu ya
+0000000000000,役者,"どんなに遠くへ行っても
+アナタのした事は消えません","Sejauh apa pun Anda pergi
+perbuatan Anda nggak akan hilang"
+2025007010050,美琴,…………,…………
+0000000000000,役者,"どこまで逃げても
+自分自身からは、逃げられないんです","Sejauh apa pun kabur
+dari diri sendiri, Anda nggak bisa kabur"
+0000000000000,役者,──────絶対に,──────Sungguh
+2025007010060,美琴,"…………
+……そうかもね","…………
+……Mungkin begitu ya"
+0000000000000,プロデューサー,"──お疲れ、美琴
+体調、大丈夫そうか？","──Kerja bagus, Mikoto
+Kondisimu nggak apa-apa？"
+0000000000000,プロデューサー,深夜の撮影、大変だったよな,Syuting tengah malam berat ya
+2025007010070,美琴,ううん、平気,"Nggak, nggak apa-apa"
+2025007010080,美琴,"この時間、
+いつもだったらまだ練習しているくらいだから","Jam segini,
+biasanya aku masih berlatih"
+0000000000000,プロデューサー,"…………
+それもそうか","…………
+Itu juga benar ya"
+2025007010090,美琴,"でも、演技のお仕事なんて
+今までにあまり無かったから……","Tapi pekerjaan akting
+sampai sekarang nggak banyak, jadi……"
+2025007010100,美琴,ちゃんとできていたらいいんだけど,Semoga aku melakukannya dengan benar
+0000000000000,プロデューサー,そうだよな,Benar juga ya
+0000000000000,プロデューサー,"犯人役でゲスト出演ってオファーが来たときは
+どうしようかと思ったけど","Saat tawaran tampil sebagai bintang tamu peran pelaku datang
+aku bingung harus bagaimana, tapi"
+0000000000000,プロデューサー,"良い役どころだったよな
+ただの悪い奴って訳じゃなくてさ──……","Perannya bagus ya
+Bukan sekadar orang jahat──……"
+2025007010110,美琴,…………,…………
+2025007010120,美琴,"……プロデューサーは、
+わかったんだ","……Produser
+paham ya"
+0000000000000,プロデューサー,え？,Eh？
+2025007010130,美琴,……すごいね,……Hebat ya
+0000000000000,プロデューサー,いや、すごいのは美琴だよ,"Nggak, yang hebat Mikoto"
+0000000000000,プロデューサー,"役の雰囲気が、よく表現できてたと思うぞ！
+それは、素人目にもばっちり","Suasana perannya terekspresikan dengan baik menurutku！
+Itu jelas bahkan di mata amatir"
+2025007010140,美琴,…………,…………
+0000000000000,プロデューサー,"美琴を侮ってたわけでは決して無いけど
+それでも","Bukan berarti aku meremehkan Mikoto, tapi
+meski begitu"
+0000000000000,プロデューサー,予想より、さらに良かったよ,Lebih bagus dari perkiraanku
+2025007010150,美琴,…………そうかな,…………Begitukah
+2025007010160,美琴,………………,……………………
+2025007010170,美琴,どうしてこの役、私に来たんだろう,Kenapa peran ini datang padaku ya
+0000000000000,プロデューサー,え──……,Eh──……
+select,,"役に合っていたから
+じゃないか","Mungkin karena
+cocok dengan perannya？"
+select,,話題性があるからかな,"Karena ada nilai
+beritanya mungkin"
+select,,どうしてだろうな,Kenapa ya
+2025007010180,美琴,私が？,Aku？
+2025007010190,美琴,"…………
+何か事件でも起こしそうってこと？","…………
+Maksudnya aku kelihatan akan membuat kasus？"
+0000000000000,プロデューサー,"はは、違うよ
+そうじゃなくて","Haha, bukan
+Bukan begitu"
+0000000000000,プロデューサー,"さっきも言ったけど、今回の役、
+ただの悪い奴って訳じゃなくてさ","Barusan juga kubilang, peran kali ini
+bukan sekadar orang jahat"
+0000000000000,プロデューサー,"そうなってしまった理由……
+そうせざるを得なかった理由みたいなのがあっただろ","Alasan dia jadi begitu……
+alasan dia terpaksa melakukannya, ada, kan"
+2025007010200,美琴,…………,…………
+0000000000000,プロデューサー,"そういう……
+ちょっと哀しい感じって言ったらいいのかな","Seperti itu……
+sedikit menyedihkan, bisa dibilang begitu ya"
+0000000000000,プロデューサー,そういう雰囲気が、上手く出せていたと思うよ,Suasana seperti itu berhasil kamu keluarkan dengan baik menurutku
+2025007010210,美琴,……そっか,……Begitu ya
+2025007010220,美琴,…………そうなんだ,…………Begitu rupanya
+2025007010230,美琴,…………？,…………？
+0000000000000,プロデューサー,"美琴は今まであまり
+演技の仕事はしてこなかっただろ？","Mikoto sampai sekarang nggak banyak
+melakukan pekerjaan akting, kan？"
+0000000000000,プロデューサー,"それがいきなり犯人役でゲスト出演って
+それだけで話題になりそうだし","Itu tiba-tiba tampil sebagai bintang tamu peran pelaku
+itu saja sepertinya akan jadi bahan pembicaraan"
+0000000000000,プロデューサー,"そういう役に選んでもらえるくらい
+シーズの名前も広まってきているってことかな","Bisa dipilih untuk peran seperti itu
+berarti nama SHHis juga makin menyebar ya"
+2025007010240,美琴,…………そっか,…………Begitu ya
+0000000000000,プロデューサー,"何にせよ、良い事だと思う
+新しい経験を積むこともできたし……","Apa pun itu, menurutku hal baik
+Kamu juga bisa menambah pengalaman baru……"
+2025007010250,美琴,"……うん
+そうだね","……Iya
+Benar juga"
+2025007010260,美琴,"撮った後にも、私を使ってよかったって
+思ってもらえていたらいいけど","Setelah syuting pun, semoga mereka berpikir
+syukurlah memakai aku"
+0000000000000,プロデューサー,"それなら大丈夫だよ
+先方も役のイメージ通りだったって言ってたぞ","Kalau itu nggak apa-apa
+Pihak sana juga bilang sesuai citra perannya"
+0000000000000,プロデューサー,"元々の雰囲気も合ってたけど、やっぱり
+ステージで磨いた表現力があるって──……","Suasana aslimu juga cocok, tapi memang
+daya ekspresi yang diasah di panggung ada, katanya──……"
+2025007010270,美琴,………………,……………………
+2025007010280,美琴,…………表現力、か……,…………Daya ekspresi ya……
+0000000000000,プロデューサー,美琴はどうしてだと思うんだ？,Mikoto menurutmu kenapa？
+2025007010290,美琴,"え……私？
+うーん……","Eh……aku？
+Hmm……"
+2025007010300,美琴,"どうしてだろう
+演技って、あまりしたことが無かったし","Kenapa ya
+Akting nggak banyak kulakukan"
+2025007010310,美琴,"役のビジュアル的なイメージとか
+雰囲気に近かったのかな","Citra visual perannya atau
+suasananya dekat mungkin"
+0000000000000,プロデューサー,ああ、それもあるかもしれないな,"Iya, itu juga mungkin ya"
+2025007010320,美琴,…………だけど,…………Tapi
+2025007010330,美琴,"自分の演じた役のセリフよりも、
+言われたセリフの方がなんだか心に残っているの","Daripada dialog peran yang kumainkan,
+dialog yang dikatakan padaku entah kenapa lebih membekas di hati"
+0000000000000,プロデューサー,お、どのセリフだ？,"Oh, dialog yang mana？"
+2025007010340,美琴,………………,……………………
+2025007010350,美琴,"『どこまで逃げても
+自分自身からは、逃げられないんです』って","『Sejauh apa pun kabur
+dari diri sendiri, Anda nggak bisa kabur』 begitu"
+info,produce_events/202500701.json,
+Translator,pygoscelis,

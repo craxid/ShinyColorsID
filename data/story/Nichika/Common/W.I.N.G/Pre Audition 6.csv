@@ -1,0 +1,28 @@
+id,name,text,trans
+4024001000230010,にちか,"────
+ステージだ…………","────
+Panggung…………."
+0000000000000,プロデューサー,"────うん
+ステージだ","────Iya.
+Panggung."
+select,,"いつもと同じ、
+ステージだ","Sama seperti biasanya,
+panggung."
+select,,……広いな,……Luas ya.
+select,,頑張ろう,Ayo berusaha.
+4024001000230020,にちか,"…………ですね
+いつもと同じ…………これからも","…………Ya.
+Sama seperti biasanya…………mulai sekarang juga."
+0000000000000,プロデューサー,"（……そうだ
+これからもステージの上だよ、にちかの時間は────）","(……Betul.
+Mulai sekarang juga di atas panggung lho, waktu Nichika────.)"
+4024001000230030,にちか,"なんか、知ってます
+プロデューサーさんがそう言うってこと","Entah kenapa, tahu.
+Produser-san akan bilang begitu."
+0000000000000,プロデューサー,（うん、落ち着いてるな）,"(Iya, tenang ya.)"
+4024001000230040,にちか,"…………それしかないです
+今日も……これからも","…………Hanya itu.
+Hari ini juga……mulai sekarang juga."
+0000000000000,プロデューサー,（うん……これからだって応援してるよ）,(Iya……mulai sekarang juga mendukung lho.)
+info,produce_communication_cheers/402400100023.json,
+Translator,Ruru,

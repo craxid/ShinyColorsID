@@ -1,0 +1,97 @@
+id,name,text,trans
+0000000000000,プロデューサー,…………あっ,…………Ah
+0000000000000,プロデューサー,まずい、もうこんな時間か……！,"Gawat, sudah jam segini……！"
+2025007110010,犯人,…………,…………
+2025007110020,犯人,……,……
+0000000000000,刑事,──見つけた！,──Ketemu！
+0000000000000,刑事,もう逃げられませんよ,Anda sudah nggak bisa kabur
+2025007110030,犯人,………………,……………………
+2025007110040,犯人,……そうみたいだね,……Sepertinya begitu ya
+0000000000000,刑事,"どんなに遠くへ行っても
+アナタのした事は消えません","Sejauh apa pun Anda pergi
+perbuatan Anda nggak akan hilang"
+2025007110050,犯人,…………,…………
+0000000000000,刑事,"どこまで逃げても
+自分自身からは、逃げられないんです","Sejauh apa pun kabur
+dari diri sendiri, Anda nggak bisa kabur"
+0000000000000,刑事,──────絶対に,──────Sungguh
+2025007110060,犯人,"…………
+……そうかもね","…………
+……Mungkin begitu ya"
+2025007110070,犯人,"……ありがとう
+捕まえてくれて","……Terima kasih
+sudah menangkapku"
+0000000000000,刑事,え──……,Eh──……
+0000000000000,プロデューサー,……………………,…………………………
+0000000000000,プロデューサー,────……,────……
+2025007110080,美琴,『────もしもし、プロデューサー？』,"『────Halo, Produser？』"
+0000000000000,プロデューサー,"ああ、美琴
+すまん、今大丈夫か？","Iya, Mikoto
+Maaf, sekarang nggak apa-apa？"
+2025007110090,美琴,『うん、どうしたの？』,"『Iya, ada apa？』"
+0000000000000,プロデューサー,今、あのドラマが放送されたからさ──……,"Sekarang drama itu ditayangkan, jadi──……"
+2025007110100,美琴,"あ……、そっか
+今日だったよね","Ah……, begitu ya
+Hari ini ya"
+2025007110110,美琴,"まだ見れていなくて……
+今、タクシーなの","Aku belum menontonnya……
+Sekarang aku di taksi"
+2025007110120,美琴,後でチェックするつもり,Nanti akan kuperiksa
+0000000000000,プロデューサー,『そうか』,『Begitu ya』
+0000000000000,プロデューサー,"『……美琴、気にしてたみたいだからさ
+ドラマの演技のこと』","『……Mikoto sepertinya kepikiran
+soal akting drama itu』"
+2025007110130,美琴,……それで、わざわざ連絡してくれたの？,……Makanya kamu sengaja menghubungiku？
+0000000000000,プロデューサー,『ああ、うん』,"『Ah, iya』"
+0000000000000,プロデューサー,"『放送を見て、
+やっぱり良かったと思ったから』","『Setelah menonton tayangannya,
+aku tetap berpikir itu bagus』"
+0000000000000,プロデューサー,"『すごく印象に残る役になってたよ
+……それを、伝えておこうと思って』","『Jadi peran yang sangat membekas
+……Itu ingin kusampaikan』"
+2025007110140,美琴,"……そう
+ありがとう","……Begitu
+Terima kasih"
+0000000000000,プロデューサー,────……美琴はさ,────……Mikoto
+0000000000000,プロデューサー,撮影の時、どんなことを考えていたんだ？,"Saat syuting, apa yang kamu pikirkan？"
+2025007110150,美琴,『え……？』,『Eh……？』
+0000000000000,プロデューサー,"この役のこと
+どう表現しようって考えてたのかなって","Soal peran ini
+bagaimana mengekspresikannya, kamu memikirkannya ya"
+2025007110160,美琴,『…………』,『…………』
+2025007110170,美琴,"『……どうだろう
+あまり……よくわからなくて』","『……Bagaimana ya
+Nggak terlalu……paham』"
+2025007110180,美琴,"『役の……その人が
+どういう気持ちなのかとか、どういう人なのかとか』","『Perannya……orang itu
+perasaannya bagaimana, orang seperti apa』"
+2025007110190,美琴,『……わからなくて』,『……Aku nggak paham』
+0000000000000,プロデューサー,………………,……………………
+2025007110200,美琴,"『だけど、プロデューサーには
+わかっていたみたいだから』","『Tapi Produser
+sepertinya paham』"
+0000000000000,プロデューサー,……？,……？
+2025007110210,美琴,"『撮影の後、言っていたでしょ？
+ただの悪い奴って訳じゃなくて……って』","『Setelah syuting, kamu bilang, kan？
+Bukan sekadar orang jahat……begitu』"
+0000000000000,プロデューサー,"あ……ああ
+確かに、言ったような……","Ah……iya
+Memang, sepertinya kubilang……"
+2025007110220,美琴,"『だから、すごいなって
+思っていたの』","『Makanya kupikir
+hebat』"
+2025007110230,美琴,『プロデューサーは、わかるんだって』,『Produser paham ya』
+2025007110240,美琴,……ねえ、プロデューサーは,"……Hei, Produser"
+2025007110250,美琴,私のことも、わかるの？,"Soalku juga, apa kamu paham？"
+0000000000000,プロデューサー,『………………』,『……………………』
+2025007110260,美琴,あ、でも──……,"Ah, tapi──……"
+2025007110270,美琴,"もう逃げられないっていうところは
+一緒かもしれないと思ったかな","Bagian sudah nggak bisa kabur itu
+mungkin sama, pikirku"
+0000000000000,プロデューサー,『え──……』,『Eh──……』
+2025007110280,美琴,"逃げられる場所なんて無いから
+私にも","Tempat untuk kabur nggak ada
+bagiku juga"
+2025007110290,美琴,どんなに遠くへ行っても,Sejauh apa pun pergi
+info,produce_events/202500711.json,
+Translator,pygoscelis,

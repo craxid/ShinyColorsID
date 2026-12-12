@@ -1,0 +1,42 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,Haha…… memang ya
+7901001080010,はづき,"……不参加って連絡が来たとき、
+聞き間違いかと思いました",Begitu ya…… nggak bisa ikut ya
+7901001080020,はづき,"私には、どうして彼女が参加できないのか
+ちっともわかりません……！","……Waktu dapat kabar tidak ikut,
+saya kira salah dengar"
+7902001080010,社長,"その気持ちはわかるが……これが結果なんだ
+受け入れるより他にあるまい","Saya sama sekali tidak paham
+kenapa dia tidak bisa ikut……!"
+7901001080030,はづき,"……私、きっとあの子のファンだったんですね
+だからこの結果が、悔しくてたまらないんです……","……Saya, pasti penggemar anak itu ya
+Makanya hasil ini, menyebalkan banget……"
+0000000000000,プロデューサー,"俺もです。彼女のプロデューサーである俺自身が、
+誰よりも彼女のファンでしたから","Saya juga. Saya produsernya,
+lebih dari siapa pun penggemarnya sih"
+0000000000000,プロデューサー,"……社長
+俺、彼女に会いに行ってきます","……Presiden
+Saya akan menemuinya"
+7902001080020,社長,ああ、そうするといい,"Iya, lakukan begitu"
+0000000000000,プロデューサー,…………美琴,………………Mikoto
+7025001080010,美琴,"うん、ごめんね
+プロデューサー","Iya, maaf ya
+Produser"
+0000000000000,プロデューサー,なんで──……,Kenapa──……
+7025001080020,美琴,"『W.I.N.G.』出場、
+できなかったんでしょ？","Ikut 『W.I.N.G.』,
+nggak bisa kan?"
+0000000000000,プロデューサー,"……ああ
+本当に残念だし、納得いかないよ","……Iya
+Benar-benar sayang dan, nggak terima lho"
+7025001080030,美琴,だけど、これが結果だから,"Tapi, ini hasilnya sih"
+0000000000000,プロデューサー,………………,…………………………
+7025001080040,美琴,一番悔しいのは……,Yang paling menyebalkan……
+7025001080050,美琴,"私が今のこの気持ちに、
+慣れてしまっている気がすること","Aku perasaan sekarang ini,
+terbiasa rasanya"
+7025001080060,美琴,"……プロデューサーは、
+私みたいにならないといいな","……Produser,
+semoga nggak jadi seperti aku ya"
+info,produce_events/702500108.json,
+Translator,Pluie,

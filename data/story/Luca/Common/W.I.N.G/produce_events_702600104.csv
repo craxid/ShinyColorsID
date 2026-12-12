@@ -1,0 +1,36 @@
+id,name,text,trans
+7901001040010,はづき,"残念ですね……。一次審査を突破できたんですし、
+この調子で、と思ったんですけど","Sayang ya……. Padahal penilaian pertama bisa ditembus,
+saya kira akan terus begini"
+7901001040020,はづき,現実は、なかなか厳しいですね……,Kenyataan memang keras ya……
+7026001040030,社長,………………,……………………
+0000000000000,プロデューサー,"……まだまだ先にも行けたと思うんです
+俺にもっと力があれば……","……Saya rasa kami masih bisa melangkah lebih jauh
+Kalau saja saya punya lebih banyak kemampuan……"
+7026001040040,社長,"力が足りないのなら、
+これから成長していけばいいだけのことだ","Kalau kemampuanmu kurang,
+tinggal tumbuh mulai sekarang saja"
+0000000000000,プロデューサー,"……そうですね
+彼女に、会いに行ってきます","……Betul juga
+Saya akan menemuinya"
+7902001040040,社長,ああ、行ってこい,"Iya, pergilah"
+0000000000000,プロデューサー,──二次審査、通過できなかった,"──Penilaian kedua, tidak lolos"
+7026001040060,ルカ,…………,…………
+7026001040070,ルカ,"ここで……
+終わりか……","Di sini……
+berakhir ya……"
+0000000000000,プロデューサー,"ああ……
+悔しいけどルカの『W.I.N.G.』は……","Iya……
+Menyebalkan sih tapi 『W.I.N.G.』 Luca……"
+7026001040080,ルカ,何やってんだ……,Apa yang kulakukan……
+0000000000000,プロデューサー,"でも、これで全てが終わるわけじゃない
+アイドルとしてはまだまだこれからだ","Tapi, bukan berarti semuanya berakhir dengan ini
+Sebagai idol masih panjang ke depannya"
+0000000000000,プロデューサー,また出直そう……一緒に,Mari mulai lagi…… bersama
+7026001040090,ルカ,一緒に…………？,Bersama…………?
+7026001040100,ルカ,"…………
+……もういい","………………
+……Sudah cukup"
+7026001040110,ルカ,もう、いい……,"Sudah, cukup……"
+info,produce_events/702600104.json,
+Translator,Burbur,

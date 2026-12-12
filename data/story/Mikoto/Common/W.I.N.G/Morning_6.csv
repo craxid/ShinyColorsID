@@ -1,0 +1,41 @@
+id,name,text,trans
+0000000000000,プロデューサー,"あれ、美琴
+何してるんだ？","Eh, Mikoto
+lagi apa?"
+1025001000610010,美琴,"他のアイドルの子のステージ映像
+見ておこうかと思って","Video panggung anak idol lain
+kupikir lihat dulu"
+1025001000610020,美琴,"ここのテレビ使って
+見ていってもいい？","Pakai TV di sini
+boleh lihat?"
+0000000000000,プロデューサー,なるほどな……,Begitu ya……
+select,,"じゃあ
+一緒に見ようかな","Kalau begitu
+nonton bareng yuk"
+select,,"ゆっくり見ていて
+いいぞ","Santai lihat
+boleh lho"
+select,,"すまん
+今度でもいいか","Maaf
+lain kali boleh?"
+1025001000610030,美琴,"え……私はいいけど、
+仕事はいいの？","Eh…… aku boleh sih,
+kerja nggak apa-apa?"
+0000000000000,プロデューサー,ああ、これも仕事のうちだよ！,"Iya, ini juga bagian kerja lho!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+1025001000610040,美琴,"本当？　よかった
+ありがとう","Beneran? Syukurlah
+makasih"
+1025001000610050,美琴,"見なきゃと思っていたのが
+たくさんあったから","Yang harus kutonton
+banyak sih"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+0000000000000,プロデューサー,"今日は来客がある予定でさ
+少し掃除しておかないとなんだ","Hari ini ada tamu jadwalnya dan
+sedikit membersihkan harus"
+1025001000610060,美琴,"……そう
+残念、じゃあまた今度ね","……Begitu
+Sayang, kalau begitu lain kali ya"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102500100061.json,
+Translator,Pluie,

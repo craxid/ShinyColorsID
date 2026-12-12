@@ -1,0 +1,81 @@
+id,name,text,trans
+0000000000000,カメラマン,"……うん、いい感じに撮れたよ美琴ちゃん
+お疲れ様","……Iya, hasil fotonya bagus Mikoto-chan
+Kerja bagus"
+0000000000000,カメラマン,"休憩後にメイク整えて、
+チェック後再開ね","Setelah istirahat rapikan makeup,
+dan setelah cek kita lanjutkan ya"
+0000000000000,スタッフ,"はい、了解でーす
+緋田さんありがとうございましたー！","Baik, pahamー
+Aketa-san terima kasihー！"
+0000000000000,スタッフ,10分間休憩入りまーす！,Istirahat 10 menitー！
+0000000000000,プロデューサー,お疲れ様、美琴,"Kerja bagus, Mikoto"
+2025009110010,美琴,うん……,Iya……
+2025009110020,美琴,"……なんだか偶然だね
+人魚姫をモチーフにした撮影なんて","……Entah kenapa kebetulan ya
+Pemotretan bermotif putri duyung"
+0000000000000,プロデューサー,"はは、そうだな、
+すごいタイミングだと思ったよ","Haha, benar juga,
+waktunya luar biasa, pikirku"
+2025009110030,美琴,……ねぇ、プロデューサー,"……Hei, Produser"
+2025009110040,美琴,"……あれから少し、
+人魚姫について考えてみたの","……Sejak itu sedikit,
+aku memikirkan soal putri duyung"
+2025009110050,美琴,"────私にとっての
+魚は観客で、海はステージ","────Bagiku
+ikan adalah penonton, dan laut adalah panggung"
+0000000000000,プロデューサー,……うん,……Iya
+2025009110060,美琴,"……そうしたら、
+王子様はなんだと思う？","……Kalau begitu,
+pangeran menurutmu apa？"
+0000000000000,プロデューサー,王子様……？,Pangeran……？
+2025009110070,美琴,"うん
+人魚姫にとって……私にとって、一番欲しかったもの","Iya
+Bagi putri duyung……bagiku, hal yang paling kuinginkan"
+0000000000000,プロデューサー,美琴が欲しかったものか……,Hal yang diinginkan Mikoto ya……
+0000000000000,プロデューサー,そうだな……より歌が響くようなマイクとかか？,Begitu ya……mikrofon yang membuat nyanyian lebih bergema？
+0000000000000,プロデューサー,いや、観客の目を引くようなステージ衣装……とか,"Nggak, kostum panggung yang menarik mata penonton……atau semacamnya"
+2025009110080,美琴,ううん、惜しいけど少し違うかな,"Nggak, hampir, tapi sedikit berbeda mungkin"
+0000000000000,プロデューサー,そ、そうか……,B-begitu ya……
+0000000000000,プロデューサー,"……よく考えると、マイクも衣装も
+手に入れようと思えばすぐ手に入りそうだもんな","……Kalau dipikir baik-baik, mikrofon dan kostum
+kalau ingin didapat, segera bisa didapat ya"
+0000000000000,プロデューサー,それで、正解はなんなんだ？,"Lalu, jawaban benarnya apa？"
+2025009110090,美琴,────アイドル,────Idol
+0000000000000,プロデューサー,……！,……！
+2025009110100,美琴,"王子様は、私のなりたい
+アイドルっていうことになると思うの","Pangeran adalah idol yang kuinginkan
+menurutku begitu"
+2025009110110,美琴,"プロデューサーが私のことを
+歌って踊れる人魚姫って言ってくれたから……","Karena Produser bilang aku
+putri duyung yang bisa menyanyi dan menari……"
+2025009110120,美琴,……私は絶対それを手に入れるつもり,……Aku sungguh berniat mendapatkannya
+0000000000000,プロデューサー,"ああ、そうだな。美琴なら絶対王子様を……
+アイドルを手に入れられるよ！","Iya, benar juga. Mikoto pasti bisa mendapatkan pangeran……
+idol！"
+0000000000000,プロデューサー,"もし、また戸惑うようなことがあった時は
+一緒に考えていこうな","Kalau ada hal yang membuatmu bingung lagi
+ayo pikirkan bersama ya"
+2025009110130,美琴,うん、ありがとう,"Iya, terima kasih"
+2025009110140,美琴,"……あともうひとつ、
+考えていたの","……Dan satu lagi,
+aku memikirkannya"
+2025009110150,美琴,私にとっての王子様は、アイドル,Bagiku pangeran adalah idol
+2025009110160,美琴,"……そうしたら、
+プロデューサーは何になると思う？","……Kalau begitu,
+Produser menurutmu jadi apa？"
+0000000000000,プロデューサー,え？　お、俺か？,Eh？ A-aku？
+2025009110170,美琴,"うん
+私にとってのプロデューサー……","Iya
+Produser bagiku……"
+0000000000000,プロデューサー,うーん……そうだな……,Hmm……begitu ya……
+0000000000000,スタッフ,"それでは撮影再開します！
+緋田さん、お願いしまーす！","Kalau begitu pemotretan dilanjutkan！
+Aketa-san, mohon bantuannyaー！"
+2025009110180,美琴,あ……,Ah……
+2025009110190,美琴,行ってくるね,Aku pergi dulu ya
+0000000000000,プロデューサー,お、おう、頑張れ！,"O-oke, semangat！"
+0000000000000,プロデューサー,……俺は何になるのか、か……,……Aku jadi apa ya……
+0000000000000,プロデューサー,はは、なかなか深いテーマだな、これは,"Haha, temanya cukup dalam ya, ini"
+info,produce_events/202500911.json,
+Translator,pygoscelis,

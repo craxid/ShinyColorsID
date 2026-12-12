@@ -1,0 +1,112 @@
+id,name,text,trans
+0000000000000,プロデューサー,う～ん……,Hmm～……
+0000000000000,プロデューサー,ん～……,Hmm～……
+0000000000000,プロデューサー,スイーツ……とかでは、ない気がする,"Dessert……atau semacamnya, rasanya bukan"
+0000000000000,プロデューサー,海、か……,Laut ya……
+0000000000000,プロデューサー,観光地……？,Tempat wisata……？
+0000000000000,プロデューサー,"だめだ……
+どれもピンとこない","Nggak bisa……
+Semuanya nggak terasa pas"
+0000000000000,プロデューサー,"どういう表情をつくればいいのか、
+迷ってる気がするんだよな……","Ekspresi seperti apa yang sebaiknya dibuat,
+dia sepertinya bingung ya……"
+0000000000000,プロデューサー,溢れるような幸せにとろける、か……,Melumer dalam kebahagiaan yang meluap ya……
+0000000000000,プロデューサー,"美琴は、どんなことに幸せを感じているんだろうか……
+ステージ以外で────","Mikoto merasa bahagia oleh hal seperti apa ya……
+Selain panggung────"
+0000000000000,プロデューサー,"悩んでてもしょうがないか
+美琴が幸せを感じられるようなこと、俺なりに探してみよう","Khawatir pun nggak ada gunanya ya
+Hal yang bisa membuat Mikoto merasa bahagia, akan kucari dengan caraku"
+0000000000000,プロデューサー,"……おっ、
+ここの動物園、ビーバーの赤ちゃんが産まれたのか","……Oh,
+kebun binatang ini bayi beaver-nya lahir ya"
+0000000000000,プロデューサー,ははっ、可愛いなあ,"Haha, lucu ya"
+2025011030010,美琴,あ……,Ah……
+2025011030020,美琴,プロデューサー……────,Produser……────
+0000000000000,プロデューサー,"（…………
+よし、『動物園　赤ちゃん』で検索してみるか……）","(…………
+Oke, coba cari 『kebun binatang bayi』……)"
+0000000000000,プロデューサー,（おお、いろいろ出てきた……）,"(Oh, banyak yang keluar……)"
+0000000000000,プロデューサー,"（レッサーパンダにコアラ……
+ミーアキャットも可愛いな──）","(Panda merah dan koala……
+Meerkat juga lucu ya──)"
+0000000000000,プロデューサー,（……画像、保存しておくか）,(……Gambarnya kusimpan ya)
+0000000000000,プロデューサー,（フォルダーを新規作成して……）,(Buat folder baru……)
+2025011030030,美琴,…………,…………
+0000000000000,プロデューサー,え,Eh
+2025011030040,美琴,……お疲れ様、プロデューサー,"……Kerja bagus, Produser"
+0000000000000,プロデューサー,き、来てたのか……！,K-kamu datang ya……！
+2025011030050,美琴,"うん、ごめんね
+黙っていて","Iya, maaf ya
+Aku diam saja"
+2025011030060,美琴,真剣に調べ物をしているみたいだったから,Kamu sepertinya serius meneliti sesuatu
+0000000000000,プロデューサー,し、真剣に────,S-serius────
+0000000000000,プロデューサー,"あ、いや……
+そ、そんな大層なことをしていたわけではないんだが──","Ah, nggak……
+B-bukan hal sebesar itu sih──"
+2025011030070,美琴,何を見ていたのか聞いてもいい？,Boleh kutanya apa yang kamu lihat？
+2025011030080,美琴,プロデューサー、すごく幸せそうな顔をしていたの,Produser kelihatan sangat bahagia
+2025011030090,美琴,……とろけそうなくらいに,……Sampai hampir melumer
+0000000000000,プロデューサー,"ああ、もちろんだ！
+実はな……","Ah, tentu saja！
+Sebenarnya……"
+2025011030100,美琴,そう,Begitu
+2025011030110,美琴,私のために調べてくれていたんだ,Kamu menelitinya untukku ya
+0000000000000,プロデューサー,"最初はそうだったんだがな……
+いつの間にか、ちょっと夢中になってしまってたみたいだ","Awalnya begitu sih……
+Tanpa sadar aku sedikit terhanyut sepertinya"
+0000000000000,プロデューサー,"仕事中なのにな……
+反省するよ","Padahal sedang bekerja ya……
+Aku akan merenung"
+2025011030120,美琴,私も見ていい？,Boleh aku lihat juga？
+0000000000000,プロデューサー,"ああ！　美琴の幸せに繋がるようなものが、
+見つかるといいんだけどな……！","Iya！ Hal yang terhubung dengan kebahagiaan Mikoto
+semoga ketemu ya……！"
+0000000000000,プロデューサー,えーっと……,Ehー……
+2025011030130,美琴,…………,…………
+0000000000000,プロデューサー,"────あ、これとか、どうだ？
+ミーアキャットの赤ちゃんの画像、なんだが……","────Ah, ini bagaimana？
+Gambar bayi meerkat sih……"
+2025011030140,美琴,うん、可愛らしいと思う,"Iya, menurutku lucu"
+2025011030150,美琴,────でも……,────Tapi……
+0000000000000,プロデューサー,え？,Eh？
+2025011030160,美琴,"……ううん
+なんでもない","……Nggak
+Nggak ada apa-apa"
+select,,"……さっきのことは
+忘れてくれ","……Hal barusan
+lupakan saja"
+select,,"……また
+恥ずかしくなってきた","……Aku jadi
+malu lagi"
+select,,参考になったか？,Apa itu jadi referensi？
+2025011030170,美琴,え……,Eh……
+0000000000000,プロデューサー,"やっぱり、その……恥ずかしくてな
+俺、大分にやにやしてたんじゃないのか？","Memang, itu……memalukan
+Aku cukup menyeringai, bukan？"
+2025011030180,美琴,……？,……？
+2025011030190,美琴,わからないけど、参考になったよ,"Aku nggak tahu, tapi itu jadi referensi"
+2025011030200,美琴,すごく幸せそうだったから,Kamu kelihatan sangat bahagia
+2025011030210,美琴,どうして？,Kenapa？
+0000000000000,プロデューサー,"いや……
+さっきの俺、かなり表情緩んでたよな……と思って","Nggak……
+Aku barusan ekspresiku cukup longgar ya……pikirku"
+0000000000000,プロデューサー,"────あー、だめだ
+どんどん恥ずかしくなってきた……！","────Ahー, nggak bisa
+Makin lama makin malu……！"
+2025011030220,美琴,……そういうもの？,……Begitu ya？
+2025011030230,美琴,"私は、見られてよかったけど
+少しわかった気がするから","Aku syukurlah bisa melihatnya
+Karena rasanya sedikit paham"
+2025011030240,美琴,"うん
+ありがとう","Iya
+Terima kasih"
+2025011030250,美琴,"レッスンが終わったら、他のも見てみるね
+URL、送ってもらってもいい？","Setelah latihan selesai, yang lain juga akan kulihat ya
+URL-nya boleh kirimkan padaku？"
+0000000000000,プロデューサー,"もちろんだ
+あとで、チェインしとくな","Tentu saja
+Nanti akan kukirim lewat CHAIN ya"
+2025011030260,美琴,ありがとう,Terima kasih
+info,produce_events/202501103.json,
+Translator,pygoscelis,

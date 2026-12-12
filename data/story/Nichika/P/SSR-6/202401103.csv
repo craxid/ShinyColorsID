@@ -1,0 +1,103 @@
+id,name,text,trans
+0000000000000,プロデューサー,"…………あー
+捕まっちゃったな",…………Ah\nTertangkap ya
+0000000000000,プロデューサー,混んでるな、この道……,"Macet ya, jalan ini……"
+0000000000000,プロデューサー,…………にちか,…………Nichika
+2024011030010,にちか,………………,………………
+0000000000000,プロデューサー,"ああ、いや…………
+疲れちゃったよな","Ah, enggak…………\nKamu capek ya"
+2024011030020,にちか,"…………
+……まぁ……────",…………\n……Ya……────
+0000000000000,メイクスタッフ,"ハロウィンどうするの？
+にちかちゃん",Halloween gimana?\nNichika-chan
+0000000000000,メイクスタッフ,"みんなで集まったり
+……ほら、仮装とかさ","Kumpul bareng semua\n……Lihat, kostum gitu"
+2024011030030,にちか,"いやいや、行かないですってそういうの
+普通に仕事ですよー","Enggak enggak, aku nggak pergi yang kayak gitu\nKerja biasa loh"
+0000000000000,メイクスタッフ,"おいー、若者ー！
+青春どこ行ったー","Hei, anak muda!\nMasa mudamu ke mana"
+2024011030040,にちか,"えー、ハロウィンだからって
+特別感あります？","Eh, meski Halloween\nada rasa istimewanya?"
+2024011030050,にちか,"人混みすごいだけじゃないですか……！
+あの道、帰りに通らないといけないんですよ？","Cuma keramaiannya hebat saja kan……!\nJalan itu, pas pulang harus kulewati loh?"
+0000000000000,プロデューサー,"当日、もっと混みそうだな
+たくさん集まるだろうし……","Hari H, kayaknya lebih macet ya\nbanyak yang kumpul juga……"
+0000000000000,プロデューサー,一大イベントだもんな、ハロウィン,"Acara besar sih, Halloween"
+2024011030060,にちか,…………,…………
+0000000000000,プロデューサー,………………,………………
+0000000000000,メイクスタッフ,"あはは、人混みはねー……
+だけど、私けっこうハロウィン好きなんだよね","Ahaha, keramaian ya……\nTapi, aku cukup suka Halloween loh"
+0000000000000,メイクスタッフ,"会いにくる日じゃん……家族に
+ハロウィンって",Hari bertemu kan…… keluarga\nHalloween itu
+2024011030070,にちか,"──────
+…………え……",──────\n…………Eh……
+0000000000000,メイクスタッフ,"あれ知らんかった？
+亡くなった人たちが────",Eh kamu nggak tahu?\nOrang-orang yang sudah meninggal────
+0000000000000,メイクスタッフ,"お婆ちゃん子だったからさー
+嘘でもいいから会えたらいいなって思っちゃうんだ",Aku anak nenek sih\nmeski bohong kalau bisa bertemu enak ya kupikir
+0000000000000,メイクスタッフ,"ま、ありえないんだけど……あははっ
+でもそういうの素敵じゃんー？","Ya, nggak mungkin sih…… ahaha\nTapi yang kayak gitu indah kan?"
+2024011030080,にちか,"あー……あははっ
+ロマンチストだなー……！",Ah…… ahaha\nRomantis banget ya……!
+0000000000000,プロデューサー,"────……にちか
+当日はこの道、避けて帰ろうか","────……Nichika\nHari H jalan ini, kita hindari pulangnya yuk?"
+2024011030090,にちか,"──────
+…………え……",──────\n…………Eh……
+0000000000000,プロデューサー,"少し遠回りになっちゃうけど
+仮装した人たちで混むだろうからさ",Sedikit memutar sih\norang berkostum bakal bikin macet sih
+0000000000000,プロデューサー,"ああいうイベントとか
+にちか、あまり好きじゃないかなって","Acara kayak gitu\nkupikir kamu nggak begitu suka, Nichika"
+2024011030100,にちか,──────…………っ,──────…………h
+2024011030110,にちか,"…………苦手とか好きじゃないとか
+私プロデューサーさんに言いましたかねー……！",…………Nggak bisa atau nggak suka\napa aku bilang ke Produser-san ya……!
+0000000000000,プロデューサー,…………！,………………!
+2024011030120,にちか,"嫌いじゃないかもしれないじゃないですか……
+…………そういうの……",Mungkin aku nggak benci kan……\n…………Yang kayak gitu……
+0000000000000,プロデューサー,……にち────,……Nichi────
+0000000000000,プロデューサー,…………！,………………!
+0000000000000,プロデューサー,にちか、その…………,"Nichika, itu…………"
+0000000000000,プロデューサー,"にちかだったらこう思うかもって
+勝手な想像で決めつけた…………すまん",Kalau Nichika mungkin berpikir begini\naku memutuskan dengan bayangan seenaknya………… maaf
+2024011030130,にちか,……………………,……………………
+0000000000000,プロデューサー,……俺は────,……Aku────
+2024011030140,にちか,…………停めてほしいんですけど,…………Tolong berhenti
+0000000000000,プロデューサー,…………え？,…………Eh?
+2024011030150,にちか,"────……車
+ここで降ろしてもらうことってできますかねー",────……Mobilnya\nboleh turunkan aku di sini nggak ya
+select,,家はまだ先だぞ,Rumah masih jauh loh
+select,,何かあったのか？,Ada apa?
+select,,"こんなところで
+降ろせない",Di tempat kayak gini\nnggak bisa kuturunkan
+2024011030160,にちか,…………牛乳,…………Susu
+0000000000000,プロデューサー,え？,Eh?
+2024011030170,にちか,"切らしてるので……！
+スーパー寄って帰ります",Habis sih……!\nMampir supermarket lalu pulang
+0000000000000,プロデューサー,"スーパーって……
+ここからけっこう離れて────",Supermarket itu……\ndari sini cukup jauh────
+2024011030180,にちか,"プロデューサーさんが停めてくれなかったせいで頼まれてた
+牛乳買えなかったってことになりますけどいいですかねー？",Karena Produser-san nggak berhenti susu yang dititipkan\nnggak bisa kubeli jadinya nggak apa-apa ya?
+0000000000000,プロデューサー,"うん、じゃあスーパーまでは送るよ
+…………それならいいか？","Iya, kalau begitu sampai supermarket kuantar ya\n…………Kalau begitu nggak apa-apa?"
+2024011030190,にちか,"…………
+好きにすればいいと思いますー",…………\nSesukanya saja kupikir
+2024011030200,にちか,"…………
+何かないといけない感じです？",…………\nHarus ada sesuatu ya rasanya?
+0000000000000,プロデューサー,いや、そういうわけじゃ…………,"Enggak, bukan begitu…………"
+2024011030210,にちか,……ハロウィン関係の仕事とかあるし,……Ada pekerjaan terkait Halloween juga
+2024011030220,にちか,"勉強のために見にいこうって考えてるとか
+思わないのかなー……",Mungkin aku berpikir mau lihat untuk belajar\nnggak kepikiran ya……
+0000000000000,プロデューサー,"…………そうだな
+にちかの言う通りかもしれない","…………Iya ya\nMungkin seperti katamu, Nichika"
+0000000000000,プロデューサー,"うん……せっかくのハロウィンだし
+やっぱり繁華街、通って帰ろうか","Iya…… sayang Halloween-nya\nmemang lewat pusat kota, pulang yuk?"
+2024011030230,にちか,………………,………………
+2024011030240,にちか,……じゃあ100メートル先で降ろしてください,……Kalau begitu turunkan 100 meter di depan
+0000000000000,プロデューサー,にちか…………,Nichika…………
+2024011030250,にちか,…………200メートル,…………200 meter
+0000000000000,プロデューサー,"…………
+早く降りたい気持ちはわかった",…………\nPerasaan pengen cepat turun aku paham
+0000000000000,プロデューサー,"でも時間も遅いから
+今日は我慢して家までは送らせてくれ",Tapi waktunya juga sudah larut\nhari ini tahan dulu biarkan kuantar sampai rumah
+2024011030260,にちか,………………,………………
+info,produce_events/202401103.json,
+Translator,Ru,

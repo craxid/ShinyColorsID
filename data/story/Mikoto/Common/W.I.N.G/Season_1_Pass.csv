@@ -1,0 +1,47 @@
+id,name,text,trans
+0000000000000,プロデューサー,──美琴、一次審査突破したよ,"──Mikoto, penilaian pertama tembus lho"
+7025001010010,美琴,"…………！
+……そう、よかった……","………………!
+……Begitu, syukurlah……"
+0000000000000,プロデューサー,"はは、意外だな
+そんなに心配だったか？","Haha, tak terduga ya
+Sebegitu khawatirnya?"
+7025001010020,美琴,……うん、安心した,"……Iya, lega"
+0000000000000,プロデューサー,"まだ一次審査だし、美琴の実力なら
+当然の結果だと思うけどな","Masih penilaian pertama dan, kalau kemampuan Mikoto
+hasil wajar menurutku sih ya"
+0000000000000,プロデューサー,"美琴くらい実力があれば、
+この先も心配する必要ないよ","Kalau kemampuan sebesar Mikoto,
+ke depan juga nggak perlu khawatir lho"
+7025001010030,美琴,…………プロデューサー,………………Produser
+7025001010040,美琴,"この世界、当たり前のことなんて
+ひとつも無いと思うの","Dunia ini, hal wajar
+satu pun nggak ada menurutku"
+7025001010050,美琴,"昨日できたことが、
+今日絶対にできるとは限らないし","Yang kemarin bisa,
+hari ini pasti bisa belum tentu dan"
+7025001010060,美琴,"こうして『W.I.N.G.』に参加できることも
+そこで、正しく評価してもらえることも","Begini bisa ikut 『W.I.N.G.』 pun
+di sana, dinilai dengan benar pun"
+7025001010070,美琴,きっと、当たり前じゃない,"Pasti, bukan wajar"
+0000000000000,プロデューサー,…………,………………
+7025001010080,美琴,"誰かに応援してもらえることだって、
+こうして、サポートしてもらえることだって","Didukung seseorang pun,
+begini, didukung pun"
+7025001010090,美琴,"私は、当たり前のことだとは思ってない
+……そうじゃないって、知っているの","Aku, nggak mikir itu wajar
+……bukan begitu, aku tahu"
+7025001010100,美琴,"だから、ありがとうプロデューサー
+一次審査突破、すごく嬉しい","Makanya, makasih Produser
+Penilaian pertama tembus, senang banget"
+0000000000000,プロデューサー,"ああ、そうだよな
+美琴の言うとおりかもしれない","Iya, begitu ya
+Mungkin betul kata Mikoto"
+7025001010110,美琴,……うん,……Iya
+0000000000000,プロデューサー,"美琴が毎日積み重ねてる努力も
+当たり前のことなんかじゃないもんな","Usaha yang Mikoto bangun tiap hari pun
+bukan hal wajar ya"
+0000000000000,プロデューサー,……頑張ってくれてありがとう、美琴,"……Makasih sudah berusaha, Mikoto"
+0000000000000,プロデューサー,『W.I.N.G.』一次審査、突破、おめでとう！,"Penilaian pertama 『W.I.N.G.』, tembus, selamat!"
+info,produce_events/702500101.json,
+Translator,alice,

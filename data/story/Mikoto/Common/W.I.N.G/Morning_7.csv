@@ -1,0 +1,35 @@
+id,name,text,trans
+1025001000710010,美琴,…………,………………
+0000000000000,プロデューサー,どうした？　美琴,Kenapa? Mikoto
+1025001000710020,美琴,"あ……ううん、２８３プロって
+意外とこじんまりした事務所だなって思って","Ah…… nggak, 283Pro itu
+agensi yang tak terduga mungil ya kupikir"
+0000000000000,プロデューサー,"はは……確かに
+そこまで大きな事務所って訳じゃないが……","Haha…… memang
+bukan agensi sebesar itu sih……"
+select,,"居心地は
+悪くないだろ","Nyaman
+nggak buruk kan"
+select,,"俺はここが
+好きだよ","Aku di sini
+suka lho"
+select,,"ここが一番
+だと思ってるよ","Di sini paling
+bagus menurutku lho"
+1025001000710030,美琴,"うーん……そうだね
+まだ慣れてないし、変わってるとも思うけど","Hmm…… begitu ya
+Belum terbiasa dan, aneh juga menurutku sih"
+1025001000710040,美琴,でも、悪くはないかな,"Tapi, nggak buruk mungkin"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+1025001000710050,美琴,……うん、そうだね,"……Iya, begitu ya"
+1025001000710060,美琴,"それは、見ていればすぐに
+わかるよ","Itu, melihat saja langsung
+tahu lho"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+1025001000710070,美琴,そうなの？,Begitu ya?
+1025001000710080,美琴,"だけどプロデューサー、
+他の事務所のこと、あまり知らないんじゃない？","Tapi Produser,
+agensi lain, nggak terlalu tahu kan?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102500100071.json,
+Translator,Pluie,

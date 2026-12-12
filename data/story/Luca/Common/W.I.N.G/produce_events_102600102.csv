@@ -1,0 +1,93 @@
+id,name,text,trans
+0000000000000,プロデューサー,…………,………………
+0000000000000,観客,『ルカー！』,『Lucaaa!』
+0000000000000,観客,『ルカちゃーん！』,『Luca-chaan!』
+0000000000000,プロデューサー,…………,………………
+0000000000000,プロデューサー,（この頃は、こんなに……）,"(Dulu, sebanyak ini……)"
+0000000000000,プロデューサー,…………,………………
+1026001020010,ルカ,なんだよ……,Apa sih……
+0000000000000,プロデューサー,"来てくれたか……
+わざわざすまん","Kamu datang ya……
+maaf sudah merepotkan"
+0000000000000,プロデューサー,"ルカが事務所に来るのは
+何度目かな……","Ini sudah keberapa kalinya
+Luca datang ke agensi ya……"
+0000000000000,プロデューサー,もう慣れたか？,Sudah terbiasa?
+0000000000000,プロデューサー,"はは……
+そんなこと聞かれても困るよな","Haha……
+Ditanya begitu juga bingung ya"
+0000000000000,プロデューサー,"他所の事務所のことは詳しくは知らないけど
+うちはたぶん、固い規則はない方だと思う","Aku nggak tahu detail agensi lain sih
+tapi agensi kami mungkin termasuk yang nggak punya aturan kaku"
+0000000000000,プロデューサー,"気が向いたら
+いつでも顔を出してくれて構わないから","Kalau lagi ingin,
+boleh mampir kapan saja kok"
+1026001020020,ルカ,…………,…………
+0000000000000,プロデューサー,ルカ……？,Luca……?
+1026001020030,ルカ,なんの用だよ……,Ada urusan apa……
+0000000000000,プロデューサー,"あ、ああ……そうだよな
+ええと、書いてほしいものがあるんだが","Ah, iya…… benar juga
+Eh, ada sesuatu yang ingin kutuliskan"
+1026001020040,ルカ,────────,────────
+0000000000000,プロデューサー,"ありがとう
+だいたい片付いたな","Makasih
+Hampir beres ya"
+0000000000000,プロデューサー,ルカ────────,Luca────────
+0000000000000,プロデューサー,これから頑張っていこう,Mulai sekarang mari berusaha ya
+1026001020050,ルカ,あ…………？,Hah…………?
+0000000000000,プロデューサー,"知っての通り、うちにはいくつかのユニットがあって
+それぞれに活動している","Seperti yang kamu tahu, di sini ada beberapa unit
+dan masing-masing beraktivitas"
+0000000000000,プロデューサー,"経験豊富なルカの加入は、
+みんなにとって、きっといい刺激になると思う","Bergabungnya Luca yang berpengalaman,
+pasti jadi rangsangan bagus buat semuanya menurutku"
+0000000000000,プロデューサー,それに、ルカにとっても────,"Lagipula, buat Luca juga────"
+0000000000000,プロデューサー,"すぐにとは言わないけど
+少しずつ馴染んでもらえたらって……思ってる","Nggak bilang harus langsung sih
+tapi kalau bisa pelan-pelan merasa betah…… itu harapanku"
+1026001020060,ルカ,…………,…………
+0000000000000,プロデューサー,だから、これから一緒に────,"Jadi, mulai sekarang bersama────"
+1026001020070,ルカ,無駄話はいい────,Basa-basinya cukup────
+0000000000000,プロデューサー,え……,Eh……
+0000000000000,プロデューサー,"でも……これからは同じ事務所の仲間として
+活動していくことになるわけだし────","Tapi…… mulai sekarang sebagai rekan satu agensi
+kamu akan beraktivitas kan────"
+1026001020080,ルカ,"馴れ合うために……
+来たわけじゃねぇ","Aku nggak datang……
+buat akrab-akrab"
+1026001020090,ルカ,そういうの,Yang begituan
+1026001020100,ルカ,もう、いらねぇから────,sudah nggak kubutuhkan────
+0000000000000,プロデューサー,ルカ────,Luca────
+select,,いつでも連絡してくれ,Hubungi aku kapan saja ya
+select,,"しっかり
+サポートするから","Aku akan mendukungmu
+dengan sungguh-sungguh"
+select,,要望とかはないか？,Ada permintaan nggak?
+1026001020110,ルカ,連絡……？,Menghubungi……?
+1026001020120,ルカ,なんで……,Kenapa……
+0000000000000,プロデューサー,"いや……
+環境が変わって、色々と戸惑うこともあると思うんだ","Nggak……
+Lingkungan berubah, pasti ada banyak hal yang membingungkan menurutku"
+0000000000000,プロデューサー,"困ったことがあったら
+ひとりで悩むより、相談してくれれば","Kalau ada kesulitan
+daripada khawatir sendiri, konsultasi saja padaku"
+0000000000000,プロデューサー,助けになれるかもしれない,Mungkin aku bisa membantu
+1026001020130,ルカ,…………,…………
+1026001020140,ルカ,サポート？,Dukungan?
+0000000000000,プロデューサー,"ああ、
+これからは２８３プロの大事な仲間だ","Iya,
+mulai sekarang kamu rekan penting 283Pro"
+0000000000000,プロデューサー,俺も頑張ってバックアップするよ,Aku juga akan berusaha mendukungmu
+1026001020150,ルカ,…………,…………
+1026001020160,ルカ,要望……？,Permintaan……?
+0000000000000,プロデューサー,"これまでやってきた
+ルカなりの仕事の仕方があると思うから","Selama ini kamu pasti punya
+cara kerja khas Luca sendiri"
+0000000000000,プロデューサー,"もし、気になったことがあったら
+言ってほしい","Kalau ada hal yang mengganjal
+tolong bilang ya"
+1026001020170,ルカ,"別に……
+何も……","Nggak……
+Nggak ada……"
+info,produce_events/102600102.json,
+Translator,,

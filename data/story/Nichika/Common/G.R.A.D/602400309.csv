@@ -1,0 +1,28 @@
+id,name,text,trans
+6024003090010,にちか,────…………,────………….
+0000000000000,プロデューサー,……にちか,……Nichika.
+0000000000000,プロデューサー,お疲れ様,Terima kasih atas kerja kerasnya.
+6024003090020,にちか,"…………
+よかったですねー","…………
+Syukurlah yaー."
+6024003090030,にちか,"思い通りじゃないです？
+しっかり落ちて","Sesuai pikiran kan?
+Gagal dengan baik."
+0000000000000,プロデューサー,……うん,……Iya.
+0000000000000,プロデューサー,"でも、にちかのせいで落ちたんじゃない
+俺のせいで落ちたんだ","Tapi, bukan karena Nichika gagalnya.
+Karena aku gagalnya."
+6024003090040,にちか,"……っ
+そんな…………","……っ
+Begitu…………."
+6024003090050,にちか,"だからなんなんです……？
+終わったんですよ、誰のせいとか──────","Lalu kenapa memangnya……？
+Sudah selesai lho, karena siapa atau──────."
+6024003090060,にちか,"私のせいで落ちたんですよ終わったんですよ……！
+決まってるじゃないですか……！","Karena saya gagalnya sudah selesai lho……！
+Sudah pasti kan……！"
+0000000000000,プロデューサー,……にちか,……Nichika.
+0000000000000,プロデューサー,それじゃ、始めよう,"Kalau begitu, ayo mulai."
+0000000000000,プロデューサー,終わったんだったら、始められる,"Kalau sudah selesai, bisa mulai."
+info,produce_events/602400309.json,
+Translator,Ruru,

@@ -1,0 +1,40 @@
+id,name,text,trans
+5007002080010,にちか,"──────
+うまくいったってことでしょうか","──────
+Artinya berhasil ya."
+5007002080020,美琴,うまくいったと思う？,Merasa berhasil?
+5007002080030,にちか,"……ど、どうでしょう
+私、めちゃめちゃ…………","……Gi-gimana ya.
+Saya, banget…………."
+5007002080040,にちか,…………めっちゃめちゃ、必死だったので────,"…………Banget, sungguh-sungguh jadi────."
+5007002080050,にちか,"────でも……
+感謝……してます…………","────Tapi……
+Berterima kasih……saya…………."
+5007002080060,にちか,こんなふうに、隣に立たせてもらえて…………,"Seperti ini, dibiarkan berdiri di samping…………."
+5007002080070,美琴,……やれたかどうか、それだけ,"……Bisa dilakukan atau tidak, hanya itu."
+5007002080080,美琴,"やれたって思える、
+そういうステージだったかどうか","Merasa bisa dilakukan,
+panggung seperti itu atau tidak."
+0000000000000,プロデューサー,"────
+『やれてたよ』なんて…………言えないな","────
+『Bisa dilakukan lho』tidak bisa bilang ya."
+0000000000000,プロデューサー,"それでも、
+俺も拍手を送りたいよ","Walaupun begitu,
+aku juga ingin memberi tepuk tangan lho."
+5007002080090,美琴,行こう,Ayo pergi.
+5007002080100,にちか,はい……！,Baik……！
+0000000000000,プロデューサー,────とりあえずは、よかったんだろうか,"────Untuk sementara, syukurlah ya."
+0000000000000,プロデューサー,MVPは目的じゃない,MVP bukan tujuan.
+0000000000000,プロデューサー,"彼女たちは…………
+────大事なことを、大事にできたんだろうか","Mereka…………
+────Hal penting, bisa menghargai tidak ya."
+5007002080110,にちか,ご覧いただいてありがとうございました……！,Terima kasih sudah menonton……！
+5007002080120,美琴,……ありがとうございました,……Terima kasih banyak.
+5007002080130,美琴,"これからも良いパフォーマンスで
+みんなに恩返ししていきます","Mulai sekarang juga dengan performa bagus.
+Akan membalas budi ke semuanya."
+5007002080140,にちか,"どうぞ、これからもシーズを
+よろしくお願いします……！","Tolong, mulai sekarang juga SHHis.
+Mohon bantuannya……！"
+info,produce_events/500700208.json,
+Translator,Belvera,

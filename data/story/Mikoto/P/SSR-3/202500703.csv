@@ -1,0 +1,95 @@
+id,name,text,trans
+0000000000000,プロデューサー,…………よし,…………Oke
+0000000000000,プロデューサー,"終わった……
+少し休憩するか","Selesai……
+Istirahat sebentar yuk"
+0000000000000,プロデューサー,……外、天気良さそうだな,……Di luar cuacanya kelihatan bagus ya
+0000000000000,プロデューサー,…………,…………
+0000000000000,プロデューサー,"確か冷蔵庫に
+ペットボトルのコーヒーが──……","Kalau nggak salah di kulkas
+kopi botol plastik──……"
+2025007030010,美琴,"……あれ
+プロデューサー？","……Eh
+Produser？"
+2025007030020,美琴,どうしたの？,Ada apa？
+0000000000000,プロデューサー,あ…………,Ah…………
+0000000000000,プロデューサー,美琴、ここに居たんだな,"Mikoto, ternyata kamu di sini"
+2025007030030,美琴,"うん
+何か用だった？","Iya
+Ada urusan？"
+0000000000000,プロデューサー,"いや、仕事が一区切りついたから
+少し休憩しようと思ってさ","Nggak, pekerjaanku selesai satu tahap
+jadi kupikir istirahat sebentar"
+0000000000000,プロデューサー,"窓の外、すごい良い天気だったから
+外の空気でも吸おうかと思って","Di luar jendela cuacanya sangat bagus
+jadi kupikir menghirup udara luar"
+2025007030040,美琴,"そうなんだ
+お疲れ様","Begitu ya
+Kerja bagus"
+0000000000000,プロデューサー,……美琴は？,……Mikoto sendiri？
+0000000000000,プロデューサー,"どうしたんだ？
+こんなところで","Ada apa？
+Di tempat seperti ini"
+0000000000000,プロデューサー,何かあったのか？,Ada sesuatu？
+2025007030050,美琴,……ううん,……Nggak
+2025007030060,美琴,"ただ少し、考え事をしながら
+空を見ていたの","Cuma sebentar, sambil berpikir
+aku melihat langit"
+2025007030070,美琴,"あの飛行機雲、どこまで行くんだろう
+……北海道とかかな","Jejak pesawat itu sampai mana ya
+……Hokkaido mungkin"
+0000000000000,プロデューサー,"…………
+珍しいな","…………
+Jarang ya"
+2025007030080,美琴,……え？,……Eh？
+0000000000000,プロデューサー,美琴がそんなふうにしてるの,Mikoto melakukan hal seperti itu
+2025007030090,美琴,"……プロデューサーからは、普段
+何も考えていないように見えているの？","……Dari sudut pandang Produser, biasanya
+aku kelihatan nggak memikirkan apa-apa？"
+2025007030100,美琴,私って,Aku ini
+0000000000000,プロデューサー,"ああ、いや
+そうじゃなくて","Ah, nggak
+Bukan begitu"
+0000000000000,プロデューサー,"なんていうか……
+美琴は立ち止まって考えるっていうより","Bagaimana ya……
+Mikoto daripada berhenti dan berpikir"
+0000000000000,プロデューサー,"考えている時こそ、
+練習に打ち込んでるって感じがしてたからさ","Justru saat berpikir,
+rasanya kamu fokus berlatih"
+2025007030110,美琴,…………,…………
+0000000000000,プロデューサー,"何かを考えている時は大体
+楽譜だったり歌詞だったり台本だったり","Saat memikirkan sesuatu biasanya
+partitur, lirik, atau naskah"
+0000000000000,プロデューサー,そういうものに向き合ってる感じで……,Rasanya kamu menghadapi hal seperti itu……
+2025007030120,美琴,……そうかもしれないね,……Mungkin begitu ya
+2025007030130,美琴,"そう考えると
+時間、もったいなかったかも","Kalau dipikir begitu
+waktunya mungkin terbuang sia-sia"
+0000000000000,プロデューサー,"いや
+そんなことはないよ","Nggak
+Nggak begitu"
+0000000000000,プロデューサー,立ち止まって、休憩するのも大事だぞ？,Berhenti dan beristirahat juga penting loh？
+0000000000000,プロデューサー,"俺だってそのために
+ここに来たんだし","Aku juga untuk itu
+datang ke sini"
+2025007030140,美琴,……そうかな,……Begitukah
+2025007030150,美琴,"ごめんね
+休憩の邪魔しちゃって","Maaf ya
+Mengganggu istirahatmu"
+2025007030160,美琴,……私はもう練習に行こうかな,……Aku pergi berlatih saja ya
+0000000000000,プロデューサー,──美琴,──Mikoto
+0000000000000,プロデューサー,"ここで一人で
+何を考えていたんだ？","Di sini sendirian
+apa yang kamu pikirkan？"
+2025007030170,美琴,………………,……………………
+0000000000000,プロデューサー,"ああ、いや
+もちろん美琴が話したくなければ──……","Ah, nggak
+Tentu saja kalau Mikoto nggak mau bercerita──……"
+2025007030180,美琴,……よく、わからないの,……Aku nggak begitu paham
+0000000000000,プロデューサー,え……？,Eh……？
+2025007030190,美琴,"ただ、あの飛行機雲
+どこまで続いているのかなって","Cuma, jejak pesawat itu
+sampai mana berlanjut ya"
+2025007030200,美琴,……ただ、そう考えていただけかも,……Cuma memikirkan itu saja mungkin
+info,produce_events/202500703.json,
+Translator,pygoscelis,

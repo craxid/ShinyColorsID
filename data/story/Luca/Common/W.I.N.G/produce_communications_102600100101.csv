@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000000,プロデューサー,ルカ、ちょっといいか？,"Luca, sebentar bisa?"
+1026001001010010,ルカ,あ……？,Hah……?
+0000000000000000,プロデューサー,"ファンのSNSに
+ルカの写真がアップされてるみたいなんだが……","Di SNS penggemar
+kayaknya ada foto Luca yang diunggah……"
+1026001001010020,ルカ,どれだよ……,Yang mana……
+select,,"ファンと一緒に
+撮ったのか？","Kamu foto bareng
+penggemar ya?"
+select,,これは、街だな……,Ini di kota ya……
+select,,"なかなか
+いいじゃないか","Lumayan
+bagus kan"
+1026001001010030,ルカ,"…………
+問題あんのかよ……？","…………
+Memangnya ada masalah……?"
+0000000000000000,プロデューサー,"いや、
+サービス精神があっていいと思ってな……ははは","Nggak,
+aku cuma mikir kamu punya semangat melayani penggemar…… hahaha"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+1026001001010040,ルカ,"誰かが勝手に撮ったんだろ……？
+ほっとけよ、こんなもん","Ada yang foto diam-diam kan……?
+Biarin aja yang beginian"
+0000000000000000,プロデューサー,"そうだな
+問題はなさそうだ……うん","Iya juga
+Kayaknya nggak ada masalah…… iya"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+1026001001010050,ルカ,"なんだよ……
+そんなことでいちいち呼ぶんじゃねぇよ","Apa sih……
+Jangan panggil-panggil cuma buat hal kayak gini"
+0000000000000000,プロデューサー,あ、ああ……すまん,"Ah, iya…… maaf"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102600100101.json,
+Translator,Burbur,

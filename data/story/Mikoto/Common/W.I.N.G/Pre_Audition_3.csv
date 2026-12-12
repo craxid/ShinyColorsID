@@ -1,0 +1,30 @@
+id,name,text,trans
+4025001000130010,美琴,"最低限、練習してきたこと……
+出せたらいいんだけど","Minimal, yang sudah kulatih……
+kalau bisa dikeluarkan bagus sih"
+0000000000000,プロデューサー,"（美琴がちゃんと実力を出し切れるように……
+──そうだ）","(Agar Mikoto bisa mengeluarkan kemampuan dengan benar……
+──oh iya)"
+select,,"これでも飲んで
+落ち着いてくれ","Minum ini dan
+tenang ya"
+select,,"美琴の好きな
+タブレットあるぞ","Kesukaan Mikoto
+tablet ada lho"
+select,,"このガム
+いつものやつ","Permen karet ini
+yang biasa"
+4025001000130020,美琴,"──……ふぅ
+うん、いつも通りの味","──……fuh
+Iya, rasa seperti biasa"
+0000000000000,プロデューサー,（よし、いけそうだな！）,"(Bagus, kayaknya bisa!)"
+4025001000130030,美琴,"これ、すーっとするから……
+いい感じ","Ini, segar sih……
+rasa bagus"
+0000000000000,プロデューサー,（少し落ち着けたみたいだ）,(Sedikit tenang kayaknya)
+4025001000130040,美琴,"ありがとう
+でも、もう本番始まるから","Makasih
+tapi, sebentar lagi acara mulai sih"
+0000000000000,プロデューサー,（確かに……困らせてしまったな）,(Memang…… merepotkan ya)
+info,produce_communication_cheers/402500100013.json,
+Translator,Pluie,

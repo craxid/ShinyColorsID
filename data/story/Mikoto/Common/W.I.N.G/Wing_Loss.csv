@@ -1,0 +1,25 @@
+id,name,text,trans
+6025001020010,美琴,──…………あはは,──…………ahaha
+0000000000000,プロデューサー,美琴……？,Mikoto……？
+6025001020020,美琴,"なんか、ちゃんと私らしくて……
+ごめんなさい、こんな時なのに","Entah kenapa, ini benar-benar seperti aku……
+Maaf, padahal di saat seperti ini"
+6025001020030,美琴,"……やっぱり
+あと少し、いつも手が届かないの","……Memang
+Selalu sedikit lagi, selalu nggak sampai tanganku"
+0000000000000,プロデューサー,"…………
+確かに、残念な結果になってしまったけど","…………
+Memang hasilnya mengecewakan, tapi"
+0000000000000,プロデューサー,"感動したよ
+美琴の、ステージで","Aku terharu
+Oleh panggung Mikoto"
+6025001020040,美琴,……そう,……Begitu
+6025001020050,美琴,"それなら……
+そういう人が、ひとりでもいてくれるなら","Kalau begitu……
+Kalau ada satu orang saja yang seperti itu"
+6025001020060,美琴,"私が、ここで生きている意味も
+あるのかもしれないね","Makna aku hidup di sini pun
+mungkin ada ya"
+6025001020070,美琴,……ありがとう,……Terima kasih
+info,produce_events/602500102.json,
+Translator,Pluie,

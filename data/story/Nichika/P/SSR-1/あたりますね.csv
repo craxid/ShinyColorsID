@@ -1,0 +1,106 @@
+id,name,text,trans
+2024004010010,にちか,"────ステップ、ステップ、ステップ
+……あー…………","────Step, step, step\n……Ah…………"
+2024004010020,にちか,"……？
+あ、違う……振り反転になってるから────","……?\nAh, salah…… gerakannya terbalik sih────"
+2024004010030,にちか,"────ステップ、ステップ、ステップ
+……あー…………！","────Step, step, step\n……Ah…………!"
+0,プロデューサー,…………,…………
+2024004010040,にちか,"──────ステップ、ステップ…………
+……あーーーーーー違う違う…………","──────Step, step…………\n……Aaaaaah salah salah…………"
+2024004010050,にちか,…………──────うるさ,…………──────Berisik
+2024004010060,にちか,ステップ、ステップ、ステッ──────,"Step, step, ste──────"
+2024004010070,にちか,────────………………,────────………………
+2024004010080,にちか,……あの,……Anu
+2024004010090,にちか,────あの！,────Anu!
+0,プロデューサー,"…………ん？
+あれ、呼んだか","…………Hm?\nEh, kamu memanggilku?"
+2024004010100,にちか,"うわ……
+絶対呼んでる状況ですよね！？",Wah……\nJelas-jelas situasi memanggil kan!?
+0,プロデューサー,"……っ
+す、すまん……！　どうしたんだ？",……h\nM-maaf……! Ada apa?
+2024004010110,にちか,"えっと、
+うるさいなーって思って","Ehm,\naku pikir berisik banget"
+2024004010120,にちか,"今めちゃめちゃ集中してるので、
+静かにしてもらっていいですか？","Sekarang aku lagi konsentrasi banget,\nbisa tolong tenang nggak?"
+0,プロデューサー,"お、おう……うるさかったか
+気を付けるよ",O-oh…… aku berisik ya\nAkan kuperhatikan
+2024004010130,にちか,お願いしまーす,Tolong ya
+0,プロデューサー,"うん
+動き回って悪かった。そっと作業するよ────",Iya\nMaaf aku mondar-mandir. Aku kerja pelan-pelan ya────
+2024004010140,にちか,────────っ！,────────h!
+0,プロデューサー,"す、すまん……
+なんか緊張してしまって──────",M-maaf……\nentah kenapa aku jadi tegang──────
+0,プロデューサー,──────…………にちか？,──────…………Nichika?
+0,プロデューサー,ど、どうしたんだ……,A-ada apa……
+0,プロデューサー,"…………
+カバンと……傘…………",…………\nTas dan…… payung…………
+0,プロデューサー,椅子……,Kursi……
+0,プロデューサー,"本……ペンケース……
+ペットボトル……",Buku…… tempat pensil……\nBotol plastik……
+2024004010150,にちか,"えっとー、そこ
+かばんのとこから…………ペットボトルのとこまで────","Ehm, di situ\ndari tempat tas………… sampai tempat botol plastik────"
+2024004010160,にちか,立ち入り禁止エリアでお願いします！,Tolong jadikan area terlarang!
+0,プロデューサー,"……！
+は……はい…………",……!\nB-baik…………
+0,プロデューサー,…………あ、待ってくれ！,"…………Ah, tunggu!"
+2024004010170,にちか,……,……
+0,プロデューサー,"今のうちに、ちょっと何か飲みたいんだけど……
+キッチンだけ入っていいか……？","Sekalian, aku mau minum sesuatu\nboleh masuk dapur saja nggak……?"
+2024004010180,にちか,自販機あるじゃないですかー,Ada vending machine kan
+0,プロデューサー,"ええと、うん……いや、実は昼も食べてなくて
+冷蔵庫に入ってるんだけど……","Ehm, iya…… enggak, sebenarnya aku belum makan siang juga\nada di kulkas sih……"
+0,プロデューサー,その……つけ麺が,Itu…… tsukemen-nya
+2024004010190,にちか,……はー,……Hah
+0,プロデューサー,……,……
+2024004010200,にちか,……,……
+0,プロデューサー,"おぉ、ありがとうにちか！
+それから、ええと────","Oh, terima kasih Nichika!\nTerus, ehm────"
+2024004010210,にちか,飲み物ですか？,Minuman ya?
+select,,"……いや
+無理にはいいんだ",……Enggak\nKalau nggak bisa nggak apa-apa kok
+select,,うん……,Iya……
+select,,……ごめんな,……Maaf ya
+2024004010220,にちか,"うわっ
+いいんだったら言わなくてよくないですかー！",Wah\nKalau nggak apa-apa nggak usah dibilang kan!
+2024004010230,にちか,やば、めちゃめちゃ私悪者みたい……！,"Gawat, aku kelihatan kayak penjahat banget……!"
+0,プロデューサー,"いや、すまん！　俺がうるさくしてしまったのが悪いな
+外行ってくるよ……！","Enggak, maaf! Aku yang salah karena berisik\nAku keluar saja ya……!"
+2024004010240,にちか,"……あっ
+………………",……Ah\n………………
+2024004010250,にちか,……どれ取りますかー,……Ambil yang mana
+0,プロデューサー,え？,Eh?
+2024004010260,にちか,どれ取りますか！　水ですかお茶ですかコーヒーですか！,"Ambil yang mana! Air, teh, atau kopi!"
+0,プロデューサー,い、いいのか……！,B-boleh nih……!?
+2024004010270,にちか,"あーーんーーーー！！
+めっちゃめちゃうるさいので飲み物だけ取りますーーー！！",Aaaaaah!!\nBerisik banget jadi kuambilkan minuman saja!!
+0,プロデューサー,"……その、つけ麺わりと辛いやつで
+それに外出ると、それはそれでうるさいかなとか…………","……Itu, tsukemen-nya lumayan pedas\nTerus kalau keluar, itu juga berisik mungkin…………"
+2024004010280,にちか,"うるさいの気にするんだったら最初からしてくださいよー
+言い訳とかやめ────うわっ",Kalau peduli soal berisik harusnya dari awal dong\nJangan bikin alasan────wah
+0,プロデューサー,──────……,──────……
+2024004010290,にちか,今は静かにするのやめてもらえないですかねーーーー！！,Sekarang tolong berhenti diam nggak bisa ya!!
+2024004010300,にちか,…………,…………
+0,プロデューサー,す、すまん……ありがとう、にちか……！,"M-maaf…… terima kasih, Nichika……!"
+2024004010310,にちか,…………,…………
+0,プロデューサー,その……食べるか、にちかも？,"Itu…… kamu makan juga, Nichika?"
+2024004010320,にちか,謝る意味わかんないですけど、はいー,"Aku nggak paham kenapa Produser-san minta maaf sih, tapi iya"
+0,プロデューサー,"うん……
+やっぱり、飲み物は大丈夫だよ","Iya……\nMemang, minumannya nggak apa-apa kok"
+0,プロデューサー,"にちかも、
+昼も食べないで頑張ってくれてるんだもんな……！","Kamu juga,\nberusaha tanpa makan siang kan……!"
+2024004010330,にちか,……,……
+2024004010340,にちか,30秒ですー,30 detik ya
+0,プロデューサー,…………にちか？,…………Nichika?
+2024004010350,にちか,"ほんとに30秒なんですけど大丈夫ですか
+バリア開きます……25、24、23────","Beneran 30 detik loh nggak apa-apa?\nBarrier-nya kubuka…… 25, 24, 23────"
+0,プロデューサー,"────おぉ！　ありがとう
+急ぐよ──────",────Oh! Terima kasih\nKuburu-buru──────
+2024004010360,にちか,"あーーーー！　ぜっったい置いてる物に
+触れないでくださいー！！　触ったらやばいので！！！",Aaaaaah! Sama sekali jangan sentuh barang\nyang kutaruh ya!! Kalau disentuh gawat soalnya!!!
+0,プロデューサー,"……お、おう！
+やばいっていうのは…………？",……O-oke!\nGawat itu maksudnya…………?
+2024004010370,にちか,"……えっと
+パンチですかねー…………！",……Ehm\nPukulan mungkin ya…………!
+info,produce_events/202400401.json,
+Translator,Alice,

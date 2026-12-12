@@ -1,0 +1,54 @@
+id,name,text,trans
+3025022040010,美琴,お疲れ様、プロデューサー,"Terima kasih atas kerja kerasnya, Produser."
+0000000000000,プロデューサー,お疲れ様,Terima kasih atas kerja kerasnya.
+0000000000000,プロデューサー,"先日のプロモーションビデオの件
+前撮りの写真撮影シーンがあっただろ？","Soal video promosi kemarin.
+Ada adegan pemotretan sebelum upacara kan?"
+3025022040020,美琴,うん、あったね,"Iya, ada ya."
+0000000000000,プロデューサー,あの時に撮った写真が先方から送られてきたんだ,Foto yang diambil waktu itu dikirim dari pihak sana.
+0000000000000,プロデューサー,にちかには先に見せたんだけど……,Ke Nichika sudah saya tunjukkan duluan sih……
+0000000000000,プロデューサー,"にちかは悔しがっていたよ
+もっといい表情にしたかったって","Nichika kesal lho.
+Katanya ingin ekspresi yang lebih bagus."
+3025022040030,美琴,"ううん
+すごく、いい写真だと思う","Tidak.
+Saya rasa foto yang sangat bagus."
+0000000000000,プロデューサー,俺もいい写真だと思った,Aku juga pikir foto yang bagus.
+0000000000000,プロデューサー,"たしかに、にちかは緊張してるように見えるけど
+それも含めて思い出になるはずだよ","Memang Nichika kelihatan gugup sih.
+Tapi termasuk itu akan jadi kenangan."
+0000000000000,プロデューサー,"この自然なぎこちなさというか……
+シーズに依頼した先方の狙いは、これだったのかもな","Kekakuan alami ini atau……
+Tujuan pihak yang meminta SHHis mungkin ini ya."
+3025022040040,美琴,そうなのかな？,Begitu ya?
+3025022040050,美琴,……難しいね,……Sulit ya.
+3025022040060,美琴,写真、ちゃんと見てもいい？,"Fotonya, boleh lihat dengan benar?"
+0000000000000,プロデューサー,もちろん,Tentu saja.
+3025022040070,美琴,…………,…………
+3025022040080,美琴,みーちゃんって呼ばれたの,Dipanggil Mii-chan.
+0000000000000,プロデューサー,"そうなのか
+はは、だからにちかは、こんなぎこちない笑い方に……","Begitu ya.
+Haha, makanya Nichika senyum kaku seperti ini……"
+0000000000000,プロデューサー,昔からの友だちのように近い距離感──だったよな,Jarak dekat seperti teman lama──ya.
+0000000000000,プロデューサー,"呼び方は、みーちゃん以外でもよかったんじゃないか？
+美琴ちゃん、とか","Cara memanggil, selain Mii-chan juga boleh kan?
+Mikoto-chan, misalnya."
+3025022040090,美琴,そうだったのかもしれないね,Mungkin begitu ya.
+3025022040100,美琴,でも、全然、おかしくなかった,"Tapi, sama sekali tidak aneh."
+3025022040110,美琴,"……やっぱり、完璧じゃないけど
+いい写真だね","……Memang tidak sempurna sih.
+Tapi foto yang bagus ya."
+0000000000000,プロデューサー,"見るたびに思い出してしまいそう……って
+にちかも言ってたよ","Setiap lihat sepertinya teringat……
+Nichika juga bilang lho."
+3025022040120,美琴,みーちゃんって呼んだこと？,Dipanggil Mii-chan?
+0000000000000,プロデューサー,"そうだと思う
+恥ずかしいんじゃないか？","Saya rasa begitu.
+Malu mungkin?"
+3025022040130,美琴,……特別なことじゃないのにね,……Padahal bukan hal spesial ya.
+3025022040140,美琴,"これからも
+たまに呼んでくれればいいのに","Mulai sekarang juga.
+Kalau sesekali memanggil boleh padahal."
+3025022040150,美琴,──みーちゃん、って,"──Mii-chan, begitu."
+info,produce_events/302502204.json,
+Translator,pygoscelis,

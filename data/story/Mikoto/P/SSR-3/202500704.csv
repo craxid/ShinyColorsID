@@ -1,0 +1,131 @@
+id,name,text,trans
+2025007040010,美琴,………………,……………………
+0000000000000,プロデューサー,"美琴ー……って
+あれ？","Mikotoー……eh
+apa？"
+2025007040020,美琴,……プロデューサー,……Produser
+0000000000000,プロデューサー,"いや、様子見に来たんだ
+差し入れついでに","Nggak, aku datang melihat keadaanmu
+Sekalian membawakan oleh-oleh"
+0000000000000,プロデューサー,"いつも通り気が付かないかなと思って
+声かけようとしたんだけど……","Kupikir seperti biasa kamu nggak akan menyadari
+jadi mau kupanggil, tapi……"
+0000000000000,プロデューサー,"丁度休憩中だったか？
+それとも、具合でも悪いとか──……","Kebetulan sedang istirahat？
+Atau, kamu merasa nggak enak badan──……"
+2025007040030,美琴,"ううん、大丈夫
+……考え事中だったの","Nggak, nggak apa-apa
+……Aku sedang berpikir"
+0000000000000,プロデューサー,"……そうか
+また考え事か","……Begitu ya
+Berpikir lagi ya"
+0000000000000,プロデューサー,"じゃあ、邪魔にならないように
+俺はもう行ったほうがいいかな","Kalau begitu, supaya nggak mengganggu
+sebaiknya aku pergi saja ya"
+0000000000000,プロデューサー,これだけ、置いていくよ,Ini saja kutinggalkan
+2025007040040,美琴,"あ……
+待って、プロデューサー","Ah……
+Tunggu, Produser"
+2025007040050,美琴,少し、話してもいい？,Boleh bicara sebentar？
+0000000000000,プロデューサー,………………,……………………
+2025007040060,美琴,この間、トレーナーに聞いてみたの,Kemarin aku bertanya pada trainer
+2025007040070,美琴,"どうやったらパフォーマンスに活かせるような
+表現力を磨けるかなって","Bagaimana caranya mengasah daya ekspresi
+yang bisa dimanfaatkan untuk penampilan"
+2025007040080,美琴,"何か良さそうなレッスンがあれば
+受けたいと思ってるって伝えて","Kalau ada latihan yang kelihatan bagus
+aku ingin menerimanya, kusampaikan begitu"
+0000000000000,プロデューサー,うん,Iya
+2025007040090,美琴,そしたら逆に質問をされて……,Lalu aku malah ditanya balik……
+2025007040100,美琴,"──『美琴ちゃんは、
+どういうものを表現したいのか』って","──『Mikoto-chan,
+hal seperti apa yang ingin kamu ekspresikan』 begitu"
+2025007040110,美琴,"…………
+すぐに答えることができなかった","…………
+Aku nggak bisa langsung menjawab"
+0000000000000,プロデューサー,…………,…………
+2025007040120,美琴,"何を表現したらいいのか
+……したいのか────……","Apa yang sebaiknya diekspresikan
+……ingin diekspresikan────……"
+2025007040130,美琴,………………,……………………
+0000000000000,プロデューサー,そうだったのか,Begitu ya
+select,,なるほどな,Paham
+select,,いいんじゃないか,Bukannya nggak apa-apa
+select,,もっと考えていこう,Ayo pikirkan lebih lagi
+0000000000000,プロデューサー,"それで、何か答えが出たのか？
+美琴の中で","Lalu, apa ada jawaban yang muncul？
+Di dalam Mikoto"
+2025007040140,美琴,…………ううん,…………Nggak
+0000000000000,プロデューサー,そうか,Begitu ya
+0000000000000,プロデューサー,"……じゃあ、一旦
+考えるのも休憩にするのはどうかな","……Kalau begitu, untuk sementara
+beristirahat dari berpikir bagaimana"
+2025007040150,美琴,え…………,Eh…………
+0000000000000,プロデューサー,"美琴が今まで培ってきた
+歌やダンスの技術はすごい","Teknik menyanyi dan menari yang selama ini
+diasah Mikoto itu hebat"
+0000000000000,プロデューサー,"ちょっとやそっとじゃ、誰も追いつかない
+ものになってると思うよ","Dengan usaha seadanya, nggak ada yang bisa mengejar
+menurutku sudah jadi seperti itu"
+2025007040160,美琴,"…………
+……そうかな","…………
+……Begitukah"
+0000000000000,プロデューサー,"うん
+だからさ","Iya
+Makanya"
+0000000000000,プロデューサー,焦らなくてもいいんじゃないか,"Kamu nggak perlu terburu-buru, bukan？"
+0000000000000,プロデューサー,"今までやってきたことが
+間違っていたわけじゃないんだ","Hal yang selama ini kamu lakukan
+bukanlah kesalahan"
+2025007040170,美琴,…………,…………
+0000000000000,プロデューサー,"ほら、休憩にしよう
+今日の差し入れ、はづきさんのおすすめなんだ","Nih, istirahat yuk
+Oleh-oleh hari ini rekomendasi Hazuki-san"
+2025007040180,美琴,…………うん,…………Iya
+2025007040190,美琴,"ありがとう
+プロデューサー","Terima kasih
+Produser"
+0000000000000,プロデューサー,すぐに答えが出なくてもさ,Meski jawabannya nggak segera muncul
+2025007040200,美琴,え…………,Eh…………
+0000000000000,プロデューサー,まずはそれを、じっくり考えていくっていうのも,Pertama-tama memikirkannya dengan sungguh-sungguh itu juga
+0000000000000,プロデューサー,"多分、表現力を磨くってことに
+繋がってるんだと思うよ","Mungkin terhubung dengan
+mengasah daya ekspresi menurutku"
+2025007040210,美琴,……そうかな,……Begitukah
+0000000000000,プロデューサー,"それを探しながら、
+今の美琴の気持ちを表現していけばいいんじゃないか","Sambil mencarinya,
+ekspresikan perasaan Mikoto sekarang, bukannya begitu"
+0000000000000,プロデューサー,"答えが見つからないなら、
+その気持ちをそのまま表現したっていい","Kalau jawabannya nggak ketemu,
+perasaan itu diekspresikan apa adanya juga boleh"
+2025007040220,美琴,"…………
+私の……気持ち……","…………
+Perasaanku……"
+0000000000000,プロデューサー,うん,Iya
+0000000000000,プロデューサー,"それに、答えはもう
+美琴自身の中にあるのかもしれないじゃないか","Dan lagi, jawabannya mungkin sudah
+ada di dalam Mikoto sendiri, bukan？"
+0000000000000,プロデューサー,まだ、気が付いてないだけでさ,Kamu cuma belum menyadarinya
+2025007040230,美琴,…………うん,…………Iya
+2025007040240,美琴,そうだったら、いいけど,"Kalau begitu, syukurlah"
+0000000000000,プロデューサー,答えが、見つかるかはわからないけどさ,"Apa jawabannya akan ketemu, aku nggak tahu sih"
+2025007040250,美琴,え…………,Eh…………
+0000000000000,プロデューサー,"何を見て、良いと思うか……とか
+何に感動するかなんて","Melihat apa, berpikir bagus……atau
+terharu oleh apa"
+0000000000000,プロデューサー,人によっても、その時によっても違う,"Tergantung orangnya, tergantung waktunya juga berbeda"
+2025007040260,美琴,…………,…………
+0000000000000,プロデューサー,"だから、きっと誰かを感動させるっていうことに
+正解は無いんじゃないかな","Makanya, pasti untuk membuat seseorang terharu
+nggak ada jawaban yang benar mungkin"
+2025007040270,美琴,じゃあ……────,Kalau begitu……────
+0000000000000,プロデューサー,"だからこそ、美琴自身が
+それを考え続けていくしかない","Makanya Mikoto sendiri
+hanya bisa terus memikirkannya"
+0000000000000,プロデューサー,何を表現したいのか,Apa yang ingin kamu ekspresikan
+2025007040280,美琴,…………,…………
+2025007040290,美琴,"…………
+そうかもしれないね","…………
+Mungkin begitu ya"
+info,produce_events/202500704.json,
+Translator,pygoscelis,

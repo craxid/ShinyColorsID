@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,"ダンスのトレーナーさんが、美琴には
+教えることがないって困ってたよ","Trainer menari-san, buat Mikoto
+nggak ada yang diajarkan katanya bingung lho"
+1025001001410010,美琴,……そうなの？,……Begitu ya?
+1025001001410020,美琴,"そういえば、前にダンストレーナーとか
+振付師って道もあるって","Oh iya, dulu jalan trainer menari atau
+koreografer juga ada katanya"
+1025001001410030,美琴,……誰かに言われた気がする,……Ada yang bilang rasanya
+select,,"でも、アイドル
+を選んだんだな","Tapi, idol
+yang kamu pilih ya"
+select,,"……そう
+だったのか","……Begitu
+rupanya"
+select,,"そうならなくて
+よかったよ","Nggak jadi begitu
+syukurlah lho"
+1025001001410040,美琴,"……うん
+だって、ステージに立ちたいから","……Iya
+Soalnya, ingin berdiri di panggung"
+1025001001410050,美琴,"だけど振り付けは
+やれる機会があればいいな","Tapi koreografi
+kalau ada kesempatan melakukannya bagus ya"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+1025001001410060,美琴,"もちろん、私は
+そんな気、全然無かったけど","Tentu, aku
+niat begitu, sama sekali nggak ada sih"
+1025001001410070,美琴,……今も、これからもね,"……Sekarang juga, ke depan juga ya"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+1025001001410080,美琴,……うん、だけど,"……Iya, tapi"
+1025001001410090,美琴,"きっとそう言ってくれた人も
+私の為に、言ってくれたんだと思うの","Pasti orang yang bilang begitu juga
+demi aku, bilang begitu menurutku"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102500100141.json,
+Translator,Pluie,

@@ -1,0 +1,19 @@
+id,name,text,trans
+0000000000000,プロデューサー,"うん、美味しい
+外側はビターチョコレートなんだな。ちょっと苦い","Iya, enak
+Luarnya cokelat pahit ya. Agak pahit"
+4902400500010,美琴,うん、苦いね,"Iya, pahit ya"
+0000000000000,プロデューサー,あ、でも中心の方は甘いみたいだ,"Ah, tapi tengahnya manis kayaknya"
+4902400500020,美琴,……本当だね、甘い,"……Benar ya, manis"
+0000000000000,プロデューサー,一緒に食べるとちょうどいいな,Kalau dimakan bareng pas ya
+4902400500030,美琴,苦くて……甘い,Pahit…… manis
+4902400500040,美琴,"……あ、プロデューサー
+口の横にチョコがついているみたい","……Ah, Produser
+Di samping mulutmu ada cokelat kayaknya"
+0000000000000,プロデューサー,え、どっちだ？　こっちか？,"Eh, sebelah mana? Sini?"
+4902400500050,美琴,"そっちじゃなくて
+あっ……広がっちゃった","Bukan situ
+Ah…… menyebar deh"
+4902400500060,美琴,髭みたい,Seperti kumis
+info,special_communications/490240050.json,
+Translator,pygoscelis,

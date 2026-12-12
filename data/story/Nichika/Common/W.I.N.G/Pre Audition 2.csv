@@ -1,0 +1,22 @@
+id,name,text,trans
+4024001000120010,にちか,────────♪,────────♪.
+0000000000000,プロデューサー,"音聴いてイメージトレーニングか……
+いい感じでテンション作れてるな","Dengar suara image training ya……
+Membuat tensi dengan rasa bagus ya."
+select,,────♪,────♪.
+select,,邪魔しないよ,Tidak mengganggu lho.
+select,,頑張ろうな！,Ayo berusaha ya!
+4024001000120020,にちか,"やーめーてーくーだーさーいーーーー
+真剣なのでー！","Ja-nga-n la-ku-kanーーーー.
+Serius soalnyaー！"
+0000000000000,プロデューサー,（はは、よかった。表情がほぐれたみたいだ）,"(Haha, syukurlah. Ekspresinya sepertinya reda.)"
+4024001000120030,にちか,"あ、もう大丈夫なので！
+プレーヤー、持っててくださーい","Ah, sudah tidak apa-apa jadi!
+Player-nya, pegangkan yaー."
+0000000000000,プロデューサー,（はは、調子よさそうだ）,"(Haha, sepertinya mood bagus.)"
+4024001000120040,にちか,"────？　なんですかー？
+邪魔しないでくださいー！","────？ Apaー？
+Jangan ganggu tolongー！"
+0000000000000,プロデューサー,（す、すまん……集中してるんだよな）,(Ma-maaf……sedang fokus ya.)
+info,produce_communication_cheers/402400100012.json,
+Translator,alice,

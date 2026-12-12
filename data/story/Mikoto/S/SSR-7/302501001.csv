@@ -1,0 +1,87 @@
+id,name,text,trans
+3025010010010,ルカ,さっむ……！！！！,Dingin……！！！！
+3025010010020,美琴,そんなに薄着だもん,Pakaiannya setipis itu sih.
+3025010010030,ルカ,"……来た時は寒くなかったんだよ
+今日はこんな遅くなると思わなかったし","……Waktu datang tidak dingin.
+Hari ini juga tidak menyangka akan selarut ini."
+3025010010040,ルカ,うちらだけ残りとか……,Tinggal kita saja……
+3025010010050,美琴,"仕方ないよ
+私たちができてなかったんだから","Mau bagaimana lagi.
+Karena kita belum bisa melakukannya."
+3025010010060,ルカ,……それは、そうなんだけど……,……Itu betul sih……
+3025010010070,ルカ,"あー……
+早く冬終われー……！","Ahー……
+Cepat berakhir dong, musim dinginー……！"
+3025010010080,美琴,……,……
+3025010010090,美琴,"自分が着こむより
+季節に変わってもらうつもりなんだ？","Memakai baju lebih tebal.
+Atau kamu mau musimnya yang berubah?"
+3025010010100,ルカ,"寒過ぎるのが悪い
+てゆうか、美琴は着込みすぎなんだよ","Terlalu dinginnya yang salah.
+Lagipula, Mikoto pakai baju terlalu tebal."
+3025010010110,美琴,"……だって、寒いから
+東京って","……Soalnya dingin.
+Tokyo itu."
+3025010010120,ルカ,…………,………………
+3025010010130,美琴,──……,──……
+3025010010140,ルカ,────あ……,────Ah……
+3025010010150,美琴,"……？
+何……？","……？
+Apa……？"
+3025010010160,ルカ,"いや、なんかいい匂いしたから
+コーヒーみたいな……","Tidak, ada bau enak.
+Seperti kopi……"
+3025010010170,美琴,……そこのお店かな？,……Toko di sana ya?
+3025010010180,ルカ,ほんとだ……！,Benar……！
+3025010010190,美琴,え……寄って行くの？,Eh…… mampir?
+3025010010200,ルカ,"テイクアウト！
+あったかいの飲めば少しはマシになる気がする！","Takeout!
+Kalau minum yang hangat sepertinya sedikit lebih baik!"
+3025010010210,美琴,…………,………………
+3025010010220,美琴,そっか……じゃあ、私も,"Begitu…… kalau begitu, saya juga."
+3025010010230,ルカ,え……！？,Eh……！？
+3025010010240,美琴,何？,Apa?
+3025010010250,ルカ,いや……、珍しいなって思っただけ,Tidak…… cuma berpikir langka saja.
+0000000000000,カフェの店員,"──いらっしゃいませ
+店内でお召し上がりですか？","──Selamat datang.
+Makan di tempat?"
+3025010010260,ルカ,"あー……えっと
+持って帰ります……で","Ahー…… eeto.
+Bawa pulang…… saja."
+3025010010270,ルカ,美琴、何にする？,"Mikoto, mau apa?"
+3025010010280,美琴,…………,………………
+3025010010290,美琴,"わからない
+……何がおすすめ？","Tidak tahu.
+……Rekomendasinya apa?"
+3025010010300,ルカ,…………えっと……,…………Eeto……
+3025010010310,ルカ,……,……
+3025010010320,ルカ,"……すいません
+おすすめってなんですか？","……Permisi.
+Rekomendasinya apa?"
+0000000000000,カフェの店員,そうですね……,Begini ya……
+0000000000000,カフェの店員,"優しくてまろやかな味わいなので
+カフェラテから始めてみるのはいかがでしょう","Rasanya lembut dan creamy.
+Bagaimana kalau mulai dari cafe latte?"
+3025010010321,美琴＆ルカ,…………,………………
+3025010010330,ルカ,じゃ……、それふたつで,Kalau…… itu dua.
+0000000000000,カフェの店員,"ありがとうございます！
+よかったら次にまたおすすめさせてくださいね","Terima kasih banyak!
+Kalau berkenan lain kali izinkan saya merekomendasikan lagi ya."
+3025010010340,ルカ,……はい,……Baik.
+3025010010341,美琴＆ルカ,────……！,────……！
+3025010010342,美琴＆ルカ,…………！,…………！
+3025010010350,ルカ,"……っ
+なんだよ、同時に逆のこと言ってんじゃん","……っ
+Apa sih, bilang hal berlawanan bersamaan."
+3025010010360,美琴,"……だって
+このカフェラテ、すごく熱いよ","……Soalnya.
+Cafe latte ini panas banget."
+3025010010370,ルカ,"外がこんだけ寒いんだから
+ちょうどいいって","Di luar sedingin ini.
+Pas saja kan."
+3025010010371,美琴＆ルカ,…………,………………
+3025010010372,美琴＆ルカ,……おいしい,……Enak.
+3025010010380,ルカ,……！,……！
+3025010010390,美琴,……今度は揃ったね,……Kali ini sama ya.
+info,produce_events/302501001.json,
+Translator,Ruru,

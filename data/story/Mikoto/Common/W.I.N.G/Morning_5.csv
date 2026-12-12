@@ -1,0 +1,29 @@
+id,name,text,trans
+0000000000000,プロデューサー,"美琴は、地元から出てきて
+もう長いよな？","Mikoto, keluar dari kampung halaman
+sudah lama ya?"
+1025001000510010,美琴,"……うん、そうだね
+もう10年","……Iya, begitu ya
+Sudah 10 tahun"
+0000000000000,プロデューサー,"じゃあ、家事とかも
+得意なのか？","Kalau begitu, pekerjaan rumah juga
+jago ya?"
+1025001000510020,美琴,え……？,Eh……?
+select,,洗濯とか,Mencuci gitu
+select,,掃除とか,Membersihkan gitu
+select,,料理とか,Memasak gitu
+1025001000510030,美琴,うん、洗濯はするよ,"Iya, mencuci kulakukan lho"
+1025001000510040,美琴,……洗濯機が、大体してくれるから,"……Mesin cuci, kebanyakan yang melakukan sih"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+1025001000510050,美琴,……うん,……Iya
+1025001000510060,美琴,"ほとんど物が無いから、
+掃除は楽なの","Hampir nggak ada barang sih,
+membersihkan mudah"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+1025001000510070,美琴,うーん……料理か……,Hmm…… memasak ya……
+1025001000510080,美琴,"でも、買ったほうが結局
+美味しいし、安くないかな？","Tapi, beli akhirnya
+lebih enak dan murah kan?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102500100051.json,
+Translator,Pluie,

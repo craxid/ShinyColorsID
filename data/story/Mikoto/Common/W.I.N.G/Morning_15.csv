@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,美琴、おはよう！,"Mikoto, selamat pagi!"
+1025001001510010,美琴,"おはよう、プロデューサー
+朝から元気がいいね","Selamat pagi, Produser
+Dari pagi bersemangat ya"
+0000000000000,プロデューサー,"ああ！
+美琴もいつもより元気そうじゃないか？","Iya!
+Mikoto juga lebih bersemangat dari biasanya kan?"
+1025001001510020,美琴,"そうかな？
+自分じゃよくわからないけど","Begitu ya?
+Sendiri nggak paham sih"
+select,,"美琴のこと
+わかってきた","Soal Mikoto
+mulai kupahami"
+select,,"２８３プロに
+慣れてきたのかも","Di 283Pro
+mulai terbiasa mungkin"
+select,,"はは、
+気のせいかな","Haha,
+perasaanku saja ya"
+0000000000000,プロデューサー,"……って、気がしてるだけ
+かもしれないけど……","……gitu, cuma perasaan
+mungkin sih……"
+1025001001510030,美琴,"ううん、そんな事無い
+……いつもありがとう","Nggak, nggak begitu
+……selalu makasih"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+1025001001510040,美琴,……うん、そうかもしれない,"……Iya, mungkin begitu"
+1025001001510050,美琴,"変わった事務所だって
+思っていたのにね","Agensi aneh
+kupikir padahal ya"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+1025001001510060,美琴,……私もわからないから,……Aku juga nggak tahu sih
+1025001001510070,美琴,"プロデューサーがわからないなら
+誰もわからないと思うよ","Kalau Produser nggak tahu
+nggak ada yang tahu menurutku lho"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102500100151.json,
+Translator,Pluie,

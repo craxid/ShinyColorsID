@@ -1,0 +1,55 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──ええと、差入れ持ってきたぞ
+よかったら","──Eeto, saya bawa oleh-oleh lho.
+Kalau berkenan."
+1024001000210010,にちか,わー！　お菓子じゃないですかー！！,Waー！ Camilan kanー！！
+1024001000210020,にちか,"────えーっ、でもこれ
+思いっきりスナック菓子なんですけど……！","────Eeーっ, tapi ini.
+Snack banget sih……！"
+0000000000000,プロデューサー,"え？　あぁ……
+にちか、この前好きだって言ってたから……","Eh? Ah……
+Nichika, waktu itu bilang suka jadi……"
+1024001000210030,にちか,"この前はこの前ですってー……！
+今日からダイエット期間入ってるんですよーもうーーー！！","Waktu itu ya waktu ituー……！
+Mulai hari ini masuk masa diet lhoーsudahーーー！！"
+select,,"そ、それは
+すまん……","I-itu.
+Maaf……"
+select,,"……！
+そうだったのか……","……！
+Begitu ya……"
+select,,"無理しなくって
+いいんだ","Tidak memaksakan.
+Boleh lho."
+1024001000210040,にちか,"はぁーー348キロカロリーかぁーーー……じゃ
+50キロカロリー上限で、何個食べれるか計算してください","Haaーー348 kilokalori yaーーー……kalau begitu.
+Batas 50 kilokalori, hitungkan berapa bisa dimakan."
+0000000000000,プロデューサー,"え？　……と、348だから……
+これの７分の１だろ……大体…………ええと………","Eh? ……To, 348 jadi……
+Sepertujuh ini kan……kira-kira…………eeto………."
+1024001000210050,にちか,"……もういいですー！
+じゃ、プロデューサーさんも食べるの手伝ってくださいねーー","……Sudah cukupー！
+Kalau begitu, Produser-san juga bantu makan yaーー."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa bicara menyenangkan ya.)"
+1024001000210060,にちか,"そうですー
+タイミングわるいなー……！","Betulー.
+Timingnya buruk yaー……！"
+1024001000210070,にちか,"えっとー……何キロ走ったらプラマイゼロになるか
+計算してください。それで、伴走お願いします","Eetoー……berapa kilo lari jadi plus minus nol.
+Hitungkan. Lalu, temani lari tolong."
+0000000000000,プロデューサー,"えっ、お、おう……！
+任せてくれ……！","Eh, o-oh……！
+Serahkan padaku……！"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, bisa bicara normal ya.)"
+1024001000210080,にちか,"……うわー
+すっごい他人事ですねー……！","……Uwaー.
+Seperti urusan orang lain banget yaー……！"
+1024001000210090,にちか,"無理しなきゃいけないから無理してるんじゃないですかー
+……これはもらいますけどー","Karena harus memaksakan diri saya memaksakan diri kanー.
+……Ini saya terima sihー."
+0000000000000,プロデューサー,"お、おう……すまん
+これからは買う前に相談するよ……！","O-oh……maaf.
+Mulai sekarang sebelum beli akan konsultasi lho……！"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uっ……gawat. Harusnya bilang hal lain ya……)
+info,produce_communications/102400100021.json,
+Translator,Tuna/Doodle,

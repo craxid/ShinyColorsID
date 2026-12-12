@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000,プロデューサー,"あれ、美琴
+来てたのか","Eh, Mikoto
+sudah datang ya"
+0000000000000,プロデューサー,おはよう！,Selamat pagi!
+1025001000110010,美琴,……うん、おはよう,"……Iya, selamat pagi"
+0000000000000,プロデューサー,なんだ、朝なのに元気が無いな,"Kenapa, pagi padahal nggak bersemangat ya"
+select,,"朝ご飯
+食べたか？","Sarapan
+sudah makan?"
+select,,"ちゃんと
+寝れたか？","Tidur
+dengan benar?"
+select,,"規則正しい
+生活しないとな","Hidup teratur
+harus ya"
+0000000000000,プロデューサー,"もしまだなら、
+このパン、食べるか？","Kalau belum,
+roti ini, mau makan?"
+1025001000110020,美琴,"……いいの？
+じゃあ、いただこうかな","……Boleh?
+Kalau begitu, kumakan ya"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+1025001000110030,美琴,"え？
+うん、これから帰って寝るよ","Eh?
+Iya, sekarang pulang dan tidur lho"
+0000000000000,プロデューサー,えっ、これから……！？,"Eh, sekarang……!?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+0000000000000,プロデューサー,体調管理もしっかりな！,Jaga kondisi tubuh dengan benar ya!
+1025001000110040,美琴,"……うん
+でも、大丈夫だから","……Iya
+tapi, nggak apa-apa sih"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102500100011.json,
+Translator,Pluie,

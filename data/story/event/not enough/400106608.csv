@@ -1,0 +1,133 @@
+id,name,text,trans
+0000000000000,プロデューサー,……鳴りやまないな、拍手,"...Tepuk tangannya tidak berhenti, ya."
+0000000000000,プロデューサー,"────ずっと、聞いていたいような気もするけど
+そんな暇は……ないよな","────Rasanya ingin mendengarkannya terus, tapi
+tidak ada waktu untuk itu, ya."
+select,,さぁ、もう行こう,"Ayo, kita pergi."
+0000000000000,プロデューサー,これからまた、忙しくなる,Mulai sekarang akan sibuk lagi.
+0000000000000,司会,はーい、それじゃあ次の問題でラストでーす！,"Baik, kalau begitu soal berikutnya yang terakhir!"
+0000000000000,司会,"最後の問題、正解しましたら！
+10ポイントあげちゃいまーす！","Kalau soal terakhir dijawab benar!
+Akan kuberikan 10 poin!"
+0000000000000,司会,"しかもなぞなぞ出しちゃうから！
+もうこれはあれだ！　瞬発力の戦いになりますね！","Apalagi ini teka-teki!
+Ini akan jadi pertarungan kecepatan reaksi!"
+0000000000000,司会,それじゃいきまーす！,"Kalau begitu, kita mulai!"
+0000000000000,,パンはパンでも、食べられないパンは！？,"Pan adalah roti, tapi pan apa yang tidak bisa dimakan!?"
+4001066080010,にちか,……！,...!
+4001066080020,美琴,答えるね,"Aku jawab, ya?"
+4001066080030,にちか,は、はい……！,I-iya...!
+0000000000000,司会,はいっ！　じゃあ正解言っちゃって！,Baik! Kalau begitu ucapkan jawaban benarnya!
+4001066080040,美琴,すごくまずくて食べられないパン,Pan yang sangat tidak enak sampai tidak bisa dimakan.
+0000000000000,司会,うーん……正解！,Hmm... Benar!
+0000000000000,司会,"正確に言うと、正解にしました！
+決して間違ってはいませんので！","Tepatnya, kujadikan jawaban benar!
+Sama sekali tidak salah, kok!"
+0000000000000,タレント,いやいや、そんなんアリですかー！,"Tidak, tidak, itu boleh!?"
+0000000000000,司会,"アリでーす
+司会者の権限でアリにしましたー","Boleh.
+Dengan wewenang pembawa acara, kujadikan boleh."
+0000000000000,司会,"────ということで！
+優勝は、シーズのおふたりでーす！","────Dengan begitu!
+Pemenangnya adalah kalian berdua dari SHHis!"
+4001066080050,にちか,"け、結果オーライですね！
+────ははっ、やった……！","Ha-hasilnya baik, ya!
+────Haha, berhasil...!"
+0000000000000,ギャル風の女性１,"……何今の、
+『すごくまずくて食べられないパン』って────","...Apa tadi itu,
+『pan yang sangat tidak enak sampai tidak bisa dimakan』────"
+0000000000000,ギャル風の女性１,地味に笑えるんですけど,"Diam-diam lucu, sih."
+0000000000000,ギャル風の女性２,"シーズのミコトさんって、綺麗なだけじゃないんだね
+なんか……天然？　な感じ、ちょっとヤバイんだけど","Mikoto-san dari SHHis bukan cuma cantik, ya.
+Rasanya... polos? Begitu, agak gawat, sih."
+0000000000000,ギャル風の女性１,……ていうか、ああいう番組も出るんだねー,"...Ngomong-ngomong, mereka tampil di acara seperti itu juga, ya."
+0000000000000,ギャル風の女性２,"うん。シーズって、パフォーマンスに
+めっちゃ力入れてるイメージだったー","Iya. SHHis kesannya
+sangat fokus pada performa."
+0000000000000,ギャル風の女性１,"あ、わかるー
+でも……ちょっといろいろ、見てみよっかなー","Ah, paham.
+Tapi... mungkin aku coba lihat berbagai hal mereka."
+0000000000000,プロデューサー,あ、お疲れ様でした……！,"Ah, kerja bagus hari ini...!"
+0000000000000,番組スタッフ,どうも、お疲れ様ですー,"Halo, kerja bagus juga."
+0000000000000,プロデューサー,今日は本当にありがとうございました……！,Hari ini benar-benar terima kasih banyak...!
+0000000000000,プロデューサー,"３曲もパフォーマンスできる番組に
+出演できるなんてことはそうそうないので────","Bisa tampil di acara yang bisa menampilkan
+3 lagu itu jarang sekali, jadi────"
+0000000000000,プロデューサー,七草も緋田も、大変喜んでいました……！,Nanakusa maupun Aketa sangat senang...!
+0000000000000,番組スタッフ,いえいえ、こちらこそありがとうございました……！,"Tidak, tidak, kami yang berterima kasih...!"
+0000000000000,番組スタッフ,"今、舞台とかテレビとか、
+結構、忙しくされてるんですよね？","Sekarang mereka cukup sibuk dengan
+panggung dan televisi, ya?"
+0000000000000,番組スタッフ,"スケジュールを押さえていただくのも
+大変だったんじゃないですか？","Mengamankan jadwal mereka juga
+pasti repot, kan?"
+0000000000000,プロデューサー,"はい、おかげさまでスケジュール的には
+詰まっている状態なんですが","Iya, berkat Anda jadwalnya
+penuh, tapi"
+0000000000000,プロデューサー,シーズの主戦場は、あくまでステージですので……,medan utama SHHis tetap panggung...
+0000000000000,番組スタッフ,"そうなんですね……
+その気持ち、ちゃんと伝わってると思いますよ","Begitu, ya...
+Perasaan itu pasti tersampaikan dengan benar, menurutku."
+0000000000000,プロデューサー,あ、ありがとうございます……,"Ah, terima kasih banyak..."
+0000000000000,番組スタッフ,"リリースとかの話あったら、またご連絡くださいね
+────私もシーズを応援していますので","Kalau ada pembicaraan soal rilis, hubungi lagi, ya.
+────Saya juga mendukung SHHis."
+0000000000000,プロデューサー,……はい！,...Baik!
+0000000000000,音楽番組司会,"『────シーズのおふたりでした
+ありがとうございました……！』","『────Itu tadi kalian berdua dari SHHis.
+Terima kasih banyak...!』"
+0000000000000,音楽番組司会,『いや～、今日も圧巻のパフォーマンスでしたね……』,"『Wah, hari ini juga performa yang luar biasa, ya...』"
+0000000000000,居酒屋女将,"はい、こちら茄子の揚げびたしねー
+お待たせしましたー","Baik, ini terong goreng rendamnya.
+Terima kasih sudah menunggu."
+0000000000000,演出家,"あ、どうもー
+────お、今日もうまそうっすねー","Ah, makasih.
+────Oh, hari ini juga kelihatan enak."
+0000000000000,居酒屋女将,"あのさ、さっきからずっとテレビ見てたけど
+お客さんも好きなの、シーズ","Hei, dari tadi kamu terus menonton televisi,
+kamu juga suka SHHis?"
+0000000000000,演出家,"あー……そうですね
+────はい、好きです","Ah... begitu, ya.
+────Iya, saya suka."
+0000000000000,居酒屋女将,"そうなんだー
+なんか私も最近ハマっちゃってー","Begitu, ya.
+Aku juga akhir-akhir ini ketagihan."
+0000000000000,居酒屋女将,"最初のうちはさ、
+なんか違和感あったのよ、あのユニット","Awalnya,
+unit itu rasanya agak janggal."
+0000000000000,居酒屋女将,ほら、結構、年も離れてるし────,Soalnya usia mereka cukup jauh────
+0000000000000,居酒屋女将,"言っちゃ悪いけど、素人目にも実力の差？　
+っていうのが見えちゃってさー","Maaf mengatakannya, tapi perbedaan kemampuan?
+Itu terlihat bahkan oleh mata awam."
+0000000000000,演出家,へぇ～、そうなんすね,"Oh, begitu, ya."
+0000000000000,居酒屋女将,"……でも最近は、
+そんなこと気にならなくなってきたのよ","...Tapi akhir-akhir ini,
+hal seperti itu tidak lagi kupedulikan."
+0000000000000,演出家,なんでですか？,Kenapa?
+0000000000000,居酒屋女将,"私の勝手な妄想だし、イチファンとして
+そうであってほしい、ってだけなんだけど……","Ini cuma khayalanku sendiri, dan sebagai penggemar
+aku cuma berharap begitu, tapi..."
+0000000000000,居酒屋女将,"このふたりはきっと、ただ一緒に
+いたいだけなんだろうなって……思ってね","Mereka berdua pasti cuma ingin
+bersama saja... begitu pikirku."
+0000000000000,演出家,…………,............
+0000000000000,居酒屋女将,"なんとなーくわかるでしょ！
+なんか……なんていうの？　そういう気持ち！","Entah bagaimana kamu paham, kan!
+Rasanya... apa, ya? Perasaan seperti itu!"
+0000000000000,演出家,語った割には、締めの方ざっくりしてるな～,"Meski sudah bicara panjang, penutupnya kasar sekali."
+0000000000000,居酒屋女将,"いいのよ、そんな感じで！
+じゃ、ゆっくりしていってね～","Tidak apa-apa, begitu saja!
+Kalau begitu, santai saja, ya~"
+0000000000000,演出家,"理由なんてなくてもいい
+だたそこにいたいってのが、一番強いのかもなー","Tidak perlu alasan.
+Cuma ingin berada di sana, itu mungkin yang terkuat."
+4001066080060,リリア,"『────どうせ朽ちるのなら、
+ずっとここで踊っていたい、あなたと』","『────Kalau toh akan membusuk,
+aku ingin terus menari di sini, bersamamu』"
+4001066080070,マーレイ,"『いなくなることができないのなら、
+この一瞬を、ずっと心に刻み付けたい』","『Kalau aku tidak bisa menghilang,
+aku ingin mengukir momen ini selamanya di hati』"
+4001066080071,リリア＆マーレイ,『だから、明日が来るまであなたと』,"『Karena itu, sampai besok tiba, bersamamu』"
+4001066080072,にちか＆美琴,一緒に,Bersama.
+info,game_event_communications/400106608.json,
+Translator,pygoscelis,

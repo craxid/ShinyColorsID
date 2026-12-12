@@ -1,0 +1,29 @@
+id,name,text,trans
+0000000000000000,プロデューサー,"そういえば、
+局のディレクターさんがルカのこと褒めてたぞ","Oh iya,
+direktur stasiun TV memuji Luca lho"
+1026001001510010,ルカ,……褒める？,……Memuji?
+0000000000000000,プロデューサー,"物怖じしないし、
+独特の世界観を持ってるから面白いって","Katanya kamu nggak gampang gentar,
+dan punya pandangan dunia yang unik jadi menarik"
+1026001001510020,ルカ,…………,…………
+select,,"物怖じしないは
+合ってるよな","Soal nggak gampang gentar
+itu cocok ya"
+select,,"自分では
+心当たりないか？","Kamu sendiri
+merasa begitu nggak?"
+select,,独特の世界観は……,Pandangan dunia yang unik itu……
+1026001001510030,ルカ,"物怖じ……？
+……………………","Gentar……?
+……………………"
+0000000000000000,プロデューサー,いや、心当たりがないならいいんだ……ははは,"Nggak, kalau kamu nggak merasa ya nggak apa-apa…… hahaha"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+1026001001510040,ルカ,ねェよ……,Nggak ada……
+1026001001510050,ルカ,んなもんいちいち意識しねぇだろ,Aku nggak mikirin hal begituan satu-satu
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+1026001001510060,ルカ,どこが独特なんだよ……,Uniknya di mana sih……
+1026001001510070,ルカ,意味わかんねェ……,Nggak ngerti……
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102600100151.json,
+Translator,Burbur,

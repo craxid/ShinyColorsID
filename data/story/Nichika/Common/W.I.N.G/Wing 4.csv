@@ -1,0 +1,110 @@
+id,name,text,trans
+0000000000000,プロデューサー,"────もしもし、ええ……
+今日もやりすぎないように注意をお願いできましたら……","────Halo, iya……\nHari ini juga, kalau bisa tolong ingatkan dia supaya nggak berlebihan……"
+0000000000000,プロデューサー,"……ええ、本当に上手くなって……正直驚いてます
+もともと知識は豊富でしたし、筋もいいというか……","……Iya, dia beneran jadi makin jago…… jujur aku kaget\nDari awal pengetahuannya memang luas, bakatnya juga bagus……"
+0000000000000,プロデューサー,"あとはもう、体を壊さないように……ええ
+ありがとうございます、先生。それでは────","Setelah ini tinggal jangan sampai badannya rusak…… iya\nTerima kasih, Sensei. Kalau begitu────"
+1024001050010,にちか,"────社長
+打ち合わせが応接室になったので、待機させてください","────Shachou\nRapatnya jadi di ruang tamu, jadi izinkan saya menunggu di sini"
+1024001050020,にちか,"────社長？　誰もいないですか……？
+入っちゃいますよ…………",────Shachou? Nggak ada orang ya……?\nSaya masuk loh…………
+1024001050030,にちか,"────すごい……こんな部屋だったんだ……
+トロフィーとかいっぱい……",────Keren…… ternyata ruangannya kayak gini……\nTrofinya banyak banget……
+1024001050040,にちか,あ、レコードもある────,"Ah, ada piringan hitam juga────"
+0000000000000,プロデューサー,"『平凡』な子にできる200％のことを、
+にちかは見せてくれてるよ","Hal yang bisa dilakukan anak 『biasa』 sebesar 200%,\nitu yang kamu tunjukkan padaku, Nichika"
+0000000000000,プロデューサー,"ここまで来たんだ……
+あとは思う存分、やってもらいたい",Kita sudah sampai sejauh ini……\nSetelah ini aku mau kamu melakukannya sepuasnya
+0000000000000,プロデューサー,"……
+でも────",……\nTapi────
+1024001050050,にちか,──────！,──────!
+1024001050060,にちか,"な……なみちゃんの12インチだ…………！
+なんで……こんなとこに…………",I-ini piringan 12 inci Nami-chan…………!\nKenapa…… ada di tempat kayak gini…………
+0000000000000,プロデューサー,"にちか、本当にこれで……
+君はハッピーなんだろうか","Nichika, beneran dengan begini……\napa kamu bahagia?"
+0000000000000,プロデューサー,"こういうことを……
+やりたかったのか？　にちか────",Hal kayak gini……\napa ini yang ingin kamu lakukan? Nichika────
+1024001050070,にちか,"────すごい……これって白盤…………？
+タイトル手書きになってる…………",────Keren…… ini piringan putih…………?\nJudulnya ditulis tangan…………
+1024001050080,にちか,……え──────,……Eh──────
+0000000000000,off,『八雲なみ／そうなの？』,『Yakumo Nami／Sounano?』
+0000000000000,プロデューサー,"１、２、３、４、バック、バック、ジャンプ────よし！
+オッケーだ、にちか！　これなら先生もうなるよ","1, 2, 3, 4, mundur, mundur, lompat──── bagus!\nOke, Nichika! Kalau begini Sensei juga bakal kagum"
+1024001050090,にちか,"は、はいっ……
+でもバリエーションもつけときたいので、今から────","I-iya……\nTapi aku juga mau menambahkan variasi, jadi mulai sekarang────"
+0000000000000,プロデューサー,────先生にアレンジをお願いしたい、か？,"────Mau minta Sensei mengaransemennya, ya?"
+1024001050100,にちか,"……はい
+────『そろそろ休んでくれ』……ですか？",……Iya\n────『Sudah waktunya istirahat』…… ya?
+0000000000000,プロデューサー,"……いや
+もうそれは言わないよ",……Enggak\nAku nggak akan bilang itu lagi kok
+0000000000000,プロデューサー,"うん。気が済むまでやろう
+ただ、大事な時に体が壊れて困るのは誰か、考えてくれ","Iya. Ayo lakukan sampai kamu puas\nTapi, pikirkan juga siapa yang bakal kerepotan kalau badanmu rusak di saat penting"
+1024001050110,にちか,"……わかってますっ
+それをやっちゃったら、私、本当に────","……Aku paham kok\nKalau itu sampai terjadi, aku, beneran────"
+1024001050120,にちか,"────
+本当に、最後だから","────\nBeneran, itu akan jadi yang terakhir"
+0000000000000,プロデューサー,……にちか,……Nichika
+select,,最後じゃないよ,Bukan yang terakhir kok
+select,,そう思うか、本当に,"Menurutmu begitu, beneran?"
+select,,最後かもしれないな,Mungkin saja ini yang terakhir
+1024001050130,にちか,"────なんで、そんなこと言うんですか……
+知ってるじゃないですか",────Kenapa Produser-san ngomong begitu……\nProduser-san tahu kan
+1024001050140,にちか,終わったら、終わりなんですよ…………,"Kalau berakhir, ya berakhir loh…………"
+1024001050150,にちか,"ほ、他の人には続きがあっても
+私は──────",O-orang lain mungkin masih punya kelanjutan\ntapi aku──────
+1024001050160,にちか,────…………,────…………
+0000000000000,プロデューサー,……最後にするのか？,……Apa kamu yang mau menjadikannya yang terakhir?
+0000000000000,プロデューサー,"…………
+そうはならないって、言ってるだけだよ",…………\nAku cuma bilang itu nggak akan jadi yang terakhir kok
+1024001050170,にちか,"……
+そんなこと、わからないです……","……\nHal kayak gitu, aku nggak tahu……"
+0000000000000,プロデューサー,"……
+それじゃ、もし最後だとして────","……\nKalau begitu, seandainya ini memang yang terakhir────"
+0000000000000,プロデューサー,"だとしたら俺は……
+もっと大事にしてほしいよ、この時間のこと",Kalau begitu aku……\nmau kamu lebih menghargai waktu ini
+1024001050180,にちか,"…………
+ぷ、プロデューサーさん────",…………\nP-Produser-san────
+0000000000000,プロデューサー,"終わっても終わらなくても、この時間は一回きりだ
+だから……本当にやりたかったこと、やってほしい","Berakhir atau nggak, waktu ini cuma sekali\nMakanya…… aku mau kamu melakukan hal yang beneran ingin kamu lakukan"
+1024001050190,にちか,"…………
+プロデューサーさんは、思わないんですか……",…………\nProduser-san nggak berpikir begitu……?
+0000000000000,プロデューサー,"……俺は、『最後』っていうのが……
+なんのことを指すのか、よくわからないよ","……Aku, soal 『terakhir』 itu……\nnggak begitu paham maksudnya apa"
+1024001050200,にちか,"…………っ
+そんなの、アイドルでいられる最後ってことです……！","…………h\nItu jelas, terakhir kalinya aku bisa jadi idol……!"
+1024001050210,にちか,知ってるじゃないですか……,Produser-san tahu kan……
+0000000000000,プロデューサー,アイドルでいるっていうのは……どういうことなんだ,Menjadi idol itu…… maksudnya apa sih
+1024001050220,にちか,"……っ
+何が言いたいんですか……アイドルでいるってことです",……h\nProduser-san mau bilang apa…… ya menjadi idol itu menjadi idol
+0000000000000,プロデューサー,"すまん……でも、それは八雲なみの真似をして……
+できない、こうじゃないって……苦しむことなのか？","Maaf…… tapi, apa itu meniru Yakumo Nami……\nnggak bisa, bukan begini…… lalu menderita?"
+1024001050230,にちか,"く、苦しんでません……
+全然…………",A-aku nggak menderita……\nSama sekali…………
+0000000000000,プロデューサー,"……アイドルでいるなら、そのことに喜びがないと
+じゃないと……アイドルでいられなくなるって思う","……Kalau jadi idol, harus ada kegembiraan di dalamnya\nKalau nggak…… menurutku kamu nggak akan bisa terus jadi idol"
+1024001050240,にちか,"…………
+よ、喜んで練習してるじゃないですか…………",…………\nA-aku latihan dengan gembira kan…………
+0000000000000,プロデューサー,"……それだったらいいんだ
+それだったら、最後なんてことない。絶対","……Kalau begitu nggak apa-apa\nKalau begitu, nggak akan ada yang namanya terakhir. Pasti"
+1024001050250,にちか,"……っ
+プロデューサーさん…………",……h\nProduser-san…………
+0000000000000,プロデューサー,"……にちかが苦しむのが、
+これで最後になればって思うよ","……Aku berharap penderitaanmu,\nberakhir sampai di sini saja"
+0000000000000,プロデューサー,"理想があって、それに向かって頑張って、もがいて……
+……そういうことだったらいいんだ","Ada ideal, berusaha menuju ke sana, berjuang……\n……Kalau kayak gitu sih nggak apa-apa"
+0000000000000,プロデューサー,"そういうことなら喜んで応援したいし、
+なんとか……最後にならないように尽くしたいって思う","Kalau kayak gitu aku dengan senang hati mau mendukung,\ndan sebisa mungkin…… berusaha supaya ini nggak jadi yang terakhir"
+0000000000000,プロデューサー,"だけど……結果しか追ってないなら、
+結果を得られなかった時になんにも残らない","Tapi…… kalau kamu cuma mengejar hasil,\nsaat hasilnya nggak tercapai, nggak akan ada yang tersisa"
+0000000000000,プロデューサー,"にちかが憧れたものは……なりたかったものは
+こんな苦しい顔をするアイドルだったのか？",Hal yang kamu kagumi…… hal yang ingin kamu jadi\napa itu idol yang memasang wajah semenderita ini?
+1024001050260,にちか,────────,────────
+1024001050270,にちか,"…………私
+でも、そんなこと言ったって、私…………","…………Aku\nTapi, meski Produser-san bilang begitu, aku…………"
+0000000000000,プロデューサー,"もし本当に最後なんてことがあるんだったら……
+どんな最後であるべきかってこと、ちゃんと考えよう","Kalau memang beneran ada yang namanya terakhir……\nayo pikirkan baik-baik, harus jadi akhir yang seperti apa"
+0000000000000,プロデューサー,"にちかが、アイドルだった時間のこと
+誰もが覚えていられるように","Supaya semua orang bisa mengingat\nwaktu saat kamu jadi idol, Nichika"
+info,produce_events/102400105.json,
+Translator,alice,

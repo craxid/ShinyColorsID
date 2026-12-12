@@ -1,0 +1,87 @@
+id,name,text,trans
+0000000000000,ディレクター,──あ、七草ちゃん、２８３さん！,"──Ah, Nanakusa-chan, 283-san!"
+0000000000000,プロデューサー,あ、お疲れ様です……！,"Ah, terima kasih atas kerja kerasnya……!"
+2024016010010,にちか,"お疲れ様ですー
+もしかして、なんかダメ出しされちゃう感じですー？","Terima kasih atas kerja kerasnya\nJangan-jangan, aku bakal dikritik ya?"
+0000000000000,ディレクター,"いやいや、違うって……！　来季から新しい番組
+始まるから出てほしいなーって思っててさ","Enggak enggak, bukan kok……! Musim depan program baru\ndimulai jadi aku pengen kamu tampil deh"
+0000000000000,プロデューサー,"え、本当ですか？
+ありがとうございます……！","Eh, beneran?\nTerima kasih banyak……!"
+2024016010020,にちか,それ、レギュラーです？,"Itu, reguler ya?"
+0000000000000,ディレクター,"うーん……ぶっちゃけ言うと──
+それはちょーっと難しいかも……っていう塩梅かな",Hmm…… jujur saja──\nitu agak sulit mungkin…… kira-kira begitu
+2024016010030,にちか,"うわー、
+それ可能性ほぼゼロのやつー","Wah,\nitu yang kemungkinannya hampir nol ya"
+2024016010040,にちか,"でも、お仕事いただけるなら──
+謹んで、やらせていただきますねー","Tapi, kalau dapat pekerjaan──\ndengan hormat, akan kulakukan ya"
+0000000000000,プロデューサー,"……にちか、慌ただしいところすまないんだが──
+この前受けたオーディションの結果が出てる","……Nichika, maaf di tengah kesibukan──\nhasil audisi yang kemarin kamu ikuti sudah keluar"
+2024016010050,にちか,あー……えっと──,Ah…… ehm──
+0000000000000,プロデューサー,"バラエティー番組と、アパレルのCM……
+あと、新しくできた道の駅のキャンペーンガール、だな","Program variety, dan CM apparel……\nterus, campaign girl michi-no-eki yang baru dibuat, ya"
+2024016010060,にちか,"あー……
+そうでしたね",Ah……\nIya ya
+2024016010070,にちか,じゃあ結果、お願いします,"Kalau begitu hasilnya, tolong ya"
+0000000000000,プロデューサー,"おう……
+じゃあ、まずは──","Oke……\nKalau begitu, pertama──"
+0000000000000,プロデューサー,"道の駅のキャンペーンガール、
+合格だ","Campaign girl michi-no-eki,\nlulus"
+2024016010080,にちか,……！,……!
+0000000000000,プロデューサー,"…………
+もうふたつは、残念だけど──","…………\nDua lainnya, sayangnya──"
+2024016010090,にちか,……,……
+2024016010100,にちか,言う順番、逆の方がよかったと思います,"Urutan bilangnya, lebih baik dibalik kupikir"
+0000000000000,プロデューサー,"あっ、そうだな……
+すまん","Ah, iya ya……\nMaaf"
+2024016010110,にちか,"──じゃ、出してもらっていいです？
+レッスン室、もう空いてるんですよねー","──Kalau begitu, boleh keluarkan aku?\nRuang lesson, sudah kosong kan"
+0000000000000,プロデューサー,ああ、じゃあ出発するな,"Ah, kalau begitu berangkat ya"
+2024016010120,にちか,はーい、お願いしまーす,"Baik, tolong ya"
+2024016010130,off,……同じ,……Sama
+2024016010140,off,思ってたのと同じ,Sama seperti yang kupikirkan
+2024016010150,off,"なんで、
+わかってたのと同じことしか起こらないんだろ","Kenapa,\nyang terjadi cuma hal yang sama seperti yang sudah kuketahui"
+2024016010160,off,……時間は『同じ』じゃないのに──,……Padahal waktu itu nggak 『sama』──
+0000000000000,プロデューサー,"…………
+道の駅の撮影、来週なんだけどさ……","…………\nPemotretan michi-no-eki, minggu depan sih……"
+0000000000000,プロデューサー,"自然が多いところみたいだし、
+少し羽を伸ばしてみるのもいいんじゃないか？","Kayaknya tempat yang banyak alamnya,\nsedikit bersantai juga bagus kan?"
+0000000000000,プロデューサー,もちろん、時間があれば、だけど──,"Tentu saja, kalau ada waktu sih──"
+2024016010170,にちか,──なんでです？,──Kenapa?
+0000000000000,プロデューサー,え……,Eh……
+2024016010180,にちか,必要ないです、そんなの,"Nggak perlu, yang kayak gitu"
+0000000000000,プロデューサー,…………,…………
+select,,"いらないか？
+休憩",Nggak perlu ya?\nIstirahat
+select,,そうか……,Begitu ya……
+select,,"でも、
+せっかく……","Tapi,\nsayang kan……"
+2024016010190,にちか,"いらないです
+ていうか、そんなに疲れて見えるんですかねー","Nggak perlu\nLagian, apa aku kelihatan segitu capeknya ya"
+0000000000000,プロデューサー,"見えないよ、
+だって、見せてないだろ","Nggak kelihatan kok,\nsoalnya, kamu nggak menunjukkannya kan"
+2024016010200,にちか,……,……
+2024016010210,にちか,"だったらなおさら……
+汲んでほしいです",Kalau begitu makin……\ntolong pahami perasaanku
+0000000000000,プロデューサー,"汲みたいって思ってるんだが……
+また──……間違えたな",Aku pengen memahami sih……\nLagi──…… aku salah ya
+2024016010220,にちか,……ですね,……Iya ya
+2024016010230,にちか,そうです,Memang begitu
+0000000000000,プロデューサー,"じゃあ……
+にちかの気が変わることを心の中で祈っておくよ","Kalau begitu……\naku berdoa dalam hati supaya kamu berubah pikiran, Nichika"
+2024016010240,にちか,"いや、言っちゃってますから
+普通に","Enggak, Produser-san sudah bilang loh\nBiasa saja"
+0000000000000,プロデューサー,はは……そうだな,Haha…… iya ya
+2024016010250,にちか,別になんにも面白くないですー,Sama sekali nggak ada lucunya
+0000000000000,プロデューサー,行くんだしさ,Kamu pergi sih
+2024016010260,にちか,"はいはい、わかりました
+考えておきますねー","Iya iya, paham\nKupikirkan ya"
+0000000000000,プロデューサー,"おう、俺も考えとく──いや、選んでおくよ
+にちかが喜びそうな……","Oke, aku juga pikirkan──enggak, kupilihkan ya\nYang kayaknya bikin kamu senang, Nichika……"
+2024016010270,にちか,……？,……?
+0000000000000,プロデューサー,美味しくて、お手頃なものを探しておく,Akan kucari yang enak dan terjangkau
+2024016010280,にちか,…………,…………
+2024016010290,にちか,見つけてなかったらパンチしますので,Kalau nggak ketemu kupukul loh
+0000000000000,プロデューサー,ああ、了解だ,"Ah, siap"
+info,produce_events/202401601.json,
+Translator,pygoscelis,

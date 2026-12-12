@@ -1,0 +1,70 @@
+id,name,text,trans
+1025005060010,美琴,朝……,Pagi……
+1025005060020,美琴,…………,………………
+1025005060030,美琴,"ああ、そうだった
+今日は──","Oh, begitu ya
+Hari ini──"
+1025005060040,美琴,…………うん,………………Iya
+1025005060050,美琴,いい天気,Cuaca bagus
+0000000000000,プロデューサー,ん？　誰かいるのか？,Hm? Ada seseorang?
+1025005060060,美琴,"あ……おはよう
+プロデューサー","Ah…… selamat pagi
+Produser"
+0000000000000,プロデューサー,誰かと思ったら美琴か,Kupikir siapa ternyata Mikoto ya
+0000000000000,プロデューサー,"こんな朝早くにどうしたんだ？
+何か忘れ物でもしたのか？","Pagi-pagi begini kenapa?
+Ada barang ketinggalan?"
+1025005060070,美琴,"ううん、忘れ物とか
+そういうのじゃなくて","Nggak, barang ketinggalan
+bukan begitu"
+1025005060080,美琴,レッスン室の鍵を借りようと思って,Kupikir pinjam kunci ruang les
+0000000000000,プロデューサー,ああ……そういうことか,Oh…… begitu rupanya
+1025005060090,美琴,"もしかして
+誰か使う予定がある？","Jangan-jangan
+ada yang mau pakai jadwalnya?"
+0000000000000,プロデューサー,"いや……
+今日は特に予定は入ってないはずだ","Nggak……
+Hari ini nggak ada jadwal khusus harusnya"
+1025005060100,美琴,"……そう
+よかった","……Begitu
+Syukurlah"
+0000000000000,プロデューサー,"もちろん、使ってもらうのは
+構わないけど……","Tentu, kamu pakai
+nggak apa-apa sih……"
+0000000000000,プロデューサー,"俺としては、久しぶりのオフなんだから
+美琴にしっかり休んでほしいんだけどな","Aku sih, libur langka sih
+Mikoto istirahat dengan benar inginnya"
+1025005060110,美琴,"うん……でも休んでいるだけだと
+時間がもったいないし","Iya…… tapi cuma istirahat
+waktu sayang dan"
+1025005060120,美琴,"私は練習している時が
+一番落ち着くから","Aku waktu latihan
+paling tenang sih"
+0000000000000,プロデューサー,はは……そう言うと思ったよ,Haha…… kupikir akan bilang begitu
+0000000000000,プロデューサー,"ただ、美琴のプロデューサーとして
+心配だけはさせてくれ","Cuma, sebagai produser Mikoto
+izinkan aku khawatir saja"
+1025005060130,美琴,"それは……うん
+プロデューサーの好きにしたらいいよ","Itu…… iya
+Produser lakukan sesukamu boleh"
+0000000000000,プロデューサー,"おう！
+好きにさせてもらうからな","Oh!
+Akan kulakukan sesukaku ya"
+0000000000000,プロデューサー,──っと、電話だ,"──Oh, telepon"
+1025005060140,美琴,それじゃあ、私はもう行くね,"Kalau begitu, aku pergi ya"
+0000000000000,プロデューサー,あ、待ってくれ、美琴！,"Ah, tunggu, Mikoto!"
+1025005060150,美琴,…………？,………………?
+0000000000000,プロデューサー,後で差し入れ持ってくよ,Nanti kubawa oleh-oleh lho
+1025005060160,美琴,……ありがとう、プロデューサー,"……Makasih, Produser"
+1025005060170,美琴,"卵を飛び出したヒナは成長し
+立派な鳥になった","Anak burung yang keluar telur tumbuh dan
+jadi burung hebat"
+1025005060180,美琴,"鳥は大きく育った翼を使って
+夢見た青空に飛び立つ","Burung memakai sayap yang tumbuh besar
+terbang ke langit biru impian"
+1025005060190,美琴,自分が目指す場所に向けて,Menuju tempat yang dituju
+1025005060200,美琴,風を受けて,Menerima angin
+1025005060210,美琴,高く……高く……,Tinggi…… tinggi……
+1025005060220,美琴,青空の、果てまで,"Sampai ujung, langit biru"
+info,produce_events/102500506.json,
+Translator,pygoscelis,

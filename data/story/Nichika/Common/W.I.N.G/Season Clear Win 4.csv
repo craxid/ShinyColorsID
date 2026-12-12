@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,"にちか、次にいけるぞ…………
+突破だ！","Nichika, bisa ke berikutnya…………
+Lolos!"
+7024001070010,にちか,────────！,────────！
+0000000000000,プロデューサー,"……
+俺は、こうなるって思ってたぞ？","……
+Aku, berpikir akan jadi begini lho?"
+7024001070020,にちか,"…………
+こうなるって、言ってました…………","…………
+Akan jadi begini, bilang…………."
+0000000000000,プロデューサー,"そうだ
+……ラッキーでここまで来たんじゃない","Betul.
+……Bukan datang sampai sini karena lucky."
+0000000000000,プロデューサー,"こうなるべくして、なったってこと
+よく知ってるから","Karena seharusnya jadi begini, jadi.
+Tahu baik soalnya."
+7024001070030,にちか,"……
+じゃ、じゃあ……次は………………？","……
+Ka-kalau begitu……berikutnya………………？"
+0000000000000,プロデューサー,次もいける,Berikutnya juga bisa.
+7024001070040,にちか,………………っ,………………っ.
+0000000000000,プロデューサー,"結果がどうなるかはわからないよ……
+けど","Hasil jadi gimana tidak tahu lho……
+Tapi."
+0000000000000,プロデューサー,"にちかがアイドルでありつづけるってことは
+わかってる","Nichika terus jadi idol.
+Paham."
+7024001070050,にちか,"……
+ぷ、プロデューサーさん…………","……
+Pu-Produser-san…………."
+0000000000000,プロデューサー,"だから……笑ってくれ
+にちかのために……","Jadi……senyum tolong.
+Untuk Nichika……"
+0000000000000,プロデューサー,"俺のため……にちかを応援してくれる人たちのために
+笑って舞台に立ってくれ","Untukku……untuk orang yang mendukung Nichika.
+Senyum berdiri di panggung tolong."
+info,produce_events/702400107.json,
+Translator,alice,

@@ -1,0 +1,129 @@
+id,name,text,trans
+4001066040010,マーレイ,『これ、もらえる？』,"『Ini, boleh kuminta?』"
+4001066040020,マーレイ,『……』,『...』
+4001066040030,マーレイ,『この街の人々は、私に触れようとしない』,『Orang-orang kota ini tidak mau menyentuhku』
+4001066040040,マーレイ,"『街に出て買い物をしても、
+買ったものを手渡されたことはない』","『Meski pergi berbelanja ke kota,
+barang yang kubeli tidak pernah diserahkan langsung kepadaku』"
+4001066040050,マーレイ,"『それが私の当たり前だから、
+もう慣れてしまったけれど』","『Itu hal yang biasa bagiku,
+jadi aku sudah terbiasa, tapi』"
+4001066040060,マーレイ,『……お代はここに』,『...Uangnya di sini』
+4001066040070,マーレイ,『あまりにも長い時間を生きてきたから』,『Karena aku sudah hidup terlalu lama』
+4001066040080,マーレイ,"『どうして私がこんなふうになってしまったのか、
+思い出すことができない』","『aku tidak bisa mengingat
+kenapa aku jadi seperti ini』"
+4001066040090,マーレイ,"『永遠の命を望んだのか、呪いを受けたのか
+────あるいは、もともとこうだったのか』","『Apakah aku menginginkan hidup abadi, terkena kutukan,
+────atau memang dari awal seperti ini』"
+4001066040100,マーレイ,"『過去を思い出すことはできないけれど、
+これだけは確信をもって言える』","『Aku tidak bisa mengingat masa lalu, tapi
+hanya ini yang bisa kukatakan dengan yakin』"
+4001066040110,マーレイ,『私は、死んでいないだけの生き物』,『Aku makhluk yang hanya tidak mati』
+4001066040120,マーレイ,『感じることも覚えることも諦めた、ただの生き物』,『Makhluk biasa yang menyerah untuk merasa dan mengingat』
+4001066040130,マーレイ,"『早く、いなくなりたい
+────だけど、どうすればいいのかわからない』","『Aku ingin cepat menghilang
+────tapi aku tidak tahu caranya』"
+4001066040140,リリア,"『おはよう、愚鈍なパン屋さん！
+いつもの朝食を頂けるかしら？』","『Selamat pagi, tukang roti bodoh!
+Bisa berikan sarapan seperti biasa?』"
+4001066040150,リリア,『あら……あらあらあら？』,『Wah... wah wah wah?』
+4001066040160,リリア,"『ねぇ、お父様、お母様……！
+このクロワッサン、温かくないみたい』","『Hei, Otou-sama, Okaa-sama...!
+Croissant ini sepertinya tidak hangat』"
+4001066040170,リリア,"『私、冷めたクロワッサンは
+クロワッサンじゃないって────』","『Menurutku croissant yang dingin
+bukan croissant────』"
+4001066040180,リリア,『こちらの方に言ったはずだと思うんだけれど……』,『Rasanya aku sudah bilang begitu kepada orang ini...』
+4001066040190,リリア,『私、約束を破る人、大っ嫌い……』,『Aku benci sekali orang yang melanggar janji...』
+4001066040200,リリア,"『────ねぇ、お父様
+私、この方のお顔を二度と見たくないわ』","『────Hei, Otou-sama.
+Aku tidak ingin melihat wajah orang ini lagi』"
+4001066040210,リリア,『この街から、追放してくださらない？』,『Bisakah dia diusir dari kota ini?』
+4001066040220,リリア,『ちょっと……腕を掴まないでくださる？』,『Hei... bisa jangan memegang lenganku?』
+4001066040230,リリア,"『もとはと言えば、
+約束を破ったあなたが悪いんでしょう？』","『Kalau dipikir asalnya,
+yang salah itu kamu yang melanggar janji, kan?』"
+4001066040240,リリア,"『────やめて、離して！
+お父様、早くこの乱暴者を追放して……！』","『────Hentikan, lepaskan!
+Otou-sama, cepat usir orang kasar ini...!』"
+4001066040250,リリア,"『お父様の指示のもと、愚鈍なパン屋が
+ずるずると街の外へと引きずられていった』","『Atas perintah Otou-sama, tukang roti bodoh itu
+diseret keluar kota』"
+4001066040260,リリア,『街の人々は、悪魔でも見るような目で私を見ている』,『Orang-orang kota menatapku seperti melihat iblis』
+4001066040270,リリア,『────好きにすればいい』,『────Terserah mereka』
+4001066040280,リリア,"『権力も財力も、思いのままに使ってやる
+どうせいつかは、朽ちるんだから』","『Kekuasaan dan kekayaan akan kupakai sesukaku.
+Toh suatu hari nanti aku akan membusuk』"
+0000000000000,演出家,うん、ありがとう,"Iya, makasih."
+0000000000000,演出家,うん……,Iya...
+4001066040290,にちか,……,...
+0000000000000,演出家,"端的に言うと────
+安っぽい、嘘くさい、ぺらぺら、だね","Singkatnya────
+murahan, terasa bohong, tipis."
+0000000000000,演出家,"どうすればいいかなー
+ねぇねぇ、どうすればいいと思う？","Bagaimana sebaiknya, ya?
+Hei, hei, menurutmu bagaimana?"
+4001066040300,にちか,……,...
+0000000000000,演出家,"マイナーチェンジだねー
+そっから出ないねー","Perubahan kecil, ya.
+Tidak keluar dari situ, ya."
+4001066040310,にちか,"────あの、できてないのはほんとに、
+申し訳ないんですけど……","────Anu, soal aku belum bisa, aku benar-benar
+minta maaf, tapi..."
+4001066040320,にちか,"その────
+どうすれば、いいんですかね……","Itu────
+bagaimana sebaiknya, ya..."
+0000000000000,演出家,あのさ、逆に聞いていい？,"Hei, boleh aku bertanya sebaliknya?"
+4001066040330,にちか,は、はい……,I-iya...
+0000000000000,演出家,"なんで、この舞台に立とうとしてるの？
+別にさ、やらなくったっていいじゃない","Kenapa kamu berusaha naik panggung ini?
+Padahal tidak melakukannya pun tidak apa-apa, kan?"
+0000000000000,演出家,"他にもたくさん、活躍の場あるんでしょ？
+あなたほら、器用貧乏さんみたいだし","Ada banyak tempat lain untuk aktif, kan?
+Kamu itu seperti orang serbabisa tapi miskin, kan?"
+4001066040340,にちか,……っ,...h
+0000000000000,演出家,"居場所なんて、つくろうと思えばいくらでもつくれる
+なのになんで、立とうしてるの？","Tempat untuk berada bisa dibuat sebanyak apa pun kalau mau.
+Lalu kenapa kamu berusaha naik panggung?"
+0000000000000,演出家,ふたりで,Berdua.
+4001066040350,にちか,……それは────,...Itu────
+0000000000000,演出家,とりあえずそこ、見つけてみたら,"Untuk sementara, coba temukan itu."
+4001066040360,にちか,はい……,Baik...
+0000000000000,演出家,"緋田さんってさ、
+自分の心の動きとかに興味ある？","Aketa-san, kamu tertarik
+pada pergerakan hatimu sendiri tidak?"
+4001066040370,美琴,え……,Eh...?
+0000000000000,演出家,"パフォーマンスしてる時は、
+楽しそうなんだけどな……","Saat tampil,
+kamu kelihatan bersenang-senang, sih..."
+0000000000000,演出家,"楽しむことを楽しんで、ちゃんと喜んでる
+でも、普段はそうじゃない感じ？","Kamu menikmati kesenangan dan benar-benar gembira.
+Tapi biasanya tidak begitu, ya?"
+4001066040380,美琴,"……よく、わかりません
+考えたことがないので","...Aku tidak begitu paham.
+Karena belum pernah memikirkannya."
+0000000000000,演出家,はは、そうなんだ,"Haha, begitu, ya."
+4001066040390,美琴,"……心の動きに敏感になれば、
+マーレイとして生きられる、ということでしょうか？","...Kalau aku jadi peka terhadap pergerakan hati,
+apakah aku bisa hidup sebagai Murray?"
+0000000000000,演出家,────そんな、単純な話でもないと思うけどね,"────Rasanya bukan cerita sesederhana itu, sih."
+4001066040400,美琴,……,...
+0000000000000,演出家,"でも、足りない
+足りないんですよ、とにかく","Tapi kurang.
+Pokoknya kurang."
+4001066040410,美琴,足りない……,Kurang...
+0000000000000,演出家,"セリフも所作も完璧です
+だからこそ、足りないのが悪目立ちしてるんですよ","Dialog dan gerak-gerikmu sempurna.
+Justru karena itu, kekurangannya mencolok."
+0000000000000,演出家,そうだ,"Oh, benar."
+0000000000000,演出家,"何かひとつでもいいんで、
+できないことをできるようになってみてください","Apa saja boleh satu hal,
+cobalah jadi bisa melakukan hal yang tidak bisa kamu lakukan."
+4001066040420,美琴,……え,...Eh?
+0000000000000,演出家,"意識してみてください
+心の動きを、感じることを","Cobalah sadari.
+Pergerakan hati, merasakannya."
+4001066040430,美琴,はい……,Baik...
+info,game_event_communications/400106604.json,
+Translator,pygoscelis,

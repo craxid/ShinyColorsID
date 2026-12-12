@@ -1,0 +1,112 @@
+id,name,text,trans
+0000000000000,車内アナウンス,"──お客様にご案内いたします
+現在、大雨の影響により運転を見合わせております","──Kami informasikan kepada penumpang\nSaat ini, layanan dihentikan karena hujan lebat"
+0000000000000,車内アナウンス,発車まで今しばらくお待ちください──,Sampai keberangkatan mohon tunggu sebentar──
+0000000000000,プロデューサー,……先方に連絡してきた,……Sudah kuhubungi pihak sana
+2024016040010,にちか,最悪、間に合わないかもですね……,"Terburuknya, mungkin nggak sempat ya……"
+0000000000000,プロデューサー,"…………
+祈るしか、ないな","…………\nCuma bisa berdoa, ya"
+2024016040020,にちか,山菜そば、食べられないのは確定かもですね,"Sansai soba, nggak bisa makan sudah pasti mungkin ya"
+0000000000000,プロデューサー,──え……,──Eh……
+2024016040030,にちか,残念ですねー,Sayang ya
+0000000000000,プロデューサー,"…………
+ああ、うん──残念だ","…………\nAh, iya──sayang ya"
+2024016040040,にちか,──プロデューサーさんっ、早くー！,"──Produser-san, cepat!"
+0000000000000,プロデューサー,"待ってくれ、にちか──
+傘を……！","Tunggu, Nichika──\nPayungnya……!"
+2024016040050,にちか,もう意味ないので、いいですー！,"Sudah nggak ada artinya, nggak usah!"
+0000000000000,プロデューサー,でもっ……,Tapi……
+2024016040060,にちか,それに、濡れてる方が必死感出るので！,"Lagipula, basah lebih kelihatan berusaha keras sih!"
+0000000000000,プロデューサー,"…………ははっ──
+じゃあ、俺もそうする……！","…………Haha──\nKalau begitu, aku juga begitu……!"
+2024016040070,にちか,あははっ、好きにしてくださいー,"Ahaha, sesukanya saja ya"
+2024016040080,off,私は、空から何も与えられてない,"Aku, nggak diberi apa pun dari langit"
+2024016040090,off,"精巧な造り物にもなれなくて
+選ばれた人にだけ許される限られた美しさもない",Nggak bisa jadi buatan yang rumit\nkeindahan terbatas yang hanya diizinkan untuk orang terpilih juga nggak ada
+2024016040100,off,"でも、思い出せる──
+思い出せた、から","Tapi, aku bisa mengingat──\nkarena aku, bisa mengingatnya"
+0000000000000,プロデューサー,……遅れて申し訳ございませんっ！,……Maaf kami terlambat!
+2024016040110,にちか,本当に、すみませんでした……！,"Beneran, maafkan kami……!"
+0000000000000,道の駅広報担当,"いえいえっ……！　電車の遅延は
+しょうがないことですので、大丈夫ですよ……！","Nggak nggak……! Keterlambatan kereta\nnggak bisa dihindari, jadi nggak apa-apa kok……!"
+0000000000000,道の駅広報担当,"あの、もう間もなくトークイベント始まりますので、
+しっかり身体を拭いていただいて、メイクの方に……","Anu, sebentar lagi talk event dimulai,\ntolong keringkan badan dengan benar, ke bagian make up……"
+2024016040120,にちか,はい、わかりました！,"Baik, paham!"
+0000000000000,メイクスタッフ,"あー、かなり時間ギリギリーッ！
+でも任せてー！　ちゃーんとアイドルにするから！","Ah, waktunya mepet banget!\nTapi serahkan padaku! Akan kubuat jadi idol dengan benar!"
+2024016040130,にちか,えー、アイドルにはもうなってますけどー,"Eh, aku sudah jadi idol sih"
+0000000000000,メイクスタッフ,"あ、確かに～～～っ！　ごめんごめーん！
+ていうか、口じゃなくて手、動かしまーす！","Ah, memang ya! Maaf maaf!\nLagian, bukan mulut tapi tangan, kugerakkan ya!"
+2024016040140,にちか,はーい、お願いしまーす！,"Baik, tolong ya!"
+0000000000000,プロデューサー,…………,…………
+0000000000000,プロデューサー,"（────ああ、そうだ
+にちかはずっと……今までも、今も──）","(────Ah, benar\nNichika selalu…… sampai sekarang pun, sekarang pun──)"
+0000000000000,トークイベント司会,"──えー、大変名残惜しくはありますが……
+そろそろ……お別れのお時間、のようですねぇ……！","──Eh, sangat disayangkan sih……\nsebentar lagi…… waktunya berpisah, kayaknya ya……!"
+2024016040150,にちか,"えー、人気お土産ランキングのお菓子
+10位までしか食べてないんですけどー","Eh, camilan peringkat oleh-oleh populer\nbaru kumakan sampai peringkat 10 loh"
+0000000000000,トークイベント司会,いやいや、10種類も食べたら十分でしょー！,"Enggak enggak, makan 10 jenis sudah cukup kan!"
+2024016040160,にちか,"わかってないなー
+25位ぐらいのやつが、意外と刺さったりするんですよー","Nggak paham ya\nYang sekitar peringkat 25, kadang justru kena loh"
+0000000000000,トークイベント司会,"す、すごい……
+この子、まだまだ食べようとしてる……","H-hebat……\nAnak ini, masih mau makan lagi……"
+2024016040170,にちか,"事務所に送ってもらえれば、
+何かしらの形で感想お届けしますので！","Kalau dikirim ke kantor,\nakan kusampaikan kesan dalam bentuk apa pun kok!"
+0000000000000,トークイベント司会,"確かに隠れた名産品・特産品はまだまだありそうだ！
+もちろん、私のところに送ってもらってもいいですよー","Memang produk lokal tersembunyi masih banyak kayaknya!\nTentu saja, dikirim ke tempatku juga boleh loh"
+2024016040180,にちか,うーわ、商売上手ですねー,"Wah, jago jualan ya"
+0000000000000,トークイベント司会,君が言いなさんな、君がー,"Kamu yang bilang, kamu"
+2024016040190,にちか,あははっ……！,Ahaha……!
+0000000000000,道の駅広報担当,"──本日は本当にありがとうございました……！
+おかげさまで、売り上げ目標もしっかり達成しました！","──Hari ini terima kasih banyak……!\nBerkat Anda, target penjualan juga tercapai dengan baik!"
+2024016040200,にちか,"本当ですか？
+あー、よかったー……！","Beneran?\nAh, syukurlah……!"
+0000000000000,プロデューサー,"お役に立てたようでよかったです……！
+ですが、あの……本日は入り時間に遅れてしまって──","Syukurlah kami bisa membantu……!\nTapi, anu…… hari ini kami terlambat datang──"
+0000000000000,道の駅広報担当,"あー、その件に関しては本当に大丈夫ですよー！
+トークイベント、すごく盛り上がってましたし！","Ah, soal itu beneran nggak apa-apa kok!\nTalk event-nya, meriah banget sih!"
+0000000000000,道の駅広報担当,"それになんていうか……芸能のお仕事をされている方って、
+すごいんだな……って改めて思いました","Terus entah kenapa…… orang yang kerja di dunia hiburan itu,\nhebat ya…… kupikir lagi"
+0000000000000,道の駅広報担当,"私だったら遅刻してしまったことに
+気持ちを引っ張られてしまいそうで……","Kalau aku, karena terlambat\nperasaanku bakal terseret terus……"
+0000000000000,道の駅広報担当,"でも七草さんは、そんな素振り一切見せなかったから……
+──プロだなぁって思いましたよー","Tapi Nanakusa-san, sama sekali nggak menunjukkan sikap begitu……\n──kupikir dia pro ya"
+2024016040210,にちか,いや、いやいや……──,"Enggak, enggak enggak……──"
+0000000000000,プロデューサー,はい、そうなんです……！,"Iya, memang begitu……!"
+0000000000000,プロデューサー,"七草は……
+アイドルとしての自覚をしっかり持っているんです",Nanakusa……\nmemiliki kesadaran sebagai idol dengan benar
+2024016040220,にちか,……──,……──
+2024016040230,にちか,"──……まぁ、そういうことですので、
+お仕事お待ちしてますねー！","──……Ya, begitulah,\naku menunggu pekerjaan ya!"
+0000000000000,道の駅広報担当,はい、ぜひ！,"Baik, tentu saja!"
+0000000000000,プロデューサー,"……よし
+じゃあ、そろそろ帰るか？","……Oke\nKalau begitu, sebentar lagi pulang yuk?"
+2024016040240,にちか,"……──
+お土産、見たいです","……──\nOleh-oleh, pengen lihat"
+select,,"そうだな、
+行こう","Iya ya,\npergi yuk"
+select,,"ぶらぶら、
+行くか","Santai-santai,\npergi yuk?"
+select,,"じゃあ、
+俺は──","Kalau begitu,\naku──"
+0000000000000,プロデューサー,"──事務所に何買ってくかな……
+やっぱり甘い系としょっぱい系、かな……","──Buat kantor beli apa ya……\nMemang yang manis dan yang asin, ya……"
+2024016040250,にちか,甘いの多めの方がいいと思います,Yang manis lebih banyak lebih bagus kupikir
+0000000000000,プロデューサー,……うん、俺もそんな気がする,"……Iya, aku juga merasa begitu"
+2024016040260,にちか,"……じゃ、行きましょ
+さっさと","……Kalau begitu, pergi yuk\ncepat-cepat"
+2024016040270,にちか,そんな悠長な感じじゃないですけど,Bukan suasana santai begitu sih
+0000000000000,プロデューサー,"え……
+そうなのか……",Eh……\nBegitu ya……
+2024016040280,にちか,"ぶらぶらじっくり見たいならお好きにどうぞ
+置いてくので",Kalau mau santai lihat dengan teliti sesukanya saja\nKutinggal soalnya
+0000000000000,プロデューサー,"う、わかった……
+出来る限りサッと見るよ……",O-oke……\nSebisa mungkin kulihat cepat-cepat ya……
+0000000000000,プロデューサー,荷物持ちだな,Pembawa barang ya
+2024016040290,にちか,"いや、いいです……
+ひとりで見たいので","Enggak, nggak usah……\nAku pengen lihat sendiri sih"
+0000000000000,プロデューサー,"わかった……
+じゃあそれぞれで……ぶらぶら見に行くか",Paham……\nKalau begitu masing-masing…… santai lihat yuk
+2024016040300,にちか,……はい,……Baik
+info,produce_events/202401604.json,
+Translator,pygoscelis,

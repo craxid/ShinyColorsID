@@ -1,0 +1,23 @@
+id,name,text,trans
+0000000000000,プロデューサー,──お疲れ、美琴,"──Kerja bagus, Mikoto"
+6025003030010,美琴,"……やっぱり
+練習が足りなかったみたい","……Memang
+latihannya kurang kayaknya"
+6025003030020,美琴,……積み重ねてきたものだけじゃ,……Cuma yang sudah kubangun saja
+0000000000000,プロデューサー,"…………
+だけど、良いステージだったと思うよ","………………
+Tapi, panggung yang bagus menurutku lho"
+6025003030030,美琴,"そうかな
+……じゃあ、足りなかったのは覚悟なのかも","Begitu ya
+……Kalau begitu, yang kurang tekadnya mungkin"
+6025003030040,美琴,"みんな、ここに懸けてきてるのに
+私は──…………","Semua, mempertaruhkan di sini
+aku──………………"
+0000000000000,プロデューサー,"でも……！
+まだチャンスはあるだろ、ここから──","Tapi……!
+Masih ada kesempatan kan, dari sini──"
+6025003030050,美琴,……そうだね,……Begitu ya
+6025003030060,美琴,だから、次に向けて練習しないと,"Makanya, harus latihan buat berikutnya"
+6025003030070,美琴,──死ぬ気で,──Mati-matian
+info,produce_events/602500303.json,
+Translator,,

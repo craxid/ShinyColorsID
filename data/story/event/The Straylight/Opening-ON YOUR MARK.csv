@@ -1,0 +1,103 @@
+id,name,text,trans
+0,番組予告,"──金曜よる８時からは、
+『SONG BY』２時間スペシャル──！","──Jumat jam 8 malam,\nspesial 2 jam 『SONG BY』──!"
+0,番組予告,"テーマは『ミュージックシーンを変えたアーティスト』、
+洋楽から邦楽まで音楽の歴史を振り返ります","Temanya 『Artis yang Mengubah Kancah Musik』,\nkami akan menengok sejarah musik dari musik Barat sampai musik Jepang"
+0,番組予告,"また、…………の新曲をテレビ初披露
+…………による、一夜限りのスペシャルコラボ──","Lalu, lagu baru ………… pertama kali ditampilkan di TV\nkolaborasi spesial satu malam oleh …………──"
+0,番組予告,"さらに、新世代アーティストを大特集
+海外で人気沸騰の──、──、…………そして、番組初登場","Selanjutnya, fitur besar artis generasi baru\nyang populer meledak di luar negeri ──, ──, ………… dan, pertama kali tampil di program"
+0,番組予告,『ストレイライト』,『Straylight』
+0,プロデューサー,"冬優子、忙しいところ悪いな
+ちょっとここだけ確認してもらえるか","Fuyuko, maaf di tengah kesibukan\ntolong periksa bagian ini saja"
+4001033010010,冬優子,何？　……雑誌？,Apa? ……majalah?
+0,プロデューサー,"ああ、特集の『今もっとも注目するアイドル』で、
+冬優子の名前があがっていて……","Iya, di fitur 『Idol yang Paling Diperhatikan Sekarang』,\nnama Fuyuko disebut……"
+0,プロデューサー,"ここのカコミで簡単に紹介されてる
+問題ないよな？","Di kotak ini diperkenalkan singkat\ntidak masalah, kan?"
+4001033010020,冬優子,"ふゆが許可することでもないでしょー
+あんたが問題ないと思ったんならそれでいいわ","Bukan hal yang perlu fuyu izinkan kan\nkalau kamu berpikir tidak masalah, begitu saja boleh"
+0,プロデューサー,"ありがとう
+それじゃ連絡しておく",Terima kasih\nkalau begitu akan kuhubungi
+4001033010030,冬優子,──あ、待って。ひとつだけ確認させて,"──ah, tunggu. Biarkan aku memeriksa satu hal saja"
+4001033010040,冬優子,"どこの雑誌？
+アイドル系じゃなさそうだけど──",Majalah mana?\nSepertinya bukan majalah idol sih──
+0,プロデューサー,"ああ、写真の専門誌とのことだ
+各分野のカメラマンにインタビューする特集みたいで──","Ah, katanya majalah khusus fotografi\nsepertinya fitur wawancara fotografer tiap bidang──"
+0,off,……君は笑顔を作るのは上手いよ,……kamu pandai membuat senyum lho
+4001033010050,冬優子,！　この名前……,! Nama ini……
+0,off,"でも、それはしょせん作り物だ
+君の笑顔は本物じゃない","Tapi, itu pada akhirnya buatan\nsenyummu bukan asli"
+4001033010060,冬優子,……,……
+0,off,"ぐうの音も出ないくらい
+完璧なふゆを見せてやるんだから！",Sampai tidak bisa berkata apa-apa\nakan kutunjukkan fuyu yang sempurna!
+0,雑誌のゲラ,"『今もっとも注目するアイドル』
+『黛　冬優子（ストレイライト）』",『Idol yang Paling Diperhatikan Sekarang』\n『Mayuzumi Fuyuko (Straylight)』
+4001033010080,冬優子,ふふ……,Hihi……
+4001033010090,冬優子,あはは……！,Ahaha……!
+0,プロデューサー,あさひ──！,Asahi──!
+4001033010100,あさひ,ん……？,Hm……?
+0,プロデューサー,"はあ、急に走らないでくれ……
+どうしたんだ？","Haa, jangan tiba-tiba berlari……\nada apa?"
+4001033010110,あさひ,あれ見てたっす,Aku melihat itu
+0,プロデューサー,"街頭モニター？
+……ああ、このCM──","Monitor jalanan?\n……ah, CM ini──"
+0,off,"さっきのダンスって、
+モニターで流れてたやつだよね？　練習してたの？","Dansa tadi,\nyang diputar di monitor, kan? Kamu latihan?"
+0,プロデューサー,あさひと最初に会った時に流れてたCMだな,CM yang diputar saat pertama bertemu Asahi ya
+4001033010120,あさひ,……？　あー……,……? Ah-……
+0,off,"ちょっとやってみただけっすよ
+楽しそうだったんで！",Aku hanya mencobanya sebentar lho\nkarena kelihatannya menyenangkan!
+4001033010130,あさひ,これ、あの時と同じCMっすか？,"Ini, CM yang sama dengan saat itu ya?"
+0,プロデューサー,そうだよ,Betul lho
+4001033010140,あさひ,ふーん……,Hmm……
+4001033010150,あさひ,こんなのだっけ,Seperti ini ya
+0,愛依の妹,"あ、お姉ちゃん！
+これお姉ちゃんのってる！","Ah, onee-chan!\nIni ada onee-chan!"
+4001033010160,愛依,"お～？　アハハ、懐かしいやつじゃん
+ったく、どっから引っ張り出してきたん～？","Oh~? Ahaha, yang nostalgia ya\naduh, dari mana kamu mengeluarkannya~?"
+0,愛依の妹,"えへへ……ごーるでんあいどるふぇすでみせた
+ストレイライトのあたらしいかたち",Ehehe…… bentuk baru Straylight\nyang ditampilkan di Golden Idol Festival
+0,愛依の妹,あたしたちは……あたしたちは……つよ……,Kami adalah…… kami adalah…… ku……
+4001033010170,愛依,『あたしたちは最強のライバルで、最強のユニットだから』,"『Kami adalah rival terkuat, dan unit terkuat soalnya』"
+0,愛依の妹,ん……！　これはなんて読む？,Hm……! Ini dibaca apa?
+4001033010180,愛依,"これはね～、あたら……ん？　違うな～……
+しん……しんしん……？","Ini ya~, ata……hm? Bukan ya~……\nshin……shinshin……?"
+0,愛依の妹,お姉ちゃんも読めてない～！,Onee-chan juga tidak bisa membacanya~!
+4001033010190,愛依,"待ち待ち……！
+あ、しんしんきえいだ！　新進気鋭！","Tunggu tunggu……!\nAh, shinshinkiei! Shinshinkiei!"
+0,愛依の妹,"あはは……ステージだとかっこいいのに、
+おうちだと全然ちがうね～","Ahaha…… di panggung keren, tapi\ndi rumah sama sekali berbeda ya~"
+4001033010200,愛依,"残念でした～
+ホントのうちはこっちだかんね",Sayang sekali~\naku yang asli yang ini lho
+0,off,人前に出てライト浴びたら頭真っ白になって……,Kalau keluar di depan orang dan kena cahaya kepalaku jadi kosong……
+4001033010210,愛依,でもステージでは,Tapi di panggung
+0,off,"無口な人はミステリアスだなって、
+思ったりしないか？","Orang pendiam itu misterius ya,\napa kamu tidak berpikir begitu?"
+4001033010220,愛依,魔法にかかんの,Aku kena sihir
+0,off,うちとプロデューサーで作ったアイドル,Idol yang dibuat aku dan Produser
+4001033010230,愛依,最強の和泉愛依に変身する魔法,Sihir berubah jadi Izumi Mei terkuat
+4001033010240,愛依,ちちんぷいぷーい、って！,"Chichinpuipui, begitu!"
+0,愛依の妹,きゃー！　あはは──！,Kyaa! Ahaha──!
+4001033010250,冬優子,──いい？,──baik?
+4001033010260,冬優子,"今回はゴールデンタイムの地上波
+バラエティじゃない、音楽番組","Kali ini TV terestrial jam emas\nbukan variety, program musik"
+4001033010270,冬優子,"共演者は実力派のアーティストばかり
+つまり強敵しかいない……けど",Rekan tampil hanya artis berkeahlian\nartinya hanya ada musuh kuat…… tapi
+4001033010280,冬優子,だからこそ、打って出るのよ,"Justru karena itu, kita menyerang lho"
+4001033010290,冬優子,"アイドルにしては、なんて言わせない
+一歩も引けをとらないパフォーマンスを全国に見せつけて",Tidak akan kubiarkan mereka bilang untuk ukuran idol\ntunjukkan performa yang tidak kalah selangkah pun ke seluruh negeri
+4001033010300,冬優子,"放送が終わった後、
+ストレイライトを知らない人なんていなくしてやるの","Setelah siaran selesai,\nakan kubuat tidak ada orang yang tidak tahu Straylight"
+4001033010310,冬優子,……わかった？,……paham?
+4001033010320,愛依,……オッケー,……oke
+4001033010330,あさひ,楽しみっす～,Kunitantikan~
+4001033010340,冬優子,よし,Baik
+4001033010350,あさひ,わたしは負けない,Aku tidak kalah
+4001033010360,あさひ,わたしたちは、誰にも負けない,Kami tidak kalah dari siapa pun
+4001033010361,一同,わたしたちは……,Kami adalah……
+4001033010362,一同,ストレイライト──！,Straylight──!
+4001033010370,冬優子,──まあ,──ya
+4001033010380,冬優子,甘かったのよね、結論から言えば,"Kami terlalu naif ya, singkatnya"
+info,game_event_communications/400103301.json,
+Translator,Rinka,

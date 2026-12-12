@@ -1,0 +1,113 @@
+id,name,text,trans
+5002002020010,咲耶,"……──あ、結華と連絡がついたよ
+少し遅れるって。プロデューサーも一緒らしい","……──Ah, sudah terhubung dengan Yuika\nKatanya sedikit terlambat. Produser juga bersama katanya"
+5002002020020,恋鐘,"了解～～！
+そいじゃあ、着いたらすぐ倉庫に来てもらえばよかね～","Siap~~!\nKalau begitu, sesampainya langsung ke gudang saja ya~"
+5002002020030,摩美々,……本当にここでやるのー？,……Benar-benar di sini?
+5002002020040,恋鐘,"もっちろんばい！
+作戦会議はこがんとこでやるって、決まっとると！","Tentu saja!\nRapat strategi dilakukan di tempat seperti ini, sudah diputuskan!"
+5002002020050,咲耶,"フフ、作戦会議なのかい？
+私は感謝祭に向けてのミーティングだとばかり思っていたよ","Fufu, rapat strategi ya?\nKukira rapat menuju Festival Apresiasi"
+5002002020060,恋鐘,"作戦会議って言ったほうがかっこよか！
+ぜ～ったい、よか考えも湧いてくるけん！",Kalau disebut rapat strategi lebih keren!\nPasti ide bagus juga bermunculan!
+5002002020070,摩美々,でも埃っぽいのはちょっとー……,Tapi berdebu itu agak……
+5002002020080,恋鐘,ふぇっ！　霧子、カーテンば開けると！？,"Feh! Kiriko, membuka tirai!?"
+5002002020090,霧子,"あっ……ごめんね……！
+空気を入れ替えようかなって……",Ah…… maaf ya……!\nKukira mengganti udara……
+5002002020100,恋鐘,薄暗かとこの方が、作戦会議の雰囲気出てよかよ～！,"Tempat remang lebih terasa suasana rapat strategi, bagus lho~!"
+5002002020110,摩美々,"でもそれってー、作戦を立てる場所っていうより
+事件が起きる場所なんじゃないのー？","Tapi itu, daripada tempat menyusun strategi\nbukankah tempat kejadian perkara?"
+5002002020120,恋鐘,"事件が起きても関係なかっ！
+うちらにかかれば、泥棒でもトナカイでもいちころばい！","Kejadian pun tidak berhubungan!\nKalau kami, pencuri pun rusa kutub pun sekali pukul!"
+5002002020130,咲耶,"……そうだね
+アンティーカが揃えばきっと無敵さ",……Benar ya\nKalau L'Antica berkumpul pasti tak terkalahkan
+5002002020140,恋鐘,んふふ～！　そいば言いたかったと～！,Nfufu~! Itu yang ingin kukatakan~!
+5002002020150,摩美々,"えー……とりあえずまだ始まらないならぁ
+ちょっとコンビニ行ってきまぁす",Eh…… untuk sementara kalau belum mulai\naku ke minimarket sebentar ya
+5002002020160,恋鐘,結華が来たらすぐ始めるけんね～！,Kalau Yuika datang langsung mulai ya~!
+5002002020170,霧子,いってらっしゃい……,Hati-hati……
+5002002020180,霧子,"それじゃ……
+わたし……お掃除してるね……",Kalau begitu……\naku…… bersih-bersih ya……
+5002002020190,咲耶,霧子、私も手伝うよ,"Kiriko, aku bantu juga"
+5002002020200,霧子,"ありがとう……
+掃除機……持ってくるね……",Makasih……\nPenyedot debu…… kuambil ya……
+5002002020210,咲耶,"ああ……
+────久しぶりだね、この空気も……","Ya……\n────Lama tidak terasa ya, udara ini juga……"
+5002002020220,霧子,空気……？,Udara……?
+5002002020230,咲耶,"うーん、いうなれば
+あたたかい空気、かな？","Hmm, kalau dikatakan\nudara yang hangat, mungkin?"
+5002002020240,咲耶,……フフッ,……Fufu
+5002002020250,霧子,……？,……?
+5002002020260,霧子,……ふふっ,……Fufu
+0000000000000,プロデューサー,"──たっ、ただいま……！
+ああ、やっぱりもう出払っちゃったか……！","──K-kami pulang……!\nAh, ternyata sudah pada pergi ya……!"
+5002002020270,結華,"──プロデューサー！　倉庫！
+ミーティング、倉庫でやってるみたいだから！","──Produser! Gudang!\nRapatnya, katanya di gudang!"
+0000000000000,プロデューサー,"えっ！　わ、わかった
+なんでまたそんなところに……",Eh! B-baik\nKenapa di tempat seperti itu……
+5002002020280,霧子,"──あ。おかえりなさい、結華ちゃん……
+プロデューサーさん……","──Ah. Selamat datang kembali, Yuika-chan……\nProduser-san……"
+5002002020290,結華,"きりりん！　遅くなってごめんね……！
+みんなは！？",Kiririn! Maaf terlambat……!\nYang lain mana!?
+5002002020300,霧子,"ご、ごめんね……
+もうみんな……お出かけしちゃって……",M-maaf ya……\nsemuanya sudah…… pergi……
+0000000000000,プロデューサー,"そうだよな、そんな時間だよな……
+すまない、遅くなって……結華も……すまん","Benar juga, sudah jam segitu ya……\nMaaf terlambat…… Yuika juga…… maaf"
+5002002020310,結華,"えっ、いやいやいや！
+遅くなったのはプロデューサーのせいじゃないから！","Eh, tidak tidak tidak!\nTerlambat bukan salah Produser kok!"
+0000000000000,プロデューサー,いや、渋滞しそうな道を避けていたらもう少し……,"Tidak, kalau menghindari jalan yang macet sedikit lagi……"
+5002002020320,霧子,"あの……
+プロデューサーさん……",Anu……\nProduser-san……
+5002002020330,霧子,"これ……
+咲耶さんから……預かってて……",Ini……\ndari Sakuya-san…… dititipkan……
+0000000000000,プロデューサー,ノート？　何かな……ありがとう,Buku catatan? Apa ya…… makasih
+5002002020340,霧子,"い、いえ……
+あの……",T-tidak……\nanu……
+5002002020350,霧子,よろしくお願いします……！,Mohon bantuannya……!
+5002002020360,結華,"わー……！
+さくやん、丁寧にまとめてくれてるね……！",Waa……!\nSakuyan merangkumnya dengan rapi ya……!
+0000000000000,プロデューサー,"咲耶が進めておいてくれるとは思ったけど、なるほど……
+これからやることも疑問点もきれいに整理されてる……","Kuduga Sakuya akan memajukannya, tapi begitu ya……\nYang akan dilakukan dan tanda tanya tersusun rapi……"
+5002002020370,結華,"ああ……案出しの交通整理だけでも大変だったろうに……
+ごめんねさくやん、ありがとう……！","Ah…… mengatur lalu lintas ide saja pasti berat……\nMaaf ya Sakuyan, makasih……!"
+0000000000000,プロデューサー,これ、時間かかっただろうな……,"Ini, pasti makan waktu ya……"
+5002002020380,結華,"うん……でも、役割分担もちゃんと決まってるし、
+このまま進めていけば問題なさそうじゃない？","Iya…… tapi pembagian peran juga sudah diputuskan dengan benar,\nkalau lanjut begini sepertinya tidak masalah bukan?"
+0000000000000,プロデューサー,ああ……,Ya……
+5002002020390,結華,"……？
+プロデューサー？　どうかした？",……?\nProduser? Ada apa?
+0000000000000,プロデューサー,"ん。あ、いや……この最後のメモが、なんとなく……
+咲耶にしてはちょっと……","Hmm. Ah, tidak…… catatan terakhir ini, entah kenapa……\nuntuk Sakuya agak……"
+5002002020400,結華,"え？
+……『結華、プロデューサーへ』","Eh?\n……『Untuk Yuika, Produser』"
+5002002020410,結華,"『ふたりを待っていたかったけれど、
+状況を考えてみんなで少しばかり進めておいたよ』","『Ingin menunggu kalian berdua, tapi\nmelihat situasi kami memajukannya sedikit bersama』"
+5002002020420,結華,『私たちは大丈夫。心配しないでほしい』,『Kami baik-baik saja. Jangan khawatir』
+5002002020430,結華,『お仕事、本当にお疲れ様』……,"『Pekerjaan, terima kasih banyak』……"
+0000000000000,プロデューサー,ああ,Ya
+5002002020440,結華,…………,………………
+5002002020450,結華,"……そ？
+三峰は別におかしな文章だとは思わないけどなー",……Lalu?\nMitsumine tidak merasa kalimatnya aneh sih
+5002002020460,結華,……それにほら,……Lalu lihat
+5002002020470,結華,"『大丈夫』って言ってる間は、
+信じてもらえた方がありがたいじゃん？","Selama bilang 『baik-baik saja』,\nlebih baik dipercaya kan?"
+0000000000000,プロデューサー,……えっ、いや……,"……Eh, tidak……"
+5002002020480,結華,"──なーんて言っても、
+きっとＰたんは心配しちゃうんだろうけどね～？","──Meski bilang begitu,\npasti P-tan akan khawatir kan~?"
+0000000000000,プロデューサー,"そ、そんなことない
+信じてるぞ、ちゃんと……","T-tidak begitu\nAku percaya kok, dengan benar……"
+5002002020490,結華,でもそれと心配とは別なんでしょ？,Tapi itu dan khawatir beda kan?
+5002002020500,結華,"無闇に助けたりはしないけど、
+いざという時には颯爽と駆けつけちゃうのが──","Tidak menolong sembarangan, tapi\nsaat genting datang dengan gagah adalah──"
+5002002020510,結華,我らがプロデューサーさん、だもんねぇ？,"Produser-san kita, kan?"
+0000000000000,プロデューサー,"こら、からかうんじゃない
+ま、ただの杞憂かもしれないしな","Hei, jangan menggoda\nYah, mungkin cuma kekhawatiran berlebih"
+5002002020520,結華,"あらら、三峰信用なーい
+今のはからかってなかったのになー","Wah, Mitsumine tidak dipercaya\nBarusan tidak menggoda lho"
+5002002020530,結華,"──さてと！
+そしたら三峰はきりりんの掃除を手伝ってこようかな",──Nah!\nKalau begitu Mitsumine bantu bersih-bersih Kiririn ya
+5002002020540,結華,ノート、全部読み終わったら次貸してねー？,"Buku catatan, kalau selesai dibaca semua pinjamkan berikutnya ya?"
+0000000000000,プロデューサー,（うん……）,（Iya……）
+0000000000000,プロデューサー,（……本当に気のせいならいいんだが……）,（……Kalau benar cuma perasaanku bagus sih……）
+info,produce_events/500200202.json,
+Translator,Belvera,

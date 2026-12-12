@@ -1,0 +1,78 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──美琴
+美琴ー……","──Mikoto
+Mikoto……"
+0000000000000,プロデューサー,…………,………………
+0000000000000,プロデューサー,今日は特に集中してるみたいだな……,Hari ini khususnya fokus kayaknya ya……
+0000000000000,プロデューサー,……少しだけ待とうか,……Tunggu sebentar yuk
+1025002020010,美琴,──サー……,──ser……
+0000000000000,プロデューサー,…………,………………
+1025002020020,美琴,プロデューサー……！,Produser……!
+0000000000000,プロデューサー,"え…………
+あ、あれ……","Eh………………
+Ah, eh……"
+1025002020030,美琴,"いつからいたの？
+全然気が付かなかった","Sejak kapan di sini?
+Sama sekali nggak sadar"
+0000000000000,プロデューサー,……すまん、寝ちゃってたみたいだな,"……Maaf, ketiduran kayaknya ya"
+0000000000000,プロデューサー,"美琴、今日は呼んでも気付いてくれないから
+しばらく待っていようと思って","Mikoto, hari ini dipanggil pun nggak sadar sih
+kupikir tunggu sebentar"
+0000000000000,プロデューサー,そしたら……,Lalu……
+1025002020040,美琴,"……疲れが出たのかもね
+感謝祭も終わって","……Lelahnya keluar mungkin ya
+Festival terima kasih juga selesai"
+1025002020050,美琴,少しだけ落ち着いたから,Sedikit tenang sih
+0000000000000,プロデューサー,"いや……
+こんなことじゃいけないよな","Nggak……
+Begini nggak boleh ya"
+1025002020060,美琴,…………？,………………?
+0000000000000,プロデューサー,"だって本当に大変だったのは
+美琴たちだし……","Soalnya yang benar-benar berat
+Mikoto dan lainnya dan……"
+1025002020070,美琴,…………,………………
+0000000000000,プロデューサー,"美琴は今日も練習頑張ってるっていうのに
+プロデューサーがこんなことじゃいけないだろ？","Mikoto hari ini juga latihan berusaha padahal
+produser begini nggak boleh kan?"
+1025002020080,美琴,"……ううん
+そんなことないよ","……Nggak
+Nggak begitu kok"
+1025002020090,美琴,私は、これが当然だから,"Aku, ini wajar sih"
+0000000000000,プロデューサー,え……？,Eh……?
+1025002020100,美琴,"もう何年もこうやってきたし
+こういう生活が、当たり前だから","Sudah bertahun-tahun begini dan
+hidup begini, wajar sih"
+1025002020110,美琴,"大変だとか疲れたとか
+あまり思わないかも","Berat atau lelah
+nggak terlalu kupikir mungkin"
+0000000000000,プロデューサー,……美琴、でもさ──……,"……Mikoto, tapi──……"
+1025002020120,美琴,"その方がいいの
+私は","Begitu lebih baik
+aku"
+1025002020130,美琴,"その方が『やりきった』って思うまで
+止まらずにいられるから","Begitu sampai mikir 『sudah kutuntaskan』
+bisa tanpa berhenti sih"
+0000000000000,プロデューサー,………………,……………………
+1025002020140,美琴,それで？,Lalu?
+1025002020150,美琴,"プロデューサーはお疲れのところ
+どうしたの？","Produser yang lelah
+kenapa?"
+1025002020160,美琴,わざわざここまで来て,Sengaja sampai sini
+0000000000000,プロデューサー,"え……？
+あ……","Eh……?
+Ah……"
+1025002020170,美琴,何か用があったんじゃない？,Ada urusan kan?
+0000000000000,プロデューサー,そうだったな,Begitu ya
+0000000000000,プロデューサー,"実は今度の撮影、前倒しできないかって
+相談が来ててさ","Sebenarnya pemotretan berikutnya, bisa dimajukan nggak
+konsultasi datang dan"
+0000000000000,プロデューサー,"だけど美琴、ここのところ忙しかったし
+元のスケジュールのままがいいかと思ってたんだけど……","Tapi Mikoto, akhir-akhir ini sibuk dan
+jadwal awal saja lebih baik kupikir sih……"
+1025002020180,美琴,"ううん
+私は大丈夫","Nggak
+Aku nggak apa-apa"
+1025002020190,美琴,……やれるよ,……Bisa lho
+0000000000000,プロデューサー,…………そうか,………………Begitu ya
+info,produce_events/102500202.json,
+Translator,Belvera,

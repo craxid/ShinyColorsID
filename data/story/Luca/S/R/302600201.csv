@@ -1,0 +1,79 @@
+id,name,text,trans
+3026002010010,ルカ,"たぶん
+森のような場所だと思う──","Mungkin
+tempat seperti hutan menurutku──"
+3026002010020,ルカ,すごく、空気が重くて,Udaranya berat banget
+3026002010030,ルカ,押し潰されそうで──,Rasanya mau remuk──
+3026002010040,ルカ,息苦しい,Sesak napas
+3026002010050,ルカ,じめっとした場所……,Tempat yang lembap……
+3026002010060,ルカ,"霧が濃いから
+手探りで前に進んでいく","Kabutnya tebal jadi
+aku maju meraba-raba"
+3026002010070,ルカ,"濡れた草が
+脛に当たって気持ち悪い","Rumput basah
+menyentuh betis, nggak enak"
+3026002010080,ルカ,雪が降ってるんだと思う,Kayaknya salju turun
+3026002010090,ルカ,"森の中なのに
+土の匂いはしなくて","Padahal di dalam hutan
+nggak ada bau tanah"
+3026002010100,ルカ,たぶん、これは潮の香──,Mungkin ini bau laut──
+3026002010110,ルカ,"歩いていくうちに……
+地面が途切れた……","Selagi berjalan……
+tanahnya terputus……"
+3026002010120,ルカ,谷だ────,Lembah────
+3026002010130,ルカ,"その谷は深くて
+底が何も見えない","Lembah itu dalam
+dasarnya nggak terlihat apa-apa"
+3026002010140,ルカ,でも,Tapi
+3026002010150,ルカ,下に何があるのかはわかる,aku tahu apa yang ada di bawah
+3026002010160,ルカ,谷の底にいるのは,Yang ada di dasar lembah
+3026002010170,ルカ,たぶん女の子,mungkin anak perempuan
+3026002010180,ルカ,"目隠しをした
+女の子──","Anak perempuan
+yang matanya ditutup──"
+3026002010190,ルカ,声が聞こえる,Terdengar suara
+0000000000000,off,『ない……』,『nggak ada……』
+0000000000000,off,『なくなった……』,『hilang……』
+3026002010200,ルカ,そう言ってる気がする,Rasanya dia bilang begitu
+3026002010210,ルカ,"笑ってるのか
+泣いてるのか……わからない","Tertawa atau
+menangis…… nggak tahu"
+3026002010220,ルカ,"どっちでもいい
+だって、私は彼女を助けない","Mana pun nggak apa-apa
+soalnya aku nggak menolongnya"
+3026002010230,ルカ,助けたくないし……,Nggak mau menolong juga……
+3026002010240,ルカ,"疲れたから
+座ろうと思ったとき","Karena lelah
+waktu mau duduk"
+3026002010250,ルカ,"目の前に
+見たこともない生き物が現れて","Di depan mata
+makhluk yang belum pernah kulihat muncul"
+3026002010260,ルカ,"その動物は私と目を合わせると
+谷に飛び込んでいった","Hewan itu menatap mataku lalu
+melompat masuk ke lembah"
+3026002010270,ルカ,女の子を助けに行こうとしたのか,Apa dia mau menolong anak perempuan itu
+3026002010280,ルカ,食べに行くのか,Atau mau memakannya
+3026002010290,ルカ,わからない,Nggak tahu
+3026002010300,ルカ,どんな形……？,Bentuknya seperti apa……?
+3026002010310,ルカ,うん……たぶん,Iya…… mungkin
+3026002010320,ルカ,それぞれ違う３つの頭をもつ……生き物,Makhluk dengan 3 kepala yang berbeda-beda……
+3026002010330,ルカ,キマイラとかいうやつ……？,Yang namanya chimera……?
+3026002010340,ルカ,さぁ……,Entahlah……
+3026002010350,ルカ,でも,Tapi
+3026002010360,ルカ,"羽があったから
+違うかも──","karena ada sayapnya
+mungkin beda──"
+3026002010370,ルカ,その後……？,Sesudah itu……?
+3026002010380,ルカ,たぶん、その女の子は……,Mungkin anak perempuan itu……
+3026002010390,ルカ,その生き物の一部になったんだと思う,menjadi bagian makhluk itu menurutku
+3026002010400,ルカ,"笑ってるのか
+泣いてるのか……わからない","Tertawa atau
+menangis…… nggak tahu"
+0000000000000,off,『いらっしゃいませ～』,『Selamat datang~』
+0000000000000,店内の声,────何名様でしょうか…………,────Berapa orang………………
+0000000000000,店内の声,…………すみません、注文いいですか──……,"………………Maaf, boleh pesan──……"
+3026002010410,ルカ,──────……,──────……
+3026002010420,ルカ,──────寝てた,──────Aku tidur
+3026002010430,ルカ,夢か──────,Mimpi ya──────
+info,produce_events/302600201.json,
+Translator,Burbur,

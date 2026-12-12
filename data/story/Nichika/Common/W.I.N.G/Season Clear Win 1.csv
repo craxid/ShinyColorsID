@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,"────！　そうですか……！
+……やった、はい……はい…………！","────！ Begitu ya……！
+……Berhasil, baik……baik…………！"
+7024001010010,にちか,…………！,…………！
+0000000000000,プロデューサー,"……こ、こら……！
+にちか、放してくれ────","……He-hei……！
+Nichika, lepaskan────."
+0000000000000,プロデューサー,"────ええ、ありがとうございます！
+それではまた……はい、失礼いたします……！","────Iya, terima kasih banyak!
+Kalau begitu sampai jumpa……baik, permisi…………！"
+7024001010020,にちか,────────！,────────！
+0000000000000,プロデューサー,"……ははっ、うん
+いけるぞ、次に……！","……Hahaっ, iya.
+Bisa lho, berikutnya……！"
+7024001010030,にちか,"──────
+ほんとのことですよね……ほんとに、ほんとの…………","──────
+Benar kan……benar-benar, benar…………."
+0000000000000,プロデューサー,"そう。まずは一歩進んだんだ
+やったな","Betul. Pertama maju satu langkah.
+Berhasil ya."
+7024001010040,にちか,ほ、ほらぁ────,Li-lihatー────.
+7024001010050,にちか,ほら、いけるじゃないですか…………！,"Lihat, bisa kan…………！"
+0000000000000,プロデューサー,────,────.
+0000000000000,プロデューサー,"────そうだぞ……！
+自信持って、この感じでやっていこうな","────Betul lho……！
+Percaya diri, dengan rasa ini ayo lakukan ya."
+7024001010060,にちか,えっと、この感じ……ですか,"Eeto, rasa ini……ya."
+7024001010070,にちか,"えっと、私……
+これからめっっっちゃ頑張るので────","Eeto, saya……
+Mulai sekarang akan berusaha banget jadi────."
+7024001010080,にちか,"『この感じ』じゃ
+甘いんじゃないですかね、全然…………","『Rasa ini』
+Manis kan, sama sekali…………."
+7024001010090,にちか,優勝するんだから…………,Karena akan juara………….
+info,produce_events/702400101.json,
+Translator,alice,

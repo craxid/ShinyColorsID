@@ -1,0 +1,94 @@
+id,name,text,trans
+0000000000000,知り合いのディレクター,────あれ、七草ちゃん？,"────Eh, Nanakusa-chan?"
+3024003020010,にちか,"──あっ……
+こんにちは！　あの────",──Ah……\nHalo! Anu────
+0000000000000,知り合いのディレクター,"うん、打ち合わせ以来だね
+今度のイベントよろしくね","Iya, sejak rapat ya\nAcara berikutnya mohon bantuannya ya"
+3024003020020,にちか,"──はいっ！
+よろしくお願いします！",──Baik!\nMohon bantuannya!
+3024003020030,にちか,あの、今日はどうされたんですか……？,"Anu, hari ini ada apa……?"
+0000000000000,知り合いのディレクター,"あぁ、この収録、ウチの仕切りなの
+七草ちゃんも来てるって知らなくて","Ah, rekaman ini, kami yang mengatur\nNggak tahu Nanakusa-chan juga datang"
+3024003020040,にちか,あー！　そうなんですねー────,Ah! Begitu ya────
+0000000000000,AD,七草さん、お願いしますー！,"Nanakusa-san, tolong ya!"
+3024003020050,にちか,──あっ、はい……！,"──Ah, baik……!"
+3024003020060,にちか,すみません、あの、ちょっと行ってきます！,"Maaf, anu, aku pergi sebentar!"
+0000000000000,知り合いのディレクター,"あ、はいはいー
+頑張ってねー","Ah, baik baik\nSemangat ya"
+3024003020070,にちか,"──
+んーと……！",──\nHmm……!
+0000000000000,知り合いのディレクター,"へぇー！
+いいねぇ、さすがシーズ！","Heh!\nBagus ya, memang SHHis!"
+3024003020080,にちか,"────えっ
+うわ……見ててくださったんですか！",────Eh\nWah…… Anda menonton ya!
+0000000000000,知り合いのディレクター,"うん。空気がパリッとするよね
+アイドルは賑やかしじゃないぞーみたいな感じ",Iya. Suasananya jadi tegas ya\nIdol bukan peramai loh rasanya
+3024003020090,にちか,『ねえお姉ちゃん！』,『Hei onee-chan!』
+3024003020100,にちか,えっへへ～……！,Ehehe~……!
+3024003020110,にちか,"う、うわー、そんな……！
+本気にしちゃいますよ、それ……！","W-wah, begitu……!\nAku jadi serius loh, itu……!"
+0000000000000,知り合いのディレクター,"あははっ、なんで
+ボクってそんな嘘つきキャラに見えるかな？","Ahaha, kenapa\nApa aku kelihatan karakter pembohong begitu?"
+3024003020120,にちか,"ち、違います違います……！
+えっと────",B-bukan bukan……!\nEhm────
+3024003020130,にちか,────っと,────Hop
+3024003020140,にちか,"『めっっっっっちゃほめられたんだけど！
+歌とダンス！』",『Aku dipuji banget banget banget loh!\nNyanyi dan dansa!』
+3024003020150,にちか,ひゃははー……！,Hyahaha……!
+0000000000000,知り合いのディレクター,"うーん、今度のやつ、トークだけのつもりだったんだけど
+ちょっと歌とダンスも見せてもらうことにするかも","Hmm, yang berikutnya, rencananya cuma talk sih\nmungkin sedikit nyanyi dan dansa juga kuminta tunjukkan"
+0000000000000,知り合いのディレクター,"プロデューサーさん、今日いるよね？
+相談しとくよ。おっきいイベントじゃないけど、ヨロシク！","Produser-san, hari ini ada kan?\nAkan kudiskusikan. Bukan acara besar sih, mohon bantuannya!"
+3024003020160,にちか,"は、はいっ……！
+ありがとうございます……！",B-baik……!\nTerima kasih banyak……!
+3024003020170,にちか,"『やばいよ！
+えらいディレクターさんだもん！』",『Gawat loh!\nDirector hebat sih!』
+3024003020180,にちか,『ふつうのアイドルとレベルがちがうって！！！！！！』,『Levelnya beda dari idol biasa katanya!!!!!!』
+3024003020190,にちか,……ふふふっ,……Fufufu
+3024003020200,にちか,"既読……！
+見たか、お姉ちゃん……！","Sudah dibaca……!\nLihat ya, onee-chan……!"
+3024003020210,にちか,……──────,……──────
+3024003020220,にちか,"────……
+まぁ、フツーのアイドルよりは……","────……\nYa, daripada idol biasa……"
+3024003020230,にちか,"……
+いいでしょ、超一瞬いい気持ちになったって……！","……\nBoleh kan, sebentar banget merasa enak……!"
+3024003020240,にちか,────っ……,────h……
+3024003020250,美琴,────１、２、３、４……,"────1, 2, 3, 4……"
+3024003020260,にちか,……お、お疲れ様です……！,……T-terima kasih atas kerja kerasnya……!
+3024003020270,美琴,"……あ
+お疲れ様",……Ah\nTerima kasih atas kerja kerasnya
+3024003020280,にちか,……────,……────
+3024003020290,にちか,"もう、振り、入ってるんですね……
+昨日動画来たばっかりなのに……！","Sudah, gerakannya, masuk ya……\nPadahal video baru datang kemarin……!"
+3024003020300,美琴,"うん……
+入ってないの？",Iya……\nBelum masuk?
+3024003020310,にちか,"い、いえっ！
+入れてきてます！",E-enggak!\nSudah kumasukkan!
+3024003020320,にちか,"……あっ、半分くらい……
+…………今日別の現場で色々準備してくことがあったので","……Ah, sekitar setengah……\n…………Hari ini di lokasi lain ada berbagai persiapan sih"
+3024003020330,美琴,"……そうなんだ
+じゃあ、合わせられないか","……Begitu ya\nKalau begitu, nggak bisa diselaraskan ya"
+3024003020340,にちか,"……っ
+す、すみません……",……h\nM-maaf……
+3024003020350,にちか,"あの、30分だけ待ってください！
+すぐに覚えます！","Anu, tunggu 30 menit saja!\nLangsung kuhafal!"
+3024003020360,美琴,"…………
+ううん、次にしよう","…………\nEnggak, berikutnya saja yuk"
+3024003020370,美琴,"できてないのに合わせても
+そんなに意味がないから",Meski diselaraskan saat belum bisa\nnggak begitu ada artinya sih
+3024003020380,にちか,……────,……────
+0000000000000,にちか,『ふつうのアイドルとレベルがちがうって！！！！！！』,『Levelnya beda dari idol biasa katanya!!!!!!』
+3024003020400,にちか,"────っ……
+す、すみません…………",────h……\nM-maaf…………
+3024003020410,にちか,着替えて、アップしてきます……,"Aku ganti baju, pemanasan dulu ya……"
+3024003020420,美琴,うん,Iya
+3024003020430,にちか,"────『半分くらい』じゃない
+３分の１覚えたかどうかじゃん……",────Bukan 『sekitar setengah』\nsepertiga hafal atau nggak kan……
+3024003020440,にちか,……,……
+3024003020450,にちか,実力、違いすぎる……,"Kemampuan, beda banget……"
+3024003020460,にちか,……ていうか,……Lagian
+3024003020470,にちか,努力が違う,Usahanya beda
+3024003020480,にちか,…………,…………
+3024003020490,にちか,メッセってなんで消せないんだろ,Pesan kenapa nggak bisa dihapus ya
+info,produce_events/302400302.json,
+Translator,Belvera,

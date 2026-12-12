@@ -1,0 +1,24 @@
+id,name,text,trans
+5024001000120010,にちか,──────,──────.
+0000000000000,プロデューサー,"……にちか
+おかえり。よく頑張ってたよ","……Nichika.
+Selamat datang kembali. Berusaha dengan baik lho."
+5024001000120020,にちか,"────
+はい……","────
+Baik……"
+5024001000120030,にちか,"……私
+どうなるんですかね……","……Saya.
+Jadi gimana ya……"
+0000000000000,プロデューサー,"……大丈夫だ
+まだこれで、何がどうなるってわけじゃない","……Tidak apa-apa.
+Masih dengan ini, bukan jadi apa-apa."
+0000000000000,プロデューサー,"いい経験だと思って、
+次の糧にしていこう。な？","Pikir pengalaman bagus,
+jadikan bekal berikutnya yuk. Ya?"
+5024001000120040,にちか,"次……
+────","Berikutnya……
+────."
+5024001000120050,にちか,────よ、よかったぁ……,────Syu-syukurlah……
+5024001000120060,にちか,次、あるんだ,"Berikutnya, ada ya."
+info,produce_communication_auditions/502400100012.json,
+Translator,Tuna/Doodle,

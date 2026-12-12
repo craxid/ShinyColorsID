@@ -1,0 +1,150 @@
+id,name,text,trans
+2025005020010,美琴,────くしゅん,────Hatsyi
+0,プロデューサー,"え……
+大丈夫か、美琴","Eh……
+Nggak apa-apa, Mikoto"
+0,プロデューサー,風邪じゃないよな？,"Bukan flu, kan？"
+2025005020020,美琴,"うん、平気
+少し冷えたのかも","Iya, nggak apa-apa
+Mungkin sedikit kedinginan"
+0,プロデューサー,"やっぱり近いからって歩かないで
+タクシー捕まえればよかったな","Memang sebaiknya nggak jalan kaki meski dekat
+naik taksi saja ya"
+2025005020030,美琴,"大丈夫
+もう着くし","Nggak apa-apa
+Sebentar lagi sampai"
+2025005020040,美琴,"寒いからって車移動ばっかりだと
+身体、動かさなくなっちゃうでしょ？","Kalau karena dingin terus naik mobil
+tubuh jadi nggak bergerak, kan？"
+0,プロデューサー,"いやいや、美琴は毎日練習で
+たくさん動いてるじゃないか","Nggak, nggak, Mikoto setiap hari berlatih
+dan banyak bergerak, bukan？"
+2025005020050,美琴,"……ううん
+私じゃなくて","……Nggak
+Bukan aku"
+2025005020060,美琴,プロデューサーの話,Soal Produser
+0,プロデューサー,"…………！
+はは……","…………！
+Haha……"
+0,プロデューサー,そうだな……！,Benar juga……！
+2025005020070,美琴,────くしゅん,────Hatsyi
+0,スタッフ,"わ、緋田さん
+大丈夫ですか……！","Wah, Aketa-san
+Nggak apa-apa……！"
+2025005020080,美琴,"あ……おはようございます
+大丈夫","Ah……selamat pagi
+Nggak apa-apa"
+2025005020090,美琴,"ちょっと外が寒かっただけで
+風邪とかじゃないから","Cuma sedikit dingin di luar
+bukan flu atau apa"
+0,スタッフ,"それならよかったです！
+今日はよろしくお願いします！","Kalau begitu syukurlah！
+Hari ini mohon bantuannya！"
+2025005020100,美琴,……お願いします,……Mohon bantuannya
+0,プロデューサー,…………,…………
+0,メイクスタッフ,"あ、美琴さん！
+……外、歩いて来ました？","Ah, Mikoto-san！
+……Kamu jalan kaki dari luar？"
+2025005020110,美琴,"え……うん
+どうして？","Eh……iya
+Kenapa？"
+0,メイクスタッフ,"鼻、赤いから
+外から今来たところかなーって","Hidungmu merah, jadi
+kupikir kamu baru datang dari luarー"
+2025005020120,美琴,"……そっか
+じゃあメイクで綺麗に隠してもらわないと","……Begitu ya
+Kalau begitu harus ditutupi dengan makeup yang rapi"
+0,メイクスタッフ,"任せてください！
+すぐ楽屋行きますね！","Serahkan padaku！
+Aku segera ke ruang ganti ya！"
+2025005020130,美琴,……うん,……Iya
+0,プロデューサー,…………,…………
+0,番組ディレクター,"お、美琴ちゃん
+今日はよろしくー！","Oh, Mikoto-chan
+Hari ini mohon bantuannyaー！"
+2025005020140,美琴,"あ……おはようございます
+お願いします","Ah……selamat pagi
+Mohon bantuannya"
+0,番組ディレクター,"あとで打ち合わせに楽屋行くから！
+ちょっと待ってて！","Nanti aku ke ruang ganti untuk rapat！
+Tunggu sebentar ya！"
+2025005020150,美琴,"……うん
+待ってます","……Iya
+Aku menunggu"
+0,プロデューサー,…………,…………
+2025005020160,美琴,…………,…………
+0,プロデューサー,"──美琴
+やっぱり顔が広いな","──Mikoto
+Memang kenalanmu luas ya"
+2025005020170,美琴,"え……
+あ、そう？","Eh……
+Ah, begitukah？"
+0,プロデューサー,"ああ、ずっと
+声かけられっぱなしじゃないか","Iya, terus-terusan
+disapa orang, bukan？"
+2025005020180,美琴,んー……,Hmmー……
+0,プロデューサー,どうかしたか？,Ada apa？
+2025005020190,美琴,"ううん
+全然、どうでもいいことなんだけど","Nggak
+Sama sekali hal sepele sih"
+2025005020200,美琴,"私のこと、『美琴』って呼び捨てにする人
+あんまりいないなって思って","Orang yang memanggilku 『Mikoto』 tanpa embel-embel
+nggak banyak ya, pikirku"
+0,プロデューサー,えっ────,Eh────
+select,,そうだったか？,Begitukah？
+select,,"変えた方が
+いいか？","Apa sebaiknya
+diubah？"
+select,,ダメだったか？,Apa itu nggak boleh？
+2025005020210,美琴,"うん
+昔は『美琴』って呼ぶ人が多かったけど","Iya
+Dulu banyak orang yang memanggilku 『Mikoto』, tapi"
+2025005020220,美琴,"周りの人も、年下が増えてきて
+さん付けされることが多くなったから","Orang di sekitarku yang lebih muda bertambah
+dan aku jadi sering dipanggil dengan -san"
+0,プロデューサー,なるほどな,Paham
+2025005020230,美琴,そうやって呼ぶのは両親と、あと──……,"Yang memanggilku begitu orang tuaku, dan──……"
+2025005020240,美琴,………………,……………………
+0,プロデューサー,美琴？,Mikoto？
+2025005020250,美琴,あ……、ううん,"Ah……, nggak"
+2025005020260,美琴,"両親と、あとは
+プロデューサーくらいだから","Orang tuaku, dan selain itu
+cuma Produser"
+2025005020270,美琴,"あ……ううん
+そういうことじゃないんだけど","Ah……nggak
+Bukan begitu maksudku sih"
+0,プロデューサー,"そうか？
+ならよかった","Begitukah？
+Kalau begitu syukurlah"
+2025005020280,美琴,"でも『美琴』以外だったら
+なんて呼ぶの？","Tapi kalau selain 『Mikoto』
+kamu akan memanggilku apa？"
+2025005020290,美琴,それは少し、気になるかもしれない,Itu mungkin sedikit membuatku penasaran
+0,プロデューサー,"え……どうだろうな
+『美琴』に慣れちゃってるからさ","Eh……bagaimana ya
+Karena aku sudah terbiasa dengan 『Mikoto』"
+0,プロデューサー,"それ以外って少し違和感があるというか
+……気恥ずかしさもあるな","Selain itu terasa sedikit aneh, atau
+……ada rasa malu juga"
+2025005020300,美琴,そうなの？,Begitu？
+2025005020310,美琴,"……それじゃあ
+余計に聞いてみたい気もするね","……Kalau begitu
+aku jadi makin ingin mendengarnya"
+2025005020320,美琴,"ううん
+ダメじゃないよ","Nggak
+Nggak dilarang kok"
+2025005020330,美琴,……むしろ嬉しいかな,……Justru aku senang mungkin
+2025005020340,美琴,"なんだか……
+同じ目線に立っている気がして","Entah kenapa……
+Rasanya berdiri di sudut pandang yang sama"
+0,プロデューサー,……そうか,……Begitu ya
+0,プロデューサー,"それならこれからも『美琴ー！』って
+呼び続けないとな","Kalau begitu mulai sekarang juga 『Mikotoー！』
+harus terus kupanggil ya"
+2025005020350,美琴,……うん,……Iya
+2025005020360,美琴,"そんなことしてくれるの
+きっとプロデューサーくらいだから","Yang mau melakukan hal seperti itu
+pasti cuma Produser"
+2025005020370,美琴,これからも、お願いします,"Mulai sekarang juga, mohon bantuannya"
+info,produce_events/202500502.json,
+Translator,Ruru,

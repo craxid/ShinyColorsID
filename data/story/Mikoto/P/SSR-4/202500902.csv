@@ -1,0 +1,114 @@
+id,name,text,trans
+2025009020010,美琴,…………,…………
+2025009020020,美琴,……ん……,……Mm……
+2025009020030,off,"姫は、地上で歩ける脚と引き換えに
+美しい声を失いました","Sang putri, sebagai ganti kaki untuk berjalan di darat
+kehilangan suara indahnya"
+2025009020040,美琴,……────,……────
+2025009020050,美琴,…………,…………
+2025009020060,美琴,あー……,Ahー……
+2025009020070,美琴,……あー……っ,……Ahー……h
+0000000000000,トレーナー,"ちょっと調子悪いみたいね
+風邪っぽい？","Sepertinya kondisimu sedikit buruk ya
+Seperti flu？"
+2025009020080,美琴,いえ、そんなことは……,"Nggak, nggak begitu……"
+0000000000000,トレーナー,"そう……でも念のため
+今日はしっかり喉を休めましょう","Begitu……tapi untuk jaga-jaga
+hari ini istirahatkan tenggorokanmu dengan benar yuk"
+2025009020090,美琴,……はい,……Baik
+2025009020100,美琴,"プロデューサー
+レッスン室、午後から空いている？","Produser
+Ruang latihan kosong dari siang？"
+0000000000000,プロデューサー,"美琴、家に帰って休まなくていいのか？
+調子悪いって聞いたけど","Mikoto, nggak pulang dan istirahat saja？
+Kudengar kondisimu buruk"
+2025009020110,美琴,"ううん、喉の調子が悪いだけなの
+ダンスレッスンならできるから","Nggak, cuma kondisi tenggorokanku yang buruk
+Kalau latihan menari bisa kulakukan"
+0000000000000,プロデューサー,"喉からくる風邪だってあるんだ
+今日はしっかり、一日休んでくれ","Flu yang datang dari tenggorokan juga ada
+Hari ini istirahatlah dengan benar, seharian"
+2025009020120,美琴,一日……,Seharian……
+0000000000000,プロデューサー,"ああ、いや、一日とは言わず、喉の調子が治るまで
+レッスンの予定は変更しよう","Iya, nggak, bukan cuma seharian, sampai kondisi tenggorokanmu sembuh
+jadwal latihannya kita ubah yuk"
+2025009020130,美琴,…………,…………
+0000000000000,仕事仲間,"……なんかさぁ
+美琴って、動いてないと死んじゃう魚みたいだよね","……Entah kenapa ya
+Mikoto itu seperti ikan yang mati kalau nggak bergerak ya"
+0000000000000,仕事仲間,"全然休んでなさそうだし……
+だから、動いてないと死んじゃう魚！","Sama sekali kelihatan nggak istirahat……
+Makanya, ikan yang mati kalau nggak bergerak！"
+2025009020140,美琴,……そんなに休んではいられない,……Aku nggak bisa istirahat selama itu
+0000000000000,プロデューサー,……,……
+2025009020150,美琴,毎日練習しないと、今できてることが────,"Kalau nggak berlatih setiap hari, hal yang sekarang bisa kulakukan────"
+0000000000000,プロデューサー,明日もできるとは限らない、だろ？,"Belum tentu bisa dilakukan besok juga, kan？"
+2025009020160,美琴,……うん,……Iya
+0000000000000,プロデューサー,美琴の気持ちは、ちゃんとわかってるよ,Perasaan Mikoto kupahami dengan benar
+0000000000000,プロデューサー,"美琴は仕事に関してすごく真摯で
+きちんと考えてくれてる","Mikoto sangat tulus soal pekerjaan
+dan memikirkannya dengan benar"
+0000000000000,プロデューサー,"けど、動くことだけが仕事じゃないってことも
+覚えておいてほしいんだ","Tapi bergerak saja bukan pekerjaan, itu juga
+kuharap kamu ingat"
+0000000000000,プロデューサー,"……休むことも、
+仕事のうちだと俺は思うからさ","……Beristirahat juga
+bagian dari pekerjaan menurutku"
+2025009020170,美琴,休むことも……仕事……,Beristirahat juga……pekerjaan……
+2025009020180,off,────動いていないと,────Kalau nggak bergerak
+2025009020190,美琴,……仕事…………,……Pekerjaan…………
+2025009020200,off,────私はどうなるの？,────Aku akan jadi apa？
+0000000000000,プロデューサー,……美琴？,……Mikoto？
+2025009020210,美琴,"…………仕事はしていたいけど
+休むのが仕事って言われたら……","…………Aku ingin tetap bekerja, tapi
+kalau dibilang beristirahat itu pekerjaan……"
+2025009020220,美琴,どうしたらいいか、わからなくなる……,Aku jadi nggak tahu harus bagaimana……
+0000000000000,プロデューサー,……よし！　それなら……,……Oke！ Kalau begitu……
+select,,今日のレッスンは……,Latihan hari ini……
+select,,なんでも話してくれ,Ceritakan apa saja padaku
+select,,俺が一曲歌うぞ！,Aku akan menyanyikan satu lagu！
+0000000000000,プロデューサー,美琴の代わりに俺が踊るぞ！,"Sebagai ganti Mikoto, aku yang menari！"
+2025009020230,美琴,え、どういうこと？,"Eh, maksudnya？"
+0000000000000,プロデューサー,────いや、そのなんだ……ははは,"────Nggak, itu……hahaha"
+0000000000000,プロデューサー,"美琴を休ませる分、
+代わりに俺が踊ろうかと思ったんだが……","Sebanyak Mikoto beristirahat,
+sebagai gantinya aku menari, pikirku, tapi……"
+0000000000000,プロデューサー,"……す、すまん
+変なこと言っちゃったな","……M-maaf
+Aku bilang hal aneh ya"
+2025009020240,美琴,ああ、そういうこと,"Ah, begitu rupanya"
+2025009020250,美琴,"……ごめんなさい、気を遣わせちゃったね
+ありがとう、プロデューサー","……Maaf, membuatmu khawatir ya
+Terima kasih, Produser"
+2025009020260,美琴,"……それじゃあ
+レッスン室に行く？","……Kalau begitu
+pergi ke ruang latihan？"
+0000000000000,プロデューサー,"い、いや……
+さっきのは冗談だからな……！","N-nggak……
+Barusan itu bercanda……！"
+2025009020270,美琴,"そうなんだ
+……少し残念","Begitu ya
+……Sedikit sayang"
+0000000000000,プロデューサー,"美琴を支えるのが、
+俺の仕事なんだからさ","Mendukung Mikoto adalah
+pekerjaanku"
+2025009020280,美琴,うん、ありがとう……,"Iya, terima kasih……"
+2025009020290,美琴,"でも、プロデューサーも
+あまり休んでいないでしょ？","Tapi Produser juga
+nggak terlalu beristirahat, kan？"
+2025009020300,美琴,"たまには休んでいいから、
+プロデューサーも","Sesekali boleh beristirahat,
+Produser juga"
+2025009020310,美琴,休むことも仕事……なんでしょ？,Beristirahat juga pekerjaan……kan？
+0000000000000,プロデューサー,はは、そうだな、俺も休む時はしっかり休むよ,"Haha, benar juga, aku juga saat beristirahat akan beristirahat dengan benar"
+2025009020320,美琴,……プロデューサーが？,……Produser yang？
+0000000000000,プロデューサー,"ああ、それで美琴が採点してくれれば
+休みながら、歌にも関われるってことにならないか？","Iya, lalu kalau Mikoto memberi nilai
+sambil beristirahat, kamu tetap terlibat dengan nyanyian, bukan？"
+2025009020330,美琴,……採点とかは、ちょっと難しいかな,……Memberi nilai itu sedikit sulit mungkin
+2025009020340,美琴,他人を評価するの、あまり慣れていなくて……,Menilai orang lain aku nggak terlalu terbiasa……
+0000000000000,プロデューサー,そ、そうか……,B-begitu ya……
+2025009020350,美琴,でも、プロデューサーの歌……聴いてみたい,Tapi nyanyian Produser……ingin kudengar
+2025009020360,美琴,どんな思いを込めて歌うのか、気になるから,"Perasaan seperti apa yang kamu masukkan saat menyanyi, aku penasaran"
+info,produce_events/202500902.json,
+Translator,pygoscelis,

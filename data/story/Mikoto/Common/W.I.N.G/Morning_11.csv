@@ -1,0 +1,41 @@
+id,name,text,trans
+1025001001110010,美琴,あ……,Ah……
+0000000000000,プロデューサー,"ん？
+美琴、どうかしたか？","Hm?
+Mikoto, kenapa?"
+1025001001110020,美琴,"あ、ううん
+ごめんね、大した事じゃないんだけど","Ah, nggak
+Maaf ya, bukan hal besar sih"
+1025001001110030,美琴,"……この雑誌に出てる子、
+昔一緒に研究生してたなって","……Anak yang ada di majalah ini,
+dulu trainee bareng ya"
+select,,"その子も
+頑張ってるんだな","Anak itu juga
+berusaha ya"
+select,,"どこかでまた
+会うかもな","Di suatu tempat lagi
+mungkin ketemu ya"
+select,,"モデルに転向
+しちゃったのか","Pindah jadi model
+ya"
+1025001001110040,美琴,"そうだね
+もう、ずっと会ってないけど","Begitu ya
+Sudah, lama nggak ketemu sih"
+1025001001110050,美琴,"……ここに、必死で
+立ってるのかもね","……Di sini, mati-matian
+berdiri mungkin ya"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+1025001001110060,美琴,うん、そうかもね,"Iya, mungkin ya"
+1025001001110070,美琴,"その時に、恥ずかしくない
+私でいられたらいいんだけどね","Waktu itu, nggak malu
+kalau aku bisa begitu bagus sih ya"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+1025001001110080,美琴,"…………もう、会ってないから
+わからないけど、でも","………………Sudah, nggak ketemu sih
+nggak tahu sih, tapi"
+1025001001110090,美琴,"すごく覚悟のいることだったと思うな
+……何かを諦めるのも、目指すのも","Butuh tekad besar menurutku ya
+……menyerah sesuatu pun, menujunya pun"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102500100111.json,
+Translator,Pluie,

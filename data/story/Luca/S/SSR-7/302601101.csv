@@ -1,0 +1,82 @@
+id,name,text,trans
+3026011010010,ルカ,……？,……?
+3026011010020,ルカ,（──街頭ピアノ）,(──Piano jalanan)
+0000000000000,少女,"──……
+うう～……！　できない……","──……
+Uuh~……! Nggak bisa……"
+3026011010030,ルカ,…………頑張れ──,…………Semangat──
+0000000000000,ルカの母,────,────
+3026011010040,ルカ,……、……────,"……, ……────"
+3026011010050,ルカ,ただいまー……,Aku pulang……
+0000000000000,ルカの母,"おかえり
+──どうしたの？","Selamat datang
+──Kenapa?"
+3026011010060,ルカ,…………,…………
+0000000000000,ルカの母,……,……
+0000000000000,ルカの母,……話せないこと？,……Hal yang nggak bisa diceritakan?
+3026011010070,ルカ,………………ううん,………………Nggak
+3026011010080,ルカ,"音楽でね……こんど、
+グループに分かれてはっぴょうすることになったの","Di musik ya…… nanti,
+dibagi kelompok lalu presentasi"
+0000000000000,ルカの母,うん,Iya
+3026011010090,ルカ,"ひとりはピアノで……
+ほかの子は歌で……","Satu orang piano……
+anak lain nyanyi……"
+0000000000000,ルカの母,うん,Iya
+3026011010100,ルカ,……だれも、ピアノやりたい人がいなかったの,……Nggak ada yang mau main piano
+0000000000000,ルカの母,……うん,……Iya
+3026011010110,ルカ,"話し合おうねって先生が言って……
+でもやっぱりだれもいなくて、くじになって……","Kata guru ayo diskusi……
+tapi tetap nggak ada, jadi undian……"
+3026011010120,ルカ,"…………
+……ピアノになっちゃった","………………
+……Aku jadi piano"
+0000000000000,ルカの母,……────,……────
+3026011010130,ルカ,歌いたかったのに……！,Padahal ingin nyanyi……!
+3026011010140,ルカ,"ピアノ、やったことない……
+はっぴょうの日までにできなかったらどうしよう……","Piano, belum pernah……
+Kalau sampai hari presentasi nggak bisa gimana……"
+3026011010150,ルカ,……こわいよぉ……,……Takut……
+0000000000000,ルカの母,……そっか,……Begitu ya
+0000000000000,ルカの母,"……そんなに悲しくなっちゃうなら──
+無理はしなくていいんだよ","……Kalau jadi sedih begitu──
+nggak usah memaksakan diri lho"
+3026011010160,ルカ,……！,……!
+0000000000000,ルカの母,"……ママから先生に言おうか
+ピアノが弾ける子に代わってもらうことはできませんかって","……Mama bilang ke guru ya
+apa bisa diganti anak yang bisa main piano"
+0000000000000,ルカの母,そしたら考えてもらえるかも,Kalau begitu mungkin dipertimbangkan
+3026011010170,ルカ,で、でも……,"Ta, tapi……"
+0000000000000,ルカの母,……？,……?
+3026011010180,ルカ,"くじにするって……
+みんなで『いいよ』って言って……","Undian……
+semua bilang 『boleh』 dan……"
+3026011010190,ルカ,"わたしも、いいって……
+だから……──","Aku juga bilang boleh……
+jadi……──"
+3026011010200,ルカ,……っ……,……!
+0000000000000,ルカの母,…………怖くても、頑張りたいの？,"…………Walau takut, ingin berusaha?"
+3026011010210,ルカ,────、うん…………,"────, iya………………"
+0000000000000,ルカの母,……そう,……Begitu
+0000000000000,ルカの母,………ぎゅってすれば、大丈夫,"………Kalau diremas, akan baik-baik saja"
+3026011010220,ルカ,え……？,Eh……?
+0000000000000,ルカの母,"ママのおまじない
+……不安なことも、これで乗り越えてきたの","Mantra Mama
+……Hal yang bikin cemas pun, dengan ini Mama lewati"
+0000000000000,ルカの母,やってみて,Coba lakukan
+3026011010230,ルカ,ぎゅってすれば、だいじょうぶ……？,"Kalau diremas, akan baik-baik saja……?"
+0000000000000,ルカの母,そう,Betul
+3026011010240,ルカ,ぎゅってすれば、だいじょうぶ────,"Kalau diremas, akan baik-baik saja────"
+0000000000000,ルカの母,"──うん
+頑張れるよ、大丈夫","──Iya
+Kamu bisa berusaha, baik-baik saja"
+3026011010250,ルカ,……えへへ…………,……Ehehe………………
+0000000000000,ルカの母,"任されたこと、
+ちゃんとやり遂げようとして偉いね","Hal yang dipercayakan,
+kamu coba selesaikan dengan benar, hebat ya"
+0000000000000,ルカの母,──頑張って,──Semangat
+3026011010260,ルカ,"……！
+うん────！","……!
+Iya────!"
+info,produce_events/302601101.json,
+Translator,pygoscelis,

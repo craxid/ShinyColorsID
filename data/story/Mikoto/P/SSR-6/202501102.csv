@@ -1,0 +1,111 @@
+id,name,text,trans
+0000000000000,モデルタレント１,"うっそ！　このふたり結婚すんの？
+ちょうど売れてきたとこなのにー","Nggak mungkin！ Dua orang ini menikah？
+Padahal baru mulai lakuー"
+0000000000000,モデルタレント２,"ほんとだー
+絶対、仕事減るでしょ、これ","Benarー
+Pasti pekerjaannya berkurang, ini"
+0000000000000,モデルタレント１,"ほら、SNSにふたりで撮った写真のっけてるー！
+─────幸せそうには見えるけどねー","Nih, mereka mengunggah foto berdua di SNSー！
+─────Kelihatan bahagia sihー"
+0000000000000,モデルタレント２,ねー,Iyaー
+2025011020010,美琴,"……その写真、
+見せてもらってもいいですか？","……Foto itu,
+boleh saya lihat juga？"
+0000000000000,モデルタレント１,"えっ……は、はい
+どうぞ──","Eh……b-baik
+Silakan──"
+2025011020020,美琴,…………,…………
+0000000000000,モデルタレントたち,…………,…………
+2025011020030,美琴,ありがとうございました,Terima kasih
+0000000000000,モデルタレント１,"あ、あはは……
+いえいえ～","A-ahaha……
+Nggak, nggak～"
+2025011020040,美琴,…………,…………
+2025011020050,美琴,幸せ……,Kebahagiaan……
+2025011020060,美琴,あの場所にある幸せが、私のすべて,Kebahagiaan di tempat itu adalah segalanya bagiku
+2025011020070,美琴,プロデューサー,Produser
+0000000000000,プロデューサー,ん？,Hm？
+2025011020080,美琴,プロデューサーは結婚したい？,Produser ingin menikah？
+0000000000000,プロデューサー,ど、どうしたんだ突然？,A-ada apa tiba-tiba？
+2025011020090,美琴,うまく繋がらなくて,Nggak bisa terhubung dengan baik
+2025011020100,美琴,"結婚と……
+溢れるような幸せ、っていうのが","Pernikahan dan……
+kebahagiaan yang meluap itu"
+0000000000000,プロデューサー,"あ……
+もしかして、ブライダルの撮影のこと考えてくれてるのか？","Ah……
+Jangan-jangan kamu memikirkan pemotretan bridal？"
+2025011020110,美琴,うん,Iya
+0000000000000,プロデューサー,"そっか……
+真剣に取り組んでくれてるんだな","Begitu ya……
+Kamu mengerjakannya dengan serius ya"
+2025011020120,美琴,ちゃんと表現したいから,Karena aku ingin mengekspresikannya dengan benar
+2025011020130,美琴,……でも,……Tapi
+2025011020140,美琴,"結婚すれば幸せ、
+というわけではない気もして","Kalau menikah pasti bahagia,
+rasanya bukan begitu juga"
+0000000000000,プロデューサー,確かに、それはそうかもしれないよな,"Memang, itu mungkin benar"
+0000000000000,プロデューサー,"したいと思ったら、
+俺もいつかはするのかもしれないけど────","Kalau merasa ingin,
+aku juga suatu hari mungkin akan menikah sih────"
+2025011020150,美琴,"その時がきたら
+プロデューサーも、幸せでとろける？","Saat itu tiba
+Produser juga akan melumer dalam kebahagiaan？"
+0000000000000,プロデューサー,"…………
+とろけるかどうかはわからないけど……","…………
+Melumer atau nggak aku nggak tahu sih……"
+0000000000000,プロデューサー,結婚して自分が幸せになる、っていうより────,Daripada menikah lalu diri sendiri jadi bahagia────
+0000000000000,プロデューサー,"結婚相手を一番幸せにできるのは自分だって、
+そう確信できることが幸せなんじゃないか？","Yang paling bisa membuat pasangan menikah bahagia adalah diri sendiri,
+bisa meyakini itu adalah kebahagiaan, bukan？"
+2025011020160,美琴,…………,…………
+2025011020170,美琴,確かに……それは幸せだね,Memang……itu bahagia ya
+2025011020180,美琴,きっと…………────,Pasti…………────
+0000000000000,プロデューサー,美琴……？,Mikoto……？
+2025011020190,美琴,ううん、なんでもない,"Nggak, nggak ada apa-apa"
+2025011020200,美琴,……そうだ,……Oh iya
+2025011020210,美琴,"友人に、結婚式用のコメントを
+送ってくれないかって頼まれているの","Temanku memintaku mengirim komentar
+untuk pernikahan"
+2025011020220,美琴,よかったら手伝ってもらえない？,"Kalau boleh, bisa bantu aku？"
+0000000000000,プロデューサー,"ああ、俺は構わないぞ
+……事務所に戻ったら会議室で撮るか？","Iya, aku nggak masalah
+……Setelah kembali ke kantor, ambil di ruang rapat？"
+2025011020230,美琴,"うん、それで大丈夫
+ありがとう","Iya, begitu nggak apa-apa
+Terima kasih"
+0000000000000,プロデューサー,"……よし
+とりあえずは大丈夫そうだな","……Oke
+Untuk sementara sepertinya nggak apa-apa"
+0000000000000,プロデューサー,美琴、お疲れ,"Mikoto, kerja bagus"
+2025011020240,美琴,ありがとう,Terima kasih
+select,,喜んでくれるといいな,Semoga dia senang ya
+select,,"動画、
+あとで見直してみるか？","Videonya
+nanti mau ditinjau lagi？"
+select,,出席したかったか？,Apa kamu ingin hadir？
+2025011020250,美琴,うん,Iya
+2025011020260,美琴,"旦那さんと、
+ふたりで応援してくれているんだって","Dengan suaminya,
+mereka berdua mendukungku katanya"
+0000000000000,プロデューサー,そうなのか……！,Begitukah……！
+2025011020270,美琴,"うん。だから、
+少しでも喜んでもらえたら、私も嬉しい","Iya. Makanya
+kalau dia senang sedikit saja, aku juga senang"
+2025011020280,美琴,そうだね,Benar juga
+2025011020290,美琴,確認させてもらってもいい？,Boleh kuperiksa？
+0000000000000,プロデューサー,"おう
+……いい結婚式になるといいな","Oke
+……Semoga pernikahannya bagus ya"
+2025011020300,美琴,なると思うよ,Menurutku akan begitu
+2025011020310,美琴,『頑張る』って、言っていたから,Dia bilang 『akan berusaha』
+2025011020320,美琴,……,……
+2025011020321,美琴,ここで、やることがあるから,Di sini ada hal yang harus kulakukan
+2025011020330,美琴,だから、行けないと思ったの,Makanya kupikir aku nggak bisa pergi
+0000000000000,プロデューサー,……そうか,……Begitu ya
+2025011020340,美琴,"……でも
+ちゃんとおめでとうって伝えられてよかった","……Tapi
+syukurlah bisa menyampaikan selamat dengan benar"
+0000000000000,プロデューサー,そうだな……！,Benar juga……！
+info,produce_events/202501102.json,
+Translator,pygoscelis,

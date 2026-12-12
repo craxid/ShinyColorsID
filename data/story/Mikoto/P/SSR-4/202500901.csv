@@ -1,0 +1,110 @@
+id,name,text,trans
+2025009010010,off,"海の中の姫は、とても輝いていて……
+その美しい歌声は魚たちを虜にしました","Sang putri di dalam laut sangat bersinar……
+Suara nyanyiannya yang indah memikat ikan-ikan"
+0000000000000,仕事仲間,あれ、美琴じゃん！　偶然～,"Eh, Mikoto nih！ Kebetulan～"
+2025009010020,美琴,うん、偶然だね,"Iya, kebetulan ya"
+0000000000000,仕事仲間,今日はここで仕事？,Hari ini kerja di sini？
+2025009010030,美琴,そう、収録があって,"Iya, ada rekaman"
+0000000000000,仕事仲間,"へえ……
+それで、その後は────","Hee……
+Lalu, setelah itu────"
+2025009010040,美琴,レッスンだけど……,Latihan sih……
+0000000000000,仕事仲間,ふふっ、やっぱり！,"Fuf, memang！"
+2025009010050,美琴,"……？
+どうして？","……？
+Kenapa？"
+0000000000000,仕事仲間,いや～、美琴ならそうするかなって,"Nggak～, kupikir Mikoto akan begitu"
+0000000000000,仕事仲間,"……なんかさぁ
+美琴って、動いてないと死んじゃう魚みたいだよね","……Entah kenapa ya
+Mikoto itu seperti ikan yang mati kalau nggak bergerak ya"
+2025009010060,美琴,魚……？,Ikan……？
+0000000000000,仕事仲間,"うん、美琴って
+仕事の合間にはレッスンを詰め込んでるでしょ？","Iya, Mikoto
+memasukkan latihan di sela-sela pekerjaan, kan？"
+0000000000000,仕事仲間,"全然休んでなさそうだし……
+だから、動いてないと死んじゃう魚！","Sama sekali kelihatan nggak istirahat……
+Makanya, ikan yang mati kalau nggak bergerak！"
+2025009010070,美琴,…………,…………
+0000000000000,仕事仲間,"っと、そろそろ次の現場行かないと
+またね、美琴！","Ups, harus segera pergi ke lokasi berikutnya
+Sampai jumpa, Mikoto！"
+2025009010080,美琴,……うん、またね,"……Iya, sampai jumpa"
+2025009010090,美琴,……動いていないと、死ぬ……,"……Kalau nggak bergerak, mati……"
+0000000000000,プロデューサー,"────すまん、美琴
+待たせたな……！","────Maaf, Mikoto
+Membuatmu menunggu……！"
+0000000000000,プロデューサー,控室、空いたそうだよ,Ruang tunggu katanya kosong
+2025009010100,美琴,あ……うん、わかった,"Ah……iya, paham"
+2025009010110,美琴,……………………,…………………………
+0000000000000,プロデューサー,……美琴？,……Mikoto？
+2025009010120,美琴,……ごめん、ちょっと考え事をしていたの,"……Maaf, aku sedikit berpikir"
+0000000000000,プロデューサー,体調が悪いってわけじゃないんだよな？,"Bukan karena kondisi tubuhmu buruk, kan？"
+2025009010130,美琴,うん……,Iya……
+0000000000000,プロデューサー,そうか、それならいいんだけど,"Begitu ya, kalau begitu syukurlah"
+2025009010140,美琴,…………,…………
+2025009010150,美琴,動いていないと……死ぬ,Kalau nggak bergerak……mati
+2025009010160,美琴,……ねぇ、プロデューサー,"……Hei, Produser"
+0000000000000,プロデューサー,おう、どうした？,"Oke, ada apa？"
+2025009010170,美琴,もしものことだけど……,Ini seandainya sih……
+2025009010180,美琴,"私がレッスンを休んだり……
+アイドルを目指さなくなったら、どうなると思う？","Kalau aku libur latihan……
+dan nggak lagi bercita-cita jadi idol, menurutmu akan jadi apa？"
+0000000000000,プロデューサー,"えっ？　ど、どうしたんだ急に
+何かあったのか？","Eh？ A-ada apa tiba-tiba
+Ada sesuatu？"
+2025009010190,美琴,"ううん、何もないよ
+……ちょっと聞いてみたくて","Nggak, nggak ada apa-apa
+……Aku cuma ingin bertanya"
+0000000000000,プロデューサー,"うーん……どう思うって、
+まずは何があったのか心配するかな","Hmm……menurutku apa, ya
+Pertama-tama aku akan khawatir ada apa"
+2025009010200,美琴,……そっか,……Begitu ya
+2025009010210,美琴,"じゃあ、もし目指すのをやめた時……
+私は、何をしていると思う？","Kalau begitu, kalau berhenti bercita-cita……
+aku akan melakukan apa menurutmu？"
+0000000000000,プロデューサー,……もしもの話なんだよな？,"……Ini cerita seandainya, kan？"
+2025009010220,美琴,うん,Iya
+0000000000000,プロデューサー,"そうだなぁ……考えた事ないけど
+強いて言うなら……","Begitu ya……aku nggak pernah memikirkannya, tapi
+kalau harus bilang……"
+select,,俳優とか……？,Aktor atau……？
+select,,トレーナーかな,Trainer mungkin
+select,,プロデューサーだ！,Produser！
+0000000000000,プロデューサー,"ほら、前にドラマに出たときも良かったし
+合ってるんじゃないかなと思ってさ","Itu, kemarin saat tampil di drama juga bagus
+dan cocok menurutku"
+2025009010230,美琴,そっか、俳優……,"Begitu ya, aktor……"
+0000000000000,プロデューサー,"ああ、アイドルじゃなくても
+何かしらの形で芸能界には残っているかなって","Iya, meski bukan idol
+dalam bentuk apa pun kamu akan tetap di dunia hiburan mungkin"
+0000000000000,プロデューサー,なんであれ、美琴にはステージが似合ってるから,"Apa pun itu, panggung cocok untuk Mikoto"
+2025009010240,美琴,うん、私もステージが好き,"Iya, aku juga suka panggung"
+2025009010250,美琴,……そういう面では、アイドルも俳優も同じかもね,"……Dalam hal itu, idol dan aktor sama mungkin ya"
+0000000000000,プロデューサー,美琴の技術をそのままにしておくのは惜しいから,Teknik Mikoto kalau dibiarkan begitu saja sayang
+2025009010260,美琴,でも、私は教えるのはあまり得意じゃないと思う,Tapi aku nggak terlalu pandai mengajar menurutku
+0000000000000,プロデューサー,そうなのか？,Begitukah？
+2025009010270,美琴,うん、その人がどこが分からないかとか……つかみにくくて,"Iya, orang itu bagian mana yang nggak paham……susah kutangkap"
+2025009010280,美琴,どこが出来ていないのかは分かると思うんだけど……,"Bagian mana yang belum bisa, aku paham sih……"
+0000000000000,プロデューサー,"なるほど……出来るのと教えるのとじゃ
+違うものなんだな","Paham……bisa melakukan dan mengajar itu
+berbeda ya"
+2025009010290,美琴,試しに、今度プロデューサーに教えてみようか？,"Coba-coba, kapan-kapan kuajari Produser？"
+0000000000000,プロデューサー,"はは……
+美琴、厳しそうだなぁ……！","Haha……
+Mikoto kelihatan galak ya……！"
+2025009010300,美琴,え……プロデューサー？,Eh……Produser？
+0000000000000,プロデューサー,ああ、アイドルの原石を見つけてプロデュースするんだ,"Iya, menemukan batu mentah idol lalu memproduserinya"
+0000000000000,プロデューサー,美琴だったらきっといいアイドルを育てられるよ,Mikoto pasti bisa membesarkan idol yang bagus
+2025009010310,美琴,そうかな,Begitukah
+2025009010320,美琴,"私は……いつもプロデューサーが
+支えてくれるから頑張れているし","Aku……selalu karena Produser
+mendukungku, aku bisa berusaha"
+2025009010330,美琴,同じことをするのは、きっとすごく大変だと思う,Melakukan hal yang sama pasti sangat berat menurutku
+0000000000000,プロデューサー,"そうか？　でも、その分アイドルが輝いているのを
+近くで見れるし、やりがいはあるぞ？","Begitukah？ Tapi sebagai gantinya melihat idol bersinar
+dari dekat, ada kepuasannya loh？"
+2025009010340,美琴,プロデューサーはそう思ってくれているんだね,Produser berpikir begitu ya
+2025009010350,美琴,…………ありがとう,…………Terima kasih
+info,produce_events/202500901.json,
+Translator,pygoscelis,

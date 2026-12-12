@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,"美琴は実家、
+帰ったりするのか？","Mikoto rumah orang tua,
+pulang nggak?"
+0000000000000,プロデューサー,……結構遠方だよな,……Lumayan jauh kan
+1025001001010010,美琴,"え？
+……ううん、全然帰っていないの","Eh?
+……Nggak, sama sekali nggak pulang"
+1025001001010020,美琴,"ちゃんと、ここで結果を出すことが
+恩返しだと思っているから","Dengan benar, memberi hasil di sini
+balas budi menurutku sih"
+select,,なるほどな,Begitu ya
+select,,そうなのか,Begitu rupanya
+select,,……でもさ,……Tapi ya
+0000000000000,プロデューサー,"……確かに、美琴の言う通りだ
+恩返し、していかないとな","……Memang, betul kata Mikoto
+Balas budi, harus dilakukan ya"
+1025001001010030,美琴,"うん……そうなの
+本当にね","Iya…… begitu
+Benar-benar ya"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+0000000000000,プロデューサー,"ちゃんとご両親まで美琴の活躍が
+届くように、俺も頑張らないとな……","Agar aktivitas Mikoto sampai ke orang tuamu dengan benar
+aku juga harus berusaha ya……"
+1025001001010040,美琴,"……うん
+そうだね……私も","……Iya
+Begitu ya…… aku juga"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+0000000000000,プロデューサー,"連絡くらいは、してあげてくれよ
+きっと心配してるだろうし……","Menghubungi saja, lakukan ya
+Pasti khawatir sih……"
+1025001001010050,美琴,"……うん
+そうかもしれないね","……Iya
+Mungkin begitu ya"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102500100101.json,
+Translator,Pluie,

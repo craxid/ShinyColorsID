@@ -1,0 +1,157 @@
+id,name,text,trans
+0000000000000,プロデューサー,"今日はいきなり呼び出してすまなかったな
+３人に、大事な話があるんだ","Hari ini maaf tiba-tiba memanggil kalian.
+Ada pembicaraan penting untuk kalian bertiga."
+0000000000000,プロデューサー,"実はこの３人で、
+『W.I.N.G.』出場を目指してほしいと思っている","Sebenarnya dengan kalian bertiga,
+aku ingin kalian menargetkan tampil di 『W.I.N.G.』."
+4001001010010,灯織,……！,……!
+4001001010020,真乃,そ、それって……,I-itu artinya……
+4001001010030,めぐる,"わたしたちでユニットを組むってこと！？
+そうだよねっ、プロデューサー！","Kita membentuk unit!?
+Begitu kan, Produser!"
+0000000000000,プロデューサー,"ああ、そういうことだ
+これからは３人で、アイドルとして頑張ってもらいたい","Ya, begitu.
+Mulai sekarang aku ingin kalian bertiga berusaha sebagai idol."
+0000000000000,プロデューサー,"お披露目に、デビューライブも予定している
+……やってくれるか？","Untuk perkenalan, live debut juga sudah direncanakan.
+……Maukah kalian melakukannya?"
+4001001010040,真乃,"私が、お客さんたちの前で歌う……
+ほわぁ……","Aku bernyanyi di depan penonton……
+Howaa……"
+4001001010050,めぐる,"もちろんだよ！　よろしくね、プロデューサー！
+それに──","Tentu saja! Mohon bantuannya ya, Produser!
+Selain itu──"
+4001001010060,めぐる,"あっ、ごめん！　自己紹介からしなきゃだよね！
+わたし、八宮めぐる！　ふたりは？","Ah, maaf! Harus perkenalan diri dulu ya!
+Aku Hachimiya Meguru! Kalian berdua?"
+4001001010070,真乃,"さ、櫻木真乃です
+よろしくお願いします","Sa-Sakuragi Mano.
+Mohon bantuannya."
+4001001010080,灯織,"……風野灯織です
+よろしくお願いします","……Kazano Hiori.
+Mohon bantuannya."
+4001001010090,めぐる,"真乃と、灯織だね！
+こちらこそよろしくだよ！","Mano dan Hiori ya!
+Aku juga mohon bantuannya!"
+4001001010100,めぐる,"って、急にごめん！
+ふたりのこと、名前で呼んでもいいかな？","Eh, maaf tiba-tiba!
+Bolehkah aku memanggil kalian dengan nama depan?"
+4001001010110,めぐる,えへへ、もう呼んじゃったんだけど……,"Ehehe, padahal sudah kupanggil sih……"
+4001001010120,真乃,"ほわっ。もちろん、大丈夫だよ
+私も、めぐるちゃんって呼んでもいいかな……？","Howa. Tentu saja boleh kok.
+Aku juga boleh memanggilmu Meguru-chan……?"
+4001001010130,めぐる,"うん！
+灯織──ちゃんはどう？　名前で呼んでもいい？","Ya!
+Hiori──chan gimana? Boleh kupanggil dengan nama depan?"
+4001001010140,真乃,あのっ。よかったら、私も……,"Anu. Kalau boleh, aku juga……"
+4001001010150,灯織,……好きに呼んでくれていいよ,……Panggil sesukamu saja boleh kok.
+4001001010160,めぐる,じゃあ、灯織だねっ！　えへへっ、ありがとう！,"Kalau begitu Hiori ya! Ehehe, terima kasih!"
+4001001010170,真乃,ありがとう、灯織ちゃん,"Terima kasih, Hiori-chan."
+4001001010180,灯織,…………,…………
+4001001010190,灯織,"……それで、プロデューサー
+ユニット名は決まっているんですか？","……Lalu, Produser.
+Nama unitnya sudah ditentukan?"
+select,,"イルミネーション
+スターズだ","illumination
+STARS."
+4001001010200,真乃,イルミネーション……スターズ？,illumination…… STARS?
+4001001010210,めぐる,"わぁ、きらきらがいっぱいな名前だ
+かっこいいな～！","Waa, nama yang penuh kilau.
+Keren ya~!"
+4001001010220,灯織,"……そうですか、分かりました
+ありがとうございます","……Begitu ya, saya paham.
+Terima kasih banyak."
+0000000000000,プロデューサー,"できたばかりのユニットだからな
+まずはお互いを知るところから、ゆっくり始めていこう","Karena unit yang baru terbentuk ya.
+Pertama mulai perlahan dari saling mengenal."
+4001001010230,めぐる,"賛成！　ふたりのお話、聞かせてほしいなっ
+たくさんおしゃべりしようよ！","Setuju! Aku ingin mendengar cerita kalian berdua.
+Ayo banyak mengobrol!"
+4001001010240,灯織,"……あの。この３人でデビューするなら、
+みんなで合わせるレッスンを早く始めたほうが……","……Anu. Kalau kita bertiga debut,
+sebaiknya segera mulai pelajaran menyelaraskan bersama……"
+4001001010250,めぐる,"みんなで合わせるために、だよ灯織！
+そのためにコミュニケーションを大事にしなきゃ！","Untuk menyelaraskan bersama lho, Hiori!
+Untuk itu harus menghargai komunikasi!"
+4001001010260,真乃,"わ、私も……
+よかったら、ふたりのこと、知りたいなって……！","A-aku juga……
+kalau boleh, ingin mengenal kalian berdua……!"
+4001001010270,灯織,……わかった,……Aku paham.
+4001001010280,めぐる,"やったぁ、ありがとう！
+じゃあ、まずはわたしからいくね！","Yey, terima kasih!
+Kalau begitu mulai dariku dulu ya!"
+4001001010290,めぐる,"わたしは、ちょっと前から２８３プロで
+お世話になってるんだ！","Aku sejak beberapa waktu lalu dirawat
+oleh 283Pro!"
+4001001010300,めぐる,灯織とは、レッスンでも何度か会ってるよね？,"Dengan Hiori, kita sudah beberapa kali bertemu di pelajaran kan?"
+4001001010310,灯織,"そうだね。……何度か見かけてると思う
+八宮さんとユニットを組むとは思ってなかったけど……","Benar ya. ……Sepertinya beberapa kali kulihat.
+Tidak kusangka akan membentuk unit dengan Hachimiya-san sih……"
+4001001010320,めぐる,"うん！　だからすっごく嬉しいし、今からが楽しみ！
+わたしたち、仲間になったんだもん！","Ya! Makanya aku sangat senang dan menantikan mulai sekarang!
+Kita sudah jadi rekan lho!"
+4001001010330,めぐる,ね、真乃は？　どうしてアイドルになったの？,"Hei, Mano gimana? Kenapa jadi idol?"
+4001001010340,真乃,"わ、私は……
+プロデューサーさんに、スカウトしてもらって……","A-aku……
+di-scout oleh Produser-san……"
+4001001010350,めぐる,"そうなんだー！？　スカウトってかっこいいね！
+真乃に会って、プロデューサーはビビッと来ちゃったんだね","Begitu ya-!? Di-scout itu keren ya!
+Saat bertemu Mano, Produser langsung tersentak ya."
+4001001010360,真乃,ほわっ。そ、そんな……！,Howa. Ti-tidak begitu……!
+4001001010370,真乃,"えっと、めぐるちゃんと灯織ちゃんは、
+もうレッスン始めてるんだよね？","Anu, Meguru-chan dan Hiori-chan
+sudah mulai pelajaran kan?"
+4001001010380,真乃,"すごいなぁ……私、まだしっかりやれてなくて……
+早く追いつけるようにしないと……","Hebat ya…… aku masih belum bisa melakukannya dengan benar……
+Harus segera bisa mengejar……"
+4001001010390,めぐる,"そんなに気負わなくても大丈夫！　一緒に頑張ろう？
+わたしもたくさん練習できてるわけじゃないし","Tidak perlu tegang begitu, tidak apa-apa! Ayo berusaha bersama?
+Aku juga bukan berarti sudah banyak berlatih."
+4001001010400,めぐる,"わたしは高校で、部活の助っ人をやってるんだ
+バスケでしょ、バレーでしょ、あと水泳と陸上！","Aku di SMA jadi pemain bantuan klub.
+Basket, voli, lalu renang dan atletik!"
+4001001010410,真乃,"す、すごいね
+部活の助っ人って、毎日大変そう","He-hebat ya.
+Jadi bantuan klub sepertinya berat setiap hari."
+4001001010420,めぐる,"えへへー、体を動かすのが好きなんだ～
+真乃は何をするのが好き？","Ehehe-, aku suka menggerakkan badan~
+Mano suka melakukan apa?"
+4001001010430,真乃,"私は……お散歩が好きで、日向ぼっこしたり……
+季節のお花を見てまわったりするのが好きだよ","Aku…… suka jalan-jalan, berjemur di bawah matahari……
+dan berkeliling melihat bunga musiman."
+4001001010440,めぐる,"そっかそっか！　なんかアレだね、ほわほわしてて、
+すっごく女の子って感じ！","Begitu begitu! Rasanya seperti itu ya, lembut,
+sangat terasa seperti anak perempuan!"
+4001001010450,真乃,ほわほわ……？,Lembut……?
+4001001010460,めぐる,"うん！　すっごく可愛いなぁって思うよ
+灯織もそう思うよねっ？","Ya! Menurutku sangat manis lho.
+Hiori juga berpikir begitu kan?"
+4001001010470,灯織,え……。私は……,Eh……. Aku……
+4001001010480,めぐる,"そうだ、灯織のお話まだ全然聞けてなかった！
+灯織のことも教えてほしいな","Oh iya, cerita Hiori masih belum kudengar sama sekali!
+Aku ingin Hiori juga memberitahuku."
+4001001010490,灯織,私のこと……,Tentang aku……
+4001001010500,めぐる,"うんうん。これが好きーとか、こういうことしたいーとか、
+なんでも大丈夫だからさ！","Ya ya. Suka ini- atau ingin melakukan itu-
+apa pun boleh kok!"
+4001001010510,灯織,……,……
+4001001010520,灯織,私は……,Aku……
+4001001010530,灯織,アイドルに、なりたい,Ingin menjadi idol.
+4001001010531,真乃＆めぐる,！,!
+4001001010540,灯織,"これまでも、そのために練習をしてきたから
+……これからもずっと、そうしていくつもり","Selama ini aku berlatih untuk itu.
+……Mulai sekarang pun selalu berniat begitu."
+4001001010550,灯織,……輝けるような存在に、なりたいから,……Karena ingin menjadi sosok yang bisa bersinar.
+4001001010560,めぐる,──うん。わたしも一緒に頑張りたい,──Ya. Aku juga ingin berusaha bersama.
+4001001010570,真乃,"私も……めぐるちゃんと同じ気持ちだよ
+３人で、頑張りたい","Aku juga…… perasaanku sama dengan Meguru-chan.
+Bertiga, aku ingin berusaha."
+4001001010580,真乃,デビューライブと、『W.I.N.G.』に向けて……！,Menuju live debut dan 『W.I.N.G.』……!
+4001001010590,めぐる,"じゃあ、改めてよろしくだね、ふたりとも
+わたしたちで、１番輝くアイドルになっちゃおう！","Kalau begitu sekali lagi mohon bantuannya ya, kalian berdua.
+Ayo kita jadi idol yang paling bersinar!"
+4001001010600,真乃,うんっ……！,Ya……!
+4001001010610,灯織,……うん,……Ya.
+info,game_event_communications/400100101.json,
+Translator,Rinka,

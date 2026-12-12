@@ -1,0 +1,33 @@
+id,name,text,trans
+0000000000000,プロデューサー,美琴、おはよう,"Mikoto, selamat pagi"
+0000000000000,プロデューサー,"今日はこれからまた
+レッスン室か？","Hari ini sekarang lagi
+ruang les ya?"
+1025001000210010,美琴,"うん、そうなの
+今日は一日練習","Iya, begitu
+Hari ini latihan seharian"
+0000000000000,プロデューサー,"じゃあこれ、
+好きなの持っていってくれ","Kalau begitu ini,
+bawa yang kamu suka ya"
+select,,ドリンクだ,Minuman
+select,,おにぎりだ,Onigiri
+select,,ケーキだ,Kue
+1025001000210020,美琴,いいの？　ありがとう,Boleh? Makasih
+1025001000210030,美琴,"じゃあ、遠慮無く
+いただいていくね","Kalau begitu, tanpa sungkan
+kuambil ya"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+1025001000210040,美琴,"……ありがとう
+プロデューサーの分じゃないの？","……Makasih
+Bukan bagian Produser?"
+1025001000210050,美琴,"でも、せっかくだし
+ひとつだけ、いただくね","Tapi, mumpung ada
+satu saja, kuambil ya"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+1025001000210060,美琴,え……ケーキ……？,Eh…… kue……?
+1025001000210070,美琴,"プロデューサーが食べたかったんじゃないの？
+私は、遠慮しておくね","Produser yang ingin makan kan?
+Aku, nggak usah ya"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102500100021.json,
+Translator,Pluie,

@@ -1,0 +1,29 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,"Kamu, bagaimana pendapatmu soal idol yang kamu tangani?"
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","……Memang kami kalah sih,
+tapi saya rasa dialah idol terbaik"
+6026001070020,社長,そうか……,Begitu ya……
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね","Fufu
+Kata-kata yang ingin didengar Presiden, keluar persis ya"
+6026001070040,社長,"ああ
+そういうことなら、私から言うことはない","Iya
+Kalau begitu, tidak ada yang perlu kukatakan"
+6026001070050,社長,お前に任せる,Kuserahkan padamu
+0000000000000,プロデューサー,"……はい！
+行ってきます……！","……Baik!
+Saya pergi dulu……!"
+6026001070060,ルカ,…………,…………
+0000000000000,プロデューサー,ルカはよくやったよ,Luca sudah berusaha keras
+6026001070070,ルカ,もういい……,Sudah cukup……
+0000000000000,プロデューサー,"今回は残念だったけど
+アイドルとしては、まだまだこれからだ","Kali ini sayang sekali sih
+tapi sebagai idol, masih panjang ke depannya"
+0000000000000,プロデューサー,だから……,Jadi……
+0000000000000,プロデューサー,俺も一緒に頑張らせてほしい,Izinkan aku juga berusaha bersamamu
+6026001070080,ルカ,────…………,────…………
+6026001070090,ルカ,なんで、私……,"Kenapa, aku……"
+0000000000000,プロデューサー,ルカ…………,Luca………………
+info,produce_events/602600107.json,
+Translator,Burbur,

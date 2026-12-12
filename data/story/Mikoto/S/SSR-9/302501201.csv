@@ -1,0 +1,118 @@
+id,name,text,trans
+3025012010010,美琴,────うん、わかった,"────Iya, mengerti."
+3025012010020,美琴,"今日の仕事はバラシになったんだね
+新しいスケジュールが決まったら、また連絡くれる？","Pekerjaan hari ini dibatalkan ya.
+Kalau jadwal baru sudah diputuskan, hubungi lagi ya?"
+3025012010030,美琴,"────それじゃ、切るね
+……うん、また","────Kalau begitu, saya tutup ya.
+……Iya, sampai jumpa."
+3025012010040,美琴,……,……
+3025012010041,美琴,何しようかな……,Ngapain ya……
+3025012010050,美琴,……,……
+3025012010060,美琴,買い物……,Belanja……
+3025012010070,美琴,まずは、鶏肉……,"Pertama, daging ayam……"
+3025012010080,美琴,……？,……？
+0000000000000,店員,"はーい、皆様、お待ちかねー！
+タイムセールのお時間ですよー！！","Baik, semuanya, yang ditunggu-tungguー！
+Waktunya time sale lhoー！！"
+0000000000000,店員,"今日のタイムセールはドドンとお魚祭りだよー！
+刺身も切り身も干物も大盤振る舞いの大安売りだよー！","Time sale hari ini festival ikan besar-besaran!
+Sashimi, potongan ikan, ikan kering, semua obral besar-besaran!"
+3025012010090,美琴,タイムセール……,Time sale……
+3025012010100,美琴,……,……
+0000000000000,買い物客１,"ちょっとお姉さん、
+そんなとこぼーっと突っ立ってないでよっ！","Sebentar Kakak,
+jangan berdiri bengong di tempat seperti itu!"
+0000000000000,買い物客２,買わないんなら、よってよって！,"Kalau tidak beli, minggir minggir!"
+3025012010110,美琴,あ、はい……,"Ah, baik……"
+0000000000000,店員,"マグロのサクがもうそろそろ、なくなりそうだよー！
+そこのお姉さん、どう？　お買い得ですよ～？","Saku tuna sebentar lagi habis lhoー！
+Kakak di sana, gimana? Murah lho～？"
+3025012010120,美琴,"あ……いえ
+私は大丈夫──","Ah…… tidak.
+Saya tidak apa-apa──"
+0000000000000,買い物客１,それじゃ私もらうわー,Kalau begitu saya ambil yaー.
+0000000000000,店員,はーい、毎度ありー！,"Baik, terima kasih selaluー！"
+3025012010130,美琴,……,……
+0000000000000,店員,"はーい、刺身はこれにて売り切れでーす！
+皆様、引き続きお買い物をお楽しみくださいねー","Baik, sashimi dengan ini habisー！
+Semuanya, silakan lanjutkan belanjanya yaー."
+3025012010140,美琴,もう、ない……,Sudah tidak ada……
+3025012010150,美琴,"（外国産と国産の違いは、なんとなくわかるけど……
+ブランド鶏の違いが、よくわからない……）","(Perbedaan produk luar negeri dan dalam negeri kira-kira paham sih……
+Perbedaan ayam merek, tidak begitu paham……)"
+3025012010160,美琴,……,……
+0000000000000,婦人,ちょっと、あなた,"Sebentar, kamu."
+3025012010170,美琴,……はい,……Baik.
+0000000000000,婦人,"あなた、普段、料理しないでしょう？
+一目見てわかりましたよ","Kamu biasanya tidak masak kan?
+Sekali lihat langsung tahu."
+3025012010180,美琴,あ、はい……そうなんです,"Ah, baik…… betul."
+0000000000000,婦人,"腹に入れば同じなんだから
+なーんでもいいのよ、なんでも","Masuk perut sama saja.
+Apa saja boleh, apa saja."
+3025012010190,美琴,"なんでも……
+じゃあ、これにします","Apa saja……
+Kalau begitu, ini saja."
+0000000000000,婦人,ちなみに、今日は何をお作りになるの？,"Ngomong-ngomong, hari ini mau buat apa?"
+3025012010200,美琴,筑前煮を作ろうかと,Saya pikir mau buat chikuzenni.
+0000000000000,婦人,あら、いいじゃない,"Ara, bagus kan."
+0000000000000,婦人,"確か今日は、レンコンが安かったんじゃないかしら？
+────まだあるかしらね……ほら、確認しにいきましょ","Kalau tidak salah hari ini renkon murah kan?
+────Masih ada tidak ya…… nah, ayo pergi cek."
+3025012010210,美琴,はい……,Baik……
+0000000000000,婦人,"ごめんなさいねー
+なんか私、無理やり付き合わせちゃったかしら？","Maaf yaー.
+Entah kenapa saya memaksamu menemani ya?"
+3025012010220,美琴,"いえ、そんなことは……
+楽しかったです","Tidak, tidak begitu……
+Menyenangkan."
+0000000000000,婦人,そう？　ならよかった,Begitu? Kalau begitu syukurlah.
+0000000000000,婦人,────あのね、お姉さん……,"────Anu ya, Kakak……"
+0000000000000,婦人,"偉そうに聞こえるかもしれないけど、
+ひとつだけ、いいかしら？","Mungkin terdengar sok, tapi.
+Satu saja, boleh?"
+3025012010230,美琴,はい,Baik.
+0000000000000,婦人,"料理は気持ち、なんて言うけど
+そんなのはやっぱり二の次、三の次だと思うの","Masakan itu perasaan, katanya.
+Tapi itu menurut saya tetap nomor dua, nomor tiga."
+0000000000000,婦人,美味しく食べられるものを作るのが一番よ,Membuat yang bisa dimakan dengan enak itu yang utama.
+0000000000000,婦人,"だから、レシピ通りにね
+それ以上のことはしない方がいいわよ","Jadi, sesuai resep ya.
+Lebih dari itu lebih baik tidak dilakukan."
+3025012010240,美琴,はい、わかりました,"Baik, mengerti."
+0000000000000,婦人,"ふふっ、いろいろお話できて楽しかったわ～
+それじゃ、またね～","Fufu, bisa ngobrol macam-macam menyenangkan～.
+Kalau begitu, sampai jumpa ya～."
+3025012010250,美琴,はい、また……,"Baik, sampai jumpa……"
+3025012010260,美琴,……,……
+3025012010261,美琴,帰ろう,Pulang ah.
+3025012010270,にちか,あー、なんかめっちゃやな予感するー,"Ahー, entah kenapa firasat buruk bangetー."
+3025012010280,にちか,"この空気……絶対タイムセール終わってるじゃん……
+あー、負けた～……","Suasana ini…… pasti time sale sudah selesai……
+Ahー, kalah～……"
+3025012010290,美琴,何に負けたの？,Kalah dari apa?
+3025012010300,にちか,み、美琴さん……！,Mi-Mikoto-san……！
+3025012010310,にちか,"あー、えっと……
+タ、タイムセールに、負けました……","Ahー, eeto……
+Ti-time sale, saya kalah……"
+3025012010320,美琴,私も同じ……,Saya juga sama……
+3025012010330,にちか,えっ……！？,Eh……！？
+3025012010340,美琴,負けたけど、楽しかったかも,"Kalah sih, tapi menyenangkan mungkin."
+3025012010350,にちか,そうですか……,Begitu ya……
+3025012010360,にちか,"買い物袋から、レンコンが飛び出してる
+あと、ちらっと見えたのは鶏肉、かな……","Dari tas belanja, renkon mencuat.
+Lalu yang terlihat sekilas daging ayam, mungkin……"
+3025012010370,美琴,…………,…………
+3025012010380,にちか,"美琴さん、よかった……！
+あの、すみませんでした、私────！","Mikoto-san, syukurlah……！
+Anu, maafkan saya, saya────！"
+3025012010390,美琴,夢を……見ていたの,Mimpi…… saya melihatnya.
+3025012010400,にちか,え……？,Eh……？
+3025012010410,美琴,"夢の中で、ちゃんと私……生きていたの
+────彼女として","Di dalam mimpi, saya benar-benar…… hidup.
+────Sebagai dia."
+3025012010420,にちか,美味しく作れるといいですね,Semoga bisa dibuat enak ya.
+3025012010430,美琴,うん,Iya.
+info,produce_events/302501201.json,
+Translator,pygoscelis,

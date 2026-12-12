@@ -1,0 +1,18 @@
+id,name,text,trans
+0000000000000,プロデューサー,"…………
+美琴、緊張してるか","………………
+Mikoto, gugup?"
+6025003010010,美琴,……どうかな,……Gimana ya
+6025003010020,美琴,"緊張っていうか
+練習、しっかりできなかったから","Bukan gugup sih
+Latihan, nggak bisa dengan benar sih"
+6025003010030,美琴,……不安なのかも,……Mungkin cemas
+0000000000000,プロデューサー,……そうか,……Begitu ya
+0000000000000,プロデューサー,"でも、美琴にはこれまで
+積み重ねてきたものがあるだろ？","Tapi, Mikoto sampai sekarang
+punya yang sudah dibangun kan?"
+6025003010040,美琴,…………,………………
+6025003010050,美琴,それで、通用するのかな,"Dengan itu, akan berlaku nggak ya"
+6025003010060,美琴,──この場所で,──di tempat ini
+info,produce_events/602500301.json,
+Translator,Ruru,

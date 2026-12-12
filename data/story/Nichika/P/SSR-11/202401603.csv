@@ -1,0 +1,75 @@
+id,name,text,trans
+2024016030010,にちか,"………………
+えー、どっちだろ……","………………\nEh, yang mana ya……"
+0000000000000,司会者,"七草さん、大分、迷っているようですねぇ……
+確かに、私も迷う！　……というよりわからないっ！","Nanakusa-san, cukup bingung ya……\nMemang, aku juga bingung! ……Atau lebih tepatnya nggak tahu!"
+0000000000000,アシスタント,"どちらかが造花、ということですが……──
+かなり精巧に作られているんですねー","Salah satunya bunga buatan, katanya……──\ndibuat cukup rumit ya"
+0000000000000,アシスタント,本当に生花と見分けがつきませんっ……,Beneran nggak bisa dibedakan dari bunga asli……
+0000000000000,司会者,"そうですよね～……あ、そろそろお時間みたいですー！
+──当てればフルーツ盛り合わせ！　さ、どうかな～？","Iya ya~…… ah, kayaknya sudah waktunya!\n──Kalau benar dapat buah campur! Nah, gimana~?"
+2024016030020,にちか,…………決めました,…………Sudah kuputuskan
+0000000000000,司会者,"OK！　では、答えていただきましょうー！
+ツクリモノはどっち？　どっちかなーーー！？","OKE! Kalau begitu, silakan jawab!\nYang buatan yang mana? Yang mana!?"
+2024016030030,にちか,ツクリモノは……こっちの──,Yang buatan…… yang ini──
+0000000000000,司会者,"──あ、七草さん、お疲れー
+残念だったねー、フルーツ盛り合わせ逃しちゃって！","──Ah, Nanakusa-san, kerja bagus\nSayang ya, buah campurnya lepas!"
+2024016030040,にちか,本当ですよー……！,Beneran deh……!
+2024016030050,にちか,"絶対リベンジしますので！
+めっちゃ高級なやつ用意しといてくださいねー",Aku pasti balas dendam!\nSiapkan yang super mewah ya
+0000000000000,司会者,"あはは！
+じゃあ、こっちはもっと難しい問題用意しとくねー","Ahaha!\nKalau begitu, kami siapkan soal yang lebih sulit ya"
+2024016030060,にちか,うーわ、大人げないなー,"Wah, nggak dewasa banget"
+0000000000000,司会者,"いやいや、こっちも甘やかすわけにはいかないのでね！
+──じゃ、またよろしくね～","Enggak enggak, kami juga nggak bisa memanjakan sih!\n──Kalau begitu, sampai jumpa lagi ya~"
+2024016030070,にちか,はーい、お疲れさまでしたー！,"Baik, terima kasih atas kerja kerasnya!"
+2024016030080,にちか,"……あれ
+プロデューサーさん、いない……","……Eh\nProduser-san, nggak ada……"
+2024016030090,にちか,挨拶とか、行ったのかな……,"Salam-salam, pergi ya……"
+2024016030100,にちか,──ま、いっか,"──Ya, sudahlah"
+2024016030110,にちか,"遅……
+もう、帰っちゃおうかな……","Lama……\nSudah, pulang saja deh……"
+2024016030120,にちか,──あ、はい,"──Ah, baik"
+0000000000000,プロデューサー,すまん、待たせたな……！,"Maaf, sudah membuatmu menunggu……!"
+2024016030130,にちか,"別に、そんな待ってないですけど……
+──どこ行ってたんです？","Bukan, aku nggak segitu menunggu sih……\n──Produser-san pergi ke mana?"
+0000000000000,プロデューサー,ちょっと花屋さんにな、行ってたんだ,"Sebentar ke toko bunga, aku pergi"
+2024016030140,にちか,え……,Eh……
+0000000000000,プロデューサー,"あ、もちろん……
+収録ちゃんと見届けて挨拶周り済ませてからだぞ？","Ah, tentu saja……\nSetelah menonton rekaman dengan benar dan selesai salam-salam loh?"
+0000000000000,プロデューサー,"……この前一緒に見た花のこと、急に思い出してさ
+近くに花屋さんがあったから、もしかして、と思って──","……Soal bunga yang kemarin kita lihat bareng, tiba-tiba kuingat\nDi dekat sini ada toko bunga, jadi kupikir mungkin──"
+2024016030150,にちか,……でも、なかった感じです？,"……Tapi, rasanya nggak ada ya?"
+0000000000000,プロデューサー,うん、なかった……,"Iya, nggak ada……"
+2024016030160,にちか,まぁ、野生の花ですしねー,"Ya, bunga liar sih ya"
+0000000000000,プロデューサー,"──……
+待たせてすまん……帰るか",──……\nMaaf sudah membuatmu menunggu…… pulang yuk
+2024016030170,にちか,……はい,……Baik
+0000000000000,プロデューサー,あ、その前にひとつ,"Ah, sebelum itu satu hal"
+2024016030180,にちか,……なんです？,……Apa?
+0000000000000,プロデューサー,──さっき、わざと間違えただろ？,"──Barusan, kamu sengaja salah kan?"
+2024016030190,にちか,"…………
+さあ？　どうですかねー",…………\nEntahlah? Gimana ya
+2024016030200,off,"美しさは同じでも
+……やっぱり違う",Meski keindahannya sama\n……tetap berbeda
+2024016030210,off,"造られたものと、限りあるものの美しさは
+──圧倒的に違う",Keindahan benda buatan dan benda yang terbatas\n──jauh berbeda
+2024016030220,off,"私は……どっちでもない
+どっちにもなれない",Aku…… bukan keduanya\nnggak bisa jadi keduanya
+2024016030230,off,"でも、いつか忘れられる──
+野草にも──なりたくない……","Tapi, suatu hari akan dilupakan──\nrumput liar pun──nggak mau jadi……"
+2024016030240,off,けど──,Tapi──
+0000000000000,にちかの父,……なぁ、にちか,"……Hei, Nichika"
+2024016030250,にちか,なにー？,Apa?
+0000000000000,にちかの父,"一度も見たことがない花を探してみないか？
+……もし、ひとつでも見つけられたら──","Mau coba cari bunga yang belum pernah kamu lihat?\n……Kalau, satu saja bisa ketemu──"
+2024016030260,にちか,……あ,……Ah
+2024016030270,off,思い出した……,Aku ingat……
+0000000000000,プロデューサー,"……？
+──にちか？",……?\n──Nichika?
+0000000000000,プロデューサー,…………,…………
+2024016030280,にちか,……思い出した、だけです,"……Aku ingat, saja kok"
+0000000000000,プロデューサー,え、あ……もしかして──,"Eh, ah…… jangan-jangan──"
+2024016030290,にちか,…………,…………
+info,produce_events/202401603.json,
+Translator,pygoscelis,

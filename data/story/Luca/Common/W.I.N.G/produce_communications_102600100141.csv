@@ -1,0 +1,41 @@
+id,name,text,trans
+0000000000000000,プロデューサー,"────あれ？　おかしいな……
+テーブルに置いておいたはずなのに……","────Eh? Aneh ya……
+Padahal harusnya kutaruh di meja……"
+0000000000000000,プロデューサー,"ルカ……
+すまん、ここにあった資料だけど────","Luca……
+Maaf, dokumen yang tadi di sini────"
+1026001001410010,ルカ,"うるせェな
+あっちのデスクの上にあんだろ……！","Berisik
+Ada di atas meja sebelah sana kan……!"
+0000000000000000,プロデューサー,"あ、本当だ……
+もしかして、ルカが片付けておいてくれたのか？","Ah, benar……
+Jangan-jangan Luca yang membereskannya?"
+select,,"ありがとう
+この資料だけど……","Makasih
+Soal dokumen ini……"
+select,,"ありがとう
+助かるよ","Makasih
+Membantu banget"
+select,,"綺麗にしてくれて
+ありがとう","Makasih sudah
+membersihkannya"
+1026001001410020,ルカ,"もう見た……
+仕事のオファーだろ？","Sudah kulihat……
+Itu tawaran kerja kan?"
+0000000000000000,プロデューサー,"うん、そうなんだ
+ちょっと、これから話せるか？","Iya, benar
+Sebentar, bisa ngobrol sekarang?"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+1026001001410030,ルカ,"勘違いすんなよ
+私がするわけねェだろ……","Jangan salah paham
+Mana mungkin aku yang melakukannya……"
+0000000000000000,プロデューサー,"そ、そうか……
+でも、教えてくれてありがとう","Be-begitu ya……
+Tapi makasih sudah memberitahu"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+1026001001410040,ルカ,オメェが汚すぎんだよ,Kamu saja yang terlalu berantakan
+1026001001410050,ルカ,めんどくせぇ……,Merepotkan……
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102600100141.json,
+Translator,Burbur,

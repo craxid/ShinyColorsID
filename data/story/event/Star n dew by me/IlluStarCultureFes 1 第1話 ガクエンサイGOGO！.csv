@@ -1,0 +1,193 @@
+id,name,text,trans
+0000000000000,スタッフ,"それでは、撮影開始します！
+５秒前！　４、３────……","Baik, syuting akan dimulai!\n5 detik lagi! 4, 3────……"
+4001018020010,真乃,"──えっと、それじゃあ
+この小さな箱が学校の『宝物』……","──anu, jadi\nkotak kecil ini adalah 『harta karun』 sekolah……"
+0000000000000,生徒会長,"ええ、正確にはその中身……
+ですが私も詳しくは知りません","Iya, tepatnya isinya……\ntapi saya juga tidak tahu detailnya"
+0000000000000,生徒会長,"この『宝物』を狙って、
+何人かのオニが追いかけてきます","Mengincar 『harta karun』 ini,\nbeberapa oni akan mengejar kalian"
+0000000000000,生徒会長,奪われてしまったら10分後にはゲームオーバーです,"Kalau sampai direbut, 10 menit kemudian akan game over"
+0000000000000,生徒会長,"オニが動けなくなる日暮れまで
+どうか『宝物』を守ってください","Sampai matahari terbenam, saat oni tidak bisa bergerak,\ntolong lindungi 『harta karun』 ini"
+0000000000000,生徒会長,"イルミネーションスターズのみなさん
+……お願いできますか？",Semua anggota illumination STARS\n……bisakah saya memohon bantuan kalian?
+4001018020011,一同,任せてくださいっ,Serahkan pada kami!
+0000000000000,プロデューサー,（ルール説明から先の台本は無い……始まるぞ）,"（Setelah penjelasan aturan, tidak ada naskah lagi…… ini akan dimulai）"
+4001018020020,灯織,"運動場は目立ちすぎるから
+とりあえず校舎に入るのはどうかな","Lapangan olahraga terlalu mencolok, jadi\nbagaimana kalau untuk sementara kita masuk ke gedung sekolah?"
+4001018020030,めぐる,オッケー！　灯織隊長ー！,Oke! Kapten Hiori!
+4001018020040,灯織,隊長……！？,Kapten……!?
+4001018020050,めぐる,"えへへっ！
+かならず、お役に立ってみせます！",Ehehe!\nAku pasti akan membantu sebisa mungkin!
+0000000000000,スタッフ,──今から校内に入りまーす、カメラ３台で追いかけます,"──sekarang masuk ke dalam sekolah ya, kami mengikuti dengan 3 kamera"
+0000000000000,スタッフ,──了解。引き続き、一般客の誘導と案内よろしくー,──baik. Tolong lanjutkan memandu dan mengarahkan pengunjung umum ya
+0000000000000,スタッフ,"プロデューサーさんは、
+控室でモニタリングできますのでご移動を──","Produser-san bisa memantau\ndari ruang tunggu, jadi silakan berpindah──"
+0000000000000,プロデューサー,承知いたしました,"Baik, saya mengerti"
+0000000000000,プロデューサー,（真乃、灯織、めぐる──）,"（Mano, Hiori, Meguru──）"
+0000000000000,プロデューサー,（頑張れよ！）,（Berusahalah!）
+4001018020060,灯織,"はっ……はぁ……
+オニ、来てる──！？","Hah…… haa……\noni-nya, datang──!?"
+4001018020070,めぐる,"大丈夫みたいっ……！
+多分……だけどっ",Sepertinya aman……!\nMungkin…… sih
+4001018020080,灯織,"よしっ……じゃあ、今のうちに作戦を立てよう
+──『宝物』は誰が持つ？","Baik…… kalau begitu, selagi ada waktu ayo susun strategi\n──『harta karun』nya siapa yang memegang?"
+4001018020090,真乃,"絶対に逃げ切らないといけない役だから……
+めぐるちゃんにお願いできたら……っ",Karena ini peran yang mutlak harus bisa lolos……\nkalau bisa minta tolong Meguru-chan……
+4001018020100,灯織,"私もそう思う
+めぐる、どうかな？","Aku juga berpikir begitu\nMeguru, bagaimana?"
+4001018020110,めぐる,"了解！　──八宮めぐる、
+命に換えても守り抜きますっ","Siap! ──Hachimiya Meguru,\nakan melindunginya sampai titik darah penghabisan"
+4001018020120,灯織,"…………
+いや、命と引き換えはダメ","…………\ntidak, menukar dengan nyawa itu tidak boleh"
+4001018020130,めぐる,"ごめんごめん、
+それくらいの心意気だよーってこと！","Maaf maaf,\nmaksudku semangatnya sebesar itu!"
+4001018020140,灯織,"この後はどうしようか
+３人バラバラに逃げるって手もあるけど──","Setelah ini bagaimana ya\nada juga cara kita bertiga kabur berpencar, tapi──"
+4001018020150,真乃,ん……,Hm……
+4001018020160,灯織,どうしたの、オニが来た──！？,"Ada apa, oni-nya datang──!?"
+4001018020170,真乃,"あっ、ううん……っ
+この『ミッション』って貼り紙、何かなって……","Ah, tidak……\naku penasaran kertas 『Misi』 ini apa……"
+0000000000000,off,"ミッション！
+１-Ａで学園祭のプログラムを貰おう",Misi!\nDapatkan program festival sekolah di 1-A
+4001018020180,めぐる,わぁ……！,Wah……!
+4001018020190,めぐる,"このプログラム、どこのクラスで
+どんな出し物やってるーとか全部書いてある……！",Program ini menuliskan semua kelas mana\nmengadakan pertunjukan apa……!
+0000000000000,校内放送,"『校内のみなさんにお知らせです
+ただいま、１-Ａのミッションがクリアされました！』",『Pengumuman untuk semua orang di sekolah\nmisi 1-A baru saja diselesaikan!』
+0000000000000,校内放送,"『今から10分間、
+食堂でココアを無料サービスいたします！』","『Selama 10 menit mulai sekarang,\nkami akan menyajikan kakao gratis di kantin!』"
+4001018020200,灯織,"なるほど、ミッションクリアするとご褒美があって、
+学園祭を盛り上げることができるんだ……","Begitu ya, kalau menyelesaikan misi ada hadiahnya,\ndan kita bisa memeriahkan festival sekolah……"
+4001018020210,真乃,ほわぁ……っ,Howa……
+4001018020220,めぐる,"すごいすごい！　じゃあどんどん回ろうっ！
+真乃はどこの出し物に行きたい？",Hebat hebat! Kalau begitu ayo terus berkeliling!\nMano mau pergi ke pertunjukan mana?
+4001018020230,真乃,"えーっと……
+あっ、飼育委員の動物ふれあい広場──","Anu……\nah, area interaksi hewan panitia pemeliharaan──"
+4001018020240,灯織,"！　ちょっと待って
+ミッションクリアの放送……",! Tunggu sebentar\nsiaran penyelesaian misi……
+4001018020250,灯織,オニも聞いてるんじゃない！？,"Oni juga mendengarnya, bukan!?"
+0000000000000,オニ,…………,…………
+4001018020260,灯織,"すぐに離れるべきだと思う
+真乃、めぐる──！","Menurutku kita harus segera menjauh\nMano, Meguru──!"
+4001018020270,真乃,"うん……っ
+すみません１-Ａのみなさん、慌ただしくて……","Iya……\nmaaf semuanya di 1-A, kami terburu-buru……"
+4001018020280,めぐる,また遊びに来るからねーっ,Nanti kami akan datang bermain lagi ya!
+0000000000000,生徒,おー！　頑張れー！,Ooh! Semangat!
+0000000000000,生徒,オニだ！　オニが来たぞ──！,Oni! Oni-nya datang──!
+4001018020290,めぐる,"わぁっ、ごめんなさーい！
+ちょっと道を空けてくださいー！","Wah, maaf!\nTolong beri jalan sebentar!"
+0000000000000,off,"ミッション！
+３-Ｃの射的で一等の賞品をゲットせよ！",Misi!\nDapatkan hadiah juara satu di permainan tembak 3-C!
+4001018020300,めぐる,ああ～っ……外した～……,Aah~…… meleset~……
+0000000000000,生徒,"惜しかったね！
+はい、五等の賞品だよ！","Sayang sekali ya!\nIni, hadiah juara lima!"
+4001018020310,めぐる,おもちゃの光るマイクかぁー,Mikrofon mainan yang menyala ya
+4001018020320,灯織,次、私の番だね。やってみる……,Berikutnya giliranku. Aku akan mencobanya……
+4001018020330,真乃,"灯織ちゃんっ
+当てようと思わないでやってみるのがいいかも……っ",Hiori-chan\nmungkin lebih baik melakukannya tanpa berpikir harus mengenai sasaran……
+4001018020340,灯織,えっ！？　なんで？,Eh!? Kenapa?
+4001018020350,めぐる,"ふれー！　ふれー！
+当・た・る・よ！　ひ・お・りー！",Semangat! Semangat!\nPa-s-ti ke-na! Hi-o-ri!
+4001018020360,灯織,"や、やめて
+逆に緊張するからっ……！",J-jangan\naku malah jadi gugup……!
+0000000000000,off,"ミッション！
+調理部の屋台で直径30センチ以上のわたあめを作れ！",Misi!\nBuat permen kapas berdiameter 30 cm atau lebih di kedai klub memasak!
+4001018020370,真乃,"えっと……
+この機械の中で割り箸を回せばいいんだよね……","Anu……\ncukup memutar sumpit sekali pakai di dalam mesin ini, kan……"
+4001018020380,真乃,──ほわぁ、ふわふわ……っ,"──howa, lembut sekali……"
+4001018020390,灯織,"わたあめを大きく作る方法……
+学園祭の仕事なんだから、調べておけばよかった……","Cara membuat permen kapas jadi besar……\npadahal ini pekerjaan festival sekolah, seharusnya aku mencari tahu dulu……"
+4001018020400,めぐる,ざらめ、もっと入れちゃえばいいんじゃない！？,"Gula kasarnya, bukankah lebih baik ditambah lagi!?"
+4001018020410,真乃,ありがとう、めぐるちゃんっ,"Terima kasih, Meguru-chan"
+4001018020420,灯織,あっ、機械が動いてる時に入れちゃ──,"Ah, kalau dimasukkan saat mesinnya bergerak──"
+0000000000000,off,"ミッション！
+２-Ｂの脱出ゲームをクリアせよ！",Misi!\nSelesaikan escape game 2-B!
+4001018020430,真乃,…………,…………
+4001018020440,めぐる,…………,…………
+4001018020450,灯織,……多分、この数字を……入れ替えれば……,"……mungkin, angka ini…… kalau ditukar……"
+4001018020460,めぐる,……これのクリアは、後回しがいいかも……,"……penyelesaian yang ini, mungkin lebih baik ditunda……"
+0000000000000,off,"ミッション！
+美術部のトリックアート前で生徒たちと記念撮影せよ！",Misi!\nBerfoto kenang-kenangan bersama para siswa di depan trick art klub seni!
+0000000000000,生徒,"いきますよ～
+はいっ、チーズ！　じゃなくて……","Mulai ya~\nbaik, cheese! Bukan, maksudku……"
+0000000000000,生徒,イルミネーションスター……ズ！,illumination Star……s!
+4001018020461,一同,ズ！,S!
+4001018020470,灯織,いや、今のかけ声なに？,"Eh, seruan barusan itu apa?"
+4001018020480,めぐる,"待って待って、もう一回！
+『ズ！』だと口が尖っちゃうよー","Tunggu tunggu, sekali lagi!\nKalau 『S!』 mulut jadi monyong lho"
+0000000000000,プロデューサー,（ははっ──今度そのかけ声使ってみるか）,（Haha──nanti coba pakai seruan itu ya）
+0000000000000,校内放送,"『ミッションクリア！
+10分間、校門前で飲食割引き券を配布いたします！』","『Misi selesai!\nSelama 10 menit, kami akan membagikan kupon diskon makanan dan minuman di depan gerbang sekolah!』"
+0000000000000,校内放送,"『ミッションクリア！　ただいまより、
+プロのカメラマンによる無料撮影サービスを実施します！』","『Misi selesai! Mulai sekarang,\nkami akan mengadakan layanan foto gratis oleh fotografer profesional!』"
+0000000000000,校内放送,"『ミッションクリア！　それでは、
+放送部によるスペシャルラジオをお楽しみください！』","『Misi selesai! Kalau begitu,\nsilakan nikmati radio spesial oleh klub penyiaran!』"
+0000000000000,ラジオ番組,"『はいっイルミネーションスターズのみなさんがね
+ミッションクリアしてくださったということでね』","『Baik, karena semua anggota illumination STARS\ntelah menyelesaikan misi』"
+0000000000000,ラジオ番組,『今日は特別に先生方をゲストとして呼んでいまーす』,『hari ini secara khusus kami mengundang para guru sebagai tamu』
+0000000000000,ラジオ番組,"『一人目はこちら！　みなさんご存知、
+科学室のマッドサイエンティストといえば──』","『Orang pertama adalah ini! Kalian semua tahu,\nkalau bicara ilmuwan gila ruang sains──』"
+4001018020490,めぐる,"……みなさんご存知、
+２８３プロの熱血漢といえばー？","……kalian semua tahu,\nkalau bicara pria berdarah panas 283Pro?"
+4001018020500,灯織,ちょっとめぐる,"Meguru, hentikan"
+4001018020510,真乃,ふふっ,Hihi
+4001018020520,めぐる,大ヒント！　──『私は甘くないぞ！』,"Petunjuk besar! ──『Aku tidak lunak, lho!』"
+4001018020530,灯織,えっ、そっち！？,"Eh, yang itu!?"
+4001018020540,真乃,甘くないけど、優しいですゾ～,"Tidak lunak, tapi baik hati lho~"
+4001018020550,めぐる,真乃、それなんか違うー,"Mano, itu agak beda"
+4001018020551,一同,あははっ,Ahaha
+4001018020560,灯織,"このクラスはクリア、このクラスも……クリア
+あとは……","Kelas ini selesai, kelas ini juga…… selesai\nsisanya……"
+4001018020570,真乃,"もうすぐ講堂のステージも始まるみたい
+サッカー部の仮装ミュージカルに、バンド演奏……","Sebentar lagi panggung aula juga sepertinya dimulai\nmusikal kostum klub sepak bola, pertunjukan band……"
+4001018020580,灯織,"そっちにもミッションがあるかもしれないね
+行ってみようか",Di sana mungkin juga ada misi\nayo coba pergi
+4001018020590,真乃,うんっ……ふふ……っ,Iya…… hihi……
+4001018020600,真乃,楽しいね、灯織ちゃん……っ,"Menyenangkan ya, Hiori-chan……?"
+4001018020610,灯織,……急にどうしたの？,……tiba-tiba kenapa?
+4001018020620,めぐる,"ふたりとも！
+生徒さんたちが昇降口の方でオニを見たって！",Kalian berdua!\nPara siswa katanya melihat oni di arah pintu masuk siswa!
+4001018020630,真乃,"ほわ……
+じゃあそのルートは避けた方がいいね……",Howa……\nkalau begitu rute itu lebih baik dihindari ya……
+4001018020640,灯織,"あ、真乃。後ろ、機材が通るみたいだから
+もうちょっとこっちに寄って","Ah, Mano. Di belakang sepertinya peralatan akan lewat, jadi\nmendekatlah sedikit ke sini"
+4001018020650,真乃,"あ……す、すみません……っ
+灯織ちゃんありがと──","Ah…… m-maaf……\nHiori-chan, terima kasih──"
+4001018020660,めぐる,──！　真乃！,──! Mano!
+4001018020670,めぐる,"オニが隠れてる！
+それ機材じゃない！！",Oni-nya bersembunyi!\nItu bukan peralatan!!
+4001018020680,真乃,えっ……,Eh……
+4001018020690,めぐる,逃げて！,Kabur!
+4001018020700,めぐる,"──灯織！
+真乃を守って、早く！","──Hiori!\nLindungi Mano, cepat!"
+4001018020710,灯織,めぐる！？,Meguru!?
+4001018020720,めぐる,"しばらくは別行動っ
+後で合流っ！",Untuk sementara kita bergerak terpisah\nnanti berkumpul lagi!
+4001018020730,めぐる,ね？,Ya?
+4001018020740,灯織,めぐる……っ,Meguru……
+4001018020750,めぐる,──オニさーん！　『宝物』はこっちだよー！,──oni-san! 『Harta karun』nya di sini lho!
+4001018020760,真乃,"こ、ここにいると、
+他のオニも集まって来ちゃうかな……","K-kalau kita di sini,\noni lain juga akan berkumpul datang, mungkin……"
+4001018020770,灯織,うん……逃げなくちゃ,Iya…… kita harus kabur
+4001018020780,真乃,はぁ、はぁ……,"Haa, haa……"
+4001018020790,灯織,"めぐる……まだ捕まってないよね
+『宝物』が奪われたら、放送が流れるはずだから","Meguru…… belum tertangkap, kan\nkalau 『harta karun』nya direbut, seharusnya ada siaran"
+4001018020800,真乃,……あのねっ……『宝物』──ここに、あるの……,……anu ya…… 『harta karun』nya──ada di sini……
+4001018020810,灯織,！　それ……,! Itu……
+4001018020820,真乃,"めぐるちゃんが庇ってくれた時、
+私のポケットに……","Saat Meguru-chan melindungiku,\ndia memasukkannya ke sakuku……"
+4001018020830,灯織,っ………………,……………………
+4001018020840,灯織,はあ……,Haa……
+4001018020850,灯織,"じゃあ、私たちを逃がすためにおとりになったってこと？
+本当にもう……",Jadi dia jadi umpan supaya kita bisa kabur?\nBenar-benar deh……
+4001018020860,真乃,…………,…………
+4001018020870,真乃,"き、きっと……大丈夫
+めぐるちゃんなら、きっと逃げ切って──","P-pasti…… tidak apa-apa\nkalau Meguru-chan, pasti bisa lolos──"
+0000000000000,校内放送,『緊急のニュースです』,『Ini berita darurat』
+0000000000000,校内放送,『八宮めぐるさんがオニに捕まりました』,『Hachimiya Meguru-san tertangkap oleh oni』
+0000000000000,校内放送,『ここで脱落です』,『Dia tereliminasi di sini』
+4001018020871,真乃＆灯織,────っ,────
+info,game_event_communications/400101802.json,
+Translator,Rinka,

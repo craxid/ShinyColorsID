@@ -1,0 +1,93 @@
+id,name,text,trans
+1025003030010,美琴,…………,………………
+0000000000000,美琴の母,……美琴,……Mikoto
+1025003030020,美琴,……！,……!
+0000000000000,美琴の母,片付け？,Membereskan?
+1025003030030,美琴,"……うん、そんなところ
+ごめんね、うるさかった？","……Iya, begitulah
+Maaf ya, berisik?"
+0000000000000,美琴の母,"ううん、大丈夫
+咳、少しは良くなった？","Nggak, nggak apa-apa
+Batuknya, agak membaik?"
+1025003030040,美琴,どうかな、わからないけど,"Gimana ya, nggak tahu sih"
+0000000000000,美琴の母,"…………
+ピアノ、調律してもらおうか","………………
+Pianonya, minta disetem yuk"
+1025003030050,美琴,え……？,Eh……?
+0000000000000,美琴の母,ずっと居てもいいのよ、美琴,"Selamanya di sini juga boleh lho, Mikoto"
+1025003030060,美琴,──…………,──………………
+1025003030070,美琴,"どこに？
+私の部屋も無いのに","Di mana?
+Kamarku saja nggak ada"
+1025003030080,美琴,この家,Di rumah ini
+0000000000000,美琴の母,…………,………………
+1025003030090,美琴,"いいの
+私、やっぱりもう帰らなきゃ","Nggak usah
+Aku memang harus pulang"
+1025003030100,美琴,"……帰りたいの
+だから調律しなくていいし、なんなら処分してもいい","……Aku ingin pulang
+Jadi nggak usah disetem, bahkan dibuang pun boleh"
+0000000000000,美琴の母,…………そう,………………Begitu
+1025003030110,美琴,"ごめんね
+急に来たりして","Maaf ya
+Tiba-tiba datang segala"
+0000000000000,美琴の母,"ううん、応援してるから
+お父さんも、お母さんも","Nggak, kami mendukungmu kok
+Ayah juga, Ibu juga"
+1025003030120,美琴,…………,………………
+0000000000000,美琴の母,……頑張ってね,……Semangat ya
+1025003030130,美琴,"うん
+……ありがとう","Iya
+……Makasih"
+1025003030140,美琴,…………,………………
+1025003030150,美琴,"どうせ息苦しいなら
+帰りたい","Kalau sama-sama sesak
+aku ingin pulang"
+1025003030160,美琴,"生きたい場所に行きたい
+そのためなら、私──","Aku ingin pergi ke tempat aku ingin hidup
+Demi itu, aku──"
+1025003030170,美琴,『帰ります』,『Saya pulang』
+1025003030180,美琴,──いいよね、プロデューサー,"──Boleh kan, Produser"
+1025003030190,美琴,…………,………………
+1025003030200,美琴,…………,………………
+1025003030210,美琴,──もしもし、プロデューサー？,"──Halo, Produser?"
+0000000000000,プロデューサー,"『あ……美琴！
+繋がってよかった』","『Ah…… Mikoto!
+Syukurlah tersambung』"
+0000000000000,プロデューサー,『もう空港か？』,『Sudah di bandara?』
+1025003030220,美琴,"え……？
+うん、そうだけど","Eh……?
+Iya, betul sih"
+1025003030230,美琴,"プロデューサーも空港にいるの？
+なんか、音が……","Produser juga di bandara?
+Entah kenapa, suaranya……"
+0000000000000,プロデューサー,『ああ、そうなんだ』,"『Iya, betul』"
+0000000000000,プロデューサー,"『美琴から昨日の夜連絡もらって
+迎えに行こうと思って──』","『Semalam dapat kabar dari Mikoto
+kupikir akan menjemput──』"
+1025003030240,美琴,"…………
+……いいのに、迎えなんて","………………
+……Padahal nggak usah, menjemput segala"
+0000000000000,プロデューサー,『はは、俺が来たかったからさ』,"『Haha, aku saja yang ingin datang』"
+0000000000000,プロデューサー,"『今、空港に着いた所なんだ
+入れ違いにならなくてよかった』","『Baru saja tiba di bandara
+Syukurlah nggak berselisih jalan』"
+1025003030250,美琴,"…………
+……プロデューサー","………………
+……Produser"
+0000000000000,プロデューサー,『うん？』,『Iya?』
+1025003030260,美琴,──帰ってきても、よかった？,"──Aku pulang, boleh?"
+0000000000000,プロデューサー,『え……』,『Eh……』
+1025003030270,美琴,"私、結局──
+ひとりで、考えてもよくわからなかったの","Aku, akhirnya──
+sendiri pun, kupikir nggak paham"
+1025003030280,美琴,だけど──……,Tapi──……
+1025003030290,美琴,"ステージの無い場所で生きるなんて
+死ぬより辛い","Hidup di tempat tanpa panggung
+lebih menyakitkan dari mati"
+0000000000000,プロデューサー,……美琴,……Mikoto
+1025003030300,美琴,だから、帰ってきたの,"Makanya, aku pulang"
+0000000000000,プロデューサー,……そうか,……Begitu ya
+0000000000000,プロデューサー,──おかえり、美琴,"──Selamat datang, Mikoto"
+info,produce_events/102500303.json,
+Translator,,

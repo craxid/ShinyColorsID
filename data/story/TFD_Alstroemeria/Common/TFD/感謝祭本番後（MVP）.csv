@@ -1,0 +1,40 @@
+id,name,text,trans
+5004002080010,甜花,"ひゃっ……
+これ、なぁに……？","Hya……\nIni, apa……?"
+5004002080020,千雪,私たちが……MVP……！？,Kami…… MVP……!?
+5004002080030,甜花,"すごい、声……
+もしかして……呼ばれてるの、かな……？","Hebat, suaranya……\nJangan-jangan…… dipanggil, ya……?"
+5004002080040,甘奈,"ど、どうする……？
+行っちゃって……いいんだよね……？",G-gimana……?\nPergi…… boleh kan……?
+5004002080041,甜花＆千雪,…………ふふっ,…………Fufu
+5004002080042,甜花＆千雪,──行こう！,──Ayo pergi!
+5004002080050,甘奈,……！,……!
+0000000000000,プロデューサー,"……ああ、３人一緒なら大丈夫だ！
+行っておいで！","……Ah, kalau bertiga nggak apa-apa kok!\nPergi sana!"
+5004002080060,甘奈,──……うんっ！！,──……Iya!!
+5004002080070,千雪,"みなさーん！
+アンコール、ありがとうございますー！","Semuanya!\nEncore, terima kasih banyak!"
+5004002080080,甜花,も、戻って──……きたー……！,K-kembali──…… datang……!
+5004002080090,千雪,"…………私たち、このステージに、
+たくさんの想いを詰め込もうと思いました","…………Kami, di panggung ini,\nbanyak perasaan pengen masukkan kupikir"
+5004002080100,千雪,最初に考えたテーマは『ハッピーエンド』──,Tema pertama dipikir 『Happy End』──
+5004002080110,甜花,"おとぎ話の最後みたいな……
+めでたし、めでたし……幸せな感じ……","Kayak akhir dongeng……\nbahagia, bahagia…… rasa bahagia……"
+5004002080120,千雪,でも、途中でちょっと変えたんです。それは────,"Tapi, di tengah sedikit kuganti loh. Itu────"
+5004002080130,千雪,………せーのっ,………Siap ya
+5004002080131,一同,『私たちの未来』────！,『Masa depan kami』────!
+5004002080140,甜花,ライブの時も、おうちに帰ってからも……,"Waktu live juga, setelah pulang rumah juga……"
+5004002080150,千雪,お勉強の時も、お仕事の時も……,"Waktu belajar juga, waktu kerja juga……"
+5004002080151,一同,"いつまでも、いつまでも……
+みなさんに幸せを届けることを誓います……！","Selamanya, selamanya……\nke semuanya menyampaikan kebahagiaan kami bersumpah……!"
+5004002080160,千雪,"……この想いが……
+今日のライブから伝わっていたらいいな",……Perasaan ini……\ndari live hari ini kalau tersampaikan enak deh
+5004002080170,甘奈,"あ、甘奈たちね……！　これから前に進んでいく中で
+変わっていくこともあるかもだけど……",A-Amana-tachi ya……! Mulai sekarang maju ke depan\nhal berubah juga mungkin ada sih……
+5004002080180,甘奈,"大事なことは……
+絶対、変わらないから……","Hal penting……\njelas, nggak berubah sih……"
+5004002080190,甜花,これからも、一緒に……いてね,"Mulai sekarang juga, bareng…… ya"
+5004002080191,一同,──私たちは、アルストロメリア,"──Kami adalah, Alstroemeria"
+5004002080192,一同,３人で、ひとつの花────！,"Bertiga, satu bunga────!"
+info,produce_events/500400208.json,
+Translator,Tuna/Doodle,

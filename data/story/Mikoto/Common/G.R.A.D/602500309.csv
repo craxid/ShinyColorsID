@@ -1,0 +1,32 @@
+id,name,text,trans
+6025003090010,美琴,──ダメだったみたい,──Kayaknya gagal
+6025003090020,美琴,ごめんね、プロデューサー,"Maaf ya, Produser"
+0000000000000,プロデューサー,美琴……,Mikoto……
+6025003090030,美琴,"……せっかく応援してもらったのに
+私──……","……Padahal sudah didukung
+aku──……"
+0000000000000,プロデューサー,"悔しいな
+良いステージだったのに","Menyebalkan ya
+Padahal panggung yang bagus"
+0000000000000,プロデューサー,"悲しいし、苦しいよ
+美琴が頑張ってきたのを知ってるし、応援してきたから","Sedih dan menyakitkan lho
+Aku tahu Mikoto sudah berusaha, dan mendukungmu sih"
+6025003090040,美琴,それは…………,Itu………………
+6025003090050,美琴,"……ごめんなさい
+私がもっとちゃんとできていたら──……","……Maaf
+Kalau aku bisa lebih benar──……"
+0000000000000,プロデューサー,そうじゃないよ,Bukan begitu
+0000000000000,プロデューサー,"……一緒に考えて、一緒に苦しんだり
+楽しんだりしていきたいって美琴が言ったんだ","……Pikirkan bareng, menderita bareng
+senang bareng ingin begitu kata Mikoto"
+6025003090060,美琴,…………,………………
+0000000000000,プロデューサー,"だから俺も言うよ
+悔しいし悲しいし、苦しい……どうしてだろうな","Makanya aku juga bilang
+Menyebalkan, sedih, menyakitkan…… kenapa ya"
+6025003090070,美琴,……うん,……Iya
+0000000000000,プロデューサー,"そういう気持ちを忘れないで
+……それで、また頑張っていこう","Perasaan begitu jangan lupakan
+……lalu, mari berusaha lagi"
+0000000000000,プロデューサー,──ステージに立つために,──Buat berdiri di panggung
+info,produce_events/602500309.json,
+Translator,Ruru,

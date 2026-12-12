@@ -1,0 +1,99 @@
+id,name,text,trans
+3025009010010,美琴,──あれ……,──Lho……
+3025009010020,美琴,これ…………,Ini…………
+3025009010030,美琴,"ノート……
+と、シュシュ……","Buku catatan……
+dan, scrunchie……"
+3025009010040,美琴,忘れ物……？,Barang tertinggal……？
+3025009010050,千雪,"あ……！
+それ──……","Ah……！
+Itu──……"
+3025009010060,美琴,…………,…………
+3025009010070,美琴,……このノート？,……Buku catatan ini?
+3025009010080,千雪,あっ……ううん,Ah…… tidak.
+3025009010090,千雪,"そっちのシュシュの方をね、
+探してたの","Scrunchie yang sebelah sana,
+saya sedang mencarinya."
+3025009010100,美琴,……そうなんだ,……Begitu ya.
+3025009010110,美琴,"ここにあったから
+──はい","Ada di sini jadi.
+──Ini."
+3025009010120,千雪,"ありがとう
+まさか事務所に置いてきちゃってたと思わなくて","Terima kasih.
+Tidak menyangka tertinggal di kantor."
+3025009010130,美琴,"……うん
+見つかってよかったね","……Iya.
+Syukurlah ketemu ya."
+3025009010140,美琴,"なかなか無いデザインだし
+物も良さそう","Desainnya jarang ada.
+Barangnya juga kelihatan bagus."
+3025009010150,千雪,…………！,…………！
+3025009010160,美琴,……？,……？
+3025009010170,千雪,"ふふっ
+ありがとう","Fufu.
+Terima kasih."
+3025009010180,千雪,これね、私が作った物なんだ,"Ini, saya yang membuatnya."
+3025009010190,美琴,"……そうなの？
+こういうのって自分で作れる物なんだ","……Begitu? 
+Hal seperti ini bisa dibuat sendiri ya."
+3025009010200,美琴,……すごいね,……Hebat ya.
+3025009010210,千雪,ふふっ、ほめられちゃった,"Fufu, saya dipuji."
+3025009010220,千雪,"すごいって程じゃなくて
+ただの趣味なんだけど","Tidak sehebat itu.
+Cuma hobi sih, tapi."
+3025009010230,千雪,そう言ってもらえて嬉しいな,Senang dibilang begitu.
+3025009010240,美琴,………………,………………
+3025009010250,美琴,"衣装とかでも使えそう
+ステージ用の","Sepertinya bisa dipakai untuk kostum juga.
+Untuk panggung."
+3025009010260,千雪,え……？,Eh……？
+3025009010270,美琴,"合いそう
+ユニットのコンセプトに","Sepertinya cocok.
+Dengan konsep unitnya."
+3025009010280,美琴,アルストロメリア,ALSTROEMERIA.
+3025009010290,千雪,……そう見える？,……Kelihatannya begitu?
+3025009010300,千雪,"ふふっ
+なんだか照れちゃうなぁ","Fufu.
+Jadi malu nih."
+3025009010310,美琴,"……？
+どうして","……？
+Kenapa?"
+3025009010320,千雪,"そんなに褒めてもらえると思わなかったっていうのも
+あるんだけど","Tidak menyangka akan dipuji segitunya.
+Ada juga sih, tapi."
+3025009010330,千雪,"私たちのユニットのことも
+知っててくれてるんだなって思って","Soal unit kami juga.
+Saya jadi berpikir kamu mengetahuinya."
+3025009010340,美琴,それは……,Itu……
+3025009010350,美琴,"同じ事務所のユニットのことだし
+普通じゃないかな","Soal unit di agensi yang sama.
+Wajar kan."
+3025009010360,千雪,…………,…………
+3025009010370,美琴,……そういえば,……Oh iya.
+3025009010380,美琴,"こっちのノートは
+……違うんだっけ？","Buku catatan yang ini.
+……Bukan ya?"
+3025009010390,千雪,"うん
+それは私のじゃないみたい","Iya.
+Itu sepertinya bukan punya saya."
+3025009010400,千雪,名前とかは書いてない？,Nama atau semacamnya tidak tertulis?
+3025009010410,美琴,"ううん
+まだ中は見ていないんだけど","Tidak.
+Belum lihat dalamnya sih."
+3025009010420,千雪,"じゃあ、誰かの忘れ物かも……
+はづきに渡しておこうか？","Kalau begitu, mungkin barang tertinggal seseorang……
+Saya titipkan ke Hazuki saja?"
+3025009010430,美琴,え……いいの？,Eh…… boleh?
+3025009010440,千雪,"気にしないで
+この後ちょうど約束してるの","Tidak usah dipikirkan.
+Setelah ini memang ada janji dengannya."
+3025009010450,美琴,……そうなんだ,……Begitu ya.
+3025009010460,美琴,…………,…………
+3025009010470,千雪,……どうかした？,……Ada apa?
+3025009010480,美琴,ううん、仲が良いんだね,"Tidak, kalian akrab ya."
+3025009010490,千雪,……そう？,……Begitu?
+3025009010500,千雪,"同じ事務所にいるんだもん
+普通じゃないかな","Sama-sama di agensi ini.
+Wajar kan."
+info,produce_events/302500901.json,
+Translator,pygoscelis,

@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000000,プロデューサー,"ルカのパフォーマンスってさ、
+技術だけじゃなく、魅せ方もうまいなと思うんだけど……","Performamu itu ya,
+nggak cuma tekniknya, cara menampilkannya juga jago menurutku……"
+0000000000000000,プロデューサー,"それは前の事務所にいた時に
+身に付けたものなのか？","Itu kamu dapatkan waktu
+di agensi sebelumnya ya?"
+1026001001210010,ルカ,あ……？,Hah……?
+0000000000000000,プロデューサー,"これまでに
+どんなことをしてきたのかと思って……","Aku penasaran selama ini
+kamu sudah melakukan apa saja……"
+select,,"厳しいレッスン
+だったのか？","Lesnya
+keras ya?"
+select,,雰囲気とか……,Suasananya gitu……
+select,,"昔の仲間とは今でも
+交流があるのか？","Kamu masih berhubungan
+sama teman lama?"
+1026001001210020,ルカ,"当たり前だろ……
+今じゃ、逆にそれがないと落ち着かねぇ","Jelas dong……
+Sekarang malah kalau nggak begitu aku nggak tenang"
+0000000000000000,プロデューサー,"そうか……
+でもそのおかげで今のルカがあるんだな","Begitu ya……
+Tapi berkat itu ada Luca yang sekarang ya"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+1026001001210030,ルカ,"志が高い
+ダメなら消える……それだけ","Standarnya tinggi
+Kalau gagal ya hilang…… itu saja"
+0000000000000000,プロデューサー,"そうか……
+厳しいところだったんだもんな……","Begitu ya……
+Tempatnya memang keras ya……"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+1026001001210040,ルカ,は……？,Hah……?
+1026001001210050,ルカ,んなことオメェに関係ねェだろ,Itu nggak ada hubungannya sama kamu
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102600100121.json,
+Translator,Burbur,

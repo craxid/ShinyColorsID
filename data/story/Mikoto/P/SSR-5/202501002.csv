@@ -1,0 +1,67 @@
+id,name,text,trans
+0000000000000,プロデューサー,"じゃあ美琴、ソロ曲の収録までのスケジュールは
+こんな感じでいいかな？","Kalau begitu Mikoto, jadwal sampai rekaman lagu solo
+seperti ini nggak apa-apa？"
+2025010020010,美琴,うん…………,Iya…………
+0000000000000,プロデューサー,"……元気ないな、大丈夫か？
+体壊してたりしてないか？","……Kamu nggak bersemangat ya, nggak apa-apa？
+Apa tubuhmu rusak？"
+2025010020020,美琴,え,Eh
+2025010020030,美琴,"平気
+ごめんね","Nggak apa-apa
+Maaf ya"
+2025010020040,美琴,"少し、明後日のショーのことを
+考えていたの","Sedikit, soal show lusa
+aku memikirkannya"
+2025010020050,美琴,"結局私は、あの子にちゃんとしたお返しが
+できなかったなって……","Pada akhirnya aku nggak bisa membalas dengan benar
+pada anak itu……"
+0000000000000,プロデューサー,"大丈夫だよ、美琴の気持ちはきっと伝わってる
+前に言ったように、さ","Nggak apa-apa, perasaan Mikoto pasti tersampaikan
+Seperti yang kubilang sebelumnya"
+2025010020060,美琴,うん……,Iya……
+2025010020070,美琴,"……そうだね。気にしすぎて失敗したら
+何にもならない","……Benar juga. Kalau terlalu kepikiran lalu gagal
+nggak ada artinya"
+0000000000000,プロデューサー,ああ、その意気だ。俺も関係者席で見てるからな！,"Iya, semangat itu. Aku juga menonton di kursi terkait！"
+0000000000000,プロデューサー,……開始時間は過ぎてるけど──,……Waktu mulainya sudah lewat sih──
+0000000000000,プロデューサー,──すみません、何かトラブルでもありましたか？,"──Maaf, apa ada masalah？"
+0000000000000,スタッフ１,え、ええ、それが,"E-iya, itu"
+0000000000000,スタッフ２,"すみません、やっぱり衣装が別の車に紛れて
+しまっていたみたいで……！","Maaf, ternyata kostumnya tercampur
+ke mobil lain……！"
+0000000000000,スタッフ２,ここに到着するまで２時間はかかりそうだと,"Sampai tiba di sini sepertinya butuh 2 jam, katanya"
+0000000000000,デザイナー,"それじゃあ間に合わないわね……
+どうしましょう……","Kalau begitu nggak akan sempat ya……
+Bagaimana ini……"
+0000000000000,アイドル,"……あの、私の出番なくても時間が繋がるなら
+もう、そのままで……","……Anu, kalau tanpa giliranku waktunya bisa tersambung
+begitu saja……"
+0000000000000,アイドル,私はいいですから……,Aku nggak apa-apa kok……
+2025010020080,美琴,──衣装が届かないんですよね,──Kostumnya nggak akan tiba ya
+0000000000000,デザイナー,"ええ……一着別の会場に向かう車に紛れてしまった
+みたいで……","Iya……satu tercampur ke mobil yang menuju venue lain
+sepertinya……"
+2025010020090,美琴,………………,……………………
+0000000000000,デザイナー,"あなたはそれでいいんですね？
+緋田さん","Kamu nggak apa-apa dengan itu ya？
+Aketa-san"
+2025010020100,美琴,構いません,Nggak masalah
+0000000000000,アイドル,でも、緋田さん……！,Tapi Aketa-san……！
+2025010020110,美琴,"大丈夫
+……一緒に、ランウェイを歩こう","Nggak apa-apa
+……Ayo berjalan di runway bersama"
+0000000000000,プロデューサー,"始まってからは滞りなくきてるけど……
+衣装の件は大丈夫だったんだろうか……","Sejak mulai berjalan tanpa hambatan sih……
+Soal kostumnya nggak apa-apa ya"
+0000000000000,プロデューサー,っと、次が美琴の出番だな,"Ups, berikutnya giliran Mikoto ya"
+0000000000000,プロデューサー,え…………み、美琴…………！,Eh…………M-Mikoto…………！
+0000000000000,観客１,"え、美琴ちゃんが着てるやつって……
+昨日のメンズ部門で出てた衣装じゃない？","Eh, yang dipakai Mikoto-chan itu……
+kostum yang tampil di bagian pria kemarin, bukan？"
+0000000000000,観客２,マジ？,Serius？
+0000000000000,観客２,でもめっちゃ似合ってて素敵じゃん！,Tapi sangat cocok dan indah！
+0000000000000,観客１,うんうん、超カッコイイ！,"Iya, iya, sangat keren！"
+0000000000000,プロデューサー,…………い、いったい何があったんだ……？,…………A-apa yang sebenarnya terjadi……？
+info,produce_events/202501002.json,
+Translator,pygoscelis,

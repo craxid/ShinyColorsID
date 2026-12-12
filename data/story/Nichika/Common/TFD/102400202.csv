@@ -1,0 +1,90 @@
+id,name,text,trans
+1024002020010,にちか,"──うわー、素材が木だったら『ぬくもりある』みたいな感想
+めっちゃめちゃ違和感ないですー？","──Uwaー, kalau bahannya kayu kesan『ada kehangatan』.
+Tidak terasa aneh bangetー？"
+1024002020020,にちか,"それだったらこん棒とかも
+超ぬくもりアイテムじゃないですかねー？","Kalau begitu pentungan juga.
+Item super hangat kanー？"
+0000000000000,お笑い,"んだとー……
+やるか！","Apaー……
+Mau bertarung!"
+1024002020030,にちか,"やりませんー
+ぬくもり大事にお願いしますー","Tidakー.
+Kehangatan tolong dijagaー."
+0000000000000,お笑い,"……っ
+誰か、こん棒持ってないすかー！","……っ
+Ada yang punya pentungan tidakー！"
+0000000000000,お笑い,"────よっしゃにちかー
+イエーイ！","────Yossha Nichikaー.
+Yeeey!"
+1024002020040,にちか,あっ、イエイでーす,"Ah, yeeey."
+0000000000000,ディレクター,"あはは、もっとバチバチやってよ～
+実は仲良しとか視聴者に怒られちゃうっつーの～","Ahaha, lebih sengit dong～.
+Sebenarnya akrab nanti penonton marah lho～."
+0000000000000,お笑い,"だいじょぶっす！
+仲良しじゃなくて上下関係刷り込んだだけなんで！","Tidak apa-apa!
+Bukan akrab cuma menanamkan hubungan atas bawah saja!"
+1024002020050,にちか,"うわ、ほんとこういうのどうなんですかー
+番組のコンプライアンス！","Uwa, benar-benar hal seperti ini gimana yaー.
+Kepatuhan acara!"
+0000000000000,ディレクター,"はははっ。オッケー、通常運転だぁ～
+今度生放送もあるからさぁ～～","Hahaha. Oke, operasi normalー.
+Berikutnya ada siaran langsung juga jadi～～."
+0000000000000,ディレクター,"『ウルトラ感謝スペシャル５時間大放送！（仮）』
+ふたりともヨロシクね～","『Ultra Kansha Special 5 Jikan Dai Housou! (Kari)』
+Kalian berdua mohon bantuannya ya～."
+1024002020051,にちか＆お笑い,えーっ,Eeーっ.
+1024002020052,にちか＆お笑い,ウルトラとスペシャルどっちかにしましょうよ、それ！？,"Ultra dan Special pilih salah satu saja, itu!?"
+0000000000000,ディレクター,"────んじゃ、またね～
+２８３さんもお願いしますね、スケジュール～","────Kalau begitu, sampai jumpa ya～.
+283-san juga tolong ya, jadwalnya～."
+0000000000000,プロデューサー,"はい！
+本日も大変お世話になりました","Baik!
+Hari ini juga terima kasih banyak."
+1024002020060,にちか,失礼しまーす！,Saya permisiー！
+0000000000000,スタッフ一同,お疲れ様でしたー！,Terima kasih atas kerja kerasnyaー！
+0000000000000,プロデューサー,"ありがとな、お疲れ
+────スケジュール、調整しとくから","Terima kasih ya, terima kasih atas kerja kerasnya.
+────Jadwalnya akan kuatur."
+1024002020070,にちか,……え？,……Eh?
+0000000000000,プロデューサー,"いや……ウルトラ感謝スペシャルの件
+当日は完全に空けておくよ","Tidak…… soal Ultra Kansha Special.
+Hari itu akan kukosongkan sepenuhnya."
+1024002020080,にちか,────ああー……,────Ahー……
+1024002020090,にちか,……,……
+0000000000000,プロデューサー,"……あれっ
+何か心配なことがあったら言ってくれ","……Lho.
+Kalau ada yang dikhawatirkan bilang ya."
+1024002020100,にちか,"……
+べつに──────","……
+Tidak ada──────."
+1024002020110,にちか,──────感謝,──────Terima kasih.
+0000000000000,プロデューサー,"……？
+うん","……？
+Iya."
+1024002020120,にちか,"……
+感謝……してほしいです？　アイドルに","……
+Ingin berterima kasih? Ke idol."
+1024002020130,にちか,"ステージに出てくる人出てくる人、
+ありがとう、ありがとうって…………","Orang yang tampil di panggung satu per satu,
+terima kasih, terima kasih…………"
+1024002020140,にちか,感謝してるの、こっちだし────,Yang berterima kasih itu kami────.
+1024002020150,にちか,"────ありがとうとかじゃなくて
+キラキラしてるとこが見たいんだし──────","────Bukan terima kasih.
+Ingin lihat yang berkilau kan──────."
+0000000000000,プロデューサー,"……それは
+にちかがお客さんとして、ってことかな","……Itu.
+Sebagai penonton Nichika, ya."
+1024002020160,にちか,……アイドルだと思ってます？,……Anda menganggap saya idol?
+0000000000000,プロデューサー,……,……
+1024002020170,にちか,"あははっ
+やばー","Ahaha.
+Gilaー."
+1024002020180,にちか,テレビでしゃべって笑われて……,Bicara di TV lalu ditertawakan……
+1024002020190,にちか,ろくに踊れなくてもちやほやされて……,Padahal tidak bisa dance dengan benar tapi dimanja……
+1024002020200,にちか,"……こんなのが、こんなのがアイドルって
+言われるなんて──────","……Yang seperti ini, yang seperti ini disebut idol.
+Padahal──────."
+1024002020210,にちか,ほんと終わってる,Benar-benar selesai.
+info,produce_events/102400202.json,
+Translator,Belvera,

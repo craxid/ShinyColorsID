@@ -1,0 +1,105 @@
+id,name,text,trans
+0,プロデューサー,う……寒……,Uh……dingin……
+0,プロデューサー,"…………
+美琴、多分まだやってるよな……","…………
+Mikoto mungkin masih melakukannya ya……"
+2025005040010,美琴,──あれ、プロデューサー？,"──Eh, Produser？"
+0,プロデューサー,あ……美琴？,Ah……Mikoto？
+2025005040020,美琴,"…………もしかして
+差し入れでもしに来てくれた？","…………Jangan-jangan
+kamu datang membawakan oleh-oleh？"
+0,プロデューサー,"え……ああ
+そうなんだ","Eh……iya
+Begitu"
+0,プロデューサー,でも今日は、もう終わりか？,Tapi hari ini sudah selesai？
+2025005040030,美琴,"うん
+この時間までしか、場所取れなくて","Iya
+Tempatnya cuma bisa kupesan sampai jam ini"
+0,プロデューサー,"そうか
+それじゃ、これ","Begitu ya
+Kalau begitu, ini"
+0,プロデューサー,帰りながらでも、飲んでくれ,"Sambil pulang, minumlah"
+2025005040040,美琴,"……ありがとう
+ドリンク？","……Terima kasih
+Minuman？"
+2025005040050,美琴,あ……はちみつレモンだ,Ah……madu lemon ya
+0,プロデューサー,"ああ、それ甘すぎなくて飲みやすいんだ
+喉にもいいんじゃないかと思って","Iya, itu nggak terlalu manis dan mudah diminum
+Kupikir baik untuk tenggorokan juga"
+2025005040060,美琴,"そうだね
+……まだ温かい","Benar juga
+……Masih hangat"
+0,プロデューサー,"じゃあ、タクシー捕まえるか
+そこの通りならすぐ──……","Kalau begitu, panggil taksi yuk
+Di jalan itu segera──……"
+2025005040070,美琴,"あ、ううん
+大丈夫","Ah, nggak
+Nggak apa-apa"
+2025005040080,美琴,今日は歩いて帰ろうと思って,Hari ini kupikir jalan kaki pulang
+0,プロデューサー,"え、ここからか？
+結構距離、あるんじゃないか……？","Eh, dari sini？
+Jaraknya cukup jauh, bukan……？"
+2025005040090,美琴,"うん
+だけど歩けない距離でもないし","Iya
+Tapi bukan jarak yang nggak bisa ditempuh jalan kaki"
+0,プロデューサー,でも結構寒いぞ……？,Tapi cukup dingin loh……？
+2025005040100,美琴,"歩いてれば暖かくなるよ
+それに──……","Kalau jalan kaki akan jadi hangat
+Dan lagi──……"
+2025005040110,美琴,"温かいはちみつレモンのドリンクも
+貰ったし","Minuman madu lemon yang hangat juga
+sudah kudapat"
+0,プロデューサー,"……だけど、夜は危ないだろ
+ひとりで遅い時間に出歩くのは──……","……Tapi malam berbahaya, kan
+Keluar sendirian di jam larut──……"
+2025005040120,美琴,"…………？
+ひとりじゃないでしょ","…………？
+Aku nggak sendirian, kan"
+2025005040130,美琴,プロデューサーがいるから,Karena ada Produser
+0,プロデューサー,──……,──……
+2025005040140,美琴,"ちゃんと道もわかるから
+任せて","Aku tahu jalannya dengan benar
+Serahkan padaku"
+2025005040150,美琴,ほら、あの歩道橋を渡って──……,"Nih, menyeberangi jembatan penyeberangan itu──……"
+0,プロデューサー,……仕方ないな,……Apa boleh buat ya
+2025005040160,美琴,はー……,Hahー……
+2025005040170,美琴,…………寒……,…………Dingin……
+0,プロデューサー,"ほら、
+やっぱり寒いんじゃないか","Nih,
+memang dingin, bukan？"
+2025005040180,美琴,"あ……本当だね
+今、無意識だった","Ah……benar juga
+Barusan tanpa sadar"
+0,プロデューサー,"はは……
+ほら、早く行こう","Haha……
+Nih, ayo cepat pergi"
+0,プロデューサー,風邪引かないようにさ,Supaya nggak flu
+2025005040190,美琴,…………うん,…………Iya
+2025005040200,美琴,ねえ、プロデューサー,"Hei, Produser"
+2025005040210,美琴,"冷たい空気の時って
+澄んでいるような気がしない？","Saat udara dingin
+rasanya jernih, nggak menurutmu？"
+0,プロデューサー,"え？
+……ああ、うん","Eh？
+……Ah, iya"
+0,プロデューサー,"確かに
+そんな気がするな","Memang
+rasanya begitu"
+2025005040220,美琴,"だけど空気の中にホコリとか塵が無いと
+吐いた息って白くならないんだって","Tapi kalau di udara nggak ada debu atau kotoran
+napas yang dihembuskan nggak akan jadi putih, katanya"
+0,プロデューサー,へぇ……,Hee……
+0,プロデューサー,"じゃあ、今こうやって話してて息が白くなってるのは
+空気の中にホコリとか塵があるってことなのか","Kalau begitu, sekarang saat bicara begini napas jadi putih itu
+berarti di udara ada debu atau kotoran ya"
+2025005040230,美琴,"うん
+だから本当は澄んでいないのかも","Iya
+Jadi sebenarnya mungkin nggak jernih"
+0,プロデューサー,…………,…………
+2025005040240,美琴,"本当に澄み切った空気の場所……
+南極とかに行けば","Tempat dengan udara yang benar-benar jernih……
+Kalau pergi ke Antarktika atau semacamnya"
+2025005040250,美琴,息をした跡も、残らないみたい,Jejak bernapas pun sepertinya nggak tersisa
+2025005040260,美琴,はー……,Hahー……
+info,produce_events/202500504.json,
+Translator,Ruru,

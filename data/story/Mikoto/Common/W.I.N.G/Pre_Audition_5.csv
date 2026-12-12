@@ -1,0 +1,30 @@
+id,name,text,trans
+4025001000220010,美琴,"……プロデューサー
+私の背中、押してくれない？","……Produser
+dorong punggungku, boleh?"
+0000000000000,プロデューサー,"（本番前に気合を入れたいって
+感じかな……）","(Sebelum acara ingin semangat
+rasanya mungkin……)"
+select,,"よし！
+行ってこい！","Baik!
+Pergilah!"
+select,,"お、おう
+いくぞ……！","O, oh
+kudorong……!"
+select,,"ええ……！
+そうだな……","Eh……!
+Begitu ya……"
+4025001000220020,美琴,"……！
+気合、入ったかも……ありがとう","……!
+Semangat, masuk mungkin…… makasih"
+0000000000000,プロデューサー,（よし、いい笑顔だ……！）,"(Bagus, senyum bagus……!)"
+4025001000220030,美琴,"そんなに恐る恐るじゃなくて
+大丈夫なのに……","Nggak usah takut-takut begitu
+nggak apa-apa padahal……"
+0000000000000,プロデューサー,（まあ、リラックスはさせられたかな）,"(Ya, rileks bisa kubuat mungkin)"
+4025001000220040,美琴,"……もう
+出番が来ちゃうよ","……Sudah
+giliranku datang lho"
+0000000000000,プロデューサー,（戸惑ってる場合じゃなかったな……）,(Bingung bukan waktunya ya……)
+info,produce_communication_cheers/402500100022.json,
+Translator,Pluie,

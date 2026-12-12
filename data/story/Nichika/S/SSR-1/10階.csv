@@ -1,0 +1,79 @@
+id,name,text,trans
+3024003010010,にちか,"いちだんっ
+さん……だん……っ────",Satu tangga\ntiga…… tangga……h────
+3024003010020,にちか,たっ……たっ……,Tap…… tap……
+3024003010030,にちか,たん……！,Tap……!
+3024003010040,にちか,ふぅ…………！,Fuh…………!
+3024003010050,にちか,ア……ロ……ワナ…………,A……ro……wana…………
+3024003010060,にちか,"アロワナ……
+……でっかー……",Arowana……\n……Besar banget……
+3024003010070,美琴,10階,Lantai 10
+3024003010080,にちか,"──あっ、はい！
+すみません……！","──Ah, baik!\nMaaf……!"
+3024003010090,にちか,"……すっごい
+すっ……ごいビルですねー……",……Hebat banget\nHe……bat gedungnya ya……
+3024003010100,美琴,……そう？,……Begitu?
+3024003010110,にちか,"は、はい……
+あんな魚、水族館でしか見れないやつじゃないです？","B-baik……\nIkan kayak gitu, yang cuma bisa dilihat di akuarium kan?"
+3024003010120,美琴,……水族館って、ああいうのがいるんだっけ,"……Akuarium itu, ada yang kayak gitu ya"
+3024003010130,にちか,いますいます！　たぶん……,Ada ada! Mungkin……
+3024003010140,にちか,レコード会社さんって、すごいんだなー……,"Perusahaan rekaman itu, hebat ya……"
+3024003010150,美琴,……色々かな,……Macam-macam mungkin
+3024003010160,にちか,耳、キーン,"Telinga, berdenging"
+3024003010170,美琴,"こういう場所で大きな事業をやっているレーベルもあるし、
+もっと小さい──","Ada label yang menjalankan bisnis besar di tempat kayak gini,\nyang lebih kecil──"
+3024003010180,美琴,"本当に小さなビルの一室で
+大事に音楽を作っているところもあるから",Di satu ruangan gedung yang beneran kecil\nada juga yang membuat musik dengan hati-hati sih
+3024003010190,にちか,……,……
+3024003010200,にちか,体、ふわっ,"Badan, ringan"
+3024003010210,にちか,美琴さんは、色んなところをご存知なんですね……！,"Mikoto-san, tahu berbagai tempat ya……!"
+3024003010220,美琴,……どうだろう,……Gimana ya
+3024003010230,美琴,……レコードショップのことは詳しくないよ,……Soal toko rekaman aku nggak begitu tahu loh
+3024003010240,にちか,……えっ,……Eh
+3024003010250,にちか,あははっ……それは────,Ahaha…… itu────
+3024003010260,にちか,"それは、
+ま、任せてください……！","Itu,\ns-serahkan padaku……!"
+3024003010270,にちか,たっ……たっ……,Tap…… tap……
+3024003010280,にちか,たん……っ,Tap……h
+3024003010290,にちか,"────あ……
+あれ、ここ９階ですよね……？","────Ah……\nEh, ini lantai 9 kan……?"
+3024003010300,美琴,"うん
+ここから階段",Iya\nDari sini tangga
+3024003010310,にちか,"わー……
+オフィスの中に階段あるんだ……おしゃれ～……！",Wah……\nDi dalam kantor ada tangga ya…… stylish~……!
+3024003010320,にちか,"……
+ドラマとかみたい────",……\nKayak drama gitu────
+3024003010330,にちか,たたっ,Tap tap
+3024003010340,にちか,たん,Tap
+3024003010350,美琴,"……？
+どうしたの",……?\nAda apa
+3024003010360,にちか,"────あっ
+すみません、なんかぼんやりしちゃって……！","────Ah\nMaaf, entah kenapa aku melamun……!"
+3024003010370,にちか,たたっ,Tap tap
+3024003010380,にちか,たん,Tap
+3024003010390,にちか,"美琴さんまで、
+10段くらい","Sampai Mikoto-san,\nsekitar 10 tangga"
+3024003010400,にちか,"……っ
+……とっ……",……h\n……Hop……
+3024003010410,にちか,……,……
+3024003010420,にちか,たっ……たっ……,Tap…… tap……
+3024003010430,にちか,たんっ,Tap
+3024003010440,にちか,──お待たせしてすみません……！,──Maaf sudah membuat menunggu……!
+3024003010450,美琴,行こう,Ayo pergi
+3024003010460,にちか,はいっ,Baik
+3024003010470,にちか,……ふふっ,……Fufu
+3024003010480,にちか,追いついた,Aku menyusul
+3024003010490,にちか,"こんな、待ってもらわなくてもいいように
+めっちゃめちゃ頑張らなきゃ……",Supaya nggak perlu ditunggu kayak gini\naku harus berusaha super keras……
+3024003010500,にちか,……追いつくとか、無理かもだけど,"……Menyusul gitu, mungkin nggak bisa sih"
+3024003010510,美琴,……え？,……Eh?
+3024003010520,にちか,"あっ、なんでもないです！
+ちょっと息が切れちゃって","Ah, bukan apa-apa!\nNapasaku sedikit habis"
+3024003010530,美琴,……そんなに急かな,……Segitu curamnya ya
+3024003010540,にちか,"あははっ、すみません
+緊張しちゃってるかもです！","Ahaha, maaf\nMungkin aku tegang!"
+3024003010550,にちか,ふぅ────,Fuh────
+3024003010560,にちか,────はぁ……！,────Hah……!
+3024003010570,にちか,10階ですね……！,Lantai 10 ya……!
+info,produce_events/302400301.json,
+Translator,Belvera,

@@ -1,0 +1,141 @@
+id,name,text,trans
+5004002030010,甘奈,未来……？,Masa depan……?
+5004002030020,千雪,"そう、絵本は『ハッピーエンド』で終わるけど、
+現実は違うじゃない？","Iya, buku gambar berakhir 『Happy End』 sih,\nrealita beda kan?"
+5004002030030,千雪,"甘奈ちゃんは、これから先の未来、
+どんなふうに思い描いてるのかなあって","Amana-chan, masa depan setelah ini,\ngimana membayangkannya ya"
+5004002030040,甘奈,……未来…………,……Masa depan…………
+5004002030050,甘奈,む、難しいなぁ……！　なんだろ……,S-susah deh……! Apa ya……
+5004002030060,甜花,"千雪さん、なーちゃん……！
+……予備の、養生テープ……あった……！","Chiyuki-san, Naa-chan……!\n……Cadangan, lakban pelindung…… ada……!"
+5004002030070,千雪,"わぁ、ありがとう！
+それじゃあ甜花ちゃん、ここに貼ってくれる？","Wah, terima kasih!\nKalau begitu Tenka-chan, tempel di sini boleh?"
+5004002030080,甜花,りょーかい……！,Siap……!
+5004002030090,甘奈,"オッケー☆　ありがと！
+今度は甘奈がメジャーを押さえるねー",Oke☆ Makasih!\nKali ini Amana yang pegang meteran ya
+5004002030100,甜花,"じゃあ、今度は……甜花が、メジャー伸ばす係……
+びゃーー…………","Kalau begitu, kali ini…… Tenka yang, bagian memanjangkan meteran……\nBya…………"
+5004002030110,甘奈,"あー、もうちょっと左かな？
+……そうそう！　そのまままっすぐ！","Ah, sedikit lagi kiri ya?\n……Iya iya! Begitu lurus!"
+5004002030120,甜花,"にへへ……よし……ここ、だ……
+ち、千雪さん……貼って……！","Nihehe…… oke…… di sini, ya……\nC-Chiyuki-san…… tempel……!"
+5004002030130,千雪,"はーい！
+──うん、完成かな？","Baik!\n──Iya, selesai ya?"
+5004002030140,甘奈,"ばっちりじゃない！？　甘奈のいるところが下手で、
+甜花ちゃんと千雪さんがいるところが上手！","Sempurna bukan!? Tempat Amana di shimote,\ntempat Tenka-chan dan Chiyuki-san di kamite!"
+5004002030150,甘奈,"……本番はこれくらいの広さなんだねー
+めっちゃイメージしやすいよー！",……Tampil beneran seluas ini ya\nSuper mudah dibayangkan loh!
+5004002030160,千雪,"……あ、ステージの真ん中にも
+十字を貼っておきましょうか","……Ah, di tengah panggung juga\ntempel tanda silang yuk?"
+5004002030170,甘奈,ありがと、千雪さん！,"Makasih, Chiyuki-san!"
+5004002030180,千雪,これでもう一回、振り付けの大きさを考えましょうか,"Dengan ini sekali lagi, besar koreografi pikirkan yuk?"
+5004002030190,甜花,"ドアの方が……ステージの奥で……
+鏡の方は……お客さんの、席……","Bagian pintu…… belakang panggung……\nbagian cermin…… kursi, penonton……"
+5004002030200,千雪,"感謝祭の本番は、
+こんな感じでステージに立つのね……","Tampil Thanksgiving,\nrasa kayak gini berdiri di panggung ya……"
+5004002030210,千雪,"客席の一番奥の……上の方から、
+スポットライトが射してきて……","Di paling belakang kursi penonton…… dari atas,\nspotlight menyinari……"
+5004002030211,一同,………………,………………
+5004002030220,千雪,…………ふふっ,…………fufu
+5004002030230,甜花,にへ……ド、ドキドキ、する……,Nihe…… jantung Tenka…… berdebar……
+5004002030240,甘奈,あ、甘奈も、緊張してきた……！,A-Amana juga jadi tegang……!
+0000000000000,プロデューサー,──お疲れ、みんな,"──Kerja bagus, semuanya"
+5004002030250,甘奈,"っ、プロデューサーさん……！
+びっくりしたー……","Eh, Produser-san……!\nKaget aku……"
+0000000000000,プロデューサー,"すまん、邪魔しちゃったか
+気にしないで続けてくれ","Maaf, aku mengganggu ya?\nJangan pedulikan aku, lanjutkan saja"
+5004002030260,千雪,"いえ、大丈夫です……！
+何かありましたか？","Tidak, tidak apa-apa……!\nAda keperluan apa?"
+0000000000000,プロデューサー,"ああ、いいのか？
+感謝祭の進行表を持ってきたんだ","Ya, boleh?\nAku membawa tabel rundown Festival Apresiasi"
+5004002030270,千雪,"わっ、それ、待ってました……！
+ありがとうございます","Wah, itu yang kutunggu……!\nTerima kasih banyak"
+5004002030280,甘奈,"甘奈も見たいっ☆
+うう……本番が近づいてきたって感じだね",Amana juga mau lihat☆\nUuh…… rasanya hari pertunjukan makin dekat ya
+0000000000000,プロデューサー,"またゆっくり見ておいてくれ
+気になるところがあれば調整するから","Nanti lihat pelan-pelan ya\nKalau ada yang mengganjal, akan kuatur"
+5004002030290,甜花,"ふん、ふん…………あ……
+ここのMCって……喋るの……だよね……","Hmm, hmm………… ah……\nBagian MC di sini…… kita bicara…… kan……"
+5004002030300,甜花,て、甜花……ちゃんとできる……かな……,T-Tenka…… bisa melakukannya dengan baik…… tidak ya……
+5004002030310,甘奈,"あ、じゃあMCの練習とかもしちゃおっか！？
+みんなで、順番に！","Ah, kalau begitu kita latihan MC juga yuk!?\nBergiliran, semuanya!"
+0000000000000,プロデューサー,"それなら俺がお客さんの役になろう
+少しは雰囲気が出るんじゃないかな？","Kalau begitu aku jadi penontonnya\nBiar suasananya lebih terasa, kan?"
+5004002030320,甘奈,いいの！？,Boleh!?
+0000000000000,プロデューサー,"はは、何を隠そうアルストロメリアの
+最初のファンは俺だからな","Haha, sebenarnya penggemar pertama\nAlstroemeria itu aku, lho"
+5004002030330,千雪,もう、プロデューサーさんったら……！,"Aduh, Produser-san ini……"
+5004002030340,甜花,"ふわあっ……心臓、ドキドキから……
+ばくばく……！","Fuwaah…… jantungku, dari berdebar……\njadi berdegup kencang……!"
+5004002030350,千雪,"──……私は、みなさんのおかげで、
+ここまで来ることができました","──……Berkat kalian semua,\nsaya bisa sampai sejauh ini"
+5004002030360,千雪,"何度、お礼を言っても足りないです
+だからこれからも……ずっとずっと、伝えさせてください","Berapa kali pun saya berterima kasih, rasanya tidak cukup\nKarena itu, mulai sekarang pun…… izinkan saya terus menyampaikannya, selamanya"
+5004002030370,千雪,ありがとうございます……！,Terima kasih banyak……!
+5004002030380,甘奈,"千雪さん、すごい……！
+甘奈、めっちゃドキドキしちゃったよ☆","Chiyuki-san, hebat……!\nAmana sampai berdebar banget☆"
+5004002030390,甜花,ち、千雪さぁん、甜花もっ……ありがとー……！,"C-Chiyuki-san, Tenka juga…… terima kasih……!"
+5004002030400,千雪,"あら、甘奈ちゃんと甜花ちゃんまで
+お客さん役、してくれてるの……！？","Wah, Amana-chan dan Tenka-chan juga\njadi penonton……!?"
+0000000000000,プロデューサー,"……なるほど。練習だとしても
+聞いているとなかなか込み上げてくるものがあるな","……Begitu ya. Meski cuma latihan,\nmendengarnya tetap membuat perasaan meluap"
+5004002030410,千雪,"そ、そんな……本番ではまた、
+その時の気持ちを話したいと思うんですけど……！","B-begitukah…… di pertunjukan aslinya nanti,\nsaya juga ingin menyampaikan perasaan saat itu……!"
+5004002030420,甘奈,"じゃあ次は甜花ちゃんねー！
+床の十字のテープのとこに立つんだよー☆",Kalau begitu berikutnya Tenka-chan ya!\nBerdiri di tanda silang selotip di lantai itu ya☆
+5004002030430,甜花,あ、あう、甜花………！？,"A-au, Tenka………!?"
+5004002030440,甜花,──うう……あう…………………,──Uuh…… au…………………
+0000000000000,プロデューサー,頑張れー！　甜花ー！,Semangat! Tenka!
+5004002030450,千雪,"うん、甜花ちゃんが思ってること、
+そのまま口にすれば大丈夫よー！","Iya, ucapkan saja apa yang Tenka-chan pikirkan,\nseperti apa adanya, pasti bisa!"
+5004002030460,甜花,…………あう……,…………au……
+5004002030470,甜花,"て、甜花……、甜花、まだ……アイドルとして
+ぜ、ぜんぜん……だけど……","T-Tenka……, Tenka masih…… sebagai idol\ns-sama sekali belum…… tapi……"
+5004002030480,甜花,"お、お、お布団の外にも、楽しいが……いっぱいっ……
+頑張りたいって……思うっ……","D-di luar selimut juga, ada banyak hal menyenangkan……\nTenka ingin…… berusaha……"
+5004002030490,甜花,"だ、だから……だから……えっと……
+甜花、もっと……もっと……頑張りましゅ……！",J-jadi…… jadi…… anu……\nTenka akan lebih…… lebih…… berusaha makshimal……!
+0000000000000,プロデューサー,ああ！　応援してるぞー！,Ya! Kami mendukungmu!
+5004002030500,甘奈,"めっちゃかわいーよ～！　甜花ちゃん！
+甘奈、ハート撃ち抜かれちゃうよ～！",Lucu banget~! Tenka-chan!\nHati Amana sampai tertembus~!
+5004002030510,甜花,に……にへへ……あうう……,Ni…… nihehe…… auu……
+0000000000000,プロデューサー,"よく頑張ったぞ、甜花……
+それじゃ、最後は甘奈かな？","Kerja bagus, Tenka……\nKalau begitu, terakhir Amana ya?"
+5004002030520,甘奈,！　そ、そうだね……！,! I-iya ya……!
+5004002030530,甘奈,えーっと──,Anu──
+0000000000000,プロデューサー,（ん……？）,──Hmm……?
+5004002030540,甘奈,"──なんかね、甘奈がアイドルって
+今でも不思議なんだ","──Entah ya, Amana menjadi idol\nsampai sekarang pun terasa aneh"
+5004002030550,甘奈,"最初は楽しいってだけだったけど
+……気がついたら、本気になってたよ","Awalnya cuma karena menyenangkan\n……tahu-tahu, Amana jadi serius"
+5004002030560,甘奈,"千雪さんと甜花ちゃんと、
+プロデューサーさんがいてくれたから……","Karena ada Chiyuki-san dan Tenka-chan,\ndan Produser-san……"
+5004002030570,甘奈,……,……
+5004002030580,甘奈,"甘奈ね……今、とっても幸せなんだ
+だから、この先の未来もずっと……","Amana ya…… sekarang, sangat bahagia\nKarena itu, masa depan nanti pun selalu……"
+5004002030590,甘奈,"ずっとこのまま、
+何も変わらないといいなあ……って……","Selalu seperti ini,\nkalau tidak ada yang berubah, enak ya…… begitu……"
+0000000000000,プロデューサー,（…………）,（…………）
+5004002030600,甘奈,"────だから、えっと……
+こ、これからも応援よろしくおねがいしまーす！！","────Jadi, anu……\nM-mohon dukungannya mulai sekarang juga yaa!!"
+5004002030610,千雪,"甘奈ちゃーん！
+なんだか、こう……胸がきゅんってしちゃった……！","Amana-chan!\nEntah kenapa, dada ini…… terasa bergetar……!"
+5004002030620,甜花,"なーちゃーん！
+甜花も……なーちゃんと、が、頑張る……！",Naa-chan!\nTenka juga…… akan berusaha bersama Naa-chan……!
+5004002030630,甘奈,わーん！　途中でなんだかわかんなくなっちゃったよー！,Waaah! Di tengah jalan Amana jadi bingung sendiri!
+5004002030640,千雪,"ふふっ……そうなの？
+私にはそんなふうに見えなかったけど……",Fufu…… begitu ya?\nMenurutku tidak terlihat seperti itu……
+5004002030650,千雪,プロデューサーさんはどうですか？,Menurut Produser-san bagaimana?
+0000000000000,プロデューサー,"──え？　あ、ああ……うん
+甘奈の気持ちが伝わってきた──",──Eh? A-ah…… iya\nPerasaan Amana tersampaikan kok──
+5004002030660,甘奈,……そっか、それなら良かった、かな,"……Begitu ya, kalau begitu syukurlah, mungkin"
+0000000000000,プロデューサー,"あとは……そうだな
+立ち位置に気をつけてみてくれ",Sisanya…… iya ya\nPerhatikan posisi berdirimu ya
+0000000000000,プロデューサー,"十字のテープが立ち位置の印なんだろう？
+甘奈だけ少し下がっているみたいだったから","Selotip silang itu tanda posisi berdiri, kan?\nAmana saja yang terlihat agak mundur"
+5004002030670,甘奈,"あ、あれ……ごめんなさい
+ちゃんと確認したつもりだったのに……",A-apa…… maaf\nPadahal Amana merasa sudah mengeceknya dengan benar……
+5004002030680,甘奈,なんでだろ……ごめんなさい……！,Kenapa ya…… maaf……!
+5004002030690,甘奈,──次は気をつけるね……,──Lain kali Amana akan hati-hati ya……
+info,produce_events/500400203.json,
+Translator,Tuna/Doodle,

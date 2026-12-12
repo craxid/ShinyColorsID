@@ -1,0 +1,25 @@
+id,name,text,trans
+0000000000000,プロデューサー,……お疲れ様、にち──────,"……Terima kasih atas kerja kerasnya, Nichi──────."
+6024002020010,にちか,"あーはいお疲れ様でしたー、すぐ着替えるんで
+話しかけないでもらっていいですかねー……","Ahーbaik terima kasih atas kerja kerasnyaー, segera ganti baju jadi.
+Senang kalau tidak diajak bicara yaー……"
+0000000000000,プロデューサー,"──────…………
+うん……待ってるよ","──────…………
+Iya…… aku tunggu lho."
+6024002020020,にちか,……っ,……っ
+0000000000000,プロデューサー,────いろんなこと、確かめるための機会だったんだ,────Kesempatan untuk memastikan macam-macam.
+0000000000000,プロデューサー,まだ時間はある,Masih ada waktu.
+6024002020030,にちか,…………ないので、焦ってる感じですねー,"…………Tidak ada, jadi panik rasanya yaー."
+6024002020040,にちか,全然全然、全然…………ぜんっぜん全然──────,"Sama sekali sama sekali, sama sekali…………sama sekali sama sekali──────."
+6024002020050,にちか,何しに来たのって思ってると思います、先生も…………！,"Untuk apa datang pasti dipikir, sensei juga…………！"
+0000000000000,プロデューサー,……,……
+6024002020060,にちか,……でも、やめないので,"……Tapi, tidak berhenti."
+6024002020070,にちか,"せっかくの、美琴さんの…………
+…………絶対に、絶対に絶対に汚せないので────","Kesempatan langka, Mikoto-san…………
+…………Pasti, pasti pasti tidak boleh dikotori jadi────."
+6024002020080,にちか,"────着替えてきます。着替えて現場行って現場行って
+練習して練習して…………","────Ganti baju dulu. Ganti baju pergi lokasi pergi lokasi.
+Latihan latihan…………"
+6024002020090,にちか,練習します…………！,Latihan…………！
+info,produce_events/602400202.json,
+Translator,Belvera,

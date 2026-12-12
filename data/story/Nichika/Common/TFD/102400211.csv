@@ -1,0 +1,45 @@
+id,name,text,trans
+1024002010010,にちか,──────────…………,──────────………….
+1024002010020,にちか,…………──────────────,…………──────────────.
+1024002010030,にちか,────────────さいなー………………,────────────Berisikー……………….
+1024002010040,にちか,"──────────さ…………っ
+なんなの………………！","──────────Be…………っ
+Apa-apaan………………！"
+0000000000000,プロデューサー,────どうした……！,────Ada apa……！
+1024002010050,にちか,────────あ…………,────────Ah………….
+1024002010060,にちか,"…………すみません、なんか
+……うるさくてー……","…………Maaf, entah kenapa.
+……Berisikー……"
+0000000000000,プロデューサー,"……えっ
+す、すまん……俺、またなんか邪魔しちゃってたな","……Eh.
+Ma-maaf…… aku mengganggu lagi ya."
+1024002010070,にちか,"…………っ
+じゃなくて────なんか","…………っ
+Bukan────entah kenapa."
+1024002010080,にちか,キーン、みたいな,"Kiin, seperti."
+0000000000000,プロデューサー,……？,……？
+1024002010090,にちか,"しません？
+すっごい静かな時に、キーン、みたいな音","Tidak terasa?
+Saat sangat sunyi, kiin, suara seperti."
+0000000000000,プロデューサー,……あぁ────,……Ah────.
+1024002010100,にちか,"────なんなんですかねー、これ
+めっっっちゃ、集中してるのに………………","────Apa-apaan yaー, ini.
+Padahal fokus banget………………."
+0000000000000,プロデューサー,"……ありがとな
+台本だけでも、いくつもあるもんな","……Terima kasih ya.
+Naskah saja ada beberapa kan."
+0000000000000,プロデューサー,"少し疲れてるのかもしれない
+……30分くらいなら、仮眠とれるよ","Mungkin sedikit capek.
+……30 menit saja bisa tidur sebentar lho."
+1024002010110,にちか,"……っ
+30分寝たらもう出る時間ですけど予習抜きで行きますー？","……っ
+Kalau tidur 30 menit sudah waktunya keluar tapi pergi tanpa persiapanー？"
+0000000000000,プロデューサー,"いや……現場の前に打ち合わせひとつ入ってるだろ？
+それ、俺だけで行ってくるよ","Tidak…… sebelum lokasi ada satu meeting masuk kan?
+Itu aku saja yang pergi lho."
+0000000000000,プロデューサー,"だから、早めに控室入って……
+そこで予習にしないか？","Jadi, masuk ruang tunggu lebih awal……
+Di sana persiapan gimana?"
+1024002010120,にちか,────あー、うるさいなぁー……,"────Ahー, berisik yaー……"
+info,produce_events/102400211.json,
+Translator,Belvera,

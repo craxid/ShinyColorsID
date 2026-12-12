@@ -1,0 +1,114 @@
+id,name,text,trans
+0000000000000,プロデューサー,今日はありがとうございました,Terima kasih banyak untuk hari ini
+0000000000000,現場スタッフ,いえいえ、またよろしくお願いします～,"Sama-sama, mohon bantuannya lagi ya~"
+0000000000000,現場スタッフ,"斑鳩さん
+２８３さんにお引越しされたんですね","Ikaruga-san
+pindah ke 283 ya"
+0000000000000,プロデューサー,"ええ、弊社の所属となりましたので
+今後とも、よろしくお願いいたします","Betul, sekarang dia bernaung di perusahaan kami
+jadi mohon bantuannya ke depan juga"
+0000000000000,現場スタッフ,"なるほど～
+大型の新人加入でますます活気づきますね","Begitu ya~
+Dengan bergabungnya pendatang besar, makin semarak ya"
+0000000000000,現場スタッフ,"２８３さんはみんな仲がいいから
+どんな彼女が見られるのか、これからも期待してますよ","Di 283 semua akrab
+jadi saya menantikan sosok seperti apa yang akan terlihat darinya"
+0000000000000,プロデューサー,ええ……,Betul……
+1026001030010,ルカ,もう、いらねぇから────,Sudah nggak kubutuhkan────
+0000000000000,プロデューサー,"…………
+ご期待に添えるように、頑張ります","………………
+Kami akan berusaha memenuhi harapan Anda"
+0000000000000,プロデューサー,"では
+この後、本人とまだ打ち合わせがありますので……","Kalau begitu
+setelah ini saya masih ada rapat dengan yang bersangkutan……"
+0000000000000,現場スタッフ,"あれ？
+そうなんですか？","Eh?
+Begitu ya?"
+0000000000000,プロデューサー,"……？
+どうかしましたか？","……?
+Ada apa?"
+0000000000000,現場スタッフ,"ええと……斑鳩さん、もう帰られましたけど……
+外で待ち合わせですかね？","Eh…… Ikaruga-san sudah pulang lho……
+Janjiannya di luar ya?"
+0000000000000,プロデューサー,え────,Eh────
+1026001030020,ルカ,────…………,────…………
+0000000000000,元事務所のタレント,"ルカ～？
+久しぶり～","Luca~?
+Lama nggak ketemu~"
+0000000000000,元事務所のタレント,"さっきの現場、こっそり見させてもらったよ～
+なかなか良かったじゃん","Pekerjaan tadi, aku nonton diam-diam lho~
+Lumayan bagus kan"
+1026001030030,ルカ,あぁ……,Oh……
+1026001030040,ルカ,うん…………,Iya………………
+0000000000000,元事務所のタレント,"相変わらず
+キレキレッて感じだった","Seperti biasa
+tajam banget rasanya"
+0000000000000,元事務所のタレント,"……ええと
+事務所変わって、最近……どう……？","……Eh
+Pindah agensi, akhir-akhir ini…… gimana……?"
+0000000000000,元事務所のタレント,楽しく、やれてる？,Menikmatinya?
+1026001030050,ルカ,"ああ……
+上手くやってる","Iya……
+Berjalan lancar"
+0000000000000,元事務所のタレント,そっか、なら良かった！,"Begitu, syukurlah!"
+0000000000000,元事務所のタレント,"私たちとは違う事務所になったけど
+また、みんなでご飯でも行こうね！","Walau agensinya beda dari kami
+nanti makan bareng semua lagi ya!"
+1026001030060,ルカ,"…………
+そうだね","………………
+Iya ya"
+0000000000000,元事務所のタレント,ルカ…………,Luca………………
+1026001030070,ルカ,いらない────────……,Nggak butuh────────……
+0000000000000,プロデューサー,ルカ────,Luca────
+0000000000000,プロデューサー,"待ってくれ
+帰りは送っていくって……","Tunggu
+Padahal kubilang akan kuantar pulang……"
+1026001030080,ルカ,……いいよ,……Nggak usah
+0000000000000,プロデューサー,いいって……,Nggak usah……
+1026001030090,ルカ,"面倒くせェから
+今ここでハッキリ言っとく────","Karena merepotkan
+kujelaskan sekarang juga────"
+0000000000000,プロデューサー,ルカ…………？,Luca…………?
+1026001030100,ルカ,"私は
+２８３に籍を置いてる────","Aku
+terdaftar di 283────"
+1026001030110,ルカ,"でも……
+サポートは、いっさいいらねぇ","Tapi……
+dukungan, sama sekali nggak kubutuhkan"
+1026001030120,ルカ,"助けも必要ねぇし
+馴れ合うつもりもねぇ……","Bantuan juga nggak perlu
+dan nggak berniat akrab-akrab……"
+1026001030130,ルカ,"２８３は窓口として使うだけ
+ひとりでやる","283 cuma kupakai sebagai perantara
+Aku kerjakan sendiri"
+1026001030140,ルカ,────────────……,────────────……
+1026001030150,ルカ,やっていける────,Aku bisa menjalaninya────
+select,,でも……,Tapi……
+select,,"どうして
+そんなこと……？","Kenapa
+begitu……?"
+select,,ルカ……,Luca……
+0000000000000,プロデューサー,ただでさえ厳しい業界だ,Industri ini saja sudah keras
+0000000000000,プロデューサー,"周囲のサポートがないと難しいことは
+ルカ自身わかってるだろ……？","Tanpa dukungan sekitar akan sulit,
+Luca sendiri paham kan……?"
+1026001030160,ルカ,アンタが心配することじゃねぇ,Itu bukan urusanmu buat khawatir
+0000000000000,プロデューサー,ルカ……,Luca……
+1026001030170,ルカ,いいんだよ……別に………,Nggak apa-apa…… beneran………
+1026001030180,ルカ,これで……,Dengan begini……
+1026001030190,ルカ,……………………ぎゅ…………,……………………remas………………
+1026001030200,ルカ,どうして……？,Kenapa……?
+1026001030210,ルカ,うざったいから……,Karena menyebalkan……
+1026001030220,ルカ,なんもかんも……,Semuanya……
+0000000000000,プロデューサー,でも……,Tapi……
+1026001030230,ルカ,もういいんだよ……そういうのは……,Sudah cukup…… yang begituan……
+1026001030240,ルカ,……………………ぎゅ…………,……………………remas………………
+0000000000000,プロデューサー,"ただの窓口だなんて……
+これからは、２８３の仲間として──────","Cuma perantara itu……
+Mulai sekarang, sebagai rekan 283──────"
+1026001030250,ルカ,やめろ……,Hentikan……
+1026001030260,ルカ,それがいらねぇんだよ,Itu yang nggak kubutuhkan
+1026001030270,ルカ,ほしくねぇんだよ……,Nggak kuinginkan……
+1026001030280,ルカ,……………………ぎゅ…………,……………………remas………………
+info,produce_events/102600103.json,
+Translator,,

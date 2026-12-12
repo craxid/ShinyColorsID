@@ -1,0 +1,22 @@
+id,name,text,trans
+4025001000110010,美琴,──…………,──…………
+0000000000000,プロデューサー,"（……こういう舞台は
+慣れているのかと思っていたが──よし）","(……Panggung begini
+kupikir terbiasa sih──baik)"
+select,,美琴ー！,Mikoto!
+select,,大丈夫か？,Nggak apa-apa?
+select,,緊張してるのか？,Tegang ya?
+4025001000110020,美琴,"……！　びっくりした……
+あ、もうそろそろ行かないとだね","……! Kaget……
+Ah, sebentar lagi harus pergi ya"
+0000000000000,プロデューサー,（よし、少しは調子を取り戻せたかな）,"(Bagus, sedikit kembali ke kondisi semula mungkin)"
+4025001000110030,美琴,"え？
+ああ、うん……平気","Eh?
+Oh, iya…… nggak apa-apa"
+0000000000000,プロデューサー,（少しは緊張が解けたらいいけど……）,(Semoga sedikit tegangnya reda……)
+4025001000110040,美琴,"…………
+そう、なのかもね","………………
+Begitu, mungkin ya"
+0000000000000,プロデューサー,（……しまった、他のことを言えばよかった）,"(……Sial, harusnya bilang hal lain)"
+info,produce_communication_cheers/402500100011.json,
+Translator,Pluie,

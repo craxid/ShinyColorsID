@@ -1,0 +1,178 @@
+id,name,text,trans
+game_event_communications4001047023,コンビニ店員,新生活に胸を踊らせていたけれど,Padahal hatiku berdebar untuk hidup baru
+game_event_communications4001047024,コンビニ店員,あっという間に忙しさに飲まれた,Dalam sekejap ditelan kesibukan
+game_event_communications40010470211,コンビニ店員,勉強とバイトの繰り返し,Pengulangan belajar dan kerja paruh waktu
+game_event_communications40010470212,コンビニ店員,余裕はないのに単調である,Tidak ada kelonggaran tapi monoton
+game_event_communications40010470215,コンビニ店員,大学生活をエンジョイしているやつらとは,Dengan orang-orang yang menikmati kehidupan universitas
+game_event_communications40010470216,コンビニ店員,生活リズムが合わない,Ritme hidup tidak cocok
+game_event_communications40010470219,コンビニ店員,友達とも疎遠になった,Dengan teman juga jadi jauh
+game_event_communications40010470223,コンビニ店員,大変だけど、つらいとは言いたくない,"Berat sih, tapi aku tidak ingin bilang menyakitkan"
+game_event_communications40010470224,コンビニ店員,慣れの問題だ,Soal terbiasa
+game_event_communications40010470228,コンビニ店員,あれ、店長……,"Eh, manajer……"
+game_event_communications40010470229,店長,"おー
+お疲れ様！",Oh\nterima kasih atas kerja kerasnya!
+game_event_communications40010470230,コンビニ店員,"お疲れ様です
+……今日は店長も一緒ですか？",Terima kasih atas kerja kerasnya\n……hari ini manajer juga bersama?
+game_event_communications40010470231,店長,"いやいや！
+もう帰らせてもらうよ",Tidak tidak!\nAku pulang saja lho
+game_event_communications40010470232,店長,"休みなしで朝からずっとだったからさ
+もう、くたくた……","Soalnya sejak pagi terus tanpa istirahat\nsudah, lelah sekali……"
+game_event_communications40010470233,コンビニ店員,バイトの数、減りましたもんね,Jumlah pekerja paruh waktu berkurang ya
+game_event_communications40010470234,店長,うん、ずっと募集はかけてるんだけど,"Iya, terus merekrut sih"
+game_event_communications40010470236,店長,"君にも悪いね
+最近はワンオペでお願いしちゃって",Maaf juga padamu ya\nbelakangan ini minta kamu operasi sendiri
+game_event_communications40010470237,コンビニ店員,いえ,Tidak
+game_event_communications40010470238,店長,新しい人が入ったら調整するから,Kalau orang baru masuk akan kusesuaikan soalnya
+game_event_communications40010470239,コンビニ店員,"大丈夫ですよ
+慣れました",Tidak apa-apa lho\naku sudah terbiasa
+game_event_communications40010470241,コンビニ店員,そう、慣れの問題なんだ,"Betul, soal terbiasa"
+game_event_communications40010470245,コンビニ店員,"繁華街にある店ではないので
+深夜の客は少ない",Karena bukan toko di kawasan ramai\npelanggan tengah malam sedikit
+game_event_communications40010470246,コンビニ店員,とはいえ暇ではないけれど,Walaupun begitu bukan berarti santai sih
+game_event_communications40010470249,店員連絡ノート,『深夜の人へ』,『Untuk orang tengah malam』
+game_event_communications40010470251,店員連絡ノート,『今日はおでんの什器をきれいに洗ってください』,『Hari ini tolong cuci bersih peralatan oden』
+game_event_communications40010470252,店員連絡ノート,『乾いたらバックヤードに！』,『Kalau kering ke ruang belakang!』
+game_event_communications40010470255,コンビニ店員,（ああ、おでんの販売は終わりか）,"（Ah, penjualan oden selesai ya）"
+game_event_communications40010470256,コンビニ店員,（まだ寒いのに）,（Padahal masih dingin）
+game_event_communications40010470257,コンビニ店員,（暦の上では春なんだな）,（Di kalender sudah musim semi ya）
+game_event_communications40010470260,店内BGM,『────────♪』,『────────♪』
+game_event_communications40010470262,店内BGM,『コンビニへご来店のみなさま、こんばんはー』,"『Semua pengunjung minimarket, selamat malam』"
+game_event_communications40010470263,店内BGM,『アルストロメリアです！』,『Kami ALSTROEMERIA!』
+game_event_communications40010470264,店内BGM,『少しずつあたたかくなってきましたね』,『Sedikit demi sedikit jadi hangat ya』
+game_event_communications40010470265,店内BGM,『でも、まだまだ寒い時もありますので油断は禁物！』,"『Tapi, masih ada saat dingin jadi jangan lengah!』"
+game_event_communications40010470266,店内BGM,『おいしいものを食べて、体力をつけて』,"『Makan makanan enak, tambah stamina』"
+game_event_communications40010470267,店内BGM,『素敵な春を迎えましょう』,『Ayo sambut musim semi yang menawan』
+game_event_communications40010470268,店内BGM,『それでは────』,『Kalau begitu────』
+game_event_communications40010470269,店内BGM,『ご来店のみなさまに、午前０時をお知らせします』,"『Untuk semua pengunjung, kami beritahu jam 0 pagi』"
+game_event_communications40010470270,コンビニ店員,（あ……もうそんな時間か）,（Ah…… sudah jam segitu ya）
+game_event_communications40010470271,コンビニ店員,（廃棄処理しないと）,（Harus memproses buangan）
+game_event_communications40010470274,コンビニ店員,"０時になったら、
+バックヤードで廃棄処理をすると決めている","Kalau sudah jam 0,\naku memutuskan memproses buangan di ruang belakang"
+game_event_communications40010470275,コンビニ店員,というのは嘘で,Itu bohong
+game_event_communications40010470279,店内BGM,『ぴ、ぴ、ぴ、ぴーん』,"『Pi, pi, pi, piin』"
+game_event_communications40010470281,店内BGM,『今日もいい日になりますように』,『Semoga hari ini juga jadi hari baik』
+game_event_communications40010470282,店内BGM,『そんな願いを込めた私たちの曲、聞いてください』,"『Lagu kami yang berisi harapan itu, dengarkan ya』"
+game_event_communications40010470285,店内BGM,『────♪』,『────♪』
+game_event_communications40010470287,コンビニ店員,"０時になったら、
+バックヤードで休憩すると決めている","Kalau sudah jam 0,\naku memutuskan istirahat di ruang belakang"
+game_event_communications40010470288,コンビニ店員,椅子にもたれて,Bersandar di kursi
+game_event_communications40010470289,コンビニ店員,ゆっくり羽根を伸ばすんだ,Perlahan meregangkan sayap
+game_event_communications40010470298,SNS,『#流星群に似合うアルスト』,『#Alstro_cocok_untuk_hujan_meteor』
+game_event_communications40010470299,SNS,『#利きアルスト』『#バスタイムのアルスト』,『#Alstro_penyembuh』『#Alstro_waktu_mandi』
+game_event_communications400104702103,SNS,『#小悪魔かわいいアルスト』,『#Alstro_iblis_kecil_imut』
+game_event_communications400104702104,女子高生,（お……！）,（Oh……!）
+game_event_communications400104702105,女子高生,（このプレイリストを作った人、わかってるね）,"（Orang yang membuat playlist ini, paham ya）"
+game_event_communications400104702107,ポップアップ,『お気に入りに追加しました』,『Ditambahkan ke favorit』
+game_event_communications400104702111,同級生,あれ……？,Eh……?
+game_event_communications400104702112,同級生,おつおつー,Terima kasih atas kerja kerasnya
+game_event_communications400104702113,女子高生,…………,………………
+game_event_communications400104702114,同級生,あれ？　おーい,Eh? Hei
+game_event_communications400104702115,女子高生,えっ？ あっ,Eh? Ah
+game_event_communications400104702117,同級生,ああイヤホンしてたのか,Ah kamu pakai earphone ya
+game_event_communications400104702118,女子高生,ごめん、気付かなかった,"Maaf, aku tidak sadar"
+game_event_communications400104702119,同級生,"あはは、集中してたねー
+英語のリスニングとか？","Ahaha, kamu fokus ya\nmendengarkan bahasa Inggris misalnya?"
+game_event_communications400104702120,女子高生,"あ、ああ……うん！
+そんな感じ","Ah, ah…… iya!\nSeperti itu"
+game_event_communications400104702122,女子高生,自習室埋まってたから待ってただけ,Ruang belajar mandiri penuh jadi aku hanya menunggu
+game_event_communications400104702123,同級生,"やっぱり！
+さすが真面目だねー",Memang!\nMemang rajin ya
+game_event_communications400104702124,女子高生,そっちはもう帰るところ？,Kamu sudah mau pulang?
+game_event_communications400104702125,同級生,"うん
+ほらこれ、見て見て……","Iya\nlihat ini, lihat lihat……"
+game_event_communications400104702127,同級生,"どやー！
+コンクールの台本完成しました！",Tada!\nNaskah lombanya selesai!
+game_event_communications400104702128,女子高生,"わ……
+おつかれ……！",Wah……\nterima kasih atas kerja kerasnya……!
+game_event_communications400104702129,同級生,"どうもどうもー！
+我ながら面白くできたと思う",Terima kasih terima kasih!\nMenurutku sendiri hasilnya menarik
+game_event_communications400104702130,同級生,コンクール、見に来てよね,"Lombanya, datang lihat ya"
+game_event_communications400104702131,女子高生,うん、もちろん！,"Iya, tentu saja!"
+game_event_communications400104702132,同級生,ってかさ……,Ngomong-ngomong ya……
+game_event_communications400104702134,同級生,演劇部、戻ってくるなら歓迎するから,"Kalau kembali ke klub teater, kami sambut lho"
+game_event_communications400104702135,女子高生,……,……
+game_event_communications400104702136,女子高生,うん、ありがと,"Iya, terima kasih"
+game_event_communications400104702139,女子高生,ステージに憧れたこともあった,Aku pernah mengagumi panggung
+game_event_communications400104702140,女子高生,"でも本当にまったく向いてなかった
+まるでだめだった",Tapi sungguh sama sekali tidak cocok\nbenar-benar tidak bisa
+game_event_communications400104702141,女子高生,"華がある顔じゃないし、
+演技の才能もない、性格的にも向いてない","Wajahku bukan yang memukau, dan\ntidak ada bakat akting, secara kepribadian juga tidak cocok"
+game_event_communications400104702142,女子高生,結局、一度も舞台にあがらないまま、辞めた,"Akhirnya, aku berhenti tanpa pernah naik panggung sekali pun"
+game_event_communications400104702146,女子高生,"でも未練はない
+本当の気持ちに気付いたから",Tapi tidak ada penyesalan\nkarena aku sadar perasaan sebenarnya
+game_event_communications400104702147,女子高生,私は,Aku
+game_event_communications400104702152,女子高生,（え！？　まなプロデュースのリップとポーチ……！？）,（Eh!? Lipstik dan pouch produksi Mana……!?）
+game_event_communications400104702153,女子高生,（めっちゃ欲しい～～～～！）,（Aku ingin banget~~~~!）
+game_event_communications400104702155,女子高生,私は変わりたかっただけ,Aku hanya ingin berubah
+game_event_communications400104702157,女子高生,かわいくなりたかっただけ,Aku hanya ingin jadi imut
+game_event_communications400104702159,女子高生,アルストロメリアみたいに,Seperti ALSTROEMERIA
+game_event_communications400104702161,女子高生,（まなはどこでメイクとか覚えたんだろ……）,（Mana belajar makeup dan semacamnya di mana ya……）
+game_event_communications400104702162,女子高生,（おんなじ高校生なのにな）,（Padahal sama-sama siswi SMA）
+game_event_communications400104702164,お母さん,"テスト勉強はどうー？
+ごはん、できたよー",Belajar ujiannya bagaimana?\nMakanannya sudah jadi lho
+game_event_communications400104702165,女子高生,"はーい
+すぐ行く",Iya\nsegera ke sana
+game_event_communications400104702167,女子高生,（私がメイクなんてしたらお母さんどう思うかな）,（Kalau aku makeup Ibu akan berpikir apa ya）
+game_event_communications400104702168,女子高生,（怒らないとは……思うけど……）,（Kurasa tidak akan marah sih……）
+game_event_communications400104702170,SNS,『#勇気をくれるアルスト』,『#Alstro_memberi_keberanian』
+game_event_communications400104702176,ポップアップ,『お気に入りに追加しました』,『Ditambahkan ke favorit』
+game_event_communications400104702182,アナウンス,『……急停止、申し訳ございません』,"『……berhenti mendadak, mohon maaf』"
+game_event_communications400104702185,アナウンス,『他の線区にて危険を知らせる信号を受信しました』,『Di jalur lain kami menerima sinyal bahaya』
+game_event_communications400104702186,プロデューサー,（えっ……）,（Eh……）
+game_event_communications400104702190,アナウンス,『ただいま詳しい状況を確認中です』,『Saat ini sedang memeriksa situasi detail』
+game_event_communications400104702191,アナウンス,『この場にてしばらく停車いたします』,『Kami akan berhenti di tempat ini sebentar』
+game_event_communications400104702192,プロデューサー,（そ、そんな……）,（B-begitu……）
+game_event_communications400104702195,プロデューサー,（打ち合わせ開始まで、もうそんなに時間がない）,"（Sampai rapat dimulai, sudah tidak banyak waktu）"
+game_event_communications400104702196,プロデューサー,（弱ったな……）,（Gawat ya……）
+game_event_communications400104702197,プロデューサー,（すぐに動いてくれるといいんだけど────）,（Semoga segera bergerak sih────）
+game_event_communications400104702204,プロデューサー,"────本日はありがとうございました
+またよろしくお願いします",────terima kasih untuk hari ini\nmohon bantuannya lagi
+game_event_communications400104702205,テレビ局部長,"ええ、こちらこそ
+アルストロメリアのみなさんにもどうぞよろしくと","Iya, saya juga\nsampaikan salam untuk semua anggota ALSTROEMERIA juga"
+game_event_communications400104702207,テレビ局部長,エレベーターまでお見送りしますよ,Saya antar sampai lift lho
+game_event_communications400104702214,テレビ局部長,"……電車
+もう動いているといいですね",……keretanya\nsemoga sudah bergerak ya
+game_event_communications400104702215,プロデューサー,"ええ……しかし、すみませんでした
+次は遅れないようにいたします","Iya…… namun, maaf\nberikutnya saya akan berusaha tidak terlambat"
+game_event_communications400104702216,テレビ局部長,"お気になさらず！
+……結局、タクシーでいらしたんですか？","Jangan dipikirkan!\n……akhirnya, Anda datang naik taksi ya?"
+game_event_communications400104702217,プロデューサー,いえ、歩きで,"Tidak, berjalan"
+game_event_communications400104702219,プロデューサー,"なんとか駅で下りることはできたのですが、
+道路も混んでいたので無理だなと","Entah bagaimana bisa turun di stasiun sih,\ntapi jalan juga macet jadi kupikir tidak bisa"
+game_event_communications400104702220,テレビ局部長,"はは……！　その腕の振り具合だと、
+歩きというよりは走りだったんじゃないですか","Haha……! Dari ayunan lengan itu,\ndaripada berjalan lebih seperti berlari bukan?"
+game_event_communications400104702222,テレビ局部長,"ああそうだ……
+今度、あらためてご相談しようと思っていたんですが","Ah iya……\nlain kali, saya berpikir ingin berkonsultasi lagi sih"
+game_event_communications400104702223,テレビ局部長,"仕事人に密着するドキュメンタリー番組がありまして
+その出演者を探しているんです",Ada program dokumenter yang mengikuti pekerja\ndan saya mencari penampilnya
+game_event_communications400104702224,テレビ局部長,どうでしょう,Bagaimana?
+game_event_communications400104702225,プロデューサー,"ありがとうございます！
+アルストロメリア……ですか？",Terima kasih banyak!\nALSTROEMERIA…… ya?
+game_event_communications400104702226,テレビ局部長,いえ,Tidak
+game_event_communications400104702228,テレビ局部長,"あなたです
+プロデューサーさん",Anda\nProduser-san
+game_event_communications400104702229,テレビ局部長,あなたにオファーしたいんです,Saya ingin menawarkan ke Anda
+game_event_communications400104702230,プロデューサー,え……,Eh……
+game_event_communications400104702232,テレビ局部長,"あなたは人を輝かせることに長けている
+本当に素晴らしい『プロデューサー』です",Anda pandai membuat orang bersinar\n『Produser』 yang sungguh luar biasa
+game_event_communications400104702233,テレビ局部長,だけど……,Tapi……
+game_event_communications400104702235,テレビ局部長,"いや、だからこそ、
+今のままではもったいない","Tidak, justru karena itu,\nkalau begini saja sayang"
+game_event_communications400104702236,テレビ局部長,あなたも日の当たる場所に出るべきだ,Anda juga harus keluar ke tempat yang kena sinar matahari
+game_event_communications400104702237,プロデューサー,"そんな……恐れ入ります
+滅相もございません…………",Hal seperti itu…… saya sungguh berterima kasih\nsama sekali tidak pantas………………
+game_event_communications400104702238,テレビ局部長,"はは……困らせていますかね
+そういう謙虚なところも素敵だと思っているんですよ",Haha…… apa saya membuat Anda kesulitan ya\nsisi rendah hati seperti itu juga menawan menurut saya lho
+game_event_communications400104702239,テレビ局部長,"あ、それとも……
+おたくのボスがこういうの許しませんかね……？","Ah, atau……\nbos Anda tidak mengizinkan hal seperti ini ya……?"
+game_event_communications400104702241,テレビ局部長,あ、やっと来ましたね,"Ah, akhirnya datang ya"
+game_event_communications400104702244,テレビ局部長,"……雑談が長くなりました
+この件は改めて",……obrolannya jadi panjang\nsoal ini lain kali
+game_event_communications400104702245,プロデューサー,"……はい！
+本日は本当にありがとうございました",……baik!\nHari ini sungguh terima kasih banyak
+game_event_communications400104702248,プロデューサー,それでは──……,Kalau begitu──……
+game_event_communications400104702250,テレビ局部長,これだけは覚えておいてください,Ingat ini saja ya
+game_event_communications400104702252,テレビ局部長,あなたも、脚光を浴びていい,"Anda juga, boleh kena sorotan"
+game_event_communications400104702254,テレビ局部長,主役になれるんだ,Anda bisa jadi pemeran utama
+info,game_event_communications/400104702.json,
+Translator,Ruru,

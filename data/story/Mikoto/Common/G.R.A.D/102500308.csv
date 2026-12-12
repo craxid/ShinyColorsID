@@ -1,0 +1,13 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──今日は、休みにしようか
+帰ってきてからずっと休まずやってきたしさ","──Hari ini, libur yuk
+Sejak pulang terus kerja tanpa istirahat sih"
+1025003080010,美琴,それじゃあ、練習しに行くね,"Kalau begitu, aku pergi latihan ya"
+1025003080020,美琴,"……ダメって、言っても聞けないから
+時間、いくらあっても足りないの","……Walau bilang nggak boleh, nggak akan kudengar sih
+Waktu, berapa pun nggak cukup"
+1025003080030,美琴,"……そのくらいここでは
+時間が過ぎるのが、早いみたい","……Sebegitu di sini
+waktu berlalu, cepat kayaknya"
+info,produce_events/102500308.json,
+Translator,Ruru,

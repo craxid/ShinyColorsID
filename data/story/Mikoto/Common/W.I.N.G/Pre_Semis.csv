@@ -1,0 +1,29 @@
+id,name,text,trans
+6025001010010,美琴,──もう、行かないと,"──Sudah, harus pergi"
+0000000000000,プロデューサー,"ああ
+……そろそろ出番だ","Iya
+……sebentar lagi giliran"
+0000000000000,プロデューサー,"美琴がやってきたこと、
+全部出しきってきてくれ","Yang Mikoto lakukan,
+semuanya keluarkan ya"
+6025001010020,美琴,"……うん
+その為に、練習してきたから","……Iya
+Demi itu, latihan sih"
+0000000000000,プロデューサー,"美琴の実力も、魅力も
+全部をちゃんと評価してもらえるように……","Kemampuan Mikoto dan pesonanya
+semuanya agar dinilai dengan benar……"
+0000000000000,プロデューサー,"まあ、ここまで来たら俺は
+何もしてやれないんだけどな","Ya, sampai sini aku
+nggak bisa melakukan apa-apa sih ya"
+6025001010030,美琴,"……ずっと一緒にやってきたのに
+今更そんなこと言わないでよ","……Terus bareng melakukan padahal
+sekarang jangan bilang begitu lho"
+0000000000000,プロデューサー,え……,Eh……
+6025001010040,美琴,"でも……そうだね
+一緒にステージに立つわけにはいかないから","Tapi…… begitu ya
+Bareng berdiri di panggung nggak bisa sih"
+6025001010050,美琴,"だから、応援してて
+──美琴って、名前を呼んで","Makanya, dukung ya
+──Mikoto, panggil namaku"
+info,produce_events/602500101.json,
+Translator,Pluie,

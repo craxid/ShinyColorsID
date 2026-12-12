@@ -1,0 +1,242 @@
+id,name,text,trans
+4001039070010,真乃,プロデューサーさん……っ,Produser-san……
+0000000000000,プロデューサー,"おう！　乗ってくれ
+ちょっと店長さんに挨拶してくるよ────","Oh! Naik saja.
+Aku mau menyapa manajer toko dulu────"
+4001039070020,にちか,"……
+花屋さん……？　あ────","……
+Toko bunga……? Ah────"
+0000000000000,にちか,"無理に決まってますよ職場体験とか……！
+行くわけないじゃないですか、小学生じゃないし────","Sudah pasti tidak bisa, pengalaman kerja segala……!
+Mana mungkin aku pergi, aku bukan anak SD lagi────"
+4001039070040,真乃,"にちかちゃん、美琴さん……っ
+急に乗せてもらって……すみません……っ","Nichika-chan, Mikoto-san……
+Maaf tiba-tiba ikut naik……"
+4001039070050,にちか,"──！
+あ、はいー……","──!
+Ah, iya……"
+4001039070060,美琴,……詰めようか,"……Kita rapatkan saja, ya."
+4001039070070,にちか,"あっ、ですね
+すみません……どうぞ","Ah, iya.
+Maaf…… silakan."
+4001039070080,真乃,"はい……っ
+よろしくお願いします……","Ya……
+Mohon bantuannya……"
+4001039070090,智代子,"真乃ちゃん、いってらっしゃい！
+──霧子ちゃん、行こっか……！","Mano-chan, hati-hati ya!
+──Kiriko-chan, ayo pergi……!"
+4001039070100,霧子,"うん……！
+お願いします……真乃ちゃん……","Ya……!
+Kami mengandalkanmu…… Mano-chan……"
+4001039070110,真乃,う、うん……気を付けて…………っ,Y-ya…… hati-hati ya…………
+4001039070120,真乃,──すみません……,──Maaf ya……
+4001039070130,にちか,何かあったんですか？,Ada apa?
+4001039070140,真乃,あの……,Anu……
+4001039070150,真乃,"台風で……
+売るお花が……足りなくなって……","Karena topan……
+bunga yang mau dijual…… jadi kurang……"
+4001039070160,智代子,駅前でタクシー乗っちゃうのもアリかな……！？,"Naik taksi di depan stasiun juga bisa, ya……!?"
+4001039070170,霧子,"あ……
+バス……来ない時あるもんね……","Ah……
+Busnya…… kadang tidak datang, kan……"
+4001039070180,霧子,あり……！,Ada……!
+4001039070190,にちか,へー……,Hee……
+4001039070200,にちか,"えっ、もしかして
+その足りない分みんなで買いに行くとかです！？","Eh, jangan-jangan
+kekurangannya mau kalian beli sendiri semuanya!?"
+4001039070210,真乃,……っ,……
+4001039070220,真乃,は、はい……,I-iya……
+4001039070230,摩美々,"──多分足りますケド、予備でもう少しお店あたりますー
+見つかったらすぐ私も出るのでー","──Mungkin cukup sih, tapi buat cadangan aku cari ke toko lain lagi ya-
+Kalau ketemu, aku juga langsung berangkat-"
+0000000000000,生花店スタッフ,"ありがとうございます！
+よろしくお願いします！","Terima kasih banyak!
+Mohon bantuannya!"
+4001039070240,にちか,"うわー……
+大変ですね","Uwaa……
+Berat juga ya."
+4001039070250,美琴,お店ではどうにかならなかったの？,Memangnya toko tidak bisa mengatasinya?
+4001039070260,真乃,"あの、はい……
+お店も台風で、色々被害が出てしまって……","Anu, iya……
+Tokonya juga kena topan dan mengalami berbagai kerusakan……"
+4001039070270,にちか,"結構やばい台風でしたもんねー
+けどそこまでする必要ありますー？","Topannya memang parah banget sih-
+Tapi perlu sampai segitunya?"
+4001039070280,真乃,……え……？,……Eh……?
+4001039070290,智代子,"……っ……
+もうちょっと……だね……！","……Hah……
+Sedikit lagi…… ya……!"
+4001039070300,霧子,"…………っ……
+うん………っ………！","…………Hah……
+Ya………h………!"
+4001039070310,にちか,"え、だって……職場体験ですよね？
+正直、そういうのお店の管理ミスもあると思いますけど……","Eh, soalnya…… ini pengalaman kerja, kan?
+Jujur, menurutku ini juga kesalahan pengelolaan tokonya……"
+4001039070320,真乃,"あ……
+そ、そっか…………","Ah……
+Be-benar juga…………"
+4001039070330,にちか,……だと思いますけどねー,……Menurutku sih begitu-
+4001039070340,真乃,──でも……,──Tapi……
+0000000000000,真乃,ステージと、同じなんだね……っ,Ini sama seperti panggung……
+4001039070360,真乃,"────
+お仕事……だから……","────
+Ini pekerjaan…… jadi……"
+4001039070370,真乃,"お花を、誰かの心に届けるお仕事をしてて……
+だから……","Aku bekerja mengantarkan bunga ke hati seseorang……
+Jadi……"
+4001039070380,真乃,"届けられたらいいな……って
+────ステージみたいに……","Aku berharap bisa mengantarkannya……
+────Seperti di panggung……"
+0000000000000,にちか,……,……
+0000000000000,プロデューサー,"悪い、待たせた
+すぐに行こう","Maaf membuatmu menunggu.
+Ayo segera berangkat."
+0000000000000,プロデューサー,"──真乃、急いでるだろうけど
+先にレッスン場だけ寄らせてもらうな！","──Mano, aku tahu kamu buru-buru, tapi
+izinkan kami mampir ke tempat latihan dulu ya!"
+4001039070400,にちか,……あ────,……Ah────
+4001039070410,真乃,"はい……っ
+急に乗せていただいて、すみません……っ","Ya……
+Maaf tiba-tiba ikut naik……"
+4001039070420,美琴,先にお花屋さんに寄るのでもいいけど,Mampir ke toko bunga dulu juga tidak apa-apa kok.
+4001039070430,美琴,……どう？,……Gimana?
+4001039070440,にちか,あっ,"Ah,"
+4001039070450,にちか,"はい、私も全然……
+レッスン場、まだ空かないですし","Ya, aku juga tidak masalah……
+Tempat latihannya juga belum kosong."
+4001039070460,真乃,"……っ
+あ、あの────","……
+A-anu────"
+4001039070470,美琴,届けてあげるんでしょう？,"Kamu mau mengantarkannya, kan?"
+4001039070480,真乃,────は、はい……っ,────I-iya……
+0000000000000,プロデューサー,"……はは
+うん","……Haha.
+Ya."
+0000000000000,プロデューサー,"ありがとな
+急ごう","Makasih ya.
+Ayo bergegas."
+0000000000000,他店１店員,──はい、どうぞ,"──Ya, silakan."
+4001039070490,智代子,ありがとうございます！,Terima kasih banyak!
+0000000000000,他店１店員,お花、可愛がってあげてくださいねー,Rawat bunganya baik-baik ya-
+4001039070500,智代子,……！,……!
+4001039070510,智代子,"はい！
+任せてください","Ya!
+Serahkan padaku."
+4001039070520,智代子,『ねえ、何を探しているの』,"『Hei, apa yang sedang kamu cari?』"
+4001039070530,智代子,『なぜ探しているの』,『Kenapa kamu mencarinya?』
+0000000000000,他店２店員,"──ごめんなさいね、
+５本しか用意できなくて……","──Maaf ya,
+kami hanya bisa menyiapkan lima tangkai……"
+4001039070540,霧子,"来てもらえて……
+とっても……嬉しいです……","Karena bisa datang……
+aku sangat…… senang……"
+0000000000000,他店２店員,"そう？　おまけってわけじゃないんだけど
+このお花も持っていってちょうだい","Begitu? Ini bukan bonus sih, tapi
+bawa bunga ini juga ya."
+4001039070550,霧子,わ……！,Wah……!
+4001039070560,霧子,『それはそんなに、手に入りにくいもの？』,『Apa itu sesulit itu untuk didapatkan?』
+0000000000000,プロデューサー,──結局、往復付き合ってもらっちゃったな,──Akhirnya kalian menemani bolak-balik juga ya.
+4001039070570,にちか,それは、べつに……,"Itu sih, tidak masalah……"
+4001039070580,美琴,……仕方ないんじゃない,"……Memang tidak bisa dihindari, kan."
+4001039070590,摩美々,"────そうですかぁ
+それじゃー、あるだけお願いします","────Begitu ya-
+Kalau begitu, aku ambil sebanyak yang ada ya."
+4001039070600,摩美々,"予備の分、確保ー
+これから行ってきまぁす","Cadangannya sudah diamankan-
+Aku berangkat sekarang yaa."
+0000000000000,店長,"わぁ……！
+ありがとう摩美々ちゃん！","Waa……!
+Terima kasih, Mamimi-chan!"
+0000000000000,生花店スタッフ,"ありがとうございます……
+すみません、送ったりもできなくて……！","Terima kasih banyak……
+Maaf, aku bahkan tidak bisa mengantarmu……!"
+4001039070610,摩美々,"……や
+他にできること、ないんでー","……Ya.
+Tidak ada hal lain yang bisa kulakukan sih-"
+0000000000000,店長,"こっちもフル稼働で進めておくから
+どうか、よろしくお願いします！","Kami di sini juga akan bergerak penuh,
+jadi mohon bantuannya ya!"
+4001039070620,摩美々,はいー……,Ya-……
+4001039070630,摩美々,"『────自分でも、どうしてそんな探し物に
+付き合おうという気になったのかわからない』","『────Aku sendiri juga tidak tahu kenapa aku jadi mau
+menemani pencarian itu』"
+4001039070631,off,『けれど』,『Namun』
+0000000000000,プロデューサー,"花は……
+ライブ会場に飾る、フラワースタンドになるんだそうだ","Bunganya……
+katanya akan jadi flower stand yang dipajang di venue live."
+4001039070640,にちか,"……
+フラスタに……","……
+Buat flower stand……"
+0000000000000,プロデューサー,"うん
+何かのグループのライブらしくてさ","Ya.
+Katanya untuk live suatu grup."
+0000000000000,プロデューサー,"探してる花は緑……
+今日の復帰する子の、メンバーカラーだ","Bunga yang dicari warnanya hijau……
+Itu warna member anak yang hari ini kembali tampil."
+4001039070650,にちか,………,………
+4001039070660,美琴,……そうなんだ,……Begitu ya.
+0000000000000,智代子,"真乃ちゃん、いってらっしゃい！
+──霧子ちゃん、行こっか……！","Mano-chan, hati-hati ya!
+──Kiriko-chan, ayo pergi……!"
+0000000000000,真乃,"届けられたらいいな……って
+────ステージみたいに……","Aku berharap bisa mengantarkannya……
+────Seperti di panggung……"
+4001039070690,にちか,……────,……────
+4001039070700,美琴,じゃあ……よかったね,Kalau begitu…… syukurlah.
+4001039070710,美琴,"あの子たちが探せば、
+揃いそうだから","Kalau anak-anak itu yang mencari,
+sepertinya semuanya bisa terkumpul."
+4001039070720,にちか,……,……
+0000000000000,プロデューサー,そうだなぁ……ははは,Benar juga ya…… hahaha.
+0000000000000,プロデューサー,"でも、ふたりも
+一緒に手伝ってくれたメンバーだぞ","Tapi kalian berdua juga
+anggota yang ikut membantu, lho."
+4001039070730,にちか,……私は、何もやってないですけど,……Aku tidak melakukan apa-apa kok.
+4001039070740,美琴,……そういうのって、この事務所の流儀？,……Apa itu cara kerja kantor ini?
+0000000000000,プロデューサー,"え？　ああ……
+そうだなぁ……","Eh? Ah……
+Begitu ya……"
+0000000000000,プロデューサー,……事務所っていうか────,……Bukan soal kantornya sih────
+4001039070750,にちか,────あ……,────Ah……
+4001039070760,真乃,"『手伝ってくださって、ありがとうございました
+緑のトルコキキョウです』","『Terima kasih sudah membantu.
+Ini lisianthus hijau』"
+0000000000000,プロデューサー,────あの子たち自身の流儀かな,────Mungkin itu cara anak-anak itu sendiri.
+4001039070770,にちか,……────,……────
+4001039070780,霧子,戻りました……！,Kami kembali……!
+4001039070790,智代子,"戻りました！
+セーフですか……！？","Kami kembali!
+Masih sempat, kan……!?"
+0000000000000,店長,"ありがとう！
+ばっちりセーフ！","Terima kasih!
+Sangat sempat!"
+0000000000000,店長,"今、真乃ちゃんと摩美々ちゃんが
+予備の分に回ってくれてるところ……！","Sekarang Mano-chan dan Mamimi-chan
+sedang mengurus bagian cadangannya……!"
+4001039070800,摩美々,……ありがとうございましたぁ,……Terima kasih banyak yaa.
+4001039070810,真乃,ありがとうございました……っ,Terima kasih banyak……
+0000000000000,にちか,そこまでする必要ありますー？,Perlu sampai segitunya?
+0000000000000,美琴,届けてあげるんでしょう？,"Kamu mau mengantarkannya, kan?"
+4001039070840,真乃,"……っ……はっ……
+…………","……Hah……hah……
+…………"
+0000000000000,店長,お花も、心なんだから,"Bunga juga adalah hati, lho."
+4001039070850,真乃,"……──────
+そういうふうにしたら……","……──────
+Kalau melakukan seperti itu……"
+4001039070860,真乃,"自分が嬉しいっていう、だけかも……
+────","Mungkin hanya karena aku sendiri senang……
+────"
+4001039070870,真乃,──────……,──────……
+0000000000000,off,『そしたら、降ってきたんだ』,"『Lalu, hujan pun turun』"
+0000000000000,off,『あいが』,『Cinta』
+4001039070880,off,"『夏の空から、
+あいが降ってきたんだ』","『Dari langit musim panas,
+cinta turun』"
+0000000000000,生花店スタッフ,"────よし、間に合う！
+いってきます……！","────Oke, sempat!
+Aku berangkat……!"
+4001039070881,摩美々＆霧子＆智代子,いってらっしゃい……！,Hati-hati ya……!
+4001039070890,真乃,ふふ……っ,Fufu……
+info,game_event_communications/400103907.json,
+Translator,Ru Ru,

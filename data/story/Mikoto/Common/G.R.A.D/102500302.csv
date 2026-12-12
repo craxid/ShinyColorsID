@@ -1,0 +1,106 @@
+id,name,text,trans
+1025003020010,美琴,…………,………………
+0000000000000,美琴の母,"美琴が来るなら
+調律、頼んでおけばよかったね","Kalau Mikoto datang
+harusnya minta penyeteman ya"
+1025003020020,美琴,"……ううん
+急だったから、仕方ないよ","……Nggak
+Mendadak sih, nggak apa-apa"
+0000000000000,美琴の母,そう？,Begitu?
+1025003020030,美琴,"……うん
+ちょっと散歩してくるね","……Iya
+Aku jalan-jalan sebentar ya"
+0000000000000,美琴の母,"うん、いってらっしゃい
+気をつけて……何か羽織っていく？","Iya, hati-hati
+Hati-hati ya…… mau pakai sesuatu?"
+1025003020040,美琴,……ううん、大丈夫,"……Nggak, nggak apa-apa"
+1025003020050,美琴,…………,………………
+1025003020060,美琴,────ごほっ……,────Uhuk……
+1025003020070,美琴,…………,………………
+0000000000000,美琴の父,──おかえりなさい、美琴,"──Selamat datang, Mikoto"
+0000000000000,美琴の父,"ずいぶん久しぶりだね
+前にコンサートを見に行った時以来かな","Lama banget ya
+Sejak terakhir nonton konsermu mungkin"
+1025003020080,美琴,"……うん
+そうだね","……Iya
+Begitu ya"
+0000000000000,美琴の母,"具合は大丈夫なの？
+美琴が戻ってくるなんてよっぽどなんでしょう","Keadaanmu nggak apa-apa?
+Mikoto pulang itu pasti ada apa-apa kan"
+1025003020090,美琴,"ううん
+少し咳が出るだけ","Nggak
+Cuma sedikit batuk"
+0000000000000,美琴の母,"そうなの？
+そういえば昔も少し咳を拗らせたことがあったね","Begitu ya?
+Oh iya dulu juga pernah batukmu agak parah ya"
+0000000000000,美琴の母,すごく小さい頃だけど,Waktu masih kecil banget sih
+1025003020100,美琴,……そうだった？,……Begitu ya?
+0000000000000,美琴の母,"うん、寒暖差のせいだって
+しばらくして良くなってからはちっとも出なかったけど","Iya, katanya karena perbedaan suhu
+Sesudah membaik beberapa lama nggak keluar sama sekali sih"
+1025003020110,美琴,"…………
+そうなんだ","………………
+Begitu ya"
+0000000000000,美琴の父,"そういえば美琴は新しい家になってから
+初めて来るんじゃないか？","Oh iya Mikoto sejak rumah baru
+ini pertama kali datang kan?"
+1025003020120,美琴,え……,Eh……
+0000000000000,美琴の母,"そうよ、お家建て替えるって言った時も
+戻ってこなかったから","Betul, waktu bilang rumah dibangun ulang pun
+kamu nggak pulang sih"
+0000000000000,美琴の母,"いくつか荷物も送ったでしょ？
+美琴の部屋を片付けた時に捨てないでって言ってた物","Beberapa barang juga kami kirim kan?
+Barang yang kamu bilang jangan dibuang waktu membereskan kamar Mikoto"
+1025003020130,美琴,"ああ……うん
+そうだったかも","Oh…… iya
+Mungkin begitu"
+0000000000000,美琴の母,"もう……
+綺麗になったから楽しみにしてて","Ampun……
+Sudah jadi bagus jadi nantikan ya"
+1025003020140,美琴,…………,………………
+1025003020150,美琴,"……ピアノは？
+捨てちゃった？","……Pianonya?
+Dibuang?"
+0000000000000,美琴の父,"いや、あるよ……だけどもうずっと使ってないからな
+美琴、使いたかったか？","Nggak, ada kok…… tapi sudah lama nggak dipakai sih
+Mikoto, ingin pakai?"
+1025003020160,美琴,…………どうだろう,………………Gimana ya
+1025003020170,美琴,わかんないや,Nggak tahu deh
+1025003020180,美琴,…………,………………
+1025003020190,美琴,あー……──,Aa……──
+1025003020200,美琴,────ごほっ……,────Uhuk……
+1025003020210,美琴,"…………
+プロデューサー……","………………
+Produser……"
+1025003020220,美琴,──もしもし,──Halo
+0000000000000,プロデューサー,『おう、美琴』,"『Oh, Mikoto』"
+1025003020230,美琴,"……うん
+どうしたの？　プロデューサー","……Iya
+Kenapa? Produser"
+0000000000000,プロデューサー,"『いや……調子、どうかなと思って
+実家のほうでゆっくりできてるか？』","『Nggak…… kupikir keadaanmu gimana
+Di rumah orang tua bisa santai?』"
+1025003020240,美琴,……どうかな,……Gimana ya
+1025003020250,美琴,よくわかんないや,Nggak tahu deh
+0000000000000,プロデューサー,わかんないって……,Nggak tahu itu……
+1025003020260,美琴,"『ここには何もなくて……
+何もすることがなくて』","『Di sini nggak ada apa-apa……
+nggak ada yang bisa dilakukan』"
+1025003020270,美琴,"『時間がゆっくり進んで
+いつまでも終わらないみたいでなんだか怖いの』","『Waktu berjalan lambat
+seperti nggak akan berakhir selamanya, agak menakutkan』"
+0000000000000,プロデューサー,……美琴……,……Mikoto……
+1025003020280,美琴,"昨日できてたことも、
+もしかしたらもうできないかもって","Hal yang kemarin bisa kulakukan pun,
+mungkin sudah nggak bisa lagi"
+1025003020290,美琴,"何もしていない時間がゆっくり過ぎていくのは、
+すごく────……","Waktu nggak melakukan apa-apa berjalan lambat itu,
+sangat────……"
+1025003020300,美琴,ごほっ……,Uhuk……
+0000000000000,プロデューサー,"『……！
+美琴、大丈夫か……！？』","『……!
+Mikoto, nggak apa-apa……!?』"
+1025003020310,美琴,…………全然,………………Sama sekali
+1025003020320,美琴,────大丈夫じゃないみたい,────Kayaknya nggak baik-baik saja
+info,produce_events/102500302.json,
+Translator,Ruru,
