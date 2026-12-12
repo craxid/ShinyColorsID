@@ -1,0 +1,78 @@
+id,name,text,trans
+3028008020010,はるき,オーナーさん、こんにちは……,"Owner-san, halo……"
+0000000000000,オーナー,"あ……
+郁田さん、こんにちは……！","Ah……
+Ikuta-san, halo……！"
+0000000000000,オーナー,もしかして、お買い物に来てくれたんですか？,"Jangan-jangan, kamu datang belanja?"
+3028008020020,はるき,"はい……！
+ちょっと店内、見させてもらってもいいですか？","Iya……！
+Bolehkah aku melihat-lihat dalam toko sebentar?"
+0000000000000,オーナー,"あはは……見るだけでも全然OKですよ
+ゆっくりしていってくださいね","Ahaha…… hanya melihat pun sama sekali OK, lho
+Silakan santai, ya"
+3028008020030,はるき,ありがとうございます……！,Terima kasih……！
+3028008020040,はるき,…………,…………
+3028008020050,はるき,……ここの商品、すごく充実してるかも,"……Produk di sini, mungkin sangat lengkap"
+3028008020060,はるき,今まで知らなかったの、もったいなかったなぁ,"Selama ini tidak tahu, sayang sekali, ya"
+3028008020070,はるき,…………,…………
+3028008020080,off,次は何を書こうかな,"Berikutnya menulis apa, ya"
+3028008020090,off,何を描きたいのかな……,"Apa yang ingin kugambar, ya……"
+3028008020100,off,"──今のわたしだから表現できるものを
+ひとつずつ、積み重ねていきたい","──Hal yang hanya bisa diekspresikan diriku sekarang
+aku ingin menumpuknya satu per satu"
+3028008020110,はるき,あ……,Ah……
+0000000000000,ナレーション,"──たくさんの声にお応えして
+『NEXT.２８３』拡大上映決定！","──Menjawab banyak suara
+『NEXT.283』 pemutaran diperluas diputuskan!"
+0000000000000,ナレーション,彼女たちは……これからも輝き続ける──,Mereka…… mulai sekarang pun terus bersinar──
+3028008020120,はるき,…………,…………
+3028008020130,はるき,……？,……？
+3028008020140,はるき,あれ？　雛菜ちゃん……？,Eh? Hinana-chan……？
+3028008020150,雛菜,……,……
+3028008020160,雛菜,あ、こんばんは～,"Ah, selamat malam～"
+3028008020170,はるき,こんばんは……！,Selamat malam……！
+3028008020180,はるき,"……もしかして、
+今流れてる、予告撮ってたの？","……Jangan-jangan,
+yang sekarang mengalir, kamu merekam trailer-nya?"
+3028008020190,雛菜,"はい～
+予告に使われてる雛菜、すっごくかわいいから","Iya～
+Hinana yang dipakai di trailer, sangat imut, jadi"
+3028008020200,雛菜,撮っておきたいな～って思って,Aku berpikir ingin merekamnya～
+3028008020210,はるき,わぁ、いいね～,"Waa, bagus, ya～"
+3028008020220,はるき,"あ、もしよかったら──
+写真、撮ろうか？","Ah, kalau boleh──
+foto, mau kuambilkan?"
+3028008020230,はるき,"予告をバックに今の雛菜ちゃんを撮る、
+っていうのもいいかも……！","Mengambil Hinana sekarang dengan trailer sebagai latar,
+itu juga mungkin bagus……！"
+3028008020240,雛菜,"あは～
+ありがとうございます～","Aha～
+Terima kasih～"
+3028008020250,雛菜,でも、大丈夫です,"Tapi, tidak apa-apa"
+3028008020260,雛菜,撮ってもたぶん、わからないから,"Meski diambil mungkin, tidak akan paham, jadi"
+3028008020270,はるき,？,?
+3028008020280,雛菜,あの……,Itu……
+3028008020290,雛菜,"雛菜、ちょっとわからないことあって
+聞いてもいいですか～？","Hinana, ada hal yang sedikit tidak kupahami
+bolehkah bertanya～？"
+3028008020300,はるき,うん、もちろんいいよ,"Iya, tentu saja boleh"
+3028008020310,雛菜,あの中にいる雛菜と、今ここにいる雛菜,Hinana yang ada di dalam itu dan Hinana yang sekarang ada di sini
+3028008020320,雛菜,どっちがかわいいと思いますか？,Mana yang menurutmu lebih imut?
+3028008020330,はるき,え……,Eh……
+3028008020340,はるき,──う～ん……,──Hmm……
+3028008020350,はるき,難しいなぁ……,"Sulit, ya……"
+3028008020360,はるき,えー……どっちだろう……,"Eeh…… yang mana, ya……"
+3028008020370,雛菜,あは～,Aha～
+3028008020380,はるき,選べない、かなぁ…,"Tidak bisa memilih, mungkin…"
+3028008020390,はるき,だって、どっちもすごく可愛いから……！,"Karena, keduanya sangat imut……！"
+3028008020400,雛菜,……,……
+3028008020410,雛菜,そうですよね～,"Benar juga, ya～"
+3028008020420,雛菜,"今の雛菜も
+あの中の雛菜も","Hinana sekarang juga
+Hinana di dalam itu juga"
+3028008020430,雛菜,……これからの雛菜も,……Hinana mulai sekarang juga
+3028008020440,雛菜,全部かわいい～！,Semuanya imut～！
+3028008020450,はるき,ふふふ……,Fufufu……
+3028008020460,はるき,うん、可愛い！,"Iya, imut!"
+info,produce_events/302800802.json,
+Translator,kotonekotoP,

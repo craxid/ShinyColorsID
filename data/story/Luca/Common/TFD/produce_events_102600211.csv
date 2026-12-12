@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,撮影、お疲れ様,"Pemotretan, terima kasih atas kerja kerasnya"
+1026002010010,ルカ,…………,…………
+0000000000000,プロデューサー,さっき、次のイベントへのオファーの連絡があった,"Tadi, ada kontak tawaran event berikutnya"
+0000000000000,プロデューサー,"ルカと羽那とはるき……
+コメティックへのオファーだ────","Luca dan Hana dan Haruki……
+tawaran untuk CoMETIK────"
+1026002010020,ルカ,だからなんだよ,Lalu kenapa
+1026002010030,ルカ,"この前は
+しかたなく出ただけ","Tempo hari
+aku hanya terpaksa tampil"
+1026002010040,ルカ,続けるなんて言ってねぇ,Aku tidak bilang akan melanjutkan
+0000000000000,プロデューサー,"……ユニットは仮結成だけど
+でも、もう少しだけ、付き合ってもらいたいんだ……","……Unitnya pembentukan sementara, tapi
+tapi, aku ingin kamu menemani sedikit lagi……"
+1026002010050,ルカ,…………,…………
+0000000000000,プロデューサー,"ルカと一緒にできることになれば
+羽那もはるきも、きっと喜ぶと思う","Kalau bisa bersama Luca
+Hana dan Haruki pun, pasti senang, kurasa"
+1026002010060,ルカ,"そっちの都合だろ
+……私はどうでもいい────","Itu urusan kalian, kan
+……Aku tidak peduli────"
+0000000000000,プロデューサー,"それでもふたりは、
+ルカに期待してくれると思う────","Meski begitu mereka berdua,
+kurasa berharap padamu────"
+1026002010090,ルカ,…………,…………
+0000000000000,プロデューサー,ルカ……頼む──────……,Luca…… tolong──────……
+1026002010100,ルカ,…………,…………
+0000000000000,プロデューサー,あ──────……,Ah──────……
+1026002010110,ルカ,……？,……？
+0000000000000,プロデューサー,"そこ……
+砂浜に絵が……","Di sana……
+di pantai berpasir ada gambar……"
+0000000000000,プロデューサー,誰かが、描いたのかな──────……,"Seseorang, menggambarnya, ya──────……"
+0000000000000,ルカ,…………,…………
+info,produce_events/102600211.json,
+Translator,Burbur,

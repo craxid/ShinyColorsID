@@ -1,0 +1,31 @@
+id,name,text,trans
+1027001001510010,羽那,"プロデューサーって、
+お休みの日はいつも何してるの？","Produser,
+di hari libur biasanya ngapain?"
+0000000000000000,プロデューサー,"えっ、俺か？
+……羽那、そんなこと知りたいのか？","Eh, aku?
+……Hana mau tahu hal begitu?"
+1027001001510020,羽那,"ふふっ、うん
+だって気になるんだもん","Fufu, iya
+Soalnya aku penasaran"
+0000000000000000,プロデューサー,そうだな……,Iya ya……
+select,,ゆっくりしてるよ,Aku santai-santai saja
+select,,…………,…………
+select,,寝てるかな,Tidur kali ya
+1027001001510030,羽那,そうなんだーっ,Gitu yaa
+1027001001510040,羽那,"……じゃあ、あたしが休みの日に誘ったら
+会ってくれたりする？","……Kalau gitu, kalau aku mengajakmu di hari libur,
+kamu mau ketemu nggak?"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1027001001510050,羽那,……あはっ,……Ahak
+1027001001510060,羽那,"なんかプロデューサー、
+休みの日も仕事してそうだねーっ","Kayaknya Produser
+di hari libur juga kerja yaa"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1027001001510070,羽那,そっかー,Gitu yaa
+1027001001510080,羽那,"プロデューサー、
+いつもすっごく働いてるもんね","Produser
+selalu kerja keras banget sih ya"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102700100151.json,
+Translator,Burbur,

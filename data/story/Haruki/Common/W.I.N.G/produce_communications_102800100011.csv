@@ -1,0 +1,35 @@
+id,name,text,trans
+1028001000110010,はるき,ふ～……,Huu~……
+0000000000000000,プロデューサー,はるき、眠そうだな,"Haruki, kamu kelihatan ngantuk ya"
+1028001000110020,はるき,"ごめんなさい……
+しゃんとしないとですね～","Maaf……
+Aku harus tegas ya~"
+0000000000000000,プロデューサー,"はは、気にしなくていいぞ
+でもそうだな……","Haha, nggak usah dipikirkan lho
+Tapi iya ya……"
+select,,昼寝でもするか？,Tidur siang yuk?
+select,,"コーヒーでも
+飲むか？","Minum kopi
+yuk?"
+select,,"軽くランニングとか
+どうだ？","Lari ringan
+gimana?"
+1028001000110030,はるき,"ふふふっ
+来たばかりですよ～","Fufufu
+Aku baru datang lho~"
+1028001000110040,はるき,"でも、笑ったら
+目が覚めたかも……！","Tapi kalau tertawa
+mataku terbangun kali ya……!"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1028001000110050,はるき,"実は……
+もう飲んだんです","Sebenarnya……
+aku sudah minum"
+1028001000110060,はるき,効き目がいまいちみたい……？,Khasiatnya kurang ya……?
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1028001000110070,はるき,走る……今からですか？,Lari…… mulai sekarang?
+1028001000110080,はるき,"確かに
+体力は……つけた方がいいですよね","Memang
+stamina…… sebaiknya ditambah ya"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102800100011.json,
+Translator,Burbur,

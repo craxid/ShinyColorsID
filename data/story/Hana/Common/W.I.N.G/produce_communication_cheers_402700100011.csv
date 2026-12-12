@@ -1,0 +1,27 @@
+id,name,text,trans
+4027001000110010,羽那,"わーっ、すごいね
+アイドルがいっぱい──！","Waaah, hebat ya
+Idolnya banyak banget──!"
+0000000000000000,プロデューサー,"（たしかに、たくさんのアイドルが
+集まってるよな……）","(Memang, banyak idol
+yang berkumpul ya……)"
+select,,"俺は羽那だけを
+応援してるからな","Aku cuma mendukung
+Hana lho"
+select,,"羽那が一番
+輝いてるよ","Hana yang paling
+bersinar lho"
+select,,羽那もアイドルだぞ,Hana juga idol lho
+4027001000110020,羽那,"ふふっ、そうだよね
+ありがとう──！","Fufu, iya ya
+Makasih──!"
+0000000000000000,プロデューサー,"（さらに表情が明るくなったな
+よかった……！）","(Ekspresinya makin cerah
+Syukurlah……!)"
+4027001000110030,羽那,あはっ、何それー,"Ahak, apa itu"
+0000000000000000,プロデューサー,（あれ、冗談に思われちゃったか……？）,"(Lho, dianggap bercanda ya……?)"
+4027001000110040,羽那,うん、わかってるよ？,"Iya, aku tahu kok?"
+0000000000000000,プロデューサー,"（……当たり前のことを
+言っちゃったな……）",(……Aku bilang hal yang sudah jelas ya……)
+info,produce_communication_cheers/402700100011.json,
+Translator,Burbur,

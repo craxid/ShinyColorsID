@@ -1,0 +1,43 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,"Kamu, bagaimana pendapatmu soal idol yang kamu tangani?"
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","……Memang kami kalah sih,
+tapi menurut saya dialah idol terbaik"
+6902001070020,社長,……！　そうか……,……! Begitu ya……
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね","Fufu
+Kata yang ingin didengar Presiden keluar persis ya"
+6901001070020,はづき,"もし違う言葉が出てきたら、
+説教してやるって言って聞かなかったのに","Kalau kata lain yang keluar,
+dia bilang mau menceramahi Anda dan nggak mau dengar padahal"
+6902001070030,社長,"……うるさいぞ。とにかく、
+そういうことなら私から言うことはない","……Berisik. Pokoknya,
+kalau begitu tidak ada yang perlu kukatakan"
+6902001070040,社長,"さあ、早くその最高のアイドルに
+会いに行ってこい","Nah, cepat pergi temui
+idol terbaik itu"
+0000000000000,プロデューサー,……はい！,……Baik!
+0000000000000,プロデューサー,"…………羽那
+アイドルになったこと──後悔とか、しないでほしい","…………Hana
+Jadi idol── aku mau kamu jangan menyesal"
+6027001070010,羽那,えーっ、なんで？,"Eeeh, kenapa?"
+6027001070020,羽那,"あたしは、アイドルになれてよかったなーって思ってるよ
+──いつでも","Aku merasa syukur bisa jadi idol lho
+──Kapan pun"
+0000000000000,プロデューサー,"……！
+────っ……","……!
+────……"
+6027001070030,羽那,えっ、プロデューサーって泣くんだ──！,"Eh, Produser bisa menangis ya──!"
+6027001070040,羽那,……大丈夫？,……Nggak apa-apa?
+0000000000000,プロデューサー,"──す、すまん！　みっともないところ、見せちゃって……
+……なんだか、いろんな感情が出てきたからさ","──M-maaf! Aku menunjukkan sisi memalukan……
+……Entah kenapa, berbagai emosi keluar"
+0000000000000,プロデューサー,"思ってた結果にならなくて、弱気になってたみたいだ
+ごめんな","Hasilnya nggak seperti yang kupikirkan, aku jadi lemah ya
+Maaf ya"
+0000000000000,プロデューサー,"──羽那
+ここからまた、一緒にもっと大きなステージを目指そう","──Hana
+Dari sini, kita targetkan panggung yang lebih besar bareng lagi yuk"
+6027001070050,羽那,うんっ,Iya dong
+info,produce_events/602700107.json,
+Translator,Burbur,

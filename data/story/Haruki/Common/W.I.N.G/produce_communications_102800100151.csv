@@ -1,0 +1,29 @@
+id,name,text,trans
+0000000000000000,プロデューサー,"……ん？
+どうした、はるき？","……Hmm?
+Kenapa, Haruki?"
+1028001001510010,はるき,先生、今日の絵日記です,"Sensei, ini diary bergambar hari ini"
+1028001001510020,はるき,講評お願いします……！,Mohon kritiknya……!
+0000000000000000,プロデューサー,ははっ、どれどれ……,"Hahak, mana mana……"
+select,,"よし、
+返事を描こう","Oke,
+kita gambar balasannya yuk"
+select,,可愛く描けてるな,Gambarnya lucu ya
+select,,特にここがいいな,Bagian ini khususnya bagus ya
+1028001001510030,はるき,"……わ、プロデューサーさんの絵
+可愛いですねぇ","……Wah, gambar Produser-san
+lucu yaa"
+1028001001510040,はるき,"わたしのノート……
+えへへ……","Buku catatanku……
+ehehe……"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1028001001510050,はるき,えへへ、そうですか……？,"Ehehe, gitu ya……?"
+1028001001510060,はるき,がんばりました……！,Aku berusaha……!
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1028001001510070,はるき,なるほど……！,Oh begitu……!
+1028001001510080,はるき,"プロデューサーさんはこういうところを
+見てるんですねぇ……","Produser-san melihat
+bagian begini yaa……"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102800100151.json,
+Translator,Burbur,

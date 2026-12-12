@@ -1,0 +1,25 @@
+id,name,text,trans
+1027001000910010,羽那,"プロデューサー、
+あたしをスカウトしてくれた時みたいに──","Produser,
+seperti waktu kamu merekrutku──"
+1027001000910020,羽那,いつかまた岡山に来てくれる？,suatu hari kamu mau datang lagi ke Okayama?
+0000000000000000,プロデューサー,岡山か……！,Okayama ya……!
+0000000000000000,プロデューサー,"そうだな、
+何か機会があればいいんだが……","Iya ya,
+semoga ada kesempatan sih……"
+select,,やっぱりライブかな,Kayaknya live ya
+select,,ご挨拶とか,Salam-salaman gitu
+select,,今はまだ難しいけどな,Sekarang masih susah sih
+1027001000910030,羽那,それなら、コメティックで全国ツアーかな？,"Kalau begitu, tur nasional bareng CoMETIK kali ya?"
+1027001000910040,羽那,ふふっ、すごそう──！,"Fufu, kayaknya hebat──!"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1027001000910050,羽那,あはっ、家庭訪問みたいな？,"Ahak, kayak kunjungan ke rumah?"
+1027001000910060,羽那,……それとも、もっと違う感じで？,"……Atau, dengan nuansa yang lebih beda?"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1027001000910070,羽那,……そうだよね,……Iya ya
+1027001000910080,羽那,"いつか岡山でもお仕事ができるように
+頑張らなきゃなーっ","Aku harus berusaha biar suatu hari
+bisa kerja di Okayama juga yaa"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102700100091.json,
+Translator,Burbur,

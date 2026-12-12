@@ -1,0 +1,49 @@
+id,name,text,trans
+0000000000000,プロデューサー,"はるき、おめでとう
+一次審査通過したよ","Haruki, selamat
+Kamu lolos seleksi pertama"
+7028001010010,はるき,"……！
+ほんとですか……！　よかったぁ……","……！
+Benarkah……！ Syukurlah……"
+7028001010020,はるき,"ふう……
+ほっとしたらなんだか力が……","Fuu……
+Setelah lega, entah kenapa tenagaku……"
+0000000000000,プロデューサー,大丈夫か？,Kamu tidak apa-apa?
+7028001010030,はるき,"はい……
+結果を聞くのも緊張しちゃって","Iya……
+Mendengar hasilnya pun membuatku gugup"
+7028001010040,はるき,"アイドルをしてたら……こういうことを
+何度も何度もやっていくんですよね","Kalau jadi idol…… hal seperti ini
+akan dilakukan berkali-kali, ya"
+0000000000000,プロデューサー,ああ……,Iya……
+7028001010050,はるき,"……実は、一次審査すら通るのか
+不安だったんです","……Sebenarnya, aku cemas apa aku bisa
+lolos seleksi pertama saja"
+7028001010060,はるき,"自分が、やってきたことが
+よかったのかわからなくて……","Aku tidak tahu apakah yang kulakukan
+sudah benar……"
+7028001010070,はるき,"それというのも、まだまだ自分の中に
+自信が持てるような根拠がないからなんだろうなぁって","Itu karena di dalam diriku masih belum ada
+dasar untuk merasa percaya diri, mungkin"
+0000000000000,プロデューサー,はるき……,Haruki……
+7028001010080,はるき,ちょっと、焦りすぎだって自分でもわかってるんですけど,"Aku sendiri tahu aku agak terlalu terburu-buru, tapi"
+0000000000000,プロデューサー,"──俺はもともと
+はるきは大丈夫だって思ってたよ","──Aku sejak awal
+berpikir Haruki akan baik-baik saja"
+7028001010090,はるき,……！,……！
+0000000000000,プロデューサー,すごく一生懸命やってくれてたからな,Karena kamu melakukannya dengan sangat sungguh-sungguh
+0000000000000,プロデューサー,"というか、はるきがそんなふうに思ってたのに
+気付かなかったなんて……","Atau lebih tepatnya, aku tidak menyadari
+Haruki berpikir seperti itu……"
+0000000000000,プロデューサー,なんだか申し訳ないな,Entah kenapa aku merasa bersalah
+7028001010100,はるき,えぇ……そんな……,Eh…… tidak usah begitu……
+7028001010110,はるき,"プロデューサーさんがいないとわたし、
+ここまで来れませんでしたから……！","Tanpa Produser-san, aku
+tidak bisa sampai ke sini……！"
+7028001010111,はるき＆プロデューサー,……あははっ,……Ahaha
+7028001010120,はるき,せっかく通過したのに反省会みたいになっちゃいましたねぇ,"Padahal baru lolos, malah jadi seperti rapat evaluasi, ya"
+0000000000000,プロデューサー,ははっ、そうだな,"Haha, benar juga"
+7028001010130,はるき,どこまで行けるかわからないですけど──,"Aku tidak tahu bisa sampai sejauh mana, tapi──"
+7028001010140,はるき,これからもよろしくお願いしますね、プロデューサーさん,"Mulai sekarang pun mohon bantuannya, ya, Produser-san"
+info,produce_events/702800101.json,
+Translator,Burbur,

@@ -1,0 +1,30 @@
+id,name,text,trans
+4027001000220010,羽那,……はぁ、緊張するーっ,"……Haa, tegang banget"
+0000000000000000,プロデューサー,"（羽那、さすがに
+表情が硬くなってるな……）","(Hana, memang
+ekspresimu jadi kaku ya……)"
+select,,"羽那は笑顔が
+一番素敵だぞ","Senyum Hana yang
+paling indah lho"
+select,,……期待してるぞ！,……Aku menantikannya lho!
+select,,"緊張も
+楽しんでいこう","Ketegangannya juga
+kita nikmati yuk"
+4027001000220020,羽那,"え──！
+……もーっ、突然何ーっ……？","Eh──!
+……Iiih, tiba-tiba apa sih……?"
+0000000000000000,プロデューサー,"（はは……
+少しは緊張も、ほぐせたかな）","(Haha……
+Ketegangannya sedikit reda nggak ya)"
+4027001000220030,羽那,あはっ、プレッシャーかけられたーっ,"Ahak, aku ditekan nih"
+0000000000000000,プロデューサー,"（あれ……
+そんなつもりじゃなかったんだが……）","(Lho……
+Padahal bukan maksudku begitu……)"
+4027001000220040,羽那,"えーと……
+どうやって？","Hmm……
+Gimana caranya?"
+0000000000000000,プロデューサー,"（うっ……
+曖昧なアドバイスをしちゃったか……）","(Uh……
+Aku kasih saran yang ambigu ya……)"
+info,produce_communication_cheers/402700100022.json,
+Translator,Burbur,

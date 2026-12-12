@@ -1,0 +1,89 @@
+id,name,text,trans
+0000000000000,off,──線で描かないこと,──Jangan menggambar dengan garis
+0000000000000,アートスクール講師,"よく見て
+この像……首も頬も、線なんてないでしょ、全部","Lihat baik-baik
+Patung ini…… leher dan pipi, nggak ada garis kan, semuanya"
+0000000000000,アートスクール講師,"光があって、影があるから見える──
+そこのところ、もっと意識してやってみて","Karena ada cahaya, ada bayangan, jadi terlihat──
+Bagian itu, coba lebih sadari ya"
+1028003010010,はるき,…………はい,…………Baik
+0000000000000,アートスクール講師,じゃあ、次の人──,"Kalau begitu, orang berikutnya──"
+0000000000000,ボイストレーナー,──また遅れたね,──Kamu terlambat lagi ya
+1028003010020,はるき,す、すみません……,M-maaf……
+0000000000000,ボイストレーナー,"あやまってもね……
+ステージの上じゃ、言い訳できないよ？","Walau minta maaf……
+di atas panggung, nggak bisa beralasan lho?"
+1028003010030,はるき,…………,…………
+0000000000000,ボイストレーナー,"感情に流されないで
+もっと音を聞いて","Jangan terbawa emosi
+Dengarkan bunyinya lebih banyak"
+1028003010040,はるき,…………,…………
+1028003010050,はるき,絵だったら……,Kalau lukisan……
+1028003010060,はるき,"……？
+知らない番号……","……?
+Nomor nggak dikenal……"
+1028003010070,はるき,もしもし……？,Halo……?
+1028003010080,はるき,"えっ……はい……わたし、です……
+そうです……","Eh…… iya…… saya……
+Benar……"
+1028003010090,はるき,"……！
+あ、よく通ってた美術館の────わぁ……","……!
+Ah, museum seni yang dulu sering kudatangi──── wah……"
+1028003010100,はるき,"家族に聞いたんですね……！
+いえ、大丈夫です……！","Kamu tanya ke keluargaku ya……!
+Nggak, nggak apa-apa kok……!"
+0000000000000,美術館スタッフ,"はるきちゃん、だっけ
+絵、とっても上手なのね？","Haruki-chan ya
+Lukisanmu bagus banget ya?"
+1028003010110,はるき,"…………そのせつは本当にお世話になりました
+あの、どうしたんですか……？","…………Waktu itu terima kasih banyak atas bantuannya
+Hmm, ada apa ya……?"
+1028003010120,はるき,え……！,Eh……!
+1028003010130,はるき,────……,────……
+1028003010140,off,『線で描かないこと』,"""Jangan menggambar dengan garis"""
+1028003010150,off,『感情に流されちゃだめ』,"""Jangan terbawa emosi"""
+1028003010160,はるき,…………,…………
+0000000000000,美術館館長,"今度、企画展をするのですが地元のスターの郁田さんに
+協力していただけないかと思って──","Kali ini kami mengadakan pameran khusus, saya pikir apa bintang lokal Ikuta-san
+bisa bekerja sama──"
+1028003010170,はるき,"わ、ありがとうございます
+ぜひ……！","Wah, terima kasih banyak
+Tentu……!"
+1028003010180,はるき,"あ、でも……
+わたしの一存では決められなくて……","Ah, tapi……
+aku nggak bisa memutuskan sendiri……"
+1028003010190,はるき,"はい、事務所のほうに
+連絡していただけると助かります──","Iya, kalau Anda menghubungi
+kantor, itu membantu──"
+0000000000000,プロデューサー,はるき、お疲れ様,"Haruki, kerja bagus"
+1028003010200,はるき,"プロデューサーさん……！
+いたんですね……！","Produser-san……!
+Kamu ada ya……!"
+0000000000000,プロデューサー,すまん、ちょっと別室で作業してて,"Maaf, aku lagi kerja di ruangan lain"
+0000000000000,プロデューサー,"それより、すごいぞはるき！
+いくつか出演のオファーいただいたぞ","Lebih dari itu, hebat lho Haruki!
+Kita dapat beberapa tawaran tampil lho"
+0000000000000,プロデューサー,"トーク番組と、街ぶらロケと、音楽番組と
+あと、インタビューと──","Acara bincang-bincang, liputan jalan-jalan kota, acara musik,
+terus wawancara dan──"
+1028003010210,はるき,"……！
+すごいですねぇ、そんなに…………","……!
+Hebat yaa, sebanyak itu…………"
+1028003010220,はるき,でも……,Tapi……
+0000000000000,プロデューサー,──『G.R.A.D.』のことか？,"──Soal ""G.R.A.D."" ya?"
+1028003010230,はるき,"張り切ってアートスクールの集中講座入れたのは
+失敗でしたかねぇ","Semangat memasukkan kursus intensif sekolah seni
+itu kegagalan kali yaa"
+0000000000000,プロデューサー,"失敗なんて……！
+絵の勉強ははるきにとって大事なことだろ？","Kegagalan apaan……!
+Belajar lukisan itu penting buat Haruki kan?"
+0000000000000,プロデューサー,"こんなにオファーをいただくのは予想外だったけど──
+きっと『G.R.A.D.』にいいはずみになるよ","Dapat tawaran sebanyak ini di luar dugaan sih──
+pasti jadi dorongan bagus buat ""G.R.A.D."" lho"
+1028003010240,はるき,……そうですね,……Iya ya
+0000000000000,プロデューサー,"ちょっと大変かもしれないけど
+ひとつひとつ準備してやっていけば大丈夫だから","Mungkin agak berat sih
+tapi kalau disiapkan dan dilakukan satu per satu, nggak apa-apa kok"
+1028003010250,はるき,はい……！,Iya……!
+info,produce_events/102800301.json,
+Translator,Burbur,

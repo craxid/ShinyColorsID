@@ -1,0 +1,38 @@
+id,name,text,trans
+1027001001010010,羽那,"プロデューサー、
+この辺でおすすめの散歩コースとかってある？","Produser,
+di sekitar sini ada rute jalan-jalan yang kamu rekomendasikan nggak?"
+1027001001010020,羽那,"あたし、お休みの日に
+いろんなところを歩いてるから","Di hari libur
+aku jalan ke berbagai tempat"
+1027001001010030,羽那,プロデューサーの話も聞けたらなーって思って──！,"Jadi kupikir aku mau dengar
+cerita Produser juga──!"
+0000000000000000,プロデューサー,散歩コースか……,Rute jalan-jalan ya……
+select,,"今度一緒に
+歩いてみるか？","Kapan-kapan kita
+jalan bareng yuk?"
+select,,"えーと……
+うーん……","Hmm……
+Hmm……"
+select,,"近くの公園の隣の
+道を渡って……","Seberang jalan di sebelah
+taman dekat sini……"
+1027001001010040,羽那,"──あ
+……ふふっ","──Ah
+……Fufu"
+1027001001010050,羽那,"もーっ
+あたしから誘おうと思ってたのに──！","Iiih
+Padahal aku yang mau mengajak──!"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1027001001010060,羽那,"あはっ、ごめん
+すっごく考えてもらっちゃった","Ahak, maaf
+Aku bikin kamu mikir banget ya"
+1027001001010070,羽那,特になかったら大丈夫だよ？,"Kalau nggak ada yang khusus, nggak apa-apa kok?"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1027001001010080,羽那,あはっ、全然わかんない,"Ahak, aku sama sekali nggak paham"
+1027001001010090,羽那,"でも、ありがとう
+今度探してみるねー","Tapi makasih
+Kapan-kapan aku coba cari ya"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102700100101.json,
+Translator,Burbur,

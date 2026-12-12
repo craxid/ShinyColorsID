@@ -1,0 +1,27 @@
+id,name,text,trans
+4901034280010,はるき,"『プロデューサーさん、今そっちに向かってます……！
+今、公衆電話のあたりを過ぎました……！』","""Produser-san, aku lagi menuju ke sana……!
+Barusan lewat dekat telepon umum……!"""
+0000000000000,プロデューサー,"了解。事務所で待ってるよ
+それじゃ、気を付けて……","Paham. Aku tunggu di kantor ya
+Kalau begitu, hati-hati……"
+4901034280020,はるき,"『あっ、えっと……！
+夜道で怖いので、話したままで……！』","""Ah, hmm……!
+Jalan malam menakutkan, jadi tetap ngobrol ya……!"""
+4901034280030,はるき,"『──プロデューサーさん、窓からのぞいてください
+わたしもうすぐ着きますから』","""──Produser-san, intip dari jendela ya
+Aku sebentar lagi sampai kok"""
+0000000000000,プロデューサー,おう、わかった,"Oh, paham"
+0000000000000,プロデューサー,おーい……,Hei……
+0000000000000,プロデューサー,"…………
+いない、よな？","…………
+Nggak ada, kan?"
+4901034280040,はるき,"『いえ、います！
+プロデューサーさんの後ろに……！』","""Nggak, ada!
+Di belakang Produser-san……!"""
+0000000000000,プロデューサー,わぁっ！,Waaah!
+4901034280050,はるき,"ふふふっ
+メリーさんなはるきでした～！！","Fufufu
+Ini Haruki Mary-san~!!"
+info,mypage_communications/490103428.json,
+Translator,Burbur,

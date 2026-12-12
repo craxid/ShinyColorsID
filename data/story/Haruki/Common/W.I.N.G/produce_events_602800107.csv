@@ -1,0 +1,45 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,"Kamu, bagaimana pendapatmu tentang idol yang kamu tangani?"
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","……Memang kami kalah, tapi
+saya pikir dialah idol terbaik"
+6902001070020,社長,……！　そうか……,……！ Begitu……
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね","Fufu
+Kata-kata yang ingin didengar Shachou, keluar persis seperti itu, ya"
+6901001070020,はづき,"もし違う言葉が出てきたら、
+説教してやるって言って聞かなかったのに","Kalau keluar kata-kata lain,
+dia bilang akan menceramahimu dan tidak mau mendengarkan yang lain"
+6902001070030,社長,"……うるさいぞ。とにかく、
+そういうことなら私から言うことはない","……Berisik. Pokoknya,
+kalau begitu, tidak ada yang perlu kukatakan"
+6902001070040,社長,"さあ、早くその最高のアイドルに
+会いに行ってこい","Ayo, cepat pergi temui
+idol terbaik itu"
+0000000000000,プロデューサー,……はい！,……Baik!
+0000000000000,プロデューサー,"はるき！
+やっぱりここにいた","Haruki!
+Ternyata kamu di sini"
+6028001070010,はるき,"プロデューサーさん……！
+どうしてここに……","Produser-san……！
+Kenapa di sini……"
+0000000000000,プロデューサー,"はるきは、気持ちを落ち着けたい時
+外の空気を吸うことが多いから……","Haruki, saat ingin menenangkan perasaan
+sering menghirup udara luar, jadi……"
+6028001070020,はるき,"ふふっ……
+そうなんです","Fufu……
+Benar sekali"
+6028001070030,はるき,"────わたし……狭いところがちょっと苦手で
+とくに、悲しいことがあった時は","────Aku…… agak tidak suka tempat sempit
+terutama, saat ada hal menyedihkan"
+6028001070040,はるき,"でも、こんなふうに広い場所にいられたら
+悪いこと考えなくてもすむような気がして","Tapi, kalau bisa berada di tempat luas seperti ini
+rasanya aku tidak perlu memikirkan hal buruk"
+0000000000000,プロデューサー,はるきは──そうやってずっと戦ってきたんだな,"Haruki── begitu caramu terus bertarung selama ini, ya"
+6028001070050,はるき,え……,Eh……
+0000000000000,プロデューサー,"──次はきっと、大きなステージに羽ばたける
+一緒に、立ち向かっていこう……！","──Berikutnya pasti, kamu bisa terbang ke panggung besar
+Ayo kita hadapi bersama……！"
+6028001070060,はるき,はい……！,Iya……！
+info,produce_events/602800107.json,
+Translator,Burbur,

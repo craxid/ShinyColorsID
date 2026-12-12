@@ -1,0 +1,17 @@
+id,name,text,trans
+202700100110010,羽那,"まだ全然、
+人前で歌えるくらいになってない気がするの──！","Aku merasa masih jauh dari bisa
+nyanyi di depan orang──!"
+202700100110020,羽那,"プロデューサー、今週
+ボーカルレッスンって入れられそう？","Produser, minggu ini
+bisa nggak aku dimasukkan les vokal?"
+select,,いいよ,Boleh
+select,,ごめん,Maaf
+202700100990010,羽那,"ふふっ、ありがとう──！
+プロデューサー、優しいーっ","Fufu, makasih──!
+Produser baik banget yaa"
+202700100990020,羽那,"えーっ、だめなの？
+プロデューサー、厳しいーっ……","Eeeh, nggak boleh?
+Produser galak yaa……"
+info,produce_communications_promises/20270010011.json,
+Translator,Burbur,

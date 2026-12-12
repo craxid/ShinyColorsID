@@ -1,0 +1,31 @@
+id,name,text,trans
+0000000000000000,プロデューサー,"ころころり、
+ころろろり～～♪","Berguling-guling,
+berguling-guling~~♪"
+0000000000000000,プロデューサー,"空から飴だま降ってこい～♪
+ももみかんりんご──","Permen jatuhlah dari langit~♪
+Persik, jeruk, apel──"
+1028001001210010,はるき,………………,………………
+0000000000000000,プロデューサー,……は、はるき……！！,……H-Haruki……!!
+select,,"そ、それではどうぞ
+ご一緒に……","K-kalau begitu silakan
+bareng……"
+select,,"こ、これには
+訳があるんだ","I-ini ada
+alasannya"
+select,,お、お疲れ様……,K-kerja bagus……
+1028001001210020,はるき,"ふふっ
+その歌、初めて聞きました～","Fufu
+Lagu itu baru pertama kali kudengar~"
+1028001001210030,はるき,"楽しい歌ですね
+なんの曲ですか……？","Lagu yang menyenangkan ya
+Lagu apa ya……?"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1028001001210040,はるき,いえ、お気になさらず……！,"Nggak, jangan dipikirkan……!"
+1028001001210050,はるき,歌いたい時もありますよねぇ……,Ada kalanya mau nyanyi yaa……
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1028001001210060,はるき,お、お疲れ様です……,K-kerja bagus juga……
+1028001001210070,はるき,ご、ごまかされないですからね……！,A-aku nggak bisa dialihkan lho……!
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102800100121.json,
+Translator,Burbur,

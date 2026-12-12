@@ -1,0 +1,25 @@
+id,name,text,trans
+0000000000000,プロデューサー,"ルカ、レッスンお疲れ様
+実は渡したいものがあるんだが……","Luca, terima kasih atas kerja kerasnya les
+Sebenarnya ada yang ingin kuserahkan……"
+4901300520010,ルカ,あ……？,Ah……？
+0000000000000,プロデューサー,"今日はホワイトデーだろ？
+だからこれ、クッキーだ──────","Hari ini White Day, kan?
+Jadi ini, kue──────"
+4901300520020,ルカ,……,……
+0000000000000,プロデューサー,けっこう人気のお店のクッキーなんだが────,"Kue toko yang cukup populer, tapi────"
+4901300520030,ルカ,"いらねぇ────
+さんざん動いた後にこんなもん","Tidak butuh────
+Setelah banyak bergerak hal seperti ini"
+0000000000000,プロデューサー,"そ、それもそうか……じゃあ、飲み物もあるから
+これと一緒に、どうかな……？","B-begitu juga, ya…… kalau begitu, minuman juga ada
+bersama ini, bagaimana……？"
+4901300520040,ルカ,────────……,────────……
+4901300520050,ルカ,"うるせぇな
+これで満足かよ","Berisik
+Dengan ini puas?"
+0000000000000,プロデューサー,"あ、ああ……気が向いた時に食べてみてくれ
+きっと美味しいと思うぞ……はは","A-ah…… coba makan saat ingin
+Pasti enak, kurasa…… haha"
+info,special_communications/490130052.json,
+Translator,Burbur,

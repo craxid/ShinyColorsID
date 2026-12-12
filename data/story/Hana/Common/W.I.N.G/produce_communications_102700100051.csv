@@ -1,0 +1,37 @@
+id,name,text,trans
+1027001000510010,羽那,"……あ、プロデューサー
+おはようー","……Ah, Produser
+Selamat pagi"
+0000000000000000,プロデューサー,"おはよう、羽那
+なんだか眠そうだな？","Selamat pagi, Hana
+Kamu kelihatan ngantuk ya?"
+1027001000510020,羽那,"……うん
+レッスンの疲れがあんまり取れてなくって","……Iya
+Capek lesnya belum terlalu hilang"
+0000000000000000,プロデューサー,"……！　そうなのか
+疲れを取るには──","……! Begitu ya
+Buat menghilangkan capek──"
+select,,"ふわふわなものに
+癒されよう","Ditenangkan benda
+empuk yuk"
+select,,いっぱい寝よう,Tidur yang banyak yuk
+select,,栄養ドリンクだ！,Minuman berenergi!
+1027001000510030,羽那,ふわふわなものって──,Benda empuk itu──
+1027001000510040,羽那,"ぬいぐるみとか？
+あはっ、プロデューサー、面白いね","Boneka gitu?
+Ahak, Produser lucu ya"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1027001000510050,羽那,そうだね,Iya ya
+1027001000510060,羽那,"……でも、レッスンとかお仕事の都合もあるし
+難しいんだよねー","……Tapi, ada urusan les dan kerjaan juga,
+jadi susah yaa"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1027001000510070,羽那,"えーっ
+栄養ドリンクかー","Eeeh
+Minuman berenergi yaa"
+1027001000510080,羽那,"あんまり美味しくなさそうだし
+あたしはいいやーっ","Kayaknya nggak terlalu enak,
+jadi aku nggak usah deh"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102700100051.json,
+Translator,Burbur,

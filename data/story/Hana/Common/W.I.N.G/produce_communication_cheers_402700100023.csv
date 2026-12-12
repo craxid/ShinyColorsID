@@ -1,0 +1,26 @@
+id,name,text,trans
+4027001000230010,羽那,──受かりたいなーっ,──Aku mau lulus yaa
+0000000000000000,プロデューサー,"（……！
+羽那……そうだよな）","(……!
+Hana…… iya ya)"
+select,,合格しよう,Ayo lulus
+select,,羽那なら大丈夫だ,Hana pasti bisa
+select,,"その気持ちが
+大事だぞ","Perasaan itu
+penting lho"
+4027001000230020,羽那,"ふふっ、そうだね
+合格しよう──！","Fufu, iya ya
+Ayo lulus──!"
+0000000000000000,プロデューサー,"（緊張してるみたいだけど……
+よかった、笑ってくれたな）","(Kelihatannya tegang sih……
+Syukurlah, dia tersenyum)"
+4027001000230030,羽那,あはっ、そうかなー,"Ahak, gitu yaa"
+0000000000000000,プロデューサー,"（……俺は
+絶対大丈夫だと思ってるぞ……！）","(……Menurutku
+pasti bisa lho……!)"
+4027001000230040,羽那,うん、ありがとう,"Iya, makasih"
+0000000000000000,プロデューサー,"（……伝えたいこと
+あまり伝わらなかったかな……）","(……Hal yang mau kusampaikan
+nggak terlalu tersampaikan ya……)"
+info,produce_communication_cheers/402700100023.json,
+Translator,Burbur,

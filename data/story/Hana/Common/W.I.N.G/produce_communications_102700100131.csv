@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000000,プロデューサー,羽那、はるきとすごく仲がいいよな,"Hana, kamu akrab banget sama Haruki ya"
+1027001001310010,羽那,ふふっ、うん,"Fufu, iya"
+1027001001310020,羽那,"……はるきちゃんって、
+いろんなことを知ってるし、しっかりしてるし","……Haruki-chan itu,
+tahu banyak hal, dan bisa diandalkan"
+1027001001310030,羽那,"はるきちゃんと話すの、
+すっごく面白いの──！","Ngobrol sama Haruki-chan
+seru banget──!"
+select,,"いい仲間に
+会えたんだな","Kamu ketemu
+teman yang baik ya"
+select,,"いつもどんな
+ことを話すんだ？","Biasanya kalian
+ngobrol apa?"
+select,,"仕事の話を
+するのか？","Kalian ngobrol
+soal kerjaan?"
+1027001001310040,羽那,"そうだね──！　２８３に入らなかったら
+はるきちゃんにも会えてないもんね","Iya ya──! Kalau aku nggak masuk 283,
+aku nggak bakal ketemu Haruki-chan"
+1027001001310050,羽那,ふふっ、アイドルになってよかったーっ,"Fufu, syukurlah aku jadi idol yaa"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1027001001310060,羽那,"えっ
+……えっと…………","Eh
+……Hmm…………"
+1027001001310070,羽那,"あはっ、いろいろありすぎて思い出せない
+ちょっと待ってね、今思い出すから──！","Ahak, terlalu banyak sampai nggak ingat
+Tunggu sebentar ya, aku ingat-ingat dulu──!"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1027001001310080,羽那,うーん、お仕事の話もするけど……,"Hmm, kami ngobrol soal kerjaan juga sih……"
+1027001001310090,羽那,"どっちかというと、なんでもない
+普通の話をすることが多いかな？","Tapi lebih sering ngobrol biasa
+yang nggak penting kali ya?"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102700100131.json,
+Translator,Burbur,

@@ -1,0 +1,30 @@
+id,name,text,trans
+4027001000120010,羽那,あはっ、緊張する──！,"Ahak, tegang nih──!"
+0000000000000000,プロデューサー,"（そう言う割に、
+いつも通りに見えるけど……）","(Padahal bilang begitu,
+kelihatannya seperti biasa sih……)"
+select,,羽那、俺がついてるぞ,"Hana, ada aku lho"
+select,,"レッスン、頑張って
+きたじゃないか","Kamu sudah berusaha
+di les kan?"
+select,,"本当に
+緊張してるか？","Kamu beneran
+tegang?"
+4027001000120020,羽那,"……！
+そうだね、プロデューサーがついてくれてるよね──！","……!
+Iya ya, ada Produser yang menemaniku ya──!"
+0000000000000000,プロデューサー,"（いい笑顔だな
+この調子で本番も、頑張れ……！）","(Senyum yang bagus
+Dengan semangat ini, di pertunjukan aslinya juga berusaha ya……!)"
+4027001000120030,羽那,"そうだよね
+レッスンの成果、ちゃんと出せるといいなー","Iya ya
+Semoga hasil lesnya bisa kutunjukkan dengan baik yaa"
+0000000000000000,プロデューサー,（……羽那ならきっと、大丈夫だ！）,(……Hana pasti bisa!)
+4027001000120040,羽那,"えっ、うん
+なんで？　嘘ついてるように見えた？","Eh, iya
+Kenapa? Kelihatannya aku bohong?"
+0000000000000000,プロデューサー,"（す、すまん
+責めたかったわけじゃないんだ……！）","(M-maaf
+Aku nggak bermaksud menyalahkanmu……!)"
+info,produce_communication_cheers/402700100012.json,
+Translator,Burbur,

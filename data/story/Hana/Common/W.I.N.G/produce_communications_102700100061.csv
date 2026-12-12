@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000000,プロデューサー,羽那、普段はあまり方言で話さないよな,"Hana, biasanya kamu nggak terlalu bicara pakai dialek ya"
+0000000000000000,プロデューサー,"この前、お母さんと電話してる時は
+結構方言が出てるなと思ったからさ","Kemarin, waktu kamu teleponan sama ibumu,
+kupikir dialeknya cukup keluar"
+1027001000610010,羽那,"あ、うん──！
+こっちではなるべく方言を出さないようにしてるの","Ah, iya──!
+Di sini aku berusaha sebisa mungkin nggak pakai dialek"
+1027001000610020,羽那,"でも、家族とか、地元の友達とかと話す時は
+つられちゃうんだよねー","Tapi kalau bicara sama keluarga atau teman kampung halaman,
+aku kebawa yaa"
+select,,可愛いのにな,Padahal lucu lho
+select,,方言はレアなんだな,Dialek itu langka ya
+select,,方言もいいと思うぞ,Dialek juga bagus menurutku lho
+1027001000610030,羽那,"えーっ
+……もう","Eeeh
+……Iiih"
+1027001000610040,羽那,"そういうこと、簡単に言ったら
+おえんよ？","Bilang hal begitu dengan gampangnya
+nggak boleh lho?"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1027001000610050,羽那,"えーっ
+そんなことないけど──！","Eeeh
+Nggak gitu kok──!"
+1027001000610060,羽那,"あはっ、なんかそんなふうに言われたら
+方言出ないようにって、余計意識しちゃうなー","Ahak, kalau dibilang begitu,
+aku malah makin sadar buat nggak pakai dialek yaa"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1027001000610070,羽那,"んー、でも
+こっちでは通じない言葉もあるかもだし","Hmm, tapi
+di sini mungkin ada kata yang nggak dimengerti"
+1027001000610080,羽那,"あたしはなるべく標準語にするのが
+いいかなーって思ってるよ","Menurutku sebaiknya aku sebisa mungkin
+pakai bahasa standar deh"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102700100061.json,
+Translator,Burbur,

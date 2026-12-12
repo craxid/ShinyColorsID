@@ -1,0 +1,30 @@
+id,name,text,trans
+6028002020010,はるき,…………,…………
+0000000000000,プロデューサー,────はるき！,────Haruki!
+0000000000000,プロデューサー,"ひとまず、お疲れ様
+どうした？　ぼんやりして……","Pokoknya, kerja bagus
+Kenapa? Kamu melamun……"
+6028002020020,はるき,"ふふ……ほんとだ
+わたし、ぼんやりしてましたねぇ","Fufu…… beneran
+Aku melamun yaa"
+6028002020030,はるき,──このままでいいのかなって思って,──Aku mikir begini saja nggak apa-apa nggak ya
+6028002020040,はるき,"自分の実力がまだまだなのは
+そうなんですけど──","Kemampuanku masih jauh
+itu benar sih──"
+6028002020050,はるき,それだけじゃなくて────…………,Bukan cuma itu────…………
+0000000000000,プロデューサー,"ああ────
+答えは、急がなくていい。それに……","Iya────
+Jawabannya nggak usah terburu-buru. Lagipula……"
+0000000000000,プロデューサー,"…………時には
+自分のこと、よくやったって褒めたっていいんだぞ","…………Kadang
+memuji diri sendiri ""sudah melakukan dengan baik"" juga boleh lho"
+6028002020060,はるき,…………,…………
+6028002020070,はるき,満足、するのが怖くて,Aku takut puas
+6028002020080,はるき,満足したら──走れなくなっちゃいそう,Kalau puas── kayaknya aku nggak bisa lari lagi
+0000000000000,プロデューサー,そうか……だったら,Gitu ya…… kalau begitu
+0000000000000,プロデューサー,俺がはるきの分まで褒めることにする,Aku yang memujimu buat bagianmu deh
+6028002020090,はるき,"ふふ……！
+とっても心強いです……！","Fufu……!
+Sangat meyakinkan……!"
+info,produce_events/602800202.json,
+Translator,Burbur,

@@ -1,0 +1,15 @@
+id,name,text,trans
+202700100290010,羽那,はぁ、なんか疲れてるかもー……,"Haa, aku kayaknya capek deh……"
+202700100290020,羽那,"プロデューサー、一週間後って
+お休みもらえたりする？","Produser, seminggu lagi
+aku bisa dapat libur nggak?"
+select,,いいよ,Boleh
+select,,ごめん,Maaf
+202700100990010,羽那,"ふふっ、ありがとう──！
+プロデューサー、優しいーっ","Fufu, makasih──!
+Produser baik banget yaa"
+202700100990020,羽那,"えーっ、だめなの？
+プロデューサー、厳しいーっ……","Eeeh, nggak boleh?
+Produser galak yaa……"
+info,produce_communications_promises/20270010029.json,
+Translator,Burbur,

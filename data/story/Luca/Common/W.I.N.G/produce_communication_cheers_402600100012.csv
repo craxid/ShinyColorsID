@@ -1,0 +1,20 @@
+id,name,text,trans
+4026001000120010,ルカ,いつまで待たせんだよ……,Sampai kapan membuat menunggu……
+0000000000000000,プロデューサー,（ナーバスになってるみたいだな）,(Sepertinya dia gugup)
+select,,散歩でもしてくるか？,Mau jalan-jalan?
+select,,水あるぞ,"Ada air, lho"
+select,,"緊張するのは
+みんな一緒だ","Gugup itu
+semua sama"
+4026001000120020,ルカ,"ハッ、バカかよ
+もう始まんだろ……行きたきゃ勝手に────","Hah, bodoh, ya
+Sudah akan mulai, kan…… kalau mau pergi seenaknya────"
+0000000000000000,プロデューサー,（よし、リラックスできたみたいだな）,"(Baik, sepertinya dia bisa rileks)"
+4026001000120030,ルカ,"────……ふぅ
+これ、もらっとく","────……Fuh
+Ini, kuambil"
+0000000000000000,プロデューサー,（うん、問題なさそうだ）,"(Iya, sepertinya tidak ada masalah)"
+4026001000120040,ルカ,オメェに何がわかんだよ,Kamu tahu apa
+0000000000000000,プロデューサー,（しまった……違うことを言えばよかった）,(Gawat…… seharusnya bilang hal lain)
+info,produce_communication_cheers/402600100012.json,
+Translator,Burbur,

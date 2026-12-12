@@ -1,0 +1,32 @@
+id,name,text,trans
+4027001000130010,羽那,"プロデューサー
+頑張ってくるね──！","Produser
+aku berangkat berusaha ya──!"
+0000000000000000,プロデューサー,"（……うん
+羽那、普段と変わらずいい感じだな）","(……Iya
+Hana, seperti biasa kelihatan bagus ya)"
+select,,"しっかり
+見てるからな！","Aku bakal memperhatikan
+dengan baik lho!"
+select,,頑張れ！,Semangat!
+select,,はは……！,Haha……!
+4027001000130020,羽那,"ふふっ、嬉しい──！　プロデューサーに
+『よかった』って言ってもらえるといいなー","Fufu, senangnya──! Semoga Produser
+bilang ""bagus"" ke aku yaa"
+0000000000000000,プロデューサー,"（俺も、『よかった』って言えるのを
+楽しみにしてるぞ……！）","(Aku juga menantikan
+bisa bilang ""bagus"" lho……!)"
+4027001000130030,羽那,"うん、あたしのこと
+ちゃんと応援しててね？","Iya, kamu bakal mendukungku
+dengan baik kan?"
+0000000000000000,プロデューサー,"（……もちろん
+心から応援してるぞ！）","(……Tentu saja
+Aku mendukungmu dari hati lho!)"
+4027001000130040,羽那,"えーっ、それだけ？
+何か言ってくれないんだーっ","Eeeh, cuma itu?
+Kamu nggak bilang apa-apa yaa"
+0000000000000000,プロデューサー,"（あぁ……！　上手いこと返せなくて
+申し訳ない……！）","(Ah……! Maaf aku nggak bisa
+membalas dengan bagus……!)"
+info,produce_communication_cheers/402700100013.json,
+Translator,Burbur,

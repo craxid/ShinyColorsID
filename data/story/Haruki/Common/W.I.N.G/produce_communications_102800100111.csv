@@ -1,0 +1,29 @@
+id,name,text,trans
+0000000000000000,プロデューサー,はるき、チケットもらったんだ,"Haruki, aku dapat tiket nih"
+0000000000000000,プロデューサー,今日このあとよかったらどうだ？,Sesudah ini hari ini kalau mau gimana?
+1028001001110010,はるき,"わ……！
+いいんですか？","Wah……!
+Boleh ya?"
+1028001001110020,はるき,……なんのチケットでしょう？,……Tiket apa ya?
+select,,"世界のおもちゃ博
+だって","Katanya Pameran Mainan
+Dunia"
+select,,"今大ヒット中の
+映画だぞ","Film yang lagi
+laris banget lho"
+select,,犬カフェらしい,Katanya kafe anjing
+1028001001110030,はるき,"わぁっ……！
+面白そう～","Waaah……!
+Kelihatan seru~"
+1028001001110040,はるき,早く行きましょう、プロデューサーさん……！,"Cepat kita pergi yuk, Produser-san……!"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1028001001110050,はるき,あ……最近、映画行ったばかりで……！,Ah…… akhir-akhir ini aku baru pergi nonton film……!
+1028001001110060,はるき,なんの映画ですかね……？,Film apa ya……?
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1028001001110070,はるき,犬……ですか……！,Anjing…… ya……!
+1028001001110080,はるき,"でも……
+近寄ってきてくれないと寂しいですよね……","Tapi……
+kalau mereka nggak mendekat, kesepian ya……"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102800100111.json,
+Translator,Burbur,

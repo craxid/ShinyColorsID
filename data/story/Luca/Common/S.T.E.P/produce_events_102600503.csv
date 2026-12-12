@@ -1,0 +1,90 @@
+id,name,text,trans
+0000000000000,ルカの母,……行くんだね,"……Kamu pergi, ya"
+1026005030010,ルカ,──うん,──Iya
+1026005030020,ルカ,"安心して？
+ママのことなら誰にも言わない","Tenang saja?
+Soal Mama tidak akan kubilang ke siapa pun"
+0000000000000,ルカの母,それは、心配してない,"Itu, aku tidak khawatir"
+1026005030030,ルカ,"……私の力だけで
+アイドルになってくるよ","……Hanya dengan kekuatanku sendiri
+aku akan jadi idol dan kembali, lho"
+0000000000000,ルカの母,……────,……────
+0000000000000,ルカの母,……いってらっしゃい,……Selamat jalan
+1026005030040,ルカ,うん,Iya
+1026005030050,ルカ,──いってきます、ママ,"──Aku pergi dulu, Mama"
+0000000000000,ルカの母,……,……
+0000000000000,トレーナー,"──今のところ
+美琴、やってみて","──Bagian tadi
+Mikoto, coba lakukan"
+1026005030060,美琴,はい,Baik
+0000000000000,トレーナー,いくよ──５、６、７、８！,"Mulai──5, 6, 7, 8!"
+1026005030070,ルカ,────……！,────……！
+1026005030080,off,初めて、ママ以外のアイドルが眩しく見えた,"Pertama kali, idol selain Mama terlihat menyilaukan"
+1026005030090,ルカ,（────────上手い）,(────────Mahir)
+1026005030100,ルカ,"（私よりも、ここの誰よりも
+……下手したら、本所属してる先輩アイドルたちよりも）","(Lebih dari aku, lebih dari siapa pun di sini
+……kalau tidak hati-hati, lebih dari idol senior yang sudah resmi pun)"
+0000000000000,トレーナー,"振りは完璧
+でも自分が足りてない","Gerakannya sempurna
+Tapi dirimu kurang"
+0000000000000,トレーナー,"もっと美琴が見たいの
+わかる？","Aku ingin melihat Mikoto lebih banyak
+Paham?"
+1026005030110,美琴,……すみません,……Maaf
+1026005030120,ルカ,（……あの人でも、指摘が入るんだ）,"(……Orang itu pun, mendapat teguran, ya)"
+1026005030130,ルカ,（一瞬で誰かを虜にできるのは、ママみたいな人だけ）,"(Yang bisa memikat seseorang dalam sekejap, hanya orang seperti Mama)"
+1026005030140,ルカ,"（だったら、人一倍上手くならなきゃ
+────あの人みたいに）","(Kalau begitu, aku harus jadi lebih mahir dari orang lain
+────seperti orang itu)"
+1026005030150,ルカ,──ねぇ,──Hei
+1026005030160,美琴,……？,……？
+1026005030170,ルカ,一緒に居残りしてもいい──デスカ,Bolehkah aku tinggal latihan bersama──desuka
+1026005030180,美琴,"……
+どうして？","……
+Kenapa?"
+1026005030190,ルカ,え？,Eh?
+1026005030200,美琴,"私と一緒にやることで、
+あなたに何かメリットはある？","Dengan melakukan bersamaku,
+apa ada keuntungan untukmu?"
+1026005030210,ルカ,メリット……──,Keuntungan……──
+1026005030220,ルカ,"──っ、ある！
+私はアンタの練習が見たいんだ","──Ada!
+Aku ingin melihat latihanmu!"
+1026005030230,美琴,"……？
+お手本なら、先生に頼んだ方がいいと思うけど","……？
+Kalau contoh, kurasa lebih baik minta ke sensei, sih"
+1026005030240,ルカ,そうじゃなくて──！,Bukan itu──！
+1026005030250,ルカ,"アンタがすごいと思ったんだよ！
+だって一番上手かったんだ、美琴──さんが","Aku berpikir kamu luar biasa!
+Karena yang paling mahir, Mikoto──san"
+1026005030260,ルカ,"まずはアンタに並べないと、
+私はずっと、二番のままだろ","Pertama kalau tidak bisa sejajar denganmu,
+aku akan terus jadi nomor dua, kan?"
+1026005030270,ルカ,"だから、一緒に練習することにメリットはあるし──
+やらせてほしい","Jadi, latihan bersama ada keuntungannya──
+aku ingin melakukannya"
+1026005030280,美琴,……そう,……Begitu
+1026005030290,美琴,じゃあ、やろう,"Kalau begitu, ayo lakukan"
+1026005030300,ルカ,"！
+ありがとう……！","！
+Terima kasih……！"
+0000000000000,研究生たち,ねぇっ、近々本所属出すって噂聞いた……！？,"Hei, dengar rumor sebentar lagi mengeluarkan anggota resmi……！？"
+0000000000000,研究生たち,"聞いた……！
+とにかく早くちゃんと周知してほしい……！","Dengar……！
+Pokoknya cepat umumkan dengan benar……！"
+0000000000000,研究生たち,わかる、気が気じゃないよね,"Paham, gelisah, ya"
+0000000000000,研究生たち,"うん……！
+──でもやっぱ、最有力なのはさ────","Iya……！
+──Tapi memang, yang paling kuat itu────"
+0000000000000,マネージャー,美琴、ルカ,"Mikoto, Luca"
+0000000000000,マネージャー,"正式に──
+あなたたちふたりでの活動が決まったの","Secara resmi──
+aktivitas kalian berdua diputuskan"
+1026005030301,美琴＆ルカ,！,！
+1026005030310,ルカ,──や……,──Ber……
+1026005030320,ルカ,やった……！,Berhasil……！
+1026005030330,ルカ,"やったな美琴！
+私たちで、一緒にやれるんだ……！","Berhasil, ya, Mikoto!
+Kita berdua, bisa melakukannya bersama……！"
+info,produce_events/102600503.json,
+Translator,pygoscelis,

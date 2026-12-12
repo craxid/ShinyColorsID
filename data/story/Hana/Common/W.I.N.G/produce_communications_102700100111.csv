@@ -1,0 +1,29 @@
+id,name,text,trans
+0000000000000000,プロデューサー,……羽那のチェインのアイコンのことなんだけどさ,……Soal ikon Chain Hana nih
+1027001001110010,羽那,"……？
+桃太郎だよ","……?
+Momotaro lho"
+0000000000000000,プロデューサー,……桃太郎だよな,……Momotaro ya
+0000000000000000,プロデューサー,あのアイコンって──,Ikon itu──
+select,,"……あぁ、
+岡山だからか！","……Ah,
+karena Okayama ya!"
+select,,可愛いよな,Lucu ya
+select,,……どうしてなんだ？,……Kenapa?
+0000000000000000,プロデューサー,桃太郎で有名だもんな,Okayama terkenal dengan Momotaro sih ya
+1027001001110020,羽那,"うんっ、そうだよ
+結構気に入ってるんだー","Iya dong, benar
+Aku cukup menyukainya lho"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1027001001110030,羽那,あはっ、そうかな,"Ahak, gitu ya"
+1027001001110040,羽那,"……プロデューサーがそう言うなら
+なんか可愛く思えてきたかもーっ","……Kalau Produser bilang begitu,
+aku jadi merasa itu lucu juga kali yaa"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1027001001110050,羽那,え？　そんなに気になるくらい変？,Eh? Aneh sampai segitu bikin penasaran?
+1027001001110060,羽那,"うーん
+変えた方がいいのかなー","Hmm
+Apa sebaiknya kuganti yaa"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102700100111.json,
+Translator,Burbur,

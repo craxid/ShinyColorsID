@@ -1,0 +1,33 @@
+id,name,text,trans
+1027001000410010,羽那,──……,──……
+1027001000410020,羽那,"……ふぁ……
+…………","……Haa……
+…………"
+0000000000000000,プロデューサー,…………,…………
+0000000000000000,プロデューサー,"（羽那、どうやら
+くしゃみをしたそうだな……）","(Hana, kayaknya
+dia mau bersin ya……)"
+select,,──はくしょん！,──Hacih!
+select,,大丈夫か？,Nggak apa-apa?
+select,,"……くしゃみ、
+手伝おうか？","……Bersinnya,
+mau kubantu?"
+1027001000410030,羽那,"えっ──
+…………くしゅんっ","Eh──
+…………Hacih"
+1027001000410040,羽那,"……あはっ
+プロデューサーのがうつっちゃった──！","……Ahak
+Bersin Produser menular ke aku──!"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+0000000000000000,プロデューサー,羽那、さっきからくしゃみをしたそうだけど……,"Hana, dari tadi kamu kayaknya mau bersin sih……"
+1027001000410050,羽那,"あはっ、プロデューサーよく見てるね
+大丈夫だよー","Ahak, Produser memperhatikan ya
+Aku nggak apa-apa kok"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+0000000000000000,プロデューサー,ほら、なんかこよりとかを使ってさ……,"Itu lho, pakai tisu yang dipilin gitu……"
+1027001000410060,羽那,"えっ、それはない
+プロデューサー、それはないから──！","Eh, itu nggak
+Produser, itu nggak boleh──!"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102700100041.json,
+Translator,Burbur,

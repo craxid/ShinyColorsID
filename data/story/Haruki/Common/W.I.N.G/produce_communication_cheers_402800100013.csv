@@ -1,0 +1,26 @@
+id,name,text,trans
+4028001000130010,はるき,"プロデューサーさん
+わたし、がんばりますから……ここはもう大丈夫ですよ？","Produser-san
+aku bakal berusaha kok…… di sini sudah nggak apa-apa lho?"
+0000000000000000,プロデューサー,（こんな時まで気遣ってくれるのか……）,(Sampai saat begini dia peduli ya……)
+select,,"ぎりぎりまで
+そばにいるよ","Aku di sisimu
+sampai detik terakhir lho"
+select,,少し話をしよう,Kita ngobrol sedikit yuk
+select,,"じゃあ、
+見守ってるからな","Kalau begitu,
+aku mengawasimu ya"
+4028001000130020,はるき,"わぁ……ふふ、
+そうですか……？","Waaah…… fufu,
+gitu ya……?"
+0000000000000000,プロデューサー,（よかった。やっぱり心細かったんだな）,(Syukurlah. Memang dia kesepian ya)
+4028001000130030,はるき,"ふふっ、こういう時
+どんなお話したらいいんでしょうねぇ","Fufu, saat begini
+ngobrol apa yang bagus yaa"
+0000000000000000,プロデューサー,（うん、いつも通りだな）,"(Iya, seperti biasa ya)"
+4028001000130040,はるき,"は、はい……！
+よろしくお願いしますね","I-iya……!
+Mohon bantuannya ya"
+0000000000000000,プロデューサー,（……あれ？　これじゃダメだったかな……）,(……Lho? Begini nggak bagus ya……)
+info,produce_communication_cheers/402800100013.json,
+Translator,Burbur,

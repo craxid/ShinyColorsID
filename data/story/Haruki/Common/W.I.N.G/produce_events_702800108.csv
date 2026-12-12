@@ -1,0 +1,41 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,"Begitu, ya…… tidak bisa ikut serta, ya"
+7901001080010,はづき,"……不参加って連絡が来たとき、
+聞き間違いかと思いました","……Saat ada pemberitahuan tidak ikut serta,
+saya pikir saya salah dengar"
+7901001080020,はづき,"私には、どうして彼女が参加できないのか
+ちっともわかりません……！","Saya sama sekali tidak paham
+kenapa dia tidak bisa ikut serta……！"
+7902001080010,社長,"その気持ちはわかるが……これが結果なんだ
+受け入れるより他にあるまい","Perasaan itu kupahami, tapi…… inilah hasilnya
+Tidak ada pilihan selain menerimanya"
+7901001080030,はづき,"……私、きっとあの子のファンだったんですね
+だからこの結果が、悔しくてたまらないんです……","……Saya, ternyata memang penggemar anak itu, ya
+Makanya hasil ini membuat saya sangat kesal……"
+0000000000000,プロデューサー,"俺もです。彼女のプロデューサーである俺自身が、
+誰よりも彼女のファンでしたから","Saya juga. Saya sendiri sebagai produsernya,
+adalah penggemarnya lebih dari siapa pun"
+0000000000000,プロデューサー,"……社長
+俺、彼女に会いに行ってきます","……Shachou
+Saya akan pergi menemuinya"
+7902001080020,社長,ああ、そうするといい,"Iya, lakukan itu"
+0000000000000,プロデューサー,"────はるき
+その…………","────Haruki
+Itu…………"
+7028001080010,はるき,はい……,Iya……
+7028001080020,はるき,『W.I.N.G.』は、だめだったんですね…………,"『W.I.N.G.』 tidak bisa, ya…………"
+0000000000000,プロデューサー,"ああ────
+でも、ここまで来られたのはすごいことだよ","Iya────
+Tapi, bisa sampai sini itu luar biasa, lho"
+7028001080030,はるき,それは……わたしもそう思います,Itu…… aku juga berpikir begitu
+7028001080040,はるき,"…………
+次は──","…………
+Berikutnya──"
+7028001080050,はるき,もっともっといい結果を出せる気がします,Rasanya aku bisa memberi hasil yang jauh lebih baik
+7028001080060,はるき,──────強がってもだめ、ですね,"──────Berpura-pura kuat tidak baik, ya"
+7028001080070,はるき,しばらくちょっと……落ち込みます,Untuk sementara aku akan…… sedikit terpuruk
+7028001080080,はるき,"────でも、元気になったらまた
+今まで以上にがんばりたいです","────Tapi, kalau sudah bersemangat lagi
+aku ingin berusaha lebih dari selama ini"
+info,produce_events/702800108.json,
+Translator,Burbur,

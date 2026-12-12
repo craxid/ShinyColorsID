@@ -1,0 +1,33 @@
+id,name,text,trans
+1028001000610010,はるき,"う～ん……
+ごちゃごちゃ……","Hmm……
+Berantakan……"
+0000000000000000,プロデューサー,"どうしたんだ？
+はるき","Kenapa?
+Haruki"
+1028001000610020,はるき,"スケジュールややることを
+手帳に書いてたんですが、見づらくなってしまって……","Aku menulis jadwal dan hal yang harus dilakukan
+di buku agenda sih, jadi susah dilihat……"
+0000000000000000,プロデューサー,スケジュール管理か……そうだな……,Mengatur jadwal ya…… iya ya……
+select,,アプリも活用しよう,Kita pakai aplikasi juga yuk
+select,,付箋を使ってみよう,Coba pakai catatan tempel yuk
+select,,"ホワイトボードは
+どうだ？","Papan tulis putih
+gimana?"
+1028001000610030,はるき,"いいですねぇ……！
+でも、どれがいいかわからなくて……！","Bagus yaa……!
+Tapi aku nggak tahu mana yang bagus……!"
+1028001000610040,はるき,"そうだ、プロデューサーさんの使ってる
+おすすめとかあったら教えてほしいです～","Oh iya, kalau ada rekomendasi yang dipakai
+Produser-san, kasih tahu aku ya~"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1028001000610050,はるき,"付箋もいいですねぇ
+手帳が楽しくなりますし……！","Catatan tempel juga bagus yaa
+Buku agenda jadi menyenangkan……!"
+1028001000610060,はるき,でも、すっきりはしないかも……？,"Tapi, nggak jadi rapi kali ya……?"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1028001000610070,はるき,書いたことをすぐ消せるのはいいですね……！,Bisa langsung menghapus yang ditulis itu bagus ya……!
+1028001000610080,はるき,でも、持ち歩くのは難しそう……,"Tapi, kayaknya susah dibawa-bawa……"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102800100061.json,
+Translator,Burbur,

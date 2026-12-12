@@ -1,0 +1,35 @@
+id,name,text,trans
+1027001001210010,羽那,"ツイスタの投稿、
+頑張りたいなーって思ってるんだけど……","Postingan Twesta,
+aku mau berusaha sih……"
+1027001001210020,羽那,"あはっ、自分の写真だから
+何が違うのかわかんなくなっちゃった","Ahak, karena foto sendiri,
+aku jadi nggak tahu bedanya apa"
+1027001001210030,羽那,"プロデューサーは
+どれを載せるのがいいと思う？","Menurut Produser
+yang mana yang bagus dipasang?"
+0000000000000000,プロデューサー,（羽那の写真か……）,(Foto Hana ya……)
+select,,これが一番いいな,Ini yang paling bagus
+select,,難しいな……,Susah ya……
+select,,全部可愛いぞ,Semuanya lucu lho
+1027001001210040,羽那,わーっ、本当？,"Waaah, beneran?"
+1027001001210050,羽那,"ふふっ、ありがとう──！
+それじゃあ、これにするねーっ","Fufu, makasih──!
+Kalau gitu, yang ini saja yaa"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1027001001210060,羽那,"うーん……
+だよねー","Hmm……
+Iya yaa"
+1027001001210070,羽那,"ありがとう
+やっぱり自分で考えてみるね","Makasih
+Aku pikirkan sendiri deh"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1027001001210080,羽那,"……
+それって──","……
+Itu──"
+1027001001210090,羽那,"適当に言ってない？　もーっ……
+そうやって機嫌取れると思わないでほしいなー","Kamu nggak asal bilang kan? Iiih……
+Jangan kira bisa mengambil hatiku begitu yaa"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102700100121.json,
+Translator,Burbur,

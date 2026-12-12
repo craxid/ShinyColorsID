@@ -1,0 +1,27 @@
+id,name,text,trans
+4901200800010,羽那,"プロデューサー
+今日って────","Produser
+hari ini────"
+0000000000000,プロデューサー,"今日のスケジュールか？
+それなら──","Jadwal hari ini?
+Kalau itu──"
+4901200800020,羽那,えーっ,Eeeh
+0000000000000,プロデューサー,えっ……！？,Eh……!?
+4901200800030,羽那,"あたしはバレンタインの話がしたかったの──！
+……プロデューサー、忘れてたってことは","Aku mau ngomongin Valentine──!
+……Produser lupa, berarti"
+4901200800040,羽那,"あたしからチョコもらえるかもって
+期待してくれてなかったんだーっ……","kamu nggak berharap
+dapat cokelat dariku yaa……"
+0000000000000,プロデューサー,"い、いや、すまん……！
+バタバタしてたから、すっかり忘れてたよ……","B-bukan, maaf……!
+Aku lagi sibuk banget, jadi lupa total……"
+4901200800050,羽那,"そっかー
+まぁいいや","Oh gitu yaa
+Ya sudah deh"
+4901200800060,羽那,はい、バレンタイン──！,"Nih, Valentine──!"
+4901200800070,羽那,"プロデューサーのことを考えて選んだチョコだから
+しっかり味わってね？","Cokelat ini kupilih sambil memikirkan Produser,
+jadi nikmati baik-baik ya?"
+info,special_communications/490120080.json,
+Translator,Burbur,

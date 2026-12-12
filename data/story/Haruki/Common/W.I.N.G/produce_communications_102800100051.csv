@@ -1,0 +1,25 @@
+id,name,text,trans
+1028001000510010,はるき,"プロデューサーさん
+わたしって……どれっぽいでしょう～","Produser-san
+aku ini…… kayak yang mana ya~"
+0000000000000000,プロデューサー,どれっぽいって？,Kayak yang mana?
+1028001000510020,はるき,"お姉ちゃんっぽいか、妹っぽいか、
+ひとりっ子っぽいか……！","Kayak onee-chan, kayak adik perempuan,
+atau kayak anak tunggal……!"
+0000000000000000,プロデューサー,なるほど、それで言うと……,"Oh begitu, kalau begitu……"
+select,,お姉ちゃんかな,Onee-chan kali ya
+select,,ひとりっ子かな,Anak tunggal kali ya
+select,,妹っぽいな,Kayak adik perempuan ya
+1028001000510030,はるき,えっ……本当ですか？,Eh…… beneran?
+1028001000510040,はるき,"しっかりしてそうってことですかねぇ
+えへへ……","Artinya aku kelihatan bisa diandalkan yaa
+Ehehe……"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1028001000510050,はるき,わぁ……そうですか？,Waaah…… gitu ya?
+1028001000510060,はるき,ひとりっ子ってどんな感じなんでしょうね～,Anak tunggal itu rasanya gimana ya~
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1028001000510070,はるき,やっぱりそうですかぁ……,Memang gitu yaa……
+1028001000510080,はるき,もっとハキハキしないとだめですかねぇ……,Aku harus lebih tegas nggak yaa……
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102800100051.json,
+Translator,Burbur,

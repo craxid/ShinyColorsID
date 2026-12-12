@@ -1,0 +1,27 @@
+id,name,text,trans
+4028001000220010,はるき,"スポットライトの光って……すごく強くて……
+すごく綺麗────","Cahaya sorotan itu…… kuat banget……
+indah banget────"
+0000000000000000,プロデューサー,（あのライトの中で、はるきが輝くには──）,"(Di dalam cahaya itu, biar Haruki bersinar──)"
+select,,"光は
+輪郭を強くするよ","Cahaya
+memperkuat siluet lho"
+select,,"光の中に
+飛び込んでいこう","Kita terjun
+ke dalam cahaya yuk"
+select,,光の一部になろう,"Kita jadi bagian
+cahaya yuk"
+4028001000220020,はるき,"そうですね……！
+全く違う景色が見られそう……！","Iya ya……!
+Kayaknya bisa lihat pemandangan yang sama sekali beda……!"
+0000000000000000,プロデューサー,（目の輝きがいっそう強くなったな……！）,(Kilau matanya makin kuat ya……!)
+4028001000220030,はるき,"ふふっ……はい
+楽しみです……！","Fufu…… iya
+Aku menantikannya……!"
+0000000000000000,プロデューサー,（いつものはるきだな）,(Haruki seperti biasa ya)
+4028001000220040,はるき,"そうですね……
+なれるかな……","Iya ya……
+Bisa nggak ya……"
+0000000000000000,プロデューサー,（あまりピンと来なかったかな……）,(Nggak terlalu terasa ya……)
+info,produce_communication_cheers/402800100022.json,
+Translator,Burbur,

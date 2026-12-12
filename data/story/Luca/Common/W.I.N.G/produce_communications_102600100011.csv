@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000000,プロデューサー,"ルカ、そこにあるお菓子
+適当につまんでくれて構わないからな","Luca, camilan di sana
+silakan ambil seenaknya, tidak apa-apa, ya"
+1026001000110010,ルカ,…………,…………
+0000000000000000,プロデューサー,"ん、ルカ……？
+聞こえなかったかな、おーい……","Hm, Luca……？
+Apa tidak terdengar, hei……"
+1026001000110020,ルカ,…………,…………
+select,,お菓子とか……,Camilan dan sebagainya……
+select,,"それけっこう
+美味しいんだよ","Itu cukup
+enak, lho"
+select,,"無理にとは
+言わないが……","Bukan bilang
+harus, sih……"
+1026001000110030,ルカ,"うるせェな聞こえてんだよ
+食いたきゃ勝手に食えばいいだろ……","Berisik, ya aku dengar, kok
+Kalau mau makan, makan saja seenaknya……"
+0000000000000000,プロデューサー,"そ、そうだな……
+じゃあひとつ頂くか……ははは……","B-begitu, ya……
+Kalau begitu kuambil satu…… hahaha……"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa bicara dengan menyenangkan, ya)"
+1026001000110040,ルカ,今取り込んでんだろ……,"Kamu sekarang sedang sibuk, kan……"
+0000000000000000,プロデューサー,"そ、そうか……ははは
+気が向いたら食べてみてくれ……","B-begitu…… hahaha
+Kalau ingin, coba makan…… "
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, bisa bicara biasa, mungkin)"
+1026001000110050,ルカ,"…………
+この後レッスンなんだから食うわけねェだろ","…………
+Setelah ini les, jadi mana mungkin makan, kan?"
+0000000000000000,プロデューサー,"そ、そうか……すまん
+それは控えないとな","B-begitu…… maaf
+Itu harus ditahan, ya"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,"(Uh…… gawat. Seharusnya bilang hal lain, ya……)"
+info,produce_communications/102600100011.json,
+Translator,Burbur,

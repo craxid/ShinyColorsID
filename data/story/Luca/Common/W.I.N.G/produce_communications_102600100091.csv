@@ -1,0 +1,24 @@
+id,name,text,trans
+0000000000000000,プロデューサー,ファンレター読んでたのか,Kamu habis baca surat penggemar ya
+1026001000910010,ルカ,…………,…………
+0000000000000000,プロデューサー,いいこと書いてあったか？,Ada tulisan yang bagus?
+1026001000910020,ルカ,別に……,Nggak juga……
+select,,"小さい子どもからも
+来てたな","Ada juga dari
+anak kecil ya"
+select,,"ファンレターが来ると
+俺も嬉しくなるよ","Kalau surat penggemar datang,
+aku juga ikut senang"
+select,,返事、書くのか？,"Kamu mau
+balas suratnya?"
+1026001000910030,ルカ,…………まぁ,…………Ya
+0000000000000000,プロデューサー,夢を与えるって、いいよな,Memberi mimpi itu bagus ya
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, ngobrolnya menyenangkan)"
+1026001000910040,ルカ,ふん…………ッ,Hmph…………!
+1026001000910050,ルカ,勝手に喜んでんじゃねェよ,Jangan senang sendiri dong
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, lumayan bisa ngobrol normal lah)"
+1026001000910060,ルカ,あ……？,Hah……?
+1026001000910070,ルカ,オメェに関係ねェだろ……,Ini nggak ada hubungannya sama kamu……
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh…… sial. Harusnya aku bilang hal lain……)
+info,produce_communications/102600100091.json,
+Translator,Burbur,

@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,はるき、やったぞ……！,"Haruki, berhasil……！"
+0000000000000,プロデューサー,三次審査も通過した……！,Seleksi ketiga juga lolos……！
+7028001050010,はるき,"わぁ……！
+ありがとうございます……！","Waa……！
+Terima kasih……！"
+7028001050020,はるき,すごいですねぇ～,"Luar biasa, ya～"
+7028001050030,プロデューサー,でもまぁ、俺は……,"Tapi, ya, aku……"
+7028001050031,プロデューサー,通過すると思ってたけどな,"Kupikir kamu akan lolos, sih"
+7028001050032,はるき＆プロデューサー,あははっ……！,Ahaha……！
+0000000000000,プロデューサー,"本当によくやってくれたよ
+……きっとはるきは大丈夫だって信じてた","Kamu benar-benar melakukannya dengan baik
+……Aku percaya Haruki pasti baik-baik saja"
+7028001050040,はるき,──プロデューサーさんのおかげです,──Berkat Produser-san
+7028001050050,はるき,"プロデューサーさんがお話を聞いてくれたから
+わたし……いつも楽しくいられて────","Karena Produser-san mau mendengarkan ceritaku
+aku…… selalu bisa merasa senang────"
+7028001050060,はるき,どんどん先に進みたくなって、どんどん力も湧いてきて,"Aku jadi ingin terus maju, dan tenaga terus bermunculan"
+7028001050070,はるき,三次審査もきっと通る……そんな気がしました,Seleksi ketiga pun pasti lolos…… aku merasa begitu
+0000000000000,プロデューサー,"……そうか
+よかったよ","……Begitu
+Syukurlah"
+7028001050080,はるき,でも──まだまだ、ですよね,"Tapi── masih jauh, ya?"
+0000000000000,プロデューサー,"ああ、次は最終審査──
+もっと厳しい戦いになるだろうな","Iya, berikutnya seleksi terakhir──
+Pertarungannya akan lebih berat"
+0000000000000,プロデューサー,"だけど、はるきには最後まで
+楽しんでほしいと思うよ","Tapi, aku ingin Haruki
+menikmatinya sampai akhir"
+7028001050090,はるき,そうですねぇ……,Benar juga……
+7028001050100,はるき,それは、大丈夫じゃないでしょうか,"Itu, sepertinya tidak apa-apa"
+7028001050110,はるき,──プロデューサーさんがいれば,──Kalau ada Produser-san
+info,produce_events/702800105.json,
+Translator,Burbur,

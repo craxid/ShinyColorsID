@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000000,プロデューサー,"はるき、次の休みは
+どんなことするんだ？","Haruki, libur berikutnya
+kamu ngapain?"
+1028001001010010,はるき,"休み……！
+そうでした……","Libur……!
+Oh iya……"
+1028001001010020,はるき,"忘れてたので
+何も考えてなかったですねぇ","Aku lupa,
+jadi nggak mikir apa-apa yaa"
+1028001001010030,はるき,そうだ、プロデューサーさんに考えてもらおうかなぁ……！,"Oh iya, aku minta Produser-san mikirkan deh……!"
+select,,"外に出て日差しを
+浴びるとか","Keluar dan berjemur
+sinar matahari gitu"
+select,,"たまってる
+宿題をするとか","Mengerjakan PR
+yang menumpuk gitu"
+select,,"たまには
+家でゆっくり","Sesekali
+santai di rumah"
+1028001001010040,はるき,"ふふっ
+いいですねぇ","Fufu
+Bagus yaa"
+1028001001010050,はるき,"やっぱり、思いっ切り
+羽を伸ばしたいですね～","Memang aku mau
+merentangkan sayap sepenuh hati ya~"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1028001001010060,はるき,"それもいいですねぇ
+でも──","Itu juga bagus yaa
+Tapi──"
+1028001001010070,はるき,実は、そんなにためてないんですよ～,Sebenarnya PR-ku nggak menumpuk segitu lho~
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1028001001010080,はるき,な、なるほど……！,B-begitu ya……!
+1028001001010090,はるき,何しようかなぁ……,Aku ngapain yaa……
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102800100101.json,
+Translator,Burbur,

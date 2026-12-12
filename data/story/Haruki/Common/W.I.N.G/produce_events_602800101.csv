@@ -1,0 +1,23 @@
+id,name,text,trans
+6028001010010,はるき,…………,…………
+0000000000000,プロデューサー,はるき、大丈夫か？,"Haruki, kamu tidak apa-apa?"
+6028001010020,はるき,"はい……なんだか……
+心がすごく静かなんです","Iya…… entah kenapa……
+Hatiku sangat tenang"
+6028001010030,はるき,"静かすぎて……きっと、わたし
+どんな音も聞き逃さないと思います","Terlalu tenang…… pasti, aku
+tidak akan melewatkan suara apa pun"
+6028001010040,はるき,"だから……プロデューサーさん
+わたしにエールを、送ってください","Jadi…… Produser-san
+Tolong kirimkan sorakan untukku"
+6028001010050,はるき,絶対、わたしには聞こえますから──,"Pasti, aku akan mendengarnya──"
+0000000000000,プロデューサー,"ああ、もちろんだ
+ずっと、応援してる","Iya, tentu saja
+Aku selalu mendukungmu"
+0000000000000,プロデューサー,────いい顔してるな、はるき,"────Wajahmu bagus, ya, Haruki"
+6028001010060,はるき,わたし、すごく楽しいです,"Aku, sangat senang"
+6028001010070,はるき,"この気持ちが、みんなに伝わるように……
+精いっぱい、がんばりますね","Supaya perasaan ini tersampaikan ke semua orang……
+aku akan berusaha sekuat tenaga, ya"
+info,produce_events/602800101.json,
+Translator,Burbur,

@@ -1,0 +1,32 @@
+id,name,text,trans
+0000000000000,プロデューサー,お疲れ様、羽那,"Kerja bagus, Hana"
+0000000000000,プロデューサー,"リハーサル……羽那から見てどうだった？
+何か掴めたり、収穫はあったか？","Gladi resiknya…… menurut Hana gimana?
+Ada yang kamu tangkap, atau dapat sesuatu?"
+6027002020010,羽那,うーん、どうかなー,"Hmm, gimana yaa"
+6027002020020,羽那,"あはっ、でも
+もっとたくさん練習しなきゃだめだなってことはわかったよ","Ahak, tapi
+aku jadi tahu harus latihan lebih banyak lagi"
+0000000000000,プロデューサー,"……そうか。だけど、それも立派な収穫だと思うぞ
+リハーサルをやってよかったよ","……Begitu ya. Tapi itu juga hasil yang bagus menurutku
+Syukurlah kita gladi resik"
+6027002020030,羽那,──うん,──Iya
+6027002020040,羽那,……ねぇ,……Hei
+6027002020050,羽那,"リハーサル、プロデューサーから見て
+どうだったのかも教えてくれる？","Gladi resiknya, dari sudut pandang Produser
+gimana, kasih tahu juga dong?"
+0000000000000,プロデューサー,──えーっと……,──Hmm……
+6027002020060,羽那,"……あ、なんか
+すっごく言いにくそうーっ","……Ah, kayaknya
+susah banget diucapkan yaa"
+0000000000000,プロデューサー,"いや、すまん！
+そういうわけじゃ──","Nggak, maaf!
+Bukan begitu──"
+6027002020070,羽那,ふふっ、無理しなくて大丈夫だよ,"Fufu, nggak usah memaksakan diri, nggak apa-apa kok"
+6027002020080,羽那,それに今、すっごく大きな収穫があったもん,"Lagipula sekarang, aku dapat hasil yang sangat besar"
+0000000000000,プロデューサー,えっ……？,Eh……?
+6027002020090,羽那,"本番は、プロデューサーがたくさん感想言いたくなるような
+ステージにしたいなーって思ったこと──！","Di pertunjukan aslinya, aku mau bikin panggung
+yang bikin Produser ingin banyak berkomentar──!"
+info,produce_events/602700202.json,
+Translator,Burbur,

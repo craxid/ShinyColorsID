@@ -1,0 +1,25 @@
+id,name,text,trans
+1028001000710010,はるき,"あ、プロデューサーさん
+コーヒー淹れてるんですか？","Ah, Produser-san
+kamu lagi menyeduh kopi ya?"
+0000000000000000,プロデューサー,ああ、そうなんだ,"Iya, benar"
+1028001000710020,はるき,"じゃあ、これ使ってください……！
+今、100均の素材で作ってみたところなんですが──","Kalau begitu, pakai ini ya……!
+Barusan aku coba buat dari bahan toko 100 yen sih──"
+0000000000000000,プロデューサー,"……！
+なんだ、これは……丸くて可愛いけど──","……!
+Apa ini…… bulat dan lucu sih──"
+select,,コースターかな？,Tatakan gelas kali ya?
+select,,……メダルかな？,……Medali kali ya?
+select,,お花の折り紙かな,Origami bunga kali ya
+1028001000710030,はるき,正解です……！,Benar……!
+1028001000710040,はるき,コーヒーのお供にぜひお使いください……！,Silakan pakai buat teman kopi ya……!
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1028001000710050,はるき,ふふっ、それもいいですね～,"Fufu, itu juga bagus ya~"
+1028001000710060,はるき,プロデューサーさんはお仕事がんばってますから,Soalnya Produser-san berusaha dalam kerjaan
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1028001000710070,はるき,お花にも見えますねぇ……,Kelihatan kayak bunga juga yaa……
+1028001000710080,はるき,でも、それなら今渡さないですよ～,Tapi kalau begitu aku nggak kasih sekarang lho~
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102800100071.json,
+Translator,Burbur,

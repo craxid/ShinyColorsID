@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000000,プロデューサー,"はるきは高校に入る時に
+実家を離れたんだよな","Haruki waktu masuk SMA
+meninggalkan rumah orang tua kan"
+1028001000210010,はるき,"はい
+そうですよ～","Iya
+Benar lho~"
+1028001000210020,はるき,"今は
+お姉ちゃんの家に居候してます","Sekarang
+aku numpang di rumah onee-chan"
+0000000000000000,プロデューサー,なるほどな……,Oh begitu ya……
+select,,"だからしっかり
+してるのかな","Makanya kamu
+bisa diandalkan kali ya"
+select,,"寂しくなったり
+しないか？","Kamu nggak
+kesepian?"
+select,,"実家には帰ったり
+するのか？","Kamu pulang ke
+rumah orang tua nggak?"
+1028001000210030,はるき,え……そうですか……？,Eh…… gitu ya……?
+1028001000210040,はるき,"あんまりそんなこと
+言われたことないんですけど……","Aku nggak terlalu pernah
+dibilang begitu sih……"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1028001000210050,はるき,寂しいはあんまりないかもしれないですねぇ,Kesepian kayaknya nggak terlalu ada yaa
+1028001000210060,はるき,今はそれどころではないといいますか……,Sekarang bukan saatnya begitu sih……
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1028001000210070,はるき,"そうですねぇ……
+でもなかなかしょっちゅうは……","Iya yaa……
+Tapi nggak bisa sering-sering……"
+1028001000210080,はるき,そろそろ、帰りたいですねぇ……,Sudah saatnya aku mau pulang yaa……
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102800100021.json,
+Translator,Burbur,

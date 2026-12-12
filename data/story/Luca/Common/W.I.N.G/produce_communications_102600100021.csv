@@ -1,0 +1,31 @@
+id,name,text,trans
+0000000000000000,プロデューサー,"お、ルカ……
+おはよう！","Oh, Luca……
+Selamat pagi!"
+0000000000000000,プロデューサー,今日は朝早い予定でごめんな,Hari ini maaf jadwal pagi-pagi
+1026001000210010,ルカ,…………,…………
+0000000000000000,プロデューサー,"でも早めに来てくれて助かるよ……！
+朝に強い方だったりするのかな","Tapi terbantu kamu datang lebih awal……！
+Apa kamu tipe yang kuat pagi?"
+select,,"モーニングコールも
+いらないか","Morning call juga
+tidak perlu?"
+select,,"朝食がまだなら
+一緒にどうかな？","Kalau sarapan belum
+bersama bagaimana?"
+select,,準備もバッチリか？,Persiapannya juga sempurna?
+1026001000210020,ルカ,アンタからモーニングコール？,Dari kamu morning call?
+1026001000210030,ルカ,"ハッ……！
+冗談がうまいじゃん","Hah……！
+Leluconmu bagus, kan"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa bicara dengan menyenangkan, ya)"
+1026001000210040,ルカ,もう済ませた,Sudah selesai
+1026001000210050,ルカ,"どっちにしろ
+一緒に食おうとは思わねェけど……","Bagaimanapun
+tidak berpikir makan bersama, sih……"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, bisa bicara biasa, mungkin)"
+1026001000210060,ルカ,…………,…………
+1026001000210061,ルカ,うるせェな……,"Berisik, ya……"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,"(Uh…… gawat. Seharusnya bilang hal lain, ya……)"
+info,produce_communications/102600100021.json,
+Translator,,

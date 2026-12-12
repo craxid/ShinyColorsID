@@ -1,0 +1,22 @@
+id,name,text,trans
+4026001000130010,ルカ,──よし……そろそろ出番か,──Baik…… sudah waktunya tampil?
+0000000000000000,プロデューサー,"そうだな……
+ルカ────","Benar juga……
+Luca────"
+select,,思いっきりやってこい！,Lakukan sepuasnya!
+select,,期待してるぞ,"Aku berharap padamu, lho"
+select,,問題なさそうか？,Sepertinya tidak ada masalah?
+4026001000130020,ルカ,"うるせェな
+声がデカいんだよ……","Berisik, ya
+Suaramu besar……"
+0000000000000000,プロデューサー,（よし、リラックスできたみたいだ）,"(Baik, sepertinya dia bisa rileks)"
+4026001000130030,ルカ,"ふん……
+別にアンタのためじゃねェ","Hmph……
+Bukan demi kamu"
+0000000000000000,プロデューサー,（うん……問題なさそうかな）,"(Iya…… sepertinya tidak ada masalah, ya)"
+4026001000130040,ルカ,"あるわけねェだろ……
+オメェはどっかに行ってろ","Mana mungkin tidak ada……
+Kamu pergi ke suatu tempat sana"
+0000000000000000,プロデューサー,（しまった……他のことを言えばよかった）,(Gawat…… seharusnya bilang hal lain)
+info,produce_communication_cheers/402600100013.json,
+Translator,,

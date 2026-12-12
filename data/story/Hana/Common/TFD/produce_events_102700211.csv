@@ -1,0 +1,42 @@
+id,name,text,trans
+1027002010010,羽那,寮のご飯が美味しくてー……,Makanan di asrama enak banget……
+1027002010020,羽那,"でも、アイドルは食べすぎないように
+気を付けた方がいいよね？","Tapi idol sebaiknya hati-hati
+jangan makan kebanyakan ya?"
+0000000000000,プロデューサー,"ははっ、ご飯が美味しいのはいいことだし
+我慢しなくたっていいんじゃないか？","Hahak, makanan enak itu hal bagus,
+jadi nggak usah menahan diri juga nggak apa-apa kan?"
+1027002010030,羽那,えーっ──！,Eeeh──!
+1027002010040,羽那,"我慢しなくていい、って──
+それであたしが太っちゃったらどうするの？","Nggak usah menahan diri, kata kamu──
+kalau aku jadi gemuk gimana?"
+1027002010050,羽那,……プロデューサー、責任取ってくれる？,……Produser mau tanggung jawab?
+0000000000000,プロデューサー,そ、そうだな……,B-benar juga ya……
+0000000000000,プロデューサー,"よし。その時は責任を取って、しっかり
+減量用のトレーニングメニューを考えるよ","Oke. Waktu itu aku bakal tanggung jawab dan
+menyusun menu latihan buat menurunkan berat badan dengan benar"
+1027002010060,羽那,それ絶対大変なやつ──！,Itu pasti berat banget──!
+1027002010070,羽那,"はぁ……寮のみんなに
+食事の管理ってどうしてるか聞いてみようかな","Haa…… Aku coba tanya semua orang di asrama deh,
+mereka mengatur makan gimana"
+0000000000000,プロデューサー,"はは……！
+だけど、羽那が寮生活も楽しめてるみたいでよかったよ","Haha……!
+Tapi syukurlah Hana kelihatan menikmati hidup di asrama"
+0000000000000,プロデューサー,"地元からひとりで出てきて──
+心細いこともあるんじゃないかって思ってたからさ","Soalnya kupikir, kamu datang sendiri dari kampung halaman──
+pasti ada kalanya merasa kesepian"
+1027002010080,羽那,"……そうだね、寮はいつも賑やかだから
+心細いって思ったことはないなー","……Iya ya, asrama selalu ramai,
+jadi aku nggak pernah merasa kesepian"
+1027002010100,羽那,"──そうだ
+プロデューサーも今度寮のご飯、食べに来ない？","──Oh iya
+Produser kapan-kapan mau datang makan di asrama nggak?"
+0000000000000,プロデューサー,えっ……！,Eh……!
+0000000000000,プロデューサー,"いやいや、大丈夫だよ
+寮のみんなに迷惑がかかっちゃうかもしれないしさ！","Nggak nggak, nggak usah
+Nanti bisa merepotkan semua orang di asrama!"
+1027002010110,羽那,"えーっ、そうかな？
+遠慮しなくていいのにーっ","Eeeh, masa?
+Padahal nggak usah sungkan lhooo"
+info,produce_events/102700211.json,
+Translator,Burbur,

@@ -1,0 +1,85 @@
+id,name,text,trans
+2028008020010,はるき,──────……,──────……
+2028008020020,はるき,…………,…………
+0000000000000,店員,"あれ、はるきちゃん？　だよね
+今こっちなんだ","Eh, Haruki-chan? Benar, kan
+Sekarang kamu di sini, ya"
+2028008020030,はるき,"ふふ、お久しぶりです……！
+散歩の休憩で寄らせてもらいました","Fufu, lama tidak bertemu……！
+Aku mampir untuk istirahat jalan-jalan"
+0000000000000,店員,"そうなんだ。なんにも変わらなくて退屈じゃない？
+──あ、いつもの自家製レモネードでいいかな？","Begitu. Tidak ada yang berubah, tidak bosan?
+──Ah, lemonade buatan sendiri yang biasa, boleh?"
+2028008020040,はるき,"わぁっ……！
+はい！　それで……！","Waa……！
+Iya! Itu saja……！"
+0000000000000,店員,…………何か、スケッチでもしに行くの？,…………Apa kamu mau pergi membuat sketsa?
+2028008020050,はるき,え？,Eh?
+0000000000000,店員,スケッチブック、持ってるから,Karena kamu membawa buku sketsa
+2028008020060,はるき,"いえ……そういうわけじゃなくて……！
+これは──お守りみたいなもので","Tidak…… bukan begitu……！
+Ini── seperti jimat"
+0000000000000,店員,お守り？,Jimat?
+2028008020070,はるき,"はい
+万が一、描き留めておきたいものがあった時のため──","Iya
+Untuk berjaga-jaga, kalau ada hal yang ingin kugambar──"
+0000000000000,店員,"そういえば美術系の学校行ってるんだっけ
+描きたくなるようなもの、見つかるといいね","Oh ya, kamu sekolah seni, ya
+Semoga menemukan hal yang membuatmu ingin menggambar"
+0000000000000,歌詞,"『箱庭のファーム 狭すぎるんだよ 
+可能性 試したい』","『Farm taman mini Terlalu sempit
+Kemungkinan Ingin kucoba』"
+0000000000000,歌詞,"『直球勝負 描き出すイメージ
+間髪入れずに 塗り替える』","『Pertarungan langsung Gambar yang digambar
+Tanpa jeda Warnai ulang』"
+0000000000000,プロデューサー,"『たくさん写真ありがとう
+いいところだな』","『Terima kasih banyak fotonya
+Tempat yang bagus, ya』"
+2028008020080,はるき,『プロデューサーさんも一度、ぜひ』,"『Produser-san juga sekali, silakan』"
+2028008020090,はるき,…………,…………
+2028008020100,はるき,『まだ、見つかっていません』,"『Masih, belum kutemukan』"
+2028008020110,はるき,『どんなふうに歌えばいいのか』,『Bagaimana sebaiknya aku bernyanyi』
+0000000000000,プロデューサー,………………,………………
+2028008020120,はるき,『歌の中のわたしは』,『Aku di dalam lagu』
+2028008020130,はるき,『縦横無尽に駆け回る音とリズムの中で』,『Di tengah suara dan ritme yang berlari ke segala arah』
+2028008020140,はるき,『迷いもなく　楽しそうで』,『Tanpa ragu terlihat senang』
+2028008020150,はるき,"『くるくる回ってる
+からだ中の歯車フル回転してて』","『Berputar-putar
+Roda gigi di seluruh badan berputar penuh』"
+2028008020160,はるき,『まぶしくて』,『Menyilaukan』
+2028008020170,はるき,"『わたしに
+そんな瞬間がないわけではないですけど』","『Bagiku
+bukan berarti momen seperti itu tidak ada, tapi』"
+2028008020180,はるき,"『でも
+うらやましい』","『Tapi
+aku iri』"
+2028008020190,はるき,『現実のわたしはもっと』,『Aku yang sebenarnya lebih』
+2028008020200,はるき,──────……,──────……
+0000000000000,プロデューサー,"『前にも言ったけど
+無理して見つけなくてもいい、と俺は思ってる』","『Seperti yang kukatakan sebelumnya
+tidak usah memaksakan menemukan, kurasa』"
+2028008020210,はるき,『無理をしてるわけじゃなくて』,『Aku bukan memaksakan diri』
+2028008020220,はるき,『納得できないままじっとすることのほうが』,『Diam saja tanpa bisa menerima justru』
+2028008020230,はるき,………………,………………
+2028008020240,はるき,『ごめんなさい、自分でもまとまってないのに』,"『Maaf, padahal aku sendiri belum rapi』"
+0000000000000,プロデューサー,………………,………………
+0000000000000,プロデューサー,『はるきはもっと遠くがあるって思うんだな』,"『Haruki berpikir masih ada yang lebih jauh, ya』"
+2028008020250,はるき,…………,…………
+0000000000000,プロデューサー,………………,………………
+2028008020260,はるき,…………,…………
+2028008020270,はるき,"──────ごちそうさま！
+やっぱりお母さんのカレー、美味しいね","──────Terima kasih makanannya!
+Kari okaa-san memang enak, ya"
+2028008020280,はるき,じゃあ、いってくるね……！,"Kalau begitu, aku pergi dulu, ya……！"
+0000000000000,プロデューサー,…………下りは順調だな,"…………Perjalanan turun lancar, ya"
+0000000000000,ラジオの声,"『今日は各地で流星群が見られそうです
+一部地域では──────』","『Hari ini di berbagai tempat hujan meteor sepertinya terlihat
+Di sebagian daerah──────』"
+2028008020290,はるき,………………,………………
+2028008020300,off,諦めたくない,Aku tidak ingin menyerah
+2028008020310,off,何かが、そこに,"Sesuatu, di sana"
+2028008020320,off,あるかもしれないなら,Kalau mungkin ada
+2028008020330,off,待ってて,"Tunggu, ya"
+2028008020340,off,今,Sekarang
+info,produce_events/202800802.json,
+Translator,Burbur,

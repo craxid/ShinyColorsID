@@ -1,0 +1,27 @@
+id,name,text,trans
+1028001000310010,はるき,むむ……,Hmm……
+0000000000000000,プロデューサー,どうした？　はるき,Kenapa? Haruki
+1028001000310020,はるき,"実は今日、朝ごはん食べずに
+来てしまいまして……","Sebenarnya hari ini aku datang
+tanpa sarapan……"
+1028001000310030,はるき,今頃になってお腹が……,Sekarang perutku……
+select,,"ヨーグルトなら
+あるぞ","Kalau yoghurt
+ada lho"
+select,,"おやつなら
+あるんだが","Kalau camilan
+ada sih"
+select,,もう少し我慢だ,Tahan sedikit lagi ya
+1028001000310040,はるき,いただいてもいいんですか……？,Boleh kuminta nggak ya……?
+1028001000310050,はるき,"ありがとうございます
+助かります～","Terima kasih banyak
+Sangat membantu~"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1028001000310060,はるき,そうですね、ちょっとだけ……,"Iya ya, sedikit saja……"
+1028001000310070,はるき,でも、みんなが来てからがいいですよね……,"Tapi, sesudah semua datang lebih baik ya……"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1028001000310080,はるき,そ、そうですね……！,B-benar juga ya……!
+1028001000310090,はるき,…………,…………
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102800100031.json,
+Translator,Burbur,

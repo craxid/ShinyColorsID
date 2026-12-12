@@ -1,0 +1,56 @@
+id,name,text,trans
+5008002080010,羽那,MVP？,MVP?
+0000000000000,プロデューサー,"ああ、みんながMVPだ！
+おめでとう……！","Iya, semua orang MVP!
+Selamat……！"
+5008002080020,はるき,"わぁ……！
+ふふっ────","Waa……！
+Fufu────"
+5008002080030,ルカ,…………,…………
+0000000000000,プロデューサー,ルカ……どうかしたか？,Luca…… ada apa?
+5008002080040,ルカ,別に……,Tidak……
+5008002080050,はるき,ルカちゃん、あの…………,"Luca-chan, itu…………"
+5008002080060,はるき,ありがとう────,Terima kasih────
+5008002080070,はるき,"ルカちゃんが、いてくれたから
+わたしはここに立ててると思う……！","Karena Luca-chan ada
+aku bisa berdiri di sini, kurasa……！"
+5008002080080,羽那,ふふっ、あたしからも──！,"Fufu, dariku juga──！"
+5008002080090,羽那,"ありがとう
+ルカちゃんも、はるきちゃんも","Terima kasih
+Luca-chan juga, Haruki-chan juga"
+5008002080100,はるき,"わぁ、わたしもだよ……！
+羽那ちゃん、いつもありがとう──","Waa, aku juga, lho……！
+Hana-chan, selalu terima kasih──"
+5008002080110,ルカ,──────……,──────……
+0000000000000,プロデューサー,"お……！
+みんな、呼ばれてるぞ！","Oh……！
+Semua orang, dipanggil, lho!"
+0000000000000,プロデューサー,──もう一度、挨拶してこよう！,"──Sekali lagi, ayo menyapa!"
+5008002080120,はるき,アンコール、ありがとうございます……！,"Encore, terima kasih……！"
+5008002080130,はるき,わたしたちのステージ、どうでしたかー？,"Panggung kami, bagaimana?"
+5008002080140,羽那,"あはっ、みんなの声すごーいっ
+ありがとう──！","Aha, suara semua orang luar biasa
+Terima kasih──！"
+5008002080150,ルカ,…………,…………
+5008002080160,はるき,"……えっと
+今回のステージに向けて、いろんなことを考えました","……Ehm
+Untuk panggung kali ini, aku memikirkan berbagai hal"
+5008002080170,はるき,"いっぱい考えて……
+いっぱい迷って……","Banyak berpikir……
+banyak bingung……"
+5008002080180,はるき,"それで、辿り着いた答えが
+このステージです","Lalu, jawaban yang kucapai adalah
+panggung ini"
+5008002080190,はるき,"……みなさんは
+今日のステージを見て、どんなふうに思いましたか？","……Semuanya
+melihat panggung hari ini, bagaimana perasaan kalian?"
+5008002080200,はるき,……ふふ,……Fufu
+5008002080210,はるき,"コメティックというユニットの──
+描く色……","Unit CoMETIK──
+warna yang digambar……"
+5008002080220,はるき,"今日のステージを通して
+みなさんに伝えられてたら……","Lewat panggung hari ini
+kalau tersampaikan ke semua orang……"
+5008002080230,はるき,わたしは、うれしいです──────,"Aku, senang──────"
+info,produce_events/500800208.json,
+Translator,Burbur,

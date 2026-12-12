@@ -1,0 +1,46 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,Begitu ya…… kami tidak bisa tampil ya
+7901001080010,はづき,"……不参加って連絡が来たとき、
+聞き間違いかと思いました","……Waktu kontak tidak tampil datang,
+saya kira saya salah dengar"
+7901001080020,はづき,"私には、どうして彼女が参加できないのか
+ちっともわかりません……！","Saya sama sekali tidak paham
+kenapa dia tidak bisa tampil……!"
+7902001080010,社長,"その気持ちはわかるが……これが結果なんだ
+受け入れるより他にあるまい","Perasaan itu aku paham sih…… ini hasilnya
+Tidak ada pilihan selain menerima"
+7901001080030,はづき,"……私、きっとあの子のファンだったんですね
+だからこの結果が、悔しくてたまらないんです……","……Saya pasti penggemar anak itu ya
+Makanya hasil ini bikin saya kesal banget……"
+0000000000000,プロデューサー,"俺もです。彼女のプロデューサーである俺自身が、
+誰よりも彼女のファンでしたから","Saya juga. Saya sendiri sebagai produsernya,
+adalah penggemar terbesarnya"
+0000000000000,プロデューサー,"……社長
+俺、彼女に会いに行ってきます","……Presiden
+Saya pergi menemuinya"
+7902001080020,社長,ああ、そうするといい,"Iya, lakukan begitu"
+0000000000000,プロデューサー,"…………
+『W.I.N.G.』の出場は──できないそうだ","…………
+Penampilan di ""W.I.N.G.""── katanya nggak bisa"
+7027001080010,羽那,……そっかー,……Gitu yaa
+0000000000000,プロデューサー,"……すまない
+こんなつもりじゃ──","……Maaf
+Aku nggak bermaksud begini──"
+7027001080020,羽那,──あはっ,──Ahak
+7027001080030,羽那,"プロデューサーは、あたしが
+『W.I.N.G.』に出場できるって、思ってくれてたんだ？","Produser berpikir aku bisa
+tampil di ""W.I.N.G."" ya?"
+0000000000000,プロデューサー,"もちろん……！
+羽那なら絶対に大丈夫だって、思ってたよ","Tentu saja……!
+Aku pikir Hana pasti bisa lho"
+7027001080040,羽那,"……優勝できるって、
+思ってた？","……Kamu pikir aku
+bisa juara?"
+0000000000000,プロデューサー,ああ,Iya
+7027001080050,羽那,…………,…………
+7027001080060,羽那,じゃあ、あたしはそれでいいかな,"Kalau begitu, buatku itu saja cukup deh"
+7027001080070,羽那,"プロデューサーにとっては、
+あたしが優勝なら──！","Kalau buat Produser
+aku juaranya──!"
+info,produce_events/702700108.json,
+Translator,Burbur,

@@ -1,0 +1,33 @@
+id,name,text,trans
+0000000000000000,プロデューサー,"羽那、プロフィールの特技欄に
+『美味しそうに食べること』って書いてたけど","Hana, di kolom keahlian khusus profilmu
+kamu menulis ""makan dengan kelihatan enak"" sih"
+0000000000000000,プロデューサー,羽那は、食べることが好きなのか？,Hana suka makan ya?
+1027001000810010,羽那,あはっ、別に普通かな？,"Ahak, biasa saja kali ya?"
+1027001000810020,羽那,"特技が思いつかなくって
+前に友達にそう言われたから書いたの","Aku nggak kepikiran keahlian khusus,
+jadi kutulis yang dulu dibilang temanku"
+select,,"その特技、見せて
+もらわないとな","Keahlian itu, aku harus
+melihatnya nih"
+select,,そうか……,Begitu ya……
+select,,"それは……
+特技なのか？","Itu……
+keahlian ya?"
+1027001000810030,羽那,"あはっ、うん
+いいよ","Ahak, iya
+Boleh kok"
+1027001000810040,羽那,"あたしが美味しそうに食べるところ、
+見ててね？","Perhatikan aku makan
+dengan kelihatan enak ya?"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+0000000000000000,プロデューサー,他にも特技、見つかるといいな,Semoga kamu menemukan keahlian lain juga ya
+1027001000810050,羽那,"うーん、そっかー
+何かないか、探してみるね","Hmm, gitu yaa
+Aku coba cari ada apa nggak ya"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1027001000810060,羽那,えっ、だめかな？,"Eh, nggak boleh ya?"
+1027001000810070,羽那,いいと思ったんだけどなー,Padahal kupikir bagus lho
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102700100081.json,
+Translator,Burbur,

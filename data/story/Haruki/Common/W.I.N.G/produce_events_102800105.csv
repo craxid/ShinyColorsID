@@ -1,0 +1,121 @@
+id,name,text,trans
+0000000000000,プロデューサー,────るき,────ruki
+0000000000000,プロデューサー,はるき────,Haruki────
+1028001050010,はるき,"────！
+プロデューサーさん……！　わわっ……！","────！
+Produser-san……！ Wawah……！"
+0000000000000,プロデューサー,"す、すまん
+止めなくても────","M-maaf
+Tidak usah berhenti────"
+0000000000000,プロデューサー,"歌のチェックしてたのか？
+よかったら俺にも聞かせてほしいんだけど","Kamu sedang memeriksa lagu?
+Kalau boleh, aku juga ingin mendengarnya"
+1028001050020,はるき,"えっと、まだ試行錯誤中で
+お恥ずかしいのですが……","Ehm, aku masih coba-coba
+jadi malu, tapi……"
+1028001050030,はるき,イヤホンどうぞ……！,Silakan earphone-nya……！
+0000000000000,プロデューサー,"お、ありがとう
+じゃあ、片方もらって──────……","Oh, terima kasih
+Kalau begitu, kupinjam sebelah──────……"
+1028001050040,はるき,"この歌い方でいいのかな、とか
+もっと違うやり方が合うかなとか──","Apa cara bernyanyi ini sudah benar,
+atau cara lain lebih cocok, ya──"
+1028001050050,はるき,考えてたんですけど、わからなくなってきました,"Aku memikirkannya, tapi jadi tidak tahu lagi"
+0000000000000,プロデューサー,"そうなのか……
+もう十分にも思えるけど────","Begitu……
+Padahal kurasa sudah cukup bagus, tapi────"
+0000000000000,プロデューサー,こだわってくれてるんだな,"Kamu sangat memperhatikan detail, ya"
+1028001050060,はるき,いえ────,Tidak────
+1028001050070,はるき,"みんなが思わず足を止めて……
+聞いてもらえるような歌にしたいんです","Aku ingin jadi lagu yang membuat semua orang tanpa sadar berhenti……
+dan mau mendengarkannya"
+1028001050080,はるき,"それで、みんなの心を少しでも
+動かすことができたらって──","Lalu, kalau bisa menggerakkan hati semua orang
+walau sedikit saja──"
+0000000000000,プロデューサー,──はるき、初めて会った時もそんなこと言ってたよな,"──Haruki, saat pertama bertemu juga bilang begitu, ya"
+1028001050090,はるき,"えっ……
+そうでしたか……？","Eh……
+Begitu, ya……？"
+1028001050100,はるき,"言ってたかも……
+成長してないってことでしょうか","Mungkin aku bilang……
+Apa itu artinya aku belum berkembang?"
+0000000000000,プロデューサー,──いや、それを一番大事にしてるってことじゃないか？,"──Tidak, itu artinya kamu paling menghargai hal itu, kan?"
+1028001050110,はるき,──────……,──────……
+1028001050120,はるき,"いえ、わたしが、一番大事にしてるのは──
+もっと、自分のことだと思います","Tidak, yang paling kuhargai adalah──
+kurasa lebih ke diriku sendiri"
+0000000000000,プロデューサー,────────,────────
+1028001050130,はるき,"世界が色づいていくような
+すべての扉が開いたような──","Seperti dunia yang mulai berwarna
+Seperti semua pintu terbuka──"
+1028001050140,はるき,今までの自分が全部変わってしまうような────,Seperti diriku selama ini akan berubah seluruhnya────
+1028001050150,はるき,"────わたし、広い世界が見たいんです
+アイドルならそれができるかもって","────Aku ingin melihat dunia yang luas
+Kalau jadi idol, mungkin itu bisa kulakukan"
+1028001050160,はるき,なんて、こんなこと言ったらアイドル失格ですかね……,"Kalau bilang begitu, apa aku tidak layak jadi idol, ya……"
+0000000000000,プロデューサー,いや……,Tidak……
+0000000000000,プロデューサー,"なんだか、わかった気がするよ
+はるきの原動力みたいなものが","Entah kenapa, kurasa aku jadi paham
+Semacam sumber tenagamu, Haruki"
+select,,そのままで行こう,Ayo lanjut seperti itu saja
+select,,いろんな人がいる,Ada berbagai macam orang
+select,,手放さないでほしい,Tolong jangan lepaskan itu
+1028001050170,はるき,え……いいんですか？,Eh…… boleh?
+1028001050180,はるき,怒られるかなって思いました,Kupikir aku akan dimarahi
+0000000000000,プロデューサー,いや、怒るどころか──,"Tidak, bukan dimarahi──"
+0000000000000,プロデューサー,"はるきがそれを原動力にしているなら
+俺は、もっと応援したいと思う","Kalau Haruki menjadikannya sumber tenaga,
+aku justru ingin lebih mendukungmu"
+1028001050190,はるき,応援…………,Mendukung…………
+1028001050200,はるき,"実はわたし、こんなことを
+人に話すの初めてで……","Sebenarnya, ini pertama kalinya aku
+menceritakan hal seperti ini ke orang……"
+1028001050210,はるき,応援してくれる人も、初めてです,"Orang yang mendukungku juga, ini pertama kalinya"
+0000000000000,プロデューサー,"お、そうか……！
+光栄だな","Oh, begitu……！
+Suatu kehormatan"
+1028001050220,はるき,"ふふ～
+秘密でお願いしますね……！","Fufu～
+Tolong rahasiakan, ya……！"
+0000000000000,プロデューサー,"どこに情熱を感じるか
+どこを目標にするか────","Di mana kamu merasakan gairah
+Apa yang kamu jadikan tujuan────"
+0000000000000,プロデューサー,むしろ、それがわかってるだけでも強いんじゃないか？,"Justru, hanya dengan mengetahuinya saja sudah kuat, bukan?"
+1028001050230,はるき,そうでしょうか……,"Begitu, ya……"
+1028001050240,はるき,"でも、心が燃えるようなものって
+曖昧なもので、いつ出会えるかもわからなくて──","Tapi, hal yang membakar hati itu
+sesuatu yang samar, dan tidak tahu kapan akan bertemu──"
+1028001050250,はるき,"とても
+もろいもののような気がします","Rasanya sangat
+rapuh"
+0000000000000,プロデューサー,──そうかもしれないな,──Mungkin memang begitu
+0000000000000,プロデューサー,だからこそ、大事にしていこう,"Justru karena itu, ayo kita hargai"
+1028001050260,はるき,大事に……,Dihargai……
+1028001050270,はるき,今は曖昧なままでも、いいんでしょうか,Apa sekarang boleh tetap samar seperti ini?
+0000000000000,プロデューサー,"おう。そんなに簡単にわかったら
+つまらないだろう？","Tentu. Kalau semudah itu memahaminya,
+justru membosankan, kan?"
+1028001050280,はるき,"ふふっ……
+はい……！","Fufu……
+Iya……！"
+0000000000000,プロデューサー,それははるきにとって大事なものだと思うから,Karena kurasa itu hal yang penting bagi Haruki
+1028001050290,はるき,大事…………,Penting…………
+1028001050300,はるき,こんなに、不確かなものですけど……,Padahal ini sesuatu yang sangat tidak pasti……
+1028001050310,はるき,"──いえ、不確かだから
+いいのかもしれませんね","──Tidak, justru karena tidak pasti
+mungkin itu bagus, ya"
+1028001050320,はるき,"追いかけてみたくなるし、
+触れてみたいと思う──","Aku jadi ingin mengejarnya,
+dan ingin menyentuhnya──"
+0000000000000,プロデューサー,ああ,Iya
+1028001050330,はるき,"形にしたくなってしまう
+──表現することに似てますね","Aku jadi ingin memberinya bentuk
+──Mirip dengan mengekspresikan diri, ya"
+1028001050340,はるき,"わたし……見られるでしょうか
+世界が色づくような瞬間","Apa aku…… bisa melihatnya?
+Momen saat dunia mulai berwarna"
+0000000000000,プロデューサー,"できるよ、はるきなら
+何度でも","Bisa, kalau Haruki
+Berkali-kali pun"
+info,produce_events/102800105.json,
+Translator,Burbur,

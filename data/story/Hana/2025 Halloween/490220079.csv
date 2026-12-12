@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,パンプキンパイの香りがするアロマなぁ──,Aroma terapi yang wanginya pai labu ya──
+0000000000000,プロデューサー,"（試供品、つい受け取っちゃったけど……
+いやー……珍しいよな……。季節柄ってやつか……？）","(Sampel gratis, tanpa sadar kuterima sih……
+Wah…… langka ya……. Karena musimnya kali ya……?)"
+0000000000000,プロデューサー,"まぁでもせっかくもらったし、
+ちょっとぐらい試してみるか……！","Yah, tapi sudah terlanjur dapat,
+coba sedikit deh……!"
+0000000000000,プロデューサー,────────え？,────────Eh?
+0000000000000,off,気がつくと、見知らぬ部屋の中にいた,"Tahu-tahu, aku berada di kamar yang asing"
+0000000000000,off,"目の前には異世界の羽那
+──どうやらまた迷い込んでしまったらしい","Di depan mata ada Hana dari dunia lain
+──Sepertinya aku tersesat lagi"
+0000000000000,off,"脱出しようと調べた唯一の扉には鍵がかかっていて
+開けるためには番号が必要だった","Satu-satunya pintu yang kuperiksa buat kabur terkunci,
+dan buat membukanya perlu nomor"
+0000000000000,off,"『あたしに勝ったら、鍵の番号教えてあげるね？』と
+羽那は言った────","""Kalau kamu menang melawanku, kukasih tahu nomor kuncinya ya?""
+kata Hana────"
+0000000000000,プロデューサー,"勝ったら教えてくれる──って
+じゃあもし、俺が負けたら……？","Kalau menang kamu kasih tahu──
+terus kalau aku kalah……?"
+4902200790010,羽那,"プロデューサーが負けたら……
+──あたしがプロデューサーを食べちゃう","Kalau Produser kalah……
+──aku bakal memakan Produser"
+0000000000000,プロデューサー,えっ……！？,Eh……!?
+4902200790020,羽那,"だってプロデューサー、さっきから
+すっごくいい匂いさせてるんだもん。……ね？","Soalnya Produser dari tadi
+wanginya enak banget. ……Ya kan?"
+4902200790030,羽那,"……ふふっ
+それじゃあ、ゲーム──始めよっか","……Fufu
+Kalau gitu, ayo mulai── gamenya"
+info,special_communications/490220079.json,
+Translator,Burbur,

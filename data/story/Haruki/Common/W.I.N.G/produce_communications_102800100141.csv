@@ -1,0 +1,27 @@
+id,name,text,trans
+1028001001410010,はるき,……ぐすっ,……Srot
+0000000000000000,プロデューサー,はるき……？,Haruki……?
+1028001001410020,はるき,"わっ……えっと、ごめんなさい……
+可愛い絵本を買ったんですけど──","Wah…… hmm, maaf……
+Aku beli buku bergambar lucu sih──"
+1028001001410030,はるき,まさか、泣けるようなお話とは思わなくって……！,Aku nggak menyangka ceritanya bikin menangis……!
+select,,俺も読みたいな,Aku juga mau baca deh
+select,,ハンカチどうぞ,Ini saputangan
+select,,"読んだことは
+あるけど……","Aku pernah baca
+sih……"
+1028001001410040,はるき,読みますか……？,Kamu mau baca……?
+1028001001410050,はるき,"プロデューサーさんと
+感想話せるとうれしいです……！","Kalau bisa ngobrol kesan bareng Produser-san
+aku senang……!"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1028001001410060,はるき,あ、ありがとうございます……！,"Ah, terima kasih banyak……!"
+1028001001410070,はるき,でも、びっくりして涙は引っ込んじゃったかも……,"Tapi, aku kaget dan air matanya masuk lagi kali ya……"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1028001001410080,はるき,"──あ
+プロデューサーさんはそうでもなかったですか……？","──Ah
+Produser-san nggak begitu ya……?"
+1028001001410090,はるき,わたし、泣けるツボがおかしいんですかねぇ……,Titik menangisku aneh nggak yaa……
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102800100141.json,
+Translator,Burbur,

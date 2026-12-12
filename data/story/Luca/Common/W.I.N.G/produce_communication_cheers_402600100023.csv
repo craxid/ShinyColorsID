@@ -1,0 +1,20 @@
+id,name,text,trans
+4026001000230010,ルカ,"なんだよ……
+言いたいことでもあんのかよ？","Apa, sih……
+Ada hal yang ingin kamu bilang?"
+0000000000000000,プロデューサー,"え？
+ああ、そうだな……！","Eh?
+Ah, benar juga……！"
+select,,きっと上手くいく,Pasti berjalan baik
+select,,いつも通りにいこう,Ayo seperti biasanya
+select,,大丈夫か？,Tidak apa-apa?
+4026001000230020,ルカ,適当言いやがって……,Bicara seenaknya……
+0000000000000000,プロデューサー,（よし、リラックスできたみたいだな）,"(Baik, sepertinya dia bisa rileks)"
+4026001000230030,ルカ,"言われなくても
+わかってんだよ……","Tanpa dibilang pun
+aku tahu, lho……"
+0000000000000000,プロデューサー,（うん……落ち着いているみたいだ）,(Iya…… sepertinya dia tenang)
+4026001000230040,ルカ,んなもん知るかよ……,Mana kutahu……
+0000000000000000,プロデューサー,（しまった……他のことを言えばよかった）,(Gawat…… seharusnya bilang hal lain)
+info,produce_communication_cheers/402600100023.json,
+Translator,Burbur,

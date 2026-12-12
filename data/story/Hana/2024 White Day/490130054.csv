@@ -1,0 +1,24 @@
+id,name,text,trans
+0000000000000,プロデューサー,"羽那、これ
+ホワイトデーのプレゼントだ","Hana, ini
+hadiah White Day"
+0000000000000,プロデューサー,今度はちゃんと覚えてたぞ……！,Kali ini aku ingat betul lho……!
+4901300540010,羽那,あはっ、ありがとう,"Ahak, makasih"
+4901300540020,羽那,……これ、カタログ？,……Ini katalog?
+0000000000000,プロデューサー,"ああ。羽那の好きそうなものを考えてたんだけど
+何が一番いいか、わからなくなっちゃってさ……","Iya. Aku mikirin apa yang mungkin Hana suka,
+tapi jadi nggak tahu mana yang paling bagus……"
+0000000000000,プロデューサー,"だから、その中から選んでもらうのが
+一番いいと思ったんだ","Jadi kupikir paling bagus kalau
+kamu memilih sendiri dari situ"
+4901300540030,羽那,"えーっ？
+なんでも嬉しいのに──！","Eeeh?
+Padahal apa pun aku senang──!"
+4901300540040,羽那,"……でも、それじゃあ
+選ぶもの決めたら、プロデューサーに教えるね","……Tapi kalau gitu,
+kalau sudah memutuskan mau pilih apa, kukasih tahu Produser ya"
+4901300540050,羽那,"あたしの好きなもの
+ちゃんとわかっててほしいから──！","Soalnya aku mau kamu
+tahu betul apa yang kusuka──!"
+info,special_communications/490130054.json,
+Translator,Burbur,

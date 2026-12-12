@@ -1,0 +1,35 @@
+id,name,text,trans
+1028001000810010,はるき,"わわっ……！
+あ～…………","Waaah……!
+Aaah~…………"
+0000000000000000,プロデューサー,どうした！？,Kenapa!?
+1028001000810020,はるき,"ペンが……
+ソファーの下に入っちゃいました","Pena……
+masuk ke bawah sofa"
+0000000000000000,プロデューサー,"おっと、それは
+大変だ……！","Oh, itu
+gawat……!"
+select,,"よし、ソファーを
+動かすぞ","Oke, kita geser
+sofanya"
+select,,"何か隙間に
+入るものは……","Ada yang bisa masuk
+ke celah nggak ya……"
+select,,"とりあえず
+代わりのペンだ","Pokoknya
+ini pena pengganti"
+1028001000810030,はるき,えっ、これをですか……？,"Eh, ini ya……?"
+1028001000810040,はるき,"……じゃあ
+わたしも一緒に持ち上げます！","……Kalau begitu
+aku juga angkat bareng!"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1028001000810050,はるき,"す、すみません
+お忙しいところ……","M-maaf
+di tengah kesibukanmu……"
+1028001000810060,はるき,あとは自分でなんとかしますから,Sisanya aku urus sendiri kok
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1028001000810070,はるき,あ、えっと……,"Ah, hmm……"
+1028001000810080,はるき,特に何か書いてたわけじゃないんです……,Aku nggak lagi nulis sesuatu khusus kok……
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102800100081.json,
+Translator,,

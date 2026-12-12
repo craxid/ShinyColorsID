@@ -1,0 +1,49 @@
+id,name,text,trans
+0000000000000,off,"ハッピーハロウィンという
+メッセージが添えられたお菓子────","Permen dengan pesan
+""Selamat Halloween""────"
+0000000000000,off,"それは見た目はそっくりだが、 
+どちらかが『超すっぱい』ふたつのプチケーキだった","Dua petit cake yang kelihatannya persis sama, tapi
+salah satunya ""super asam"""
+4901025280010,はるき,ふふ～、どっちにしようかなぁ～,"Fufu~, pilih yang mana yaa~"
+0000000000000,プロデューサー,"おっ、はるき
+ノリがいいな","Oh, Haruki
+Kamu semangat juga ya"
+4901025280020,はるき,人生は楽しんだほうが勝ちですからねぇ～,Hidup itu yang menikmati yang menang sih yaa~
+0000000000000,プロデューサー,"いい心がけだな
+よし、じゃあ────","Sikap yang bagus
+Oke, kalau begitu────"
+select,,左を食べる,Makan yang kiri
+select,,右を食べる,Makan yang kanan
+0000000000000,プロデューサー,"これは……………
+すっぱ……くない……！！","Ini……………
+nggak asam……!!"
+4901025280030,はるき,"んー……！
+……………！","Hmm……!
+……………!"
+4901025280040,はるき,…………はぁっ！,…………Haa!
+0000000000000,プロデューサー,大丈夫か！？,Kamu nggak apa-apa!?
+4901025280050,はるき,"ふふ……！　すごい、どうやったら
+こんなすっぱいケーキになるんでしょう……！","Fufu……! Hebat, gimana caranya
+kue bisa seasam ini……!"
+4901025280060,はるき,うふふふふふ……！,Ufufufufufu……!
+0000000000000,プロデューサー,ははっ、楽しそうだな,"Hahak, kamu kelihatan senang ya"
+4901025280070,はるき,"うんっ、甘くて美味しい……
+と、いうことは──","Iya dong, manis dan enak……
+berarti──"
+0000000000000,プロデューサー,……！　んー…………！！,……! Hmm…………!!
+4901025280080,はるき,"プロデューサーさん……！　大変……！
+早く、お茶で流し込んで……！","Produser-san……! Gawat……!
+Cepat, minum teh buat melarutkannya……!"
+4901025280090,はるき,"………………
+相当、強烈みたいですねぇ……","……………
+Kayaknya cukup dahsyat yaa……"
+0000000000000,プロデューサー,はは、ツーンと来たぞ……！,"Haha, terasa menyengat lho……!"
+0000000000000,プロデューサー,"ありがとう、もう大丈夫だ
+はるきの勝ち、かな？","Makasih, aku sudah nggak apa-apa
+Haruki yang menang kali ya?"
+4901025280100,はるき,"ふふっ……普段見られないプロデューサーさんの反応
+見られましたからねぇ……！","Fufu…… Soalnya aku bisa melihat reaksi Produser-san
+yang biasanya nggak terlihat yaa……!"
+info,mypage_communications/490102528.json,
+Translator,Burbur,

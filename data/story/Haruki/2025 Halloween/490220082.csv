@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,パンプキンパイの香りがするアロマなぁ──,Aroma terapi yang wanginya pai labu ya──
+0000000000000,プロデューサー,"（試供品、つい受け取っちゃったけど……
+いやー……珍しいよな……。季節柄ってやつか……？）","(Sampel gratis, tanpa sadar kuterima sih……
+Wah…… langka ya……. Karena musimnya kali ya……?)"
+0000000000000,プロデューサー,"まぁでもせっかくもらったし、
+ちょっとぐらい試してみるか……！","Yah, tapi sudah terlanjur dapat,
+coba sedikit deh……!"
+0000000000000,プロデューサー,────────え？,────────Eh?
+0000000000000,off,気がつくと、見知らぬ部屋の中にいた,"Tahu-tahu, aku berada di kamar yang asing"
+0000000000000,off,"目の前には異世界のはるき
+──どうやらまた迷い込んでしまったらしい","Di depan mata ada Haruki dari dunia lain
+──Sepertinya aku tersesat lagi"
+0000000000000,off,"脱出しようと調べた唯一の扉には鍵がかかっていて
+開けるためには番号が必要だった","Satu-satunya pintu yang kuperiksa buat kabur terkunci,
+dan buat membukanya perlu nomor"
+0000000000000,off,"『ここを出たいなら、わたしと勝負してください』と
+はるきは言った────","""Kalau mau keluar dari sini, bertandinglah denganku""
+kata Haruki────"
+0000000000000,プロデューサー,"勝負に勝ったら、鍵の番号を教えてくれるってことか
+──もし、俺が負けたら……？","Kalau menang pertandingan, kamu kasih tahu nomor kuncinya ya
+──Kalau aku kalah……?"
+4902200820010,はるき,"その時は……
+プロデューサーさんを食べちゃおうかなって","Waktu itu……
+aku makan Produser-san deh"
+0000000000000,プロデューサー,……っ！,……Cih!
+4902200820020,はるき,"だってプロデューサーさん
+とっても甘い匂いがして美味しそう……","Soalnya Produser-san
+wanginya manis banget dan kelihatan enak……"
+4902200820030,はるき,"それでは──
+ゲームを始めましょうか……！","Kalau begitu──
+kita mulai gamenya yuk……!"
+info,special_communications/490220082.json,
+Translator,Burbur,

@@ -1,0 +1,29 @@
+id,name,text,trans
+0000000000000000,プロデューサー,ルカ……どうかしたのか？,Luca…… ada apa?
+1026001000510010,ルカ,うるせぇな……,"Berisik, ya……"
+1026001000510020,ルカ,イラついてる時に話しかけんなよ……,Jangan bicara saat aku kesal……
+0000000000000000,プロデューサー,え……,Eh……
+select,,"もしかして
+俺が何かしたか？","Jangan-jangan
+aku melakukan sesuatu?"
+select,,誰かと揉めたとか,Bertengkar dengan seseorang
+select,,今見てる映像か？,Video yang sekarang kamu lihat?
+1026001000510030,ルカ,あ…………？,Ah…………？
+1026001000510040,ルカ,"ハッ……そうかもな
+わかってきたじゃねぇか","Hah…… mungkin, ya
+Kamu mulai paham, kan?"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa bicara dengan menyenangkan, ya)"
+1026001000510050,ルカ,なんでそうなんだよ,Kenapa begitu
+0000000000000000,プロデューサー,"いや、違うならいいんだ
+ははは……","Tidak, kalau bukan tidak apa-apa
+Hahaha……"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, bisa bicara biasa, mungkin)"
+0000000000000000,プロデューサー,"そのアーティストのパフォーマンスが
+良くなかったとか……？","Performa artis itu
+tidak bagus, begitu……？"
+1026001000510060,ルカ,"うるせぇな……
+良かったからイラついてんだよ……","Berisik, ya……
+Karena bagus aku kesal……"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,"(Uh…… gawat. Seharusnya bilang hal lain, ya……)"
+info,produce_communications/102600100051.json,
+Translator,Burbur,

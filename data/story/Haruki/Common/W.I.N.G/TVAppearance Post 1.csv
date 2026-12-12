@@ -1,0 +1,29 @@
+id,name,text,trans
+6028001000210010,はるき,"プロデューサーさん……！
+見てくれましたか……？","Produser-san……!
+Kamu melihatku nggak……?"
+0000000000000000,プロデューサー,"もちろん！
+なんというか、はるきに目が吸い寄せられたよ","Tentu saja!
+Gimana ya, mataku tertarik ke Haruki lho"
+0000000000000000,プロデューサー,身内びいきとかじゃなくてさ,Bukan karena memihak orang sendiri
+6028001000210020,はるき,"えっ……
+うれしいですけど……あの、どんなところが──？","Eh……
+Aku senang sih…… hmm, bagian mananya──?"
+0000000000000000,プロデューサー,"なんというか、マイペースというか……
+ちょっと独特の間の取り方なんだよな","Gimana ya, ritme sendiri gitu……
+cara mengambil jedanya agak unik lho"
+6028001000210030,はるき,そうなんですねぇ……,Gitu yaa……
+0000000000000000,プロデューサー,"そこが、他の人と違って、
+はるきだけの魅力になってたよ","Di situ beda dari orang lain,
+jadi pesona khas Haruki lho"
+6028001000210040,はるき,"ふふ～
+そんなふうに言われたの、初めてです──","Fufu~
+Dibilang begitu baru pertama kali──"
+6028001000210050,はるき,"えへへ……
+ひとつ自信、ついちゃいました","Ehehe……
+Aku dapat satu rasa percaya diri nih"
+6028001000210060,はるき,"ありがとうございます、プロデューサーさん
+また次も、がんばりますね……！","Terima kasih banyak, Produser-san
+Lain kali juga aku berusaha ya……!"
+info,produce_communication_televisions/602800100021.json,
+Translator,Burbur,

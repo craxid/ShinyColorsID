@@ -1,0 +1,155 @@
+id,name,text,trans
+2028003010010,はるき,"ふふっ……
+できたっ……！","Fufu……
+Berhasil……！"
+2028003010020,はるき,"見ていてくれましたか
+プロデューサーさん……！","Apa kamu melihatku
+Produser-san……！"
+0000000000000,プロデューサー,"えっ、ごめん……
+見てなかった……","Eh, maaf……
+Aku tidak melihat……"
+2028003010030,はるき,えー？,Eeh?
+0000000000000,プロデューサー,何してたんだ？,Kamu tadi melakukan apa?
+2028003010040,はるき,"ピルエット、です！
+綺麗に一回転できました……！","Pirouette!
+Aku berhasil berputar sekali dengan indah……！"
+0000000000000,プロデューサー,"えぇ、見たかったな
+もう一回……！","Eh, aku ingin melihatnya
+Sekali lagi……！"
+2028003010050,はるき,今は人がいるのでだめです～,"Sekarang ada orang, jadi tidak boleh～"
+2028003010060,はるき,"わたしは刻一刻と成長してるんですから
+見逃しちゃだめですよ～？","Aku berkembang dari waktu ke waktu,
+jadi jangan sampai melewatkannya, ya～？"
+0000000000000,プロデューサー,……ははっ,……Haha
+0000000000000,プロデューサー,………………,………………
+0000000000000,撮影スタッフ,"郁田さん、ちょっと身体冷えたでしょ
+休憩入れるんで、あっちであったかい飲み物でもどうぞー","Ikuta-san, badanmu agak dingin, kan
+Kami akan istirahat, jadi silakan minuman hangat di sana"
+2028003010070,はるき,"あっ、はい……！
+ありがとうございます……！","Ah, baik……！
+Terima kasih……！"
+2028003010080,はるき,"ご、ごめんなさい
+プロデューサーさん……","M-maafkan aku
+Produser-san……"
+0000000000000,プロデューサー,"いやいや、はるきはよくやってくれてるよ
+…………深呼吸してみよう","Tidak tidak, Haruki sudah melakukannya dengan baik, kok
+…………Ayo tarik napas dalam"
+2028003010090,はるき,────────………………,────────………………
+0000000000000,off,"あの時は、陸に上げられて
+息ができない魚みたいだった","Waktu itu, aku seperti ikan yang terdampar di darat
+dan tidak bisa bernapas"
+0000000000000,プロデューサー,"成長、か。そうだな
+さっきの撮影、すごくよかったよ","Berkembang, ya. Benar juga
+Pemotretan tadi, sangat bagus, lho"
+0000000000000,プロデューサー,"────最初の頃より、
+ずっと自然体で撮影に臨んでる感じがする","────Dibanding awal-awal,
+rasanya kamu jauh lebih alami saat pemotretan"
+2028003010100,はるき,…………昔のことを言われちゃうと照れますねぇ,"…………Kalau diungkit masa lalu, aku malu, ya"
+2028003010110,はるき,"最初の頃は、失敗しないようにってそればかり考えて……
+結局、自分を追い込んでましたよね","Awal-awal, aku hanya berpikir jangan sampai gagal……
+akhirnya, aku menekan diriku sendiri, ya"
+0000000000000,プロデューサー,"そうか……
+でも、今はそんなことなさそうだ","Begitu……
+Tapi, sekarang sepertinya tidak begitu"
+2028003010120,はるき,"──わたしが歌ったり、踊ったり
+絵を描いたりすることと","──Hal aku bernyanyi, menari
+dan menggambar"
+2028003010130,はるき,"みなさんが撮影を通してひとつの作品を作ってることは
+同じなんじゃないかなって思ったんです","dengan semua orang yang membuat satu karya lewat pemotretan
+kurasa sama saja"
+2028003010140,はるき,"わたしが、その作品の一部になってる────
+……あの、彫像みたいに","Aku menjadi bagian dari karya itu────
+……itu, seperti patung"
+0000000000000,プロデューサー,"……立派な像だ
+────踊ってるのかな","……Patung yang bagus
+────Apa dia menari, ya"
+0000000000000,プロデューサー,"あれ
+もしかして、さっき回ってたのって────","Eh
+Jangan-jangan, yang tadi berputar itu────"
+2028003010150,はるき,えへへ……,Ehehe……
+0000000000000,プロデューサー,はるきが……作品の一部か……,"Haruki…… menjadi bagian karya, ya……"
+2028003010160,はるき,"はい。でも……
+本当はそれもちょっと違うような────","Iya. Tapi……
+sebenarnya itu juga agak berbeda────"
+2028003010170,はるき,"じゃあ、わたしは絵を描くときの
+石膏像や静物モチーフと同じ……？","Kalau begitu, apa aku sama seperti
+patung gips atau motif benda mati saat menggambar……？"
+2028003010180,はるき,"わたしは、固くない、呼吸してる
+考えたり、感じたり、してる","Aku tidak keras, aku bernapas
+Aku berpikir dan merasakan"
+2028003010190,はるき,ただそこに、いるだけじゃだめ,Hanya berada di sana saja tidak cukup
+2028003010200,はるき,"わたしにこの場で必要なのは……って考えたら
+緊張してる場合じゃなくてたくさん────","Kalau kupikir apa yang kubutuhkan di tempat ini……
+ini bukan saatnya gugup, banyak hal────"
+select,,吸収してるんだな,"Kamu menyerapnya, ya"
+select,,幸せそうだ,Kamu terlihat bahagia
+select,,"どこまでも行けるな
+はるきは","Kamu bisa pergi ke mana pun, ya
+Haruki"
+2028003010210,はるき,──そうだといいんですが…………,──Semoga begitu…………
+2028003010220,はるき,時々、自分のやろうとしていることが────,"Kadang-kadang, apa yang sedang kucoba lakukan────"
+2028003010230,はるき,"とてつもないことに
+立ち向かおうとしているような……","seperti sedang mencoba menghadapi
+hal yang luar biasa……"
+2028003010240,はるき,"吸収しているようなつもりでも
+全然できてないんじゃないかって、思ったり────","Meski merasa sedang menyerapnya,
+aku berpikir apa jangan-jangan sama sekali belum bisa────"
+0000000000000,プロデューサー,"答え合わせは、いつできるか
+わからないもんなぁ","Mencocokkan jawabannya, kapan bisa dilakukan
+tidak tahu, ya"
+2028003010250,はるき,死ぬまで、わからないかも…………,"Sampai mati, mungkin tidak akan tahu…………"
+0000000000000,プロデューサー,"…………そうだなぁ
+でもそれは……俺も────","…………Benar juga
+Tapi itu…… aku juga────"
+2028003010260,はるき,"わたしは、プロデューサーさんの過去
+あまり知らないですけど","Aku, masa lalu Produser-san
+tidak begitu tahu, tapi"
+2028003010270,はるき,"ここにいるプロデューサーさんに
+とても助けてもらっているので","Produser-san yang ada di sini
+sangat membantuku, jadi"
+2028003010280,はるき,"プロデューサーさんが、答えがわからなくても
+わたしに言ってくれたことは合っていたんだって思います","Meski Produser-san tidak tahu jawabannya,
+aku merasa apa yang kamu katakan padaku itu benar"
+0000000000000,プロデューサー,"…………そうかな
+ありがとう","…………Begitu, ya
+Terima kasih"
+0000000000000,プロデューサー,でも、それを言うならはるきも、だからな？,"Tapi, kalau bicara begitu, Haruki juga sama, kan?"
+2028003010290,はるき,幸せそう……？,Terlihat bahagia……？
+0000000000000,プロデューサー,"だって、はるきは両方が見られる
+表現の、こっちと、向こうが","Karena Haruki bisa melihat kedua sisi
+ekspresi, sisi sini dan sisi seberang"
+2028003010300,はるき,………………,………………
+0000000000000,プロデューサー,"それが、気楽ってことはないから
+幸せってまとめると、ちょっと乱暴かもしれないけれど","Itu bukan hal yang ringan,
+jadi menyebutnya bahagia mungkin agak kasar, tapi"
+2028003010310,はるき,ふふっ……,Fufu……
+2028003010320,はるき,"そうですね、今のわたしが幸せかどうか……
+もう少し未来で、わかるのかな","Benar juga, apa aku sekarang bahagia……
+mungkin akan tahu di masa depan yang sedikit lagi"
+2028003010330,はるき,"プロデューサーさんも、今思えば
+あの時は幸せだったんだなって思うもの、ありますか？","Produser-san juga, kalau dipikir sekarang
+ada hal yang terasa waktu itu bahagia, ya?"
+0000000000000,プロデューサー,………………,………………
+0000000000000,プロデューサー,ああ、あると思う,"Iya, kurasa ada"
+0000000000000,プロデューサー,なぜだか、泣きそうになった,"Entah kenapa, aku hampir menangis"
+0000000000000,プロデューサー,なんでだろうな？,"Kenapa, ya?"
+0000000000000,プロデューサー,いつも、深く考えて動ける,Kamu selalu berpikir dalam sebelum bergerak
+2028003010340,はるき,そんなことは……,Tidak begitu……
+2028003010350,はるき,"考えてないと、不安なだけかも
+手を伸ばさないと振り落とされそうで────","Kalau tidak berpikir, aku hanya cemas
+Kalau tidak mengulurkan tangan, rasanya akan terlempar────"
+2028003010360,はるき,"……あの像のモデルとなった人と
+ここにある作品は、同じじゃないんだろうなぁ","……Orang yang jadi model patung itu
+dan karya yang ada di sini, mungkin tidak sama, ya"
+2028003010370,はるき,"わたしは、みんなにどんなふうに見えているんだろう
+────わからないですけど","Aku terlihat seperti apa di mata semua orang
+────aku tidak tahu, tapi"
+2028003010380,はるき,最良のものを出していけたらうれしいです,"Kalau bisa mengeluarkan yang terbaik, aku senang"
+2028003010390,はるき,嘘のない形で,Dalam bentuk tanpa kebohongan
+0000000000000,プロデューサー,"すぐに言葉が出なかった
+──それは、自分の心に嘘があるからじゃなくて","Aku tidak langsung bisa berkata-kata
+──itu bukan karena ada kebohongan di hatiku, tapi"
+0000000000000,プロデューサー,こんなふうに生きる人がいるのかという────,Ada orang yang hidup seperti ini────
+0000000000000,プロデューサー,……まぶしいな,"……menyilaukan, ya"
+info,produce_events/202800301.json,
+Translator,Burbur,

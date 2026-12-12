@@ -1,0 +1,26 @@
+id,name,text,trans
+4028001000120010,はるき,みんな……すごい気迫ですねぇ……,Semua orang…… semangatnya hebat yaa……
+0000000000000000,プロデューサー,（周りのことが気になっているようだな）,(Kayaknya dia peduli sekitar ya)
+select,,"はるき！
+変顔だぞ","Haruki!
+Wajah lucu lho"
+select,,"気迫なら、はるきだって
+負けてないぞ","Kalau semangat, Haruki juga
+nggak kalah lho"
+select,,"はるきも
+負けるなよ","Haruki juga
+jangan kalah ya"
+4028001000120020,はるき,"…………！
+ふふふっ……！　あははは……！","…………!
+Fufufu……! Ahahaha……!"
+0000000000000000,プロデューサー,（そんなに面白かったのか……？　まぁよかった！）,"(Selucu itu ya……? Yah, syukurlah!)"
+4028001000120030,はるき,"そ、そうですよね……！
+がんばらないと……！","B-benar juga ya……!
+Aku harus berusaha……!"
+0000000000000000,プロデューサー,（まぁ、元気づけられたかな？）,"(Yah, dia jadi semangat nggak ya?)"
+4028001000120040,はるき,"は、はい……！
+でも、どうしたらいいのかなぁ……","I-iya……!
+Tapi, aku harus gimana yaa……"
+0000000000000000,プロデューサー,（ああ、考え込ませてしまったな……）,"(Ah, aku bikin dia mikir keras ya……)"
+info,produce_communication_cheers/402800100012.json,
+Translator,Burbur,

@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000000,プロデューサー,"ルカ、この前撮影があっただろ？
+その雑誌が届いたんだけど、見ないか？","Luca, tempo hari ada pemotretan, kan?
+Majalahnya datang, mau lihat?"
+1026001000310010,ルカ,ゲラ確認しただろ………,Kamu sudah periksa proof-nya………
+0000000000000000,プロデューサー,"それはそうなんだけど
+実物を見るのはまたいいもんだろ？","Itu memang, tapi
+melihat aslinya juga bagus, kan?"
+1026001000310020,ルカ,ひとりで勝手に見とけよ,Lihat sendiri seenaknya
+select,,"じゃあ……
+そうしようかな……","Kalau begitu……
+begitu saja, mungkin……"
+select,,"事務所のみんなにも
+見せてあげよう","Ke semua orang kantor juga
+akan kuperlihatkan"
+select,,でも……,Tapi……
+0000000000000000,プロデューサー,"……へぇ、どれもいい感じに撮れてるな！
+うん……これなんか雰囲気が出てて──","……Oh, semuanya terambil dengan bagus, ya!
+Iya…… yang ini suasananya keluar──"
+1026001000310030,ルカ,黙って見れねェのかよ……！,Tidak bisa melihat sambil diam……！
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa bicara dengan menyenangkan, ya)"
+0000000000000000,プロデューサー,"参考になるし
+いい刺激にもなると思うんだ","Jadi referensi
+dan kurasa jadi rangsangan bagus juga"
+1026001000310040,ルカ,"いいよそんなもん
+面倒くせぇだけ……","Tidak usah hal seperti itu
+Hanya merepotkan……"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, bisa bicara biasa, mungkin)"
+1026001000310050,ルカ,うるせぇな……,"Berisik, ya……"
+1026001000310060,ルカ,"やることあんだから
+邪魔すんなよ……","Ada hal yang harus kulakukan, jadi
+jangan ganggu……"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,"(Uh…… gawat. Seharusnya bilang hal lain, ya……)"
+info,produce_communications/102600100031.json,
+Translator,,

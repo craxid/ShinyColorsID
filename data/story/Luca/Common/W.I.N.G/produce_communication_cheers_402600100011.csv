@@ -1,0 +1,22 @@
+id,name,text,trans
+4026001000110010,ルカ,──────……,──────……
+0000000000000000,プロデューサー,"（ずっと黙ったままだな……
+何か声をかけた方がいいだろうか）","(Terus diam saja, ya……
+Apa sebaiknya menyapa)"
+select,,"（いや、
+そっとしておこう）","(Tidak,
+biarkan saja)"
+select,,頑張ってな,"Berusaha, ya"
+select,,"緊張がほぐれる方法
+知ってるか？","Cara meredakan gugup
+kamu tahu?"
+4026001000110020,ルカ,………………よし,………………Baik
+0000000000000000,プロデューサー,"（集中してたみたいだな
+いい感じだ）","(Sepertinya dia berkonsentrasi
+Terasa bagus)"
+4026001000110030,ルカ,言われなくても,Tanpa dibilang pun
+0000000000000000,プロデューサー,（うん……問題なさそうだ）,(Iya…… sepertinya tidak ada masalah)
+4026001000110040,ルカ,…………うっせぇ,…………Berisik
+0000000000000000,プロデューサー,（……余計なことは言わない方がいいかもしれない）,(……Mungkin lebih baik tidak bilang hal yang tidak perlu)
+info,produce_communication_cheers/402600100011.json,
+Translator,Burbur,

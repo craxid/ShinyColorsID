@@ -1,0 +1,24 @@
+id,name,text,trans
+6027001040010,羽那,──プロデューサー,──Produser
+6027001040020,羽那,あたし、大丈夫かな？,Aku bisa nggak ya?
+0000000000000,プロデューサー,…………,…………
+0000000000000,プロデューサー,"俺は──
+羽那がここで負けるわけがない、って信じてるよ","Aku──
+percaya Hana nggak mungkin kalah di sini lho"
+0000000000000,プロデューサー,今日、ステージに立つ誰よりも輝いてるからさ,Soalnya kamu bersinar lebih dari siapa pun yang berdiri di panggung hari ini
+6027001040030,羽那,ふふっ──！,Fufu──!
+6027001040040,羽那,"そっかー
+じゃあ、大丈夫だね","Gitu yaa
+Kalau begitu, aku bisa ya"
+0000000000000,プロデューサー,……ああ,……Iya
+6027001040050,羽那,──決勝、行ってくるね,──Aku berangkat ke final ya
+0000000000000,プロデューサー,おう！,Oh!
+0000000000000,プロデューサー,"俺はここで──羽那のことを
+本当に、ものすごーーく、応援してるからな！","Aku di sini── mendukung Hana
+beneran, sangaaat, mendukungmu lho!"
+6027001040060,羽那,……あはっ,……Ahak
+6027001040070,羽那,"それなら
+本当に、ものすごーーく、大丈夫そう──！","Kalau begitu
+kayaknya beneran, sangaaat, bisa──!"
+info,produce_events/602700104.json,
+Translator,Burbur,

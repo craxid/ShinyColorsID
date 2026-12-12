@@ -1,0 +1,35 @@
+id,name,text,trans
+1027001000310010,羽那,事務所で勉強してる子って結構多いよね？,Anak yang belajar di kantor cukup banyak ya?
+0000000000000000,プロデューサー,"ああ、確かにそうだな
+みんな空き時間にいろいろ片付けちゃってるんだろう","Iya, memang begitu
+Semua orang menyelesaikan macam-macam di waktu luang kali ya"
+1027001000310020,羽那,"そっか、学生って課題とかもたくさんあるもんね
+みんな偉いなー","Gitu ya, pelajar memang tugasnya banyak ya
+Semua hebat yaa"
+0000000000000000,プロデューサー,"……そういう羽那は学生時代、
+勉強の方は──","……Ngomong-ngomong Hana, waktu sekolah dulu,
+belajarnya──"
+select,,普通そうだな,Kayaknya biasa saja ya
+select,,得意そうだよな,Kayaknya jago ya
+select,,"苦手
+だったか……？","Kamu nggak jago
+……?"
+1027001000310030,羽那,"あはっ、うん
+普通だった──！","Ahak, iya
+Biasa saja──!"
+1027001000310040,羽那,"赤点じゃなくて、
+ちゃんと進級できればいいかなって思ってたの","Asal nggak dapat nilai merah dan
+bisa naik kelas dengan baik, itu cukup menurutku"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1027001000310050,羽那,"あはっ、ごめん
+得意ってほどじゃなかったなー","Ahak, maaf
+Aku nggak sejago itu yaa"
+1027001000310060,羽那,成績は、すっごく普通だった──！,Nilainya sangat biasa──!
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1027001000310070,羽那,え、そんなふうに見える？,"Eh, aku kelihatan begitu?"
+1027001000310080,羽那,"苦手ではなかったのに……
+プロデューサー、ひどーいっ……","Padahal aku nggak buruk lho……
+Produser jahat yaa……"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102700100031.json,
+Translator,Burbur,

@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,パンプキンパイの香りがするアロマなぁ──,"Aroma aroma pai labu, ya──"
+0000000000000,プロデューサー,"（試供品、つい受け取っちゃったけど……
+いやー……珍しいよな……。季節柄ってやつか……？）","(Sampel, tanpa sadar kuterima, tapi……
+Wah…… jarang, ya…… Musiman, begitu……？)"
+0000000000000,プロデューサー,"まぁでもせっかくもらったし、
+ちょっとぐらい試してみるか……！","Ya tapi mumpung dapat,
+coba sedikit saja……！"
+0000000000000,プロデューサー,────────え？,────────Eh?
+0000000000000,off,気がつくと、見知らぬ部屋の中にいた,"Saat sadar, aku berada di ruangan asing"
+0000000000000,off,"目の前には異世界のルカ
+──どうやらまた迷い込んでしまったらしい","Di depan mata Luca dunia lain
+──sepertinya aku tersesat lagi"
+0000000000000,off,"脱出しようと調べた唯一の扉には鍵がかかっていて
+開けるためには番号が必要だった","Satu-satunya pintu yang kuperiksa untuk kabur terkunci
+dan untuk membukanya perlu nomor"
+0000000000000,off,"『私に勝てたら教えてやるよ。逃げられるといいな』と
+ルカは言った────","『Kalau bisa mengalahkanku akan kuberitahu. Semoga bisa kabur』
+Luca bilang────"
+4902200760010,ルカ,"アンタはそろそろ、テメェが都合のいい餌だってことを
+頭に叩き込んだ方がいい","Kamu sebaiknya segera menanamkan di kepala
+bahwa kamu umpan yang nyaman"
+0000000000000,プロデューサー,"いやー……ははは……！
+あんまり実感が湧かなくてなぁ……","Wah…… hahaha……！
+Tidak begitu terasa nyata, sih……"
+4902200760020,ルカ,"……へぇ。見逃してるから無事だってこと、
+なんにもわかってねぇんだ？","……Oh. Karena kulewatkan jadi aman,
+kamu sama sekali tidak paham?"
+0000000000000,プロデューサー,！,！
+4902200760030,ルカ,"なら始めんぞ
+……いい加減、我慢も限界だ","Kalau begitu mulai
+……Kesabaranku sudah batasnya"
+info,special_communications/490220076.json,
+Translator,Burbur,

@@ -1,0 +1,36 @@
+id,name,text,trans
+1027001001410010,羽那,"あはっ、見て
+プロデューサー","Ahak, lihat nih
+Produser"
+1027001001410020,羽那,"お母さんからのメッセ
+『かっこいいプロデューサーさんによろしく』だって──！","Pesan dari ibuku
+""Salam buat Produser-san yang keren"" katanya──!"
+1027001001410030,羽那,……ね？,……Ya kan?
+0000000000000000,プロデューサー,はは……！,Haha……!
+select,,そんなことは……,Nggak begitu……
+select,,もちろんだ,Tentu saja
+select,,"お母さんと
+仲良しなんだな","Kamu akrab
+sama ibumu ya"
+1027001001410040,羽那,"あはっ
+プロデューサー、照れてる──！","Ahak
+Produser malu──!"
+1027001001410050,羽那,"『かっこいいプロデューサーさん』じゃなくて
+『かわいいプロデューサーさん』かもね？","Bukan ""Produser-san yang keren"",
+tapi ""Produser-san yang lucu"" kali ya?"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+0000000000000000,プロデューサー,"こちらこそよろしくお願いしますと
+伝えておいてくれ",Sampaikan juga salam balik dariku ya
+1027001001410060,羽那,"ふふっ、ありがとう
+ちゃんとお母さんに伝えておくね","Fufu, makasih
+Nanti kusampaikan ke ibu dengan baik ya"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1027001001410070,羽那,"……そうだけど
+そうじゃなくて──！","……Iya sih
+tapi bukan itu──!"
+1027001001410080,羽那,"もっと気になるところ、
+あるでしょ？","Ada hal lain yang lebih
+bikin penasaran kan?"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102700100141.json,
+Translator,Burbur,

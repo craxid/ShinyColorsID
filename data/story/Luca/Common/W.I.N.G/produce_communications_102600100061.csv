@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000000,プロデューサー,"今度、業界の団体が主催する
+懇親会があるんだが、ルカも一緒にどうかな？","Nanti, ada pertemuan ramah tamah yang diselenggarakan
+organisasi industri, Luca juga bersama bagaimana?"
+1026001000610010,ルカ,懇親会？,Pertemuan ramah tamah?
+0000000000000000,プロデューサー,"大勢の関係者が集まる
+カジュアルなパーティーみたいなものかな","Banyak pihak terkait berkumpul
+seperti pesta kasual, mungkin"
+0000000000000000,プロデューサー,"ルカにとっても
+色んな人と知り合えるいい機会だと思うんだが","Bagi Luca juga
+kesempatan bagus mengenal berbagai orang, kurasa"
+select,,食事も評判らしいぞ,"Makanannya juga terkenal, katanya, lho"
+select,,人間関係も大切だろ？,"Hubungan manusia juga penting, kan?"
+select,,"著名人が集まるし
+どうかな？","Orang terkenal berkumpul
+dan bagaimana?"
+1026001000610020,ルカ,ハッ……！,Hah……！
+1026001000610030,ルカ,"そんなもん
+別にどうでもいい……","Hal seperti itu
+tidak peduli……"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa bicara dengan menyenangkan, ya)"
+1026001000610040,ルカ,"まぁ……
+でもやめとく","Ya……
+tapi tidak jadi"
+0000000000000000,プロデューサー,"わかった……無理することもないか
+また機会があったら、その時に考えてみてくれ","Baik…… tidak usah memaksakan, ya
+Kalau ada kesempatan lagi, pikirkan waktu itu"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, bisa bicara biasa, mungkin)"
+1026001000610050,ルカ,…………行かねぇ,…………Tidak pergi
+1026001000610060,ルカ,"そういうのはオメェの仕事だろ
+ひとりで行ってこいよ","Hal seperti itu pekerjaanmu, kan?
+Pergi sendiri sana"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,"(Uh…… gawat. Seharusnya bilang hal lain, ya……)"
+info,produce_communications/102600100061.json,
+Translator,Burbur,

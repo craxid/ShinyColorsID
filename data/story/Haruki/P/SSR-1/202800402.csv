@@ -1,0 +1,145 @@
+id,name,text,trans
+0000000000000,スタッフ,"あ、２８３さん
+お疲れ様ですー！","Ah, 283-san
+Terima kasih atas kerja kerasnya!"
+0000000000000,プロデューサー,"あっ、お疲れ様です
+先日の郁田の収録ではどうも……！","Ah, terima kasih atas kerja kerasnya
+Soal rekaman Ikuta tempo hari, terima kasih……！"
+0000000000000,スタッフ,"ちょうどよかったです
+はるきちゃんに伝えてほしいことがあって！","Kebetulan sekali
+Ada hal yang ingin saya sampaikan ke Haruki-chan!"
+0000000000000,プロデューサー,"……？
+はい、なんでしょう","……？
+Baik, apa itu?"
+0000000000000,プロデューサー,（まだやってるかな、はるき）,"(Masih melakukannya, ya, Haruki)"
+0000000000000,プロデューサー,…………,…………
+0000000000000,プロデューサー,（いないな────）,(Tidak ada────)
+0000000000000,プロデューサー,…………,…………
+0000000000000,プロデューサー,……わっ！！,……Wah！！
+2028004020010,はるき,んん……？,Hmm……？
+2028004020020,はるき,あれ……？　プロデューサーさん…………,Eh……？ Produser-san…………
+0000000000000,プロデューサー,"どうしたんだ？
+体調は……","Ada apa?
+Kondisi badanmu……"
+2028004020030,はるき,あっ……わたし、寝ちゃって……！,Ah…… aku tertidur……！
+2028004020040,はるき,"すみません、なんでもないです！
+単についうとうとしちゃっただけです……！","Maaf, bukan apa-apa!
+Aku hanya tanpa sadar tertidur sebentar……！"
+0000000000000,プロデューサー,"本当か……？
+床に倒れているように見えてびっくりしたぞ","Benarkah……？
+Kelihatan seperti tergeletak di lantai, aku terkejut, lho"
+2028004020050,はるき,"ええっと、ノートを確認してたら頭がぼうっとしてきて
+気付いたら床に引き寄せられてまして……","Ehm, saat memeriksa catatan kepalaku jadi berkabut
+dan saat sadar sudah tertarik ke lantai……"
+2028004020060,はるき,"せっかくお部屋をお借りしているのに
+ごめんなさい……","Padahal sudah dipinjami ruangan
+maaf……"
+0000000000000,プロデューサー,"いや、いいんだ
+無理も良くないからな","Tidak, tidak apa-apa
+Memaksakan diri juga tidak baik"
+0000000000000,プロデューサー,"差し入れにドリンクを買ってきたんだ
+よかったら休憩しよう","Aku membelikan minuman sebagai oleh-oleh
+Kalau mau, ayo istirahat"
+2028004020070,はるき,わ……！,Wah……！
+0000000000000,プロデューサー,"これはちょっと甘いものだから……
+まずは水を飲もうな？","Ini agak manis, jadi……
+pertama minum air dulu, ya?"
+2028004020080,はるき,はい……！,Iya……！
+2028004020090,はるき,…………,…………
+0000000000000,プロデューサー,まだやってくのか？,Kamu masih mau lanjut?
+2028004020100,はるき,"──そうですねぇ、まだ時間はありますし……
+もっとスムーズにつながるようにしたくて……","──Benar juga, masih ada waktu……
+Aku ingin membuatnya lebih lancar menyambung……"
+2028004020110,はるき,寝て休めましたし、時間が許す限りは──,"Aku sudah tidur dan istirahat, selama waktu mengizinkan──"
+0000000000000,プロデューサー,"うーん……そうか……
+まぁ、もう少し休もうか","Hmm…… begitu……
+Ya, ayo istirahat sedikit lagi"
+0000000000000,プロデューサー,とりあえずこれ、どうぞ,"Untuk sekarang ini, silakan"
+2028004020120,はるき,"わぁっ……綺麗な色のジュース……！
+美味しそうですね……！","Waa…… jus warna yang indah……！
+Kelihatannya enak, ya……！"
+0000000000000,プロデューサー,"この前ラジオでご一緒したスタッフさんが
+教えてくれてな","Staff-san yang tempo hari bersama di radio
+memberi tahuku"
+0000000000000,プロデューサー,"収録の時話題に上がったお店で期間限定ドリンクが
+始まったからぜひはるきに伝えてくれって","Di toko yang jadi topik saat rekaman, minuman terbatas waktu
+sudah dimulai, jadi tolong sampaikan ke Haruki, katanya"
+2028004020130,はるき,"すごい……
+お話ししたこと、覚えててくださったんですね……！","Luar biasa……
+Hal yang kubicarakan, mereka ingat, ya……！"
+2028004020140,はるき,今度お会いしたらお礼言わないと！,Nanti kalau bertemu harus kuucapkan terima kasih!
+2028004020150,はるき,"あれ、でもこれは
+プロデューサーさんから……？","Eh, tapi ini
+dari Produser-san……？"
+0000000000000,プロデューサー,"はは、そうなんだ
+話を聞いてはるきに買っていこうと思ってな","Haha, benar
+Setelah dengar ceritanya kupikir akan membelikannya untuk Haruki"
+2028004020160,はるき,"そうなんですね……！
+ありがとうございます……！","Begitu, ya……！
+Terima kasih……！"
+2028004020170,はるき,"たっぷり果物に、綺麗な色の粒……
+これはタピオカじゃないみたいですけど……","Buah yang banyak, butiran warna yang indah……
+Ini sepertinya bukan tapioka, tapi……"
+0000000000000,プロデューサー,それをストローでかき混ぜると味変も楽しめるらしい,"Kalau diaduk dengan sedotan, perubahan rasanya juga bisa dinikmati, katanya"
+2028004020180,はるき,凝ってますねぇ……！,"Dibuat dengan teliti, ya……！"
+2028004020190,はるき,それでは、いただきます～,"Kalau begitu, selamat minum～"
+2028004020200,はるき,"……
+とってもおいしい……","……
+Sangat enak……"
+select,,やっと笑ったな,"Akhirnya kamu tersenyum, ya"
+select,,力、出たかな,"Tenagamu, sudah keluar?"
+select,,たまには──,Sesekali──
+2028004020210,はるき,"えっ……
+わたし、そんなしかめっ面でした……？","Eh……
+Aku, sebegitu cemberutnya……？"
+0000000000000,プロデューサー,"しかめっ面ってわけじゃないけど
+練習で頭いっぱいって感じだったからさ","Bukan cemberut, tapi
+rasanya kepalamu penuh latihan, jadi"
+2028004020220,はるき,"それはそう、ですね……
+早く上手くなりたくて……","Itu benar, ya……
+Karena aku ingin cepat mahir……"
+0000000000000,プロデューサー,……はるきはよく頑張ってくれてるよ,"……Haruki sudah berusaha dengan baik, lho"
+0000000000000,プロデューサー,"こうやって、スタッフさんにも
+覚えてもらえるくらいに","Sampai diingat
+staff-san seperti ini"
+2028004020230,はるき,…………ふふっ,…………Fufu
+2028004020240,はるき,"それと、こうして
+飲み物を買って来てくれる人もいますしね？","Dan, ada juga orang yang begini
+membelikan minuman, ya?"
+2028004020250,はるき,…………え,…………Eh
+0000000000000,プロデューサー,疲れてたんだろう？,"Kamu capek, kan?"
+2028004020260,はるき,…………,…………
+2028004020270,はるき,"はい、糖分も足りなかったのかな……
+ぱっと視界が広がったみたいで……","Iya, mungkin gula juga kurang……
+rasanya pandangan langsung melebar……"
+2028004020280,はるき,"プロデューサーさんの顔、
+今、ちゃんと見た気がします","Wajah Produser-san,
+sekarang, rasanya baru benar-benar kulihat"
+0000000000000,プロデューサー,……うん,……Iya
+0000000000000,プロデューサー,"たまには見てくれると嬉しいよ
+こんな顔だけど","Sesekali kalau kamu melihatku aku senang, lho
+Meski wajahnya begini"
+2028004020290,はるき,"ふふっ……
+たくさん見ますよ、これから……！","Fufu……
+Aku akan banyak melihatmu, mulai sekarang……！"
+0000000000000,プロデューサー,"休む方にフォーカスしてさ
+頭を空っぽにしよう","Fokuslah ke istirahat
+dan kosongkan kepala"
+0000000000000,プロデューサー,"歌やダンスが上手くなることは大事だけど────
+はるきらしくいることも、同じくらい大事だから","Menjadi mahir bernyanyi dan menari memang penting, tapi────
+tetap jadi diri Haruki juga sama pentingnya"
+2028004020300,はるき,……そうなんですかねぇ,"……Begitu, ya"
+2028004020310,はるき,"でも……こんなおいしい飲み物、
+ちゃんと味わわないともったいないですし──","Tapi…… minuman seenak ini,
+kalau tidak dinikmati dengan benar sayang──"
+2028004020320,はるき,"プロデューサーさんも来てくれたし
+もうちょっと休んでも、いいですよね","Produser-san juga datang
+boleh istirahat sedikit lagi, kan?"
+0000000000000,プロデューサー,"ああ
+あんまり、根詰めすぎないようにな","Iya
+Jangan terlalu memaksakan diri, ya"
+2028004020330,はるき,"ふふ～
+はい……！","Fufu～
+Iya……！"
+info,produce_events/202800402.json,
+Translator,pygoscelis,

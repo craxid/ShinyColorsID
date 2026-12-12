@@ -1,0 +1,34 @@
+id,name,text,trans
+1027001000710010,羽那,"──あっ、プロデューサー
+髪、後ろの方ハネてるよ？","──Ah, Produser
+rambut belakangmu mencuat lho?"
+0000000000000000,プロデューサー,えっ！　どの辺だ……？,Eh! Di sebelah mana……?
+1027001000710020,羽那,"えっと──
+もうちょっと右かな？　直すからちょっと待ってね","Hmm──
+Sedikit ke kanan kali ya? Kubetulkan, tunggu sebentar ya"
+1027001000710030,羽那,"……はい
+直ったよ","……Nih
+Sudah rapi"
+select,,"これからは
+気を付けるよ","Mulai sekarang
+aku hati-hati deh"
+select,,"プロデューサー
+として失格だな","Aku gagal
+sebagai produser ya"
+select,,はは……すまん,Haha…… maaf
+1027001000710040,羽那,あはっ、大丈夫だよ？,"Ahak, nggak apa-apa kok?"
+1027001000710050,羽那,"またハネちゃってても
+あたしが直してあげるから──！","Kalau mencuat lagi,
+aku betulkan buatmu──!"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1027001000710060,羽那,えーっ、なんで？,"Eeeh, kenapa?"
+1027001000710070,羽那,"そんなに全部完璧にしなくても
+いいと思うなー","Menurutku nggak usah semuanya
+sempurna juga nggak apa-apa yaa"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1027001000710080,羽那,ううん,Nggak kok
+1027001000710090,羽那,全然、謝られるようなことしてないよ？,"Kamu sama sekali nggak melakukan hal
+yang perlu dimintai maaf lho?"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102700100071.json,
+Translator,Burbur,

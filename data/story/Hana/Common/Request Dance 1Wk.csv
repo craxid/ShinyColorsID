@@ -1,0 +1,17 @@
+id,name,text,trans
+202700100220010,羽那,"振り付け、まだ全然
+覚えられてないのーっ……","Koreografinya masih belum
+kuhafal sama sekali lhooo……"
+202700100220020,羽那,"一週間後、ダンスレッスンって
+入れてもらえるかな？","Seminggu lagi, bisa nggak
+aku dimasukkan les tari?"
+select,,いいよ,Boleh
+select,,ごめん,Maaf
+202700100990010,羽那,"ふふっ、ありがとう──！
+プロデューサー、優しいーっ","Fufu, makasih──!
+Produser baik banget yaa"
+202700100990020,羽那,"えーっ、だめなの？
+プロデューサー、厳しいーっ……","Eeeh, nggak boleh?
+Produser galak yaa……"
+info,produce_communications_promises/20270010022.json,
+Translator,Burbur,

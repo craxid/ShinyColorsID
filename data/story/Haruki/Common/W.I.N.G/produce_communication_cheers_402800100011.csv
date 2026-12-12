@@ -1,0 +1,22 @@
+id,name,text,trans
+4028001000110010,はるき,心臓が……勝手にどきどきします,Jantungku…… berdebar sendiri
+0000000000000000,プロデューサー,……緊張してるのか？,……Kamu tegang ya?
+select,,"はるき！
+ハイタッチだ！","Haruki!
+Tos!"
+select,,ストレッチしよう,Kita peregangan yuk
+select,,頑張るんだぞ,Berusaha ya
+4028001000110020,はるき,"ふふふっ。びっくりしました！
+なんですか～？","Fufufu. Aku kaget!
+Apa itu~?"
+0000000000000000,プロデューサー,（よし、笑顔が戻ったな）,"(Oke, senyumnya kembali ya)"
+4028001000110030,はるき,"あ……そ、そうですねぇ
+身体動かすといいのかなぁ……","Ah…… b-benar juga yaa
+Gerakkan badan bagus kali yaa……"
+0000000000000000,プロデューサー,（ちょっとは気が逸れたかな）,(Sedikit teralihkan nggak ya)
+4028001000110040,はるき,"そ、そうですよね
+みんな見てるんですから……","B-benar juga ya
+Semua orang melihat sih……"
+0000000000000000,プロデューサー,（余計プレッシャーになったかな……）,(Aku malah kasih tekanan ya……)
+info,produce_communication_cheers/402800100011.json,
+Translator,Burbur,

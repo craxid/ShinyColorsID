@@ -1,0 +1,22 @@
+id,name,text,trans
+0000000000000,プロデューサー,"もうすぐ開演だな……！
+羽那、準備はいいか？","Sebentar lagi mulai ya……!
+Hana, kamu siap?"
+6027002030010,羽那,うんっ,Iya dong
+6027002030020,羽那,"パフォーマンスに集中しようって決めてから
+ずっと練習してきたから──","Sejak memutuskan fokus ke penampilan,
+aku terus latihan──"
+6027002030030,羽那,あはっ、もう自信しかない──！,"Ahak, sekarang aku cuma punya rasa percaya diri──!"
+0000000000000,プロデューサー,"おお、そうか……！
+コメティックの感謝祭──楽しみにしてるよ","Oh, begitu ya……!
+Festival Terima Kasih CoMETIK── aku menantikannya"
+6027002030040,羽那,うんっ,Iya dong
+6027002030050,羽那,──ねぇ、プロデューサー,"──Hei, Produser"
+0000000000000,プロデューサー,……？,……?
+6027002030060,羽那,"コメティックっていう
+ユニットのこと","Soal unit
+yang namanya CoMETIK"
+6027002030070,羽那,──それから、コメティックの鈴木羽那のこと,"──Lalu, soal Suzuki Hana dari CoMETIK"
+6027002030080,羽那,ちゃんと見ててね？,Perhatikan baik-baik ya?
+info,produce_events/602700203.json,
+Translator,Burbur,

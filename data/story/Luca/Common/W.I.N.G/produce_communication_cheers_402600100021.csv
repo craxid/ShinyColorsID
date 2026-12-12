@@ -1,0 +1,28 @@
+id,name,text,trans
+4026001000210010,ルカ,"なんだよ
+行ったり来たり","Apa, sih
+Bolak-balik"
+0000000000000000,プロデューサー,あぁ、すまん……,"Ah, maaf……"
+select,,"大事な勝負だから
+落ち着かなくてな","Karena pertandingan penting
+aku gelisah"
+select,,"ルカは
+緊張しないのか？","Luca
+tidak gugup?"
+select,,"俺もやる気を
+出していこうと","Aku juga akan mengeluarkan
+semangat"
+4026001000210020,ルカ,"……関係ねぇ
+私はやりたいようにやるだけ","……Tidak berhubungan
+Aku hanya melakukan seperti yang kuinginkan"
+0000000000000000,プロデューサー,（うん、さすがに頼もしいな……）,"(Iya, memang bisa diandalkan, ya……)"
+4026001000210030,ルカ,"オメェが緊張してどうすんだよ
+どっか行っとけ……","Kamu gugup mau bagaimana
+Pergi ke suatu tempat……"
+0000000000000000,プロデューサー,（どうやら問題なさそうだ）,(Sepertinya tidak ada masalah)
+4026001000210040,ルカ,"は…………？
+オメェのやる気とか見たくねェんだよ","Hah…………？
+Semangatmu dan sebagainya tidak ingin kulihat"
+0000000000000000,プロデューサー,（しまった……他のことを言えばよかった）,(Gawat…… seharusnya bilang hal lain)
+info,produce_communication_cheers/402600100021.json,
+Translator,Burbur,

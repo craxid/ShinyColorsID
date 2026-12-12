@@ -1,0 +1,28 @@
+id,name,text,trans
+4901101080010,羽那,じゃーん──！,Tadaa──!
+4901101080020,羽那,"これ──
+鈴木羽那サンタからプレゼントですっ","Ini──
+hadiah dari Sinterklas Suzuki Hana"
+0000000000000,プロデューサー,はは、サンタさんか……！,"Haha, Sinterklas ya……!"
+0000000000000,プロデューサー,"わざわざありがとうな、羽那
+嬉しいよ","Makasih sudah repot-repot, Hana
+Aku senang"
+0000000000000,プロデューサー,プレゼント、ここで開けてもいいか？,Hadiahnya boleh kubuka di sini?
+4901101080030,羽那,うんっ,Iya dong
+0000000000000,プロデューサー,おお、パジャマか！,"Oh, piama!"
+4901101080040,羽那,"なんか、布がいいみたいで
+ぐっすり眠れて、いい夢が見られるパジャマなんだって","Katanya kainnya bagus,
+jadi bisa tidur nyenyak dan mimpi indah"
+0000000000000,プロデューサー,いい夢か……,Mimpi indah ya……
+4901101080050,羽那,"プロデューサーにとっての
+いい夢って、何？","Buat Produser,
+mimpi indah itu apa?"
+0000000000000,プロデューサー,"──えっ、難しい質問だな……
+うーん……","──Eh, pertanyaan sulit ya……
+Hmm……"
+4901101080060,羽那,あはっ、思いつかないんだ？,"Ahak, nggak kepikiran ya?"
+4901101080070,羽那,"……それじゃあ
+夢であたしと会おっか──！","……Kalau gitu
+kita ketemu di mimpi saja yuk──!"
+info,special_communications/490110108.json,
+Translator,Burbur,

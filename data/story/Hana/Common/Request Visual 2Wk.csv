@@ -1,0 +1,17 @@
+id,name,text,trans
+202700100330010,羽那,"普段のメイクだけじゃなくって、
+アイドルらしいメイクも覚えなきゃだよね──！","Nggak cuma makeup biasa,
+makeup ala idol juga harus kuhafal ya──!"
+202700100330020,羽那,"二週間後ってビジュアルレッスン
+入れても大丈夫？","Dua minggu lagi, boleh nggak
+aku dimasukkan les visual?"
+select,,いいよ,Boleh
+select,,ごめん,Maaf
+202700100990010,羽那,"ふふっ、ありがとう──！
+プロデューサー、優しいーっ","Fufu, makasih──!
+Produser baik banget yaa"
+202700100990020,羽那,"えーっ、だめなの？
+プロデューサー、厳しいーっ……","Eeeh, nggak boleh?
+Produser galak yaa……"
+info,produce_communications_promises/20270010033.json,
+Translator,Burbur,

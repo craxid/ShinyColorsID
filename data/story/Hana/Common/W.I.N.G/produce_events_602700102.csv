@@ -1,0 +1,26 @@
+id,name,text,trans
+6027001020010,羽那,……プロデューサー、ごめんね,"……Produser, maaf ya"
+6027001020020,羽那,あと、ちょっとだったのに,Padahal tinggal sedikit lagi
+0000000000000,プロデューサー,"──いや
+…………","──Nggak
+…………"
+0000000000000,プロデューサー,"…………すまん
+上手く言葉が、出てこなくて……","…………Maaf
+Kata-kataku nggak keluar dengan baik……"
+0000000000000,プロデューサー,"……羽那が負けるなんて
+思ってなかったから","……Aku nggak menyangka
+Hana bakal kalah"
+6027001020030,羽那,…………,…………
+6027001020040,羽那,"それって、プロデューサーにとっては
+あたしが優勝だったってこと？","Itu berarti, buat Produser
+akulah juaranya?"
+0000000000000,プロデューサー,"……！
+──ああ、もちろん","……!
+──Iya, tentu saja"
+6027001020050,羽那,あはっ、そうなんだ,"Ahak, gitu ya"
+6027001020060,羽那,じゃあ、あたしはそれでいいやーっ,"Kalau begitu, buatku itu saja cukup deh"
+6027001020070,羽那,"プロデューサーにそう言ってもらえるのが
+一番嬉しいから──！","Soalnya dibilang begitu oleh Produser
+paling bikin aku senang──!"
+info,produce_events/602700102.json,
+Translator,Burbur,

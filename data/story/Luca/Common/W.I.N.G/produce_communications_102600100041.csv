@@ -1,0 +1,33 @@
+id,name,text,trans
+0000000000000000,プロデューサー,ルカ、サインをお願いしたいんだが……,"Luca, aku ingin minta tanda tangan……"
+1026001000410010,ルカ,サイン？,Tanda tangan?
+0000000000000000,プロデューサー,"プレゼント用の色紙10枚だ
+ここにお願いしたいんだが、頼めるかな？","10 shikishi untuk hadiah
+Di sini aku ingin memintanya, bisakah?"
+1026001000410020,ルカ,……ペンは？,……Pennya?
+select,,さすがに慣れてるな,"Memang sudah terbiasa, ya"
+select,,問題ないか？,Tidak ada masalah?
+select,,"このサイン
+自分で作ったのか？","Tanda tangan ini
+kamu buat sendiri?"
+0000000000000000,プロデューサー,"今までたくさん書いてきたんだもんな
+ファンも喜んでくれると……","Selama ini sudah banyak menulis, ya
+Penggemar juga akan senang……"
+1026001000410030,ルカ,"気が散んだろ……！
+間違えたらオメェのせいだからな","Mengganggu konsentrasi, kan……！
+Kalau salah itu salahmu, ya"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa bicara dengan menyenangkan, ya)"
+1026001000410040,ルカ,"んだこのペン……
+滑り悪いな","Apa pen ini……
+Licinnya buruk, ya"
+0000000000000000,プロデューサー,"そうか……？
+次回は他のサインペンを用意するよ","Begitu……？
+Berikutnya akan kusiapkan pen tanda tangan lain"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, bisa bicara biasa, mungkin)"
+1026001000410050,ルカ,…………,…………
+1026001000410051,ルカ,"んなこと
+どうでもいいだろ","Hal seperti itu
+tidak peduli, kan?"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,"(Uh…… gawat. Seharusnya bilang hal lain, ya……)"
+info,produce_communications/102600100041.json,
+Translator,Burbur,

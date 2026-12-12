@@ -1,0 +1,58 @@
+id,name,text,trans
+1026005060010,ルカ,…………──────,…………──────
+1026005060020,ルカ,…………ママは,…………Mama
+1026005060030,ルカ,……アイドルやってて、楽しかった？,"……Jadi idol, menyenangkan?"
+0000000000000,ルカの母,え……,Eh……
+0000000000000,ルカの母,……………………,……………………
+0000000000000,ルカの母,そう、聞くってことは,Bertanya begitu berarti
+0000000000000,ルカの母,──楽しいだけじゃないって、思ってる？,──kamu berpikir bukan hanya menyenangkan?
+1026005060040,ルカ,…………,…………
+1026005060050,ルカ,"……わからない
+けど","……Tidak tahu
+Tapi"
+1026005060060,ルカ,"少なくとも
+きらきらしてるだけじゃないってことはわかった","Setidaknya
+aku paham bukan hanya berkilau"
+0000000000000,ルカの母,…………,…………
+0000000000000,ルカの母,"ママもね
+……──楽しかったかは……わからない","Mama juga, ya
+……──Menyenangkan atau tidak…… tidak tahu"
+0000000000000,ルカの母,……本当は、アイドルになんかなりたくなかったの,"……Sebenarnya, aku tidak ingin jadi idol"
+1026005060070,ルカ,……！,……！
+0000000000000,ルカの母,ママはね、本当は女優になりたくて──……,"Mama, ya, sebenarnya ingin jadi aktris──……"
+0000000000000,ルカの母,いつか女優になるために、アイドルをやっていた,"Suatu hari untuk jadi aktris, aku jadi idol"
+0000000000000,ルカの母,"名前を売ることが近道だってわかってた
+でも、私には耐えられなかった……！","Menjual nama adalah jalan pintas, aku tahu
+Tapi, aku tidak tahan……！"
+1026005060080,ルカ,……,……
+1026005060090,ルカ,…………知らなかった,…………Aku tidak tahu
+0000000000000,ルカの母,"……
+話すことなんてないんだろうと思ってた","……
+Kupikir tidak akan menceritakannya"
+1026005060100,ルカ,え……？,Eh……？
+0000000000000,ルカの母,"──だって、あなたは憧れてたでしょう
+アイドルに","──Karena, kamu mengaguminya, kan
+Idol"
+1026005060110,ルカ,──……じゃあ、なんで今,"──……Kalau begitu, kenapa sekarang"
+0000000000000,ルカの母,"…………
+大丈夫だと思って","…………
+Kupikir tidak apa-apa"
+1026005060120,ルカ,──,──
+0000000000000,ルカの母,あなたは、私と違って──……,"Kamu, berbeda dariku──……"
+0000000000000,ルカの母,ひとりじゃないから,Karena tidak sendirian
+0000000000000,プロデューサー,"『来週の仕事の件で問い合わせが来てるんだ
+急ぎで悪いんだけど、気づいたら返信もらえるか』","『Ada pertanyaan soal pekerjaan minggu depan
+Maaf mendadak, kalau sadar bisakah membalas』"
+0000000000000,プロデューサー,『内容は』────,『Isinya』────
+1026005060130,ルカ,……──,……──
+0000000000000,プロデューサー,『っもしもし、ルカ……！？』,"『H-halo, Luca……！？』"
+1026005060140,ルカ,……何驚いてんだよ,……Kenapa terkejut
+0000000000000,プロデューサー,『いや、電話してくれるとは思ってなくて──』,"『Tidak, tidak kusangka kamu menelepon──』"
+1026005060150,ルカ,"急ぎなんだろ
+……今、別に空いてたから","Mendesak, kan
+……Sekarang, kebetulan kosong, jadi"
+0000000000000,プロデューサー,"『そうか、ありがとう……！
+じゃあ、話、させてもらうな────』","『Begitu, terima kasih……！
+Kalau begitu, akan kubicarakan, ya────』"
+info,produce_events/102600506.json,
+Translator,pygoscelis,

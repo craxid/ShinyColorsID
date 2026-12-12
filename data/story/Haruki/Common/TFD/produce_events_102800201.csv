@@ -1,0 +1,54 @@
+id,name,text,trans
+0000000000000,カメラマン,"うんうん、はるきちゃん
+表情作るの上手～！　すっごくいいよ～！","Iya iya, Haruki-chan
+kamu jago bikin ekspresi~! Bagus banget lho~!"
+1028002010010,はるき,ふふ……！,Fufu……!
+0000000000000,プロデューサー,"お疲れ様
+よかったぞ、はるき","Kerja bagus
+Bagus lho, Haruki"
+1028002010020,はるき,"……はい、でも
+まだまだですよねぇ","……Iya, tapi
+masih jauh yaa"
+0000000000000,プロデューサー,"……なんでだ？
+カメラマンさんも褒めてくれてたのに","……Kenapa?
+Padahal kameramen-san juga memujimu"
+1028002010030,はるき,"カメラマンさんはわたしを誘導するために
+ああやって言ってくれてるだけで……","Kameramen-san cuma bilang begitu
+buat mengarahkanku……"
+1028002010040,はるき,実際のところは、まだまだなんだと思います,"Sebenarnya, menurutku aku masih jauh"
+0000000000000,プロデューサー,"そうか……
+そんなふうに考えてたんだな","Gitu ya……
+Kamu mikir begitu ya"
+1028002010050,はるき,"……？
+はい","……?
+Iya"
+1028002010060,はるき,"だから……
+せめて、緊張したり固くならないようにしようって","Jadi……
+setidaknya aku berusaha nggak tegang atau kaku"
+0000000000000,プロデューサー,"……でももし、はるきに未熟なところが
+あったとしても──",……Tapi kalaupun Haruki ada bagian yang belum matang──
+0000000000000,プロデューサー,"はるきのその覚悟は
+きっとレンズを通して伝わってるさ","tekad Haruki itu
+pasti tersampaikan lewat lensa kok"
+0000000000000,プロデューサー,……そう思う,……Begitu menurutku
+1028002010070,はるき,"ふふ……やっぱり、プロデューサーさんに
+ついて来てよかったなぁ……","Fufu…… memang, syukurlah aku
+ikut Produser-san yaa……"
+0000000000000,プロデューサー,ん？,Hmm?
+1028002010080,はるき,"──ありがとうございます
+プロデューサーさん","──Terima kasih banyak
+Produser-san"
+1028002010090,はるき,まだまだ、先は長そうですねぇ,"Masih jauh, jalannya panjang yaa"
+0000000000000,プロデューサー,"ああ、そうだぞ
+焦らず行こう。それに──","Iya, benar lho
+Kita jalan tanpa terburu-buru yuk. Lagipula──"
+0000000000000,プロデューサー,誰にも『完成形』なんてわからないんだから,"nggak ada yang tahu ""bentuk jadi"" kok"
+1028002010100,はるき,"……はい
+────","……Iya
+────"
+1028002010110,はるき,"……でも、もう少しだけ、ぼんやりとでもいい
+できるだけ早く──","……Tapi, sedikit saja, samar pun nggak apa-apa
+secepat mungkin──"
+1028002010120,はるき,見られたら、いいのにな,"kalau bisa kulihat, menyenangkan ya"
+info,produce_events/102800201.json,
+Translator,Burbur,

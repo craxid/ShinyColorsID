@@ -1,0 +1,24 @@
+id,name,text,trans
+4028001000230010,はるき,"自分をアピールって
+どうやったらできるんでしょうねぇ……","Menonjolkan diri itu
+gimana caranya yaa……"
+0000000000000000,プロデューサー,"（アピールか……
+何かアドバイスは────）","(Menonjolkan diri ya……
+Saran apa ya────)"
+select,,"審査員を
+俺だと思って","Anggap juri
+itu aku"
+select,,大きく動いてみよう,Coba bergerak besar yuk
+select,,笑顔を忘れずに,Jangan lupa senyum
+4028001000230020,はるき,ふふっ……それだったら……,Fufu…… kalau begitu……
+0000000000000000,プロデューサー,（いつも通りでいいからな、はるき）,"(Seperti biasa saja nggak apa-apa kok, Haruki)"
+4028001000230030,はるき,"……！　そうですね、
+つい動きが固くなっちゃいますもんね……！","……! Iya ya,
+gerakanku jadi kaku sih ya……!"
+0000000000000000,プロデューサー,（頑張るんだぞ、はるき……！）,"(Berusaha ya, Haruki……!)"
+4028001000230040,はるき,"そ、そうなんですけど……
+ずっとは難しいような……？","B-benar sih……
+Terus-terusan susah kali ya……?"
+0000000000000000,プロデューサー,（混乱させてしまったか……？）,(Aku bikin dia bingung ya……?)
+info,produce_communication_cheers/402800100023.json,
+Translator,Burbur,

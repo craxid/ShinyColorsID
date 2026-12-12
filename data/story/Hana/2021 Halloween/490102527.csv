@@ -1,0 +1,44 @@
+id,name,text,trans
+0000000000000,off,"ハッピーハロウィンという
+メッセージが添えられたお菓子────","Permen dengan pesan
+""Selamat Halloween""────"
+0000000000000,off,"それは見た目はそっくりだが、 
+どちらかが『超すっぱい』ふたつのプチケーキだった","Dua petit cake yang kelihatannya persis sama, tapi
+salah satunya ""super asam"""
+4901025270010,羽那,"えーっ、それなら
+一緒に美味しいケーキを食べた方がよくない？","Eeeh, kalau begitu
+bukannya lebih baik kita makan kue enak bareng?"
+0000000000000,プロデューサー,"はは……！
+まぁそうなんだが、せっかくのハロウィンだしさ","Haha……!
+Iya sih, tapi kan mumpung Halloween"
+4901025270020,羽那,"そっかー
+じゃあ、プロデューサーから選んでいいよ？","Oh gitu yaa
+Kalau gitu, Produser duluan yang pilih, boleh?"
+select,,左を食べる,Makan yang kiri
+select,,右を食べる,Makan yang kanan
+0000000000000,プロデューサー,"…………！！
+す、すっぱ…………！","…………!!
+A-asam…………!"
+4901025270030,羽那,えーっ、プロデューサーがはずれ？,"Eeeh, Produser dapat yang zonk?"
+4901025270040,羽那,……じゃなくて、当たり？,"……Bukan, dapat yang beruntung?"
+0000000000000,プロデューサー,"はは……
+ど、どっちだろうな……","Haha……
+Y-yang mana ya……"
+4901025270050,羽那,"大丈夫？　今、飲み物持ってくるね
+ちょっと待ってて──！","Nggak apa-apa? Aku ambilkan minuman sekarang
+Tunggu sebentar ya──!"
+0000000000000,プロデューサー,"──……
+甘くて美味しいな──","──……
+Manis dan enak ya──"
+0000000000000,プロデューサー,（ってことは──）,(Berarti──)
+4901025270060,羽那,"～～っ……
+すっぱーいっ……","~~……
+Asaaam……"
+0000000000000,プロデューサー,"す、すまん……！
+こっちの甘いやつで口直しするか？","M-maaf……!
+Mau menetralkan mulut pakai yang manis ini?"
+4901025270070,羽那,"……いいの？
+ありがとうーっ……","……Boleh?
+Makasih yaa……"
+info,mypage_communications/490102527.json,
+Translator,Burbur,

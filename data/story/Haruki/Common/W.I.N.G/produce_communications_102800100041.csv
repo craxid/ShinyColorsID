@@ -1,0 +1,29 @@
+id,name,text,trans
+1028001000410010,はるき,おはようございます……！,Selamat pagi……!
+0000000000000000,プロデューサー,"お、はるき
+いい挨拶だな","Oh, Haruki
+Sapaan yang bagus ya"
+1028001000410020,はるき,え、ほんとですか～？,"Eh, beneran~?"
+0000000000000000,プロデューサー,ああ、だってはるきの挨拶は──,"Iya, soalnya sapaan Haruki──"
+select,,"気分がぱっと
+カラフルになるよ","Perasaanku langsung
+jadi berwarna lho"
+select,,"癒される
+感じがするよ","Rasanya
+ditenangkan lho"
+select,,"気持ちが
+引き締まるよ","Perasaanku
+jadi tegang lho"
+1028001000410030,はるき,わぁ……！,Waaah……!
+1028001000410040,はるき,それは何よりです……！,Itu yang terbaik……!
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1028001000410050,はるき,そうですかねぇ……,Gitu yaa……
+1028001000410060,はるき,"元気になれる方が
+いいんじゃないでしょうか……？","Jadi semangat itu
+lebih bagus nggak ya……?"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1028001000410070,はるき,ふぅん……？,Hmm……?
+1028001000410080,はるき,まさか、怖いってことでしょうか……,"Jangan-jangan, maksudnya menakutkan ya……"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102800100041.json,
+Translator,Burbur,

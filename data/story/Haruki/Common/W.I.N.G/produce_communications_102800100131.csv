@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000000,プロデューサー,そうだ、はるきさ────,"Oh iya, Haruki────"
+1028001001310010,はるき,────…………,────…………
+0000000000000000,プロデューサー,（……集中して書いてるな）,(……Dia konsentrasi nulis ya)
+0000000000000000,プロデューサー,"（こういう時のはるきは
+何も聞こえなくなるからなぁ────）","(Haruki saat begini
+nggak dengar apa-apa sih yaa────)"
+select,,窓を開けるか,Buka jendela deh
+select,,お茶でもいれよう,Seduh teh yuk
+select,,"仕事でも
+するか","Kerja
+deh"
+1028001001310020,はるき,"……わ、風が……
+気持ちいいです","……Wah, anginnya……
+Enak rasanya"
+1028001001310030,はるき,"ふふ、ちょっと思いついたことがあって……
+お話してもいいですか？","Fufu, aku kepikiran sesuatu sebentar……
+Boleh kuceritakan nggak?"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1028001001310040,はるき,"……あ
+いい匂い……","……Ah
+Wangi enak……"
+1028001001310050,はるき,"プロデューサーさん、
+今日はいいお菓子があるんですよ～","Produser-san,
+hari ini ada permen enak lho~"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1028001001310060,はるき,……！,……!
+1028001001310070,はるき,"あ、ごめんなさい……
+別の部屋行きますね……！","Ah, maaf……
+Aku pergi ke ruangan lain ya……!"
+0000000000000000,プロデューサー,"（うっ……しまった。
+気を遣わせてしまったな……）","(Uh…… gawat.
+Aku bikin dia sungkan ya……)"
+info,produce_communications/102800100131.json,
+Translator,Burbur,

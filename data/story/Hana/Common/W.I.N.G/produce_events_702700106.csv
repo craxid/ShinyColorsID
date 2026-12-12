@@ -1,0 +1,41 @@
+id,name,text,trans
+7902001060010,社長,"やはりここまで来ると、
+乗り越えるべき壁も高かったな……","Kalau sudah sampai sini,
+dinding yang harus dilewati juga tinggi ya……"
+7901001060010,はづき,"結果は残念でしたけど……
+おふたりは立派にやってましたよ！","Hasilnya sayang sih……
+tapi kalian berdua sudah melakukannya dengan hebat lho!"
+7901001060020,はづき,"ここまで来れただけでも、
+胸を張って誇れることだと私は思います","Bisa sampai sini saja,
+menurut saya itu hal yang bisa dibanggakan dengan dada tegak"
+7902001060020,社長,"ああ、良い活躍だった
+それはたしかだ","Iya, penampilan yang bagus
+Itu pasti"
+0000000000000,プロデューサー,"……俺もそう思います
+彼女はよくやってくれました","……Saya juga berpikir begitu
+Dia sudah melakukannya dengan baik"
+7901001060030,はづき,"その言葉を、彼女に直接
+言ってあげましょう？","Kata itu, sampaikan langsung
+ke dia yuk?"
+0000000000000,プロデューサー,……はい,……Baik
+0000000000000,プロデューサー,──羽那,──Hana
+0000000000000,プロデューサー,三次審査、通過できなかったそうだ,Katanya kita nggak lolos penilaian ketiga
+7027001060010,羽那,そっかー、残念ー……,"Gitu yaa, sayangnya……"
+7027001060020,羽那,"あたし、レッスンとか
+頑張ってたんだけどなー","Padahal aku sudah berusaha
+di les dan sebagainya lho"
+0000000000000,プロデューサー,……うん,……Iya
+0000000000000,プロデューサー,『W.I.N.G.』の舞台には届かなかったけど……,"Kita nggak sampai ke panggung ""W.I.N.G."" sih……"
+0000000000000,プロデューサー,"羽那は、
+こんなところで終わるべきアイドルじゃないよ","Tapi Hana bukan idol
+yang harus berakhir di tempat begini lho"
+0000000000000,プロデューサー,"羽那はこれから先、絶対に
+もっと大きなステージに行ける──","Hana ke depannya pasti
+bisa pergi ke panggung yang lebih besar──"
+0000000000000,プロデューサー,"だから……
+これから先も、俺と一緒に頑張ってくれないか？","Jadi……
+mulai sekarang juga, mau berusaha bareng aku nggak?"
+7027001060030,羽那,あはっ、うん,"Ahak, iya"
+7027001060040,羽那,あたしも、そのつもり──！,Aku juga bermaksud begitu──!
+info,produce_events/702700106.json,
+Translator,Burbur,

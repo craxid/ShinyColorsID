@@ -1,0 +1,38 @@
+id,name,text,trans
+7901001040010,はづき,"残念ですね……。一次審査を突破できたんですし、
+この調子で、と思ったんですけど","Sayang sekali, ya…… Padahal dia bisa melewati seleksi pertama,
+saya pikir dengan momentum ini, tapi"
+7901001040020,はづき,現実は、なかなか厳しいですね……,"Kenyataan memang cukup keras, ya……"
+7026001040030,社長,………………,………………
+0000000000000,プロデューサー,"……まだまだ先にも行けたと思うんです
+俺にもっと力があれば……","……Saya pikir kami masih bisa pergi lebih jauh
+Kalau saya punya lebih banyak kemampuan……"
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Aku menghargainya, tapi aku tidak ingin mendengar keluhan"
+7902001040030,社長,"力が足りないのなら、彼女とともに
+これから成長していけばいいだけのことだ","Kalau kemampuanmu kurang, kamu tinggal
+terus berkembang bersamanya mulai sekarang"
+0000000000000,プロデューサー,"……そうですね
+彼女に、会いに行ってきます","……Benar juga
+Saya akan pergi menemuinya"
+7902001040040,社長,ああ、行ってこい,"Iya, pergi sana"
+0000000000000,プロデューサー,"……はるき────
+残念ながら、二次審査は通過できなかった","……Haruki────
+Sayangnya, seleksi kedua tidak bisa kita lewati"
+7028001040010,はるき,そう……ですか……,Begitu…… ya……
+7028001040020,はるき,──────……,──────……
+0000000000000,プロデューサー,"はるきはよくやってくれたよ
+俺が至らないばっかりに────","Haruki sudah melakukannya dengan baik
+Hanya karena aku kurang mampu────"
+7028001040030,はるき,"いえ、プロデューサーさんが励ましてくれたので
+ここまで来られました","Tidak, karena Produser-san menyemangatiku
+aku bisa sampai ke sini"
+7028001040040,はるき,わたしの覚悟が……足りなかったんです,Tekadku…… yang kurang
+7028001040050,はるき,"プロデューサーさん、わたし……
+また挑戦してもいいですか","Produser-san, aku……
+boleh mencoba lagi?"
+7028001040060,はるき,このままじゃ、終われないですから,"Kalau begini saja, aku tidak bisa mengakhirinya"
+0000000000000,プロデューサー,"────もちろん
+頑張っていこうな","────Tentu saja
+Ayo kita berusaha"
+info,produce_events/702800104.json,
+Translator,Burbur,

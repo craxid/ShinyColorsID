@@ -1,0 +1,24 @@
+id,name,text,trans
+4026001000220010,ルカ,"広い……
+思ったより────……","Luas……
+Lebih dari yang kukira────……"
+0000000000000000,プロデューサー,（ステージが気になるみたいだな）,(Sepertinya dia peduli panggung)
+select,,問題ありそうか？,Sepertinya ada masalah?
+select,,"照明も強く
+当たりそうだ","Pencahayaan juga kuat
+sepertinya mengenai"
+select,,"音もよく
+響きそうだ","Suara juga baik
+sepertinya bergema"
+4026001000220020,ルカ,"別に……
+使えるもんはなんでも使うだけ","Tidak……
+hanya memakai apa pun yang bisa dipakai"
+0000000000000000,プロデューサー,（うん、やる気が出てきたみたいだな）,"(Iya, sepertinya semangatnya muncul)"
+4026001000220030,ルカ,……慣れてる,……Sudah terbiasa
+0000000000000000,プロデューサー,（問題なさそうだ）,(Sepertinya tidak ada masalah)
+4026001000220040,ルカ,"わかってんだよ
+んなことは……","Aku tahu, lho
+Hal seperti itu……"
+0000000000000000,プロデューサー,（しまった……別のことを言えばよかったか）,(Gawat…… apa seharusnya bilang hal lain)
+info,produce_communication_cheers/402600100022.json,
+Translator,,

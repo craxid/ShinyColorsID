@@ -1,0 +1,105 @@
+id,name,text,trans
+1028001020010,はるき,"プロデューサーさん
+お疲れ様です……！","Produser-san
+Terima kasih atas kerja kerasnya……！"
+1028001020020,はるき,"えへへ、見られてると思うと
+ちょっと緊張しました……！","Ehehe, kalau kupikir sedang dilihat,
+aku jadi agak gugup……！"
+0000000000000,プロデューサー,"はは、これからステージに立ったら
+たくさんの人に見られるんだぞ？","Haha, kalau nanti berdiri di panggung
+kamu akan dilihat banyak orang, lho?"
+0000000000000,プロデューサー,"──それに、はるきと会った時も
+大勢の人の前でステージに立ってたじゃないか","──Lagipula, waktu bertemu Haruki juga
+kamu berdiri di panggung di depan banyak orang, kan?"
+1028001020030,はるき,あ、そうでしたねぇ……,"Ah, iya juga ya……"
+1028001020040,はるき,"でも、このダンスは未完成なので
+その時とはまた違うと言いますか……","Tapi, tarian ini belum selesai,
+jadi rasanya berbeda dengan waktu itu……"
+0000000000000,プロデューサー,"はるきは結構レッスンも入れてくれてるし
+その上自主練もたくさん……","Haruki sudah memasukkan cukup banyak les,
+dan di atas itu juga banyak latihan mandiri……"
+0000000000000,プロデューサー,その……学校やバンド活動の方は大丈夫なのか？,Itu…… sekolah dan kegiatan band-mu tidak apa-apa?
+1028001020050,はるき,"……バンドの方は助っ人でしたし
+学校の部活も辞めました","……Di band aku hanya membantu,
+dan klub sekolah juga sudah kutinggalkan"
+1028001020060,はるき,"これからはこっちの方にしっかり
+専念します","Mulai sekarang aku akan benar-benar
+berkonsentrasi ke sini"
+0000000000000,プロデューサー,"……！
+そうなのか──","……！
+Begitu, ya──"
+0000000000000,プロデューサー,"へえ、長野出身か……
+高校からこっちに出てきてるんだな","Oh, asalmu Nagano, ya……
+Kamu datang ke sini sejak SMA, ya"
+1028001020070,はるき,"はい
+いろんなことを吸収したくて……！","Iya
+Aku ingin menyerap banyak hal……！"
+1028001020080,はるき,"とはいえ、いろいろかじっては
+どれもまだまだなんですけど……","Meski begitu, aku mencoba macam-macam
+tapi semuanya masih jauh dari cukup……"
+0000000000000,プロデューサー,"──じゃあ、アイドルの方には
+興味があったわけじゃないのかな？","──Jadi, kamu memang tidak
+tertarik pada idol, ya?"
+1028001020090,はるき,は、はい,I-iya
+1028001020100,はるき,"興味がないというより、
+その発想がなかったというか……","Bukannya tidak tertarik,
+lebih seperti tidak pernah terpikir saja……"
+1028001020110,はるき,"でも、先日イベントライブの後
+プロデューサーさんからアイドル勧められて──","Tapi, tempo hari setelah live event,
+Produser-san menyarankanku jadi idol──"
+1028001020120,はるき,『じゃあ、アイドルやろう！』って思ったんです,"Aku berpikir, 『Kalau begitu, ayo jadi idol!』"
+1028001020130,はるき,"……えっと、ごめんなさい
+こんな思いつきみたいな──","……Ehm, maafkan aku
+Kedengarannya seperti keputusan spontan──"
+1028001020140,はるき,"だけど、やるからにはわたし、
+全力でやりますから","Tapi, karena sudah memutuskan untuk melakukannya,
+aku akan melakukannya dengan sekuat tenaga"
+1028001020150,はるき,プロデューサーさん？,Produser-san?
+0000000000000,プロデューサー,あぁ、すまん──,"Ah, maaf──"
+0000000000000,プロデューサー,"面接で言った通り、本当にこっちに
+打ちこんでくれてるなぁって思ってな","Seperti yang kamu bilang saat wawancara,
+kamu benar-benar mencurahkan diri ke sini, ya, pikirku"
+0000000000000,プロデューサー,ありがとうな、はるき,"Terima kasih, ya, Haruki"
+1028001020160,はるき,えぇ、そんな……！,"Eh, tidak usah begitu……！"
+1028001020170,はるき,"──わたしも、アイドルのこと
+興味がなかったなんて……ごめんなさい","──Aku juga, soal idol
+tidak tertarik…… maafkan aku"
+1028001020180,はるき,すごく努力しないといけない世界なのに……,Padahal ini dunia yang menuntut usaha yang sangat keras……
+select,,好きになれるといいな,"Semoga kamu bisa menyukainya, ya"
+select,,"興味がないからこそ
+いいこともあるよ","Justru karena tidak tertarik,
+ada juga hal baiknya, lho"
+select,,大事なのはこれからだ,Yang penting adalah mulai sekarang
+0000000000000,プロデューサー,これから,Mulai sekarang
+0000000000000,プロデューサー,そうなれるように、俺が頑張らないと,"Supaya bisa begitu, aku harus berusaha"
+1028001020190,はるき,プロデューサーさんが……？,Produser-san yang……？
+0000000000000,プロデューサー,"ああ
+それが俺の役目だよ","Iya
+Itu tugasku"
+1028001020200,はるき,……じゃあ、わたしも,"……Kalau begitu, aku juga"
+1028001020210,はるき,そうなれるように、向き合っていきます,Aku akan menghadapinya supaya bisa begitu
+0000000000000,プロデューサー,"はるきはまっさらな心で
+アイドルのことを吸収していける","Haruki bisa menyerap hal-hal soal idol
+dengan hati yang masih bersih"
+0000000000000,プロデューサー,"現に、今だって
+一生懸命知ろうとしてくれてるだろ？","Nyatanya, sekarang pun
+kamu berusaha keras untuk memahaminya, kan?"
+1028001020220,はるき,……！,……！
+1028001020230,はるき,"えへへ……
+そう言われるとうれしいです","Ehehe……
+Senang mendengarnya"
+1028001020240,はるき,……そっかぁ、まっさら……,"……Begitu ya, masih bersih……"
+1028001020250,はるき,どんなふうになるでしょうねぇ,"Kira-kira akan jadi seperti apa, ya"
+0000000000000,プロデューサー,"はるきが興味を持って、
+楽しくアイドルをやっていけるように──","Supaya Haruki tertarik dan
+bisa menjalani idol dengan gembira──"
+0000000000000,プロデューサー,俺が、しっかりしないとな,"Aku harus bersikap mantap, ya"
+1028001020260,はるき,…………,…………
+1028001020270,はるき,"ふふっ
+じゃあ──","Fufu
+Kalau begitu──"
+1028001020280,はるき,"これから、いろいろなこと
+教えてくださいね","Mulai sekarang, tolong ajari aku
+berbagai hal, ya"
+info,produce_events/102800102.json,
+Translator,Burbur,

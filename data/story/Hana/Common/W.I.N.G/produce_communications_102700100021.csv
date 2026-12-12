@@ -1,0 +1,31 @@
+id,name,text,trans
+1027001000210010,羽那,"プロデューサー
+今日、間違って飲み物ふたつ買っちゃったの","Produser
+hari ini aku nggak sengaja beli dua minuman"
+1027001000210020,羽那,よかったら、どっちかもらってくれる？,"Kalau mau, ambil salah satu ya?"
+0000000000000000,プロデューサー,"えっ
+俺がもらっちゃってもいいのか？","Eh
+Boleh aku yang ambil?"
+0000000000000000,プロデューサー,それなら──,Kalau gitu──
+select,,"ミルクティーに
+しようかな","Milk tea
+deh"
+select,,ほうじ茶で,Houjicha saja
+select,,どっちでもいいよ,Yang mana saja boleh
+1027001000210030,羽那,はい、ミルクティー,"Nih, milk tea"
+1027001000210040,羽那,"……ふふっ、プロデューサーも
+ミルクティー、飲むんだーっ","……Fufu, Produser juga
+minum milk tea yaa"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1027001000210050,羽那,"あはっ、プロデューサーは
+なんとなくこっちかなって思ってた──！","Ahak, aku sudah menduga Produser
+kayaknya yang ini──!"
+1027001000210060,羽那,はい、どうぞ,"Nih, silakan"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1027001000210070,羽那,それ、一番困るやつ──！,Itu yang paling bikin bingung──!
+1027001000210080,羽那,"……そういうこと言うなら
+どっちもあげないからね","……Kalau kamu bilang begitu
+dua-duanya nggak kukasih lho"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102700100021.json,
+Translator,Burbur,

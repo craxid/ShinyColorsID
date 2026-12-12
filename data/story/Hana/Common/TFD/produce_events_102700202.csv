@@ -1,0 +1,84 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──あ
+炊き込みご飯、美味しい","──Ah
+nasi campurnya enak"
+1027002020010,羽那,あはっ、だよね──！,"Ahak, kan──!"
+0000000000000,プロデューサー,……でも、こんなことでよかったのか？,"……Tapi, cuma begini nggak apa-apa?"
+1027002020020,羽那,こんなこと？,Cuma begini?
+0000000000000,プロデューサー,"感謝祭のご褒美に──
+『寮で一緒にご飯を食べる』なんてさ","Hadiah buat Festival Terima Kasih──
+""makan bareng di asrama"" gitu"
+1027002020030,羽那,えーっ、うん,"Eeeh, iya"
+1027002020040,羽那,"もっと金銭が発生するようなことを
+お願いした方がよかった？","Apa aku sebaiknya minta sesuatu
+yang lebih menghasilkan uang?"
+0000000000000,プロデューサー,き、金銭……,U-uang……
+0000000000000,プロデューサー,"はは……
+そういうわけじゃないんだけどさ","Haha……
+Bukan begitu maksudku"
+0000000000000,プロデューサー,"羽那は感謝祭に向けて頑張ってくれたのに
+俺は特別なこと、何もしてあげられてないなって","Padahal Hana sudah berusaha buat Festival Terima Kasih,
+tapi aku merasa belum melakukan hal istimewa apa pun buatmu"
+1027002020050,羽那,……特別だよ？,……Ini istimewa lho?
+1027002020060,羽那,"あたしにとって、この時間は
+すっごく、特別","Buatku, waktu ini
+sangat, istimewa"
+0000000000000,プロデューサー,そ、そうか……,B-begitu ya……
+1027002020070,羽那,うんっ,Iya dong
+1027002020080,羽那,──あ、でも……,"──Ah, tapi……"
+1027002020090,羽那,"こうやって、他の人が作ったご飯を美味しいねって
+食べるのは、ちょっと変かもって思ってるよ","Begini, makan makanan buatan orang lain sambil bilang enak,
+rasanya agak aneh menurutku"
+1027002020100,羽那,あたしが作った方がよかったかなーって,Apa lebih baik kalau aku yang masak yaa
+0000000000000,プロデューサー,いやいや、そこまでしてもらうのは申し訳ないよ……！,"Nggak nggak, kalau sampai segitunya aku nggak enak……!"
+0000000000000,プロデューサー,"こうして、羽那が美味しいって言ってた
+炊き込みご飯を食べられて嬉しいしさ","Aku senang bisa makan nasi campur
+yang kata Hana enak begini"
+1027002020110,羽那,あはっ、そっかー,"Ahak, gitu yaa"
+1027002020120,羽那,"──そういえば
+プロデューサーに聞きたかったんだけど","──Ngomong-ngomong
+aku mau tanya ke Produser nih"
+1027002020130,羽那,なんでコメティックを結成したの？,Kenapa kamu membentuk CoMETIK?
+0000000000000,プロデューサー,"……なんで──
+──そうだなぁ","……Kenapa──
+──Hmm, ya"
+0000000000000,プロデューサー,"羽那にも、はるきにも、ルカにも
+それぞれにとって、一番いいことだと思ったからだよ","Karena kupikir itu hal terbaik
+buat Hana, Haruki, dan Luca masing-masing"
+0000000000000,プロデューサー,"コメティックとして、
+３人で活動することがさ","Beraktivitas bertiga
+sebagai CoMETIK"
+1027002020140,羽那,そうなんだー,Oh begitu yaa
+0000000000000,プロデューサー,"……でも、感謝祭のステージを見て
+さらに強く思ったよ","……Tapi, setelah melihat panggung Festival Terima Kasih,
+aku makin yakin"
+0000000000000,プロデューサー,コメティックは、もっと────,"CoMETIK itu, lebih────"
+1027002020150,羽那,"あ、唐揚げはおかわりもあるって
+言ってたから、たくさん食べてね？","Ah, katanya ayam gorengnya ada tambahannya,
+jadi makan yang banyak ya?"
+0000000000000,プロデューサー,"…………羽那
+話、聞いてくれてたか……？","…………Hana
+kamu mendengarkan omonganku nggak……?"
+1027002020160,羽那,"あはっ、ごめんね
+聞いてたよ","Ahak, maaf ya
+Aku mendengarkan kok"
+1027002020170,羽那,"──あたし、
+コメティックになれて嬉しいんだーっ","──Aku
+senang banget bisa jadi CoMETIK lhooo"
+1027002020180,羽那,"だから、プロデューサーは
+前からそれがわかってたんだね","Jadi, Produser sudah
+tahu itu dari dulu ya"
+0000000000000,プロデューサー,"……はは
+そう言ってもらえるなら、嬉しいよ","……Haha
+Kalau kamu bilang begitu, aku senang"
+1027002020190,羽那,"──あ
+唐揚げ──！　おかわり持ってくるね？","──Ah
+Ayam goreng──! Kuambilkan tambahannya ya?"
+0000000000000,プロデューサー,"えっ
+いや、大丈夫────","Eh
+Nggak, nggak usah────"
+0000000000000,プロデューサー,"はは……
+明日は、胃もたれ確定かな……","Haha……
+Besok perutku pasti begah nih……"
+info,produce_events/102700202.json,
+Translator,Burbur,

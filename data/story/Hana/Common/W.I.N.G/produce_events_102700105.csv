@@ -1,0 +1,121 @@
+id,name,text,trans
+1027001050010,羽那,"こんにちはーっ
+鈴木羽那です──！","Halo
+Aku Suzuki Hana──!"
+1027001050020,羽那,"みんな、今日は会いに来てくれてありがとう
+楽しんでいってくださーいっ","Semua, makasih sudah datang menemuiku hari ini
+Selamat bersenang-senang yaa"
+0000000000000,プロデューサー,…………,…………
+0000000000000,通行人１,"──ねぇ
+誰か歌ってる","──Hei
+ada yang nyanyi"
+0000000000000,通行人１,アイドル？,Idol?
+0000000000000,通行人２,"だね
+ここで歌ってるってことは、新人かなぁ……","Iya
+Nyanyi di sini, berarti pendatang baru kali ya……"
+0000000000000,通行人１,"うん
+でも、それにしては──","Iya
+Tapi, untuk itu──"
+0000000000000,通行人１,盛り上がってんね,seru juga ya
+0000000000000,プロデューサー,街中の,Di tengah kota
+0000000000000,プロデューサー,商業施設内に作られたステージ,Panggung yang dibuat di dalam fasilitas komersial
+0000000000000,プロデューサー,"集まったファンと
+立ち止まる通行人","Penggemar yang berkumpul dan
+pejalan kaki yang berhenti"
+0000000000000,プロデューサー,"新人アイドルとしては
+素晴らしいイベントになっていると思う","Buat idol pendatang baru,
+menurutku ini event yang luar biasa"
+0000000000000,プロデューサー,──だけど,──Tapi
+0000000000000,プロデューサー,羽那に似合うステージはここじゃない,Panggung yang cocok buat Hana bukan di sini
+0000000000000,プロデューサー,──似合うのは,──Yang cocok adalah
+0000000000000,プロデューサー,もっと、大きな,"yang lebih, besar"
+0000000000000,プロデューサー,その時,Saat itu
+0000000000000,プロデューサー,羽那から見る世界は,dunia yang dilihat Hana
+0000000000000,プロデューサー,それでも,tetap saja
+0000000000000,プロデューサー,"羽那、お疲れ様
+ステージに立ってみて、どうだった？","Hana, kerja bagus
+Berdiri di panggung, gimana rasanya?"
+1027001050030,羽那,"──……
+ふふっ、楽しかった──！","──……
+Fufu, seru──!"
+0000000000000,プロデューサー,──はは、そうか,"──Haha, gitu ya"
+1027001050040,羽那,"プロデューサー的には？
+あたしのステージ、どうだった？","Menurut Produser gimana?
+Panggungku gimana?"
+0000000000000,プロデューサー,……よかったよ、すごく,"……Bagus lho, banget"
+0000000000000,プロデューサー,"お客さんがずっと、羽那を見てることが……
+傍から見ていて、わかったんだ","Penonton terus melihat Hana……
+dari samping, aku bisa tahu"
+1027001050050,羽那,あはっ、そうなんだ,"Ahak, gitu ya"
+1027001050060,羽那,"でもお客さんがあたしを見てるのって
+当たり前じゃないの？","Tapi penonton melihatku itu
+wajar kan?"
+0000000000000,プロデューサー,"ああ、はは……
+そうなんだけどさ","Iya, haha……
+Iya sih"
+0000000000000,プロデューサー,羽那は────,Hana────
+1027001050070,羽那,……？,……?
+select,,"今日のステージで
+満足か？","Kamu puas dengan
+panggung hari ini?"
+select,,楽しかったんだよな,Kamu senang kan
+select,,"もっと大きなステージに
+立ちたいと思うか？","Kamu mau berdiri di
+panggung yang lebih besar nggak?"
+1027001050080,羽那,……,……
+1027001050090,羽那,満足しちゃ、だめ？,Nggak boleh puas ya?
+0000000000000,プロデューサー,"あぁ、いや
+そういうわけじゃないんだ","Ah, nggak
+Bukan begitu maksudku"
+0000000000000,プロデューサー,"ただ、俺が──
+もっと大きなステージに立つ羽那を見たいと思ったからさ","Cuma, aku──
+ingin melihat Hana berdiri di panggung yang lebih besar"
+1027001050100,羽那,──！,──!
+1027001050110,羽那,あはっ、そういうことかー,"Ahak, gitu maksudnya"
+1027001050120,羽那,"それなら、満足じゃないよ
+だってプロデューサーは、連れていってくれるでしょ？","Kalau begitu, aku nggak puas kok
+Soalnya Produser bakal membawaku ke sana kan?"
+1027001050130,羽那,"もっと大きなステージに
+……あたしのこと","Ke panggung yang lebih besar
+……aku"
+0000000000000,プロデューサー,"ああ
+うん──","Iya
+Iya──"
+0000000000000,プロデューサー,"連れていくよ
+もっと大きなステージに","Aku bakal membawamu
+ke panggung yang lebih besar"
+1027001050140,羽那,"……？
+うん","……?
+Iya"
+0000000000000,プロデューサー,また、ステージに立ちたいと思うか？,Kamu mau berdiri di panggung lagi nggak?
+0000000000000,プロデューサー,"……今度はもっと、
+大きなステージに","……Lain kali di panggung yang
+lebih besar"
+1027001050150,羽那,──うんっ,──Iya dong
+1027001050160,羽那,"ふふっ
+プロデューサーが連れていってくれるなら","Fufu
+Kalau Produser membawaku ke sana"
+1027001050170,羽那,あたし、頑張れると思うから──！,aku rasa bisa berusaha──!
+0000000000000,プロデューサー,"はは……
+そうか、ありがとう","Haha……
+Gitu ya, makasih"
+0000000000000,プロデューサー,"それじゃあ、行こう
+もっと大きなステージに","Kalau begitu, ayo pergi
+Ke panggung yang lebih besar"
+0000000000000,プロデューサー,俺も頑張るからさ,Aku juga berusaha kok
+1027001050180,羽那,えっ、うん──！,"Eh, iya──!"
+1027001050190,羽那,"だって、このまま頑張ってたら
+もっと大きなステージに立てるんじゃないの？","Soalnya, kalau terus berusaha begini
+aku bisa berdiri di panggung yang lebih besar kan?"
+0000000000000,プロデューサー,……！,……!
+0000000000000,プロデューサー,"──そうだな
+このまま、頑張ってたら……","──Iya ya
+Kalau terus berusaha begini……"
+0000000000000,プロデューサー,……羽那,……Hana
+0000000000000,プロデューサー,これからも、ふたりで頑張っていこうな,"Mulai sekarang juga, kita berusaha berdua ya"
+0000000000000,プロデューサー,"今よりもっと
+大きなステージを目指して","Menargetkan panggung yang
+lebih besar dari sekarang"
+1027001050200,羽那,あはっ、うん──！,"Ahak, iya──!"
+info,produce_events/102700105.json,
+Translator,Burbur,

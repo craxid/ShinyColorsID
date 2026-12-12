@@ -1,0 +1,28 @@
+id,name,text,trans
+0000000000000,プロデューサー,羽那、準備はいいか？,"Hana, kamu siap?"
+6027001010010,羽那,うん──！,Iya──!
+6027001010020,羽那,"……あ、でも
+ステージに行く前に──","……Ah, tapi
+sebelum pergi ke panggung──"
+6027001010030,羽那,"プロデューサー
+あたしに何か、メッセージくれる？","Produser
+kasih aku pesan dong?"
+0000000000000,プロデューサー,"……！
+おう、そうだな……","……!
+Oh, iya ya……"
+0000000000000,プロデューサー,…………羽那,…………Hana
+0000000000000,プロデューサー,"準決勝のステージ
+緊張は、すると思うけど──","Panggung semifinal
+kamu pasti tegang sih──"
+0000000000000,プロデューサー,"もし、どうすればいいかわからなくなった時は
+いつも通りでいいってことを、忘れないでほしい","Kalau kamu bingung harus gimana,
+aku mau kamu ingat, seperti biasa saja nggak apa-apa"
+0000000000000,プロデューサー,……いつも通りの羽那なら、絶対大丈夫だから,"……Kalau Hana seperti biasa, pasti bisa kok"
+6027001010040,羽那,ふふっ、ありがとう,"Fufu, makasih"
+6027001010050,羽那,それじゃあ、行ってくるね？,"Kalau begitu, aku berangkat ya?"
+0000000000000,プロデューサー,"おう
+思いっきり、やってこい！","Oh
+Lakukan sepenuh hati!"
+0000000000000,プロデューサー,絶対、大丈夫だからな────！,Pasti bisa kok────!
+info,produce_events/602700101.json,
+Translator,Burbur,

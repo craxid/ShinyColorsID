@@ -1,0 +1,33 @@
+id,name,text,trans
+1027001000110010,羽那,"あはっ、プロデューサーだ
+おはようー","Ahak, Produser nih
+Selamat pagi"
+0000000000000000,プロデューサー,"おう、おはよう羽那
+早いんだな","Oh, selamat pagi, Hana
+Kamu datang pagi ya"
+1027001000110020,羽那,"うん
+早く来たら、プロデューサーに会えるかなーと思って──！","Iya
+Kupikir kalau datang pagi, bisa ketemu Produser──!"
+0000000000000000,プロデューサー,……ええと、羽那──,"……Hmm, Hana──"
+select,,"俺も羽那に会えて
+嬉しいぞ","Aku juga senang
+ketemu Hana lho"
+select,,"……はは
+ありがとうな","……Haha
+Makasih ya"
+select,,冗談だよな……？,Kamu bercanda kan……?
+1027001000110030,羽那,えーっ、本当？,"Eeeh, beneran?"
+1027001000110040,羽那,"ふふっ、嬉しい──！
+……いい朝だねーっ","Fufu, senangnya──!
+……Pagi yang indah yaa"
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1027001000110050,羽那,ふふっ、じゃあなんの話しよっか？,"Fufu, terus kita ngobrol apa ya?"
+1027001000110060,羽那,……今日の朝ごはんの話とか？,……Soal sarapan hari ini gitu?
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1027001000110070,羽那,えっ、何が？,"Eh, apanya?"
+1027001000110080,羽那,"……？
+……？？","……?
+……??"
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102700100011.json,
+Translator,Burbur,

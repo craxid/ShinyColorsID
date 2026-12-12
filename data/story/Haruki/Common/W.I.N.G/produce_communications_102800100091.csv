@@ -1,0 +1,31 @@
+id,name,text,trans
+1028001000910010,はるき,"プロデューサーさんはもし自分が
+乗るとしたら何がいいですか～？","Produser-san kalau naik sesuatu,
+mau naik apa~?"
+0000000000000000,プロデューサー,"うん？
+車とかバイクの話か？","Hmm?
+Soal mobil atau motor ya?"
+1028001000910020,はるき,"いえいえ、映画や本に出てくるような空想のお話です～
+だから、なーんでもいいんです！","Nggak nggak, cerita khayalan kayak di film dan buku lho~
+Jadi, apa saja boleh!"
+0000000000000000,プロデューサー,"ははっ
+うーん、結構悩むな──……","Hahak
+Hmm, cukup bingung ya──……"
+select,,ドラゴンかな,Naga kali ya
+select,,クジラの背中かな,Punggung paus kali ya
+select,,でもやっぱり車かな,Tapi tetap mobil kali ya
+1028001000910030,はるき,"いいですねぇ
+大きくて強そうですし……","Bagus yaa
+Besar dan kelihatan kuat……"
+1028001000910040,はるき,やっぱりドラゴンは憧れますよねぇ,Memang naga itu dikagumi yaa
+0000000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya menyenangkan)"
+1028001000910050,はるき,大きくていいですね……！,Besar dan bagus ya……!
+1028001000910060,はるき,"でも……ほぼ水中なので
+溺れませんかねぇ～？","Tapi…… hampir di dalam air,
+kamu nggak tenggelam yaa~?"
+0000000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya biasa saja kali ya)"
+1028001000910070,はるき,なんだかんだ、便利ですよねぇ,"Bagaimanapun, praktis yaa"
+1028001000910080,はるき,けど……うーん────,Tapi…… hmm────
+0000000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Harusnya aku bilang hal lain……)
+info,produce_communications/102800100091.json,
+Translator,Burbur,
