@@ -1,0 +1,194 @@
+id,name,text,trans
+4001021030010,樹里,…………,…………
+4001021030020,樹里,ん……,Hm...
+4001021030030,樹里,プロデューサー……,Produser...
+4001021030040,樹里,──もしもし、プロデューサー？,"──Halo, Produser?"
+0000000000000,プロデューサー,樹里、今大丈夫か？,"Juri, sekarang nggak apa-apa?"
+4001021030050,樹里,"ああ……
+大丈夫、どうした？","Iya……
+Nggak apa-apa, ada apa?"
+0000000000000,プロデューサー,この間、ポスター配りしたいって言ってただろ？,"Kemarin, bilang ingin bagi poster kan?"
+4001021030060,樹里,"うん、おっちゃ……
+会長さんに聞いてくれたか？","Iya, pama……
+Sudah tanya Ketua-san?"
+0000000000000,プロデューサー,"それが、もうポスター
+刷り上がってきてるみたいなんだ","Itu, posternya
+kayaknya sudah selesai dicetak"
+4001021030070,樹里,えっ、早いな……！,"Eh, cepat ya……!"
+0000000000000,プロデューサー,"会長さんの店に届いてるみたいなんだけど
+今日、行けそうか？","Kayaknya sampai di toko Ketua-san sih
+hari ini, bisa pergi nggak?"
+0000000000000,プロデューサー,"智代子と夏葉はこれから来るには
+少し時間がかかるだろうから……","Chiyoko dan Natsuha datang dari sekarang
+sedikit makan waktu jadi……"
+0000000000000,プロデューサー,"もし大丈夫なら樹里と凛世と果穂に
+お願い出来ないかと思ったんだけど","Kalau nggak apa-apa ke Juri dan Rinze dan Kaho
+bisa minta nggak pikirku sih"
+4001021030080,樹里,"アタシは大丈夫！
+果穂と凛世にも聞いてみるよ","Aku nggak apa-apa!
+Kaho dan Rinze juga kutanya ya"
+0000000000000,プロデューサー,"ああ、頼む
+本当は一緒に配れたらよかったんだけど──……","Iya, tolong
+Sebenarnya kalau bisa bagi bersama bagus sih──……"
+4001021030090,樹里,"プロデューサーはいいって！
+他にも仕事あんだろ？","Produser nggak apa-apa!
+Ada kerja lain kan?"
+0000000000000,プロデューサー,悪いな……気をつけて行ってきてくれ,Maaf ya…… hati-hati pergi ya
+0000000000000,プロデューサー,何かあったらすぐ連絡してくれよ,Kalau ada apa-apa langsung hubungi ya
+4001021030100,樹里,"大丈夫だよ、心配しすぎだっつーの！
+…………じゃあ、行ってくるな！","Nggak apa-apa, terlalu khawatir kubilang!
+…………Kalau begitu, aku pergi ya!"
+0000000000000,プロデューサー,……おう,...Iya.
+4001021030110,樹里,──うしっ！　行くか！,──Oke! Pergi yuk!
+4001021030120,樹里,──よーし、集まったな！,"──Oke, sudah kumpul ya!"
+4001021030130,果穂,はいっ！,Iya!
+4001021030140,凛世,はい……,Iya……
+4001021030150,樹里,"あれ
+果穂、ランドセルは？","Lho
+Kaho, tas sekolahnya?"
+4001021030160,果穂,いったん家に帰って置いてから来ました！,Pulang dulu taruh baru datang!
+4001021030170,凛世,"では……
+お届けが……終わったら……","Kalau begitu……
+Pengantaran…… selesai……"
+4001021030180,樹里,"おー
+そのまま果穂送ってくか","Oo
+Begitu saja antar Kaho yuk"
+4001021030190,凛世,はい……,Iya……
+0000000000000,商店街の会長,"──あ、おーい
+みんな！","──Ah, hei
+Semua!"
+4001021030200,樹里,"……あっ
+おー！　おっちゃん！","……Ah
+Oo! Paman!"
+0000000000000,商店街の会長,"よく来てくれたね
+ポスター配り、本当にお願いして大丈夫かな？","Makasih sudah datang
+Bagi poster, benar-benar minta nggak apa-apa ya?"
+4001021030210,樹里,"大丈夫、大丈夫！
+アタシがやりたくてお願いしたんだから","Nggak apa-apa, nggak apa-apa!
+Aku minta karena ingin lakukan soalnya"
+4001021030220,凛世,お任せください……,Serahkan pada kami……
+4001021030230,果穂,あたしもがんばりますっ！,Aku juga semangat!
+0000000000000,商店街の会長,"……ありがとう
+じゃあ、これがポスターと、配る先のリストだ","……Makasih
+Kalau begitu, ini poster dan, daftar tujuan bagi"
+0000000000000,商店街の会長,"時間がかかりそうだったら
+途中まででも大丈夫だからね","Kalau makan waktu
+sampai tengah saja nggak apa-apa lho"
+0000000000000,商店街の会長,終わったら暗くならないうちに帰るんだよ,Selesai sebelum gelap pulang ya
+4001021030240,樹里,"わかってるって！
+んじゃ、手分けしてやるか！","Paham kubilang!
+Kalau begitu, bagi tugas yuk!"
+4001021030250,樹里,"アタシがこっからここまでで……
+果穂がここのブロック、凛世はこっちで……","Aku dari sini sampai sini……
+Kaho blok sini, Rinze sebelah sini……"
+4001021030260,樹里,終わったらここ、集合で！,"Selesai di sini, kumpul ya!"
+4001021030261,果穂＆凛世,はい！,Iya!
+4001021030270,樹里,おばちゃーん！,Bibi!
+0000000000000,スーパーの店員,"──あら樹里ちゃん、いらっしゃいませ
+もう歯磨き粉切らした？","──Ara Juri-chan, selamat datang
+Pasta gigi sudah habis?"
+4001021030280,樹里,"いや、ちげーって！
+歯磨き粉はこの間買ったばっかりだし","Nggak, bukan!
+Pasta gigi baru beli kemarin sih"
+0000000000000,スーパーの店員,"じゃあお化粧水は？
+トイレットペーパーも、大丈夫？","Kalau begitu lotion wajah?
+Tisu toilet juga, nggak apa-apa?"
+4001021030290,樹里,それもこの間買ったばっか！,Itu juga baru beli kemarin!
+4001021030300,樹里,"もー、おばちゃん！　これ！
+今度の節分のポスター！","Aduh, Bibi! Ini!
+Poster Setsubun berikutnya!"
+4001021030310,樹里,"……スーパーでも、
+ポスターって貼ってもらえるか……？","……Di supermarket juga,
+poster boleh ditempel nggak……?"
+0000000000000,スーパーの店員,"もちろんいいわよ！
+店長がだめって言っても勝手に貼っちゃうから！","Tentu boleh lho!
+Meski manajer bilang nggak akan kutempel seenaknya!"
+4001021030320,樹里,"あはは、ありがと
+でも勝手にはだめだからさ……","Ahaha, makasih
+Tapi seenaknya nggak boleh sih……"
+4001021030330,樹里,"……店長さんにも、よろしくお願いしますって
+伝えてもらえますか","……Ke manajer-san juga, tolong ya
+bisa sampaikan nggak"
+0000000000000,スーパーの店員,"はい、わかったわ！
+ありがとね、樹里ちゃん","Iya, paham lho!
+Makasih ya, Juri-chan"
+4001021030340,果穂,──あっ、樹里ちゃーん！,"──Ah, Juri-chan!"
+4001021030350,樹里,"おー、果穂と凛世、
+もう配り終わったのか？","Oo, Kaho dan Rinze,
+sudah selesai bagi ya?"
+4001021030360,凛世,はい……,Iya……
+4001021030370,樹里,アタシもあと一か所で終わりだ,Aku juga tinggal satu tempat selesai
+4001021030380,果穂,じゃあ、最後は３人で行きませんか？,"Kalau begitu, terakhir bertiga pergi yuk?"
+4001021030390,凛世,ふふ……はい……,Fufu... iya...
+4001021030400,樹里,"ん、ありがとな
+じゃ、これ配ったら果穂送ってくか！","Hm, makasih ya
+Kalau begitu, bagi ini antar Kaho yuk!"
+0000000000000,生花店の店主,"──それで、３人がわざわざポスター
+配りに来てくれたのか","──Lalu, bertiga sengaja poster
+ datang membagikan ya"
+4001021030410,果穂,"はいっ！
+ポスター、お店にはってもらえますか……？","Iya!
+Poster, boleh ditempel di toko nggak……?"
+0000000000000,生花店の店主,ああ、もちろんいいよ,"Iya, tentu boleh lho"
+4001021030420,樹里,当日も、アタシたちが盛り上げるからさ！,"Hari H juga, kami yang meramaikan soalnya!"
+4001021030430,凛世,よろしくお願い致します……,Tolong ya……
+0000000000000,生花店の店主,"わかったよ、目立つところに貼るね
+ありがとう","Paham lho, kutempel tempat mencolok ya
+Makasih"
+4001021030440,樹里,"や、いつもここの人たちには
+アタシらの方が世話になってるし……","Ya, selalu orang sini
+kami yang dibantu sih……"
+0000000000000,生花店の店主,"──そっか
+きっと、会長さんも喜んでるだろうね","──Begitu ya
+Pasti, Ketua-san juga senang ya"
+4001021030450,樹里,え、ああ……,"Eh, iya……"
+0000000000000,生花店の店主,"最後にみんなが頑張ってくれて……
+寂しくなるけどね","Terakhir semua berusaha……
+Akan sepi sih ya"
+4001021030460,樹里,え……？,Eh……?
+0000000000000,生花店の店主,あれ、聞いてない？,"Lho, belum dengar?"
+0000000000000,生花店の店主,"会長さん、節分が終わったら
+お店閉じるんだって","Ketua-san, Setsubun selesai
+toko tutup katanya"
+0000000000000,生花店の店主,それで商店街の会長も引き継いで──……,Lalu ketua asosiasi kawasan pertokoan juga serah terima──……
+4001021030461,果穂＆樹里＆凛世,え……,Eh...
+0000000000000,生花店の店主,"あっ、もしかしてこれ
+言っちゃいけなかったのかな……？","Ah, mungkin ini
+hal yang nggak boleh dibilang ya……?"
+4001021030462,果穂＆樹里＆凛世,…………,…………
+4001021030470,樹里,"──果穂、今日はありがとな
+早く家の中入って暖まれよ","──Kaho, hari ini makasih ya
+Cepat masuk rumah hangatkan badan ya"
+4001021030480,果穂,"はい……あの、送ってくれて
+ありがとうございました……","Iya…… anu, sudah antar
+terima kasih……"
+4001021030490,凛世,……はい,……Iya.
+4001021030500,凛世,果穂さん……お疲れさまでした……,Kaho-san…… kerja bagus……
+4001021030510,樹里,"……凛世
+寮、戻ってていーけど……","……Rinze
+Asrama, boleh kembali sih……"
+4001021030520,凛世,樹里さんは……,Juri-san……
+4001021030530,樹里,"アタシは……
+……まだ帰りたくないってだけ","Aku……
+……cuma belum ingin pulang saja"
+4001021030540,凛世,では……凛世も……,Kalau begitu…… Rinze juga……
+4001021030550,樹里,…………そっか,…………Begitu ya
+4001021030560,凛世,…………,…………
+4001021030570,樹里,…………,…………
+4001021030580,樹里,"今見てる景色ってさ、
+どれくらい覚えてられるんだろうな","Pemandangan yang dilihat sekarang,
+seberapa ingat ya"
+4001021030590,凛世,……？,……?
+4001021030600,樹里,"……ここから見える景色とかも
+そのうち、ちょっとずつ変わっていくのかな","……Pemandangan terlihat dari sini juga
+lama-lama, sedikit demi sedikit berubah ya"
+4001021030610,樹里,"気づかないうちに
+アタシも、凛世も……みんなも","Tanpa sadar
+Aku juga, Rinze juga…… semua juga"
+4001021030620,凛世,…………,…………
+4001021030630,樹里,…………,…………
+4001021030640,樹里,"……きっと
+そうなんだろうな……","……Pasti
+begitu ya……"
+info,game_event_communications/400102103.json,
+Translator,Rinka,

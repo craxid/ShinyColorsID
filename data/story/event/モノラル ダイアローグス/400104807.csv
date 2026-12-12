@@ -1,0 +1,315 @@
+id,name,text,trans
+0000000000000,クリニック講師,"────さ、今日はまた
+異星人ゲームの続きをやりましょう","────Nah, hari ini lagi
+mari kita lanjutkan permainan alien"
+0000000000000,クリニック講師,"箱の中身は、
+引き続き七草にちかさん","Isi kotaknya
+tetap Nanakusa Nichika-san"
+4001048070010,美琴,……はい,……Baik
+4001048070020,にちか,はい……,Baik……
+0000000000000,クリニック講師,"今日は七草さんからお願いしようかな
+あなたにとって、緋田さんはどんな相手？","Hari ini mulai dari Nanakusa-san, ya
+Bagimu, Aketa-san pasangan seperti apa?"
+4001048070030,にちか,"……
+はい……","……
+Baik……"
+4001048070040,にちか,"……
+すごく、めちゃくちゃ……尊敬する人です────","……
+Orang yang sangat, luar biasa…… saya hormati────"
+0000000000000,プロデューサー,"────あ、もしもしお世話になっております……！
+はい、ええ……","────Ah, halo, terima kasih atas bantuannya……!
+Iya, iya……"
+0000000000000,プロデューサー,"……すみません、本日の歌のレッスンなんですが
+ちょっと長引きそうな案件入ってしまいまして……","……Maaf, soal pelajaran menyanyi hari ini
+ada pekerjaan yang sepertinya agak molor……"
+0000000000000,プロデューサー,"……ええ、大変恐縮なんですが、
+本日お休みさせていただけましたら……はい……","……Iya, sangat merepotkan, tapi
+kalau hari ini bisa libur…… iya……"
+0000000000000,プロデューサー,……,……
+4001048070050,にちか,"ものすごいスキルがあるのに……でも、絶対にどこかで
+満足したりしないで、もっともっと上を目指していって","Padahal dia punya keahlian luar biasa…… tapi, tidak pernah puas
+di suatu titik dan terus mengejar yang lebih tinggi"
+4001048070060,にちか,"いつかすごい……すごいステージを作って、
+お客さんの記憶に残る方だと思います","Suatu hari dia akan membuat panggung yang hebat…… hebat,
+dan jadi orang yang tinggal di ingatan penonton, menurut saya"
+0000000000000,クリニック講師,"わぁ、そうなの
+いつか、っていうのは、いつぐらいのこと？","Waa, begitu, ya
+Suatu hari itu kira-kira kapan?"
+0000000000000,プロデューサー,……,……
+4001048070070,にちか,"……っ
+あの──────！","……!
+Anu──────!"
+4001048070080,にちか,"すみません
+いつか、というか……もう今です…………！","Maaf
+Suatu hari, atau…… sudah sekarang…………!"
+0000000000000,クリニック講師,"そう、すごいステージを作ってるのね
+じゃ、あなたもすごいんだ？","Begitu, dia sedang membuat panggung hebat, ya
+Kalau begitu, kamu juga hebat?"
+4001048070090,にちか,"私は……！　全然、全然まったくです……
+美琴さんがすごくて、その…………","Saya……! Sama sekali, sama sekali tidak……
+Mikoto-san yang hebat, dan itu………………"
+0000000000000,クリニック講師,……それじゃ、すごい人と全然そうじゃない人のペア？,"……Kalau begitu, pasangan orang hebat dan orang yang sama sekali tidak begitu?"
+4001048070100,にちか,…………,………………
+4001048070110,美琴,……,……
+0000000000000,クリニック講師,"ありがとう。説明して、教えてほしいの
+事実かどうかじゃなくて、あなたに見えてるのもののこと","Terima kasih. Saya ingin kamu menjelaskan dan memberitahu
+Bukan soal fakta atau bukan, tapi hal yang terlihat olehmu"
+0000000000000,クリニック講師,それじゃ、緋田さんに聞こうかな,"Kalau begitu, saya tanya Aketa-san, ya"
+4001048070120,美琴,……はい,……Baik
+0000000000000,クリニック講師,"前回、彼女はユニットのパートナーだって教えてくれたわね
+全然すごくないパートナーなの？","Kemarin kamu memberitahu dia pasangan unitmu, kan
+Dia bukan pasangan yang hebat sama sekali?"
+4001048070130,美琴,……,……
+4001048070140,美琴,"……テクニカルには、
+もっと上の存在がたくさんいると思います","……Secara teknis,
+saya rasa masih banyak yang lebih di atas"
+4001048070150,にちか,……────,……────
+0000000000000,クリニック講師,"テクニカルには……っていうと
+そうじゃない部分で、見えてるものがあるのね","Secara teknis…… maksudnya
+di bagian yang bukan itu, ada yang terlihat, ya"
+4001048070160,美琴,……そうじゃない部分────,……Bagian yang bukan itu────
+4001048070170,美琴,"────どうでしょう、私たちの仕事を評価するのは
+私たちではないですから……","────Bagaimana, ya, yang menilai pekerjaan kami
+bukan kami, jadi……"
+0000000000000,クリニック講師,"いいのよ、この部屋には主観しかないの
+あなたが感じることと、七草さんが感じること、それだけ","Tidak apa-apa, lho, di ruangan ini hanya ada subjektivitas
+Hal yang kamu rasakan dan hal yang Nanakusa-san rasakan, hanya itu"
+4001048070180,美琴,…………────,…………────
+0000000000000,クリニック講師,"次は七草さんに質問するわよ
+全然すごくない人が、すごい人と一緒にいるのはなぜ？","Berikutnya saya tanya Nanakusa-san, ya
+Kenapa orang yang sama sekali tidak hebat bersama orang hebat?"
+4001048070190,にちか,"……っ
+その……それは………………","……!
+Anu…… itu……………………"
+0000000000000,プロデューサー,……,……
+0000000000000,クリニック講師,"……大変だと思うわ
+心を、言葉で理解していくのは","……Saya rasa ini berat
+Memahami hati dengan kata-kata"
+0000000000000,クリニック講師,"異星人たちは、暗がりだからピアノがわからないんじゃない
+ピアノが何をするためのものだか、そもそも知らなかったの","Para alien tidak paham piano bukan karena gelap
+Mereka sejak awal tidak tahu piano itu untuk apa"
+0000000000000,クリニック講師,"だから、弾いたり、聴いたりすることの意味を理解するまで
+彼らは暗がりの中","Makanya, sampai paham makna memainkan dan mendengarkan
+mereka berada dalam kegelapan"
+4001048070200,ルカ,──────ありがと,──────Makasih
+4001048070201,にちか＆美琴,……,……
+0000000000000,クリニック講師,"さぁ、弾いて、聴いて────
+箱の中のものを、弾いて、聴けるものにしてください","Nah, mainkan, dengarkan────
+Jadikan barang di dalam kotak barang yang bisa dimainkan dan didengarkan"
+4001048070210,美琴,────……,────……
+0000000000000,クリニック講師,ピアノをピアノにするのは、あなたたちふたり,Yang menjadikan piano piano adalah kalian berdua
+0000000000000,内科医,"────うーん
+喉も肺も綺麗だけどねぇ……","────Hmm
+Tenggorokan dan paru-parunya bersih, sih……"
+4001048070220,美琴,……────,……────
+0000000000000,内科医,"きっかけが軽い風邪だったりはあるかもですけど
+現状でとくに問題はないですよ","Pemicunya mungkin flu ringan, tapi
+saat ini khususnya tidak ada masalah, lho"
+4001048070230,美琴,……そうですか,"……Begitu, ya"
+0000000000000,内科医,"……まぁ、ストレスって可能性はあるかなぁ
+精神的なものが、自律神経に悪さしちゃうの","……Yah, kemungkinan stres ada, ya
+Hal mental bisa mengganggu saraf otonom"
+0000000000000,内科医,"いったん、咳止めのお薬出しとくから
+様子みてくれる？","Untuk sementara saya beri obat pereda batuk, jadi
+tolong pantau keadaannya, ya?"
+4001048070240,美琴,"……はい
+ありがとうございます","……Baik
+Terima kasih banyak"
+4001048070250,ルカ,"……アンコールはなし
+疲れた","……Tidak ada encore
+Capek"
+0000000000000,ファンの声援,"ルカー……！
+ルカ、ありがとー……！","Lucaー……!
+Luca, makasihー……!"
+0000000000000,ファンの声援,"ルカ休んでー……！
+ルカを大事にしてー……っ","Luca istirahatー……!
+Jaga Luca baik-baikー……!"
+0000000000000,プロデューサー,"────おう、美琴
+……どうだった？","────Iya, Mikoto
+……Bagaimana hasilnya?"
+4001048070260,美琴,"……うん
+なんでもないみたい","……Iya
+Sepertinya tidak apa-apa"
+4001048070270,美琴,咳止めの薬だけ出してもらったの,Saya hanya diberi obat pereda batuk
+0000000000000,プロデューサー,"……そうか。しっかり体調管理してくれてること、
+よくわかってるつもりだよ……乗ってくれ","……Begitu, ya. Kamu menjaga kondisi badan dengan benar,
+aku paham betul, kok…… Naiklah"
+4001048070280,美琴,"……あ
+帰りは大丈夫","……Ah
+Pulang tidak usah"
+4001048070290,美琴,ちょっと寄りたいところがあるから,Ada tempat yang ingin saya singgahi sebentar
+0000000000000,プロデューサー,……わかった。気を付けてくれ,"……Baik. Hati-hati, ya"
+0000000000000,会場のポスター,『Gig #１　斑鳩ルカ』,『Gig #1 Ikaruga Luca』
+4001048070300,にちか,────……,────……
+0000000000000,タクシー運転手,"──またご利用ください
+お気を付けて","──Silakan gunakan lagi
+Hati-hati"
+4001048070310,美琴,ありがとうございます……,Terima kasih banyak……
+4001048070320,美琴,──────……,──────……
+0000000000000,ライブハウススタッフ,チャージとドリンク代で────円です,Biaya masuk dan minuman ──── yen
+4001048070330,にちか,……,……
+0000000000000,ライブハウススタッフ,……もう終わりますけど,"……Sudah mau selesai, sih"
+4001048070340,にちか,……大丈夫です,……Tidak apa-apa
+0000000000000,ショップスタッフ１,いらっしゃいませー……,Selamat datangー……
+4001048070350,美琴,……,……
+0000000000000,ショップスタッフ２,"……あ、はい！　なるほど新譜お探しで……
+アーティスト名もう一度よろしいですか……？","……Ah, iya! Begitu, Anda mencari rilisan baru……
+Nama artisnya sekali lagi boleh……?"
+4001048070360,美琴,……,……
+0000000000000,ショップスタッフ３,"──視聴機、明日全部入れ替えるから
+階段前の什器で新しい特集やるでしょ？　それに合わせ──","──Mesin dengarnya besok semua diganti, jadi
+perabot depan tangga untuk fitur baru, kan? Menyesuaikan itu──"
+4001048070370,にちか,……,……
+4001048070380,ルカ,ぁー………………,Aaー………………
+4001048070390,ルカ,あぁあー……………………………………！,Aaaー……………………………………!
+4001048070400,ルカ,"────っはっ……
+あははっ……っ…………","────Hah……
+Ahaha……!………………"
+4001048070410,ルカ,"叫びたかっただけー……
+帰れ……みんな……帰れー…………","Aku hanya ingin teriakー……
+Pulang…… semua…… pulangー………………"
+4001048070420,ルカ,大好きだから………,Karena aku sayang kalian………
+0000000000000,マネージャー,"……ルカ、お疲れ様
+よかったよ","……Luca, kerja bagus
+Bagus, lho"
+4001048070430,ルカ,……──────,……──────
+0000000000000,マネージャー,────楽屋、ひとりにしといてあげて,"────Ruang tunggu, biarkan dia sendiri, ya"
+0000000000000,スタッフ,はい……,Baik……
+0000000000000,物販スタッフ,……物販、待機列こちらです────,……Antrean penjualan barang di sini────
+4001048070440,にちか,……,……
+0000000000000,ルカの発言,"『大体のことはわかってるっていうか
+研究生の頃からずっと一緒にやってるし』","『Kebanyakan hal aku paham, atau
+sejak masa trainee kami selalu bersama』"
+0000000000000,帰りの客１,……ルカ、辛そうだった,……Luca kelihatan menderita
+0000000000000,帰りの客２,"泣きたい……
+ルカ、すごく痛いんだと思う","Aku ingin menangis……
+Luca, kurasa dia sangat kesakitan"
+0000000000000,ルカの発言,『このへんでバーッて大きい振り入るな、とか』,"『Di bagian ini gerakan besar akan masuk dengan baa, begitu』"
+4001048070450,にちか,……,……
+0000000000000,ルカの発言,『でしょ、美琴？』,"『Kan, Mikoto?』"
+4001048070460,美琴,────……,────……
+0000000000000,ポップの文言,"『シーズ！！！！！！
+ディスクを溶かす狂熱の新曲！！！！！！』","『SHHis!!!!!!
+Lagu baru kegilaan yang melelehkan cakram!!!!!!』"
+0000000000000,ポップの文言,"『緋田美琴という人の才能は3D
+CDに全然収まりきってないので注意です！　七草にちか』","『Bakat orang bernama Aketa Mikoto itu 3D
+sama sekali tidak muat di CD, jadi hati-hati! Nanakusa Nichika』"
+4001048070470,美琴,"……
+手書きのレビュー……びっしり……","……
+Ulasan tulisan tangan…… penuh……"
+0000000000000,美琴,"……ユニットの
+パートナー……だと思っています……","……Pasangan
+unit…… begitu menurut saya……"
+4001048070490,にちか,……,……
+4001048070500,にちか,"……あっ
+すみません……────","……Ah
+Maaf……────"
+4001048070510,ルカ,"……ぁあ────
+──────！","……Aa────
+──────!"
+4001048070520,にちか,────えっ,────Eh
+0000000000000,ショップスタッフ４,"────ご試聴、ご自由にどうぞー！
+いらっしゃいませー────！","────Silakan dengarkan dengan bebasー!
+Selamat datangー────!"
+4001048070530,美琴,"……
+ヘッドホン……これか────","……
+Headphone…… ini, ya────"
+4001048070540,ルカ,────んだ、オマエ……,"────Apa, kamu……"
+4001048070550,にちか,"……っ
+あの…………","……!
+Anu………………"
+4001048070560,ルカ,"────んだよオマエ……！
+なんでここいんだよ…………","────Apa-apaan kamu……!
+Kenapa kamu di sini………………"
+4001048070570,にちか,……なんで────,……Kenapa────
+0000000000000,クリニック講師,全然すごくない人が、すごい人と一緒にいるのはなぜ？,Kenapa orang yang sama sekali tidak hebat bersama orang hebat?
+0000000000000,プロデューサー,────準レギュラーの追加……？,────Penambahan semi-reguler……?
+0000000000000,ディレクター,"そうそう～。最近七草ちゃん、
+だいぶスケジュール詰めてるって言ってたでしょ","Betul betul～. Akhir-akhir ini Nanakusa-chan,
+katamu jadwalnya cukup padat, kan"
+0000000000000,ディレクター,"ちょうど準レギュラーってか、ちょっと回数多めに
+出てもらうゲスト作ろうと思ってて～","Kebetulan saya berpikir membuat tamu semi-reguler, atau
+tamu yang muncul sedikit lebih sering～"
+0000000000000,プロデューサー,はい……,Iya……
+0000000000000,ディレクター,"ま、毎週拘束って感じじゃなくなってくと思うから
+ちょっとは休ませてあげてよ","Yah, rasanya tidak akan terikat setiap minggu, jadi
+biarkan dia istirahat sedikit, ya"
+0000000000000,プロデューサー,ああ……！　恐れ入ります────,Ah……! Terima kasih banyak────
+4001048070580,ルカ,"なんか言えよ……なんなんだよ…………ッ
+なんでいんだよ…………！","Bilang sesuatu, dong…… apa-apaan…………!
+Kenapa kamu di sini……………!"
+4001048070590,にちか,──────そうですね,"──────Iya juga, ya"
+4001048070600,にちか,なんでいるんだろ,"Kenapa aku di sini, ya"
+4001048070610,にちか,"…………あの、すみません
+これ……","…………Anu, maaf
+Ini……"
+4001048070620,にちか,どれ？　……えっ？,Yang mana? ……Eh?
+4001048070630,ルカ,…………ハァ？,…………Hah?
+4001048070640,にちか,"これ……もしかしてこの前、
+あそこの局の……楽屋に────","Ini…… jangan-jangan tempo hari,
+di ruang tunggu…… stasiun sana────"
+4001048070650,ルカ,……パクったのかよ,"……Kamu mencurinya, ya"
+4001048070660,にちか,────え？,────Eh?
+4001048070670,にちか,あははっ……ホンモノに返しにきたんだー……,Ahaha…… aku datang mengembalikan ke yang asliー……
+4001048070680,ルカ,パクったのかよ…………！,Kamu mencurinya……………!
+4001048070690,ルカ,"……あれもこれも
+あれもこれも………………","……Itu juga ini juga
+Itu juga ini juga……………………"
+4001048070700,にちか,"……あの、そういうわけじゃなくて
+局の人に渡しそびれて……もしかしたらって────","……Anu, bukan begitu
+Aku gagal menyerahkannya ke orang stasiun…… kupikir mungkin────"
+4001048070710,にちか,"────すみません
+どうぞ……","────Maaf
+Silakan……"
+4001048070720,ルカ,……っ──────,……!──────
+4001048070730,ルカ,"……いらねー
+持ってけよ","……Tidak perlu
+Bawa saja"
+4001048070740,にちか,────えっと,────Anu
+4001048070750,ルカ,オマエが触ったものなんか欲しくねェよ……！,Barang yang sudah kamu sentuh tidak kuinginkan……!
+4001048070760,にちか,あははっ,Ahaha
+4001048070770,にちか,……,……
+4001048070780,にちか,……じゃ、もらってきますねー,"……Kalau begitu, kuambil, yaー"
+4001048070790,ルカ,……──────,……──────
+4001048070800,にちか,"……
+失礼しますー……","……
+Permisiー……"
+4001048070810,ルカ,"……んなんだよ……なんなんだよなんなんだよ
+なんなんだよ…………！！","……Apa-apaan…… apa-apaan apa-apaan
+apa-apaan……………!!"
+4001048070820,ルカ,なんなんだよあいつ……………！,Apa-apaan dia……………!
+0000000000000,ルカの母,"──────
+ほら、食べなさい……","──────
+Nih, makanlah……"
+0000000000000,ショップスタッフ５,"……
+はい、お返しが……３千と20円────","……
+Iya, kembaliannya…… 3 ribu dan 20 yen────"
+4001048070830,美琴,ありがとう……,Terima kasih……
+0000000000000,ショップスタッフ５,"────あの、すみません
+緋田美琴さんです……？","────Anu, maaf
+Anda Aketa Mikoto-san……?"
+0000000000000,ルカの母,食べておかえんなさい……,Makanlah dan jaga kesehatan……
+0000000000000,ルカの母,……ほら──────,……Nih──────
+0000000000000,ショップスタッフ５,"わぁ……ご自身で盤も買われるんですね……！
+────あの……","Waa…… Anda membeli cakram sendiri juga, ya……!
+────Anu……"
+0000000000000,ショップスタッフ５,"これ、よかったらお持ちください
+シーズさんの弊社限定特典なんですよ……！","Ini, kalau mau silakan bawa
+Ini bonus terbatas toko kami untuk SHHis, lho……!"
+4001048070840,美琴,……クリアファイル,……Clear file
+4001048070850,ルカ,────ぁ………………,────Aa………………
+4001048070860,ルカ,…………さいあくだ────,…………Paling buruk────
+0000000000000,ショップスタッフ５,これ、にちかちゃんとばっちり目線合ってるお写真で……,Ini foto yang tatapannya pas sekali dengan Nichika-chan……
+0000000000000,ショップスタッフ５,"……あの
+にちかちゃんのことよろしくお願いします……！","……Anu
+Tolong jaga Nichika-chan, ya……!"
+4001048070870,美琴,"……
+はい……ありがとう","……
+Iya…… terima kasih"
+0000000000000,ショップスタッフ,ありがとうございましたー……！,Terima kasih banyakー……!
+4001048070880,美琴,"────
+もしもし、プロデューサー……？","────
+Halo, Produser……?"
+4001048070890,にちか,──────……,──────……
+info,game_event_communications/400104807.json,
+Translator,Ruru?,

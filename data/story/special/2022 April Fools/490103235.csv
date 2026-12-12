@@ -1,0 +1,14 @@
+id,name,text,trans
+select,,凶器について調べる,Memeriksa senjata
+select,,犯行時刻を絞り込む,Mempersempit waktu kejahatan
+select,,動機について調べる,Memeriksa motif
+select,,屋敷の中を見廻る,Berkeliling di dalam rumah
+select,,凶器について調べる,Memeriksa senjata
+select,,犯行時刻を絞り込む,Mempersempit waktu kejahatan
+select,,動機について調べる,Memeriksa motif
+select,,屋敷の中を見廻る,Berkeliling di dalam rumah
+select,,"もう一度現場を
+確認する","Memeriksa lokasi
+sekali lagi"
+info,special_communications/490103235.json,
+Translator,OrangeKabocha,

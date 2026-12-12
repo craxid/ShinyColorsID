@@ -1,0 +1,94 @@
+id,name,text,trans
+4901002030010,はづき,"あ～……
+お気遣いありがとうございます～……","Ah～……
+Terima kasih atas perhatiannya～……"
+0000000000000,プロデューサー,"いえいえ
+それじゃあ、ちょっと待っていてください","Tidak, tidak
+Kalau begitu, tunggu sebentar, ya"
+0000000000000,プロデューサー,"う～ん……薬局にも人がいないなんて……
+やっぱり、何かおかしいような……","Hmm…… di apotek pun tidak ada orang……
+Memang ada yang aneh rasanya……"
+0000000000000,プロデューサー,もしかして、みんな無人島にでも行ってしまったんじゃ──,"Jangan-jangan, semua orang pergi ke pulau tak berpenghuni──"
+0000000000000,プロデューサー,"ん！？　向こうから人の声が……！
+はづきさん以外にも人がいたのか……？","Ng!? Dari sana ada suara orang……!
+Selain Hazuki-san ada orang juga, ya……?"
+0000000000000,プロデューサー,とにかく行ってみよう！,Pokoknya coba pergi!
+4901002030020,果穂,～♪,～♪
+0000000000000,プロデューサー,"あれ？
+向こうにいるのは果穂か……？","Lho?
+Yang di sana Kaho, ya……?"
+0000000000000,プロデューサー,おーい、果穂ー！,"Hei, Kaho!"
+4901002030030,果穂,"あっ、プロデューサーさんっ
+えへへ、こんなところで会うなんて──","Ah, Produser-san
+Ehehe, tidak menyangka bertemu di tempat seperti ini──"
+0000000000000,プロデューサー,"か、果穂！
+危ない！！","Ka-Kaho!
+Bahaya!!"
+0000000000000,プロデューサー,果穂ー！！,Kaho!!
+4901002030040,果穂,"いたた……っ
+お尻、打っちゃいました……","Aduh……
+Pantatku terbentur……"
+0000000000000,プロデューサー,"か、果穂……？
+その……平気、なのか……？","Ka-Kaho……?
+Itu…… kamu tidak apa-apa……?"
+4901002030050,果穂,"あ！　しまった……！
+これは……その……！","Ah! Gawat……!
+Ini…… um……!"
+0000000000000,プロデューサー,"ぶつかってきた車はへこんでるし……
+一体何がどうなって……","Mobil yang menabrakmu penyok, dan……
+sebenarnya apa yang terjadi……"
+4901002030060,果穂,えっとですね……あの、その……,"Um, ya…… itu, anu……"
+4901002030070,果穂,──プロデューサーさん、ごめんなさいっ,"──Produser-san, maaf"
+0000000000000,プロデューサー,果穂！？　待ってくれ！,Kaho!? Tunggu!
+0000000000000,プロデューサー,"くっ……！
+早く追いかけないと……！","Cih……!
+Harus cepat mengejarnya……!"
+4901002030080,摩美々,…………,…………
+0000000000000,プロデューサー,"わっ！？
+ま、摩美々か……？","Wah!?
+Ma-Mamimi, ya……?"
+4901002030090,摩美々,"……ふふー、プロデューサー
+これ、あげまぁす","……Fufu, Produser
+Ini, kuberikan padamu"
+0000000000000,プロデューサー,"ん？　手紙……？
+これは一体……？","Ng? Surat……?
+Ini sebenarnya……?"
+4901002030100,摩美々,"ふふー……
+ついてきたら、教えてあげますよー","Fufu……
+Kalau ikut, akan kuberitahu, lho"
+0000000000000,プロデューサー,"お、おい……！
+行ってしまった……","He-hei……!
+Dia pergi……"
+0000000000000,プロデューサー,"う～ん……摩美々のことも気になるけど
+果穂のことも心配だ……","Hmm…… soal Mamimi juga mengganjal, tapi
+soal Kaho juga khawatir……"
+0000000000000,プロデューサー,ここは……,Di sini……
+select,,電話をかけてみるか,"Coba telepon, deh"
+select,,果穂を追いかけよう,Ayo kejar Kaho
+select,,摩美々に真意を尋ねよう,Ayo tanya maksud sebenarnya kepada Mamimi
+4901002030110,社長,私だ,Ini aku
+0000000000000,プロデューサー,"え！？
+社長、ですか……？","Eh!?
+Presiden, ya……?"
+4901002030120,社長,何か用か？,Ada keperluan apa?
+0000000000000,プロデューサー,"あ、いえ……！
+アイドルの携帯にかけたつもりだったのですが……","Ah, tidak……!
+Aku bermaksud menelepon ponsel idol, tapi……"
+4901002030130,社長,"まぁいい。ちょうど話したいことがあったからな
+少し時間いいか？","Yah, sudahlah. Kebetulan ada yang ingin kubicarakan
+Ada waktu sebentar?"
+0000000000000,プロデューサー,"あっ、はい
+わかりました","Ah, iya
+Baiklah"
+0000000000000,プロデューサー,"ふぅ……少し長くなってしまったな
+果穂と摩美々は……さすがにもういないよな……","Fuh…… agak lama juga, ya
+Kaho dan Mamimi…… memang sudah tidak ada, ya……"
+0000000000000,プロデューサー,一旦事務所に戻ろう……,"Kembali ke kantor dulu, deh……"
+0000000000000,プロデューサー,"あれ、はづきさん……？
+いないのか……","Lho, Hazuki-san……?
+Tidak ada, ya……"
+0000000000000,プロデューサー,おーい……誰か、いたら返事してくれ～……,"Hei…… kalau ada orang, jawab, dong～……"
+0000000000000,プロデューサー,誰か～……,Seseorang～……
+0000000000000,,『古びたメモを発見した』,'Menemukan memo tua'
+info,special_communications/490100203.json,
+Translator,,

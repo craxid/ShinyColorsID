@@ -1,0 +1,69 @@
+id,name,text,trans
+0000000000000,off,20XX年 XX月 XX日 07:19,20XX XX bulan XX hari 07:19
+4901032080010,結華,……,……
+4901032080020,結華,"他の部屋と同じ鍵と、パスワード入力式の鍵……
+ふたつ使われてるんだね","Kamar lain sama kunci dan, kunci password input……
+dua dipakai ya"
+0000000000000,弟子,本当のマスターキーを持っているのは『Ａ』ですが……,"Master key asli punya ""A"" sih……"
+0000000000000,弟子,"パスワード入力式の鍵を
+彼はこの部屋に増設したみたいですね……","Kunci password input
+dia kamar ini tambah kayaknya ya……"
+0000000000000,弟子,それでは、開けます──,"Kalau begitu, buka──"
+0000000000000,弟子,"（伝えられた暗証番号で隠し部屋の鍵を開ければ、
+生臭い匂いが鼻腔を突き刺す）","(Kode diberitahu kamar rahasia kunci buka kalau,
+bau amis hidung menusuk)"
+0000000000000,弟子,"（きちんとあるべき場所に収まっていたであろう
+ゴルフクラブやトロフィーなどが散乱し、酷い有り様だ）","(Seharusnya tempat rapi klub golf dan trofi dan
+sebagainya berserakan, keadaan parah lho)"
+0000000000000,弟子,"（天井近くまでディスプレイされている
+様々なレコードやＣＤには、手がつけられた様子はない）","(Dekat langit-langit display
+berbagai rekaman dan CD, disentuh tanda nggak ada)"
+0000000000000,弟子,"（その中で、俺の師である『Ａ』は、
+部屋の中央に仰向けになって横たわっている──）","(Di dalamnya, guruku ""A"",
+tengah kamar telentang terbaring──)"
+4901032080030,咲耶,状況的に、物盗りのようにも見えるけれど……,"Situasi, pencuri barang kayaknya sih……"
+4901032080040,結華,"わざわざ探偵が集まってる状況で人殺しをする目的が、
+物盗りっていうのもねぇ……","Sengaja detektif kumpul situasi bunuh orang tujuan,
+pencuri barang gitu ya……"
+4901032080050,結華,"なんでそんな難しいことするの？　って感じでしょ
+予告出してから盗む『怪盗２８３』じゃあるまいし","Kenapa hal sulit begitu lakukan? rasa kan
+Pemberitahuan keluar baru curi ""Kaito 283"" bukan sih"
+4901032080060,摩美々,"……あ
+スマートウォッチ、壊されてる","……Ah
+Smartwatch, dirusak"
+4901032080070,摩美々,これじゃーデータ、取れないかぁ,"Begini data, nggak bisa ambil ya"
+0000000000000,弟子,"私も残念です……
+では、死亡推定時刻を割り出すキットを使いますね……","Saya juga sayang……
+Kalau begitu, kit hitung perkiraan waktu kematian pakai ya……"
+4901032080080,霧子,ありがとうございます、助かります,"Terima kasih, membantu"
+4901032080090,霧子,それではあらためて……,Kalau begitu sekali lagi……
+4901032080100,霧子,"……ご遺体を拝見させてもらいます、
+よろしいですか？","……Mayat lihat boleh,
+nggak apa-apa ya?"
+0000000000000,弟子,"ああ……
+お願いします","Iya……
+Tolong ya"
+4901032080110,摩美々,"それじゃー私も
+気になるところ、調べようかなぁ","Kalau begitu aku juga
+tempat penasaran, selidiki yuk ya"
+4901032080120,摩美々,"──お弟子さん、犯人っぽい人がいないか
+見張っててくださいねー？","──Murid-san, orang mirip pelaku nggak ada
+awasi ya?"
+4901032080130,摩美々,"誰が犯人か、
+まだ絞れてもいないんでー","Siapa pelaku,
+belum dipersempit soalnya"
+0000000000000,弟子,"心苦しいですが……
+そうですね、わかりました……","Berat hati sih……
+Iya ya, paham……"
+4901032080140,咲耶,……遠慮はいらないよ,……Nggak usah sungkan lho
+4901032080150,咲耶,こちらも、アナタを見守らせてもらっているのだから,"Kami juga, kamu awasi soalnya"
+0000000000000,弟子,……はい,……Iya.
+0000000000000,弟子,"（幽谷霧子と白瀬咲耶は『Ａ』の遺体を……
+三峰結華と田中摩美々は部屋の様子を……）","(Yukoku Kiriko dan Shirase Sakuya mayat ""A""……
+Mitsumine Yuika dan Tanaka Mamimi keadaan kamar……)"
+0000000000000,弟子,"（月岡恋鐘は
+クローゼットや引き出しの中を見ているようだ……）","(Tsukioka Kogane
+lemari dan laci dalam lihat kayaknya……)"
+0000000000000,弟子,（さて、俺はどうするか……）,"(Nah, aku bagaimana ya……)"
+info,special_communications/490103208.json,
+Translator,OrangeKabocha,

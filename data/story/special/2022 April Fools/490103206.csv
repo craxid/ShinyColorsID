@@ -1,0 +1,109 @@
+id,name,text,trans
+0000000000000,off,20XX年 XX月 XX日 06:23,20XX XX bulan XX hari 06:23
+0000000000000,弟子,"みなさん、
+朝早くからお集まりいただきありがとうございます","Semua,
+pagi-pagi kumpul terima kasih"
+0000000000000,弟子,"──残念なお知らせをしなくてはなりません
+我が師、『Ａ』が……","──Berita sayang harus sampaikan
+Guru kami, ""A""……"
+0000000000000,弟子,"自室にて何者かに殺害され、遺体となっているのを
+発見しました","Kamar sendiri seseorang bunuh, jadi mayat
+temukan"
+4901032060001,探偵たち,──！,──!
+4901032060010,めぐる,……どうして『Ａ』が亡くなってるってわかったの？,"……Kenapa ""A"" meninggal paham?"
+4901032060020,めぐる,"『Ａ』の自室がわかった理由についても……
+詳しく教えてもらっていいかな","Kamar ""A"" paham alasan soal juga……
+detail ajari boleh ya"
+0000000000000,弟子,……はい,……Iya.
+0000000000000,弟子,６時ちょうどのことでした,Jam 6 tepat lho
+0000000000000,弟子,"私のパソコンに
+自動応答メッセージが配信されたんです","Komputer saya
+pesan jawab otomatis terkirim lho"
+0000000000000,弟子,"それは『Ａ』のつけているスマートウォッチから、
+生体反応がなくなってしばらく経つと……","Itu smartwatch ""A"" pakai dari,
+reaksi biologis hilang sebentar lewat kalau……"
+0000000000000,弟子,表示されるもののようでした,Tampil kayaknya lho
+0000000000000,弟子,"そこには『Ａ』の本当の自室の位置と、
+入室するためのパスワードが書かれていて……","Di sana posisi kamar asli ""A"" dan,
+password masuk kamar tertulis……"
+4901032060030,智代子,それで確認しに行ったら……ってことですか……？,Lalu cek pergi kalau…… gitu ya……?
+0000000000000,弟子,"はい｡『Ａ』は自室にて後頭部を殴られ、
+出血した状態で横たわっていました","Iya. ""A"" kamar sendiri kepala belakang dipukul,
+berdarah keadaan terbaring lho"
+4901032060040,凛世,そうですか……,Begitu ya……
+4901032060050,凛世,"他に何か気づいた点はございますか？
+死亡推定時刻や、現場について、など……","Lain sesuatu sadar ada nggak?
+Perkiraan waktu kematian atau, lokasi soal, dan sebagainya……"
+0000000000000,弟子,死亡推定時刻については……,Perkiraan waktu kematian soal……
+0000000000000,弟子,"遺体はすっかり冷たくなっていましたから、殺害されてから
+だいぶ時間が経っているようでした、とだけ","Mayat sudah dingin jadi, dibunuh dari
+cukup waktu lewat kayaknya lho, saja"
+0000000000000,弟子,"死亡推定時刻を割り出すキットはありますが、
+詳しいことを調べるのは時間がかかりますので……","Kit hitung perkiraan waktu kematian ada sih,
+detail selidiki makan waktu jadi……"
+4901032060060,咲耶,私たちへの知らせを優先させてくれたんだね,Beritahu kami prioritaskan ya
+0000000000000,弟子,"はい。また、部屋は荒らされており……
+金庫も空けられ、中身は空になっていました","Iya. Lalu, kamar diobrak-abrik……
+Brankas juga dibuka, isi kosong lho"
+4901032060070,恋鐘,ちょ、ちょっと待って……,Tu-tunggu……
+4901032060080,恋鐘,そい……解毒剤も全部なくなっとるってこと？,Itu…… penawar juga semua hilang gitu?
+0000000000000,弟子,……そういうことになりますね,……Begitu ya
+0000000000000,弟子,"軽く探してみましたが、
+部屋の中には解毒剤はありませんでした","Sedikit cari sih,
+dalam kamar penawar nggak ada lho"
+4901032060090,千雪,"……『Ａ』を殺した犯人が持ち去ったんでしょうか
+でも、何のために……","……""A"" bunuh pelaku bawa pergi ya
+Tapi, untuk apa……"
+4901032060100,愛依,そんなの……,Itu……
+4901032060110,愛依,"うちらに対して……
+取引できるカードにするために決まってるし……","Ke kami……
+Kartu bisa transaksi jadikan pasti sih……"
+4901032060120,智代子,"……うん
+可能性はあるよね","……Iya
+Kemungkinan ada ya"
+4901032060130,智代子,"だって犯人は、自分の分を飲んだ後、
+その場で残りを割ってもよかったんだもん","Soalnya pelaku, bagian sendiri minum setelah,
+di tempat sisa pecah boleh kan"
+4901032060140,智代子,"そうしなかったってことは、
+何かやりたいことがあったのかもしれない","Nggak begitu artinya,
+sesuatu ingin lakukan mungkin"
+0000000000000,弟子,…………,…………
+0000000000000,弟子,"また、現場は施錠され、
+天窓もしっかりと閉められていました……","Lalu, lokasi terkunci,
+jendela atap juga tertutup rapat lho……"
+4901032060150,咲耶,"なるほど
+いわゆる密室殺人……というわけだね","Begitu ya
+Disebut pembunuhan ruang tertutup…… gitu ya"
+4901032060160,咲耶,"謎を解いて、犯人を見つけ出さなければ
+解毒剤のありかもわからないままだろう","Misteri pecahkan, pelaku temukan kalau nggak
+penawar di mana nggak tahu tetap ya"
+4901032060170,咲耶,まずは現場を見てみたい,Pertama lokasi ingin lihat
+4901032060180,摩美々,"……ていうか、スマートウォッチに
+心拍数とか、そういう記録が残ってるんじゃないー？","……Lagipula, smartwatch
+ detak jantung atau, catatan seperti itu tersisa bukan?"
+4901032060190,摩美々,"それを見れば、
+何時まで『Ａ』が生きてたかわかるかもー","Itu lihat kalau,
+jam berapa sampai ""A"" hidup paham mungkin"
+0000000000000,弟子,"確かに……！
+その可能性はありそうです","Memang……!
+Kemungkinan itu kayaknya ada"
+4901032060200,霧子,あの……,Anu...
+4901032060210,霧子,"ご遺体を見たら、
+何かわかることがあるかもしれません……","Mayat lihat kalau,
+sesuatu paham mungkin……"
+4901032060220,結華,"本当！？
+すごいね……！","Sungguh!?
+Hebat ya……!"
+4901032060230,結華,"三峰にはそんな特殊技能はないんだけど……！
+現場、調べさせてもらえると嬉しいな","Mitsumine keterampilan khusus seperti itu nggak ada sih……!
+Lokasi, boleh selidiki senang ya"
+4901032060240,恋鐘,うちも一緒に行ってよか？,Aku juga pergi bersama boleh?
+4901032060250,恋鐘,"昨日の晩、食べたもんの中に毒ば入れた～って
+『Ａ』は言っとったけん","Kemarin malam, makanan racun masuk~ gitu
+""A"" bilang soalnya"
+4901032060260,恋鐘,"部屋調べたら、
+どがん毒が入れられたかわかるかもしれん","Kamar selidiki kalau,
+racun apa masuk paham mungkin"
+4901032060270,霧子,うん……！,Iya...!
+info,special_communications/490103206.json,,
+Translator,OrangeKabocha,

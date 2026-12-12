@@ -1,0 +1,283 @@
+id,name,text,trans
+4001055050010,灯織,"────１、２……
+キープ……ぱっ","────1, 2……
+Tahan…… pa."
+4001055050020,灯織,────……,────……
+4001055050030,灯織,"────１、２……
+キープ────","────1, 2……
+Tahan────"
+4001055050040,ルカ,"アゴ、もっと引いてみなよ
+練習生","Dagu, coba tarik lebih.
+Trainee."
+4001055050050,灯織,──────！,──────！
+4001055050060,凛世,"『今日は、初めての巡回を行いました。
+拍子木を手に、火の用心と唱えながら町内を歩きます。』","『Hari ini melakukan patroli pertama.
+Dengan hyoshigi di tangan, berjalan di lingkungan sambil menyerukan waspada api.』"
+4001055050070,凛世,"『メンバーは、事務所の４人と町内会、消防団のみなさま。
+しっかりと注意喚起できるよう努め』────","『Anggotanya 4 orang kantor dan semuanya dari asosiasi warga, regu pemadam.
+Berusaha agar bisa mengingatkan dengan baik』────"
+4001055050080,凛世,──────…………,──────…………
+4001055050081,一同,火の用心────,Waspada api────
+4001055050090,凛世,マッチ１本、火事の元────,"Satu batang korek, sumber kebakaran────"
+4001055050100,咲耶,────小糸に避けられているように感じる……？,────Kamu merasa dihindari Koito……?
+4001055050110,凛世,"その……
+そのように考えるのも……おこがましいのですが……","Itu……
+Berpikir begitu juga…… lancang sih……"
+4001055050120,凛世,"何か……
+凛世が……ご迷惑を……","Sesuatu……
+Rinze…… merepotkan……"
+4001055050130,咲耶,"……
+何か心当たりが……","……
+Ada yang terpikir……"
+4001055050140,凛世,"…………日誌を……
+勝手に……書いてしまいました……","…………Jurnal……
+Seenaknya…… sudah kutulis……"
+4001055050150,小糸,火の用心────,Waspada api────
+0000000000000,高校生２,"何系の人ー？
+ともだち？","Orang jenis apa?
+Teman?"
+0000000000000,凛世,はい……,Iya……
+0000000000000,小糸,"あ、あの……
+それじゃ、練習が……あ、あるので…………！","A-anu……
+Kalau begitu, ada latihan…… jadi…………！"
+4001055050180,小糸,…………,…………
+4001055050190,咲耶,"…………
+『今日は実地での活動を行った。』────","…………
+『Hari ini melakukan kegiatan di lapangan.』────"
+4001055050200,咲耶,……,……
+4001055050201,咲耶＆透,火の用心……,Waspada api……
+4001055050210,咲耶,────失礼、何か落としたようだ,"────Maaf, sepertinya aku menjatuhkan sesuatu."
+4001055050220,透,"……
+ハガキ？","……
+Kartu pos?"
+4001055050230,咲耶,"うん……
+本に挟まっていたんだね────","Iya……
+Terselip di buku ya────"
+4001055050240,咲耶,────クリスマスカード……？,────Kartu Natal……?
+0000000000000,カードの文面,"『おばば
+メリークリスマス。』","『Nenek.
+Selamat Natal.』"
+0000000000000,カードの文面,"『これは来年の分。
+自分で渡せたらいいな。』","『Ini untuk tahun depan.
+Andai bisa kuserahkan sendiri.』"
+0000000000000,カードの文面,『幸せでいてね。』,『Semoga bahagia ya.』
+4001055050250,透,"……どういう意味？
+────あ、住所……","……Maksudnya apa?
+────Ah, alamat……"
+4001055050260,咲耶,"近いね
+……火の用心の区域だ","Dekat ya.
+……Wilayah waspada api."
+4001055050261,咲耶＆凛世＆小糸,…………────,…………────
+0000000000000,消防団の方,火のォ……用ォー心……！！,Waspadaaaa api……！！
+4001055050262,一同,──────！,──────！
+0000000000000,町内会の方,"あははっ
+みんな、おっちゃんの声には敵わないねぇ？","Ahaha.
+Semuanya nggak bisa melawan suara om ya?"
+4001055050270,凛世,"……！
+あ、あの……その…………","……！
+A-anu…… itu…………"
+0000000000000,消防団の方,"なァにそんな、アンタらが喉つぶしちゃったら
+取り返しつかねェからなァ……！","Apa-apaan, kalau kalian merusak tenggorokan,
+nggak bisa diperbaiki lho……！"
+4001055050280,小糸,ぴぇ……,Pye……
+0000000000000,消防団の方,"あぁごめんごめん！　いいのいいの……！
+おっちゃんらがみんなのぶんの声出す約束なんだから","Ah maaf maaf！ Nggak apa-apa nggak apa-apa……！
+Karena om-om janji mengeluarkan suara untuk semuanya."
+0000000000000,町内会の方,"そうそう。いい顔してしっかり拍子木打ってくれたらいいの
+火の用心、楽しんでくれたら。ねぇ？","Iya iya. Cukup wajah bagus dan bunyikan hyoshigi dengan baik.
+Kalau menikmati waspada api. Ya?"
+4001055050290,咲耶,"……ありがとうございます
+楽しませていただいていますよ","……Terima kasih.
+Kami menikmatinya lho."
+4001055050300,凛世,はい……！,Iya……！
+4001055050301,透＆小糸,は、はい…………,I-iya…………
+4001055050310,咲耶,────火の用心……！,────Waspada api……！
+4001055050311,一同,────マッチ１本、火事の元……！,"────Satu batang korek, sumber kebakaran……！"
+4001055050320,透,"んあー……
+────『大変でした。』……と","Ngaa……
+────『Berat.』…… dan."
+4001055050321,咲耶＆凛世＆小糸,……,……
+4001055050330,凛世,────あの……先日は……,────Anu…… tempo hari……
+4001055050340,凛世,"勝手に……日誌を…………
+申し訳ございません……","Seenaknya…… jurnal…………
+Maaf……"
+4001055050350,凛世,"いえ……それで……
+お気を悪くされる方だとは────","Nggak…… karena itu……
+Dia bukan orang yang tersinggung────"
+4001055050360,咲耶,"……うん
+わかるつもりだよ","……Iya.
+Kurasa aku paham."
+4001055050370,凛世,"ただ……
+それならば……どうして…………","Tapi……
+Kalau begitu…… kenapa…………"
+4001055050380,小糸,え……あ…………,Eh…… ah…………
+4001055050390,凛世,"……その……
+……","……Itu……
+……"
+4001055050400,咲耶,……,……
+4001055050410,咲耶,"……凛世が、そんなふうに誰かを困らせるなんて
+私には思いもよらない","……Rinze merepotkan seseorang begitu,
+aku nggak terbayang."
+4001055050420,咲耶,"けれど……
+誰がどんなことで困ったり、何かを疎んじたりするのか","Tapi……
+Siapa kesulitan karena apa, atau membenci sesuatu,"
+4001055050430,咲耶,"それもまた、他の誰かからは思いもよらない形を
+持つものなのかもしれない","Itu juga mungkin berbentuk yang nggak terbayang
+dari orang lain."
+4001055050440,小糸,え…………？,Eh…………?
+4001055050450,小糸,な……なんで…………,Ke-kenapa…………
+4001055050460,咲耶,"凛世に、もし間違ったと感じるところがあるなら
+そのことを謝ってみるのはどうだろう","Kalau Rinze merasa ada bagian yang salah,
+bagaimana minta maaf soal itu?"
+4001055050470,咲耶,そうじゃないとすれば……,Kalau bukan begitu……
+4001055050480,咲耶,……少し、時間が必要なのかもしれないな,……Mungkin perlu sedikit waktu ya.
+4001055050490,小糸,な、なんで……ですか…………,Ke-kenapa…… minta maaf…………
+4001055050500,凛世,……！,……！
+4001055050510,小糸,"ぴぇ……！
+す、すみません……","Pye……！
+Ma-maaf……"
+4001055050520,透,"────んあー……
+『色々大変でした』……『。』────","────Ngaa……
+『Berbagai hal berat』……『.』────"
+4001055050530,透,────え？,────Eh?
+4001055050540,灯織,"────！　あの……
+斑鳩さん……","────！ Anu……
+Ikaruga-san……"
+4001055050550,ルカ,"アンタ、手で踊ろうとしてるんだ
+だから手に体が引っ張られる","Kamu mencoba menari dengan tangan.
+Makanya tubuh tertarik tangan."
+4001055050560,灯織,"……！
+は、はい……","……！
+I-iya……"
+4001055050570,灯織,"おっしゃる通りです
+そこを……直そうとしていて────","Seperti yang Anda bilang.
+Bagian itu…… lagi kuperbaiki────"
+4001055050580,ルカ,"────１、２……
+キープ、ぱっ……","────1, 2……
+Tahan, pa……"
+4001055050590,灯織,──────！,──────！
+4001055050600,透,"え、帰る感じ？
+もう","Eh, rasa pulang?
+Sudah."
+4001055050610,咲耶,────いや、その……,"────Nggak, itu……"
+4001055050611,凛世＆小糸,…………,…………
+4001055050620,透,え、帰る？,"Eh, pulang?"
+4001055050630,咲耶,……フフ,……Fufu.
+4001055050640,咲耶,"ああ、そうしようか
+日報ができていればだけれど────","Ah, begitu saja ya.
+Kalau laporan hariannya selesai sih────"
+4001055050641,凛世＆小糸,……！,……！
+4001055050650,小糸,"そ、それで大丈夫……です……
+…………出してくる……ね","Be-begitu nggak apa-apa……
+…………Kuserahkan…… ya."
+4001055050660,凛世,"……！
+は、はい…………","……！
+I-iya…………"
+4001055050670,咲耶,私たちは軽く戸締りをしてこよう,Kami kunci pintu ringan saja.
+4001055050680,透,うーす,Siap.
+4001055050690,小糸,…………,…………
+4001055050700,ルカ,"アゴ引くだけ。手は見ない
+────ほら","Hanya tarik dagu. Jangan lihat tangan.
+────Nih."
+4001055050710,灯織,はい……！,Iya……！
+4001055050711,灯織＆ルカ,１、２、キープ──────,"1, 2, tahan──────"
+4001055050720,ルカ,"アハハッ、いいね……！
+それでオーディションひとつふたつはブチ抜ける！","Ahaha, bagus ya……！
+Dengan itu bisa menembus satu dua audisi！"
+4001055050730,灯織,"は、はい……
+……すごい────","I-iya……
+……Hebat────"
+4001055050740,ルカ,"じゃアンタ、もう休んどけよ
+ずっとここいんだろ","Kalau begitu kamu istirahat saja.
+Kamu selalu di sini kan."
+4001055050750,灯織,"……！
+あの、ご存知でしたか","……！
+Anu, Anda tahu ya."
+4001055050760,灯織,"……でも、せっかくご指導いただいたので
+今の感じを体に覚えこませたくて────","……Tapi, karena sudah dibimbing,
+aku ingin tubuh mengingat rasa sekarang────"
+4001055050770,灯織,"すみません、
+もう一度だけ見ていていただけないでしょうか","Maaf,
+boleh lihat sekali lagi saja?"
+4001055050780,ルカ,────……,────……
+4001055050790,ルカ,"いいよ
+一回で済むのか知らねぇけど────","Boleh.
+Nggak tahu selesai sekali atau nggak sih────"
+4001055050800,小糸,……,……
+4001055050810,凛世,……,……
+4001055050820,透,"……あ
+ねー","……Ah.
+Hei."
+4001055050830,透,クリスマスカードって,Kartu Natal itu.
+4001055050831,凛世＆小糸,……？,……?
+4001055050840,咲耶,────ああ……,────Ah……
+4001055050850,咲耶,"どうしようか
+私も、ずっと考えていたのだけれど","Gimana ya.
+Aku juga terus memikirkannya sih."
+4001055050860,咲耶,"図書館で古いクリスマスカードを見つけてね
+……本に挟まっていたんだ","Menemukan kartu Natal lama di perpustakaan.
+……Terselip di buku."
+4001055050870,小糸,クリスマスカード……,Kartu Natal……
+4001055050880,咲耶,"差出人はわからない
+けれど、宛先ははっきり書かれていた","Pengirimnya nggak tahu.
+Tapi, alamat tujuan tertulis jelas."
+4001055050890,透,"ここの近く
+めっちゃ","Dekat sini.
+Banget."
+4001055050900,小糸,"……！
+そ、そうなんだ……","……！
+Be-begitu ya……"
+4001055050910,小糸,"……え
+そ、それ……持ってるの……！？","……Eh.
+I-itu…… kamu pegang……！？"
+4001055050920,透,"え？　あー
+ううん","Eh? Ah.
+Nggak."
+4001055050930,咲耶,"……そのままにしてあるよ
+ちょっと不思議なメッセージが書かれていて……","……Dibiarkan begitu saja lho.
+Ada pesan agak aneh tertulis……"
+4001055050940,咲耶,何か、あそこに挟んでおく意味があるのかもしれない,Mungkin ada arti menyelipkannya di sana.
+4001055050941,凛世＆小糸,────な、何が書いてあったの……？,────A-apa yang tertulis……?
+4001055050942,凛世＆小糸,ぴぇ……！,Pye……！
+4001055050950,咲耶,フフッ、気になるかい？,"Fufu, penasaran?"
+4001055050960,小糸,あ……え…………,Ah…… eh…………
+0000000000000,咲耶,……少し、時間が必要なのかもしれないな,……Mungkin perlu sedikit waktu ya.
+4001055050980,咲耶,"……そうだね、ふたりにも見てもらえたら
+いい解決策が浮かびそうだ","……Iya juga, kalau kalian berdua juga melihatnya,
+mungkin solusi bagus muncul."
+4001055050990,透,え？　あー……,Eh? Ah……
+4001055051000,透,イエス,Yes.
+4001055051010,咲耶,明日、事務所に寄る予定は？,"Besok, ada rencana mampir kantor?"
+4001055051011,灯織＆ルカ,１、２、キープ──────,"1, 2, tahan──────"
+4001055051020,灯織,────ふぅ……,────Fuu……
+4001055051030,ルカ,はァ……！,Haa……！
+4001055051040,ルカ,"────誰のクラス受けてんのか知らねぇけど
+次行ったらぶっとぶよ","────Nggak tahu ikut kelas siapa,
+tapi berikutnya pergi akan terkejut lho."
+4001055051050,灯織,──だと、いいのですが……！,──Andai begitu……！
+0000000000000,マネージャー,"ルカ……？
+ルカ、いるの──────","Luca……?
+Luca, ada──────"
+4001055051060,灯織,"もっと本格的なダンスも観たりして
+今学ばせてもらってることを、深めたいなと思ったり……","Aku ingin menonton tarian lebih sungguhan juga,
+dan memperdalam yang sekarang kupelajari……"
+4001055051070,ルカ,へぇ？,He?
+4001055051080,灯織,"────あっ、私の話なんて……！
+今日は貴重なお時間をいただいて、ありがとうございました","────Ah, ceritaku nggak usah……！
+Hari ini terima kasih sudah memberi waktu berharga."
+4001055051090,灯織,"開けてない水があるんですけど、よかったら……
+──あ、すみません。飲まれないかもしれないですよね……","Ada air belum dibuka, kalau mau……
+──Ah, maaf. Mungkin nggak diminum ya……"
+4001055051100,ルカ,あァ、横入りしねぇで買った水？,"Ah, air yang dibeli tanpa menyerobot?"
+4001055051110,灯織,"……！
+ふっ……","……！
+Fuh……"
+0000000000000,マネージャー,──────あれ、２８３プロの…………,"──────Eh, 283 Production…………"
+4001055051120,ルカ,"飲む
+それ、いい水だから","Kuminum.
+Itu air bagus."
+4001055051121,灯織＆ルカ,アハハッ……,Ahaha……
+4001055051130,ルカ,────正直者の水だから,────Karena air orang jujur.
+0000000000000,マネージャー,………………,………………
+info,game_event_communications/400105505.json,
+Translator,"Rinka, Ruru",

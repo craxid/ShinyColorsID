@@ -1,0 +1,80 @@
+id,name,text,trans
+select,,ペットボトル,Botol plastik
+select,,雨,Hujan
+select,,靴下,Kaus kaki
+0000000000000,弟子,そうですね、和泉さん？,"Benar, kan, Izumi-san?"
+4901032370010,愛依,…………,…………
+0000000000000,弟子,そうですね、和泉さん？,"Benar, kan, Izumi-san?"
+4901032370020,霧子,"ま、待って……
+雨に打たれた時間は短いから、偽装はできないって……","Tu-tunggu……
+Waktu kehujanannya singkat, jadi tidak bisa dipalsukan, katanya……"
+0000000000000,弟子,そうでした、思い違いをしていたようですね……,"Benar juga, sepertinya saya salah ingat……"
+0000000000000,弟子,そうですね、和泉さん？,"Benar, kan, Izumi-san?"
+4901032370030,愛依,……え、靴下……？,"……Eh, kaus kaki……?"
+0000000000000,弟子,（あれ、違ったかな……？）,"(Lho, salah, ya……?)"
+4901032370040,冬優子,……どういうことですか？,……Maksudnya apa?
+0000000000000,弟子,台所にいた桑山さんたちから聞いています,Saya mendengarnya dari Kuwayama-san dan yang lain yang berada di dapur
+0000000000000,弟子,冷蔵庫の中に、冷えたペットボトルがあったと……,"Di dalam kulkas, ada botol plastik dingin, katanya……"
+0000000000000,弟子,そして、台所には──,"Dan, di dapur──"
+0000000000000,弟子,"凍るか凍らないか……という温度をキープするための
+冷蔵庫もありました","ada juga kulkas untuk menjaga suhu
+di ambang membeku atau tidak membeku"
+0000000000000,弟子,和泉さんはその中からペットボトルを取りだして……,Izumi-san mengambil botol plastik dari dalamnya……
+0000000000000,弟子,"念のため、凍った固体の部分をなくすために
+冷蔵庫に入れていたのでしょう","Untuk berjaga-jaga, agar bagian padat yang membeku hilang,
+dia pasti memasukkannya ke kulkas"
+4901032370050,千雪,"そうやって冷やしたお水を遺体にかけた……
+だからメモがふやけて、濡れていたのね……","Air yang didinginkan begitu disiramkan ke jenazah……
+makanya memo itu lembek dan basah, ya……"
+4901032370060,雛菜,"ん～……
+だったら、天窓は開けておいていいんじゃない？","Ng～……
+Kalau begitu, jendela atapnya dibiarkan terbuka saja tidak apa-apa, bukan?"
+4901032370070,雛菜,"わざわざ閉めて、
+雨が当たらないところにずらさなくても","Tidak perlu repot-repot menutupnya dan
+menggeser jenazah ke tempat yang tidak terkena hujan"
+4901032370080,灯織,……私もそう思います,……Aku juga berpikir begitu
+4901032370090,灯織,お弟子さんは、凶器は何だと思っているんですか？,Murid-san mengira senjatanya apa?
+0000000000000,弟子,……碁石です,……Batu Go
+0000000000000,弟子,"和泉さんはそれを袋のようなものに入れ、
+ブラックジャック代わりにして『Ａ』を殺したのでしょう","Izumi-san memasukkannya ke sesuatu seperti kantong,
+menjadikannya pengganti blackjack dan membunuh 'A', pasti"
+4901032370100,小糸,"ご、碁石のセットを見ていた、というのは
+わたしも聞きました……！","Se-soal dia melihat set batu Go,
+aku juga mendengarnya……!"
+4901032370110,小糸,でも…………,Tapi…………
+4901032370120,冬優子,"……少し、進め方が強引じゃないですか？
+まるで愛依ちゃんを犯人にしたいみたい","……Cara melanjutkannya agak memaksa, bukan?
+Seperti ingin menjadikan Mei-chan pelaku"
+4901032370130,冬優子,"そういうことなら……ふゆは
+愛依ちゃんに人を殺すなんてできない、と主張します","Kalau begitu…… Fuyu akan menyatakan
+Mei-chan tidak bisa membunuh orang"
+4901032370140,あさひ,わたしも同感っす,Aku juga sependapat
+4901032370150,あさひ,……愛依ちゃん、本当に殺したんすか？,"……Mei-chan, kamu benar-benar membunuhnya?"
+4901032370160,愛依,…………,…………
+4901032370170,愛依,"そう……
+うちがやった…………","Begitu……
+aku yang melakukannya…………"
+4901032370180,愛依,信じてくれたのに……ごめん,Padahal kalian memercayaiku…… maaf
+0000000000000,弟子,"……自白してくださって
+ありがとうございます","……Terima kasih sudah
+mengaku"
+0000000000000,弟子,"タイムリミットが迫っておりますので……
+解毒剤の在処を教えていただけますか？","Batas waktunya sudah dekat, jadi……
+maukah Anda memberitahu di mana penawar racunnya?"
+4901032370190,愛依,…………それ、は……,"…………Itu, adalah……"
+4901032370200,千雪,何か不都合があるのかな？,Ada ketidaknyamanan sesuatu?
+4901032370210,千雪,"あとでお弟子さんにだけ話す、とかでも
+私は構いません","Meski nanti hanya bicara kepada Murid-san saja,
+aku tidak keberatan"
+0000000000000,弟子,"そうですね……
+教えてくれるなら、どんな形でも歓迎です","Benar juga……
+Kalau mau memberitahu, bentuk apa pun saya sambut"
+4901032370220,愛依,"……わかった
+じゃあ、そうするから……","……Baiklah
+Kalau begitu, akan kulakukan begitu……"
+4901032370230,愛依,"10分後に、うちの部屋に来て……
+解毒剤を用意しておくから……","Datang ke kamarku 10 menit lagi……
+Akan kusiapkan penawar racunnya……"
+4901032370231,あさひ＆冬優子,…………,…………
+info,special_communications/490103237.json,
+Translator,OrangeKabocha,

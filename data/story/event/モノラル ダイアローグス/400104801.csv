@@ -1,0 +1,210 @@
+id,name,text,trans
+0000000000000,マネージャー,"ええ、ええ……
+あの……ええ────","Iya, iya……
+Anu…… iya────"
+0000000000000,マネージャー,"────そちらじゃありませんでしたか……
+ええ、すみません急に……！","────Di sana tidak ada, ya……
+Iya, maaf tiba-tiba……!"
+0000000000000,マネージャー,"はい……いえ、こちらこそ……
+……はい、ごめんくださいませ────","Iya…… tidak, kami yang harus begitu……
+……Iya, permisi────"
+4001048010010,ルカ,"──────…………
+…………────────","──────…………
+…………────────"
+4001048010020,ルカ,『きえる』,『menghilang』
+4001048010030,ルカ,『私』,『aku』
+0000000000000,マネージャー,"……いつもお世話になっております
+あの、弊社の斑鳩がそちらに伺っていたり────","……Terima kasih selalu atas bantuannya
+Anu, Ikaruga dari perusahaan kami mungkin mampir ke sana────"
+4001048010040,ルカ,"────────
+──────","────────
+──────"
+4001048010050,ルカ,"そうだよ
+月までだって行けるわ","Betul, kok
+Sampai ke bulan pun aku bisa pergi"
+0000000000000,マネージャー,"────さようですか……いえ、ご心配は……！
+突然お騒がせいたしました……はい、ええ────","────Begitu, ya…… tidak, tidak usah khawatir……!
+Maaf tiba-tiba membuat keributan…… iya, iya────"
+0000000000000,マネージャー,"……
+──────じゃ","……
+──────Kalau begitu"
+0000000000000,マネージャー,あそこか,"Di sana, ya"
+4001048010060,ルカ,"──────
+パ、ダ、ダ──────────","──────
+Pa, da, da──────────"
+4001048010070,美琴,──────……,──────……
+4001048010080,美琴,……──────,……──────
+4001048010090,美琴,────気温、上がりそう……,────Suhunya sepertinya akan naik……
+4001048010100,にちか,"────はーい……
+はい……","────Iyaa……
+Iya……"
+4001048010110,にちか,"……えっ、それって準備期間ちゃんと取れるやつですー？
+…………はい……まぁいいですけど……","……Eh, itu yang waktu persiapannya bisa diambil dengan benar, ya?
+…………Iya…… yah, tidak apa-apa, sih……"
+4001048010120,にちか,"……っ、嫌ならいいとか……じゃ全部嫌って言ったら
+全部キャンセルできるんですかねー……！","……! Kalau tidak mau juga tidak apa-apa, katanya…… kalau begitu kalau kubilang semua tidak mau
+semua bisa dibatalkan, yaー……!"
+4001048010130,にちか,"……もう現場着いてるのでー
+後でお願いしますー","……Aku sudah sampai lokasi, jadiー
+Nanti saja, yaー"
+4001048010140,にちか,……,……
+4001048010150,にちか,おはようございますー,Selamat pagiー
+4001048010160,にちか,"２８３プロの七草にちかです
+本日もよろしくお願いしますー！","Saya Nanakusa Nichika dari 283Pro
+Hari ini juga mohon bantuannyaー!"
+4001048010170,美琴,……──────,……──────
+4001048010180,美琴,アー──────,Aa──────
+0000000000000,テレビ局スタッフ,"あっ
+七草さん、おはようございます～……！","Ah
+Nanakusa-san, selamat pagi～……!"
+0000000000000,テレビ局スタッフ,"ごめんなさ～い……！　まだここ整ってなくて……
+その、前の収録が押しちゃったもので……！","Maaf, ya～……! Di sini belum beres……
+Anu, rekaman sebelumnya molor, jadi……!"
+4001048010190,にちか,"あーっ、早すぎました……！？
+ごめんなさい、ちゃんと時間に来いって話ですよねー","Ahー, aku terlalu cepat, ya……!?
+Maaf, maksudnya datang tepat waktu, kanー"
+0000000000000,テレビ局スタッフ,"そんな……！　どうしましょう、休憩スペースに飲み物
+用意しましょっか！　ちょっとだけそちらで────","Tidak……! Bagaimana ini, saya siapkan minuman di ruang istirahat
+bagaimana! Sebentar saja di sana────"
+4001048010200,にちか,"──あっ、でもキレイじゃないです？
+うわ、めちゃめちゃ清潔空間じゃないですかー！　空気吸お","──Ah, tapi ini bersih, kan?
+Wah, ini ruang super bersih, kanー! Ayo hirup udaranya"
+0000000000000,テレビ局スタッフ,"──その、ええ……！
+大体は終わってて……","──Anu, iya……!
+Sebagian besar sudah selesai……"
+4001048010210,美琴,アー──────,Aa──────
+4001048010220,美琴,……────,……────
+0000000000000,プロデューサー,────美琴ー……？,────Mikotoー……?
+4001048010230,美琴,──────あ……,──────Ah……
+4001048010240,美琴,プロデューサー……,Produser……
+0000000000000,プロデューサー,"……おう、今から迎えにいこうと思ってたんだけど
+ここの鍵がなかったからさ。もしかしてって────","……Iya, aku baru mau menjemputmu,
+tapi kunci tempat ini tidak ada, jadi. Kupikir jangan-jangan────"
+0000000000000,プロデューサー,────一晩、いた感じだな,"────Kelihatannya kamu semalaman di sini, ya"
+0000000000000,テレビ局スタッフ,"それじゃ、急いで撤収しますね……！
+先にお飲み物持ってきますから、おかけになっててください","Kalau begitu, kami buru-buru bereskan, ya……!
+Saya ambilkan minuman dulu, silakan duduk"
+4001048010250,にちか,"あっ、はーい！
+そんなお気遣い────","Ah, iyaa!
+Perhatian seperti itu────"
+4001048010260,にちか,"────
+いらないでしょ、そんなお気遣い","────
+Tidak perlu, kan, perhatian seperti itu"
+0000000000000,にちか,テレビでしゃべって笑われて……,Ngomong di TV lalu ditertawakan……
+0000000000000,にちか,ろくに踊れなくてもちやほやされて……,Tidak bisa menari dengan benar pun dimanja……
+4001048010290,にちか,────アイドルでもなんでもないやつに,────Untuk orang yang bukan idol atau apa pun
+4001048010300,美琴,……体を起こしてから戻ろうと思ったの,……Saya berencana pulang setelah menggerakkan badan
+4001048010310,美琴,"気を遣わせたなら
+ごめんなさい","Kalau membuatmu repot
+maaf"
+0000000000000,プロデューサー,"いや、そういう意味じゃないんだ……！
+続けてくれ","Tidak, maksudku bukan begitu……!
+Lanjutkan saja"
+0000000000000,プロデューサー,あ、でも────,"Ah, tapi────"
+0000000000000,プロデューサー,"────よかったらこれ。ゼリーだけでも
+水もあるぞ","────Kalau mau ini. Jelly saja juga boleh
+Air juga ada, lho"
+4001048010320,美琴,"……
+ありがとう","……
+Terima kasih"
+4001048010330,美琴,あとで頂くね,Nanti saya makan
+4001048010340,にちか,"────……
+暑……","────……
+Panas……"
+4001048010350,にちか,"────
+エアコン……点いてないのかな","────
+AC-nya…… tidak menyala, ya"
+4001048010360,にちか,リモコンリモコン────,"Remot, remot────"
+4001048010180,美琴,アー──────,Aa──────
+0000000000000,プロデューサー,────……,────……
+4001048010210,美琴,アー──────,Aa──────
+0000000000000,美琴,"その方がいいの
+私は","Begitu lebih baik
+Bagi saya"
+0000000000000,美琴,"その方が『やりきった』って思うまで
+止まらずにいられるから","Begitu saya bisa terus bergerak
+sampai merasa 『sudah tuntas』"
+0000000000000,プロデューサー,…………,………………
+4001048010410,にちか,"……えー
+リモコンどこー……","……Eee
+Remotnya di manaー……"
+4001048010420,にちか,"……やばっ
+顔てっかてか────あれっ","……Gawat
+Wajahku berminyak sekali────lho"
+4001048010430,にちか,"これ……
+……リップ？","Ini……
+……Lipstik?"
+0000000000000,プロデューサー,────美琴、そろそろだ,"────Mikoto, sebentar lagi waktunya"
+4001048010440,美琴,……あ────,……Ah────
+4001048010450,美琴,"うん
+支度しないとね","Iya
+Saya harus bersiap, ya"
+0000000000000,プロデューサー,"ロビーで待ってるよ
+15分くらいで出られるか？","Aku menunggu di lobi
+Kamu bisa keluar dalam 15 menit?"
+4001048010460,美琴,"大丈夫
+……お水、頂こうかな","Tidak apa-apa
+……Saya minum air, ya"
+0000000000000,プロデューサー,"──ははっ
+おう！　いくらでも","──Haha
+Iya! Sebanyak apa pun"
+4001048010470,にちか,────前の人の忘れ物かな……,"────Barang ketinggalan orang sebelumnya, ya……"
+4001048010480,にちか,"……わー
+超高いヤツ────","……Waa
+Yang super mahal────"
+0000000000000,テレビ局スタッフ,"お待たせしました～……！
+お飲み物とおしぼり、使ってくださいね～","Maaf menunggu～……!
+Minuman dan handuk basahnya, silakan pakai, ya～"
+4001048010490,にちか,────あっ、ありがとうございますー！,"────Ah, terima kasih banyakー!"
+4001048010500,にちか,"あの、すみません
+エアコンってもしかして消えてますー？","Anu, maaf
+AC-nya jangan-jangan mati, yaー?"
+0000000000000,テレビ局スタッフ,"わぁ……！　申し訳ありません、そうですね……！
+前のクルーが、エアコン消していってくださったので──","Waa……! Maaf, betul……!
+Kru sebelumnya mematikan AC-nya, jadi──"
+4001048010510,にちか,あー、前の……,"Ahー, yang sebelumnya……"
+0000000000000,テレビ局スタッフ,リモコン、私さっきどこかに置いちゃって────,"Remotnya, tadi saya letakkan di suatu tempat────"
+4001048010520,にちか,"────あ、前に入ってたのってどなたですかねー？
+化粧台に────","────Ah, yang masuk sebelumnya siapa, yaー?
+Di meja rias────"
+0000000000000,テレビ局スタッフ,ああ、はい……！,"Ah, iya……!"
+4001048010530,テレビ局スタッフ,斑鳩ルカさんがご使用でした,Ruangan ini dipakai Ikaruga Luca
+4001048010540,にちか,────えっ,────Eh
+4001048010550,ルカ,────……,────……
+0000000000000,テレビ局スタッフ,"────あれ、ごめんなさい！
+私、何か遮っちゃいました……？","────Lho, maaf!
+Saya menghalangi sesuatu……?"
+4001048010560,にちか,……あ、ああー……！,"……Ah, ahー……!"
+4001048010570,にちか,"…………あの、なんでもないですー！
+あははっ、そうなんですねー……！","…………Anu, tidak apa-apa, kokー!
+Ahaha, begitu, yaー……!"
+0000000000000,テレビ局スタッフ,"それじゃ、ゴミだけ回収させていただいて失礼しますね
+ご用意が遅れて申し訳ありませんでしたー……","Kalau begitu, saya ambil sampahnya saja lalu permisi, ya
+Maaf persiapannya terlambatー……"
+4001048010580,にちか,"はーい、全然……！
+ありがとうございましたー……！","Iyaa, tidak apa-apa sama sekali……!
+Terima kasih banyakー……!"
+4001048010590,にちか,────じゃ、これって,"────Kalau begitu, ini"
+4001048010600,ルカ,────……,────……
+4001048010610,にちか,"……
+あの人のやつ、かな────","……
+Punya orang itu, ya────"
+4001048010620,にちか,────赤っか,────Merah sekali
+0000000000000,スナックのママ,"────まだやってないわよ……
+オープンは７時。出直してちょうだ────","────Belum buka, lho……
+Bukanya jam 7. Datang lagi nanti────"
+4001048010630,ルカ,"……あはは
+仕込みだったら手伝うよ","……Ahaha
+Kalau persiapan, kubantu, lho"
+0000000000000,スナックのママ,────あら、お客さんかと思ったら,"────Wah, kukira pelanggan"
+0000000000000,スナックのママ,"おかえり
+急だね","Selamat datang kembali
+Mendadak, ya"
+4001048010640,ルカ,"……うん
+ただいま","……Iya
+Aku pulang"
+4001048010650,ルカ,"ただいま……！
+ママ────","Aku pulang……!
+Mama────"
+info,game_event_communications/400104801.json,
+Translator,Belvera&Ruru,

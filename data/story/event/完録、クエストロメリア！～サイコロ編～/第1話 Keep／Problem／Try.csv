@@ -1,0 +1,156 @@
+id,name,text,trans
+4001012020010,甘奈,起立,Berdiri
+4001012020020,甘奈,気をつけ、礼,"Sikap sempurna, hormat"
+4001012020021,甜花＆千雪,よろしくお願いします！,Mohon bimbingannya!
+4001012020030,甘奈,"それではホームルームを始めます
+今日は、今月の活動についての……──","Baik, homeroom akan dimulai\nHari ini, mengenai kegiatan bulan ini……──"
+4001012020040,甘奈,──け……KPTを行います！,──Kita akan melakukan K…… KPT!
+4001012020050,甜花,"け、けー……
+なんて、言ったの……？","K-K……\nTadi, kamu bilang apa……?"
+4001012020060,甘奈,KPT……！,KPT……!
+4001012020070,甘奈,"──あのね、台本ここまでしかないの
+甘奈もなんのことかわかんなくって……","──Anu, naskahnya cuma sampai sini\nAmana juga nggak tahu maksudnya……"
+0000000000000,テロップ,"KPTとは……
+Keep Problem Tryの略",KPT adalah……\nsingkatan dari Keep Problem Try
+0000000000000,ナレーション,"『〈続けた方がよいこと／抱えている問題／
+トライすべきこと〉』",『〈Hal yang sebaiknya dilanjutkan / Masalah yang dihadapi /\nHal yang harus dicoba〉』
+0000000000000,ナレーション,『この３つの項目によって、物事を振り返る考え方』,『Cara berpikir untuk meninjau kembali sesuatu melalui 3 poin ini』
+4001012020080,甘奈,ふ～ん……,Hmm～……
+0000000000000,テロップ,"今月のアルストロメリアの生活について
+KPTを行いましょう！",Mari lakukan KPT mengenai kehidupan ALSTROEMERIA bulan ini!
+4001012020090,甘奈,"えーっ！
+わかったけど、わかんないよー","Ehh!\nPaham sih, tapi nggak paham juga!"
+0000000000000,ナレーション,『〈KPT〉についてレクチャー中』,『Sedang diberi penjelasan tentang 〈KPT〉』
+4001012020100,甜花,"う、うん……
+たぶん、わかった……！　と、思う……！","I-iya……\nMungkin, Tenka paham……! K-kayaknya……!"
+4001012020110,甘奈,うん、甘奈も！　結構面白そうかも～,"Iya, Amana juga! Kayaknya cukup seru～"
+4001012020120,千雪,"それじゃあ、まずは『Keep』……
+『これからも続けた方がいいこと』を挙げるのね？","Kalau begitu, pertama 『Keep』……\nKita sebutkan 『hal yang sebaiknya terus dilanjutkan』 ya?"
+4001012020130,甘奈,続けた方がいいこと……──,Hal yang sebaiknya dilanjutkan……──
+4001012020140,甜花,は、はい……！,H-hadir……!
+4001012020150,甘奈,はい、甜花ちゃん,"Silakan, Tenka-chan"
+4001012020160,甜花,"あの……３人で仕事の日の……
+『起きましたにっこり』……",Anu…… di hari kerja bertiga……\n『senyum sudah bangun』……
+4001012020170,千雪,わぁ、確かに……！,"Waa, betul juga……!"
+0000000000000,千雪,ふふ、私、すっごく助かってるの,"Fufu, saya sangat terbantu lho"
+0000000000000,テロップ,"起きましたにっこりって
+なんですか？",Senyum sudah bangun itu\napa?
+4001012020180,甘奈,あのねっ、みんなで起きる時間を決めておいて──,"Jadi begini, kita tentukan waktu bangun bersama──"
+4001012020190,甜花,"──起きたら……『起きました』って……
+にっこりマークで……メッセージ、する……",──Setelah bangun…… kirim pesan……\ndengan tanda senyum…… 『sudah bangun』……
+4001012020200,千雪,"３つにっこりが揃ったら、
+お寝坊を回避できるんです","Kalau tiga senyum sudah terkumpul,\nkita bisa menghindari bangun kesiangan"
+0000000000000,テロップ,その〈Ｋ〉、合格！,"〈K〉 itu, lulus!"
+4001012020210,甜花,や、やった……！,H-hore……!
+4001012020220,甘奈,"あっ、いいなー！　じゃあ甘奈はあれ
+『レッスンで褒められた日は、虹色ケーキ』！","Ah, enak ya! Kalau begitu Amana yang itu\n『Hari dipuji saat latihan, kue pelangi』!"
+4001012020230,千雪,うーん、それもいいわね……！,"Hmm, itu juga bagus ya……!"
+0000000000000,テロップ,虹色ケーキ,Kue pelangi
+4001012020240,千雪,"スポンジが七色のケーキなんです
+私たちのお気に入りのカフェにあって……",Kuenya dengan spons tujuh warna\nAda di kafe favorit kami……
+4001012020250,甘奈,褒められた日限定で、食べにいくんだよっ☆,"Khusus di hari dipuji, kita pergi makan☆"
+4001012020260,甜花,"ほんとは……
+毎日、食べたいけど……","Sebenarnya……\nTenka pengin makan…… setiap hari, tapi……"
+4001012020270,千雪,ふふっ、特別なご褒美なんだよね,"Fufu, itu hadiah spesial ya"
+0000000000000,テロップ,その〈Ｋ〉も合格！,〈K〉 itu juga lulus!
+4001012020280,甘奈,うわっ、やったー！,"Uwaa, hore!"
+0000000000000,テロップ,それでは〈Ｐ〉もいってみましょう！,"Kalau begitu, lanjut ke 〈P〉 juga yuk!"
+4001012020290,甘奈,えーっと、『プロブレム』……,"Anu, 『Problem』……"
+0000000000000,甘奈,甘奈、最近地理の予習ができてないかも……,"Amana, akhir-akhir ini mungkin belum sempat belajar geografi sebelumnya……"
+4001012020300,甜花,"甜花は……
+お茶碗洗いの当番……忘れちゃった……",Tenka……\nlupa giliran…… mencuci mangkuk……
+4001012020310,甘奈,"でも、学校とかおうちのことは関係ないもんねー
+うーん……","Tapi, urusan sekolah dan rumah nggak termasuk ya\nHmm……"
+4001012020320,千雪,"──そうだ
+事務所の冷蔵庫なんだけど……",──Oh iya\nSoal kulkas kantor……
+4001012020330,千雪,"急いでたりすると、自分の食べ物に名前を書くの
+忘れちゃうでしょ？","Kalau sedang buru-buru, suka lupa menulis nama\npada makanan sendiri kan?"
+4001012020340,甘奈,"あーっ……
+それ、みんなのきまりだけど──","Ah……\nItu memang aturan bersama, tapi──"
+4001012020350,甜花,"……う、うん
+よく……忘れちゃう……",……I-iya\nTenka sering…… lupa……
+4001012020360,甘奈,"気をつけなきゃ……
+甘奈、もうぜーったい、忘れない！","Harus lebih hati-hati……\nAmana, nggak akan lupa lagi, pasti!"
+4001012020370,甜花,"甜花も……忘れない……
+絶対っていうの……自信ない、けど……","Tenka juga…… nggak akan lupa……\nSoal pasti itu…… Tenka nggak yakin, tapi……"
+4001012020380,千雪,"うん、そうだよね……忘れちゃう時だってあるもん
+でも、きっと──","Iya, betul ya…… ada kalanya lupa juga\nTapi, pasti──"
+4001012020390,千雪,そのための〈Ｔ〉なんじゃないかしら？,"Untuk itulah 〈T〉, bukan?"
+0000000000000,テロップ,千雪さん、正解です,"Chiyuki-san, benar"
+4001012020400,甘奈,"そっかぁ！　次は『トライ』の番だもんね
+どうやったら忘れないか、考えようっ",Begitu ya! Selanjutnya giliran 『Try』 ya\nAyo pikirkan cara agar tidak lupa
+4001012020410,甘奈,"はーいっ！
+超おっきな字で、冷蔵庫に書いておく！",Amana punya ide!\nTulis di kulkas dengan huruf super besar!
+4001012020420,甜花,"な、なーちゃん……早い……！
+え、と…………！",N-Naa-chan…… cepat……!\nA-anu…………!
+4001012020430,甜花,"書かなかったら……プリン１個……
+寄付する……！",Kalau tidak menulis…… satu puding……\ndisumbangkan……!
+4001012020440,千雪,"えっと……
+書いてない物は、強制的に外に出しちゃうとか","Anu……\nBarang yang tidak ditulis namanya, dikeluarkan paksa saja bagaimana"
+4001012020450,甘奈,"わわっ……
+それは、書かなきゃピンチだよね……っ","Wawa……\nKalau begitu, nggak menulis berarti gawat ya……"
+4001012020460,千雪,"うん……
+でもなんだか、どれも怒られちゃうイメージね……","Iya……\nTapi entah kenapa, semuanya terkesan seperti akan dimarahi ya……"
+4001012020470,千雪,もっと、自然に『書こう』って思えるような──,Sesuatu yang membuat orang secara alami berpikir 『ayo tulis』──
+4001012020480,甘奈,"──あっ、じゃあ付箋とペンを
+冷蔵庫にセットしておくっていうの、どうかな！","──Ah, kalau begitu menaruh catatan tempel dan pena\ndi kulkas, bagaimana?"
+4001012020481,甜花＆千雪,あー！,Ah!
+4001012020490,甜花,そ、それなら……やれそう……,K-kalau itu…… Tenka bisa melakukannya……
+0000000000000,プロデューサー,"すごいな、みんな
+それは俺も大賛成だ！","Hebat ya, semuanya\nAku juga sangat setuju!"
+0000000000000,テロップ,プロデューサー氏、乱入,"Produser, ikut nimbrung"
+0000000000000,プロデューサー,──あ、すみません！　つい……,"──Ah, maaf! Tanpa sadar……"
+4001012020500,千雪,ふふっ,Fufu
+4001012020510,千雪,"……だけど、
+これは自分で気付いた『プロブレム』じゃないんだ","……Tapi,\nini bukan 『Problem』 yang saya sadari sendiri"
+4001012020520,千雪,"この前、はづきさんが困っててね……
+賞味期限の切れた物がそのままになってるーって","Tempo hari, Hazuki-san kesulitan lho……\nKatanya barang yang sudah kedaluwarsa dibiarkan begitu saja"
+4001012020530,千雪,"それで、お仕事を後ろで支えてくれてる人たちに
+なんでも甘えちゃいけないなって、思って……","Lalu saya berpikir, kita tidak boleh terus manja kepada\norang-orang yang mendukung pekerjaan kita dari belakang……"
+4001012020540,甘奈,千雪さん……,Chiyuki-san……
+4001012020550,甜花,…………！,…………!
+4001012020560,千雪,"……なんて、なんだかお説教みたいでごめんなさい……！
+自分がそうだなって、感じただけ","……Maaf ya, jadi seperti ceramah……!\nSaya hanya merasa begitu saja"
+4001012020570,甘奈,"ううん！
+甘奈ね、もう、絶対絶対忘れないから！","Nggak kok!\nAmana, nggak akan lupa lagi, pasti pasti!"
+4001012020580,甜花,"甜花も……！
+冷蔵庫のお掃除も……お手伝いする……！",Tenka juga……!\nMembersihkan kulkas juga…… Tenka bantu……!
+4001012020590,甘奈,"支えてくれてる人に、
+甘えちゃダメだよねっ","Kepada orang yang mendukung kita,\nnggak boleh manja ya"
+4001012020600,千雪,ふたりとも……,Kalian berdua……
+4001012020610,千雪,"ふふっ
+……うん",Fufu\n……Iya
+4001012020620,甘奈,──わ、チャイムだ……！,"──Waa, belnya……!"
+0000000000000,テロップ,"お疲れ様でした！
+それでは、お昼休みです","Kerja bagus!\nKalau begitu, istirahat makan siang"
+4001012020630,甜花,お昼……休み……！,Istirahat…… makan siang……!
+0000000000000,テロップ,ですが,Namun
+4001012020640,甘奈,"えーっ……
+で……ですが……──？",Ehh……\nN-namun……──?
+0000000000000,テロップ,"そろそろ喉も渇きましたよね！
+これを飲みきった人からお昼ご飯をどうぞ！","Tenggorokan kalian pasti sudah haus ya!\nYang berhasil menghabiskan ini, silakan makan siang lebih dulu!"
+4001012020641,一同,…………！？,…………!?
+4001012020650,千雪,こ、『これ』って……もしかして……,I-『ini』 itu…… jangan-jangan……
+0000000000000,テロップ,せんぶり茶,Teh senburi
+4001012020660,甘奈,えっ、なになにっ！？,"Eh, apa apa!?"
+4001012020670,千雪,…………あのね、すーっごく苦くって──,"…………Anu, itu pahit sekali──"
+0000000000000,テロップ,はい、スタート！,"Baik, mulai!"
+4001012020680,甘奈,え、ええっ……！,"Eh, ehh……!"
+4001012020690,甜花,これを飲む、ゲーム……！,Game…… minum ini……!
+4001012020691,甜花,──け、けほっ……,──Uhuk……
+4001012020700,甘奈,甜花ちゃん……！？,Tenka-chan……!?
+4001012020710,甜花,あうぅ……に、苦い…………！,Auu…… p-pahit…………!
+4001012020720,千雪,……んっ……うぅ～……,……Ngh…… uu～……
+0000000000000,千雪,これ……っ……苦手……！,Ini…… saya nggak bisa……!
+4001012020730,甘奈,て、甜花ちゃん……千雪さん……！,T-Tenka-chan…… Chiyuki-san……!
+4001012020740,甘奈,…………！,…………!
+4001012020750,甘奈,──えいっ……！,──Hup……!
+4001012020760,千雪,あっ、甘奈ちゃん、無理しないで──,"Ah, Amana-chan, jangan memaksakan diri──"
+4001012020770,甘奈,…………う、う～っ……！,…………U-ugh～……!
+0000000000000,テロップ,頑張って！,Semangat!
+4001012020780,千雪,えーん……！,Huhuhu……!
+4001012020790,甜花,けほっ……,Uhuk……
+4001012020800,甘奈,む、無理～～！,N-nggak bisa～～!
+4001012020810,甘奈,せっかくサイコーのホームルームだったのに～！！,Padahal homeroom-nya sudah paling seru～!!
+info,game_event_communications/400101202.json,
+Translator,Clover,

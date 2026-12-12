@@ -1,0 +1,181 @@
+id,name,text,trans
+4901032140010,夏葉,"お弟子さんも一緒に来るのね
+人手は多いにこしたことはないし、歓迎よ","Murid-san juga bersama datang ya
+Tangan orang banyak lebih bagus dan, selamat datang lho"
+4901032140020,樹里,じゃあ、とりあえず現場に向かってみるか,"Kalau begitu, pokoknya lokasi menuju coba yuk"
+0000000000000,off,20XX年 XX月 XX日 午前,20XX XX bulan XX hari pagi
+4901032140030,果穂,あっ、お弟子さん！,"Ah, Murid-san!"
+4901032140040,果穂,ちょっとこっちに来てください！,Sedikit ke sini datang ya!
+0000000000000,弟子,"もちろんです
+何か見つけられましたか……？","Tentu lho
+Sesuatu temukan ya……?"
+4901032140050,智代子,"被害者の……『Ａ』さんの頭部から、
+砂糖菓子みたいな甘い匂いがするんです","Korban…… kepala ""A""-san dari,
+permen gula mirip bau manis lho"
+4901032140060,智代子,気のせいではないと思うんですけど……,Perasaan saja bukan menurutku sih……
+0000000000000,弟子,なるほど、私も確認してみましょう,"Begitu ya, saya juga cek yuk"
+0000000000000,弟子,…………,…………
+0000000000000,弟子,（何人か出入りして空気が入れ替わったからだろうか）,(Beberapa orang keluar masuk udara ganti soalnya ya)
+0000000000000,弟子,"（血なまぐささは、さっきより薄れているが……
+甘い匂いがするかどうかはよくわからない）","(Bau darah, barusan lebih tipis sih……
+bau manis ada atau nggak nggak terlalu paham)"
+4901032140070,樹里,"うーん……
+アタシにはよくわかんねーけど……","Hmm……
+Aku nggak terlalu paham sih……"
+4901032140080,凛世,"智代子さんは、お菓子に滅法詳しいと
+聞き及んでございます","Chiyoko-san, camilan sangat paham gitu
+dengar lho"
+4901032140090,凛世,であれば……,Kalau begitu……
+4901032140100,凛世,"我々の鼻ではわからなくとも
+道具を使って調べてみるのもよろしいのではないかと……","Hidung kami nggak paham pun
+alat pakai selidiki coba juga bagus bukan ya gitu……"
+4901032140110,夏葉,"確かにそうね
+こちらは世界的な名探偵『Ａ』のお屋敷だもの","Memang iya ya
+Sini detektif hebat dunia ""A"" rumah kan"
+4901032140120,夏葉,"サンプルを採取して
+何が含まれているのか調べることはできるかしら？","Sampel ambil
+apa terkandung selidiki bisa nggak ya?"
+0000000000000,弟子,はい、少々お時間をいただければ──,"Iya, sedikit waktu beri kalau──"
+4901032140130,樹里,"智代子の言うとおり
+出たな、砂糖…………","Kata Chiyoko
+Keluar ya, gula…………"
+4901032140140,智代子,うん……！,Iya...!
+4901032140150,果穂,スゴいですっ！,Hebat!
+4901032140160,果穂,"頭にほんの少しお砂糖がついてた……
+これがきっとヒントになりますっ","Kepala sedikit gula nempel……
+Ini pasti petunjuk jadi!"
+4901032140170,樹里,そうだな,Iya.
+4901032140180,樹里,"砂糖が入った飲み物やお菓子は
+この部屋には見当たらねーし……","Gula masuk minuman atau camilan
+kamar ini nggak terlihat dan……"
+4901032140190,凛世,傷口と、傷の周りにのみついておりました……,"Luka dan, sekitar luka saja nempel lho……"
+4901032140200,凛世,"おそらく凶器にも
+砂糖がついていたということでありましょう……","Mungkin senjata juga
+gula nempel gitu ya……"
+4901032140210,夏葉,"でも、不思議よね
+何かに砂糖を詰めたものが凶器なのかしら？","Tapi, aneh ya
+Sesuatu gula isi hal senjata ya?"
+0000000000000,弟子,"重い何かを袋に詰めて凶器とする──
+ブラックジャックのようなものということですね","Berat sesuatu kantong isi senjata jadikan──
+blackjack mirip hal gitu ya"
+4901032140220,智代子,"砂糖なら、台所とかお風呂とかで溶かせば処理できるし……
+昨日は雨が降ってたから、外に捨てるだけでもよかった","Gula kalau, dapur atau mandi larutkan kalau proses bisa dan……
+Kemarin hujan turun soalnya, luar buang saja pun bagus"
+4901032140230,智代子,"凶器が見つかるのを避けるために──
+って可能性はあるのかも……！","Senjata temukan hindari untuk──
+gitu kemungkinan ada mungkin……!"
+0000000000000,弟子,"ええ、
+しかし、そうなると……","Iya,
+namun, begitu jadi……"
+select,,風呂と外を調べましょう,Mandi dan luar selidiki yuk
+select,,犯人は凶悪ですね,Pelaku kejam ya
+select,,"何に砂糖を
+詰めたんでしょう？","Apa gula
+isi ya?"
+4901032140260,夏葉,調べた方がいいのは、わかるわ,"Selidiki lebih bagus, paham lho"
+4901032140270,夏葉,"でも、タイムリミットまでに屋敷の外と、
+全ての部屋を調べきることができるかしら？","Tapi, batas waktu sampai luar rumah dan,
+semua kamar selidiki habis bisa nggak ya?"
+0000000000000,弟子,"……確かに
+現実的ではありませんね……","……Memang
+Realistis bukan ya……"
+4901032140280,凛世,"お弟子さま
+凛世は犯人の凶悪性が気になります","Murid-sama
+Rinze pelaku kejam penasaran"
+4901032140290,凛世,"殴打できるだけの砂糖を持ちこむ、というのは……
+最初から殺すつもりでやってきた、ということですから……","Pukul bisa gula bawa masuk, itu……
+Awal bunuh niat datang, gitu soalnya……"
+4901032140240,凛世,"はい
+凛世もお弟子さまと同じ意見でございます","Iya
+Rinze juga Murid-sama sama pendapat lho"
+4901032140250,凛世,"殴打できるだけの砂糖を持ちこむ、というのは……
+最初から殺すつもりでやってきた、ということですから……","Pukul bisa gula bawa masuk, itu……
+Awal bunuh niat datang, gitu soalnya……"
+0000000000000,弟子,"袋詰めにされて売られていますが、それをそのまま
+殴殺に使うには、強度が足りない気がします","Kantong isi jual sih, itu begitu saja
+pukul bunuh pakai, kekuatan kurang rasa"
+4901032140300,樹里,"……靴下とか？
+ビニール袋に入れた砂糖をセットすれば、ほら……","……Kaus kaki atau?
+Kantong vinil gula set kalau, nih……"
+4901032140310,果穂,わかりますっ！,Paham!
+4901032140320,果穂,分解できる凶器はよくあります！,Bisa urai senjata sering ada!
+4901032140330,智代子,その辺りはこれから調べなきゃですね……！,Sekitar itu dari sekarang selidiki harus ya……!
+4901032140340,凛世,"お弟子さま
+凛世は犯人の凶悪性が気になります","Murid-sama
+Rinze pelaku kejam penasaran"
+4901032140350,凛世,"殴打できるだけの砂糖を持ちこむ、というのは……
+最初から殺すつもりでやってきた、ということですから……","Pukul bisa gula bawa masuk, itu……
+Awal bunuh niat datang, gitu soalnya……"
+0000000000000,弟子,ええ……,Iya...
+0000000000000,弟子,"衝動的な犯行なら、
+他にも凶器になりそうなものはいろいろあるわけですし……","Impulsif kejahatan kalau,
+lain juga senjata jadi hal macam-macam ada sih……"
+4901032140360,樹里,"殺意、か……
+それだけの恨みが『Ａ』にあったのかもしれないな……","Niat bunuh, ya……
+Sebesar itu dendam ""A"" ada mungkin ya……"
+4901032140370,夏葉,そうね。探偵って、そういう仕事だもの……,"Iya ya. Detektif, kerja seperti itu kan……"
+4901032140380,果穂,お砂糖と言えば台所ですよね……？,Gula bilang dapur kan……?
+4901032140390,果穂,"桑山さんは台所にいたって言ってました
+お話を聞いてみるのはどうでしょうか？","Kuwayama-san dapur ada bilang
+Cerita dengar coba bagaimana ya?"
+4901032140400,凛世,折を見て、そういたしましょう,"Lihat kesempatan, begitu yuk"
+0000000000000,弟子,みなさん、他に何か気づいたことなどはございますか？,"Semua, lain sesuatu sadar hal ada nggak?"
+4901032140410,樹里,"そういえば──
+いや、そんな大したことじゃねーか……？","Ngomong-ngomong──
+Nggak, hal besar bukan ya……?"
+4901032140420,夏葉,"一見大したことじゃなくても、
+他の事実と組み合わせると重要なピースになるものよ","Sekilas besar bukan pun,
+fakta lain gabung kalau potongan penting jadi lho"
+4901032140430,夏葉,何かあるなら、聞かせて頂戴,"Sesuatu ada kalau, dengar ya"
+4901032140440,樹里,ほんとに大したことじゃないんだけど……,Sungguh hal besar bukan sih……
+4901032140450,樹里,"愛依……だっけ
+ゲームルームで碁石のケースを開けてんのを見かけてさ","Mei…… ya
+Ruang game batu go case buka lihat sih"
+0000000000000,弟子,碁石ですか……,Batu go ya……
+4901032140460,樹里,"誰かとそれで遊ぼうって雰囲気でもなかったから、
+気になってさ……そんだけ！","Seseorang itu main suasana bukan soalnya,
+penasaran sih…… itu saja!"
+4901032140470,果穂,聞いてみましょう！,Tanya yuk!
+4901032140480,凛世,…………,…………
+4901032140490,樹里,凛世、どうかしたのか？,"Rinze, ada apa?"
+4901032140500,凛世,"いえ……今のお話を聞いて、
+凛世もお話しした方がよいのか、と……","Nggak…… cerita sekarang dengar,
+Rinze juga cerita lebih bagus ya, gitu……"
+0000000000000,弟子,何でも仰ってみてください,Apa pun bilang coba ya
+4901032140510,凛世,"……朝方、７時頃でございましょうか
+客室棟のランドリールームを使おうとしたところ","……Pagi, jam 7 sekitar ya
+Gedung tamu ruang laundry pakai coba tempat"
+4901032140520,凛世,"ちょうど洗濯が終わったところだったのでしょう、
+中に湿った布のバッグが入っていたのでございます","Pas cuci selesai tempat ya,
+dalam basah kain tas masuk lho"
+4901032140530,凛世,"ぱっと見ただけではございますが……
+大きめの、飾り気のない生成りのバッグでありました","Sekilas lihat saja sih……
+Agak besar, tanpa hiasan tas mentah lho"
+4901032140540,果穂,"エコバッグですか……？
+あたしもお買い物をする時に使います！","Eco bag ya……?
+Aku juga belanja waktu pakai!"
+4901032140550,果穂,誰かがお洗濯したんでしょうか？,Seseorang cuci ya?
+4901032140560,智代子,そうだね……！,Benar......!
+4901032140570,智代子,"でも、昨日今日でエコバッグを使うタイミングって
+あんまり……","Tapi, kemarin hari ini eco bag pakai waktu
+ggak terlalu……"
+4901032140580,樹里,"靴下やタオルとかならわかるんだけど……
+何かひどい汚れがついちまったとか……？","Kaus kaki atau handuk atau kalau paham sih……
+Sesuatu kotor parah nempel atau……?"
+4901032140590,夏葉,"……あとで確認しておきましょうか
+凛世、バッグはランドリールームに置いたまま？","……Nanti cek yuk ya
+Rinze, tas ruang laundry taruh tetap?"
+4901032140600,凛世,左様でございます,Begitu lho
+0000000000000,弟子,私も後ほど確認させていただきます,Saya juga nanti cek ya
+0000000000000,弟子,"イニシャルの入ったシンプルなエコバッグを
+当館のスタッフも台所に常備しておりましたので……","Inisial masuk sederhana eco bag
+staf rumah ini juga dapur selalu sedia soalnya……"
+4901032140610,果穂,"ありがとうございます！
+お願いしますっ！","Terima kasih!
+Tolong ya!"
+0000000000000,弟子,"いえいえ、情報をありがとうございました
+それでは私は失礼致します","Nggak nggak, info terima kasih
+Kalau begitu saya permisi"
+4901032140620,凛世,はい。お弟子さまも、お気をつけて……,"Iya. Murid-sama juga, hati-hati……"
+info,special_communications/490103214.json,
+Translator,OrangeKabocha,

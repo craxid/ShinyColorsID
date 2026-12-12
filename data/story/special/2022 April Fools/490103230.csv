@@ -1,0 +1,77 @@
+id,name,text,trans
+0000000000000,弟子,"犯人は、桑山千雪さん
+あなたです","Pelakunya adalah Kuwayama Chiyuki-san
+Anda"
+4901032300010,千雪,私が、犯人……？,"Aku, pelakunya……?"
+4901032300020,千雪,お弟子さん、冗談はやめてください,"Murid-san, tolong hentikan candanya"
+0000000000000,弟子,残念ながら、冗談ではないんです,"Sayangnya, ini bukan candaan"
+0000000000000,弟子,"そうですよね、和泉さん
+あなたは彼女から、鍵を受け取ったはずだ","Benar, kan, Izumi-san
+Anda pasti menerima kunci darinya"
+4901032300030,愛依,…………,…………
+4901032300040,千雪,"……私を名指しするからには、
+それなりの理由があるんですよね？","……Karena menunjukku,
+pasti ada alasan yang sepadan, kan?"
+0000000000000,弟子,はい,Iya
+4901032300050,千雪,"それなら……
+じっくり、伺わせていただきたいと思います♪","Kalau begitu……
+aku ingin mendengarkannya dengan saksama♪"
+4901032300060,千雪,"私は犯人ではないので……
+あなたのお話には、無理が出てくるはず","Aku bukan pelakunya, jadi……
+ceritamu pasti akan terasa dipaksakan"
+0000000000000,弟子,"（肝が据わっているな……
+さすがにこの状況で『Ａ』を殺しただけある……）","(Dia bernyali besar, ya……
+pantas saja dia membunuh 'A' dalam situasi ini……)"
+0000000000000,弟子,……わかりました,……Baiklah
+0000000000000,弟子,まず、第一に,"Pertama-tama, yang pertama"
+0000000000000,弟子,"死亡推定時刻に
+アリバイがない７人の中の１人であること","Anda salah satu dari tujuh orang yang tidak punya alibi
+pada perkiraan waktu kematian"
+4901032300070,千雪,"ふふっ……そうですね
+それから？","Fufu…… benar juga
+Lalu?"
+0000000000000,弟子,21時半まで台所にいたことです,Anda berada di dapur sampai pukul setengah sepuluh malam
+4901032300080,千雪,"ガムシロップ、エコバッグ
+それに、過冷却で凍ったペットボトル……","Sirup gula, tas belanja ramah lingkungan,
+dan botol plastik yang membeku karena pendinginan super……"
+4901032300090,千雪,"台所にいた私が一番怪しい、というのはわかりますけど……
+それは少し雑じゃありません？　お弟子さん","Aku paham kalau aku yang berada di dapur paling mencurigakan, tapi……
+itu agak kasar, bukan? Murid-san"
+0000000000000,弟子,"台所にいたからだけではありません
+先ほどご説明いたしました通り……","Bukan hanya karena Anda berada di dapur
+Seperti yang saya jelaskan tadi……"
+0000000000000,弟子,"このトリックでは、
+凍らせたペットボトルが必要になります","Dalam trik ini,
+diperlukan botol plastik yang dibekukan"
+4901032300100,千雪,そうですね……？,"Begitu, ya……?"
+0000000000000,弟子,"八宮さんと有栖川さん、
+ふたりは死亡推定時刻の間、ずっと外にいました","Hachimiya-san dan Arisugawa-san,
+mereka berdua berada di luar selama perkiraan waktu kematian"
+0000000000000,弟子,"そして、本棟にある台所に行けていない
+過冷却用の冷蔵庫からボトルを取り出せないんです","Dan mereka tidak bisa pergi ke dapur di gedung utama
+Mereka tidak bisa mengambil botol dari kulkas untuk pendinginan super"
+4901032300110,千雪,……証拠はあるんでしょうか？,……Apa ada buktinya?
+0000000000000,弟子,屋敷の他の出入り口は全て施錠されています,Pintu keluar-masuk lain di rumah ini semuanya terkunci
+0000000000000,弟子,"屋敷の周りを確認しましたが、
+窓から侵入したような形跡もありませんでした","Saya memeriksa sekeliling rumah ini, tapi
+tidak ada tanda masuk lewat jendela"
+0000000000000,弟子,"外から戻って本棟の台所に向かうには、
+芹沢さんのカメラに映らなくてはならない……","Untuk kembali dari luar dan menuju dapur gedung utama,
+harus terekam kamera Serizawa-san……"
+0000000000000,弟子,でも、ふたりの姿は記録されていない,"Tapi, sosok mereka berdua tidak terekam"
+4901032300120,透,そうだったね……,"Begitu, ya……"
+4901032300130,めぐる,"外で有栖川さんと会えてたら
+もっと色々わかるのにって思ってたけど……","Kalau bisa bertemu Arisugawa-san di luar,
+kurasa lebih banyak hal yang bisa diketahui, tapi……"
+4901032300140,めぐる,そっか、そういう考え方をすればいいんだね,"Begitu, cara berpikir seperti itu juga bisa, ya"
+4901032300150,冬優子,それって、ふゆたちにも同じことが言えますね……？,"Itu juga berlaku untuk Fuyu dan yang lain, kan……?"
+0000000000000,弟子,はい,Iya
+0000000000000,弟子,"黛さん、浅倉さんも八宮さん方と同様……
+客室棟からキッチンに行っていない、即ちシロです","Mayuzumi-san dan Asakura-san juga sama seperti Hachimiya-san dan yang lain……
+mereka tidak pergi dari gedung kamar tamu ke dapur, artinya bersih"
+0000000000000,弟子,残りは緋田さん、幽谷さん、桑山さんになるわけですが……,"Sisanya Aketa-san, Yukoku-san, dan Kuwayama-san, tapi……"
+0000000000000,弟子,"緋田さんは違います
+その理由は──","Bukan Aketa-san
+Alasannya adalah──"
+info,special_communications/490103230.json,
+Translator,OrangeKabocha,

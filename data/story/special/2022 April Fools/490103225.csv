@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,off,20XX年 XX月 XX日 16:05,20XX XX XX 16:05
+4901032250010,恋鐘,"お弟子さん
+ほんとに犯人、わかったと……？","Murid-san
+Kamu benar-benar tahu pelakunya……?"
+0000000000000,弟子,はい,Iya
+0000000000000,弟子,"今回の犯人は、狡猾で、残酷で、手段を選ばない……
+本当に『Ａ』の後継者に相応しい方でした","Pelaku kali ini licik, kejam, dan tidak memilih cara……
+benar-benar orang yang pantas menjadi penerus 'A'"
+0000000000000,弟子,……私はその方しかいないと確信しております,……Saya yakin hanya orang itu
+0000000000000,弟子,"（一人の女性の目を、じっと見つめて
+俺はそう告げた）","(Sambil menatap lekat mata seorang perempuan,
+aku mengatakannya)"
+4901032250020,美琴,……犯罪者を誉めるのはどうかと思うけど,"……Memuji penjahat itu bagaimana, ya, menurutku"
+4901032250030,美琴,"25人の探偵がいる中で犯行に及んで
+この時間まで逃げ延びているんだから──……","Di tengah 25 detektif dia melakukan kejahatan
+dan bisa lolos sampai jam ini, jadi──……"
+4901032250040,甘奈,"お弟子さん……
+そんなことができた、犯人って一体……？","Murid-san……
+Orang yang bisa melakukan itu, pelakunya sebenarnya……?"
+0000000000000,弟子,……それは──,……Itu adalah──
+0000000000000,弟子,…………,…………
+0000000000000,弟子,（……本当に、ここで犯人を明らかにしていいのか？）,(……Benarkah tidak apa-apa mengungkap pelakunya di sini?)
+0000000000000,弟子,"（『Ａ』が望む後継者の資質を備えた『彼女』を
+捕らえること──）","(Menangkap 'dia' yang memiliki kualifikasi penerus
+yang diinginkan 'A'──)"
+0000000000000,弟子,（それは、『Ａ』の望みなのだろうか）,(apakah itu keinginan 'A'?)
+0000000000000,弟子,…………,…………
+select,,"『Ａ』を殺した
+犯人を追及する","Mengejar pelaku yang
+membunuh 'A'"
+select,,"『Ａ』を殺した
+犯人を逃がす","Membiarkan pelaku yang
+membunuh 'A' lolos"
+select,,"『Ａ』を殺した
+のは私です","Yang membunuh 'A'
+adalah saya"
+info,special_communications/490103225.json,
+Translator,OrangeKabocha,

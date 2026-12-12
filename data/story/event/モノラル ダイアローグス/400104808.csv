@@ -1,0 +1,284 @@
+id,name,text,trans
+4001048080010,はづき,"────プロデューサーさん
+これ、どういう形で計上します～……？","────Produser-san
+Ini, dalam bentuk apa saya catat～……?"
+0000000000000,プロデューサー,"……ああ！
+クリニックの請求書……","……Ah!
+Tagihan klinik……"
+0000000000000,プロデューサー,"……すみません、その、にちかさんを────
+ご説明した通り、何かおかしなことではなくて────","……Maaf, anu, Nichika-san────
+Seperti yang sudah saya jelaskan, bukan hal aneh────"
+4001048080020,はづき,レッスン、ですよね～……,"Pelajaran, kan～……"
+0000000000000,プロデューサー,────はい,────Iya
+4001048080030,はづき,"……わかってますよ～
+伝票をどこに付けておこうかっていうご相談です～","……Saya paham, kok～
+Saya hanya konsultasi slipnya ditaruh di mana～"
+0000000000000,プロデューサー,……,……
+0000000000000,プロデューサー,"見守ってくださることに、本当に感謝してます……
+そしたら────","Saya sungguh berterima kasih Anda mau mengawasi……
+Kalau begitu────"
+0000000000000,講師からのメール,『自分にとって相手はどんな存在か』,"『Bagi diri sendiri, pasangan adalah keberadaan seperti apa』"
+4001048080040,にちか,……,……
+0000000000000,ルカ,パクったのかよ…………！,Kamu mencurinya……………!
+0000000000000,講師からのメール,『相手にとって自分はどんな存在か』,"『Bagi pasangan, diri sendiri adalah keberadaan seperti apa』"
+0000000000000,ショップスタッフ５,あの、にちかちゃんのことよろしくお願いします……！,"Anu, tolong jaga Nichika-chan, ya……!"
+4001048080060,美琴,……,……
+0000000000000,講師からのメール,『どちらの事実もまっすぐ見つめようとしない子』,『Anak yang tidak mau menatap lurus kedua fakta itu』
+0000000000000,講師からのメール,『どちらの事実にも目を向けたことがない子』,『Anak yang belum pernah mengarahkan mata ke kedua fakta itu』
+0000000000000,講師からのメール,"『答えはまだ導き出せそうにありませんが、
+レッスンはここで一区切りしてみてもよいかと存じます』","『Jawabannya sepertinya belum bisa ditarik, tapi
+pelajarannya saya rasa boleh diakhiri di sini dulu』"
+0000000000000,クリニック講師,────言葉が出ないわね,"────Kata-katanya tidak keluar, ya"
+4001048080061,にちか＆美琴,…………,………………
+0000000000000,クリニック講師,いいの、大丈夫────,"Tidak apa-apa, tenang saja────"
+0000000000000,クリニック講師,"いつか言葉にするために、沈黙もたくさん必要なんです
+……まず自分の心を知ること","Untuk suatu hari menjadikannya kata, keheningan juga banyak diperlukan
+……Pertama-tama ketahui hati sendiri"
+0000000000000,クリニック講師,"きっと、黙っている間に考えていることも
+変わってきてるんじゃないかしら","Pasti, hal yang dipikirkan selagi diam juga
+berubah, bukan?"
+4001048080070,にちか,…………,………………
+0000000000000,プロデューサー,……,……
+4001048080080,美琴,…………──────,…………──────
+4001048080090,美琴,……この住所まで,……Sampai alamat ini
+0000000000000,タクシー運転手,"はい……
+シートベルトお願いしますね","Iya……
+Sabuk pengamannya, tolong, ya"
+4001048080100,にちか,────……,────……
+4001048080110,美琴,────,────
+0000000000000,クリニック講師,"レッスンはここまでになるけど……約束してください
+答えを探す時は、主観の箱に入って考えること","Pelajaran sampai di sini, tapi…… berjanjilah
+Saat mencari jawaban, pikirkan dengan masuk ke kotak subjektivitas"
+0000000000000,クリニック講師,考える際は、必ず言葉にすること,"Saat berpikir, pasti jadikan kata"
+4001048080120,美琴,────夜は、収録かな,"────Malam rekaman, ya"
+4001048080130,にちか,"……！
+は、はい……","……!
+I-iya……"
+4001048080140,にちか,"そうです……
+────ご存知だったんですね","Betul……
+────Anda tahu, ya"
+4001048080150,美琴,"……よかったら
+それまで、付き合ってもらえない？","……Kalau mau
+sampai saat itu, mau menemani saya?"
+4001048080160,にちか,────……,────……
+4001048080170,にちか,あの……！,Anu……!
+4001048080180,美琴,練習をするだけなんだけど,"Saya hanya latihan, sih"
+4001048080190,にちか,"……っ
+はい……！　もちろんです────","……!
+Iya……! Tentu saja────"
+4001048080200,美琴,……──────,……──────
+4001048080210,にちか,……,……
+4001048080220,美琴,……,……
+4001048080230,美琴,私……,Saya……
+0000000000000,off,『言葉にすること』,『Menjadikannya kata』
+4001048080240,美琴,なんて言ったらいいか、わからないの,Saya tidak tahu harus bilang apa
+4001048080250,美琴,"…………
+ずっと、練習してきたから","…………
+Karena saya selalu latihan"
+4001048080260,美琴,"それ以外のことが
+……よくわかっていないのかもしれない","Hal selain itu
+……mungkin saya tidak begitu paham"
+4001048080270,にちか,……────,……────
+4001048080280,美琴,"……遅い
+１、２、３、４────そう、そこ","……Terlambat
+1, 2, 3, 4────Nah, di situ"
+4001048080290,にちか,はい……！,Iya……!
+4001048080300,にちか,"…………美琴さん……
+────","…………Mikoto-san……
+────"
+4001048080310,美琴,……でも、他に思いつかないの,"……Tapi, saya tidak terpikir yang lain"
+4001048080320,美琴,"……練習をする以外に
+どうしたらいいか────","……Selain latihan
+saya harus bagaimana────"
+4001048080330,にちか,"────……
+もう一回いきます","────……
+Sekali lagi"
+4001048080340,美琴,うん,Iya
+4001048080341,にちか＆美琴,──────,──────
+0000000000000,配信ディレクター,"……いい画だなぁ
+──────……","……Gambar yang bagus, ya
+──────……"
+0000000000000,プロデューサー,……,……
+4001048080350,にちか,"……
+あの……それで、でも────","……
+Anu…… lalu, tapi────"
+4001048080360,にちか,────私と……練習してくれるんですか,────Mau latihan…… bersama saya?
+4001048080370,にちか,──────どうして……,──────Kenapa……
+4001048080380,美琴,……,……
+4001048080390,にちか,……あの──────,……Anu──────
+4001048080400,にちか,────……,────……
+0000000000000,off,『必ず』,『Pasti』
+4001048080410,にちか,…………私……私で──────,…………Saya…… dengan saya──────
+0000000000000,off,『言葉にすること』,『Menjadikannya kata』
+4001048080420,にちか,────────私でいいんでしょうか……,────────Apa dengan saya tidak apa-apa……?
+4001048080430,美琴,……,……
+4001048080440,美琴,……それがわからないから、練習したいの,"……Karena saya tidak tahu itu, saya ingin latihan"
+4001048080450,美琴,わからないけど、あなたと練習して、その……,"Saya tidak tahu, tapi latihan bersamamu, lalu……"
+4001048080460,美琴,"……一緒にやる意味が、
+あるのかどうかを……","……Makna melakukannya bersama,
+ada atau tidak……"
+4001048080470,にちか,────────,────────
+4001048080480,美琴,あなたは？,Kamu bagaimana?
+4001048080490,にちか,１、２、３、──────！,"1, 2, 3,──────!"
+4001048080500,美琴,……,……
+4001048080510,にちか,私……は──────,Saya……──────
+0000000000000,配信ディレクター,すごいなぁ……,"Hebat, ya……"
+0000000000000,配信ディレクター,"……ありがとうございます
+公開練習でこんな迫力ある画が撮れるって、思ってなくて","……Terima kasih banyak
+Tidak menyangka bisa mengambil gambar sekuat ini dari latihan terbuka"
+0000000000000,プロデューサー,"いえ、こちらこそ本当に……！
+──すみません、緋田へのオファーだったのに、七草も……","Tidak, kami yang harus begitu……!
+──Maaf, padahal tawarannya untuk Aketa, Nanakusa juga……"
+0000000000000,配信ディレクター,"いやいやいや……！　嬉しいですよ
+かえって緋田さんの凄みも感じられる気がして────","Tidak tidak tidak……! Saya senang, lho
+Malah rasanya kehebatan Aketa-san juga terasa────"
+0000000000000,美琴,完成したものを見せるために、練習するのに,Padahal latihan itu untuk menunjukkan yang sudah selesai
+0000000000000,プロデューサー,……ええ,……Iya
+0000000000000,プロデューサー,"こうやってプロセスを開いていくみたいに、
+彼女の────","Seperti membuka prosesnya begini,
+dia────"
+0000000000000,プロデューサー,"────いえ……
+彼女たち自身の世界も開いていってくれるなら","────Tidak……
+Kalau dunia mereka sendiri juga terbuka"
+4001048080530,にちか,──────私も練習したいです………………,──────Saya juga ingin latihan……………………
+4001048080540,ルカ,──────,──────
+4001048080541,にちか＆美琴,『１、２、３、４────』,"『1, 2, 3, 4────』"
+4001048080550,ルカ,────────ぁあ……！,────────Aa……!
+4001048080560,美琴,"……オーケー
+少し筋肉を休めて","……Oke
+Istirahatkan otot sebentar"
+4001048080570,にちか,あ、はい……！,"Ah, iya……!"
+0000000000000,プロデューサー,────ふたりとも、お疲れ様,"────Kalian berdua, kerja bagus"
+4001048080571,にちか＆美琴,お疲れ様です……！,Kerja bagus……!
+0000000000000,プロデューサー,"うん……
+いい練習ができてるみたいだ","Iya……
+Sepertinya latihan yang bagus"
+4001048080580,美琴,……そうだね,"……Iya juga, ya"
+0000000000000,プロデューサー,────それじゃ,────Kalau begitu
+0000000000000,プロデューサー,何か、見えてきたか,Ada yang terlihat?
+4001048080581,にちか＆美琴,────……,────……
+0000000000000,マネージャー,"ルカ……！　待って────
+────申し訳ありません、片付けますので……","Luca……! Tunggu────
+────Maaf, akan kami bereskan……"
+4001048080590,ルカ,"────来んな
+来んな──────！","────Jangan datang
+Jangan datang──────!"
+4001048080600,美琴,"…………
+うん────","…………
+Iya────"
+4001048080610,にちか,────えっ……,────Eh……
+0000000000000,プロデューサー,……しばらく、休養することになった,"……Untuk sementara, dia akan istirahat"
+4001048080620,にちか,"……っ
+え……美琴さんが…………？","……!
+Eh…… Mikoto-san……………?"
+0000000000000,プロデューサー,そうだ,Betul
+4001048080630,にちか,…………あの、でも──────！,"…………Anu, tapi──────!"
+0000000000000,プロデューサー,"────ふたりで請ける仕事はしばらくないし……
+そう長い間じゃないと聞いてる","────Pekerjaan yang diterima berdua untuk sementara tidak ada……
+Katanya tidak selama itu"
+4001048080640,にちか,………………,……………………
+4001048080650,美琴,……そう、うん────,"……Begitu, iya────"
+4001048080660,美琴,────わからないということが、わかったの,────Saya paham bahwa saya tidak paham
+4001048080670,美琴,"それで……
+もう少し時間が欲しい","Lalu……
+saya ingin waktu sedikit lagi"
+4001048080680,美琴,何かを始めるというなら,Kalau mau memulai sesuatu
+0000000000000,プロデューサー,生まれ育った街に戻るそうだ,Katanya dia kembali ke kota tempat lahir dan dibesarkan
+4001048080690,にちか,──────戻るんだ,"──────Kembali, ya"
+4001048080700,にちか,……そうなんだ,"……Begitu, ya"
+4001048080710,にちか,練習以外のものが、あった時間に,Ke waktu ketika ada hal selain latihan
+4001048080720,にちか,──────美琴さん……,──────Mikoto-san……
+4001048080730,ルカ,────ッ,────Cih
+4001048080740,ルカ,オマエ──────,Kamu──────
+4001048080750,社長,"……
+うるさい客がいると思ったが","……
+Kukira ada pelanggan berisik"
+0000000000000,プロデューサー,────にちか,────Nichika
+4001048080760,にちか,"私も、やらないと……
+できること見つけて、やらないと…………！","Saya juga harus melakukannya……
+Menemukan hal yang bisa kulakukan dan melakukannya……………!"
+0000000000000,クリニック講師,全然すごくない人が、すごい人と一緒にいるのはなぜ？,Kenapa orang yang sama sekali tidak hebat bersama orang hebat?
+0000000000000,プロデューサー,────うん,────Iya
+select,,"待ってるよ
+ふたりのこと","Aku menunggu, lho
+Kalian berdua"
+4001048080770,ルカ,…………アハハッ,…………Ahaha
+4001048080780,ルカ,よく耐えられるね、アンタ,"Kamu kuat bertahan, ya"
+4001048080790,ルカ,"誰と食ってるんだよ
+アハッ、誰と食ってるんだよオイ……？","Makan bareng siapa
+Ahah, makan bareng siapa, hei……?"
+4001048080800,社長,口のものを飲みこんでから話すといい,Telan dulu yang di mulut baru bicara
+4001048080810,ルカ,ナポリタン……！,Napolitan……!
+4001048080820,ルカ,まずいね、このナポリタン……最悪な味がする,"Tidak enak, ya, napolitan ini…… rasanya paling buruk"
+4001048080830,社長,……シェフを呼ぼうか,……Mau kupanggil kokinya?
+4001048080840,ルカ,"……あ？　アンタまずいと思わねぇの？
+────アハハッ","……Hah? Kamu tidak merasa tidak enak?
+────Ahaha"
+4001048080850,ルカ,オンチだね、２８３の社長さんはやっぱ,"Tidak punya selera, ya, shachou 283 memang"
+4001048080860,にちか,"────おはようございますー
+本日もよろしくお願いしますー","────Selamat pagiー
+Hari ini juga mohon bantuannyaー"
+0000000000000,AD,"……あ、七草さん
+おはようございまーす！","……Ah, Nanakusa-san
+Selamat pagiー!"
+0000000000000,ディレクター,おはようちゃん～,Selamat pagi～
+0000000000000,お笑い,おはよ、にちかっ！,"Pagi, Nichika!"
+4001048080870,にちか,うわっ、呼び捨ての人に挨拶するの無理ですー！,"Wah, aku tidak bisa menyapa orang yang memanggil tanpa honorifikー!"
+4001048080880,社長,"──
+料理の味を損ねているのは誰かね","──
+Siapa yang merusak rasa masakannya, ya"
+4001048080890,ルカ,……ハァ？,……Hah?
+0000000000000,ディレクター,"────あ、そだそだ～
+今度ね、準レギュラー増えるの","────Ah, betul betul～
+Kali ini, ya, semi-regulernya bertambah"
+4001048080900,にちか,"あ、はい……！　私のスケジュールも
+ご配慮くださったみたいで……ありがとうございます","Ah, iya……! Jadwal saya juga
+sepertinya Anda pertimbangkan…… terima kasih banyak"
+0000000000000,ディレクター,"ま～ねぇ、それも大事だし
+全体フレッシュにしていこっかなって","Yah～, itu juga penting, sih
+Saya pikir keseluruhan dibuat segar"
+4001048080910,にちか,えーっ、私フレッシュじゃないんですかー？,"Eeeh, saya tidak segar, yaー?"
+0000000000000,制作スタッフ,"あははっ、新しい子ウケちゃったら
+出番食われていったりして～！","Ahaha, kalau anak baru disukai
+jatah tampilmu bisa dimakan, lho～!"
+0000000000000,お笑い,あっ、もう今日からチェンジでいっすよ,"Ah, mulai hari ini ganti saja juga boleh, lho"
+4001048080920,にちか,"うーわ、私もうざいコンビ感
+解消していきたいんですけど……！","Wahー, saya juga ingin menghilangkan rasa duo menyebalkan ini,
+sih……!"
+4001048080930,一同,────あははっ……,────Ahaha……
+4001048080940,ルカ,…………アンタらがやったことだろ？,"…………Kalian yang melakukannya, kan?"
+0000000000000,にちか＆美琴,『１、２、３、４────！』,"『1, 2, 3, 4────!』"
+4001048080950,ルカ,"アンタらが……！
+全部全部全部………………","Kalian……!
+Semua semua semua……………………"
+4001048080960,ルカ,"全部全部……まずくしたんだろ………………！
+自分らだけ幸せごっこやってんじゃねェよ…………！","Semua semua…… kalian buat tidak enak, kan…………………!
+Jangan main bahagia sendiri saja……………!"
+0000000000000,お笑い,──で、その新しいコって誰なんすか？,"──Lalu, anak baru itu siapa?"
+0000000000000,ディレクター,あ、うん。来てくれるのは────,"Ah, iya. Yang datang────"
+4001048080970,社長,…………,………………
+4001048080980,社長,"……ふしあわせなのか
+あの人は","……Tidak bahagia, ya
+Orang itu"
+4001048080990,ルカ,──────っ,──────!
+0000000000000,ルカの母,ふふふっ……,Fufufu……
+4001048081000,にちか,────────えっ……,────────Eh……
+4001048081010,ルカ,────────ふし……,────────Tidak bah……
+4001048081020,ルカ,………………っけんな………………！,………………Jangan bercanda…………………!
+0000000000000,ディレクター,──来てくれるのは、斑鳩ルカちゃん～！,──Yang datang adalah Ikaruga Luca-chan～!
+0000000000000,お笑い,"ギャー！！！　マジすか！！！！
+レギュラークラスじゃないすか！！！！！","Gyaー!!! Serius!!!
+Itu kelas reguler, bukan!!!!!"
+4001048081030,にちか,────────,────────
+4001048081040,ルカ,アンタにそれ聞く資格はねぇよ…………ッ,Kamu tidak berhak menanyakan itu…………!
+4001048081050,にちか,──────────やだ,──────────Tidak mau
+4001048081060,美琴,──────こほっ……,──────Uhuk……
+4001048081070,にちか,やだやだやだ…………やだ…………,Tidak mau tidak mau tidak mau………… tidak mau………………
+4001048081080,にちか,"…………
+あの人だけは…………………………！","…………
+Hanya orang itu…………………………!"
+4001048081090,美琴,…………暑くなりそう,…………Sepertinya akan panas
+4001048081091,にちか＆ルカ,全部……取り戻してやる…………………………,Semua…… akan kurebut kembali…………………………
+4001048081100,にちか,──────────盗られる,──────────Akan dicuri
+info,game_event_communications/400104808.json,
+Translator,Ruru?,

@@ -1,0 +1,59 @@
+id,name,text,trans
+4901032270010,智代子,凶器というと──,Soal senjata──
+4901032270020,智代子,砂糖の件ってどうなりました……？,Soal gula bagaimana jadinya……?
+4901032270030,恋鐘,うち、そん話ば聞いてキッチン調べてみたばい,Aku mendengar cerita itu dan memeriksa dapur
+4901032270040,恋鐘,"キッチンに出とった砂糖入れの壺はぱんぱんやったし、
+棚には予備の砂糖袋が何袋も入っとった","Guci tempat gula yang ada di dapur penuh sesak,
+di rak juga ada banyak kantong gula cadangan"
+4901032270050,恋鐘,砂糖の空き袋も見つからんかったばい,Kantong gula kosong juga tidak ditemukan
+4901032270060,咲耶,"そうか
+私はてっきり、何かの袋に砂糖を入れ……","Begitu
+Kukira pasti gula dimasukkan ke kantong sesuatu……"
+4901032270070,咲耶,"ブラックジャックのような武器を作って
+殴殺したのかと思ったのだけれど","membuat senjata seperti blackjack
+lalu memukulnya sampai mati, begitu pikirku"
+4901032270080,智代子,第一候補、消えちゃったわけか……！,"Kandidat pertamanya hilang, ya……!"
+4901032270090,結華,『Ａ』の頭の傷はかなり大きかった,Luka di kepala 'A' cukup besar
+4901032270100,結華,"あれだけの傷を作れるものは三峰たちの荷物にはないし、
+屋敷のものを使うにしても、大きければ人目につきやすい","Barang yang bisa membuat luka sebesar itu tidak ada di bawaan Mitsumine dan yang lain,
+meski memakai barang di rumah ini, kalau besar akan mudah terlihat orang"
+0000000000000,弟子,ひとつひとつ、解き明かしていきましょうか……,Mari kita ungkap satu per satu……
+0000000000000,弟子,"まず、砂糖の出所ですが、
+おそらく──","Pertama, sumber gulanya,
+mungkin──"
+0000000000000,弟子,……ガムシロップじゃないでしょうか,"……sirup gula, bukan?"
+4901032270110,甜花,"あ……それって……
+甜花が……踏んじゃったやつ……？","Ah…… itu……
+yang…… diinjak Tenka……?"
+0000000000000,弟子,はい,Iya
+0000000000000,弟子,"……ガムシロップがいろいろなものにかかった、
+と大崎甜花さんは仰っていました","……Sirup gula mengenai berbagai barang,
+begitu kata Osaki Tenka-san"
+0000000000000,弟子,"そして、ランドリールームにエコバッグがあったという
+お話を聞いて、先ほど調べに行ったところ……","Dan, saya mendengar ada tas belanja ramah lingkungan di ruang laundry,
+saat tadi pergi memeriksanya……"
+0000000000000,弟子,"それが、
+当館で使われているものであることが判明しました","ternyata itu barang
+yang digunakan di rumah ini"
+4901032270120,甘奈,ガムシロップがついたエコバッグが凶器……,Tas belanja ramah lingkungan yang terkena sirup gula adalah senjatanya……
+0000000000000,弟子,"ええ。試薬を使って調べたところ
+血液が検出されました","Iya. Saat diperiksa memakai reagen,
+darah terdeteksi"
+4901032270130,甘奈,でも、エコバッグって薄くて軽い……よね？,"Tapi, tas belanja ramah lingkungan itu tipis dan ringan…… kan?"
+4901032270140,甘奈,"それを凶器にっていうのは
+ちょっと難しいんじゃないかな……？","Menjadikannya senjata
+agak sulit, bukan……?"
+4901032270150,甜花,"う、うん……
+でも……","I-iya……
+Tapi……"
+4901032270160,甜花,"エコバッグの中に……
+何か、入れたりすれば……","Ke dalam tas belanja ramah lingkungan……
+kalau memasukkan sesuatu……"
+4901032270170,摩美々,"んー……
+使えそうなもの、あったっけー？","Ng……
+Ada barang yang bisa dipakai, tidak?"
+0000000000000,弟子,"そうですね……
+犯人が使ったのは、おそらく……","Benar juga……
+Yang dipakai pelaku mungkin……"
+info,special_communications/490103227.json,
+Translator,OrangeKabocha,

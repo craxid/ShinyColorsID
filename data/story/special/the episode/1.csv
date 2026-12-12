@@ -1,0 +1,63 @@
+id,name,text,trans
+special_communications4901039018,留守電の応答音,"『ただいま、留守にしております
+ご用の方は、発信音の後に──────』","'Saat ini kami sedang tidak ada
+Bagi yang berkepentingan, setelah bunyi nada──────'"
+special_communications49010390111,ルカ,────────,────────
+special_communications49010390118,ルカ事務所スタッフ１,"────はい、もしもし……あっ
+ええ、はい、申し訳ございません……！　ええ────","────Halo…… ah
+Iya, iya, mohon maaf……! Iya────"
+special_communications49010390120,ルカ事務所スタッフ２,"……ええ、斑鳩の件ですね、大変申し訳ございません……
+…………ええ、そうなんです、ええ────","……Iya, soal Ikaruga, ya, mohon maaf sebesar-besarnya……
+…………Iya, begitu, iya────"
+special_communications49010390122,ルカ事務所スタッフ３,"ちょっと、ねぇ、３番も！　こっちもルカの件入ってる！
+木曜レギュラーのあれ……どうしとく？　１時間後戻せる？","Sebentar, hei, jalur 3 juga! Di sini juga ada soal Luca!
+Yang reguler Kamis itu…… bagaimana? Bisa dikembalikan 1 jam lagi?"
+special_communications49010390124,マネージャー,"あのっ……はい……
+すみません、30分後折り返しでお伝えください……！","Um…… iya……
+Maaf, tolong sampaikan akan ditelepon balik 30 menit lagi……!"
+special_communications49010390127,ルカ,──────────────────,──────────────────
+special_communications49010390129,SNSの投稿,『ルカ。』,'Luca.'
+special_communications49010390131,SNSの投稿,『ルカの声が聞こえないよ。』,"'Suara Luca tidak terdengar, lho.'"
+special_communications49010390133,SNSの投稿,『ねえルカ。夜が終わらないの。ルカが見えないの。』,'Hei Luca. Malam tidak berakhir. Luca tidak terlihat.'
+special_communications49010390138,ルカ,────────,────────
+special_communications49010390143,ルカ,──────うるせぇ──────うるせぇな──────,──────Berisik──────berisik sekali──────
+special_communications49010390144,ルカ,うるせぇ──────,Berisik──────
+special_communications49010390148,ルカ,"なんの音なんだよ……………………
+────────────","Suara apa ini……………………
+────────────"
+special_communications49010390153,マネージャー,ルカ……！　ルカ、開けて……！,"Luca……! Luca, buka……!"
+special_communications49010390156,ルカ,何日も,Berhari-hari
+special_communications49010390159,ルカ事務所スタッフ４,"────あの、ええ……大変申し訳ございません
+頂いていたオファーについても……ええ…………","────Um, iya…… mohon maaf sebesar-besarnya
+Soal tawaran yang kami terima juga…… iya…………"
+special_communications49010390162,ルカ事務所スタッフ５,"ええ、弊社アナウンスの通り……斑鳩は今…………
+はい、ええ……しばらく見送らせていただけましたら──","Iya, seperti pengumuman perusahaan kami…… Ikaruga sekarang…………
+Iya, iya…… kalau bisa ditunda sebentar──"
+special_communications49010390165,ルカ,"何日も
+何日も何日も","Berhari-hari
+Berhari-hari berhari-hari"
+special_communications49010390167,SNSの投稿,『ルカ、ルカはもういないの？』,"'Luca, Luca sudah tidak ada?'"
+special_communications49010390169,SNSの投稿,"『ルカは暗いとこでケガしてるの。
+この世の誰も治せないの。同じなの。あたしと。』","'Luca terluka di tempat gelap.
+Tidak ada siapa pun di dunia ini yang bisa menyembuhkannya. Sama. Denganku.'"
+special_communications49010390173,マネージャー,"────ルカ、食べてね……
+置いとくから…………","────Luca, makan, ya……
+Kuletakkan di sini, jadi…………"
+special_communications49010390176,ルカ,"もう
+何日かわからないくらい続いて","Sudah
+berlanjut sampai tidak tahu berapa hari"
+special_communications49010390178,雑誌記事見出し,『八雲なみトリビュートギグ、狂熱の３時間を完全レポ』,"'Gig Tribute Yakumo Nami, Laporan Lengkap 3 Jam Kegilaan'"
+special_communications49010390180,美琴,『それじゃね』,"'Kalau begitu, ya'"
+special_communications49010390182,ルカ,────────,────────
+special_communications49010390186,ルカ事務所スタッフ６,────局の件、代役立ったそうです……！,"────Soal stasiun TV, katanya pengganti sudah ditentukan……!"
+special_communications49010390189,ルカ,それが、いつか,"Itu, suatu saat"
+special_communications49010390192,ルカ事務所スタッフ７,"────はい、です……部長許可で、あっちの方は
+トップの子たちを出す形で先方もご納得いただいて────","────Iya, begitu…… dengan izin kepala departemen, pihak sana
+akan mengeluarkan anak-anak top dan pihak lawan juga memaklumi────"
+special_communications49010390195,ルカ,雨の音に変わってた,berubah jadi suara hujan
+special_communications49010390199,ルカ,──────────────────,──────────────────
+special_communications490103901102,ルカ,この音もやんだら,Kalau suara ini juga berhenti
+special_communications490103901104,ルカ,たぶん──────,mungkin──────
+special_communications490103901108,マネージャー,ルカ…………！,Luca…………!
+info,special_communications/490103901.json,
+Translator,K,

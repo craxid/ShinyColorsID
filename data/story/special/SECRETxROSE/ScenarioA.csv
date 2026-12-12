@@ -1,0 +1,204 @@
+id,name,text,trans
+0000000000000,女生徒,ごきげんよう,Selamat pagi
+0000000000000,女生徒,"あら、ごきげんよう
+今日もいいお天気ですわね","Wah, selamat pagi
+Hari ini cuaca bagus juga, ya"
+0000000000000,主人公,…………,…………
+0000000000000,主人公,（ここが、今日から俺が勤める２８３女学院か……）,"(Di sini Akademi Putri 283 tempat aku mulai bekerja hari ini, ya……)"
+0000000000000,主人公,"（全寮制だけあって、敷地も広いし
+校舎自体もすごく大きい……）","(Karena asrama penuh, lahannya luas dan
+gedung sekolahnya sendiri sangat besar……)"
+0000000000000,主人公,"（噂には聞いていたが、実際に見てみると
+想像以上に華やかな場所だな……）","(Aku mendengar rumornya, tapi saat melihat langsung
+tempatnya lebih mewah dari bayangan……)"
+0000000000000,主人公,（これから、上手くやっていけるんだろうか……）,"(Mulai sekarang, bisakah aku berjalan baik……)"
+0000000000000,主人公,"（……いや！　最初からこんな気持ちじゃダメだ！
+自分から動いていかないと……！）","(……Tidak! Perasaan seperti ini sejak awal tidak boleh!
+Aku harus bergerak sendiri……!)"
+0000000000000,主人公,……こほん,……Ehem
+0000000000000,主人公,みんな、おはよう！,"Semua, selamat pagi!"
+0000000000000,女生徒,…………,…………
+0000000000000,主人公,"（あ、あれ……？　無視されてしまった……
+もしかして、聞こえなかったかな……）","(A-lho……? Aku diabaikan……
+Jangan-jangan, tidak terdengar, ya……)"
+0000000000000,女生徒,……ねぇ、もしかしてあの人……,"……Hei, jangan-jangan orang itu……"
+0000000000000,女生徒,うん、多分……,"Iya, mungkin……"
+0000000000000,主人公,"あの！
+おはよう！","Um!
+Selamat pagi!"
+0000000000000,女生徒,ひぃ……！,Hii……!
+0000000000000,女生徒,ごめんなさい……！,Maaf……!
+0000000000000,主人公,あ、ちょっと……！,"Ah, tunggu……!"
+0000000000000,主人公,行ってしまった……,Mereka pergi……
+0000000000000,主人公,"（急に声をかけたから、怖がらせてしまったかな……
+しかし──）","(Karena tiba-tiba menyapa, aku menakuti mereka, ya……
+Namun──)"
+0000000000000,女生徒,…………,…………
+0000000000000,主人公,"（視線は感じるけど、生徒たちの姿が見えない……
+どうにも歓迎されていないみたいだな……）","(Aku merasakan tatapan, tapi sosok murid tidak terlihat……
+Sepertinya aku sama sekali tidak disambut, ya……)"
+select,,気を取り直して……,Tenangkan diri……
+select,,"……とにかく元気を
+出していこう！","……Pokoknya ayo
+bersemangat!"
+select,,"何か悪いこと
+したかな……","Apa aku melakukan
+hal buruk, ya……"
+0000000000000,主人公,"……あれ？
+そういえば、校内マップとかもらってないような……","……Lho?
+Ngomong-ngomong, sepertinya aku tidak menerima peta sekolah……"
+0000000000000,主人公,誰か──って、誰も反応してくれないか……,"Seseorang──eh, tidak ada yang menanggapi, ya……"
+0000000000000,主人公,どうしたら……,Bagaimana ini……
+4901011010010,めぐる,"あれ……
+えっと、何か困りごとですか？","Lho……
+um, ada kesulitan sesuatu?"
+0000000000000,主人公,"え？
+──ああ！　ちょっとカウンセラー室を探していて……","Eh?
+──Ah! Aku sedang mencari ruang konselor……"
+4901011010020,めぐる,"それなら、中央広場を左に曲がってから
+階段を……えっと…………──","Kalau itu, belok kiri di alun-alun pusat lalu
+tangganya…… um…………──"
+4901011010030,めぐる,"……えへへ、上手く説明できないから、
+途中まで案内します！","……Ehehe, aku tidak bisa menjelaskan dengan baik, jadi
+aku antar sampai tengah jalan!"
+0000000000000,主人公,"本当か！？
+すまない、助かるよ……！","Benarkah!?
+Maaf, sangat terbantu……!"
+4901011010040,めぐる,"この学院広いから……！
+迷っちゃうのもしょうがないよ！","Akademi ini luas, soalnya……!
+Tersesat pun apa boleh buat!"
+0000000000000,主人公,"ああ……でも、初日からこれだと
+この先が思いやられるな……","Ya…… tapi, kalau hari pertama begini
+aku khawatir soal ke depan……"
+4901011010050,めぐる,"初日……？
+それって……","Hari pertama……?
+Itu artinya……"
+0000000000000,主人公,"そうか
+自己紹介がまだだったね","Benar juga
+Aku belum memperkenalkan diri, ya"
+0000000000000,主人公,"今日から２８３女学院のカウンセラーとして赴任したんだ
+これからよろしくな","Mulai hari ini aku ditugaskan sebagai konselor Akademi Putri 283
+Mohon bantuannya mulai sekarang"
+4901011010060,めぐる,えっ、カウンセラーの先生……！？,"Eh, guru konselor……!?"
+0000000000000,主人公,ああ、よかったら気軽に訪ねてくれ,"Ya, kalau mau, datang saja dengan santai"
+4901011010070,めぐる,"う、うん……
+遊びに行くね……！","I-iya……
+aku akan main ke sana……!"
+4901011010080,めぐる,……じゃあ、あとはこの道をまっすぐ行けば\nカウンセラー室がある校舎だから……！,"……Kalau begitu, sisanya kalau lurus di jalan ini\nada gedung tempat ruang konselor, jadi……!"
+0000000000000,主人公,え？　あ、ああ、助かったよ！\nよければ名前を教えてくれないかな？,"Eh? Ah, ya, sangat terbantu!\nKalau boleh, maukah memberitahu namamu?"
+4901011010090,めぐる,高等部１年、八宮めぐるだよ,"Kelas 1 tingkat atas, Hachimiya Meguru"
+0000000000000,主人公,めぐるさんか……今日はありがとう\nまた今度、お礼をさせてほしい,"Meguru-san, ya…… makasih hari ini\nLain kali, biarkan aku berterima kasih"
+4901011010100,めぐる,ちょっと道案内しただけだからいいよ……！\nじゃあ、わたし行くね……！,"Aku hanya menunjukkan jalan sebentar, jadi tidak apa-apa……!\nKalau begitu, aku pergi……!"
+4901011010110,めぐる,……先生！,……Guru!
+0000000000000,主人公,ん……？\nどうかしたか？,Ng……?\nAda apa?
+4901011010120,めぐる,その……\n……気を付けて──！,Itu……\n……hati-hati──!
+0000000000000,主人公,（……？　迷子にならないようにってことかな……？）,"(……? Maksudnya agar tidak tersesat, ya……?)"
+0000000000000,主人公,とにかく、カウンセラー室へ行こう,"Pokoknya, ayo ke ruang konselor"
+0000000000000,主人公,（……カウンセラー室は……あった！　ここだな）,"(……Ruang konselor…… ada! Di sini, ya)"
+4901011010440,はづき,……あ、先生\nおはようございます～,"……Ah, Guru\nSelamat pagi～"
+4901011010450,はづき,私、教師の七草はづきといいます\nこれからよろしくお願いしますね♪,"Saya guru Nanakusa Hazuki\nMohon bantuannya mulai sekarang, ya♪"
+0000000000000,主人公,はい、よろしくお願いします！,"Iya, mohon bantuannya!"
+4901011010460,はづき,先生の到着が遅いので心配していたんですよ～,"Kedatangan Anda terlambat, jadi saya khawatir, lho～"
+0000000000000,主人公,すみません……\n少し、道に迷ってしまって……,Maaf……\nsaya sedikit tersesat……
+4901011010470,はづき,ああ～、まだ資料をお渡ししてなかったですもんね……\n大丈夫でしたか？,"Ah～, saya belum menyerahkan materinya, ya……\nApakah Anda baik-baik saja?"
+0000000000000,主人公,ええ、生徒に道を教えてもらいまして……！,"Iya, saya ditunjukkan jalan oleh murid……!"
+4901011010480,はづき,わぁ……\nもう生徒のみなさんと仲良くなれたんですね♪,"Wah……\nAnda sudah bisa akrab dengan para murid, ya♪"
+0000000000000,主人公,ああ、いえいえ……ほんの少し話しただけです,"Ah, tidak, tidak…… kami hanya bicara sedikit"
+4901011010490,はづき,それでもすごいですよ～\nこれから、もっと色々なお話をしてあげてください,"Meski begitu hebat, lho～\nMulai sekarang, tolong ajak mereka bicara lebih banyak lagi"
+0000000000000,主人公,……はい！,……Iya!
+4901011010500,はづき,それじゃあ、さっそくですが\nこれからのお仕事について説明させてもらいますね,"Kalau begitu, langsung saja\nsaya akan menjelaskan pekerjaan Anda mulai sekarang, ya"
+0000000000000,主人公,お願いします！,Mohon bantuannya!
+4901011010130,結華,わぁっ……！？,Wah……!?
+0000000000000,主人公,……え？,……Eh?
+4901011010140,結華,"ビックリしたー……
+お兄さん、元気いいね？","Kaget aku……
+Kakak, semangat sekali, ya?"
+0000000000000,主人公,"す、すまない、まさか人がいるとは思ってなくて……
+大丈夫だったか？","Ma-maaf, aku tidak menyangka ada orang……
+kamu tidak apa-apa?"
+4901011010150,結華,あはは、ちょっと驚いただけだから平気平気！,"Ahaha, aku hanya sedikit terkejut, jadi tidak apa-apa, tidak apa-apa!"
+0000000000000,主人公,"そうか……さっきから生徒を
+怖がらせてばかりだ……反省するよ","Begitu, ya…… sejak tadi aku hanya
+menakuti murid…… aku akan introspeksi"
+4901011010160,結華,──……もしかして、新しい先生？,"──……Jangan-jangan, guru baru?"
+0000000000000,主人公,ああ、今日からこの学院のカウンセラーとして\nお世話になるよ,"Ya, mulai hari ini sebagai konselor akademi ini\naku akan dibantu di sini"
+4901011010170,結華,やっぱり！\n先生って感じの雰囲気出てるもん,"Memang benar!\nAura seperti gurunya terasa, sih"
+4901011010180,結華,これからよろしくねー、先生。三峰結華でーす,"Mohon bantuannya mulai sekarang, Guru. Mitsumine Yuika"
+0000000000000,主人公,…………ああ！\nこちらこそどうぞよろしく,…………Ya!\nAku juga mohon bantuannya
+4901011010190,結華,……ん？　どうかした？,……Ng? Ada apa?
+0000000000000,主人公,いや……なんというか結華さんは、\n他の生徒みたいに怖がったりしないんだなと思って,"Tidak…… entah bagaimana Yuika-san\ntidak takut seperti murid lain, pikirku"
+4901011010200,結華,……あー、そういうことか,"……Ah, begitu maksudnya"
+4901011010210,結華,この学院は女の子ばっかりだからね,"Akademi ini hanya anak perempuan, soalnya"
+4901011010220,結華,男の先生なんて珍しいから、きっと戸惑ってるんだよ,"Guru laki-laki itu langka, jadi mereka pasti bingung"
+0000000000000,主人公,そうだといいんだが……,Semoga begitu……
+4901011010230,結華,そうに決まってるって！\nこの三峰が言うんだから、間違いない！,"Pasti begitu!\nKarena Mitsumine ini yang bilang, tidak salah!"
+0000000000000,主人公,結華さん……ありがとう,Yuika-san…… makasih
+0000000000000,主人公,しまった……！\nそろそろ行かないと……,Gawat……!\nSudah waktunya pergi……
+4901011010240,結華,赴任早々、忙しいねぇ\n頑張って！,"Baru ditugaskan sudah sibuk, ya\nSemangat!"
+0000000000000,主人公,ありがとう！\n今度、ゆっくり話そう！,"Makasih!\nLain kali, ayo bicara santai!"
+4901011010250,結華,あはは、おっけー\nカウンセラー室、遊びに行くね！,"Ahaha, oke\nAku akan main ke ruang konselor, ya!"
+0000000000000,主人公,ああ、いつでも待ってるよ！,"Ya, kutunggu kapan saja!"
+0000000000000,主人公,（少し落ち込んでいたのが嘘みたいに晴れやかだ……\n本当にいい子だったな……）,(Perasaan murungku cerah seperti bohong……\ndia benar-benar anak baik……)
+0000000000000,主人公,よし！\nこれから、頑張っていくぞ！,"Baik!\nMulai sekarang, aku akan berusaha!"
+0000000000000,主人公,（……カウンセラー室は……あった！　ここだな）,"(……Ruang konselor…… ada! Di sini, ya)"
+4901011010440,はづき,……あ、先生\nおはようございます～,"……Ah, Guru\nSelamat pagi～"
+4901011010450,はづき,私、教師の七草はづきといいます\nこれからよろしくお願いしますね♪,"Saya guru Nanakusa Hazuki\nMohon bantuannya mulai sekarang, ya♪"
+0000000000000,主人公,はい、よろしくお願いします！,"Iya, mohon bantuannya!"
+4901011010460,はづき,先生の到着が遅いので心配していたんですよ～,"Kedatangan Anda terlambat, jadi saya khawatir, lho～"
+0000000000000,主人公,すみません……\n少し、道に迷ってしまって……,Maaf……\nsaya sedikit tersesat……
+4901011010470,はづき,ああ～、まだ資料をお渡ししてなかったですもんね……\n大丈夫でしたか？,"Ah～, saya belum menyerahkan materinya, ya……\nApakah Anda baik-baik saja?"
+0000000000000,主人公,ええ、生徒に道を教えてもらいまして……！,"Iya, saya ditunjukkan jalan oleh murid……!"
+4901011010480,はづき,わぁ……\nもう生徒のみなさんと仲良くなれたんですね♪,"Wah……\nAnda sudah bisa akrab dengan para murid, ya♪"
+0000000000000,主人公,ああ、いえいえ……ほんの少し話しただけです,"Ah, tidak, tidak…… kami hanya bicara sedikit"
+4901011010490,はづき,それでもすごいですよ～\nこれから、もっと色々なお話をしてあげてください,"Meski begitu hebat, lho～\nMulai sekarang, tolong ajak mereka bicara lebih banyak lagi"
+0000000000000,主人公,……はい！,……Iya!
+4901011010500,はづき,それじゃあ、さっそくですが\nこれからのお仕事について説明させてもらいますね,"Kalau begitu, langsung saja\nsaya akan menjelaskan pekerjaan Anda mulai sekarang, ya"
+0000000000000,主人公,お願いします！,Mohon bantuannya!
+0000000000000,主人公,（特に不審な様子はなかったと思うんだが……多分……）,(Kurasa tidak ada keadaan mencurigakan khusus…… mungkin……)
+4901011010260,冬優子,ちょっと……,Sebentar……
+0000000000000,主人公,え？,Eh?
+4901011010270,冬優子,……邪魔なんだけど,"……Kamu menghalangi, sih"
+0000000000000,主人公,あ、ああ！　すまない\nちょっとぼーっとして……どうぞ,"Ah, ya! Maaf\nAku sedikit bengong…… silakan"
+4901011010280,冬優子,ふーん,Hmm
+4901011010290,冬優子,……あんた、何者？,……Kamu siapa?
+0000000000000,主人公,スクールカウンセラーだよ\n今日、赴任してきたばかりなんだ、どうぞよろし──,"Konselor sekolah, lho\nHari ini aku baru ditugaskan, mohon bantu──"
+4901011010300,冬優子,ああ、どおりで\nみんなが不安そうにしているわけだわ……,"Ah, pantas saja\nsemua orang terlihat cemas……"
+0000000000000,主人公,……あの、すまない。それって……？\n何か知っていたら教えてもらえないかな,"……Um, maaf. Itu maksudnya……?\nKalau tahu sesuatu, maukah memberitahuku?"
+4901011010310,冬優子,あんた、何も知らないのね……,"Kamu tidak tahu apa-apa, ya……"
+0000000000000,主人公,ええと……,Um……
+4901011010320,冬優子,……はぁ\nしょうがないわね……,"……Haa\nApa boleh buat, ya……"
+4901011010330,冬優子,いい？\n一度しか言わないから、よく聞くのよ,"Dengar, ya?\nAku hanya bilang sekali, jadi dengarkan baik-baik"
+4901011010340,冬優子,この学院には、\n大事なルールがふたつあるの,"Di akademi ini,\nada dua aturan penting"
+4901011010350,冬優子,ひとつめは、男性教諭に不用意に近づかないこと\nふたつめは、終業式が終わるまで敷地の外に出ないこと,"Pertama, jangan mendekati guru laki-laki tanpa pertimbangan\nKedua, jangan keluar lahan sampai upacara penutupan selesai"
+0000000000000,主人公,そ、そんなルールがあったのか……,"A-aturan seperti itu ada, ya……"
+4901011010360,冬優子,学院の規則じゃないけどね\n生徒たちの間でずっと守られてきたルール,"Bukan peraturan akademi, sih\nAturan yang selalu dijaga di antara murid"
+4901011010370,冬優子,天下のお嬢様学院の生徒として、\n清く正しくってことでしょ,"Sebagai murid akademi putri ternama,\nbersih dan benar, begitu, kan"
+0000000000000,主人公,なるほど……,Begitu……
+4901011010380,冬優子,わかったら、\nあんまり生徒に話しかけるんじゃないわよ,"Kalau paham,\njangan terlalu menyapa murid, ya"
+0000000000000,主人公,ああ、できる限りそうさせてもらうよ,"Ya, sebisa mungkin akan kulakukan begitu"
+4901011010390,冬優子,それじゃあ、授業が始まるし\nふゆはもう行くわ,"Kalau begitu, pelajaran akan mulai dan\nFuyu pergi dulu, ya"
+0000000000000,主人公,あ、すまない！\nもうひとつだけ……！,"Ah, maaf!\nSatu lagi saja……!"
+4901011010400,冬優子,何よ……まだ何か用があるの？,Apa…… masih ada keperluan?
+0000000000000,主人公,カウンセラー室に行きたいんだけど、\n場所がわからなくて……,"Aku ingin pergi ke ruang konselor, tapi\ntidak tahu tempatnya……"
+4901011010410,冬優子,……はぁ\n中央広場を左に曲がって、階段を上ったらすぐよ,"……Haa\nBelok kiri di alun-alun pusat, naik tangga, langsung sampai, lho"
+0000000000000,主人公,ありがとう！\n本当に助かったよ……えっと……,Makasih!\nBenar-benar terbantu…… um……
+4901011010420,冬優子,…………冬優子\n黛冬優子よ,"…………Fuyuko\nMayuzumi Fuyuko, lho"
+0000000000000,主人公,冬優子さん……ありがとう\nこれからよろしく……！,Fuyuko-san…… makasih\nMohon bantuannya mulai sekarang……!
+4901011010430,冬優子,……,……
+0000000000000,主人公,（冬優子さん……色々とお世話になってしまったな）,(Fuyuko-san…… aku sangat dibantu berbagai hal)
+0000000000000,主人公,（……カウンセラー室は……あった！　ここだな）,"(……Ruang konselor…… ada! Di sini, ya)"
+4901011010440,はづき,……あ、先生\nおはようございます～,"……Ah, Guru\nSelamat pagi～"
+4901011010450,はづき,私、教師の七草はづきといいます\nこれからよろしくお願いしますね♪,"Saya guru Nanakusa Hazuki\nMohon bantuannya mulai sekarang, ya♪"
+0000000000000,主人公,はい、よろしくお願いします！,"Iya, mohon bantuannya!"
+4901011010460,はづき,先生の到着が遅いので心配していたんですよ～,"Kedatangan Anda terlambat, jadi saya khawatir, lho～"
+0000000000000,主人公,すみません……\n少し、道に迷ってしまって……,Maaf……\nsaya sedikit tersesat……
+4901011010470,はづき,ああ～、まだ資料をお渡ししてなかったですもんね……\n大丈夫でしたか？,"Ah～, saya belum menyerahkan materinya, ya……\nApakah Anda baik-baik saja?"
+0000000000000,主人公,ええ、生徒に道を教えてもらいまして……！,"Iya, saya ditunjukkan jalan oleh murid……!"
+4901011010480,はづき,わぁ……\nもう生徒のみなさんと仲良くなれたんですね♪,"Wah……\nAnda sudah bisa akrab dengan para murid, ya♪"
+0000000000000,主人公,ああ、いえいえ……ほんの少し話しただけです,"Ah, tidak, tidak…… kami hanya bicara sedikit"
+4901011010490,はづき,それでもすごいですよ～\nこれから、もっと色々なお話をしてあげてください,"Meski begitu hebat, lho～\nMulai sekarang, tolong ajak mereka bicara lebih banyak lagi"
+0000000000000,主人公,……はい！,……Iya!
+4901011010500,はづき,それじゃあ、さっそくですが\nこれからのお仕事について説明させてもらいますね,"Kalau begitu, langsung saja\nsaya akan menjelaskan pekerjaan Anda mulai sekarang, ya"
+0000000000000,主人公,お願いします！,Mohon bantuannya!
+info,special_communications/490101101.json,
+Translator,,

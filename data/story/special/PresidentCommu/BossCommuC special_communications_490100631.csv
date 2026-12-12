@@ -1,0 +1,31 @@
+id,name,text,trans
+4901006030010,社長,"ほう
+アイドルを導くべき立場のお前が、か？","Oh
+Kamu yang seharusnya membimbing idol, begitu?"
+0000000000000,プロデューサー,"はい……
+みんなと話していると気付かされることが多くて","Iya……
+saat bicara dengan semua orang, banyak hal yang kusadari"
+0000000000000,プロデューサー,まだまだ勉強することばかりの毎日です,Setiap hari masih penuh hal yang harus kupelajari
+4901006030020,社長,"それは恥ずべきことではない
+アイドルたちが切磋琢磨して成長していくように","Itu bukan hal memalukan
+Seperti idol saling bersaing dan tumbuh"
+4901006030030,社長,"お前とアイドルも互いに刺激しあい、
+共に成長していけばいい","kamu dan idol juga saling memberi rangsangan,
+dan tumbuh bersama saja"
+0000000000000,プロデューサー,"……はい！
+ありがとうございます！","……Iya!
+Terima kasih!"
+4901006030040,社長,"…それでは次の質問だ
+お前の将来像を教えてくれ","…Kalau begitu pertanyaan berikutnya
+Beritahu gambaran masa depanmu"
+select,,"理想のプロデューサーを
+目指します","Mengincar produser
+yang ideal"
+select,,"このまま
+プロデュースを続けます","Terus memproduseri
+seperti ini"
+select,,"忙しくて、
+つい後回しに……","Sibuk, jadi
+tanpa sadar kutunda……"
+info,special_communications/490100631.json,
+Translator,,

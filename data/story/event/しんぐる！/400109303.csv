@@ -1,0 +1,171 @@
+id,name,text,trans
+4001093030010,甜花,……,……
+0000000000000,off,『甜花さん、材料とにらめっこ中』,『Tenka-san sedang bertatapan dengan bahan』
+4001093030020,甜花,"これ……使って……
+自分で作る……？","Memakai ini……
+buat sendiri……？"
+0000000000000,off,『正解です』,『Benar』
+4001093030030,甜花,"あぅ……
+じゃあ……簡単じゃない……","Au……
+Kalau begitu…… tidak mudah……"
+4001093030040,甜花,どうしよ……,Bagaimana ini……
+4001093030050,甜花,……,……
+4001093030060,甜花,や、やってみよー……！,Co-coba yuk……！
+4001093030070,甜花,麺、茹でて……,Rebus mi……
+4001093030080,甜花,……,……
+4001093030090,甜花,"まず……
+お鍋に、水……！","Pertama……
+air ke panci……！"
+0000000000000,off,『５分後』,『5 menit kemudian』
+4001093030100,甜花,"えと……
+水、ぐつぐつしたから……","Eh……
+Airnya menggelembung, jadi……"
+4001093030110,甜花,"……めんつゆの色……
+……お醤油、入れてみよ……","……Warna mentsuyu……
+……Masukkan kecap asin yuk……"
+4001093030120,甜花,あ……色、それっぽいかも……,Ah…… warnanya seperti itu mungkin……
+4001093030130,甜花,……,……
+4001093030140,甜花,お醤油、すごい……薄くなったやつ……,Kecap asinnya hebat…… jadi sangat encer……
+0000000000000,ナレーション,第３問！,Pertanyaan ke-3!
+0000000000000,ナレーション,甜花さんは、このあとどうするでしょう？,Tenka-san setelah ini akan melakukan apa?
+0000000000000,off,"【１番】再び点火する　【２番】そのまま食べる
+【３番】色々混ぜる　【４番】作り直す","【No. 1】Menyalakan api lagi 【No. 2】Makan begitu saja
+【No. 3】Mencampur berbagai hal 【No. 4】Membuat ulang"
+0000000000000,off,『答え』,『Jawabannya』
+4001093030150,甜花,……お醤油、足りない……？,……Kecap asinnya kurang……？
+4001093030160,甜花,"……
+なんか、しょっぱいだけ……","……
+Entah kenapa hanya asin……"
+4001093030170,甜花,"なんでだろ……
+……あ、この……料理酒とみりんも、使う……？","Kenapa ya……
+……Ah, sake masak dan mirin ini juga dipakai……？"
+4001093030180,甜花,"えと……どのくらい……？
+……わかんないから、入れてみよ……","Eh…… seberapa banyak……？
+……Tidak tahu, jadi masukkan yuk……"
+0000000000000,off,【３番】色々混ぜる、でした,【No. 3】Mencampur berbagai hal.
+4001093030190,甜花,"……
+あんま、美味しくない……","……
+Tidak begitu enak……"
+4001093030200,甜花,"あ……まだ、昆布……
+使ってない……","Ah…… kombu……
+belum dipakai……"
+4001093030210,甜花,昆布……いってらっしゃい……,Kombu…… selamat jalan……
+0000000000000,off,『甜花さん、正解に近づきつつあり』,『Tenka-san mendekati jawaban benar』
+4001093030220,甜花,"……！
+ちょっと、美味しくなった……かも……！","……！
+Sedikit jadi enak…… mungkin……！"
+4001093030230,甜花,これで……完成、です……！,Dengan ini…… selesai……！
+0000000000000,off,『よくできました』,『Bagus sekali』
+4001093030240,甜花,にへへ……,Nihehe……
+4001093030250,甘奈,"甜花ちゃん……！
+頑張ったの、えらかったよ！","Tenka-chan……！
+Kau berjuang, hebat lho!"
+4001093030260,甜花,うん……,Iya……
+0000000000000,プロデューサー,"結局めんつゆも作ることができたし
+いい経験になったかもな","Akhirnya mentsuyu juga bisa dibuat,
+jadi pengalaman bagus mungkin ya."
+4001093030270,千雪,"試行錯誤して作ったものって
+忘れないですもんね","Hal yang dibuat dengan coba-coba
+tidak terlupakan ya."
+4001093030280,甜花,"にへへ……
+めんつゆはもう、お任せ……","Nihehe……
+Mentsuyu serahkan padaku……"
+4001093030290,甜花,"ちゃんと、作り方も調べた……
+から……","Cara membuatnya juga sudah kucari……
+jadi……"
+4001093030300,甜花,"今度は……ちゃんと、美味しいの……
+できそう……","Berikutnya…… bisa membuat yang benar-benar enak……
+sepertinya……"
+4001093030310,甘奈,"お願いします！
+めんつゆマスター！","Mohon bantuannya!
+Master mentsuyu!"
+4001093030320,甜花,にへへ……,Nihehe……
+4001093030330,千雪,……？,……？
+4001093030340,千雪,封筒をもらいました,Aku menerima amplop.
+4001093030350,千雪,『指令書』って書いてあります,Tertulis 『Surat perintah』.
+0000000000000,off,"『※これには、番組から
+出演者への指示が入ってます』","『※Ini berisi instruksi dari acara
+kepada penampil』"
+4001093030360,千雪,ふふっ、何が書いてあるんでしょう,"Fufu, apa yang tertulis ya?"
+4001093030370,千雪,"『ひとり暮らしをしていた時のエピソード
+何かあれば話してください』","『Episode saat hidup sendiri
+kalau ada ceritakan』"
+4001093030380,千雪,──とのことです,──Katanya.
+4001093030390,千雪,ちょっと、考えますね,Sebentar kupikirkan ya.
+4001093030400,千雪,あまり、面白い話はないんですけど……,"Tidak ada cerita menarik sih, tapi……"
+0000000000000,ナレーション,第４問！,Pertanyaan ke-4!
+0000000000000,ナレーション,"ひとり暮らしを始めた頃の千雪さんは
+どんな感じでしたでしょうか","Chiyuki-san saat mulai hidup sendiri
+seperti apa?"
+0000000000000,off,"【１番】最初から完ぺきだった　【２番】ダメダメだった
+【３番】適当だった　【４番】人並みな感じだった","【No. 1】Sempurna sejak awal 【No. 2】Payah
+【No. 3】Sembarangan 【No. 4】Seperti orang biasa"
+0000000000000,off,『答え』,『Jawabannya』
+0000000000000,ナレーション,"ここからは、ご本人出演による
+再現映像でお届けします","Dari sini kami sampaikan video reka ulang
+oleh orangnya sendiri."
+4001093030410,千雪,ただいま,Aku pulang.
+4001093030420,千雪,……って、誰もいないんだった,"……Eh, tidak ada siapa-siapa ya."
+4001093030430,千雪,"（じゃがいも、にんじん、たまねぎ
+バラ肉、それから……）","（Kentang, wortel, bawang bombai
+daging iga, lalu……）"
+4001093030440,千雪,カレーの素,Bumbu kari.
+4001093030450,千雪,これで作っちゃおう,Buat dengan ini yuk.
+4001093030460,千雪,いざ作ってみると、結構な量になるなぁ,"Saat benar-benar membuat, jumlahnya cukup banyak ya."
+4001093030470,千雪,"（当たり前だけど、誰もいないから
+ひとりで食べきるとなると）","（Tentu saja karena tidak ada siapa-siapa
+kalau menghabiskan sendiri）"
+4001093030480,千雪,３日はカレーかな,3 hari kari ya.
+4001093030490,千雪,"（カレーうどんにしたりして
+なるべく飽きないようにすればいいよね）","（Dibuat kari udon
+supaya sebisa mungkin tidak bosan ya）"
+4001093030500,千雪,よし、先に洗い物を──,"Baik, cuci piring dulu──"
+4001093030510,千雪,あ……,Ah……
+4001093030520,千雪,"（スポンジと洗剤、さっき買ってくるの
+忘れちゃった）","（Spons dan deterjen tadi lupa
+kubeli）"
+4001093030530,千雪,食べたら、買いに行かなくちゃ……,Setelah makan harus pergi membeli……
+4001093030540,千雪,っていう感じでした,Begitulah rasanya.
+0000000000000,off,【４番】人並みな感じだった、でした,【No. 4】Seperti orang biasa.
+0000000000000,プロデューサー,"『ちょっと意外な感じ　#ソロスト』
+『人並みな千雪さん、なんかいいな　#ソロスト』","『Sedikit mengejutkan #SoloStory』
+『Chiyuki-san yang seperti orang biasa, entah kenapa bagus #SoloStory』"
+0000000000000,プロデューサー,みんな、あんまりイメージできないみたいだな,Semuanya sepertinya tidak begitu bisa membayangkan ya.
+4001093030550,甘奈,"確かに、アイドルとしての
+千雪さんしか知らないと、そうなるかも","Memang kalau hanya tahu Chiyuki-san
+sebagai idol, jadi begitu mungkin."
+4001093030560,千雪,そうかなぁ……,Begitu ya……
+0000000000000,プロデューサー,『その頃の話、もっと知りたい　#ソロスト』,『Cerita masa itu ingin tahu lebih banyak #SoloStory』
+0000000000000,プロデューサー,"『千雪さんのひとり暮らしエピソードとか
+いくらあってもいい　#ソロスト』","『Episode hidup sendiri Chiyuki-san
+sebanyak apa pun boleh #SoloStory』"
+0000000000000,プロデューサー,需要、かなりある感じだな,Permintaannya cukup banyak ya.
+4001093030570,千雪,"面白味のない話なら
+まだまだ出せるんですけど……","Kalau cerita tidak menarik
+masih banyak bisa kuceritakan sih……"
+4001093030580,千雪,"シーツに洗濯ばさみを付けるのを忘れて
+風で飛ばされちゃった話とか","Cerita lupa memasang jepitan cucian di seprai
+lalu tertiup angin,"
+4001093030590,千雪,"スーパーの割引シールが貼られる時間を
+ちゃんとメモして覚えていたり","mencatat dan mengingat waktu stiker diskon supermarket
+ditempel dengan benar,"
+4001093030600,千雪,"面白そうだと思って怖い映画を見たら
+眠れなくなってしまった、とか……","menonton film seram karena terlihat menarik
+lalu tidak bisa tidur, atau……"
+4001093030610,甜花,いっぱい、ある……,Banyak ya……
+4001093030620,千雪,"でも、どの話もオチがないの
+テレビ向きじゃないなぁって","Tapi semua cerita tidak ada punchline-nya.
+Tidak cocok untuk TV ya, pikirku."
+0000000000000,プロデューサー,ファンなら、それでも聞きたそうな話ではありそうだな,"Kalau penggemar, sepertinya tetap ingin mendengar cerita itu ya."
+0000000000000,プロデューサー,"ただ、さっき言った通り
+千雪は適当に伝えるの、好きじゃないもんな","Hanya saja seperti tadi,
+Chiyuki tidak suka menyampaikan sembarangan kan?"
+4001093030630,千雪,"そうですね
+いろいろと考えてしまって……","Benar.
+Aku memikirkan berbagai hal……"
+4001093030640,甘奈,"面白い話をするのって
+本当に難しいね……！","Menceritakan hal menarik itu
+benar-benar sulit ya……！"
+4001093030650,甜花,うん……,Iya……
+info,game_event_communications/400109303.json,
+translator,kotonekotoP,

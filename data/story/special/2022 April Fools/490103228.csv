@@ -1,0 +1,49 @@
+id,name,text,trans
+0000000000000,弟子,"……犯人は真っ先に『Ａ』の居室にたどり着きました
+そして、エコバッグに詰めたペットボトルで殴殺し……","……Pelaku paling dulu tiba di kamar 'A'
+Lalu memukulnya sampai mati dengan botol plastik yang dimasukkan ke tas belanja ramah lingkungan……"
+0000000000000,弟子,"ファイルと解毒剤、
+それに『Ａ』の部屋の鍵を手に入れた","Dia mendapatkan berkas dan penawar racun,
+serta kunci kamar 'A'"
+0000000000000,弟子,"それから、部屋を出ようとして……
+困ったんだと思います","Lalu, saat hendak keluar kamar……
+dia kesulitan, saya rasa"
+4901032280010,樹里,"もしかして、
+アタシがカメラを置き忘れたから……？","Jangan-jangan,
+karena aku lupa meletakkan kamera……?"
+0000000000000,弟子,多分、そうなのではないかと,Mungkin memang begitu
+0000000000000,弟子,"西城さんは一人でいたわけではないですよね、
+その時間、アリバイが証明されているわけですから","Saijo-san tidak sendirian, kan,
+pada jam itu alibinya terbukti"
+4901032280020,樹里,"ああ、凛世と智代子と一緒に、本棟の方を探ってた
+カメラをどこかに置き忘れた、って言った覚えもある……","Iya, aku menyelidiki gedung utama bersama Rinze dan Chiyoko
+Aku juga ingat pernah bilang lupa meletakkan kamera di suatu tempat……"
+0000000000000,弟子,"なるほど……
+犯人はそれを室内から聞いたのでしょう","Begitu……
+Pelaku pasti mendengarnya dari dalam kamar"
+0000000000000,弟子,そして──,Dan──
+0000000000000,弟子,"誰もいないことを見計らってドアから出るのは難しい、
+そう思ったんでしょう","Dia pasti berpikir sulit keluar lewat pintu
+sambil menunggu saat tidak ada orang"
+0000000000000,弟子,だから、天窓から脱出することを選んだんです,"Karena itu, dia memilih melarikan diri lewat jendela atap"
+4901032280030,真乃,天窓から……,Lewat jendela atap……
+4901032280040,円香,"なるほど
+詳しくお聞かせください","Begitu
+Tolong ceritakan detailnya"
+4901032280050,円香,一応、現場の様子をおさらいすると,"Sebagai peninjauan keadaan lokasi,"
+4901032280060,円香,"天窓の外にロープをかけられるような場所はなく、
+部屋のオブジェも足場にはできない──","di luar jendela atap tidak ada tempat untuk mengaitkan tali,
+objek pajangan kamar juga tidak bisa dijadikan pijakan──"
+4901032280070,めぐる,うん……,Iya……
+4901032280080,めぐる,"オブジェを支える棒に足を掛けたら、
+飾ってあるCDやレコードが外れちゃう","Kalau menginjak batang penopang objek pajangannya,
+CD dan piringan hitam yang dipajang akan lepas"
+0000000000000,弟子,"おふたりの仰るとおり、
+確かにオブジェ自体を足場にすることはできませんが……","Seperti kata kalian berdua,
+memang objek pajangannya sendiri tidak bisa dijadikan pijakan, tapi……"
+0000000000000,弟子,"犯人はあるものを使い、
+天窓に続く道を築くことができました","pelaku memakai sesuatu dan
+bisa membangun jalan menuju jendela atap"
+0000000000000,弟子,それは──,Itu adalah──
+info,special_communications/490103228.json,
+Translator,OrangeKabocha,

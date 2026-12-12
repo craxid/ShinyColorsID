@@ -1,0 +1,16 @@
+id,name,text,trans
+4901006040010,社長,アイドルが頼りになるのは良いことだが……,"Idol bisa diandalkan itu hal baik, tapi……"
+4901006040020,社長,"頼ってばかりでは困るぞ
+お前にはアイドルを導いてもらわねばならんからな","Kalau hanya mengandalkan mereka, repot, lho
+Kamu harus membimbing idol, soalnya"
+0000000000000,プロデューサー,は、はい、気を付けます,"Ba-baik, akan saya perhatikan"
+4901006040030,社長,"ああ、わかればいい
+次は、お前の強みを教えてくれ","Ya, kalau paham bagus
+Berikutnya, beritahu kekuatanmu"
+select,,仕事のスピードです,Kecepatan kerja
+select,,"アイドルに
+向き合う気持ち","Perasaan menghadapi
+idol"
+select,,ユーモアです,Humor
+info,special_communications/490100641.json,
+Translator,,

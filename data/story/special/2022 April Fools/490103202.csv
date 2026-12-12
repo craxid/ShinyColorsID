@@ -1,0 +1,113 @@
+id,name,text,trans
+0000000000000,off,20XX年 XX月 XX日 15:00,20XX XX bulan XX hari 15:00
+0000000000000,弟子,みなさん、ようこそおいでくださいました,"Semua, selamat datang"
+0000000000000,弟子,"本日よりしばらく、みなさんのお世話をさせていただく
+『Ａ』の弟子をしているものです","Mulai hari ini sebentar, mengurus semua
+murid ""A"" saya"
+4901032020010,めぐる,あーーーっ！,Aaaa!
+4901032020020,めぐる,『Ａ』が弟子を取ったって話、聞いたことある！,"""A"" ambil murid cerita, pernah dengar!"
+4901032020030,めぐる,"そっか、それがあなたなんだ！
+わたしは八宮めぐるです、よろしくお願いします！","Begitu ya, itu kamu ya!
+Aku Hachimiya Meguru, tolong ya!"
+4901032020040,灯織,八宮さんは耳が早いんですね,Hachimiya-san telinga cepat ya
+4901032020050,灯織,弟子がいるなんて話、初めて聞きました,"Ada murid cerita, pertama dengar"
+4901032020060,灯織,"まぁ、私が『死神』だから、
+情報提供してもらえないだけなのかもしれないけど……","Yah, aku ""Shinigami"" jadi,
+mungkin cuma nggak diberi info sih……"
+0000000000000,弟子,"ははは……
+よろしくお願いします","Hahaha……
+Tolong ya"
+0000000000000,弟子,"早速ですが……今回、武器の類、火気の持ち込みは
+不可とさせていただきます","Langsung sih…… kali ini, senjata sejenis, api bawa masuk
+nggak boleh ya"
+0000000000000,弟子,"そのようなものをお持ちの方は、
+こちらにあります箱にお入れください","Orang punya seperti itu,
+masukkan kotak di sini ya"
+0000000000000,弟子,"隠して持ち込んでいた場合は失格とさせていただきます
+箱の中身はお帰りの際にお返しいたします","Kalau sembunyi bawa masuk diskualifikasi
+Isi kotak saat pulang dikembalikan"
+4901032020070,円香,"……とりあえず、従いましょう
+あなたを信用したわけではありませんが","……Pokoknya, ikuti yuk
+Bukan percaya kamu sih"
+4901032020080,円香,"ま、名高い探偵を集めるのなら、
+疑われるくらいは織り込み済みですよね","Yah, kumpulkan detektif terkenal kalau,
+dicurigai sudah diperhitungkan kan"
+4901032020090,小糸,"わ、わたしも……
+『Ａ』については、気になってたけど……","A-aku juga……
+Soal ""A"", penasaran sih……"
+4901032020100,小糸,う、疑うって何を……？,Me-mencurigai apa……?
+4901032020110,雛菜,"ん～……
+この人がほんとに『Ａ』の弟子なのかってこと？","Hmm~……
+Orang ini benar murid ""A"" nggak gitu?"
+4901032020120,雛菜,嘘かもしれないもんね～,Mungkin bohong kan~
+4901032020130,雛菜,"実は全然関係ない人かもしれないし～
+逆に『Ａ』のこと恨んでる人かも！","Sebenarnya orang nggak terkait sama sekali mungkin~
+Sebaliknya orang benci ""A"" mungkin!"
+0000000000000,弟子,"後ほど『Ａ』本人が
+みなさんにご挨拶する予定ではございますが……","Nanti ""A"" sendiri
+ke semua salam rencana sih……"
+4901032020140,透,んー……,Hmm……
+4901032020150,透,美味しい、紅茶,"Enak, teh hitam"
+4901032020160,冬優子,"──……お弟子さん
+よかったら、クイズに付き合っていただけませんか？","──……Murid-san
+Kalau boleh, mau temani kuis nggak?"
+0000000000000,弟子,クイズ、ですか……？,"Kuis, ya……?"
+4901032020170,冬優子,"はい
+……まぁ、ちょっとしたお遊びです♡","Iya
+……Yah, permainan kecil♡"
+0000000000000,弟子,"……わかりました
+お願いします","……Paham
+Tolong ya"
+4901032020180,冬優子,１日で倍に増える藻を、池に入れました,"Alga berlipat dua dalam 1 hari, masukkan kolam"
+4901032020190,冬優子,"30日で池が藻に覆い尽くされるなら、
+藻が池の半分を占めるのは何日後でしょう？","30 hari kolam tertutup alga kalau,
+alga menempati setengah kolam berapa hari kemudian ya?"
+select,,15日後,15 hari kemudian
+select,,23日後,23 hari kemudian
+select,,29日後,29 hari kemudian
+4901032020200,冬優子,"……
+ハズレです……","……
+Salah……"
+4901032020210,冬優子,藻は、１日で倍に増えるんですよ……？,"Alga, 1 hari berlipat dua lho……?"
+4901032020220,冬優子,残念です……,Sayang ya……
+4901032020230,冬優子,"今の答え方だと、それっぽい数字を言っただけに
+聞こえちゃいます……","Cara jawab sekarang, cuma bilang angka mirip
+terdengar……"
+4901032020240,冬優子,正解です！,Benar!
+4901032020250,冬優子,ちょっと簡単すぎましたね……？,Sedikit terlalu mudah ya……?
+4901032020260,あさひ,"２倍になるのはギリギリの29日……
+あははっ、面白いっすね～！","Berlipat dua mepet 29 hari……
+Ahaha, menarik ya~!"
+4901032020270,あさひ,"そっちの４人は、一緒に来たっすね
+なんでっすか？","4 orang sana, datang bersama ya
+Kenapa ya?"
+4901032020280,円香,"ああ、別に……
+近くに住んでるからってだけ","Aa, nggak……
+Tinggal dekat saja"
+4901032020290,円香,幼馴染と言ってもいいけど,Teman masa kecil boleh dibilang sih
+4901032020300,真乃,幼馴染……,Teman masa kecil……
+4901032020310,真乃,素敵だな……,Indah ya……
+4901032020320,めぐる,"うんうん！
+いいよね、気の置けない相手って感じ！","Iya iya!
+Bagus kan, rasa lawan tanpa sungkan!"
+4901032020330,めぐる,"……あっ、ごめんね急に
+わたし、ここで探偵友達ができたらいいなって思ってて","……Ah, maaf tiba-tiba
+aku, di sini kalau dapat teman detektif bagus pikirku"
+4901032020340,真乃,"ほわ……っ
+探偵友達……っ","Hwa……
+Teman detektif……"
+4901032020350,真乃,"私も……っ
+そういう人ができたら、うれしいです……っ","Aku juga……
+orang seperti itu dapat, senang……"
+4901032020360,真乃,"……あのっ
+櫻木真乃といいます","……Anu
+Sakuragi Mano namaku"
+4901032020370,めぐる,"真乃だね！
+──あっ、名前呼び大丈夫かな？","Mano ya!
+──Ah, panggil nama nggak apa-apa ya?"
+4901032020380,真乃,う、うん……っ,I-iya......
+4901032020390,めぐる,"ありがとう！
+改めてよろしくね、真乃！","Makasih!
+Sekali lagi tolong ya, Mano!"
+info,special_communications/490103202.json,
+Translator,OrangeKabocha,

@@ -1,0 +1,184 @@
+id,name,text,trans
+4001059070010,透,────『名物・和牛そぼろ煮弁当』……,────『Meibutsu Wagyu Soboro-ni Bento』……
+4001059070020,雛菜,『幸盛り・いくら丼弁当』～,『Sachizakari Ikura-don Bento』~
+4001059070030,小糸,"……え、えっと
+『伝統のかに福めし』────","……Eh, etto
+『Dentou no Kani Fukumeshi』────"
+4001059070040,雛菜,プロデューサーはこれでいっか～？,Produser yang ini saja ya~?
+4001059070050,小糸,"『にこにこチキン唐揚げライス』……
+う、うん……","『Nikoniko Chicken Karaage Rice』……
+I-Iya……"
+4001059070060,小糸,円香ちゃんは……？,Madoka-chan bagaimana……?
+4001059070070,円香,とり釜弁当,Tori Kama Bento
+4001059070080,円香,"あと、お茶も買う
+あったかいやつ","Lalu beli teh juga
+Yang hangat"
+4001059070090,雛菜,雛菜お土産も買お～,Hinana beli oleh-oleh juga~
+4001059070100,小糸,ぴぇ……,Pie……
+4001059070110,小糸,ま、まだ行きだよ……！,M-Masih perjalanan pergi lho……!
+0000000000000,プロデューサー,────え、途中下車……？,"────Eh, turun di tengah jalan……?"
+0000000000000,プロデューサー,"まぁ、前乗りするだけだから
+行きならかまわないけど……","Yah, kita cuma datang sehari sebelumnya
+kalau perjalanan pergi nggak apa-apa sih……"
+4001059070120,透,おー,Ohh
+4001059070130,小糸,"あ……！
+で、でもお詫びのお菓子は、買っておくほうがいいよね……","Ah……!
+T-Tapi camilan permintaan maaf sebaiknya dibeli ya……"
+0000000000000,プロデューサー,"────でも何かあったら大変だ
+フェスの前日だし……なるべく俺の引率ありで頼むよ","────Tapi kalau terjadi sesuatu, repot
+Besok festival juga…… sebisa mungkin dengan pengawalanku ya"
+4001059070140,透,え、来るの？,"Eh, kamu ikut?"
+0000000000000,プロデューサー,"え？　送れるところまでは────
+買い物とか……観光か？","Eh?　Sampai tempat yang bisa kuantar────
+Belanja atau…… wisata?"
+0000000000000,プロデューサー,"────おーい
+ぼちぼち乗ってくれー","────Hei
+Ayo segera naik"
+4001059070141,一同,────,────
+0000000000000,off,飛車,Hisha
+0000000000000,off,ひっくり返ると、竜になる駒,Bidak yang kalau dibalik menjadi ryu
+4001059070150,透,────うわ、ダメ？,"────Wah, nggak boleh?"
+0000000000000,水中メガネの旧友,"『うん。会いたくないって
+貸したもの？　もないし、あってもいらないって』","『Iya. Katanya nggak mau ketemu
+Barang pinjaman?　Nggak ada, kalaupun ada nggak butuh katanya』"
+0000000000000,水中メガネの旧友,『お前ら勝手すぎる……とか言ってる』,『Kalian terlalu seenaknya…… katanya』
+4001059070160,透,あー……,Ahh……
+4001059070170,円香,……何？,……Apa?
+4001059070180,透,会いたくないって、なんか,"Katanya nggak mau ketemu, entah ya"
+4001059070190,円香,"……
+だろうね","……
+Sudah kuduga"
+0000000000000,水中メガネの旧友,"『住所はいちおう教えてもいいって言ってたけど……
+どうせ行くことないだろうから。新幹線乗る距離』","『Alamatnya katanya boleh diberitahu sih……
+Toh kalian nggak akan pergi. Jarak naik shinkansen』"
+4001059070200,透,"あー……
+じゃ、いちおう","Ahh……
+Kalau begitu, untuk jaga-jaga"
+0000000000000,水中メガネの旧友,"『うん。メモとかいい？
+────駅から２駅の……』","『Iya. Catat ya?
+────Dari stasiun dua stasiun……』"
+4001059070210,円香,……,……
+4001059070220,小糸,……,……
+0000000000000,off,竜になる,Menjadi ryu
+4001059070230,小糸,"……
+あの駒って……","……
+Bidak itu……"
+4001059070240,小糸,"……！
+あ、あの駒って、そんなに大事なものなんだね……","……!
+B-Bidak itu sepenting itu ya……"
+4001059070250,円香,……,……
+4001059070260,円香,だったら、押し入れの奥で忘れられてないんじゃない,"Kalau begitu, nggak akan terlupakan di dalam lemari, kan"
+4001059070270,小糸,……そ、そっか,……B-Begitu ya
+4001059070280,小糸,"で、でも……
+……郵送とかでも、よさそうなのにね","T-Tapi……
+……Kirim lewat pos juga kayaknya boleh ya"
+4001059070290,円香,ぜんぜん覚えてないの？,Kamu sama sekali nggak ingat?
+4001059070300,小糸,え……？,Eh……?
+0000000000000,透ら,ぎゃー……！,Gyaa……!
+0000000000000,off,"──────っ
+まただ……","──────!
+Kalian lagi……"
+0000000000000,off,来んな……！　将棋クラブの時間だろ……！,"Jangan datang……!　Ini waktu klub shogi, kan……!"
+0000000000000,off,うるさくすんな……！,Jangan berisik……!
+4001059070310,小糸,"……
+えっと、センターで……わたしたちがお邪魔して…………","……
+Eto, di pusat…… kami mengganggu…………"
+4001059070320,円香,"────別に入っちゃいけないとかきまりはないけど
+クラブが優先みたいな雰囲気になってた","────Memang nggak ada aturan nggak boleh masuk sih
+tapi suasananya klub yang diprioritaskan"
+4001059070330,小糸,"う、うん……
+それはなんとなく覚えてる。集中するゲームだもんね……","I-Iya……
+Itu samar-samar kuingat. Permainan yang butuh konsentrasi ya……"
+4001059070340,小糸,"竜王……さん、いつも怒ってたね
+でも、透ちゃんも円香ちゃんもぜんぜん聞かないから……","Ryuou……-san selalu marah ya
+Tapi Toru-chan dan Madoka-chan sama sekali nggak mendengarkan……"
+4001059070350,円香,"……まあ、うちらもしつこかったと思うけど
+それで────","……Yah, kami juga keras kepala sih
+Lalu────"
+0000000000000,off,出てけって、出てけ────！,"Keluar, keluar────!"
+4001059070360,円香,"────
+置いてた雛菜のランドセル、思いきり蹴られた","────
+Tas ransel Hinana yang diletakkan ditendang sekuat tenaga"
+4001059070370,透,……,……
+4001059070380,小糸,"……！
+そ、それはちょっと覚えてる……","……!
+I-Itu sedikit kuingat……"
+0000000000000,off,よそ者も来んな…………！,Orang luar juga jangan datang…………!
+4001059070390,小糸,────そっか、雛菜ちゃん……,"────Begitu, Hinana-chan……"
+4001059070400,円香,"……こっちのほうに越してきたくらいの頃
+蹴られた時は図書室かどっか行ってたと思うけど","……Sekitar waktu dia baru pindah ke sini
+Waktu ditendang, dia sedang ke perpustakaan atau entah ke mana"
+4001059070410,雛菜,……,……
+4001059070420,小糸,"……
+え、と……それで──────","……
+E, to…… lalu──────"
+4001059070430,円香,"────
+それで……","────
+Lalu……"
+4001059070440,透,────てっ,────Aduh
+4001059070450,円香,聞いてるなら自分で説明して,"Kalau kamu mendengarkan, jelaskan sendiri"
+4001059070460,円香,……お弁当のゴミ、捨ててくる,……Aku buang sampah bentonya
+4001059070470,透,え、聞いてた？,"Eh, aku mendengarkan?"
+4001059070480,雛菜,うん～,Iya~
+0000000000000,透の母,心の中にもうあるんだもん,Di dalam hatiku sudah ada
+4001059070490,雛菜,雛菜のランドセルが蹴られてどうしたの～？,"Setelah tas ransel Hinana ditendang, lalu bagaimana~?"
+4001059070500,透,んー……,Hmm……
+4001059070510,透,"捨てた。とびぐるま
+窓から","Kubuang. Tobiguruma
+Dari jendela"
+4001059070520,小糸,ぴぇ……,Pie……
+4001059070530,透,めっ……ちゃ大事にしてたやつ,Yang sangat dia sayangi
+4001059070540,雛菜,"あは～
+復讐してくれたのか～","Aha~
+Kamu membalaskannya ya~"
+4001059070550,透,んー……,Hmm……
+0000000000000,off,ひっくり返ると竜になるやつ,Yang kalau dibalik menjadi ryu
+0000000000000,off,いつも、ポケット入れてたやつ,Yang selalu dia masukkan saku
+4001059070560,透,キレてた。めっちゃ,Dia marah. Banget
+4001059070570,円香,……アイドルの追っかけとか言ってたけど,……Katanya dia mengejar idol sih
+4001059070580,円香,将棋はやめたの？,Dia berhenti shogi?
+4001059070590,透,"聞こえたー？
+やってないの？　将棋","Kamu dengar? 
+Dia nggak main lagi?　Shogi"
+0000000000000,水中メガネの旧友,"『あー、うーん……どうなんだろ
+去年、なんか試験落ちてたから』","『Ahh, hmm…… bagaimana ya
+Tahun lalu dia gagal ujian entah apa』"
+0000000000000,水中メガネの旧友,"『プロになるための────
+プロになるための資格のための試験？　知らねーけど』","『Buat jadi pro────
+Ujian kualifikasi buat jadi pro?　Nggak tahu sih』"
+4001059070600,透,"あー……
+言ってた、めっちゃ","Ahh……
+Dia bilang begitu, sering sekali"
+4001059070610,透,プロになるって,Katanya akan jadi pro
+0000000000000,off,竜になるって,Katanya menjadi ryu
+0000000000000,水中メガネの旧友,"『……中学ん時もすげー練習してたよ
+でも去年の試験の後は聞かないっていうか』","『……Waktu SMP juga dia latihan hebat lho
+Tapi setelah ujian tahun lalu nggak terdengar lagi』"
+0000000000000,水中メガネの旧友,『SNSとかも、ほとんどアイドルの話題』,『SNS-nya juga hampir semuanya topik idol』
+4001059070620,透,……おー,……Ohh
+4001059070630,円香,……,……
+0000000000000,プロデューサー,────あれ、円香？,"────Lho, Madoka?"
+4001059070640,円香,……ゴミを捨てにきただけです,……Saya cuma datang membuang sampah
+0000000000000,プロデューサー,"そうか
+……あ","Begitu ya
+……Ah"
+0000000000000,プロデューサー,"降りる駅、停車時間短いからさ
+アナウンス鳴ったら、みんなデッキに出るように伝えてくれ","Stasiun tempat kita turun waktu berhentinya singkat
+Kalau pengumuman berbunyi, sampaikan ke semuanya keluar ke dek ya"
+4001059070650,円香,はい,Baik
+0000000000000,プロデューサー,────大事な用事なんだな,────Urusan penting ya
+0000000000000,水中メガネの旧友,"『べつにプロになるのがいいことってわけじゃないけど……
+なんだろ。アイドルだのもわりと中途半端っていうか』","『Bukan berarti jadi pro itu hal baik sih……
+Apa ya. Soal idol juga agak setengah-setengah』"
+0000000000000,水中メガネの旧友,『竜とか王とかって感じじゃないよ、今』,『Sekarang rasanya bukan ryu atau raja lho』
+0000000000000,水中メガネの旧友,『あいつ』,『Dia itu』
+4001059070660,円香,……どうでしょう,……Entahlah
+0000000000000,水中メガネの旧友,『まぁ……うるせーよ、って話だけど』,『Yah…… ini cuma cerita berisik sih』
+4001059070670,透,……あー,……Ahh
+4001059070680,透,イワシ雲だ,Awan sarden
+0000000000000,動画の音声,"『この季節だよ？
+わかるよね。ついに始まります』","『Musim ini lho?
+Paham, kan. Akhirnya dimulai』"
+4001059070690,透,始まるのか、なんか,Sesuatu dimulai ya
+info,game_event_communications/400105907.json,
+Translator,Mycstea,

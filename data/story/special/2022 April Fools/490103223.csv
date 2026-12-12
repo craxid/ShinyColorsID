@@ -1,0 +1,54 @@
+id,name,text,trans
+0000000000000,弟子,『Ａ』を殺したのは私です,Yang membunuh 'A' adalah saya
+4901032230010,雛菜,"あは～
+何それ～","Aha～
+Apa itu～"
+0000000000000,弟子,いえ、本当のことです,"Tidak, ini sungguhan"
+4901032230020,摩美々,……え,……Eh
+4901032230030,摩美々,"じゃー、さっき言ってたのは？
+狡猾で、残酷で、手段を選ばない……って","Kalau begitu, yang tadi kamu bilang itu apa?
+Licik, kejam, tidak memilih cara…… begitu"
+4901032230040,恋鐘,そい、自分のことやったと？,Jadi itu tentang dirimu sendiri?
+4901032230050,恋鐘,話のようわからん……,Aku tidak paham ceritanya……
+0000000000000,弟子,えっと、そもそも……,"Um, sejak awal……"
+0000000000000,弟子,"私がもっとしっかりしていれば、
+『Ａ』が死ぬことはなかったんです","Kalau saya lebih becus,
+'A' tidak akan meninggal"
+0000000000000,弟子,ですから……,Karena itu……
+4901032230060,結華,そ、そういう感じ……？,Be-begitu maksudnya……?
+4901032230070,結華,"遮ってごめんだけど、
+実は何もわかってなかったってことだよね？","Maaf memotong, tapi,
+sebenarnya kamu tidak tahu apa-apa, kan?"
+0000000000000,弟子,"いえ……冷静に考えてみてください
+私はこの館の住人で、鍵を持っているんですよ？","Tidak…… coba pikirkan dengan tenang
+Saya penghuni rumah ini dan punya kuncinya, lho?"
+0000000000000,弟子,みなさんにとって、私は第一の容疑者では？,"Bagi kalian, bukankah saya tersangka utama?"
+4901032230080,灯織,"あの……アリバイと足跡は
+どう考えたらいいのでしょうか","Um…… alibi dan jejak kakinya
+harus dipikirkan bagaimana, ya?"
+4901032230090,小糸,"そ、そうですよ……！
+さっき、みんなで足跡、確かめて……","Be-benar juga……!
+Tadi kita semua memeriksa jejak kakinya……"
+4901032230100,灯織,"それらを考えれば、お弟子さんは犯人ではない
+ということになると思うのですが……","Kalau mempertimbangkan itu, Murid-san bukan pelakunya,
+kurasa begitu kesimpulannya……"
+4901032230110,咲耶,……,……
+4901032230120,咲耶,これは、私たちでもう一度考えてみる必要があるかな,"Ini perlu kita pikirkan sekali lagi bersama, ya"
+4901032230130,咲耶,"……ねぇ霧子
+まずはキミの医学の知識を借りたいのだけれど──","……Hei, Kiriko
+Pertama, aku ingin meminjam pengetahuan medismu──"
+4901032230140,霧子,"うん……
+あのね──","Iya……
+Begini, ya──"
+0000000000000,弟子,"（こうして、
+探偵たちによる推理が始まった）","(Begitulah,
+deduksi para detektif dimulai)"
+0000000000000,弟子,"（俺は、『Ａ』に殉じることも
+犯人を逃がすこともできず、蚊帳の外に──）","(Aku tidak bisa menyusul 'A' dalam kematian
+ataupun membiarkan pelakunya lolos, jadi tersisih──)"
+0000000000000,弟子,（…………）,(…………)
+0000000000000,弟子,"（人生にもし、はない
+でももし、やり直せるなら、その時は…………）","(Dalam hidup tidak ada kata seandainya
+Tapi seandainya bisa mengulang, saat itu…………)"
+info,special_communications/490103223.json,
+Translator,OrangeKabocha,

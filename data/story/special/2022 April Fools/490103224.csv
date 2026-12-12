@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000,弟子,（俺は自信満々に、１人の探偵の名前を告げた）,(Aku dengan penuh percaya diri menyebutkan nama seorang detektif)
+0000000000000,弟子,（──しかし……）,(──Namun……)
+4901032240010,真乃,……本当に、その方でしょうか……？,……Benarkah orang itu……?
+4901032240020,恋鐘,"うん～、そうやね……
+そん人には、犯行できん理由があるばい","Iya～, begitu, ya……
+Orang itu punya alasan tidak bisa melakukan kejahatannya"
+4901032240030,にちか,"ですよねー
+だって──","Benar, kan
+Soalnya──"
+0000000000000,弟子,"（彼女たちの言い分はもっともで……
+俺は、自分の推理が間違っていたことを思い知った……）","(Pendapat mereka masuk akal……
+aku pun sadar deduksiku salah……)"
+4901032240040,千雪,"……考えてみれば、
+お弟子さんが一番怪しいのかもしれません","……Kalau dipikir-pikir,
+mungkin Murid-san yang paling mencurigakan"
+4901032240050,千雪,"この館にずっと住んでいたんですし、
+合鍵がない、というのも本当かどうか……","Dia sudah lama tinggal di rumah ini,
+dan soal tidak ada kunci duplikat, entah benar atau tidak……"
+0000000000000,弟子,（彼女の言葉に、場の空気が変わった）,"(Karena kata-katanya, suasana di tempat itu berubah)"
+0000000000000,弟子,そんな、俺は……,"Jangan begitu, aku……"
+0000000000000,弟子,…………,…………
+0000000000000,弟子,（続きを言おうとして、……舌が縺れる）,"(Saat hendak melanjutkan,…… lidahku kelu)"
+0000000000000,弟子,"（…………真実も追究できず
+『Ａ』を殺すこともできず）","(…………Tidak bisa mengejar kebenaran,
+juga tidak bisa membunuh 'A')"
+0000000000000,弟子,（そんな半端な俺は、この先どんなに精進しても…………）,"(Orang setengah-setengah sepertiku, sekeras apa pun berlatih ke depan…………)"
+0000000000000,弟子,（『Ａ』の境地にたどり着くことはできないだろう）,(tidak akan bisa mencapai tingkatan 'A')
+0000000000000,弟子,（それなら…………）,(Kalau begitu…………)
+0000000000000,弟子,"（『Ａ』の求める『探偵』である犯人を逃がし
+師に殉じることが、俺にできる全てじゃないだろうか？）","(Membiarkan pelaku, 'detektif' yang dicari 'A', lolos
+dan menyusul guru dalam kematian, bukankah itu semua yang bisa kulakukan?)"
+0000000000000,弟子,ああ、……俺が、…………『Ａ』を殺したんだ──,"Ya,…… akulah yang,………… membunuh 'A'──"
+info,special_communications/490103224.json,
+Translator,OrangeKabocha,

@@ -1,0 +1,197 @@
+id,name,text,trans
+0000000000000,テロップ,さっきの朝食の内容を教えてください,Tolong beri tahu isi sarapan tadi
+4001012060010,甘奈,"えーっ？
+えっと……エッグベネディクトと……",Ehh?\nAnu…… Eggs Benedict dan……
+4001012060020,千雪,"２種類のスープと豆のサラダ、
+パンケーキ……──","Dua jenis sup dan salad kacang,\npancake……──"
+4001012060030,甜花,ぱ、パンケーキ……,P-pancake……
+4001012060040,甘奈,"あと、トロピカルフルーツの盛り合わせと
+ココナッツヨーグルトだねっ","Lalu, aneka buah tropis dan\nyogurt kelapa ya"
+4001012060050,千雪,うん♪,Iya♪
+4001012060060,甜花,あぅ……,Auu……
+0000000000000,テロップ,甜花さんはどうでしょう,Tenka-san bagaimana?
+4001012060070,甜花,"え、と……
+コッペパンとハムと……牛乳……",A-anu……\nRoti koppe dan ham dan…… susu……
+4001012060071,甘奈＆千雪,ええっ……！,Ehh……!
+0000000000000,テロップ,甜花、被弾,"Tenka, kena serangan"
+4001012060080,千雪,"甜花ちゃん、バターガレットがあるの！
+あのね、おやつにって──","Tenka-chan, ada butter galette lho!\nBegini, untuk camilan──"
+4001012060090,甘奈,"うんっ！　おやついっぱいあるんだ！
+えっと、これとこれと……──","Iya! Camilannya banyak lho!\nAnu, ini dan ini dan……──"
+4001012060100,甘奈,うわー！　ねぇねぇ、シカだよ～！,"Uwaa! Hei hei, ada rusa lho～!"
+4001012060110,千雪,"わぁ、ほんと……！
+ずいぶん山奥まできたのね……","Waa, benar……!\nKita sudah jauh masuk ke pegunungan ya……"
+4001012060120,甜花,"見て……す、すごい……！
+お菓子の袋……パンパン……！",Lihat…… h-hebat……!\nKantong camilannya…… mengembang……!
+4001012060130,甘奈,"わぁ、ほんとだ……！
+高いとこに来たからだよねっ！","Waa, benar juga……!\nKarena kita datang ke tempat tinggi ya!"
+4001012060140,甜花,た、たぶん……！,M-mungkin……!
+4001012060150,甜花,"あ……
+こ、このままだと……破裂、しちゃう……！？",Ah……\nK-kalau begini terus…… akan meledak……!?
+4001012060160,千雪,"そうなる前に、食べなきゃね……！
+──開けちゃう！","Sebelum begitu, harus dimakan ya……!\n──Saya buka ya!"
+4001012060170,甘奈,"あっ、千雪さん
+甘奈も食べる～！","Ah, Chiyuki-san\nAmana juga mau makan～!"
+4001012060180,甜花,うん……！,Iya……!
+0000000000000,テロップ,せっかくですが、現場到着です！,"Sayang sekali, kita sudah tiba di lokasi!"
+0000000000000,ナレーション,『ミッション：展望台とフォトセッション！』,『Misi: Menara pandang dan sesi foto!』
+4001012060190,甘奈,"ええっ、着いたんだ！
+──えっと、展望台って……","Ehh, sudah tiba!\n──Anu, menara pandangnya……"
+4001012060200,千雪,"もう少し行くとあるみたい
+そこで写真を撮ればクリアなのね、きっと","Sepertinya sedikit lagi sampai\nKalau berfoto di sana, pasti selesai ya"
+4001012060210,甜花,ば、罰ゲームは……,H-hukumannya……
+0000000000000,テロップ,罰ゲームは……,Hukumannya adalah……
+0000000000000,ナレーション,『ありません！』,『Tidak ada!』
+4001012060220,甘奈,"よかった～！
+じゃあ、レッツゴーだね☆","Syukurlah～!\nKalau begitu, ayo berangkat☆"
+4001012060221,甜花＆千雪,うん！,Iya!
+4001012060230,甜花,わ……なーちゃん、足元……！,"Waa…… Naa-chan, kakimu……!"
+4001012060240,甘奈,えっ……？　あ……──,Eh……? Ah……──
+4001012060250,甘奈,水たまり……！,Genangan air……!
+4001012060260,千雪,"……ほんとだ
+ここ、舗装されてないのね",……Benar juga\nDi sini tidak beraspal ya
+4001012060270,甜花,あ……スタッフさんたちも……,Ah…… para staf juga……
+0000000000000,スタッフ１,"おーい！　台車はムリ！
+各自手持ちでよろしくー",Hei! Troli tidak bisa!\nMasing-masing bawa sendiri ya
+0000000000000,スタッフ２,はい！,Baik!
+4001012060280,甘奈,……──,……──
+4001012060290,千雪,"私たちも、気を付けようね
+台本は私がひとつ持っていればいいから……",Kita juga hati-hati ya\nNaskahnya cukup saya yang bawa satu……
+4001012060300,甜花,"う、うん……
+甜花……カメラ首にかけとく……",I-iya……\nTenka…… kalungkan kamera di leher……
+4001012060310,甘奈,…………,…………
+4001012060320,甘奈,……うん,……Iya
+4001012060330,甘奈,甜花ちゃん、千雪さん──,"Tenka-chan, Chiyuki-san──"
+4001012060340,甘奈,"あのね、甘奈だけ荷物持ってないから、
+スタッフさんのお手伝いしてきたいの","Begini, hanya Amana yang tidak membawa barang,\njadi Amana ingin membantu para staf"
+4001012060350,千雪,えっ？,Eh?
+4001012060360,甘奈,……『甘えちゃダメな時』『甘えさせてもらう時』,……『Saat tidak boleh manja』『Saat boleh dimanjakan』
+4001012060370,甘奈,"あとね、『甘えてもらう時』も
+あったらいいって思うんだ","Lalu, Amana rasa akan bagus kalau ada juga\n『Saat orang lain boleh manja pada kita』"
+4001012060380,甜花,……！,……!
+4001012060390,甘奈,"今日も昨日も……
+甘奈、もらってばっかりだから",Hari ini dan kemarin juga……\nAmana hanya menerima terus
+4001012060400,甘奈,"あの……！
+荷物を運ぶの、お手伝いします！",Anu……!\nAmana bantu membawakan barangnya!
+4001012060410,甜花,"な、なーちゃん……
+すごい……！",N-Naa-chan……\nhebat……!
+4001012060420,甘奈,なんでも言ってください！,Silakan bilang apa saja!
+0000000000000,スタッフ３,"──大崎さん……！
+いえ、大丈夫ですよ！","──Osaki-san……!\nTidak, tidak apa-apa kok!"
+0000000000000,スタッフ４,"うんうん。ありがとねー
+甘奈ちゃんが気をつけて歩いてくれてたら、十分だよ！","Iya iya. Makasih ya\nAsal Amana-chan berjalan hati-hati, sudah cukup kok!"
+4001012060430,甘奈,"私は大丈夫なんです、あの……！
+…………──","Saya tidak apa-apa, anu……!\n…………──"
+4001012060440,甘奈,"ご、ごめんなさい……
+えっと……かえって迷惑、かな……",M-maaf ya……\nAnu…… Amana malah merepotkan ya……
+0000000000000,スタッフ４,"──ありがとう、甘奈ちゃん
+それじゃあ……これ、お願いしちゃおうかな！","──Makasih, Amana-chan\nKalau begitu…… ini, boleh minta tolong bawakan!"
+4001012060450,甘奈,"わ……！　ちっちゃい保温ボックス……！
+はいっ、大事に運びます！","Waa……! Kotak pendingin kecil……!\nBaik, akan Amana bawa hati-hati!"
+4001012060460,甜花,あ、なーちゃん……それ、甜花も……──！,"Ah, Naa-chan…… itu, Tenka juga……──!"
+4001012060470,甘奈,大丈夫だよ。ひとりでへーき☆,Nggak apa-apa. Sendiri juga bisa☆
+4001012060480,甜花,──あっ……,──Ah……
+4001012060490,千雪,あっ、甜花ちゃん──！,"Ah, Tenka-chan──!"
+4001012060500,甘奈,て、甜花ちゃん……！　甜花ちゃん！,T-Tenka-chan……! Tenka-chan!
+4001012060510,甜花,"……だ、大丈夫……
+地面……でこぼこだから……──","……N-nggak apa-apa……\nTanahnya…… tidak rata, jadi……──"
+4001012060520,甘奈,ケガしてな──きゃあっ……！,Kamu luka nggak──kyaa……!
+4001012060530,千雪,甘奈ちゃん……！,Amana-chan……!
+4001012060540,甜花,なーちゃん……！　大丈夫……！？,Naa-chan……! Nggak apa-apa……!?
+4001012060550,甘奈,いてて……,Aduh……
+4001012060560,千雪,──ふたりとも、ケガはない？,"──Kalian berdua, tidak luka?"
+4001012060570,甜花,"うん……甜花、転んだだけ……
+でも、なーちゃん……","Iya…… Tenka cuma jatuh……\nTapi, Naa-chan……"
+4001012060580,甘奈,甘奈、お洋服が……,Baju Amana……
+4001012060590,千雪,"ううん、お洋服のことじゃない
+甘奈ちゃん、ケガは？","Bukan soal baju\nAmana-chan, lukanya?"
+4001012060600,甘奈,ケガは……してない,Amana…… tidak luka
+4001012060610,千雪,"…………
+……そうね。傷はないみたい",…………\n……Iya ya. Kelihatannya tidak ada luka
+0000000000000,プロデューサー,おおい……！　大丈夫か！,Hei……! Kalian nggak apa-apa!
+4001012060620,千雪,プロデューサーさん……！,Produser-san……!
+0000000000000,プロデューサー,"──甘奈、甜花
+バスに戻ろう","──Amana, Tenka\nAyo kembali ke bus"
+4001012060630,甘奈,えっ、プロデュー──,"Eh, Produ──"
+0000000000000,プロデューサー,ケガなら、ちゃんと手当てをしたい,"Kalau luka, aku ingin mengobatinya dengan benar"
+0000000000000,プロデューサー,"千雪は撮影を続行だ
+監督に従ってくれ",Chiyuki lanjut syuting\nIkuti arahan sutradara ya
+4001012060640,甜花,"あ……あの、プロデューサーさん……
+甜花……ほんとに平気……","A-anu, Produser-san……\nTenka…… benar-benar nggak apa-apa……"
+0000000000000,プロデューサー,甜──,Ten──
+4001012060650,甜花,"ちょっと、つまずいただけ……！
+ほら……",Cuma sedikit tersandung……!\nLihat……
+0000000000000,プロデューサー,"……そうか、確かに……
+それじゃ、任せてもいいか？","……Begitu ya, memang……\nKalau begitu, boleh kuserahkan padamu?"
+4001012060660,甜花,うん……！,Iya……!
+4001012060670,甘奈,あ、甘奈も……！,A-Amana juga……!
+0000000000000,プロデューサー,甘奈も、ケガはなさそうだけど──,"Amana juga kelihatannya tidak luka, tapi──"
+0000000000000,プロデューサー,"衣装が汚れちゃってる
+次の移動でなんとかするとして……今は難しいよ",Kostummu kotor\nAkan kuusahakan saat pindah berikutnya…… sekarang sulit
+4001012060680,千雪,"──あ、あの……
+私も手伝いますし……どうにかならないでしょうか",──A-anu……\nSaya juga akan membantu…… apa tidak bisa diusahakan?
+0000000000000,監督,"いや、みんなごめんねぇー
+今日でこれ、撮りきらなきゃいけないんだよねぇ",Maaf ya semuanya\nHari ini ini harus selesai diambil
+4001012060690,千雪,監督さん……,Sutradara……
+0000000000000,監督,"時間がなくってー
+日が暮れちゃうと、外は無理になっちゃうからねぇ","Waktunya tidak ada\nKalau matahari terbenam, di luar jadi tidak bisa"
+4001012060700,甘奈,…………,…………
+0000000000000,プロデューサー,"みんな、すまん
+でも、たくさんのスタッフさんが一緒に頑張ってるんだ","Maaf ya, semuanya\nTapi banyak staf yang berusaha bersama"
+0000000000000,プロデューサー,"今は、少しでも早く戻れるように努力しなくちゃ
+──甘奈、行こう","Sekarang kita harus berusaha kembali secepat mungkin\n──Amana, ayo"
+4001012060710,甘奈,……はい,……Baik
+0000000000000,プロデューサー,うん,Iya
+4001012060720,千雪,"甘奈ちゃん……
+こっちは任せて……！　ね？",Amana-chan……\nSerahkan di sini pada saya……! Ya?
+4001012060730,甘奈,千雪さん……,Chiyuki-san……
+4001012060740,甜花,甜花も……頑張るから……！,Tenka juga…… akan berusaha……!
+4001012060750,甘奈,甜花ちゃん……,Tenka-chan……
+4001012060760,甘奈,"……うん……
+お願いします……",……Iya……\nMohon bantuannya……
+0000000000000,監督,うーん、ちょっとカメラ、止めようかぁー！,"Hmm, kameranya berhenti dulu yuk!"
+4001012060770,甘奈,……！,……!
+0000000000000,監督,みんな、疲れちゃってるかもしんないねぇー,Semuanya mungkin sudah lelah ya
+4001012060780,千雪,い、いえ……──！,T-tidak kok……──!
+0000000000000,監督,"バスのシーンは撮れ高あるし……
+ね、少し休憩しよう、休憩ー！","Adegan bus sudah cukup banyak diambil……\nYa, istirahat sebentar yuk, istirahat!"
+4001012060790,甜花,あぅ……,Auu……
+4001012060800,甘奈,…………,…………
+4001012060801,甘奈＆千雪,甘奈のせい──,Gara-gara Amana──
+4001012060810,甘奈,……！,……!
+4001012060820,千雪,"……じゃないのよ？　甘奈ちゃん
+──そんな顔をしてる",……Bukan begitu lho? Amana-chan\n──Wajahmu seperti itu
+4001012060830,甘奈,"……ううん、甘奈が悪い。わかってるの
+監督さんは『疲れてる』って言ってくれたけど……","……Nggak, Amana yang salah. Amana tahu\nSutradara bilang 『lelah』, tapi……"
+4001012060840,甘奈,"ちょっと、空気重くしちゃってるもん……
+甘奈……そうならないようにって、思ってるんだけど──","Amana membuat suasananya agak berat……\nAmana…… berusaha agar tidak begitu, tapi──"
+4001012060850,甜花,"う、ううん……甜花も……
+展望台の時……にっこりできてなくて……",N-nggak kok…… Tenka juga……\nSaat di menara pandang…… Tenka nggak bisa tersenyum……
+4001012060860,甜花,"そのこと……
+思い出して……ぼーっとしちゃってたかも……──",Tenka teringat hal itu……\ndan mungkin jadi melamun……──
+4001012060870,甘奈,……甜花ちゃんは……悪くないよ,……Tenka-chan…… nggak salah kok
+4001012060880,千雪,"……そんなことを言ったら、私も悪いわ
+いろいろ考えて……空回りしちゃってる……","……Kalau begitu, saya juga salah\nSaya memikirkan banyak hal…… dan jadi berputar-putar……"
+4001012060890,千雪,"──ううん、だめだめ。違うの
+誰が悪いって言いたかったわけじゃなくて……","──Nggak, nggak boleh. Bukan itu\nSaya tidak bermaksud bilang siapa yang salah……"
+4001012060900,甜花,"……
+千雪さんも……悪くない……",……\nChiyuki-san juga…… nggak salah……
+4001012060901,一同,…………,…………
+4001012060910,甜花,"…………
+…………そ、そうだっ",…………\n…………B-betul
+4001012060920,甜花,KPT……！,KPT……!
+4001012060930,甘奈,……えっ,……Eh?
+4001012060940,甜花,"あの……あのね……！
+また、やりたい……KPT…………！",Anu…… begini……!\nTenka mau melakukannya lagi…… KPT…………!
+4001012060950,千雪,"……！
+甜花ちゃん……",……!\nTenka-chan……
+4001012060960,甜花,"うん……！
+昨日……うまくいった、から……！","Iya……!\nKemarin…… berjalan lancar, jadi……!"
+4001012060970,千雪,"そうね……！
+こうしてても、時間が過ぎていくだけだもん","Betul ya……!\nKalau begini terus, waktu hanya berlalu saja"
+4001012060980,千雪,……一緒に考えたいな、『トライ』,……Saya ingin memikirkan 『Try』 bersama
+4001012060990,甘奈,『トライ』…………,『Try』…………
+4001012061000,甘奈,"うん……！
+甘奈も、考えたい……！",Iya……!\nAmana juga mau memikirkannya……!
+info,game_event_communications/400101206.json,
+Translator,Clover,

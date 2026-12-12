@@ -1,0 +1,238 @@
+id,name,text,trans
+0000000000000,プロデューサー,"────控室まで少し歩くんだ
+入口に車着けるよ","────Ke ruang tunggu masih jalan sedikit
+Mobil akan kuparkir di pintu masuk"
+0000000000000,プロデューサー,"────今日は普通の商業施設だから
+お客さんいるとこ通るけど、頼むな","────Hari ini fasilitas komersial biasa
+kita akan melewati tempat yang ada pengunjungnya, mohon pengertiannya ya"
+4001037080010,甜花,────……,────……
+4001037080020,甘奈,"今日のとこって、新しいショッピングモールでしょ？
+甘奈、来たかったんだー！","Tempat hari ini pusat perbelanjaan baru, kan?
+Amana memang ingin datang!"
+4001037080030,千雪,ふふ、テレビとかでもすごい流れてるもんね,"Fufu, di TV juga sering ditayangkan ya"
+4001037080040,千雪,"オープニングイベントだから、お客さんも多そう
+私もね、ちょっと楽しみなの……！","Karena acara pembukaan, pengunjungnya sepertinya banyak
+Aku juga sedikit menantikannya……!"
+4001037080050,甘奈,"終わったらお店見れないかなー？
+ね、甜花ちゃんも行きたいって言ってたし","Sesudah selesai, bisa lihat-lihat toko tidak ya?
+Hei, Tenka-chan juga bilang ingin pergi kan"
+4001037080060,甜花,"────え……
+う、うん……！","────Eh……
+I-iya……!"
+4001037080070,甜花,"にへへ……ごめん……
+外、見てた……","Nihehe…… maaf……
+Tenka sedang melihat…… ke luar……"
+4001037080080,千雪,"……？
+ふふ、雨でくもっちゃってる","……?
+Fufu, kacanya berembun karena hujan"
+4001037080090,甜花,"うん……
+傘、いるね……","Iya……
+Perlu payung ya……"
+0000000000000,プロデューサー,"────おっと、思ったより人が出てる……
+一般の人かな、ちょっと道がふさがっちゃって……","────Waduh, orangnya lebih banyak dari dugaan……
+Orang umum ya, jalannya agak tertutup……"
+4001037080100,千雪,"……わ、ふふ
+バイバーイ……","……Wa, fufu
+Dadaaah……"
+4001037080110,甘奈,イエーイ☆,Yay☆
+0000000000000,プロデューサー,"おっと！　カーテン、閉じといてくれよー
+普通の道だから、混乱させられない……","Waduh! Tolong tirainya ditutup ya
+Ini jalan biasa, jadi jangan sampai membuat keributan……"
+4001037080120,千雪,"あっ、はい……
+ごめんなさい……！","Ah, baik……
+Maaf……!"
+4001037080130,千雪,"────なんか、はしゃいじゃった……！
+久しぶりだから","────Rasanya jadi bersemangat……!
+Karena sudah lama"
+4001037080131,一同,あははっ……,Ahaha……
+0000000000000,プロデューサー,"……SPさんも、すみません
+ちょっと今回は大変かもです……","……Petugas pengamanan juga, maaf
+Kali ini mungkin agak berat……"
+0000000000000,プロデューサー,"……よし
+それじゃみんな、頼むな","……Oke
+Kalau begitu semuanya, aku mengandalkan kalian"
+0000000000000,プロデューサー,よろしくお願いします,Mohon bantuannya
+4001037080132,一同,よろしくお願いします,Mohon bantuannya
+0000000000000,警護スタッフ１,──アルストロメリアさん、入口到着,"──ALSTROEMERIA-san, sudah sampai di pintu masuk"
+0000000000000,警護スタッフ２,"僕が先に立ちますので、３人ご一緒に続いてください
+間を空けずにお願いします","Saya akan berjalan di depan, kalian bertiga silakan ikuti bersama
+Tolong jangan beri jarak"
+4001037080133,一同,はい,Baik
+4001037080140,甘奈,────行こう,────Ayo pergi
+4001037080150,甜花,うん,Ya.
+4001037080160,甜花,歌おう……,Ayo bernyanyi……
+4001037080170,千雪,うん,Ya.
+4001037080180,千雪,匂わせていこう,Ayo beri isyarat
+4001037080190,甘奈,えへへ、うん……！,"Ehehe, iya……!"
+4001037080200,甘奈,"一緒に……
+こうしてられるように……","Bersama……
+Agar kita bisa tetap seperti ini……"
+4001037080210,甜花,──────…………,──────…………
+0000000000000,警備員,"────あ、段差あるのでそこ……
+はい、気を付けてくださいねー","────Ah, di sana ada perbedaan tinggi……
+Baik, tolong hati-hati ya"
+4001037080220,千雪,"わ、恐れ入ります……
+────大丈夫かな、ヒール気を付けてね","Wa, terima kasih banyak……
+────Tidak apa-apa? Hati-hati dengan hak sepatunya ya"
+4001037080230,甘奈,う、うん……！,I-iya……!
+4001037080240,甜花,……,...
+0000000000000,ファンの声援,千雪さーん！　千雪さん、今日頑張ってねー……！,"Chiyuki-saaaan! Chiyuki-san, semangat hari ini ya……!"
+4001037080250,千雪,"わぁ、ありがとう……！
+はーい、頑張りますねー！","Waa, terima kasih……!
+Iyaa, aku akan berusaha!"
+0000000000000,ファンの声援,"なーちゃーん……！
+なーちゃん、こっち向いてーー……！","Naa-chaaan……!
+Naa-chan, lihat ke sini……!"
+4001037080260,甘奈,"えへへっ、呼んだの誰かな～？
+イエーイ☆","Ehehe, siapa yang memanggilku ya~?
+Yay☆"
+0000000000000,警護スタッフ１,"大崎さん、もう少し寄ってください
+屋根から出てしまいます","Osaki-san, tolong sedikit lebih merapat
+Anda akan keluar dari atapnya"
+4001037080270,甜花,"──え、あ……
+は、はい……っ","──Eh, ah……
+B-baik……"
+0000000000000,警備員,"こちら会場裏、出演者さん入ります
+────傘、もう一つさしましょうか？","Di sini bagian belakang venue, para penampil masuk dari sini
+────Perlu saya bukakan satu payung lagi?"
+4001037080280,甜花,"…………！
+え、あ……あぅ…………","…………!
+Eh, ah…… au…………"
+4001037080290,甘奈,"甜花ちゃん、大丈夫……？
+甘奈のじゃ小さいよね────","Tenka-chan, tidak apa-apa……?
+Payung Amana kecil ya────"
+4001037080300,甘奈,"……？
+どうしたの……？","……?
+Kenapa……?"
+4001037080310,甜花,……え？,……Eh?
+4001037080320,甜花,"……
+う、ううん……────","……
+N-nggak apa-apa……────"
+0000000000000,ファンの声援,"甜花ちゃーん……！
+最前で応援してるよー……！","Tenka-chaaan……!
+Aku akan mendukungmu dari barisan paling depan……!"
+4001037080330,甜花,────あ……,----Ah...
+4001037080340,甜花,にへへ……ありがと……──────,Nihehe…… makasih……──────
+4001037080350,甜花,"──────ここ……
+あの時の…………","──────Di sini……
+Waktu itu…………"
+4001037080360,甜花,"──────工事、してた……
+あの時も……","──────Sedang dibangun……
+Waktu itu juga……"
+4001037080370,甜花,"ずっとずっと……
+最初の頃…………","Jauh, jauh sebelumnya……
+Di masa-masa awal…………"
+4001037080380,千雪,"……ね、ここって
+前に……解体してた時、来たことある場所じゃない？","……Hei, tempat ini
+bukannya tempat yang pernah kita datangi dulu…… saat sedang dibongkar?"
+4001037080390,甘奈,"うん！　甘奈も思った……！
+このあたり、ビルいくつも繋がっちゃったんだね！","Iya! Amana juga berpikir begitu……!
+Di sekitar sini, beberapa gedung jadi terhubung ya!"
+4001037080400,甜花,"雨、降ってて……
+足場、悪くて…………","Hujan turun……
+pijakannya buruk…………"
+4001037080410,甜花,"う、うん……！　気付かなかった……！
+甜花たちが行ったとこ、あっちの────","I-iya……! Tenka tidak sadar……!
+Tempat yang Tenka dan yang lain datangi itu, di sebelah sana────"
+0000000000000,ファンの声援,甜花ちゃーん……！,Tenka-chaaan……!
+4001037080420,甜花,"あ……！
+はーい……！","Ah……!
+Iyaa……!"
+4001037080430,千雪,"ふふっ
+ごめんごめん、つい懐かしくって","Fufu
+Maaf maaf, aku jadi nostalgia"
+4001037080440,甘奈,"えへへっ！　あの時のやつが、
+建ったお祝いだったんだね、今日のイベント……！","Ehehe! Acara hari ini adalah perayaan
+selesainya bangunan waktu itu ya……!"
+4001037080450,甜花,う、うん……！,Y-ya...!
+4001037080460,甜花,"あんまり、人……いなくて…………
+屋根も、まだ……なくて…………","Orangnya tidak terlalu…… banyak…………
+Atapnya juga…… belum ada…………"
+4001037080470,甜花,甜花たち、だけで──────,Hanya Tenka dan yang lain──────
+4001037080480,甜花,"じゃあ……
+一日め、だね……！","Kalau begitu……
+Ini hari pertama, ya……!"
+4001037080490,千雪,"それ素敵……！
+ここも、私たちも、新しい一日め……","Itu indah sekali……!
+Tempat ini juga, kita juga, hari pertama yang baru……"
+4001037080500,甘奈,"うん……！
+いい時間にしなきゃ……！","Iya……!
+Kita harus menjadikannya waktu yang baik……!"
+4001037080510,甘奈,"みんなと、アルストロメリアの
+新しいスライドになるように…………！","Agar menjadi slide baru
+bagi semua orang dan ALSTROEMERIA…………!"
+0000000000000,ファンの声援,アルストロメリアーーーー！！！！！,ALSTROEMERIAAAAA!!!!!
+4001037080520,甜花,"────にへへ……
+変わった……","────Nihehe……
+Sudah berubah……"
+4001037080530,甜花,"人、いっぱいで……
+屋根あって……","Orangnya banyak……
+Ada atapnya……"
+4001037080531,一同,はーい──────！,Iyaa──────!
+4001037080540,甜花,"みんなみんな……
+みんなが……大好き……","Semua, semua……
+Semua orang…… sayang……"
+4001037080550,甜花,アルストロメリアの、こと…………,Pada ALSTROEMERIA…………
+4001037080560,千雪,"────ふふっ……
+早いなぁ、ファンのみなさんって……","----Fufu...
+Cepat ya, para penggemar..."
+4001037080570,甘奈,"うん
+一瞬でスライドになっちゃったー！","Ya.
+Dalam sekejap jadi slide~!"
+4001037080580,甜花,にへへ……,Hehe……
+4001037080590,甜花,"もう……
+思い出に、なってる……","Sudah...
+menjadi kenangan..."
+4001037080600,千雪,…………,...
+4001037080610,千雪,……ふふっ,...Huhu.
+4001037080620,千雪,また追い越せないもの、増やしちゃった,Kita menambah lagi hal yang tidak bisa kita lampaui
+4001037080621,一同,──────…………,──────…………
+4001037080630,甘奈,"えへへ
+だって、めっちゃいい時のことばっかりなんだもん！","Ehehe
+Soalnya isinya cuma saat-saat yang sangat menyenangkan!"
+4001037080640,甜花,"う、うん……
+ベストアルバム、みたい……","I-iya……
+Seperti album terbaik……"
+4001037080650,千雪,"そうだね……
+全曲ベストに入れるのは大変……！","Iya ya……
+Memasukkan semua lagu ke album terbaik itu berat……!"
+4001037080660,甘奈,"あははっ
+それじゃベストアルバムにならないよー！","Ahaha
+Kalau begitu tidak jadi album terbaik dong!"
+4001037080670,千雪,"ふふっ
+うん……","Fufu
+Iya……"
+4001037080680,千雪,いい時も……悪い時もあるってこと,Ada saat yang baik…… dan ada saat yang buruk juga
+4001037080690,千雪,"ベストに入らない曲も
+入らない時間も、大好きよ","Lagu yang tidak masuk album terbaik pun
+dan waktu yang tidak masuk pun, aku menyukainya"
+4001037080700,甜花,"にへへ……
+うん……！","Nihehe...
+Ya...!"
+4001037080710,甜花,"────
+ここ、まだ工事……続くんだね……","────
+Di sini pembangunannya…… masih berlanjut ya……"
+4001037080720,甘奈,"……？
+そうだね……","……?
+Iya ya……"
+4001037080730,甘奈,このビルできたのに！,Padahal gedung ini sudah jadi!
+4001037080740,千雪,"なんだか、ここ……
+私がこっちに来た時からずーっと工事してる気がする","Rasanya, tempat ini……
+sejak aku datang ke sini selalu saja dibangun"
+4001037080750,甘奈,"あ、甘奈たちもそうかも……！
+工事してない時、知らない！","Ah, Amana dan yang lain juga mungkin begitu……!
+Kami tidak tahu saat tempat ini tidak dibangun!"
+4001037080760,甜花,"……！
+思い出に、ならないように……戦ってるんだね……！","……!
+Tempat ini sedang berjuang…… agar tidak menjadi kenangan ya……!"
+4001037080770,千雪,ふふっ,Fufu.
+4001037080780,千雪,"出来上がっちゃわないように
+ずっと大きくなれるように……って？","Agar tidak selesai dibangun
+dan bisa terus membesar…… begitu?"
+4001037080790,甘奈,"あははっ
+そっかー！","Ahaha
+Begitu ya!"
+4001037080800,甜花,にへへ……,Hehe……
+4001037080810,甜花,撮っとこ────,Ayo kita foto────
+info,game_event_communications/400103708.json,
+Translator,kotonekotoP/Rinka,

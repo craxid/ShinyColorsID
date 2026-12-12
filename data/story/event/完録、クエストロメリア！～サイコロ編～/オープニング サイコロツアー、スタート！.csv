@@ -1,0 +1,169 @@
+id,name,text,trans
+0000000000000,スタッフ,"本番いきまーす
+５、４、３──","Penampilan dimulai
+5, 4, 3──"
+4001012010010,千雪,おはようございます,Selamat pagi
+4001012010020,甘奈,おはようございまーす☆,Selamat pagi☆
+4001012010030,甜花,おはよう……ございます……！,Selamat…… pagi……！
+4001012010040,千雪,"私たちはこれから、一泊二日の旅行に向かおうとしています
+──晴れてよかったね、甘奈ちゃん、甜花ちゃん","Kami sekarang akan pergi perjalanan 1 malam 2 hari
+──Syukurlah cerah, Amana-chan, Tenka-chan"
+4001012010050,甜花,"うん……！
+甜花、楽しみにしてた……！","Iya……！
+Tenka menantikannya……！"
+4001012010060,甘奈,"甘奈も！
+アルストロメリアで修学旅行～って感じだと思って……！","Amana juga!
+Rasanya seperti karyawisata dengan Alstroemeria～ kupikir……！"
+4001012010070,甘奈,"──でもでもっ、なんと、まだ行き先は決まっていません！
+甘奈たちの運命を決めるのは──じゃじゃーん☆","──Tapi tapi, ternyata tujuan kita belum ditentukan!\nYang akan menentukan nasib Amana dan kawan-kawan adalah── tadaa ☆"
+4001012010080,甜花,こちらの……サイコロです……！,Ini dia…… dadunya……!
+0000000000000,テロップ,サイコロの旅　ルール,Perjalanan Dadu: Aturan
+0000000000000,ナレーション,『行き先、食事、ミッションなど……』,"『Tujuan, makanan, misi, dan sebagainya……』"
+0000000000000,ナレーション,"『旅行中のイベントは、
+サイコロを振って出た目に従っていただきます！』","『Semua acara selama perjalanan,\nikuti hasil lemparan dadunya ya!』"
+4001012010090,千雪,"どこに行くんだろうね……！
+こういうの、ドキドキしちゃう……！",Kita akan pergi ke mana ya……!\nHal seperti ini bikin deg-degan……!
+4001012010100,甘奈,"だよね～☆
+甜花ちゃん、サイコロ振って振ってー！","Iya kan～☆\nTenka-chan, lempar dadunya, lempar!"
+4001012010110,甜花,"う、うん……！
+甜花、いきます……！","I-iya……!\nTenka, mulai ya……!"
+4001012010120,甘奈,３……ってことは,3…… berarti
+4001012010121,一同,……『旧き学び舎』……？,……『Gedung sekolah tua』……?
+4001012010130,甜花,ど……どこ……？,D-di mana itu……?
+0000000000000,テロップ,どこでしょう！,Di mana ya!
+4001012010140,千雪,ふふっ、行ってみてのお楽しみなんですね,"Fufu, serunya justru saat kita pergi dan melihatnya sendiri ya"
+0000000000000,ナレーション,"『千雪さん、正解です！
+途中、名所もいくつか通ります』","『Benar, Chiyuki-san!\nDi tengah jalan, kita juga akan melewati beberapa tempat terkenal』"
+0000000000000,ナレーション,『乞うご期待』,『Nantikan ya』
+4001012010150,甘奈,ホントですかー！？,Benarkah!?
+0000000000000,甘奈,何が見れるんだろうね～甜花ちゃん！　楽しみだねっ,Kita bakal lihat apa ya～ Tenka-chan! Nggak sabar deh
+4001012010160,甜花,うんっ……！,Iya……!
+0000000000000,テロップ,"アルストロメリア　バスに乗車！
+旧き学び舎まで、移動開始！",ALSTROEMERIA naik bus!\nMulai berangkat menuju gedung sekolah tua!
+4001012010170,千雪,──そういえばふたりとも、昨日はよく眠れた？,"──Ngomong-ngomong, kalian berdua semalam tidur nyenyak?"
+4001012010171,甘奈＆甜花,えっ,Eh
+4001012010180,千雪,……もしかして……夜更かししちゃった？,……Jangan-jangan…… kalian begadang?
+4001012010190,甘奈,やーん言わないで千雪さん！,"Jangaaaan dibahas, Chiyuki-san!"
+4001012010200,甘奈,"甜花ちゃんは悪くないの、
+甘奈がゲームしようって言っちゃったの～！","Tenka-chan nggak salah,\nAmana yang ngajak main game～!"
+4001012010210,甜花,"な、なーちゃんも悪くない……！
+甜花たち、今日の、予行演習のつもりで……！",N-Naa-chan juga nggak salah……!\nKami berniat…… latihan untuk hari ini……!
+4001012010220,甜花,"サイコロ使う……ゲームだから……
+だから……！",Karena gamenya…… pakai dadu……\nmakanya……!
+4001012010230,千雪,"ふふっ、そっか
+ふたりとも、準備バッチリにしてきてくれたのね","Fufu, begitu ya\nKalian berdua sudah mempersiapkan diri dengan matang ya"
+4001012010240,千雪,"それなら、甘奈ちゃんと甜花ちゃんに振ってもらったら
+いい目がたくさん出ちゃうかも……！","Kalau begitu, kalau Amana-chan dan Tenka-chan yang melempar\nmungkin akan keluar hasil yang bagus-bagus……!"
+4001012010250,甘奈,"ハードル上げちゃダメ～！
+サイコロは運だよ、運！","Jangan menaikkan ekspektasinya～!\nDadu itu soal keberuntungan, keberuntungan!"
+4001012010260,甘奈,"甘奈たちが準備バッチリにできたのは
+心構えみたいなとこまでだから！",Persiapan matang Amana dan kawan-kawan itu\ncuma sampai kesiapan mental saja!
+4001012010270,甘奈,ね、甜花ちゃん！,"Iya kan, Tenka-chan!"
+4001012010280,甜花,うん……！,Iya……!
+4001012010290,甜花,"あ……待って……
+甜花……準備バッチリじゃないかも……",Ah…… tunggu……\nTenka…… mungkin belum siap sepenuhnya……
+4001012010300,甘奈,え？,Eh?
+4001012010310,甜花,お化粧水……,Lotionnya……
+4001012010320,甘奈,"えっ！？
+甜花ちゃん、机に用意してたよね？","Eh!?\nTenka-chan, bukannya sudah kamu siapkan di meja?"
+4001012010330,甜花,"うん……
+そこまでは、覚えてる……けど……","Iya……\nSampai situ, Tenka ingat…… tapi……"
+4001012010340,甜花,"──えっと……あの……
+すみません、甜花のバッグ……──","──Anu…… umm……\nMaaf, tas Tenka……──"
+0000000000000,テロップ,甜花、離脱,"Tenka, pergi sebentar"
+4001012010350,千雪,化粧水？,Lotion?
+4001012010360,甘奈,"う、うん
+今日のためにね、お揃いの小さいボトルを買ったんだ","I-iya\nUntuk hari ini, kami beli botol kecil yang kembaran"
+4001012010370,甘奈,──甜花ちゃん、あったー？,"──Tenka-chan, ketemu?"
+4001012010380,甜花,え、えっと……！,A-anu……!
+0000000000000,テロップ,名所①　通過,Tempat Terkenal ① Dilewati
+4001012010390,甜花,"あうぅ……
+やっぱり……忘れてた……",Auu……\nTernyata…… ketinggalan……
+4001012010400,甜花,なーちゃん、ごめんなさい……,"Naa-chan, maaf ya……"
+4001012010410,甘奈,"全然！　大丈夫だよ甜花ちゃん！
+甘奈のやつ一緒に使えばいいんだもん！","Nggak apa-apa sama sekali! Tenang saja, Tenka-chan!\nPakai punya Amana bareng-bareng saja!"
+4001012010420,千雪,足りなかったら、私のもあるからね？,"Kalau kurang, pakai punya saya juga ya?"
+4001012010430,甜花,"う……うん……
+ありがと……",I-iya……\nMakasih……
+4001012010440,甜花,"……あ、でも……！
+千雪さんのお化粧水は……大人の……","……Ah, tapi……!\nLotion Chiyuki-san itu…… untuk orang dewasa……"
+4001012010450,甘奈,"確かに……！
+千雪さんの、高かったりしない……！？","Betul juga……!\nPunya Chiyuki-san, bukannya mahal……!?"
+4001012010460,千雪,ええっ、そんなことないわ……！,"Ehh, nggak kok……!"
+4001012010470,甜花,高そう……,Kelihatannya mahal……
+4001012010480,千雪,"ううん
+本当にそんなことないの……！",Nggak\nBenar-benar nggak mahal kok……!
+0000000000000,テロップ,千雪、離脱,"Chiyuki, pergi sebentar"
+4001012010490,千雪,"この化粧水ね、
+ハーブだけでできてるんだけど……","Lotion ini ya,\nterbuat dari herbal saja, tapi……"
+4001012010500,甘奈,"──……っ、すごーい！
+いい香り～！","──……wah, hebat!\nWanginya enak～!"
+4001012010510,甜花,ほんとだ……！,Benar juga……!
+4001012010520,甜花,"お日さまがいっぱいの時の……
+お昼寝のにおい……！",Seperti saat matahari bersinar penuh……\nbau tidur siang……!
+4001012010530,千雪,"わぁ……！
+甜花ちゃん、素敵な表現……！","Waa……!\nTenka-chan, ungkapan yang indah……!"
+0000000000000,テロップ,名所②　通過,Tempat Terkenal ② Dilewati
+4001012010540,甘奈,"甘奈たちのはね、プチプラなんだけど……
+お泊まり用の入れ物をかわいーやつにしてて──","Punya Amana dan kawan-kawan itu murah meriah, tapi……\nwadah untuk menginapnya kami buat lucu──"
+4001012010550,甘奈,今取ってくるね！,Amana ambilkan sekarang ya!
+0000000000000,テロップ,甘奈、離脱,"Amana, pergi sebentar"
+0000000000000,テロップ,名所③　通過,Tempat Terkenal ③ Dilewati
+4001012010560,甘奈,──ほらこれ！,──Ini dia!
+4001012010570,千雪,わぁ、すごく可愛い……！,"Waa, lucu sekali……!"
+4001012010580,甜花,"キャップが……お花になってて……
+甜花、好き……","Tutupnya…… berbentuk bunga……\nTenka, suka……"
+0000000000000,テロップ,失礼します,Permisi
+4001012010581,一同,？,?
+0000000000000,テロップ,名所,Tempat-tempat terkenalnya
+0000000000000,テロップ,すべて,semuanya
+0000000000000,テロップ,通り過ぎました！,sudah kita lewati!
+4001012010582,一同,えー！？,Ehh!?
+4001012010590,千雪,すみませんっ、全然気が付かなくて……！,"Maaf ya, kami sama sekali tidak menyadarinya……!"
+4001012010600,甘奈,ちなみに名所ってなんだったんですか……？,"Ngomong-ngomong, tempat terkenalnya apa saja……?"
+0000000000000,テロップ,"①巨大大仏　②白鳥が見られる沼
+③アヤメが有名な公園",① Patung Buddha raksasa　② Rawa tempat melihat angsa putih\n③ Taman yang terkenal dengan bunga iris
+4001012010610,甘奈,えーっ、見たかった～！,"Ehh, pengin lihat～!"
+4001012010620,甜花,"お、大きい大仏だったら……
+まだ……見えないかな……？",K-kalau patung Buddha besar……\nmasih…… kelihatan nggak ya……?
+4001012010630,甘奈,"あーっ甜花ちゃん頭いい！
+えーっと──！","Ah, Tenka-chan pintar!\nCoba lihat──!"
+4001012010631,一同,……,……
+4001012010640,甘奈,……あ、あの辺……？,……A-apa di sekitar sana……?
+4001012010650,甜花,"きっと……山の……奥とか……
+見えてるような……気がする……",Pasti…… di dalam…… gunung……\nrasanya…… seperti kelihatan……
+4001012010660,千雪,"そうね……
+……そういうことにしておこっか",Iya ya……\n……Anggap saja begitu ya
+4001012010661,一同,……ふふっ,……Fufu
+0000000000000,テロップ,旧き学び舎に到着！,Tiba di gedung sekolah tua!
+4001012010670,甘奈,わ～～～～！！　これ、学校！？,"Waa～～～～!! Ini, sekolah!?"
+4001012010680,甜花,旧き、学び舎……,Gedung sekolah…… tua……
+4001012010690,千雪,『ここは、廃校を利用して作られた宿泊施設です』,『Ini adalah fasilitas penginapan yang dibuat memanfaatkan sekolah yang sudah tutup』
+4001012010700,千雪,"『観光や合宿、レクリエーション等、
+様々な用途で一般利用されています』──だって！","『Digunakan untuk umum untuk berbagai keperluan seperti\nwisata, pelatihan, rekreasi, dan lain-lain』──katanya!"
+4001012010710,甘奈,"じゃあ、中にも入れるんだ！？
+すごーいっ、甘奈たちも入って大丈夫なのかな？","Berarti, kita bisa masuk juga!?\nHebat, Amana dan kawan-kawan boleh masuk juga nggak ya?"
+0000000000000,テロップ,"もちろんオッケーです！
+そして……",Tentu saja boleh!\nLalu……
+0000000000000,ナレーション,『サイコロミッションもスタートです！』,『Misi dadu juga dimulai!』
+4001012010720,甜花,サイコロミッション──！,Misi dadu──!
+4001012010730,甘奈,"甜花ちゃん、千雪さん！
+今度はみんなで振ってみよう？","Tenka-chan, Chiyuki-san!\nKali ini kita lempar bareng-bareng yuk?"
+4001012010740,甜花,う、うん……！,I-iya……!
+4001012010750,千雪,"それじゃあ……
+──せーのっ","Kalau begitu……\n──satu, dua, ya!"
+4001012010760,千雪,"今度の目は１ね
+１は──",Kali ini hasilnya 1 ya\n1 itu──
+4001012010761,甘奈＆甜花,『ホームルームをしよう』,『Ayo lakukan homeroom』
+4001012010770,千雪,わ、ちょっと懐かしい……！,"Waa, jadi agak nostalgia……!"
+4001012010780,甘奈,今日は千雪さんもクラスメイトだね！,Hari ini Chiyuki-san juga teman sekelas ya!
+4001012010790,甜花,"甜花……
+席、千雪さんの隣がいいな……",Tenka……\nmaunya duduk di sebelah Chiyuki-san……
+4001012010800,甘奈,甘奈も甘奈もーっ☆,"Amana juga, Amana juga☆"
+0000000000000,甘奈,あっ、でも甘奈、甜花ちゃんとも隣にならなきゃだから──,"Ah, tapi Amana juga harus di sebelah Tenka-chan, jadi──"
+4001012010810,千雪,"ふふっ
+席、三角にしちゃう？",Fufu\nKursinya dibuat segitiga saja?
+4001012010820,甘奈,あはは、それだと先生の方向けないよー！,"Ahaha, kalau begitu kita nggak menghadap guru dong!"
+0000000000000,テロップ,※この後、席は厳正なるくじ引きで決定しました,"※ Setelah itu, tempat duduk ditentukan dengan undian yang adil"
+info,game_event_communications/400101201.json,
+Translator,Clover,

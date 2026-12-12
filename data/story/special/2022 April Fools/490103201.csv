@@ -1,0 +1,66 @@
+id,name,text,trans
+0000000000000,off,"拝啓　XX　XX殿
+突然このような手紙を送りつける無礼を許して欲しい","Hormat XX XX-dono
+Maafkan ketidaksopanan mengirim surat seperti ini tiba-tiba"
+0000000000000,off,"──私の名は『Ａ』
+ご存知、世界で唯一の顧問探偵だ","──Namaku ""A""
+Seperti diketahui, satu-satunya detektif konsultan dunia"
+0000000000000,off,"君の活躍は、私の耳にも届いている
+実にすばらしい名探偵ぶりじゃないか","Aktivitasmu, sampai telingaku juga
+Sungguh detektif hebat bukan"
+0000000000000,off,"我が屋敷に来て、
+直に話を聞かせてくれないだろうか？","Datang rumahku,
+mau dengar cerita langsung nggak?"
+0000000000000,『Ａ』,"ここまで読んで、もしかしたら君は
+誰の前にも姿を現さなかったことで有名な私、『Ａ』が──","Sampai sini baca, mungkin kamu
+aku ""A"" terkenal nggak pernah tampil depan siapa pun──"
+0000000000000,『Ａ』,"こんなお願いをすることを
+不思議に思っているかもしれないね？","Meminta seperti ini
+mungkin merasa aneh ya?"
+0000000000000,『Ａ』,"如何なる権力にも凶悪な犯罪者にも屈しなかった私にも、
+唯一あらがえないものがあったというわけだ","Aku yang nggak tunduk kekuasaan apa pun penjahat kejam pun,
+satu-satunya nggak bisa lawan ada gitu"
+0000000000000,『Ａ』,時間だよ,Waktu lho
+0000000000000,『Ａ』,"私は老い、病み、
+死神の足音を間近に感じるようになった","Aku tua, sakit,
+langkah dewa kematian dekat terasa jadi"
+0000000000000,『Ａ』,"故に私は次代の名探偵たちを集め、その中から
+最も優れた者に、築き上げた全てを譲ろうと考えた","Makanya aku kumpulkan detektif hebat generasi berikut, dari mereka
+yang paling unggul, semua dibangun akan kuwariskan pikirku"
+0000000000000,『Ａ』,──そう、全てだ,"──Iya, semua lho"
+0000000000000,『Ａ』,不動産、有価証券、銀行口座の中身だけではない,"Properti, sekuritas, isi rekening bank saja bukan"
+0000000000000,『Ａ』,"今まで私が解決してきた事件をまとめた真相ファイルも
+その人物に受け継いでもらう","File kebenaran merangkum kasus kuselesaikan selama ini juga
+orang itu warisi"
+0000000000000,『Ａ』,"政財界にまつわる闇、犯罪史に残る未解決事件……
+例えば、名画『アンダルシアの乙女強奪事件』の犯人……","Kegelapan politik bisnis, kasus belum selesai sejarah kriminal……
+Misalnya, pelaku lukisan terkenal ""Kasus Perampasan Gadis Andalusia""……"
+0000000000000,『Ａ』,"無論、昨今世を賑わせている
+『怪盗２８３』の正体を知ることができる資料もある","Tentu, belakangan meramaikan dunia
+""Kaito 283"" identitas bisa tahu dokumen juga ada"
+0000000000000,『Ａ』,"どれもこれも、探偵ならば
+喉から手が出るほど知りたいことばかりのはずだ","Semua, kalau detektif
+sangat ingin tahu saja pasti"
+0000000000000,『Ａ』,"……XX月XX日を空けておいてくれたまえ
+前日に、向かうべき場所を知らせよう","……XX bulan XX hari kosongkan ya
+Hari sebelumnya, tempat tujuan akan kuberi tahu"
+0000000000000,『Ａ』,"『Ａ』より愛を込めて
+　　　　　　　　　　　　　　　　　　　　　敬具","""A"" dengan cinta
+　　　　　　　　　　　　　　　　　　　　　Hormat"
+0000000000000,？？？？,"本当に、
+こちらでよろしかったのですか……『Ａ』","Sungguh,
+begini nggak apa-apa ya…… ""A"""
+4901032010010,『Ａ』,……不満か,……Nggak puas ya
+0000000000000,？？？？,"そんな
+私ごときが『Ａ』の判断に異を唱えることなど……","Nggak
+Orang seperti saya membantah keputusan ""A"" nggak mungkin……"
+4901032010020,『Ａ』,"『登場人物』たちがこの時間に意味を与えてくれるだろう
+──無論、おまえもそのひとりだ","""Tokoh"" akan memberi makna waktu ini
+──Tentu, kamu juga salah satunya lho"
+0000000000000,弟子,…………,…………
+4901032010030,『Ａ』,いい時間になることを願う,Semoga jadi waktu bagus
+0000000000000,弟子,"何事も、あなたの意のままに
+……『Ａ』","Apa pun, sesuai keinginan Anda
+……""A"""
+info,special_communications/490103201.json,
+Translator,OrangeKabocha,

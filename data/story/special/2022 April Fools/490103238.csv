@@ -1,0 +1,65 @@
+id,name,text,trans
+select,,碁石,Batu Go
+select,,クッキー,Kue
+select,,ペットボトル,Botol plastik
+4901032380020,結華,え、そうなの？,"Eh, benarkah?"
+0000000000000,弟子,…………,…………
+0000000000000,弟子,（……いや、違うな……）,"(……Tidak, bukan itu……)"
+0000000000000,弟子,"（碁石を見ていたのは和泉愛依、
+そしてさっき彼女の潔白は証明した……）","(Yang melihat batu Go adalah Izumi Mei,
+dan tadi kebersihannya sudah kubuktikan……)"
+0000000000000,弟子,すみません、言い間違えました,"Maaf, saya salah bicara"
+4901032380010,甘奈,"千雪さんが作ったの
+さくさくで軽かったけど……","Kue yang dibuat Chiyuki-san
+renyah dan ringan, sih……"
+0000000000000,弟子,…………,…………
+0000000000000,弟子,（……いや、違うな……）,"(……Tidak, bukan itu……)"
+0000000000000,弟子,"（クッキーは、影のような役割を演じていたのは確かだが
+凶器としてではない……）","(Kue memang berperan seperti bayangan,
+tapi bukan sebagai senjata……)"
+0000000000000,弟子,すみません、言い間違えました,"Maaf, saya salah bicara"
+0000000000000,弟子,そう、私は考えました,"Begitu, saya pikir"
+0000000000000,弟子,"ペットボトルを
+エコバッグに詰めたのではないでしょうか","Botol plastik
+dimasukkan ke tas belanja ramah lingkungan, bukan?"
+4901032380030,摩美々,"確かにペットボトルはいっぱいあったケド、
+それで殴って殺すって……難しくないですかねー？","Memang botol plastiknya banyak, tapi,
+memukul sampai mati dengan itu…… sulit, bukan?"
+0000000000000,弟子,"中身が液体の状態では、
+おっしゃるとおり、人を殺すのは難しいでしょう","Kalau isinya dalam keadaan cair,
+seperti kata Anda, membunuh orang akan sulit"
+4901032380040,恋鐘,"そいやったら、
+犯人はどがん方法ば使ったとやろ？","Kalau begitu,
+pelaku memakai cara apa?"
+0000000000000,弟子,"……犯人は、
+凍らせたペットボトルを使ったんだと思っています","……Pelaku,
+saya rasa memakai botol plastik yang dibekukan"
+4901032380050,結華,でも、冷凍庫の中には何も──,"Tapi, di dalam freezer tidak ada apa-apa──"
+4901032380060,結華,……待って、もしかして,"……Tunggu, jangan-jangan"
+0000000000000,弟子,"はい
+確かに冷凍庫の中は空でしたが……","Iya
+Memang isi freezernya kosong, tapi……"
+0000000000000,弟子,"台所には、
+『氷より冷たい温度』に飲み物を保つ冷蔵庫があります","Di dapur ada kulkas yang menjaga minuman
+pada 'suhu lebih dingin dari es'"
+4901032380070,霧子,……！,……!
+4901032380080,霧子,過冷却……かな？,Pendinginan super…… ya?
+0000000000000,弟子,私もそう考えました,Saya juga berpikir begitu
+0000000000000,弟子,"凝固点以下に冷やされた液体に衝撃を与えると……
+一瞬で凍るんです","Kalau cairan yang didinginkan di bawah titik beku diberi guncangan……
+dalam sekejap akan membeku"
+4901032380090,恋鐘,ふぇ……,Fweh……
+4901032380100,恋鐘,"そいで凍らせたボトルばエコバッグに入れて、
+凶器にしたとね……","Lalu botol yang dibekukan begitu dimasukkan ke tas belanja ramah lingkungan,
+dijadikan senjata, ya……"
+4901032380110,咲耶,"確かに……凍らせたペットボトルをいくつか入れれば、
+人を殺せるだけの道具ができあがる","Memang…… kalau memasukkan beberapa botol plastik beku,
+alat yang cukup untuk membunuh orang akan terbentuk"
+4901032380120,咲耶,盲点だったよ、素晴らしいね,"Itu titik buta, hebat, ya"
+0000000000000,弟子,恐縮です……,Saya tersanjung……
+4901032380130,甘奈,"でも、それで……
+犯人はいつ、どんな風に『Ａ』を……？","Tapi, dengan itu……
+pelaku kapan dan bagaimana membunuh 'A'……?"
+0000000000000,弟子,それは──,Itu adalah──
+info,special_communications/490103238.json,
+Translator,OrangeKabocha,

@@ -1,0 +1,70 @@
+id,name,text,trans
+4901032120010,恋鐘,"そうやったとね……
+……霧子はなんしよったと？","Begitu ya……
+……Kiriko apa lakukan?"
+4901032120020,果穂,幽谷さんは救急箱を探してくれてました……！,Yukoku-san kotak P3K cari lho……!
+4901032120030,果穂,"夕食会の前に、
+あたしが足を怪我したから……","Makan malam sebelum,
+aku kaki luka soalnya……"
+4901032120040,恋鐘,"そがんことがあったんやね……
+薬は見つけられたと？","Hal seperti itu ada ya……
+Obat temukan ya?"
+4901032120050,霧子,うん……,Iya……
+4901032120060,霧子,"お弟子さんに声をかけようかと思ったんですけど、
+ちょうど入れ違ってたみたいで……","Murid-san ingin panggil pikir sih,
+pas berselisih kayaknya……"
+4901032120070,果穂,"幽谷さんは、あたしが熱を出すかもって
+毛布を持ってきて、ずっと一緒にいてくれました！","Yukoku-san, aku demam mungkin gitu
+selimut bawa, terus bersama lho!"
+4901032120080,果穂,"犯行時刻がそっちだったら
+幽谷さんのアリバイを証言できたのに……","Waktu kejahatan sana kalau
+alibi Yukoku-san bisa saksikan padahal……"
+4901032120090,円香,"……浅倉は？
+その時間、何してたの","……Asakura?
+Waktu itu, apa lakukan"
+4901032120100,透,んー……,Hmm……
+4901032120110,円香,………………,………………
+4901032120120,円香,じゃ、アリバイなしってことで,"Kalau begitu, alibi nggak ada gitu ya"
+4901032120130,千雪,"私は台所で、お菓子をつくっていました
+伝わるかどうかわからないんですけど……","Aku dapur, camilan buat lho
+Sampai atau nggak nggak tahu sih……"
+4901032120140,千雪,"解毒剤を飲まないと死ぬって言われて、私──
+実感ないのに、ショックだけはあって","Penawar nggak minum mati bilang, aku──
+Rasa nyata nggak ada padahal, syok saja ada"
+4901032120150,智代子,わかります……！,Paham……!
+4901032120160,千雪,気がついたら、キッチンでクッキーを焼いていたんです,"Sadar kalau, dapur kue bakar lho"
+4901032120170,甜花,うん……,Iya……
+4901032120180,甜花,"甜花……そのクッキー……
+千雪さんに、わけてもらった……","Tenka…… kue itu……
+Chiyuki-san, bagi……"
+4901032120190,甘奈,"焼き上がるまで一緒にいたら、
+千雪さんのアリバイ、ちゃんと立証できたのに……","Matang sampai bersama kalau,
+alibi Chiyuki-san, benar-benar buktikan bisa padahal……"
+4901032120200,千雪,ありがとう、甘奈ちゃん、甜花ちゃん,"Makasih, Amana-chan, Tenka-chan"
+0000000000000,弟子,あまりこういうことは言いたくないのですが……,Terlalu hal seperti ini nggak ingin bilang sih……
+0000000000000,弟子,"アリバイのない７人を
+１人で行動させないようにした方がいいでしょう","Alibi nggak ada 7 orang
+sendiri bertindak nggak biarkan lebih bagus ya"
+4901032120210,千雪,"それぞれのお部屋や、所持品も……
+初対面の人同士で調べあった方がよさそうです","Masing-masing kamar atau, barang bawaan juga……
+Pertama ketemu orang sesama selidiki lebih bagus kayaknya"
+4901032120220,夏葉,"……そうね
+どちらも妥当な判断だと思うわ","……Iya ya
+Dua-duanya keputusan wajar menurutku lho"
+4901032120230,夏葉,"でも、私もそろそろ調査に向かいたいの
+真犯人を見つけて、無実を証明するためにもね","Tapi, aku juga sudah waktunya penyelidikan ingin pergi lho
+Pelaku asli temukan, nggak bersalah buktikan untuk juga ya"
+4901032120240,智代子,"お部屋と所持品の確認が終わったら、
+みんなで手分けして色々調べましょう！","Kamar dan barang bawaan cek selesai kalau,
+semua bagi tugas macam-macam selidiki yuk!"
+0000000000000,弟子,（部屋の調査を終えたところで……）,(Kamar penyelidikan selesai tempat……)
+0000000000000,弟子,"（話し合って、有栖川夏葉たちは凶器について、
+緋田美琴たちは犯行時刻の絞り込みについて）","(Bicara, Arisugawa Natsuha dan lain senjata soal,
+Hida Mikoto dan lain waktu kejahatan persempit soal)"
+0000000000000,弟子,（浅倉透たちは動機について調べることになった）,(Asakura Toru dan lain motif soal selidiki jadi)
+0000000000000,弟子,"（桑山千雪、八宮めぐる、和泉愛依はそれぞれ、
+屋敷の中を調べてみることにしたようだ）","(Kuwayama Chiyuki, Hachimiya Meguru, Izumi Mei masing-masing,
+dalam rumah selidiki coba jadi kayaknya)"
+0000000000000,弟子,（俺も、ぼうっとしてはいられないな──）,"(Aku juga, nggak bisa bengong ya──)"
+info,special_communications/490103212.json,
+Translator,OrangeKabocha,

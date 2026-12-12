@@ -1,0 +1,146 @@
+id,name,text,trans
+select,,エコバッグです,Tas belanja ramah lingkungan
+select,,死亡推定時刻です,Perkiraan waktu kematian
+select,,靴跡です,Jejak sepatu
+0000000000000,弟子,"今朝方、洗濯直後の状態で見つかった
+生成りのエコバッグ","Pagi ini, ditemukan dalam keadaan baru dicuci
+tas belanja ramah lingkungan berwarna natural"
+0000000000000,弟子,"エコバッグを洗ったのは犯人です……
+しかし──","Yang mencuci tas belanja ramah lingkungan adalah pelaku……
+Namun──"
+0000000000000,弟子,"幽谷さんは小宮さんと一緒にいた
+ランドリーコーナーに行くことはできません","Yukoku-san bersama Komiya-san
+Dia tidak bisa pergi ke area laundry"
+4901032410010,霧子,死亡推定時刻に、わたしのアリバイはありません……,"Pada perkiraan waktu kematian, aku tidak punya alibi……"
+4901032410020,霧子,"キットで鑑定した時刻にも、間違いはないはずです
+それはお弟子さんが証明できるのでは……？","Waktu yang diperiksa dengan kit juga pasti tidak salah
+Itu bisa dibuktikan Murid-san, bukan……?"
+0000000000000,弟子,そうですね、少し考え違いをしていました……,"Benar juga, saya sedikit salah pikir……"
+4901032410030,雛菜,"雛菜は靴跡の写真撮ってるけど、
+そんな、言いきれるほどじゃなかった気がする～","Hinana memotret jejak sepatunya, tapi,
+rasanya tidak sampai bisa seyakin itu～"
+0000000000000,弟子,……そうでしたね,……Benar juga
+0000000000000,弟子,少し考え違いをしていました……,Saya sedikit salah pikir……
+4901032410040,果穂,そうです……っ！,Benar……!
+0000000000000,弟子,"ランドリールームでエコバッグが発見されたのは
+今朝７時……","Tas belanja ramah lingkungan ditemukan di ruang laundry
+pukul 7 pagi ini……"
+0000000000000,弟子,"その時に洗濯が終わったアラームが鳴ったなら、
+早朝に一度、小宮さんの部屋を出る必要があります","Kalau saat itu alarm selesai mencuci berbunyi,
+dia perlu keluar dari kamar Komiya-san sekali pada pagi hari"
+0000000000000,弟子,ですが、その時間──,"Tapi, pada jam itu──"
+4901032410050,果穂,"幽谷さんはあたしとずっと一緒でした！
+朝ごはんも、有栖川さんたちが持ってきてくれて……","Yukoku-san selalu bersamaku!
+Sarapan juga dibawakan Arisugawa-san dan yang lain……"
+4901032410060,果穂,証言できますっ！,Aku bisa bersaksi!
+4901032410070,霧子,ありがとう……,Makasih……
+4901032410080,千雪,"……なるほど
+消去法で私、というわけですね","……Begitu
+Dengan eliminasi, jadi aku, begitu, ya"
+0000000000000,弟子,消去法だけではありません……,Bukan hanya eliminasi……
+0000000000000,弟子,"台所にあったエコバッグにペットボトルを入れ、
+『Ａ』を殺害できるのはあなたしかいない","Yang bisa memasukkan botol plastik ke tas belanja ramah lingkungan di dapur
+dan membunuh 'A' hanya Anda"
+0000000000000,弟子,"犯行手段も凶器も全て明らかになっているんです、
+解毒剤を出してください……！！","Cara kejahatan dan senjatanya semuanya sudah jelas,
+keluarkan penawar racunnya……!!"
+4901032410090,千雪,"筋は通っているのは認めます
+でも、私は自分が犯人ではないと知っているので……","Aku mengakui alurnya masuk akal
+Tapi, aku tahu aku bukan pelakunya, jadi……"
+4901032410100,千雪,困ったなぁ……,"Repot juga, ya……"
+4901032410110,千雪,このままでは私も、みんなも……,"Kalau begini, aku dan semua orang juga……"
+4901032410120,千雪,"お弟子さんの間違った推理で、
+死んでしまうんですよね……","karena deduksi Murid-san yang salah,
+aku akan mati, ya……"
+4901032410130,夏葉,"こちらには20人以上の人間がいるのよ
+今のうちに罪を認めて、隠した解毒剤を出しなさい","Di sini ada lebih dari 20 orang
+Akui dosamu sekarang dan keluarkan penawar racun yang kamu sembunyikan"
+4901032410140,千雪,…………,…………
+4901032410150,千雪,私が犯人だとして──,Seandainya aku pelakunya──
+4901032410160,千雪,"そんなことを言われて、
+はいそうですかって出すと思います？","kalau dibilang begitu,
+apakah kamu pikir aku akan bilang 'oh begitu' lalu mengeluarkannya?"
+4901032410170,千雪,いえ、そもそも……,"Tidak, sejak awal……"
+4901032410180,千雪,"この事態を想定しないで、
+なんにも手を打っていない、なぁんて……","tidak memperkirakan situasi ini dan
+tidak mengambil tindakan apa pun……"
+4901032410190,千雪,"そんな間抜けなこと、
+桑山千雪がすると思います……？","hal ceroboh seperti itu,
+apakah kamu pikir Kuwayama Chiyuki akan melakukannya……?"
+0000000000000,弟子,桑山さん、それは、もしかして……,"Kuwayama-san, itu jangan-jangan……"
+4901032410200,千雪,"はい、起爆スイッチです
+これを押せば、解毒剤に仕込んだ爆弾が、ドカーン","Iya, sakelar peledak
+Kalau ini ditekan, bom yang dipasang di penawar racun akan meledak, duar"
+4901032410210,透,おー,Ooh
+0000000000000,弟子,……そんなものまで持ち込んでいたんですか,……Anda membawa barang seperti itu juga?
+4901032410220,千雪,"いえいえ、『Ａ』が吊り橋に仕掛けた爆薬と
+スイッチをお借りしただけです","Tidak, tidak, aku hanya meminjam bahan peledak dan sakelar
+yang dipasang 'A' di jembatan gantung"
+4901032410230,千雪,"安心してください
+大量殺人がしたいわけではないので","Tenang saja
+Aku tidak ingin melakukan pembunuhan massal, kok"
+4901032410240,千雪,"私がこの館から脱出するまで、
+みなさんには大人しくしておいてもらいたいだけ……","Sampai aku melarikan diri dari rumah ini,
+aku hanya ingin kalian diam saja……"
+4901032410250,千雪,安全な場所についたら、解毒剤の在処をお伝えします,"Kalau sudah tiba di tempat aman, akan kuberitahu di mana penawar racunnya"
+4901032410251,探偵たち,くっ……,Cih……
+0000000000000,弟子,…………,…………
+0000000000000,弟子,"（吊り橋を落とされた『Ａ』の館から
+脱出するのは難しい）","(Melarikan diri dari rumah 'A' yang jembatan gantungnya
+dijatuhkan itu sulit)"
+0000000000000,弟子,"（彼女の言葉を信じて見送ったとして、
+俺達に毒が回って死ぬ方が早いんじゃないか？）","(Meski percaya kata-katanya dan melepasnya,
+bukankah racun akan menyebar ke kami dan kami mati lebih dulu?)"
+0000000000000,弟子,（それに何より……）,"(Selain itu, yang terpenting……)"
+0000000000000,弟子,"（犯人を見つけたのに、おめおめと逃げられました、では……
+『Ａ』に申し訳が立たない……！！）","(Padahal sudah menemukan pelaku, kalau membiarkannya lolos begitu saja……
+aku tidak bisa mempertanggungjawabkannya kepada 'A'……!!)"
+0000000000000,弟子,（だが、どうすれば……）,"(Tapi, bagaimana caranya……)"
+4901032410260,めぐる,ねぇねぇ、桑山さん,"Hei hei, Kuwayama-san"
+4901032410270,めぐる,解毒剤って、これのこと？,"Penawar racun itu, maksudmu ini?"
+4901032410280,千雪,…………！？,…………!?
+4901032410290,めぐる,あはは、そうだよね！,"Ahaha, benar, kan!"
+4901032410300,めぐる,"アンプルが２本足りないもん
+君と……──協力者の和泉さんの分かな？","Ampulnya kurang 2, sih
+Bagianmu dan……──rekanmu Izumi-san, ya?"
+4901032410310,千雪,そんな、どうして……,"Tidak mungkin, kenapa……"
+4901032410320,千雪,確かに私の部屋に……！,Padahal ada di kamarku……!
+4901032410330,千雪,"でも、この屋敷の鍵は……
+『怪盗２８３』でもなければ開けられないはず……","Tapi, kunci rumah ini……
+kalau bukan 'Kaito 283' seharusnya tidak bisa dibuka……"
+4901032410340,めぐる,それが答えだよー！,Itulah jawabannya!
+4901032410350,めぐる,"狙った獲物は逃さない『怪盗２８３』は
+わたしのことだからね！","'Kaito 283' yang tidak membiarkan mangsa incarannya lolos
+adalah aku, soalnya!"
+4901032410360,夏葉,なんですって……,Apa katamu……
+0000000000000,弟子,あなたが『怪盗２８３』……！？,Anda 'Kaito 283'……!?
+4901032410370,果穂,"スゴいです！
+カッコいいですー！","Hebat!
+Keren sekali!"
+4901032410380,めぐる,えへへ、ありがとう！,"Ehehe, makasih!"
+4901032410390,千雪,"そんな……『怪盗２８３』は
+あなたみたいな姿ではないはず……","Tidak mungkin…… 'Kaito 283'
+seharusnya tidak berwujud seperti kamu……"
+4901032410400,千雪,『Ａ』のファイルに書かれてたのは──,Yang tertulis di berkas 'A' adalah──
+4901032410410,めぐる,怪盗が安易に素顔を晒すと思う？,Apakah kamu pikir pencuri misterius akan mudah menunjukkan wajah aslinya?
+4901032410420,千雪,…………,…………
+4901032410430,果穂,"八宮さんは、どうして解毒剤が
+桑山さんのお部屋にあるってわかったんですか？","Hachimiya-san, kenapa kamu tahu penawar racunnya
+ada di kamar Kuwayama-san?"
+4901032410440,めぐる,"本棟のマスターキーを
+ずっと和泉さんが持ってたからだよ","Karena kunci master gedung utama
+selalu dipegang Izumi-san"
+4901032410450,めぐる,"自分以外の誰かが自由にできる場所に、
+手札になる解毒剤を置くわけがない……","Di tempat yang bisa diakses bebas orang lain selain dirinya,
+dia tidak mungkin meletakkan penawar racun yang jadi kartu pegangannya……"
+4901032410460,めぐる,"マスターキーを持っている和泉さんすら入れない場所
+すなわち、自分の部屋に隠すだろうなって","Tempat yang bahkan Izumi-san pemegang kunci master tidak bisa masuk,
+yaitu kamarnya sendiri, pasti dia sembunyikan di sana, pikirku"
+4901032410470,めぐる,"最初の所持品検査も
+『知人ではない』和泉さんと調べ合えば問題ないでしょ？","Pemeriksaan barang bawaan pertama juga
+kalau saling memeriksa dengan Izumi-san yang 'bukan kenalan', tidak masalah, kan?"
+4901032410480,果穂,スゴいですっ！！,Hebat!!
+4901032410490,めぐる,とりあえず、みんなにアンプルを配ろっか,"Untuk sementara, ayo bagikan ampulnya ke semua orang"
+0000000000000,弟子,ええ……！,Iya……!
+info,special_communications/490103241.json,
+Translator,OrangeKabocha,

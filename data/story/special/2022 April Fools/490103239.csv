@@ -1,0 +1,57 @@
+id,name,text,trans
+select,,真相ファイルです,Berkas kebenaran
+select,,ゴルフクラブです,Stik golf
+select,,共犯者です,Kaki tangan
+4901032390020,真乃,あ、あれ……？,"Ah, lho……?"
+0000000000000,弟子,…………,…………
+0000000000000,弟子,（確かに、ファイルでは道は作れない、か……）,"(Memang, dengan berkas tidak bisa membuat jalan, ya……)"
+0000000000000,弟子,すみません、少し勘違いをしていたようです,"Maaf, sepertinya saya sedikit salah paham"
+4901032390010,真乃,"……私もそう思います……っ
+きっと、犯人は──","……Aku juga berpikir begitu……
+Pasti, pelakunya──"
+0000000000000,弟子,"犯人は共犯者に支えてもらい、
+天窓に手をかけ、脱出したのではないでしょうか","Pelaku ditopang kaki tangannya,
+memegang jendela atap, lalu melarikan diri, bukan?"
+4901032390030,真乃,"……す、すみません……っ
+それだと、共犯の方が部屋を出られないと思います……","……Ma-maaf……
+Kalau begitu, kaki tangannya tidak bisa keluar kamar, menurutku……"
+4901032390040,真乃,最初の犯人と、同じ状況になってしまいますから……,Dia akan berada dalam situasi yang sama dengan pelaku pertama……
+0000000000000,弟子,…………,…………
+0000000000000,弟子,（確かに、彼女の言うとおりだ……）,"(Memang, seperti katanya……)"
+0000000000000,弟子,すみません、少し勘違いをしていたようです,"Maaf, sepertinya saya sedikit salah paham"
+0000000000000,弟子,"ゴルフクラブを何本か束ねて、
+オブジェを支える棒と棒の間に橋渡しにしたんでしょう","Beberapa stik golf diikat jadi satu,
+lalu dijadikan jembatan di antara batang-batang penopang objek pajangan, pasti"
+4901032390050,灯織,なるほど,Begitu
+4901032390060,灯織,"だから、オブジェを支える部品と、
+ゴルフクラブに擦れた傷がついていた……","Makanya, pada bagian penopang objek pajangan dan
+stik golf ada goresan gesekan……"
+4901032390070,透,"次の段に足をかけて、
+つま先でゴルフクラブを持ち上げれば……","Menginjak tingkat berikutnya,
+lalu mengangkat stik golf dengan ujung jari kaki……"
+4901032390080,透,"ゴルフクラブは床に落ちて、
+何に使われたかわからなくなるし","stik golfnya jatuh ke lantai,
+dan tidak diketahui dipakai untuk apa"
+4901032390090,小糸,"ご、ゴルフクラブだけ散らかってたら
+怪しまれるから","Ka-kalau hanya stik golf yang berantakan
+aku akan dicurigai, jadi"
+4901032390100,小糸,"本とかトロフィーもばら撒いて
+部屋を荒らしたように見せかけた、ってことかな……？","buku dan trofi juga disebar
+untuk membuat kamar terlihat diacak-acak, begitu, ya……?"
+4901032390110,雛菜,ん～,Ng～
+4901032390120,雛菜,"遺体が最初、天窓の下にあったのも
+死亡推定時刻を誤魔化すために見せかけて～","Jenazah awalnya berada di bawah jendela atap juga
+dibuat seolah untuk mengaburkan perkiraan waktu kematian～"
+4901032390130,雛菜,"天窓が開いてるのを
+誤魔化すためだったのかも！","mungkin untuk mengaburkan
+fakta jendela atapnya terbuka!"
+4901032390140,透,"それで雨が降ってる中、私の部屋の屋根の上を通って……
+屋外から屋敷の中に入ったわけか","Lalu selagi hujan, dia melewati atas atap kamarku……
+masuk ke dalam rumah dari luar, begitu"
+4901032390150,透,ふふ、やるね,"Fufu, hebat juga"
+4901032390160,雛菜,外に出てた人も何人かいたけど～,"Ada beberapa orang yang berada di luar juga, sih～"
+4901032390170,雛菜,"夜だし、雨も降ってたから
+見つかりにくいんじゃない？","Malam dan hujan juga turun, jadi
+sulit ditemukan, bukan?"
+info,special_communications/490103239.json,
+Translator,OrangeKabocha,

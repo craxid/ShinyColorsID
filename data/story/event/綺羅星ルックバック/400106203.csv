@@ -1,0 +1,235 @@
+id,name,text,trans
+0000000000000,芸人（ツッコミ）,"──はい！
+続いて我々は自然公園に来ています！","──Oke！
+Selanjutnya kami datang ke taman alam！"
+0000000000000,芸人（ツッコミ）,"早速ですが次のミッションはこちら！
+──『♡を探せ』","Langsung saja misi berikutnya ini！
+──『Cari ♡』"
+4001062030001,一同,おおー……！,Oooh……！
+0000000000000,芸人（ツッコミ）,"この公園内の、とあるハートを探し出し、
+写真に収めればクリアです","Temukan hati tertentu di taman ini,
+dan foto, maka selesai."
+0000000000000,芸人（ボケ）,"たとえば今おじさんが作っているような、
+関係ないハートを撮ってもクリアにはなりません","Misalnya hati nggak berhubungan seperti yang om ini buat sekarang,
+difoto pun nggak akan selesai."
+0000000000000,芸人（ツッコミ）,わかったから指ハートやめて？,"Sudah paham, hentikan hati jari itu?"
+4001062030002,一同,ふふふっ,Fufufu.
+0000000000000,芸人（ツッコミ）,"見つければ、『これだ！』とわかりますので頑張って！
+ではでは、スタート！","Kalau ketemu, akan tahu 『ini dia！』 jadi semangat！
+Kalau begitu, mulai！"
+4001062030010,樹里,どうする？　手分けするか？,Gimana? Berbagi tugas?
+4001062030020,夏葉,"その方が効率的よね
+グッパージャスでどう？","Itu lebih efisien ya.
+Dengan suit kelompok bagaimana?"
+4001062030030,凛世,はい……,Iya……
+4001062030040,果穂,わかりましたー！,Paham！
+4001062030050,智代子,"おっけー！
+じゃあいこっか、グッパー","Oke！
+Kalau begitu ayo, suit kelompok"
+4001062030051,一同,ジャス！,Jas！
+0000000000000,芸人（ツッコミ）,あら、みんなグー,"Wah, semuanya batu."
+4001062030060,樹里,"もう一回！
+グッパー","Sekali lagi！
+Suit kelompok"
+4001062030061,一同,ジャス！,Jas！
+0000000000000,芸人（ボケ）,今度はパー,Kali ini kertas.
+4001062030070,凛世,"参りましょう……
+グッパー……","Ayo kita lakukan……
+Suit kelompok……"
+4001062030071,一同,ジャス！,Jas！
+4001062030072,一同,……！,……！
+4001062030080,果穂,"もう一回ですっ！
+グッパー！","Sekali lagi！
+Suit kelompok！"
+4001062030081,一同,ジャス！,Jas！
+4001062030082,一同,……！！,……！！
+4001062030090,夏葉,手強いわね……！,Tangguh ya……！
+4001062030100,樹里,あはは、その言い方で合ってるか……？,"Ahaha, cara bilang itu benar nggak ya……?"
+4001062030110,夏葉,"次で決めましょう……！
+みんな、いい……！？","Berikutnya kita putuskan……！
+Semuanya, siap……！？"
+4001062030111,果穂＆智代子＆凛世,……！,……！
+4001062030120,樹里,"だからこれアタシらの意思じゃ
+どうにも──ああもういいか！","Jadi ini bukan kemauan kami
+bisa apa── ah, sudahlah！"
+4001062030130,樹里,よし、来い！,"Oke, ayo！"
+4001062030140,夏葉,ええ,Iya.
+4001062030150,夏葉,──いくわよ！　グッパー,──Ayo！ Suit kelompok
+4001062030151,一同,ジャス！,Jas！
+4001062030152,一同,ジャス！！,Jas！！
+4001062030153,一同,ジャス！！！,Jas！！！
+0000000000000,off,『このあと　放クラ奇跡の仲良し10連戦が行われた』,"『Sesudah ini, 10 pertandingan persahabatan ajaib Houkura dilakukan』"
+4001062030160,果穂,この道にもなかったですね……！,Di jalan ini juga nggak ada ya……！
+4001062030170,樹里,だなー……,Iya……
+4001062030180,樹里,"ありそうだと思ったんだけどな
+ハート型の石がはめこまれた石畳","Padahal kupikir mungkin ada.
+Jalan batu yang disisipi batu berbentuk hati."
+4001062030190,夏葉,"建物の壁にもそれらしいものは
+描かれていなかったわよね……","Di dinding bangunan juga nggak ada yang seperti itu
+digambar ya……"
+4001062030200,夏葉,次は何に注目して探すべきかしら……？,Berikutnya harus memperhatikan apa saat mencari……?
+4001062030201,果穂＆樹里＆夏葉,…………,…………
+0000000000000,スタッフ,"すみませーん！
+智代子ちゃんと凛世ちゃんの組、見つけたそうです！","Permisi！
+Kelompok Chiyoko-chan dan Rinze-chan katanya sudah menemukan！"
+4001062030202,果穂＆樹里＆夏葉,！,！
+4001062030210,夏葉,あら、先を越されてしまったのね,"Wah, kita didahului ya."
+4001062030220,樹里,マジか……！,Serius……！
+4001062030230,果穂,どこにあったんでしょうか！,Ada di mana?
+0000000000000,スタッフ,売店です！,Di kedai！
+4001062030231,果穂＆樹里＆夏葉,えっ,Eh?
+0000000000000,スタッフ,"みなさんに探していただいていたハートは、
+この公園の名物のどら焼きだったんです","Hati yang kuminta kalian cari adalah
+dorayaki, makanan khas taman ini."
+4001062030232,果穂＆樹里＆夏葉,……,……
+4001062030233,果穂＆樹里＆夏葉,あははっ,Ahaha.
+4001062030240,樹里,食べ物は盲点だった！,Makanan itu titik buta！
+4001062030250,夏葉,"本当に！
+既成概念に囚われてしまっていたわね……！","Benar！
+Kita terjebak konsep yang sudah ada ya……！"
+4001062030260,果穂,ハートの形をしたどら焼きなんですか？,Apa dorayaki berbentuk hati?
+0000000000000,スタッフ,"ええ
+形が可愛いから～って写真を撮る人も多くて","Iya.
+Banyak orang memotretnya karena bentuknya imut～"
+0000000000000,スタッフ,公園側としてはそれを推していきたいそうです,Pihak taman ingin mempromosikannya.
+4001062030270,果穂,そうなんですね……！,Begitu ya……！
+4001062030280,樹里,"食べ物ならチョコが一番うまく撮るだろうし
+結果オーライかもな","Kalau makanan, Choco yang paling bagus memotret,
+jadi hasilnya oke mungkin ya."
+4001062030290,夏葉,ふふっ、きっと放送後にツイスタに載るわね,"Fufu, pasti dimuat di Twista sesudah siaran ya."
+4001062030300,果穂,はい！,Iya！
+0000000000000,スタッフ,"お三方には、このあと向こうのチームと
+合流していただくんですが──演出の相談、よろしいですか","Kalian bertiga sesudah ini akan bergabung dengan tim sebelah,
+tapi── boleh konsultasi penyutradaraan?"
+4001062030310,夏葉,"もちろん
+なんでしょう","Tentu saja.
+Apa?"
+0000000000000,スタッフ,"合流シーンを撮る際に、
+こういったお芝居を入れていただけたらと思っていて……","Saat mengambil adegan bergabung,
+kami ingin memasukkan akting seperti ini……"
+4001062030320,夏葉,拝見します,Kulihat.
+4001062030321,果穂＆樹里＆夏葉,…………,…………
+4001062030330,樹里,だ、誰がどの役やる……！？,Si-siapa memerankan peran apa……！？
+4001062030340,夏葉,"うふふ、果穂はどう？
+気になるものはあるかしら？","Ufufu, Kaho bagaimana?
+Ada yang menarik perhatianmu?"
+4001062030350,果穂,どの役も楽しそうですー！,Peran mana pun kelihatan menyenangkan！
+4001062030360,果穂,"だからじゃんけんしませんか！
+勝った人が役を選べるんです！","Makanya ayo suit！
+Yang menang bisa memilih peran！"
+4001062030370,夏葉,"いいわ
+欲しいものは勝ち取ってこそよね！","Boleh.
+Hal yang diinginkan memang harus dimenangkan ya！"
+4001062030380,樹里,"……──わかった
+じゃあいくか","……──Paham.
+Kalau begitu ayo."
+4001062030381,果穂＆夏葉,……！,……！
+4001062030382,果穂＆樹里＆夏葉,じゃーんけーんぽん！,Suit！
+4001062030390,智代子,こちらの自然公園にあるハートとは──！,Hati di taman alam ini adalah──！
+4001062030400,凛世,"売店の……
+どら焼きでした……","Dorayaki……
+di kedai……"
+4001062030410,智代子,"それではミッションクリアに向けて、
+写真、撮らせていただきます！","Kalau begitu demi menyelesaikan misi,
+kami akan memotretnya！"
+4001062030420,智代子,"『はい、あーん』で
+食べる寸前の感じでいこう、凛世ちゃん……！","Dengan 『oke, aaa』
+buat seperti sesaat sebelum makan ya, Rinze-chan……！"
+4001062030430,凛世,はい……,Iya……
+4001062030440,智代子,はい、あーん！,"Oke, aaa！"
+4001062030450,凛世,あーん……,Aaa……
+0000000000000,芸人（ツッコミ）,"はーいおめでとう！
+無事クリアー！","Oke, selamat！
+Selesai dengan lancar！"
+4001062030451,智代子＆凛世,ありがとうございます！,Terima kasih！
+0000000000000,芸人（ツッコミ）,"ちなみにこちらのどら焼き、
+食べるといい縁に恵まれるかも！？　と言われています","Ngomong-ngomong dorayaki ini,
+katanya kalau dimakan mungkin diberkahi jodoh baik！？"
+0000000000000,芸人（ボケ）,ハート型ですからね,Karena berbentuk hati ya.
+0000000000000,芸人（ツッコミ）,"人間関係もですけど、お仕事も縁ですからね
+おふたりにもいい話が舞い込むかも","Hubungan antarmanusia juga, tapi pekerjaan juga jodoh,
+kalian berdua mungkin kedatangan kabar baik."
+4001062030460,智代子,だと嬉しいんですが──,Kalau begitu aku senang──
+4001062030470,夏葉,──『どうやら俺の話をしていたようだな』,──『Sepertinya kalian membicarakanku ya』
+4001062030480,智代子,『えっ！？　あなたは……！』,『Eh！？ Kamu……！』
+4001062030490,夏葉,"『智代子、俺の会社の専属になれ
+お前の世界を獲れる可愛さは、うちにこそ相応しい』","『Chiyoko, jadilah eksklusif perusahaanku.
+Keimutanmu yang bisa merebut dunia pantas untuk kami』"
+4001062030500,智代子,『大財閥のカリスマ御曹司、有栖川さん……！？』,"『Arisugawa-san, pewaris karismatik konglomerat besar……！？』"
+4001062030510,果穂,『待ってください！』,『Tunggu dulu！』
+4001062030520,果穂,"『ぼく、先輩と一緒にお仕事がしたいです……！
+今度のドラマの相手役、先輩がいいって頼んでるんですよ』","『Aku ingin bekerja bareng senpai……！
+Aku meminta senpai jadi lawan main drama berikutnya』"
+4001062030530,智代子,『同じ事務所の後輩アイドル、小宮くん……！』,"『Idol kouhai dari agensi yang sama, Komiya-kun……！』"
+4001062030540,樹里,"『わかってる。もうアイドルと一般人なんだって──
+でも、オレやっぱチョコのこと諦めらんねー……！』","『Aku paham. Kita sudah idol dan orang biasa──
+Tapi aku tetap nggak bisa menyerah soal Choco……！』"
+4001062030550,樹里,"『せめて少しでも近づきたくてこの職に就いたんだ
+オレが作るCMにはチョコしか考えられない……！』","『Setidaknya ingin sedikit mendekat, makanya aku mengambil pekerjaan ini.
+Untuk CM yang kubuat, hanya Choco yang terpikir……！』"
+4001062030560,智代子,『幼馴染みの広告代理店勤務、西城くん……！？』,"『Teman masa kecil yang bekerja di agensi iklan, Saijo-kun……！？』"
+4001062030570,智代子,"『ま、待って……！
+こんなに急に……っ』","『Tu-tunggu……！
+Tiba-tiba begini……』"
+4001062030580,凛世,『…………』,『…………』
+4001062030590,智代子,『り、凛世ちゃ──』,『Ri-Rinze-cha──』
+4001062030600,凛世,"『自分も……
+智代子さんの魅力に……とらわれております……』","『Saya juga……
+Terpikat…… pesona Chiyoko-san……』"
+4001062030610,凛世,"『どうぞ……ともに……
+杜野の店を……支えてくださいませ……』","『Silakan…… bersama……
+Topanglah…… toko Morino……』"
+4001062030620,智代子,"『──ッ、凛世ちゃんじゃない……！
+話題の料亭の若き主、杜野さん……！！』","『──Uh, bukan Rinze-chan……！
+Pemilik muda restoran Jepang yang sedang dibicarakan, Morino-san……！！』"
+4001062030621,一同,『────さぁ、どの仕事を選ぶ？』,"『────Nah, pekerjaan mana yang kamu pilih?』"
+4001062030630,智代子,"『いい話がありすぎて……！
+私この先、どうなっちゃうの────！？』","『Kabar baiknya terlalu banyak……！
+Sesudah ini aku akan jadi apa────！？』"
+4001062030631,一同,『ちゃんちゃん！』,『Selesai！』
+4001062030632,一同,あははははっ,Ahahaha.
+0000000000000,芸人（ツッコミ）,熱演～！,Akting penuh semangat～！
+0000000000000,芸人（ボケ）,樹里ちゃんちょっと照れがなかった？,Juri-chan agak malu nggak?
+4001062030640,樹里,"えっ！
+照れない方が難しいですよ、これ……！","Eh！
+Nggak malu itu lebih sulit, ini……！"
+4001062030650,智代子,でもかっこよかったよ、樹里ちゃん！,"Tapi kamu keren lho, Juri-chan！"
+4001062030660,樹里,そういうのを追い打ちって言うんだぞ！,Itu namanya serangan lanjutan！
+4001062030670,智代子,えーっ,Eh.
+4001062030680,夏葉,"うふふ
+実現するといいわよね、たくさんのお仕事との縁","Ufufu.
+Semoga terwujud ya, banyak jodoh dengan pekerjaan."
+4001062030690,果穂,はい！,Iya！
+4001062030700,凛世,"みなさまの分も……
+買っております……","Untuk semuanya juga……
+Sudah kubeli……"
+4001062030710,樹里,え？,Eh?
+4001062030720,智代子,"どら焼き！
+みんなで食べて、放クラにいい縁もらってこう！　って！","Dorayaki！
+Ayo makan bareng dan dapat jodoh baik untuk Houkura！ Begitu！"
+4001062030730,凛世,"五重の願いを……
+かけましょう……","Ayo panjatkan……
+harapan lima lapis……"
+4001062030731,果穂＆樹里＆夏葉,……！,……！
+4001062030740,凛世,"どうぞ……
+お取りください……","Silakan……
+Ambil……"
+4001062030750,果穂,ありがとうございます！,Terima kasih！
+4001062030760,樹里,悪いな……！,Maaf ya……！
+4001062030770,夏葉,嬉しいわ,Aku senang.
+4001062030780,智代子,"みんな持ったかなー？
+『はい、あーん』でいくよー？　──はいっ","Semuanya sudah pegang?
+Kita lakukan dengan 『oke, aaa』 ya? ──Oke."
+4001062030781,一同,あーん！,Aaa！
+0000000000000,スタッフ,"オッケーです！
+こちらでのロケは以上で～！","Oke！
+Syuting di sini selesai～！"
+4001062030782,一同,ありがとうございました！,Terima kasih！
+4001062030790,智代子,"──みんな、もう一枚別パターンいい？
+放送後にツイスタに載せる用！","──Semuanya, boleh satu foto pola lain?
+Untuk dimuat di Twista sesudah siaran！"
+4001062030791,果穂＆樹里＆夏葉,！,！
+4001062030792,果穂＆樹里＆夏葉,あははっ,Ahaha.
+4001062030793,智代子＆凛世,……？,……?
+info,game_event_communications/400106203.json,
+Translator,Ruru,

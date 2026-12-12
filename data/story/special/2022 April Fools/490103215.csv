@@ -1,0 +1,213 @@
+id,name,text,trans
+4901032150010,雛菜,"ね、
+『Ａ』ってなんで殺されちゃったの～？","Hei,
+""A"" kenapa dibunuh ya~?"
+4901032150020,透,"んー……
+金庫の鍵をとる","Hmm……
+Kunci brankas ambil"
+4901032150030,小糸,"う、うん
+そうかもしれない、けど……","I-iya
+Begitu mungkin, sih……"
+4901032150040,小糸,"それ以外の動機も、あったのかも……
+『探偵』って恨みを買うものだし……","Selain itu motif juga, ada mungkin……
+""Detektif"" dendam dibeli hal dan……"
+4901032150050,雛菜,"あ～
+そうかもね～","Aa~
+Begitu mungkin ya~"
+4901032150060,円香,……じゃ、それ調べる？,"……Kalau begitu, itu selidiki?"
+4901032150070,円香,"すみません
+あなたにも手伝ってもらいたいのですが","Maaf
+Kamu juga bantu ingin sih"
+0000000000000,弟子,あ……私ですか？,Ah…… saya ya?
+4901032150080,円香,他に誰かいるんですか,Lain siapa ada ya
+0000000000000,off,20XX年 XX月 XX日 午前,20XX XX bulan XX hari pagi
+0000000000000,弟子,"お邪魔します
+何かお手伝いできることはございますか？","Permisi
+Sesuatu bantu bisa ada nggak?"
+4901032150090,雛菜,"ん～？
+別にないですね～","Hmm~?
+Nggak ada ya~"
+4901032150100,雛菜,"なんか、『天井努』って名前が出てきたので
+みんなに知ってるか聞いてました～","Entah, ""Amai Tsutomu"" nama keluar jadi
+semua tahu nggak tanya lho~"
+4901032150110,小糸,あ……わ、わたしは……,Ah…… a-aku……
+4901032150120,小糸,"ろ、ロビーの隅に『Ａ』の手帳を見つけたので
+それを持ってきて、読んでました……！","Su-sudut lobi buku catatan ""A"" temukan jadi
+itu bawa, baca lho……!"
+0000000000000,弟子,そんなところに手帳が……？,Tempat seperti itu buku catatan……?
+4901032150130,透,置いたんじゃないんだ、弟子が,"Taruh bukan lho, murid"
+4901032150140,透,"じゃ
+『Ａ』か、犯人","Kalau begitu
+""A"" atau, pelaku"
+4901032150150,円香,"……まあ、今はわからないけど
+読ませようとした誰か、ってことね","……Yah, sekarang nggak paham sih
+Baca ingin seseorang, gitu ya"
+4901032150160,円香,"弟子のあなたは、
+手帳の中身を知っています？","Murid kamu,
+buku catatan isi tahu nggak?"
+0000000000000,弟子,"いや……
+そんなものがあったことも今、初めて知りました……","Nggak……
+Hal seperti itu ada juga sekarang, pertama tahu……"
+4901032150170,円香,……そうですか,"……Begitu, ya"
+4901032150180,円香,それならあなたも見るべきですね,Kalau begitu kamu juga lihat harus ya
+0000000000000,弟子,（手帳を受け取って読めば……）,(Buku catatan terima baca kalau……)
+0000000000000,弟子,"（この場に呼ばれた探偵たちのうち
+何人かの名前が書かれているようだ）","(Tempat ini dipanggil detektif dari
+beberapa nama tertulis kayaknya)"
+0000000000000,弟子,（その中でも目を引くのは──）,(Di antaranya menarik mata──)
+0000000000000,弟子,"（幽谷霧子、浅倉透の名前の横には
+揃ってマルがつけられていること）","(Yukoku Kiriko, Asakura Toru nama samping
+sama lingkaran diberi hal)"
+0000000000000,弟子,"（また、八宮めぐると和泉愛依の名前の横には
+チェックがつけられていることだ）","(Lalu, Hachimiya Meguru dan Izumi Mei nama samping
+cek diberi hal lho)"
+4901032150190,透,"……でね
+思いだしたんだ、『天井努』","……Lalu ya
+Ingat lho, ""Amai Tsutomu"""
+4901032150200,透,"何があったかは知らないけど……
+私の家族が時々、恨みを込めて呟いていた名前だって","Apa ada nggak tahu sih……
+Keluargaku kadang, dendam gumam nama gitu"
+4901032150210,雛菜,"ここに書かれてる人には
+何か因縁があったのかもしれないですね～","Sini tertulis orang
+sesuatu hubungan ada mungkin ya~"
+4901032150220,雛菜,知らないけど,Nggak tahu sih
+4901032150230,雛菜,"失くなった真相ファイルがあれば
+わかるかも～？","Hilang file kebenaran ada kalau
+paham mungkin~?"
+0000000000000,弟子,確かに、そうですね……,"Memang, iya ya……"
+4901032150240,円香,予断は禁物,Praduga dilarang
+4901032150250,小糸,あ……あと……！,Ah…… lalu……!
+4901032150260,小糸,"ここで寝てた時
+天井の方から何か物音がした、って……","Sini tidur waktu
+langit-langit arah sesuatu suara ada, gitu……"
+4901032150270,透,"うん
+天井裏じゃなくて、たぶん屋根なんだけど","Iya
+Balik langit-langit bukan, mungkin atap sih"
+4901032150280,透,"ギシッ……ギシッ……って
+死亡推定時刻……ベッドで寝転がってた時","Kriet…… kriet…… gitu
+Perkiraan waktu kematian…… kasur rebahan waktu"
+4901032150290,円香,"……
+外って確認できますか","……
+Luar cek bisa nggak"
+4901032150300,円香,よければ案内してもらえると,Kalau boleh antar senang
+0000000000000,弟子,"なるほど……そうですね
+確かに、第三者である私が立ち会った方がよさそうです","Begitu ya…… iya ya
+Memang, pihak ketiga saya hadir lebih bagus kayaknya"
+0000000000000,弟子,この後も、あなたたちの発言を信用するためにも,"Setelah ini juga, ucapan kalian percaya untuk juga"
+4901032150310,円香,……話が早くて助かります,……Cerita cepat membantu
+0000000000000,弟子,昨日の雨も上がって、いい天気ですね,"Hujan kemarin juga berhenti, cuaca bagus ya"
+4901032150320,小糸,あ……はい,Ah…… iya
+4901032150330,小糸,"透ちゃんの部屋の上を通って降りるなら
+どの辺りになりそうか、考えやすそうですね……","Kamar Toru-chan atas lewat turun kalau
+sekitar mana jadinya, pikir mudah kayaknya ya……"
+4901032150340,透,んー……,Hmm……
+4901032150350,雛菜,"屋敷の回りの足跡は２種類だけど
+どっちも降りてきた感じじゃなさそう～？","Sekitar rumah jejak kaki 2 jenis sih
+dua-duanya turun rasa bukan kayaknya~?"
+4901032150360,円香,"多分、八宮さんと有栖川さんの……？
+外、うろついていたって言ってたし","Mungkin, Hachimiya-san dan Arisugawa-san……?
+Luar, berkeliaran bilang sih"
+4901032150370,雛菜,"ん～……
+ね、この辺って","Hmm~……
+Hei, sekitar sini"
+4901032150380,雛菜,道具がなくても降りられそうじゃない～？,Alat nggak ada pun bisa turun bukan~?
+4901032150390,小糸,"ぴぇ……！
+雨樋とか飾りを辿って……ってこと……？","Pye……!
+Talang hujan atau hiasan telusuri…… gitu……?"
+4901032150400,小糸,"…………！
+あ、あれ……！","…………!
+A-itu……!"
+4901032150410,雛菜,"あは～
+踏み荒らされた跡発見～！","Aha~
+Diinjak rusak bekas temukan~!"
+4901032150420,透,んー……,Hmm……
+4901032150430,透,"ここ、いい感じに降りられそうじゃない？
+ちょうど部屋の上らへんだし","Sini, rasa bagus bisa turun bukan?
+Pas kamar atas sekitar dan"
+4901032150440,小糸,"き、昨日はぬかるんでたから……
+足跡、少ししか残ってないけど","Ke-kemarin becek soalnya……
+Jejak kaki, sedikit saja tersisa sih"
+4901032150450,小糸,"あ、歩き去るものだけで
+ここに来た跡はないみたいです……！","Ah, pergi saja
+sini datang bekas nggak ada kayaknya……!"
+4901032150460,小糸,なので──,Makanya──
+0000000000000,弟子,"浅倉さんの部屋の上を通った何者かが、
+ここに降りてきた、って考えるのが妥当ですね……","Kamar Asakura-san atas lewat seseorang,
+sini turun, gitu pikir wajar ya……"
+0000000000000,弟子,犯人はもしかしたら──,Pelaku mungkin──
+select,,天窓から脱出した？,Jendela atap dari kabur?
+select,,翼があるのかも？,Sayap ada mungkin?
+select,,外部犯では？,Pelaku luar ya?
+4901032150470,小糸,"わ、わたしもそうかなって……
+屋敷の周りに『やってきて消えた』足跡がないので……","A-aku juga begitu ya gitu……
+Sekitar rumah ""datang hilang"" jejak kaki nggak ada soalnya……"
+4901032150480,円香,"何……？
+飛んだってこと？","Apa……?
+Terbang gitu?"
+4901032150490,雛菜,"それって『怪盗２８３』のこと～？
+じゃあなんで足跡残ってるの？","Itu ""Kaito 283"" ya~?
+Kalau begitu kenapa jejak kaki tersisa?"
+4901032150500,小糸,"天窓から出てここに降りた、のかな……？
+屋敷の周りに『やってきて消えた』足跡がないし……","Jendela atap dari keluar sini turun, ya……?
+Sekitar rumah ""datang hilang"" jejak kaki nggak ada dan……"
+4901032150510,透,"吊り橋が落ちる前にやって来て、
+どこかに身を隠していた人がいたって話？","Jembatan gantung jatuh sebelum datang,
+di mana sembunyi orang ada cerita?"
+4901032150520,雛菜,へ～,He~
+4901032150530,雛菜,"入り口もひとつしかないし
+結構人も多いのに","Pintu masuk juga satu saja dan
+cukup orang banyak padahal"
+4901032150540,雛菜,見つからずに隠れてたならすごいね～,Nggak ketemu sembunyi kalau hebat ya~
+4901032150550,円香,"…………
+ありえないとは言わないけど、考えづらい","…………
+Nggak mungkin nggak bilang sih, susah pikir"
+4901032150560,円香,"偶然、天窓を開けたままにした、
+呼んでもいない人間を迎え入れた……","Kebetulan, jendela atap buka tetap,
+nggak panggil manusia terima……"
+4901032150570,円香,"そんな杜撰さで不審者の侵入を許したと？
+『Ａ』ともあろう人が","Kecerobohan seperti itu penyusup masuk izinkan gitu?
+""A"" orang"
+0000000000000,弟子,そう、ですね……,"Begitu, ya..."
+4901032150580,小糸,あ、あの……,A-anu...
+4901032150590,小糸,"て、天窓から出てここに降りた……
+ってことはない、ですかね……？","Je-jendela atap dari keluar sini turun……
+gitu nggak ada, ya……?"
+4901032150600,小糸,屋敷の周りに『やってきて消えた』足跡がありませんし……,"Sekitar rumah ""datang hilang"" jejak kaki nggak ada dan……"
+4901032150610,小糸,"客室棟の窓から出て、透ちゃんの部屋の上を通って、
+ここに降りるのも変な気がしますし……","Gedung tamu jendela dari keluar, kamar Toru-chan atas lewat,
+sini turun juga aneh rasa dan……"
+0000000000000,弟子,"この足跡は、八宮さんや有栖川さんの足跡からも遠い……
+ふたりが足跡を偽装した可能性は薄そうですね","Jejak kaki ini, Hachimiya-san atau Arisugawa-san jejak kaki dari juga jauh……
+Dua orang jejak kaki palsukan kemungkinan tipis kayaknya ya"
+4901032150620,透,"ミステリーだね
+天窓から脱出する犯人って","Misteri ya
+Jendela atap dari kabur pelaku gitu"
+4901032150630,雛菜,"あは～
+そうですね～","Aha~
+Iya ya~"
+4901032150640,雛菜,"でも、天窓に上るのって難しそうじゃない？
+さっき見たでしょ～？","Tapi, jendela atap naik sulit kayaknya bukan?
+Barusan lihat kan~?"
+4901032150650,雛菜,"リモコンで開けてみたけど、
+屋根にロープとかもかけられなさそうだったし","Remote buka coba sih,
+atap tali atau juga nggak bisa pasang kayaknya dan"
+4901032150660,透,それもそうか,Itu juga ya
+4901032150670,小糸,"で、でも、足音がして、
+足跡があるのも事実だから……","Ta-tapi, suara kaki ada,
+jejak kaki ada juga fakta soalnya……"
+4901032150680,小糸,"天窓から脱出してない、って
+言い切れないんじゃないかな……","Jendela atap dari nggak kabur, gitu
+nggak bisa pastikan bukan ya……"
+4901032150690,透,一理あるね、なるほど,"Ada benarnya ya, begitu ya"
+4901032150700,雛菜,"もうちょっと足跡
+綺麗に残ってたらよかったのにね～","Sedikit lagi jejak kaki
+cantik tersisa kalau bagus padahal ya~"
+4901032150710,雛菜,"あんまり大きくない
+レディースの靴って感じかな～……","Nggak terlalu besar
+sepatu perempuan rasa ya~……"
+4901032150720,円香,……弟子のあなたにとっては朗報では？,……Murid kamu untuk berita bagus bukan?
+4901032150730,円香,この足跡は自分のものではない、と主張できるわけですから,"Jejak kaki ini milik sendiri bukan, gitu klaim bisa soalnya"
+0000000000000,弟子,……ありがとうございます,……Terima kasih
+0000000000000,弟子,それでは、部屋に戻りましょうか,"Kalau begitu, kamar kembali yuk ya"
+info,special_communications/490103215.json,
+Translator,OrangeKabocha,

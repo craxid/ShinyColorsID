@@ -1,0 +1,144 @@
+id,name,text,trans
+0000000000000,off,20XX年 XX月 XX日 13:18,20XX XX XX 13:18
+0000000000000,弟子,"（みんなからいろいろ話を聞いたが
+まだ、全容はつかめていない……）","(Aku sudah mendengar berbagai cerita dari semua orang, tapi
+masih belum bisa menangkap gambaran utuhnya……)"
+0000000000000,弟子,"（もう一度、
+現場に足を運んでおく必要がありそうだ……）","(Sepertinya aku perlu datang lagi
+ke lokasi kejadian……)"
+0000000000000,弟子,（確かめたいこともあるしな……）,(Ada juga hal yang ingin kupastikan……)
+4901032170010,めぐる,"……ね
+なんかおかしいよね……？","……Hei
+Ada yang aneh, ya……?"
+4901032170020,真乃,"うん……
+どうしてこんな傷がついてるんだろう……？","Iya……
+Kenapa bisa ada goresan seperti ini……?"
+4901032170030,灯織,"跡がついているものとついていないものがある
+何か理由があるのかもしれない","Ada yang berbekas dan ada yang tidak
+Mungkin ada alasannya"
+0000000000000,弟子,何か見つかりましたか？,Apa kalian menemukan sesuatu?
+4901032170040,めぐる,"お弟子さん！　ちょうどいいところに！
+あのね、これ見てくれる……？","Murid-san!　Pas sekali datangnya!
+Um, maukah kamu melihat ini……?"
+0000000000000,弟子,"（八宮めぐるは、CDやレコードを飾っているオブジェの裏側、
+壁から伸びる棒を指さした）","(Hachimiya Meguru menunjuk batang yang menjulur dari dinding,
+di sisi belakang objek pajangan CD dan piringan hitam)"
+4901032170050,灯織,"よく見ると、いくつかに
+何か硬いもので擦ったような傷がついているんです","Kalau diperhatikan, beberapa di antaranya
+tergores seperti digesek benda keras"
+4901032170060,灯織,『Ａ』が何かをここにかけたのではないかと,Kami menduga 'A' menggantungkan sesuatu di sini
+0000000000000,弟子,"『Ａ』は几帳面な方でしたから、人に見えない裏側とはいえ
+傷がつくようなことはしないと思いますが……","'A' adalah orang yang teliti, jadi meski di sisi belakang yang tidak terlihat orang,
+saya rasa beliau tidak akan melakukan hal yang menimbulkan goresan……"
+4901032170070,めぐる,どうしたの、真乃？,"Ada apa, Mano?"
+4901032170080,真乃,"灯織ちゃん、めぐるちゃん、お弟子さんも……っ
+これを見てください","Hiori-chan, Meguru-chan, Murid-san juga……
+lihat ini, dong"
+4901032170090,灯織,"ゴルフクラブ？
+──これ…………","Stik golf?
+──Ini…………"
+4901032170100,真乃,うん,Iya
+4901032170110,真乃,"グリップの下──金属の棒のあたりと、ヘッドの手前に
+同じように跡があるんです","Di bawah grip──sekitar batang logamnya, dan di depan head-nya
+ada bekas yang sama"
+4901032170120,めぐる,"本当だ
+オブジェ裏の棒の跡と、何か関係あるのかな？","Benar juga
+Apa bekas di batang belakang objek pajangan itu ada hubungannya?"
+4901032170130,灯織,"そこまではわからない
+でも、他にも同じ状態のクラブがある","Sampai situ belum tahu
+Tapi, ada stik lain yang kondisinya sama"
+4901032170140,真乃,うん,Iya
+0000000000000,弟子,…………,…………
+0000000000000,弟子,……他の探偵が教えてくれました,……Detektif lain memberitahu saya
+0000000000000,弟子,"もしかしたら、『Ａ』の遺体は
+死後に動かされたかもしれない、と……","Mungkin saja jenazah 'A'
+dipindahkan setelah beliau meninggal, katanya……"
+0000000000000,弟子,"（……俺は３人に、大崎姉妹から聞いた
+胸ポケットの内側の紙の話……）","(……Aku menceritakan kepada mereka bertiga soal kertas di sisi dalam saku dada
+yang kudengar dari kakak-beradik Osaki……)"
+0000000000000,弟子,"（……死亡推定時刻をずらすための工作では？
+という推論を話した）","(……dan dugaan bahwa itu rekayasa untuk menggeser
+perkiraan waktu kematian)"
+4901032170150,灯織,"なるほど……
+でしたら、絨毯をずらしてみるのはどうでしょうか","Begitu……
+Kalau begitu, bagaimana kalau kita geser karpetnya?"
+4901032170160,灯織,"絨毯の上で遺体を動かした形跡はありません
+とすれば──","Tidak ada tanda jenazah dipindahkan di atas karpet
+Kalau begitu──"
+4901032170170,灯織,床に血痕があると考える方が自然です,Lebih wajar mengira ada noda darah di lantai
+4901032170180,めぐる,"確かに！
+灯織さすが！","Benar juga!
+Hiori memang hebat!"
+4901032170190,真乃,お弟子さん、絨毯を動かしてみてもかまいませんか？,"Murid-san, bolehkah kami menggeser karpetnya?"
+0000000000000,弟子,"大丈夫ですよ
+私も手伝います","Tidak apa-apa, kok
+Saya juga akan membantu"
+4901032170200,めぐる,"ありがとう！
+せーので引っ張ろう！","Makasih!
+Tarik bareng-bareng pas hitungan ya!"
+4901032170210,灯織,ご遺体には気を付けて,Hati-hati dengan jenazahnya
+4901032170220,真乃,うん……っ,Iya……
+4901032170230,真乃,……っ,……
+4901032170240,真乃,この血痕……──,Noda darah ini……──
+0000000000000,弟子,"遺体の発見時とは違う場所に、
+広がっていますね……","Berada di tempat yang berbeda dari saat jenazah ditemukan,
+dan menyebar, ya……"
+0000000000000,弟子,"やはり『Ａ』の遺体は、頭部に一撃を受けた後、
+何者かに動かされたとみてよさそうです……","Sepertinya memang benar, setelah menerima satu pukulan di kepala,
+jenazah 'A' dipindahkan oleh seseorang……"
+4901032170250,灯織,"血痕に引きずった跡がありません
+絨毯が動かされたのは、血が乾いてからのようですね","Tidak ada bekas seretan pada noda darahnya
+Karpetnya sepertinya digeser setelah darahnya kering"
+4901032170260,めぐる,"うん
+でもそうすると……────","Iya
+Tapi kalau begitu……────"
+4901032170270,真乃,犯人は、なんのために遺体を動かしたんでしょう……,"Untuk apa pelaku memindahkan jenazahnya, ya……"
+select,,"動かしたのが
+犯人とは限らない","Belum tentu yang
+memindahkannya pelaku"
+select,,"死亡推定時刻を
+ずらすため？","Untuk menggeser perkiraan
+waktu kematian?"
+select,,"かわいそうに
+思ったのかも","Mungkin karena
+kasihan"
+0000000000000,弟子,私はそう思います,Saya rasa begitu
+4901032170280,真乃,"そ、そうですね……っ
+すみません……","Be-benar juga……
+Maaf……"
+4901032170290,灯織,"死亡推定時刻の後に、
+この部屋の方に来た人がいたのを忘れていました……","Saya lupa ada orang yang datang ke ruangan ini
+setelah perkiraan waktu kematian……"
+0000000000000,弟子,……でしょうか,……Mungkin begitu
+4901032170300,めぐる,"本当にそれだけなのかな？
+なんだかしっくりこないような……","Apa benar hanya itu alasannya?
+Rasanya ada yang kurang pas……"
+4901032170310,灯織,そうだね,"Iya, ya"
+0000000000000,弟子,そう思いました,Saya rasa begitu
+4901032170320,真乃,"えっと……
+最初は死亡推定時刻をずらそうと思っていたけれど……","Um……
+Awalnya ingin menggeser perkiraan waktu kematian, tapi……"
+4901032170330,真乃,"雨に打たれている姿を見て、やっぱりやめようと思った
+……ということでしょうか……？","Melihat sosoknya kehujanan, jadi berubah pikiran dan membatalkannya
+……maksudmu begitu……?"
+4901032170340,めぐる,真乃の言うとおりで、それだとちょっと変だよね,"Seperti kata Mano, kalau begitu agak aneh, ya"
+4901032170350,めぐる,"犯人って、最初から凶器を持ち込んでるような
+殺意の高い人だよ？","Pelakunya orang yang sejak awal membawa senjata,
+niat membunuhnya tinggi, lho?"
+4901032170360,灯織,そうだね,"Iya, ya"
+4901032170370,灯織,"そもそも、死亡推定時刻をずらしたいなら、
+天窓の下から移動させる必要はない……","Lagipula, kalau ingin menggeser perkiraan waktu kematian,
+tidak perlu memindahkannya dari bawah jendela atap……"
+4901032170380,めぐる,もうちょっと考えてみないとダメそう！,Sepertinya kita harus memikirkannya sedikit lagi!
+4901032170390,めぐる,"でもでも、なんとなく
+犯人の行動がわかってきた気がする","Tapi tapi, aku mulai merasa paham
+tindakan pelakunya"
+4901032170400,真乃,光が……見えてきた気がします,Cahayanya……rasanya mulai terlihat
+0000000000000,弟子,"ええ、ですが……
+まだ、犯人を特定するには足りない情報がありそうです","Benar, tapi……
+sepertinya masih ada informasi yang kurang untuk mengidentifikasi pelakunya"
+4901032170410,めぐる,"うん
+頑張ろう！","Iya
+Ayo semangat!"
+info,special_communications/490103217.json,
+Translator,OrangeKabocha,

@@ -1,0 +1,129 @@
+id,name,text,trans
+select,,遺体を調べる,Memeriksa jenazah
+select,,部屋を調べる,Memeriksa kamar
+select,,"クローゼットを
+調べる","Memeriksa
+lemari"
+0000000000000,弟子,"死亡推定時刻は､幅を広めに見積もって
+昨夜の21時半から23時の間のようですね","Perkiraan waktu kematian, dengan rentang yang diperlebar,
+sepertinya antara pukul setengah sepuluh dan sebelas tadi malam"
+0000000000000,弟子,おそらくは即死……,Mungkin meninggal seketika……
+4901032340010,霧子,"……
+死因は背後から鈍器で殴られたこと……","……
+Penyebab kematiannya dipukul benda tumpul dari belakang……"
+4901032340020,霧子,だいぶ重たいもので殴られたみたい……,Sepertinya dipukul benda yang cukup berat……
+4901032340030,咲耶,ゴルフクラブやトロフィー……,Stik golf dan trofi……
+4901032340040,咲耶,凶器になりそうなものは色々あるけれど──,"Ada berbagai barang yang bisa jadi senjata, tapi──"
+4901032340050,咲耶,血のついたものは見当たらないね,"tidak terlihat ada yang terkena darah, ya"
+4901032340060,霧子,"転がってるゴルフクラブは、
+あの入れ物に立てられるのと同じ本数……","Jumlah stik golf yang tergeletak
+sama dengan yang bisa didirikan di wadah itu……"
+4901032340070,霧子,欠けているものはないみたい……,Sepertinya tidak ada yang kurang……
+0000000000000,弟子,"犯人がこの現場に初めて来たのなら、
+部屋に何があるのかは予想できないのではないかと……","Kalau pelaku baru pertama kali datang ke lokasi ini,
+dia pasti tidak bisa memperkirakan apa yang ada di kamar, menurut saya……"
+4901032340080,咲耶,ああ,Ya
+4901032340090,咲耶,"犯人は凶器を用意してきて、
+そのまま持ち帰ったと考えるのが自然だろう","Lebih wajar mengira pelaku menyiapkan senjata,
+lalu membawanya pulang begitu saja"
+4901032340100,咲耶,──財布と身分証がある,──Ada dompet dan kartu identitas
+4901032340110,咲耶,"……天井努
+これが彼の本名か……","……Amai Tsutomu
+Ini nama aslinya, ya……"
+4901032340120,霧子,…………,…………
+4901032340130,咲耶,"……？
+どうかした？","……?
+Ada apa?"
+4901032340140,霧子,なんでもありません……,Tidak apa-apa……
+0000000000000,弟子,"（幽谷霧子の様子も気になるが……
+他のところも見てみようかな）","(Keadaan Yukoku Kiriko juga mengganjal, tapi……
+coba kulihat tempat lain juga, deh)"
+4901032340150,結華,散らかされたものに目が行くけど……,"Mata tertuju pada barang yang diberantakkan, tapi……"
+4901032340160,結華,壁のCDとかレコードはなんなんだろうね……？,"CD dan piringan hitam di dinding itu apa, ya……?"
+4901032340170,摩美々,"『Ａ』は犯人にかまをかけて
+『うたわせる』ことが得意だったみたいー","'A' sepertinya pandai memancing pelaku
+dan membuatnya 'bernyanyi'"
+4901032340180,摩美々,……ですよねー？,"……Benar, kan?"
+0000000000000,弟子,ええ。田中さんの仰るとおりです,Iya. Seperti kata Tanaka-san
+0000000000000,弟子,"うたわせる……自分の口で犯行を自白させた方が、
+犯人は言い逃れできなくなる……","Membuatnya bernyanyi…… kalau membuat pelaku mengakui kejahatannya dengan mulut sendiri,
+pelaku tidak bisa berkelit……"
+0000000000000,弟子,『Ａ』はそう言っていました,'A' mengatakan begitu
+4901032340190,結華,"へぇ。じゃあこれには、『Ａ』がうたわせた犯人の
+音声データが入ってるかもしれないんだ","Hee. Kalau begitu, di sini mungkin ada data suara pelaku
+yang dibuat 'A' bernyanyi"
+4901032340200,結華,ふーん……,Hmm……
+4901032340210,摩美々,…………んー,…………Ng
+0000000000000,弟子,"どうかされたんですか？
+裏側をのぞき込んだりして……","Ada apa?
+Mengintip sisi belakangnya segala……"
+4901032340220,摩美々,"……レコードやCDを留めてる金具を登って
+天窓から脱出できないかって思ったんですケド","……Aku berpikir apakah bisa memanjat pengait penahan piringan hitam dan CD
+lalu melarikan diri lewat jendela atap, tapi"
+4901032340230,摩美々,"それをやったとしたら
+レコードやCDが外れちゃいますよねー","kalau melakukan itu,
+piringan hitam dan CD-nya akan lepas, kan"
+0000000000000,弟子,そうですね……,Benar juga……
+0000000000000,弟子,"もし登れたとしても、
+そこから天窓を閉めるのは難しいかもしれません","Meski bisa memanjat,
+dari sana menutup jendela atap mungkin sulit"
+0000000000000,弟子,"天窓の開閉は、
+今デスクの上に載っているリモコンで行うので……","Buka-tutup jendela atap dilakukan dengan
+remote yang sekarang ada di atas meja, jadi……"
+4901032340240,結華,"ワンチャン、リモコン持って外に出た後ボタンを押して、
+天窓が閉まりきるまでに放り込むのは──","Kalau-kalau, membawa remote keluar lalu menekan tombol,
+dan melemparkannya masuk sebelum jendela atap tertutup rapat adalah──"
+0000000000000,弟子,"だいぶ高さがあるので……
+リモコンが壊れてしまうかと","Cukup tinggi, jadi……
+remotenya akan rusak, saya rasa"
+4901032340250,結華,あはは、だよねー,"Ahaha, benar juga"
+4901032340260,結華,"そもそも落としただけじゃ
+綺麗に『置かれた』感じにはならないもんなぁ","Lagipula kalau hanya menjatuhkannya,
+tidak akan terasa seperti 'diletakkan' dengan rapi"
+4901032340270,恋鐘,"クローゼットん中の金庫……
+鍵ばこじ開けられたりはしとらんみたいやね","Brankas di dalam lemari……
+sepertinya kuncinya tidak dibongkar paksa, ya"
+4901032340280,恋鐘,中身は綺麗になくなっとる,Isinya hilang bersih
+4901032340290,恋鐘,"解毒剤も、事件の真相を綴じたファイルも、
+犯人が持っていったんやろね","Penawar racun dan berkas berisi kebenaran kasusnya juga,
+pasti dibawa pelaku, ya"
+0000000000000,弟子,そうですね……,Benar juga……
+4901032340300,恋鐘,"あと、クローゼットのそばに落ちとった鞄と
+デスクの引き出しが気になるばい……","Lalu, tas yang jatuh di dekat lemari dan
+laci meja mengganjal, nih……"
+4901032340310,恋鐘,"お弟子さん、見てみんね
+いろいろ引っかき回した跡があるばい","Murid-san, coba lihat
+Ada bekas mengobrak-abrik berbagai hal"
+0000000000000,弟子,"本当ですね
+犯人は何を探していたんでしょう……？","Benar juga
+Pelaku mencari apa, ya……?"
+0000000000000,弟子,……あと、これ──,"……Lalu, ini──"
+4901032340320,恋鐘,"うん、そん机……
+一番下の引き出しん中、色んな毒が入っとったばい","Iya, meja itu……
+di dalam laci paling bawah, ada berbagai racun"
+4901032340330,恋鐘,"昨日の夕食に混ぜた毒は、
+きっと『Ａ』がブレンドしたもんなんやろね","Racun yang dicampur ke makan malam kemarin,
+pasti racikan 'A', ya"
+0000000000000,弟子,…………,…………
+0000000000000,弟子,"毒の種類を特定して、解毒剤がなくても
+なんとかなるように動くのは無理そうですね……","Menentukan jenis racunnya dan bergerak agar bisa mengatasi
+tanpa penawar racun sepertinya mustahil, ya……"
+4901032340340,恋鐘,でも、お弟子さん！,"Tapi, Murid-san!"
+4901032340350,恋鐘,"今回のは、解毒剤ば自分だけこっそり飲んで、
+あとは割るような犯人じゃなか……！","Pelaku kali ini bukan orang yang meminum penawar racun sendiri diam-diam,
+lalu memecahkan sisanya……!"
+4901032340360,恋鐘,"自分以外の２５人ば殺すとに、
+ためらいがあった人ばい！","Dia orang yang ragu
+untuk membunuh 25 orang selain dirinya!"
+4901032340370,恋鐘,やけん……,Makanya……
+4901032340380,恋鐘,"うちは探偵のみんなと協力して犯人ば見つけ出して、
+生き残る気まんまんばい！","Aku bertekad bekerja sama dengan semua detektif untuk menemukan pelaku,
+dan bertahan hidup!"
+select,,遺体を調べる,Memeriksa jenazah
+select,,部屋を調べる,Memeriksa kamar
+select,,"クローゼットを
+調べる","Memeriksa
+lemari"
+select,,調査を終える,Mengakhiri penyelidikan
+info,special_communications/490103234.json,
+Translator,OrangeKabocha,

@@ -1,0 +1,64 @@
+id,name,text,trans
+0000000000000,弟子,"和泉さん
+解毒剤は──","Izumi-san
+Penawar racunnya──"
+4901032210010,愛依,"うちが持ってないの……
+わかってるっしょ……？","Aku tidak memegangnya……
+kamu tahu, kan……?"
+0000000000000,弟子,…………そうですね,…………Benar juga
+4901032210020,千雪,"……お疲れ様です
+っていうのも、変な感じかな……？","……Terima kasih atas kerja kerasnya
+kalau bilang begitu, rasanya aneh, ya……?"
+0000000000000,弟子,"真犯人登場、の台詞としては……
+気が利いているかと","Sebagai kalimat kemunculan pelaku sebenarnya……
+saya rasa itu cukup peka"
+0000000000000,弟子,"でも、いいんですか？
+ロビーを離れて……","Tapi, tidak apa-apa?
+Meninggalkan lobi……"
+4901032210030,千雪,"ふふっ、遅いから様子を見にいく、って言って……
+ちょっと強引に来ちゃいました","Fufu, kubilang karena lama, aku akan melihat keadaannya……
+jadi aku datang agak memaksa"
+4901032210040,愛依,"……
+で、どうするの……解毒剤……","……
+Lalu, bagaimana…… penawar racunnya……"
+4901032210050,千雪,そうね……,"Begitu, ya……"
+4901032210060,千雪,"あの子たちに渡したら
+きっと、真実に気がついちゃうから……","Kalau diberikan kepada anak-anak itu,
+mereka pasti akan menyadari kebenarannya, jadi……"
+4901032210070,千雪,砂糖水を飲んでもらおうかなって,Aku berpikir akan membuat mereka minum air gula saja
+4901032210080,愛依,……みんな……？,……Semua orang……?
+4901032210090,愛依,"……あんたなら……
+……そうするよね……","……Kalau kamu……
+……memang akan begitu, ya……"
+4901032210100,千雪,"こちらが解毒剤のアンプルです
+お弟子さんもどうぞ","Ini ampul penawar racunnya
+Murid-san juga silakan"
+4901032210110,千雪,残りは私が廃棄します,Sisanya akan kubuang
+4901032210120,愛依,…………,…………
+4901032210130,千雪,ふふ、そんな顔をしないでほしいな？,"Fufu, jangan pasang wajah seperti itu, dong?"
+4901032210140,千雪,"秘密を守り通した愛依ちゃんは
+これからもずっと、家族と穏やかに暮らしていける","Mei-chan yang menjaga rahasia sampai akhir
+seterusnya bisa hidup tenang bersama keluarga"
+4901032210150,千雪,それだけじゃなくて……,Bukan hanya itu……
+4901032210160,千雪,"『Ａ』のお金とファイルの情報を使って
+もっと楽しく、もっと豊かな日々を送れるんだもの","Dengan menggunakan uang dan informasi berkas 'A',
+kamu bisa menjalani hari-hari yang lebih menyenangkan dan lebih kaya"
+4901032210170,千雪,未来は薔薇色……,Masa depannya berwarna mawar……
+4901032210180,千雪,そうでしょう？,Bukankah begitu?
+4901032210190,愛依,"…………みんなを殺して……
+……だけどね……","…………Setelah membunuh semua orang……
+……tapi, ya……"
+4901032210200,千雪,…………,…………
+4901032210210,千雪,"あなたたちはアンプルを受け取った
+もう、逃れようもなく……私の共犯者","Kalian menerima ampulnya
+Sudah tidak bisa lolos lagi…… kalian kaki tanganku"
+4901032210220,千雪,"罪の意識とか、良心とか……
+余計なものは捨てておくことね","Rasa bersalah, hati nurani, dan sebagainya……
+buang saja hal yang tidak perlu itu"
+0000000000000,弟子,ああ,Ya
+4901032210230,愛依,…………,…………
+4901032210240,千雪,"…………ふふっ
+今後とも末永く、よろしくね","…………Fufu
+Mohon bantuannya untuk seterusnya, ya"
+info,special_communications/490103221.json,
+Translator,OrangeKabocha,

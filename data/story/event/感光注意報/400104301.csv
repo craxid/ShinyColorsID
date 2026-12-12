@@ -1,0 +1,64 @@
+id,name,text,trans
+0000000000000,プロデューサー,────ええと……,────Anu……
+0000000000000,プロデューサー,……これは…………シュレッダー行きかな,……Ini………… masuk penghancur kertas kali ya
+0000000000000,プロデューサー,"……
+いや────",……\nNggak────
+0000000000000,プロデューサー,"とっとくか
+うん",Simpan saja deh\nIya
+0000000000000,プロデューサー,はぁー────────,Haa────────
+0000000000000,はづきからの連絡,"『倉庫の大掃除前に、
+不要なものの廃棄をお願いします』","『Sebelum bersih-bersih besar gudang,\ntolong buang barang yang tidak diperlukan』"
+0000000000000,プロデューサー,──────終わらないなぁ……！,──────Nggak selesai-selesai ya……!
+0000000000000,プロデューサー,────────っ,────────Hm?
+4001043010010,霧子,────あ、メッセ……,"────Ah, ada pesan……"
+0000000000000,プロデューサー,"────く、崩しちゃったか……
+『小道具関係・アンティーカ』…………",────R-rubuh ya……\n『Perlengkapan properti kecil・L'Antica』…………
+0000000000000,プロデューサー,"……
+何か割ったりしてなければいいけど────",……\nSemoga tidak ada yang pecah────
+0000000000000,プロデューサー,──────はぁー,──────Haa
+4001043010020,恋鐘,"ふぇ、なんやろ～
+グループに来とるばい～","Wah, apa ya～\nAda pesan di grup～"
+4001043010030,恋鐘,え～っと～～────,Anu～～────
+0000000000000,プロデューサー,"──────よし、と
+これで最後かな",──────Oke\nIni yang terakhir kali ya
+0000000000000,プロデューサー,"…………あれ。なんだこれ
+インスタントカメラ？",…………Lho. Apa ini\nKamera sekali pakai?
+0000000000000,プロデューサー,だいぶ古い感じだけど────,Kelihatannya sudah cukup tua sih────
+0000000000000,プロデューサー,"『倉庫で見つけたんだけど
+これ、みんなのかな？』",『Aku menemukannya di gudang\nini punya siapa ya?』
+4001043010040,摩美々,"……えー
+何これ……",……Eeh\nApa ini……
+0000000000000,プロデューサー,"『大掃除してたら
+アンティーカ用の収納棚から出てきたんだ』",『Waktu bersih-bersih besar\nkeluar dari rak penyimpanan L'Antica』
+4001043010050,結華,"……？
+わりと年代物じゃん",……?\nLumayan barang lama tuh
+0000000000000,プロデューサー,"『すまんな
+心当たりがなければ大丈夫だよ』","『Maaf ya\nkalau tidak ada yang merasa punya, tidak apa-apa』"
+4001043010060,咲耶,"……
+初めて見た、と思うのだけれど────",……\nRasanya baru pertama kali lihat sih────
+4001043010070,咲耶,『すまない、私は覚えがないな』,"『Maaf, aku tidak ingat』"
+0000000000000,プロデューサー,……おっと,……Ups
+4001043010080,結華,『三峰も初めて見る』,『Mitsumine juga baru pertama kali lihat』
+4001043010090,恋鐘,『うちも！！！！！！』,『Aku juga!!!!!!』
+4001043010100,摩美々,『私も』,『Aku juga』
+4001043010110,霧子,『わたしもです＾＾』,『Aku juga^^』
+0000000000000,プロデューサー,"────まぁ、そうか
+ちょっと古いもんな","────Ya, begitu ya\nMemang agak tua sih"
+0000000000000,プロデューサー,……あ、はづきさん────,"……Ah, Hazuki-san────"
+0000000000000,プロデューサー,────も、わからないと,────juga tidak tahu katanya
+0000000000000,プロデューサー,"……
+フィルム、ちょっとだけ残ってる",……\nFilmnya masih tersisa sedikit
+0000000000000,プロデューサー,"『ありがとう。誰も心当たりがないみたいだから
+現像してみるよ』",『Makasih. Sepertinya tidak ada yang merasa punya\njadi akan kucetak ya』
+0000000000000,プロデューサー,"────でも、せっかく現像するんなら
+使い切りたいよな……","────Tapi, kalau mau dicetak\nsekalian habiskan filmnya ya……"
+0000000000000,プロデューサー,……よし,……Oke
+0000000000000,プロデューサー,『さっきのやつ、ありがとな』,"『Soal yang tadi, makasih ya』"
+0000000000000,プロデューサー,"『フィルムが少し余ってるから、
+みんなのこと撮らせてもらおうかな』","『Filmnya masih tersisa sedikit,\njadi boleh kupakai memotret kalian?』"
+0000000000000,プロデューサー,"『明日から少し持ち歩くから、
+ひとり一枚、ポートレート撮影！』","『Mulai besok akan kubawa-bawa,\nsatu orang satu foto, pemotretan potret!』"
+0000000000000,プロデューサー,"『付き合ってもらえたら嬉しいよ』────と
+うん",『Senang kalau kalian mau ikut』────begitu\nIya
+info,game_event_communications/400104301.json,
+Translator,Ruru,

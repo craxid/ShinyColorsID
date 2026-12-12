@@ -1,0 +1,40 @@
+id,name,text,trans
+4901032090010,霧子,現場の調査は、こんなところでしょうか……,"Penyelidikan lokasi, segini ya……"
+4901032090020,咲耶,そうだね,Iya
+4901032090030,咲耶,"この部屋からも遺体からも
+『アレ』が見つからないのが気になるし……","Kamar ini dari mayat dari
+""itu"" nggak temukan penasaran sih……"
+4901032090040,摩美々,『アレ』ねー,"""Itu"" ya"
+0000000000000,弟子,アレって……,Itu……
+select,,ファイルのことですか？,File ya?
+select,,凶器のことですか？,Senjata ya?
+select,,鍵のことですか？,Kunci ya?
+4901032090050,恋鐘,"うん～、そいも気になるけど、
+うちらが気になっとるのは『鍵』ばい","Iya~, itu juga penasaran sih,
+kami penasaran ""kunci"" lho"
+4901032090060,咲耶,"確かに凶器が見つかれば
+犯人に近付けるかもしれない","Memang senjata temukan kalau
+pelaku dekat mungkin"
+4901032090070,咲耶,"でも、私たちが気になっているのは『鍵』だ
+そうだよね、みんな？","Tapi, kami penasaran ""kunci"" lho
+Benar kan, semua?"
+4901032090080,摩美々,ご名答ー,Jawaban tepat
+4901032090090,咲耶,さすがだね,Hebat ya
+4901032090100,結華,さっき、この部屋を開ける前にさ,"Barusan, kamar ini buka sebelum ya"
+4901032090110,結華,"『Ａ』は本棟のマスターキーを持っている、って
+お弟子さん、言ってたよね？","""A"" master key gedung utama punya, gitu
+Murid-san, bilang kan?"
+4901032090120,咲耶,"昨日の放送で、『Ａ』は
+自分の胸ポケットに金庫の鍵がある……とも言っていた","Siaran kemarin, ""A""
+saku dada sendiri kunci brankas ada…… juga bilang"
+4901032090130,恋鐘,そん鍵がなか,Kunci itu nggak ada
+4901032090140,恋鐘,"……ってことは、
+犯人が持っていった、っていうことやけん……","……Artinya,
+pelaku bawa pergi, gitu soalnya……"
+4901032090150,摩美々,……ピンチじゃーん,……Gawat kan
+4901032090160,霧子,うん……,Iya……
+0000000000000,弟子,"……ロビーに戻りましょう
+そろそろ向こうでも、聞き取りが終わっていそうです","……Lobi kembali yuk
+Sudah waktunya sana juga, wawancara selesai kayaknya"
+info,special_communications/490103209.json,
+Translator,OrangeKabocha,

@@ -1,0 +1,198 @@
+id,name,text,trans
+0000000000000,off,メリークリスマス,Selamat Natal
+0000000000000,off,"ねぇ
+プレゼント、持ってきたんだ────","Hei
+Aku membawakan hadiah────"
+4001080010010,円香,"窓は開けてない
+空調はつけたままにしてる","Jendelanya nggak dibuka
+AC-nya dibiarkan menyala"
+4001080010020,円香,"もし終わりの時間になっても
+次が来てないようだったら──","Kalau sudah waktunya selesai
+tapi yang berikutnya belum datang──"
+4001080010030,円香,消してから退室,Matikan dulu baru keluar ruangan
+4001080010040,灯織,はい,Baik
+4001080010050,円香,"あと、今日の差し入れ
+ゼリーだから","Lalu, pemberian hari ini
+jeli"
+4001080010060,円香,"いつもの場所じゃなくて、冷蔵庫
+ひとりひとつ持っていって","Bukan di tempat biasa, tapi di kulkas
+Ambil satu per orang"
+4001080010070,円香,"……伝言
+コメティックにもよろしく","……Pesan
+Sampaikan juga ke CoMETIK"
+4001080010080,灯織,わかりました,"Baik, saya paham"
+4001080010090,円香,それじゃ,Kalau begitu
+4001080010100,灯織,"ありがとうございます
+お疲れ様でした、樋口さん……！","Terima kasih banyak
+Kerja bagus, Higuchi-san……!"
+4001080010110,円香,うん、お疲れ様,"Iya, kerja bagus"
+4001080010120,灯織,（イルミネのあとは、コメティック──……）,"(Setelah illumination, CoMETIK──……)"
+4001080010130,灯織,プロデューサー……！,Produser……!
+4001080010140,灯織,"あの……！
+斑鳩さんにお会いすることはできますか……？","Anu……!
+Apa saya bisa bertemu Ikaruga-san……?"
+0000000000000,プロデューサー,え,Eh
+4001080010150,灯織,"……練習を見ていただいてた時のこと
+もう一度、謝りたいんです","……Soal waktu dia melihat latihan saya
+Saya ingin minta maaf sekali lagi"
+4001080010160,灯織,──２８３プロに、所属されたということなので……！,──Karena dia sudah bergabung dengan 283 Production……!
+0000000000000,プロデューサー,──……！,──……!
+0000000000000,プロデューサー,"…………わかった、時間を作るよ
+ただ……ルカは今、あまり体調がよくなくて──","…………Baik, aku atur waktunya
+Tapi…… Luca sekarang kondisinya kurang baik──"
+0000000000000,プロデューサー,"灯織が思うように話はできないかもしれない
+……それでもいいか？","Mungkin kamu nggak bisa bicara seperti yang kamu harapkan
+……Nggak apa-apa?"
+4001080010170,灯織,"（練習終わりの引き継ぎは……
+真乃かめぐるにお願いしようかな）","(Serah terima setelah latihan……
+Minta Mano atau Meguru saja ya)"
+4001080010180,灯織,"（……私だと…………
+斑鳩さんに嫌な思いをさせてしまうかもしれない）","(……Kalau aku…………
+Mungkin membuat Ikaruga-san merasa nggak enak)"
+4001080010190,灯織,い、斑鳩さん,I-Ikaruga-san
+4001080010200,ルカ,……,……
+4001080010210,灯織,"……っ、先日は本当にすみませんでした……！
+私の都合で斑鳩さんにご迷惑をおかけして──","……! Hari itu saya benar-benar minta maaf……!
+Karena keperluan saya, saya merepotkan Ikaruga-san──"
+4001080010220,ルカ,……,……
+4001080010230,灯織,──……,──……
+4001080010240,ルカ,…………で？,…………Lalu?
+4001080010250,灯織,え──,Eh──
+4001080010260,灯織,"す、すみません……！　斑鳩さんのご都合も考えず、
+一方的に気持ちを押し付けるような真似を──","M-Maaf……!　Tanpa memikirkan keperluan Ikaruga-san,
+saya memaksakan perasaan saya──"
+4001080010270,ルカ,もういい,Sudah cukup
+0000000000000,プロデューサー,ルカ……！,Luca……!
+4001080010280,灯織,……──,……──
+4001080010290,灯織,あ……,Ah……
+4001080010300,ルカ,──,──
+4001080010310,灯織,……,……
+0000000000000,プロデューサー,……すまん灯織,"……Maaf, Hiori"
+4001080010320,灯織,"…………いえ……
+プロデューサーのせいではないですから……──","…………Tidak……
+Ini bukan salah Produser kok……──"
+4001080010330,灯織,私が……,Saya yang……
+4001080010340,灯織,"（──私が、謝罪すら許してもらえないほど
+不快にさせてしまった）","(──Saya sudah membuatnya sangat nggak nyaman
+sampai permintaan maaf pun nggak diizinkan)"
+4001080010350,灯織,"…………そんな相手と
+顔を合わせたくないよね…………","…………Dia nggak mau bertemu muka
+dengan orang seperti itu ya…………"
+4001080010360,灯織,…………,…………
+0000000000000,プロデューサー,"──ええ……
+やっぱりクリスマスに全員で集まるっていうのは……","──Iya……
+Memang mengumpulkan semuanya saat Natal itu……"
+0000000000000,プロデューサー,"──難しそうですよね……
+はは、さすがにわかってました……！","──Sepertinya sulit ya……
+Haha, saya sudah paham kok……!"
+0000000000000,プロデューサー,どのユニットも、配信ライブの準備で忙しいですしね,Setiap unit sibuk persiapan konser streaming juga
+0000000000000,プロデューサー,"今回は合同じゃなくて日替わりだから
+ユニットごとに空きもまちまちだし──","Kali ini bukan gabungan, tapi bergantian hari
+jadi waktu luang tiap unit berbeda-beda──"
+0000000000000,プロデューサー,"──なので、はい
+この間話した通り、プレゼントの方にしましょう","──Jadi, iya
+Seperti yang dibicarakan kemarin, kita pakai hadiah saja"
+0000000000000,プロデューサー,"はづきさんと俺で用意して、みんなにはせめて
+クリスマス気分だけでも味わってもらえるように────","Saya dan Hazuki-san menyiapkannya, supaya semuanya
+setidaknya bisa merasakan suasana Natal────"
+0000000000000,プロデューサー,"！？！？
+千雪、美琴────！？","!?!?
+Chiyuki, Mikoto────!?"
+0000000000000,プロデューサー,っすみませんはづきさん、またかけ直します──！,"! Maaf Hazuki-san, nanti saya telepon lagi──!"
+4001080010370,美琴,お疲れ様,Kerja bagus
+4001080010380,美琴,"電話、邪魔しちゃったね
+ごめんなさい","Teleponnya mengganggu ya
+Maaf"
+0000000000000,プロデューサー,"いや、それは全然──でもふたりとも、なんで……！？
+もう今日は誰も来ないはず────","Nggak, itu sama sekali── tapi kalian berdua kenapa……!?
+Hari ini harusnya nggak ada yang datang lagi────"
+0000000000000,プロデューサー,"いや違うこれ明日の予定だな……！？
+うわっ、俺──ああ～……！","Nggak, ini jadwal besok ya……!?
+Wah, aku── ahh~……!"
+4001080010381,千雪＆美琴,……,……
+0000000000000,プロデューサー,"…………なんていうか……
+結構、聞いてたか……？","…………Apa ya……
+Kalian mendengar cukup banyak……?"
+4001080010390,千雪,……はい……,……Iya……
+0000000000000,プロデューサー,あ～……！,Ahh~……!
+0000000000000,プロデューサー,"悪い、俺が迂闊だったばっかりに……！
+ふたりにも楽しんでもらえるはずだったのに……","Maaf, karena aku ceroboh……!
+Padahal kalian berdua juga harusnya bisa senang……"
+4001080010400,美琴,"……？
+どうして謝るの？","……?
+Kenapa minta maaf?"
+4001080010410,千雪,"ええ
+謝らないといけないのは、こちらかと","Iya
+Yang harus minta maaf itu kami"
+4001080010420,千雪,すみません、タイミングが悪く……,"Maaf, waktunya nggak tepat……"
+0000000000000,プロデューサー,"いやいや！？
+それこそふたりが謝る必要ないよ！","Nggak, nggak!?
+Kalian berdua nggak perlu minta maaf!"
+0000000000000,プロデューサー,でも本当に自分の抜け具合が憎い……！,Tapi aku benar-benar benci kecerobohanku……!
+4001080010421,千雪＆美琴,……,……
+4001080010430,千雪,……あ、それなら……,"……Ah, kalau begitu……"
+4001080010440,千雪,"プロデューサーさん
+代わりに、私たちも参加させてもらえませんか？","Produser-san
+Sebagai gantinya, boleh kami ikut serta?"
+0000000000000,プロデューサー,……？,……?
+4001080010450,千雪,"サンタさんにわくわくする子ども側──は
+できなくなっちゃいましたけど","Sisi anak yang bersemangat menanti Santa-san──
+sudah nggak bisa sih"
+4001080010460,千雪,"その分、サンタさん側は
+できるようになったって、思うんです","Sebagai gantinya, sisi Santa-san
+sekarang bisa kami lakukan, menurutku"
+0000000000000,プロデューサー,それって,Maksudnya
+4001080010470,千雪,ふふっ、そうです,"Fufu, iya"
+4001080010480,千雪,"プレゼントの準備、ぜひ手伝わせてください
+今回は大人組みんなでサンタさん、やっちゃいましょう","Tolong biarkan kami membantu menyiapkan hadiah
+Kali ini kelompok dewasa semuanya jadi Santa-san yuk"
+0000000000000,プロデューサー,"（千雪……俺のフォローを……！
+ありがとう、すまん……！）","(Chiyuki…… membantuku……!
+Makasih, maaf……!)"
+4001080010490,千雪,"ごめんね、美琴さん
+都合も聞かずに提案しちゃって","Maaf ya, Mikoto-san
+Aku mengusulkan tanpa menanyakan keperluanmu"
+4001080010500,美琴,"……
+事務所のイベントとしてクリスマスプレゼントを用意する","……
+Menyiapkan hadiah Natal sebagai acara agensi"
+4001080010510,美琴,その準備に私も参加する、ということで合っている？,"Saya juga ikut persiapan itu, begitu benar?"
+4001080010520,千雪,うん……！,Iya……!
+4001080010530,美琴,わかった,Baik
+0000000000000,プロデューサー,いいのか美琴,"Nggak apa-apa, Mikoto?"
+4001080010540,美琴,"……？
+事務所のイベントなんでしょ？","……?
+Acara agensi, kan?"
+0000000000000,プロデューサー,ああ──ありがとう……！,Ahh── makasih……!
+4001080010550,千雪,"じゃあ、夏葉ちゃんにも声をかけますね
+同じ大人組ですし──","Kalau begitu, aku ajak Natsuha-chan juga ya
+Dia kelompok dewasa yang sama──"
+4001080010560,千雪,"あとで知ったら、『私も誘ってほしかったわ』って
+言われちゃいそうだから","Kalau nanti dia tahu, dia bakal bilang
+『Aku juga ingin diajak』"
+4001080010570,千雪,結華ちゃんとか、19歳の子たちは……,Yuika-chan dan anak-anak 19 tahun……
+4001080010580,千雪,"まだプレゼントで喜んでほしいから、
+サンタさんには早いということで","Aku ingin mereka senang menerima hadiah dulu,
+jadi jadi Santa-san masih terlalu dini"
+0000000000000,プロデューサー,"そうだな……！
+今回のサンタは20歳からで……！","Benar ya……!
+Santa kali ini mulai 20 tahun……!"
+0000000000000,プロデューサー,あと20歳以上っていうと──,Lalu yang 20 tahun ke atas itu──
+4001080010590,美琴,ルカかな,Luca ya
+4001080010591,千雪＆プロデューサー,……！,……!
+0000000000000,プロデューサー,──ああ,──Iya
+4001080010600,千雪,"……すみません、他意はないんですが──
+ルカちゃんにお願いして、負担にならないでしょうか","……Maaf, bukan maksud lain sih──
+Kalau meminta Luca-chan, apa nggak jadi beban?"
+0000000000000,プロデューサー,"その心配もわかるよ
+……──でも","Aku paham kekhawatiran itu
+……──Tapi"
+0000000000000,プロデューサー,"俺は──頼んでみたいと思った
+できるなら、ルカにも参加してほしい","Aku── ingin mencoba memintanya
+Kalau bisa, aku ingin Luca juga ikut"
+0000000000000,プロデューサー,俺から連絡してみる,Aku yang menghubunginya
+4001080010610,美琴,うん,Iya
+4001080010620,千雪,──わかりました,──Baik
+4001080010630,千雪,ルカちゃんも参加してくれたら,Kalau Luca-chan juga ikut
+4001080010640,千雪,素敵なクリスマスになりますね────,Pasti jadi Natal yang indah ya────
+info,game_event_communications/400108001.json,
+Translator,,

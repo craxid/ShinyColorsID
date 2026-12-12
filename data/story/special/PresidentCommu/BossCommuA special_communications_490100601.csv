@@ -1,0 +1,38 @@
+id,name,text,trans
+4901006010010,社長,入ってくれ,Masuklah
+0000000000000,プロデューサー,し、失礼します……！　社長、お呼びでしょうか……？,"Pe-permisi……! Presiden, Anda memanggil saya……?"
+4901006010020,社長,"ご苦労……忙しいところすまないな
+掛けてくれ","Terima kasih atas kerja kerasmu…… maaf di tengah kesibukan
+Duduklah"
+0000000000000,プロデューサー,"は、はい！
+……あの、私、何かしてしまったんでしょうか……？","I-iya!
+……Um, apakah saya melakukan sesuatu……?"
+4901006010030,社長,何……？　何か心当たりでもあるのか？,Apa……? Ada sesuatu yang terlintas di pikiranmu?
+0000000000000,プロデューサー,"い、いえそんな！　……でも、社長に呼び出されるの、
+珍しいなと思いまして……","Ti-tidak, bukan begitu! ……Tapi, dipanggil Presiden,
+rasanya langka, pikir saya……"
+4901006010040,社長,"フン……安心しろ
+今日は小言を言うためにお前を呼び出した訳ではない","Hmph…… tenang saja
+Hari ini aku tidak memanggilmu untuk mengomel"
+4901006010050,社長,日頃の業務の振り返りも兼ね、面談でもと思ってな……,"Sekalian meninjau pekerjaan sehari-hari, kupikir kita wawancara……"
+0000000000000,プロデューサー,め、面談ですか……？　あ、ありがとうございます…………,"Wa-wawancara, ya……? Ah, terima kasih…………"
+4901006010060,社長,"なんだ、不服なのか？　
+面談の結果によっては、ボーナスも考えていたんだがな……","Apa, kamu tidak puas?　
+Tergantung hasil wawancara, aku memikirkan bonus juga, sih……"
+0000000000000,プロデューサー,ボーナスですか！？　社長、ありがとうございます……！,"Bonus!? Presiden, terima kasih……!"
+4901006010070,社長,"フン、喜ぶのはまだ早いぞ、プロデューサー
+お前の返答次第では……覚悟することだ","Hmph, bergembira masih terlalu awal, Produser
+Tergantung jawabanmu…… bersiaplah"
+0000000000000,プロデューサー,は……はい！　頑張ります……！,Ba-baik! Saya akan berusaha……!
+4901006010080,社長,"それでは早速はじめよう
+……プロデューサー、アイドルとはうまくやれているのか？","Kalau begitu segera mulai
+……Produser, apakah kamu bergaul baik dengan idol?"
+select,,まあそれなりに……,"Yah, lumayan……"
+select,,"アイドルに
+教わることも多いです","Banyak hal yang
+kupelajari dari idol"
+select,,"むしろアイドルに
+頼りきりです","Sebaliknya, aku sangat
+mengandalkan idol"
+info,special_communications/490100601.json,
+Translator,,

@@ -1,0 +1,292 @@
+id,name,text,trans
+4001083040010,凛世,あ……,Ah……
+4001083040020,凛世,霧子さん……窓の外に……,Kiriko-san…… di luar jendela……
+4001083040030,霧子,わ……,Wah……
+4001083040031,霧子＆凛世,桜……,Sakura……
+4001083040040,凛世,満開……でしょうか……,Mekar penuh…… ya……
+4001083040050,霧子,うん……,Iya……
+4001083040060,凛世,お花見を……されている方も……,Orang yang hanami…… juga……
+4001083040070,冬優子,"バスチームが５つ先の停留所に到着したようです
+声をかけてみましょう","Tim Bus sepertinya tiba di halte 5 di depan.
+Ayo panggil."
+4001083040080,冬優子,霧子ちゃん、凛世ちゃーん,"Kiriko-chan, Rinze-chan"
+4001083040090,霧子,はーい……,Iyaa……
+4001083040100,凛世,お疲れ様でございます……,Terima kasih atas kerja kerasnya……
+4001083040110,冬優子,『桜、とっても綺麗だね』,『Sakura sangat indah ya』
+4001083040120,凛世,"ちょうど……バス停の近くに……
+桜並木があり……","Tepat…… di dekat halte bus……
+ada deretan sakura……"
+4001083040130,冬優子,"『そうなんだぁ
+素敵なところだね……！』","『Begitu ya
+Tempat indah ya……！』"
+4001083040140,冬優子,"『──では、そんな綺麗な桜の下で、
+ふたりにミッションをしてもらいます！』","『──Kalau begitu di bawah sakura indah itu
+kalian berdua lakukan misi!』"
+4001083040150,冬優子,ミッションは────,Misinya────
+4001083040160,冬優子,『ガラケーを持っている人を見つける』です,『Menemukan orang yang punya garakei』
+4001083040170,凛世,『ガラケー……』,『Garakei……』
+4001083040180,冬優子,ちなみにガラケーは折り畳み式の携帯電話のことで……,Ngomong-ngomong garakei adalah ponsel lipat……
+4001083040190,冬優子,"停留所の近くで持っている人を見つけられたら
+ミッションクリアです","Kalau bisa menemukan orang yang punya di dekat halte
+misi selesai."
+4001083040200,凛世,さっそく……探してみましょう……,Segera…… mari cari……
+4001083040210,霧子,そうだね……,Benar ya……
+0000000000000,花見客１,"────え、ガラケー？
+いやあ、持ってないですね","────Eh, garakei?
+Tidak, saya tidak punya."
+4001083040220,凛世,"──承知いたしました……
+お楽しみ中のところ……失礼いたしました……","──Paham……
+Maaf mengganggu…… saat sedang menikmati……"
+4001083040230,霧子,見つからないね……,Tidak ditemukan ya……
+4001083040240,凛世,"はい……
+これで……もう10人目……","Iya……
+Ini sudah…… orang ke-10……"
+0000000000000,花見客２,"あ、ねえねえ
+ガラケー持ってる人探してるって聞いたんだけど","Ah, hei, hei
+Kudengar kalian mencari orang yang punya garakei?"
+4001083040241,霧子＆凛世,……,……
+4001083040250,凛世,はい……,Iya……
+0000000000000,花見客２,"俺は持ってないんだけど、
+知り合いで持ってる人知ってて……","Aku tidak punya sih,
+tapi kenal orang yang punya……"
+4001083040260,凛世,……！,……！
+4001083040270,凛世,そのお方は……このあたりに……？,Orang itu…… di sekitar sini……？
+0000000000000,花見客２,"近くの喫茶店で働いてるよ
+よかったらお店教えるけど","Bekerja di kafe dekat sini lho.
+Kalau mau kuberitahu tokonya."
+4001083040280,凛世,ぜひ……お教えいただきたく……,Tolong…… beritahu kami……
+4001083040290,霧子,お店……ここかな……,Tokonya…… di sini ya……
+4001083040300,凛世,はい……,Iya……
+4001083040310,凛世,"撮影許可をいただき……
+ありがとうございます……","Terima kasih sudah memberi izin syuting……
+……"
+0000000000000,女性店員,いえ……,Tidak……
+4001083040320,霧子,"わたしたち……ガラケーを持ってる人を……
+探してて……","Kami…… mencari orang yang punya garakei……
+……"
+0000000000000,女性店員,"はい、持ってますよ
+もう傷だらけなので恥ずかしいんですけど……","Iya, punya lho.
+Sudah penuh goresan jadi malu sih……"
+4001083040330,霧子,わ……,Wah……
+4001083040340,凛世,紛うことなき……ガラケー……,Tidak salah lagi…… garakei……
+0000000000000,女性店員,さすがにスマホも１台持ってますけどね,Smartphone juga punya 1 sih.
+4001083040350,凛世,では……２台持ち……,Kalau begitu…… punya 2……
+0000000000000,女性店員,ええ,Iya.
+4001083040360,凛世,…………,…………
+4001083040370,凛世,"ガラケーを……持たれているのは……
+何かご理由が……？","Punya garakei……
+ada alasan sesuatu……？"
+0000000000000,女性店員,……思い出の携帯なので,……Karena ponsel kenangan.
+0000000000000,女性店員,"以前お付き合いしていた彼と買った
+おそろいのガラケーなんです","Garakei kembar yang kubeli
+bersama pacar yang dulu berpacaran."
+0000000000000,女性店員,"すごく……特別な思い出なんです
+だから、なかなか手放せなくて","Sangat…… kenangan khusus.
+Jadi tidak bisa melepaskan."
+4001083040380,凛世,…………,…………
+4001083040390,凛世,"お相手も……
+今も……ガラケーを……？","Pasangan itu juga……
+sekarang…… garakei……？"
+0000000000000,女性店員,"……わかりません
+疎遠になってしまったので────","……Tidak tahu.
+Sudah renggang, jadi────"
+0000000000000,女性店員,"でも最近、連絡があって…………
+会えないかって言われたんです","Tapi baru-baru ini ada kontak…………
+dikatakan mau bertemu tidak."
+4001083040400,凛世,────それで……お返事は……？,────Lalu…… jawabannya……？
+0000000000000,女性店員,…………,…………
+0000000000000,女性店員,会えないって言いました,Kubilang tidak bisa bertemu.
+4001083040410,霧子,…………,…………
+0000000000000,女性店員,"会いたい気持ちがないわけではないんですけど
+会えないままでいたいって思って……","Bukan tidak ada perasaan ingin bertemu sih,
+tapi kupikir ingin tetap tidak bertemu……"
+0000000000000,女性店員,いい思い出のままにしておきたかったっていうか……,"Ingin membiarkannya sebagai kenangan bagus, atau……"
+0000000000000,女性店員,"彼とのことは、綺麗な思い出のまま残しておきたかった
+今会ってしまったら、きっと……","Soal dia ingin kutinggalkan sebagai kenangan indah.
+Kalau sekarang bertemu, pasti……"
+0000000000000,女性店員,変わってしまうような気がして…………,rasanya akan berubah…………
+4001083040420,凛世,…………,…………
+4001083040430,霧子,"────
+会っても……会わなくても……","────
+Bertemu pun…… tidak bertemu pun……"
+4001083040440,霧子,"思い出は……心は……
+そのままじゃいられないから……","kenangan…… hati……
+tidak bisa tetap begitu, jadi……"
+4001083040450,霧子,"でも……
+決めたんですよね……","Tapi……
+sudah memutuskan ya……"
+0000000000000,女性店員,──はい……,──Iya……
+4001083040460,凛世,"だから……
+このガラケーを……手放さずに……────","Karena itu……
+garakei ini…… tidak dilepaskan……────"
+0000000000000,女性店員,どちらが正しいのか、わかりませんけど────,"Mana yang benar tidak tahu sih, tapi────"
+4001083040470,霧子,"──時間が経てば……
+もしかしたら……","──Kalau waktu berlalu……
+mungkin……"
+4001083040480,霧子,"それまで……どうか……
+大切に────","Sampai saat itu…… tolong……
+hargai────"
+0000000000000,女性店員,────ありがとうございます……,────Terima kasih……
+0000000000000,めぐる,…………,…………
+0000000000000,透,…………,…………
+4001083040510,冬優子,"無事に４km歩き終えた徒歩チームのふたりに、
+ミッションに挑戦してもらいます","Mereka berdua Tim Jalan Kaki yang selesai berjalan 4 km dengan selamat
+akan menantang misi."
+4001083040520,冬優子,ミッションは────,Misinya────
+4001083040530,冬優子,『誰にもバレずに商店街を歩く』です,『Berjalan di jalan pertokoan tanpa ketahuan siapa pun』
+4001083040540,めぐる,誰にもバレずに……！,Tanpa ketahuan siapa pun……！
+4001083040550,冬優子,"『めぐるちゃんと透ちゃんだって気づかれずに
+商店街を歩き抜けられたらクリアなんだけど』","『Kalau bisa berjalan melewati jalan pertokoan
+tanpa disadari Meguru-chan dan Toru-chan, selesai sih』"
+4001083040560,冬優子,"『変装はNGだそうです……！
+そのままの格好で歩いてください……！』","『Penyamaran NG katanya……！
+Berjalan dengan pakaian begitu saja ya……！』"
+4001083040570,透,あー……,Ah……
+4001083040580,冬優子,"『ただし、ひとりが見つかっちゃっても、
+もうひとりが気づかれなければクリア！』","『Namun walau satu orang ditemukan,
+kalau satu lagi tidak disadari, selesai!』"
+4001083040590,透,あー……,Ah……
+4001083040600,透,余裕でしょ、じゃあ,"Mudah kan, kalau begitu."
+4001083040610,冬優子,"『声バレとかもありそうだから、
+なるべく静かに歩いた方がいいかもしれない……！』","『Suara ketahuan juga mungkin, jadi
+lebih baik berjalan sebisa mungkin diam……！』"
+4001083040620,めぐる,あっ、そっか！,"Ah, benar juga!"
+4001083040630,めぐる,透ちゃん、商店街抜けるまで黙って歩こう……！,"Toru-chan, sampai keluar jalan pertokoan berjalan diam yuk……！"
+4001083040640,透,オッケー,Oke
+4001083040650,冬優子,"それでは、徒歩チーム最初のミッション
+スタートです！","Kalau begitu misi pertama Tim Jalan Kaki
+mulai!"
+0000000000000,めぐる,…………,…………
+0000000000000,透,…………,…………
+0000000000000,男子学生１,"おい、あれ
+あそこ","Hei, itu
+Di sana"
+0000000000000,男子学生２,え？,Eh?
+0000000000000,男子学生１,八宮めぐるっぽくね？,"Seperti Hachimiya Meguru, kan?"
+0000000000000,男子学生２,"えっ？
+どこどこ？","Eh?
+Di mana, di mana?"
+0000000000000,男子学生１,あそこだって,Di sana kubilang.
+4001083040680,めぐる,…………,…………
+0000000000000,男子学生１,"あの、すみません
+八宮めぐるさんですよね？","Anu, maaf
+Hachimiya Meguru-san, kan?"
+4001083040690,めぐる,！,!
+4001083040700,めぐる,えっと……,Eh……
+4001083040710,透,……,……
+4001083040720,めぐる,──はい、そうです……！,"──Iya, benar……！"
+0000000000000,男子学生１,"やっぱり……！
+うわ、すげー！","Memang……！
+Wah, hebat!"
+0000000000000,男子学生２,あの、握手とかって────,"Anu, jabat tangan────"
+4001083040730,透,オッケー、オッケー,"Oke, oke."
+0000000000000,女子高生１,"なんかめっちゃ可愛い子歩いてんだけど
+え、めっちゃ可愛くない？","Ada anak sangat imut berjalan lho.
+Eh, sangat imut kan?"
+0000000000000,女子高生２,"え、誰？
+どこ？","Eh, siapa?
+Di mana?"
+0000000000000,女子高生１,あそこあそこ,"Di sana, di sana."
+0000000000000,女子高生２,"────は！？　ちょっ……
+浅倉透じゃん！","────Hah!? Hei……
+Asakura Toru kan!"
+0000000000000,透,…………,…………
+0000000000000,女子高生２,"すみませーん
+あの、浅倉透さんですよねー？","Maaf
+Anu, Asakura Toru-san, kan?"
+4001083040750,透,てぃがう,Bukan.
+0000000000000,女子高生２,"え？　いやいや……
+浅倉透でしょ？","Eh? Tidak, tidak……
+Asakura Toru, kan?"
+4001083040760,透,ちがーう,Bukaaaan.
+0000000000000,スタッフ,浅倉さん、アウトです！,"Asakura-san, out!"
+4001083040770,透,えー……,Eh……
+0000000000000,女子高生２,"えっ、なになに？
+撮影！？　やばー！","Eh, apa, apa?
+Syuting!? Gawat!"
+4001083040780,めぐる,透ちゃーん……！,Toru-chan……！
+4001083040790,透,ふふっ、ダメだった,"Fufu, gagal ya."
+4001083040800,めぐる,"あはは、わたしも！
+すぐバレちゃったや","Ahaha, aku juga!
+Segera ketahuan ya."
+4001083040810,透,"え、もう１回ですか？
+ミッション","Eh, sekali lagi?
+Misi"
+0000000000000,スタッフ,はい、クリアできるまでリベンジしてもらいます,"Iya, coba lagi sampai bisa selesai."
+4001083040811,めぐる＆透,えー……,Eh……
+4001083040820,透,あー…………,Ah…………
+4001083040830,めぐる,"ふふ
+お疲れさま、透ちゃん","Fufu
+Kerja bagus, Toru-chan"
+4001083040840,透,んー,Hmm
+0000000000000,プロデューサー,めぐる、透、お疲れ様！,"Meguru, Toru, kerja bagus!"
+4001083040850,めぐる,"プロデューサー！
+お疲れさまー！","Produser!
+Kerja bagus!"
+0000000000000,プロデューサー,"モニターから見てたよ
+商店街のミッション、なんとかクリアできてよかったな","Aku melihat dari monitor
+Syukurlah misi kawasan pertokoan berhasil kalian selesaikan"
+4001083040860,めぐる,"うん！　ふたりともバレちゃった時は
+どうしようかと思ったよー……！","Iya! Waktu kami berdua ketahuan
+aku bingung harus bagaimana……!"
+4001083040870,めぐる,"あ、でもでも、
+そのあとのルーレットが『１』で……","Ah, tapi tapi,
+setelah itu roletnya dapat 『1』……"
+4001083040880,透,"ビリ？
+うちら","Juru kunci?
+Kita"
+0000000000000,プロデューサー,"今のところはな
+でも、勝負はまだまだこれからだ","Untuk sekarang iya
+Tapi pertarungannya masih panjang"
+4001083040890,めぐる,"そうだよね！
+明日『ワープ』が出せたら逆転も夢じゃない！","Benar juga!
+Kalau besok dapat 『Warp』, membalikkan keadaan bukan mimpi!"
+0000000000000,プロデューサー,ああ、そうだな,"Ya, benar"
+0000000000000,プロデューサー,"そうだ、透
+疲れてるところ悪いんだけど──","Oh iya, Toru
+Maaf mengganggu saat kamu capek, tapi──"
+0000000000000,プロデューサー,"明日の朝でもいいから、有料コンテンツの動画を
+２～３人くらい、このホテルで撮影してくれるか？","Besok pagi juga boleh, maukah kamu merekam video konten berbayar
+bersama sekitar 2-3 orang di hotel ini?"
+4001083040900,透,あー,Ahh
+4001083040910,透,ん、撮っとく,"Hm, akan kurekam"
+4001083040920,めぐる,"そういえばわたしもまだだ……！
+朝がいいかな？　何時頃にしよっか──","Kalau dipikir-pikir aku juga belum……!
+Pagi bagus kali ya? Jam berapa enaknya──"
+4001083040930,透,"あー……いいよ、今
+やろ","Ah…… tidak apa-apa, sekarang saja
+Ayo lakukan"
+4001083040940,透,どうすか、ロケ,Bagaimana syuting lokasinya?
+4001083040950,めぐる,楽しいよー！,Menyenangkan!
+4001083040960,めぐる,"透ちゃんとふたりで話す機会、
+あんまりなかったなーって思って","Aku merasa kesempatan ngobrol berdua dengan Toru-chan
+selama ini tidak banyak"
+4001083040970,めぐる,だから、いっぱい話せて楽しいし、嬉しい！,Jadi bisa ngobrol banyak itu menyenangkan dan membuatku senang!
+4001083040980,透,おー……,Ooh……
+4001083040990,透,"えっと……ある？
+してほしい質問","Um…… ada?
+Pertanyaan yang ingin kamu tanyakan padaku"
+4001083041000,めぐる,"あははっ、逆質問だ！
+じゃあじゃあ……","Ahaha, pertanyaan balik!
+Kalau begitu kalau begitu……"
+4001083041010,めぐる,"『一緒に旅をしてみての、透ちゃんの印象は？』
+っていう質問はどうかな？","『Bagaimana kesanmu terhadap Toru-chan setelah bepergian bersama?』
+pertanyaan seperti itu bagaimana?"
+4001083041020,透,じゃあ、それで,Kalau begitu itu saja
+4001083041030,めぐる,はーい！,Siap!
+4001083041040,めぐる,"透ちゃんはね、面白くて、笑顔が可愛くて
+人気者で──","Toru-chan itu lucu, senyumnya imut,
+populer──"
+4001083041050,めぐる,あと、ちょっぴりミステリアスなところが素敵！,Dan sisi sedikit misteriusnya juga menawan!
+4001083041060,透,"ふふっ
+あるね、結構","Fufu
+Banyak juga ya, lumayan"
+4001083041070,透,そんな経ってないのに,Padahal belum lama berlalu
+4001083041080,めぐる,"あるよー！
+でもね、まだまだ知らないこともたくさんあるから──","Ada dong!
+Tapi masih banyak hal yang belum kuketahui──"
+4001083041090,めぐる,"明日は今日よりもっと、
+透ちゃんのこと知れたらいいなって思います！","Besok aku ingin bisa mengenal Toru-chan
+lebih banyak daripada hari ini!"
+info,game_event_communications/400108304.json,
+Translator,,

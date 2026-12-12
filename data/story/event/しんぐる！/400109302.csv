@@ -1,0 +1,138 @@
+id,name,text,trans
+4001093020001,一同,ごちそうさまでした！,Terima kasih makanannya!
+0000000000000,ナレーション,ここで第２問！,Di sini pertanyaan ke-2!
+0000000000000,ナレーション,"甘奈さん、甜花さん、千雪さん
+それぞれ食後の時間をどう過ごすでしょうか？","Amana-san, Tenka-san, Chiyuki-san
+masing-masing bagaimana menghabiskan waktu setelah makan?"
+0000000000000,off,甘奈さんは？,Amana-san?
+0000000000000,off,"【１番】後片付け　【２番】寛ぐ
+【３番】家事　【４番】勉強","【No. 1】Beres-beres 【No. 2】Bersantai
+【No. 3】Pekerjaan rumah 【No. 4】Belajar"
+0000000000000,off,甜花さんは？,Tenka-san?
+0000000000000,off,"【１番】寝る　【２番】寛ぐ
+【３番】家事　【４番】勉強","【No. 1】Tidur 【No. 2】Bersantai
+【No. 3】Pekerjaan rumah 【No. 4】Belajar"
+0000000000000,off,千雪さんは？,Chiyuki-san?
+0000000000000,off,"【１番】寝る　【２番】寛ぐ
+【３番】家事　【４番】トレーニング","【No. 1】Tidur 【No. 2】Bersantai
+【No. 3】Pekerjaan rumah 【No. 4】Latihan"
+0000000000000,off,『答え』,『Jawabannya』
+4001093020010,千雪,……,……
+4001093020020,千雪,ふー……,Fuu……
+4001093020030,千雪,ふふっ、美味しい……,"Fufu, enak……"
+0000000000000,off,千雪さんは【２番】寛ぐ、でした,Chiyuki-san 【No. 2】bersantai.
+0000000000000,off,『千雪さん、優雅なモーニングティータイム』,"『Chiyuki-san, waktu teh pagi yang anggun』"
+0000000000000,プロデューサー,"確かに絵になるもんなぁ
+この編集をしたくなる理由、わかる","Memang jadi gambar ya.
+Aku paham alasan ingin mengedit seperti ini."
+4001093020040,千雪,やりすぎ、って思いません……？,"Terlalu berlebihan, tidak menurut kalian……？"
+4001093020050,甘奈,"ううん！　甘奈はこのまま絵になってても
+不思議じゃないと思う！","Nggak! Amana rasa walau jadi lukisan seperti ini
+tidak aneh!"
+4001093020060,甜花,うん……,Iya……
+0000000000000,プロデューサー,"美術館に飾られていてもおかしくないくらいだよな
+そうすると、タイトルは……","Walau dipajang di museum tidak aneh ya.
+Kalau begitu judulnya……"
+4001093020070,千雪,もう、３人とも……！,"Duh, kalian bertiga……！"
+4001093020080,千雪,"朝、時間があるときは
+いつもより少しゆっくり過ごすんです","Pagi hari saat ada waktu
+aku menghabiskannya sedikit lebih santai dari biasa."
+4001093020090,千雪,お茶を飲みながら、のんびり読書をしたり……,"Sambil minum teh, membaca santai……"
+4001093020100,千雪,"ふふっ、でも今は本がありませんから
+ただ、何もしない時間を楽しませてもらいます","Fufu, tapi sekarang tidak ada buku,
+jadi aku menikmati waktu tidak melakukan apa-apa."
+4001093020110,千雪,"この後、撮影でどんなことが起きるかなって
+考えたりしながら、です","Sambil memikirkan apa yang akan terjadi
+setelah ini dalam syuting."
+0000000000000,off,『ひとり暮らし経験のある千雪さん、強し！』,"『Chiyuki-san yang berpengalaman hidup sendiri, kuat!』"
+4001093020120,甘奈,～♪,～♪
+4001093020130,甘奈,えへへ、お皿洗い中です！,"Ehehe, sedang mencuci piring!"
+0000000000000,off,甘奈さんは【１番】後片付け、でした,Amana-san 【No. 1】beres-beres.
+4001093020140,甘奈,"お皿はすぐに洗っちゃった方が
+汚れが固まらなくて","Piring lebih baik segera dicuci
+supaya kotorannya tidak mengeras"
+4001093020150,甘奈,"落ちやすいから楽、って
+お母さんに教えてもらいました！","dan mudah hilang jadi ringan, begitu
+ibu mengajarkanku!"
+4001093020160,甘奈,うん！　ぴかぴか！,Iya! Mengkilap!
+4001093020170,甘奈,うーん……！,Hmm……！
+4001093020180,甘奈,さて、と～,"Nah, kalau begitu～"
+4001093020190,甘奈,"この勢いで、掃除もしちゃいます！
+一気にやっちゃった方が楽ですから！","Dengan semangat ini, bersih-bersih juga yuk!
+Sekalian dilakukan lebih ringan!"
+0000000000000,off,『めっちゃいい子！！』,『Anak baik banget!!』
+4001093020200,甜花,……,……
+4001093020210,甜花,……ふぁ……,……Hua……
+4001093020220,甜花,食べたら、眠くなってきちゃった……,Setelah makan jadi mengantuk……
+4001093020230,甜花,ちょっと……お休み……,Sebentar…… istirahat……
+0000000000000,off,甜花さんは【１番】寝る、でした,Tenka-san 【No. 1】tidur.
+4001093020240,甜花,……すー……,……Suu……
+0000000000000,off,『甜花さん、お休みモード』,『Tenka-san mode istirahat』
+0000000000000,ナレーション,初日の午前中を思い思いに過ごす３人,Mereka bertiga menghabiskan pagi hari pertama sesuka hati.
+0000000000000,ナレーション,"しかし、こうしていられるのは
+今のうちだけ……？","Namun bisa seperti ini
+hanya sekarang……？"
+0000000000000,off,『午後０時』,『Pukul 12.00 siang』
+4001093020250,千雪,はーい,Iyaa
+0000000000000,ナレーション,"昼食の時間
+手渡された材料はというと？","Waktu makan siang.
+Bahan yang diserahkan adalah?"
+4001093020260,千雪,おそばの乾麺と……,Mi soba kering dan……
+4001093020270,千雪,"鰹節……昆布……
+醤油、みりん、料理酒……","Katsuobushi…… kombu……
+kecap asin, mirin, sake masak……"
+4001093020280,千雪,……,……
+4001093020290,千雪,ふふっ、こういう感じなんだ,"Fufu, begini rupanya."
+4001093020300,甘奈,"麺は茹でるだけでいいけど
+めんつゆは自分で、ってことですね……！","Mi tinggal direbus saja, tapi
+mentsuyu buat sendiri, maksudnya ya……！"
+0000000000000,ナレーション,甘奈さん、千雪さん、ご名答！,"Amana-san, Chiyuki-san, jawaban tepat!"
+0000000000000,ナレーション,"実は今回の『ひとり暮らし』
+いくつか仕掛けが用意されています！","Sebenarnya 『hidup sendiri』 kali ini
+beberapa jebakan disiapkan!"
+0000000000000,ナレーション,"そのうちのひとつが、少しずつ難しくなっていくメニュー！
+果たして、いつまで上手にできるのか！？","Salah satunya menu yang sedikit demi sedikit makin sulit!
+Sampai kapan bisa melakukannya dengan baik!?"
+4001093020310,甘奈,うーん……,Hmm……
+4001093020320,千雪,昆布はだしを取るのに少し時間がかかってしまうので……,Kombu butuh sedikit waktu untuk mengambil kaldu……
+4001093020330,千雪,"今回は鰹節を使って
+かつおだしのめんつゆを作ろうと思います","Kali ini memakai katsuobushi
+aku akan membuat mentsuyu kaldu bonito."
+4001093020340,千雪,"鰹節を濾したら、
+みりんやお醤油と一緒に再び火にかけて……","Setelah katsuobushi disaring,
+bersama mirin dan kecap asin dipanaskan lagi……"
+4001093020350,千雪,めんつゆの完成です,Mentsuyu selesai.
+0000000000000,off,『ここでも活きる千雪さんの経験』,『Di sini juga pengalaman Chiyuki-san berguna』
+4001093020360,千雪,麺の方も、ちょうど茹で上がりましたね,Minya juga baru selesai direbus ya.
+0000000000000,off,『同時進行、相変わらず手際がグッド！』,"『Berjalan bersamaan, tetap terampil bagus!』"
+4001093020370,千雪,かけともり、どっちにしようかなぁ,"Kake atau mori, yang mana ya?"
+4001093020380,甘奈,"確か、お母さんは……
+昆布を入れてた気がする……","Seingatku ibu……
+memasukkan kombu rasanya……"
+4001093020390,甘奈,これで、火にかけます,"Dengan ini, panaskan."
+0000000000000,off,『10分後』,『10 menit kemudian』
+4001093020400,甘奈,……,……
+4001093020410,甘奈,うん。それっぽい感じになってます,Iya. Rasanya seperti itu.
+4001093020420,甘奈,"あとは、お醤油とみりんとお酒で
+味をつけていきますね！","Selanjutnya dengan kecap asin, mirin, dan sake
+kuberi rasa ya!"
+4001093020430,甘奈,"……
+なかなかいい香りです！","……
+Aromanya cukup enak!"
+4001093020440,甘奈,"めんつゆが仕上がったので
+今度は麺の方を茹でていきます！","Mentsuyu sudah jadi,
+sekarang merebus minya!"
+4001093020450,甜花,おそば……？,Soba……？
+4001093020460,甜花,よかった、簡単……,"Syukurlah, mudah……"
+4001093020470,甜花,"……あれ……？
+おそば、食べるなら……めんつゆ……いるよね……？","……Lho……？
+Kalau makan soba…… perlu mentsuyu…… kan……？"
+4001093020480,甜花,"めんつゆ……
+入ってない……？","Mentsuyu……
+tidak ada……？"
+0000000000000,off,『仕様です』,『Memang begitu』
+0000000000000,off,『甜花さん、スタッフに事情を尋ね中……』,『Tenka-san sedang menanyakan keadaan kepada staf……』
+4001093020490,甜花,材料は、これで全部……,Bahannya semua ini……
+4001093020500,甜花,じゃあ……,Kalau begitu……
+info,game_event_communications/400109302.json,
+translator,kotonekotoP,

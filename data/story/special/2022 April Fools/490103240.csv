@@ -1,0 +1,55 @@
+id,name,text,trans
+select,,"『Ａ』の部屋の
+場所を知らない","Tidak tahu lokasi
+kamar 'A'"
+select,,"犯行可能な時間が
+15分しかない","Waktu yang memungkinkan
+kejahatan hanya 15 menit"
+select,,"夕食時と
+変わりなかった","Tidak berbeda
+dengan saat makan malam"
+4901032400030,美琴,無罪を主張してくれる人に言うのもなんだけど……,"Mengatakan ini kepada orang yang menyatakan aku tidak bersalah itu bagaimana, tapi……"
+4901032400040,美琴,"私、謎を解いて
+夜の１時に『Ａ』の部屋に行ったの","Aku memecahkan misterinya dan
+pergi ke kamar 'A' pukul 1 malam"
+4901032400050,美琴,"声をかけても返事がないから、
+そのまま部屋に戻ったんだけど……","Meski kupanggil tidak ada jawaban, jadi
+aku kembali ke kamar begitu saja, tapi……"
+0000000000000,弟子,"（何人か『Ａ』の部屋に向かった探偵たちがいたが……
+謎解きになっていたのか？）","(Ada beberapa detektif yang menuju kamar 'A', tapi……
+apakah itu jadi teka-teki?)"
+0000000000000,弟子,（いや、今はそれを考えている場合じゃないな……）,"(Tidak, sekarang bukan saatnya memikirkan itu……)"
+0000000000000,弟子,"…………失礼しました
+他にも理由はあります","…………Maafkan saya
+Ada alasan lain juga"
+4901032400060,千雪,わあ、ごまかした,"Wah, dia mengelak"
+4901032400020,千雪,"それが、不可能につながるんです？
+ちょっとわからないな、私","Itu mengarah ke ketidakmungkinan?
+Aku agak tidak paham"
+0000000000000,弟子,"…………失礼しました
+他にも理由はあるんですが……","…………Maafkan saya
+Ada alasan lain juga, tapi……"
+4901032400010,千雪,"それだけ？
+大胆な性格なのかもしれませんよ？","Hanya itu?
+Mungkin dia berkarakter berani, lho?"
+0000000000000,弟子,"いいえ……
+これこそが彼女に犯行が不可能な理由なんです","Tidak……
+justru inilah alasan dia tidak mungkin melakukan kejahatan"
+0000000000000,弟子,"天窓からアンプル、ファイルを持って脱出したなら
+服が濡れるか、雨具を持っているかしなくてはいけない","Kalau melarikan diri lewat jendela atap sambil membawa ampul dan berkas,
+pakaiannya harus basah atau dia harus punya perlengkapan hujan"
+0000000000000,弟子,だが、緋田さんにそんな様子はなかった……,"Tapi, Aketa-san tidak menunjukkan keadaan seperti itu……"
+0000000000000,弟子,"それに、緋田さんの靴のサイズは
+犯人のものらしき靴跡と違うように思われます","Selain itu, ukuran sepatu Aketa-san
+sepertinya berbeda dari jejak sepatu yang diduga milik pelaku"
+4901032400070,千雪,"いいでしょう
+では、幽谷さんは？","Baiklah
+Kalau begitu, Yukoku-san bagaimana?"
+0000000000000,弟子,彼女もまた、犯人ではありません……,Dia juga bukan pelakunya……
+4901032400080,千雪,なぜそう言いきれるんでしょう,Kenapa bisa seyakin itu?
+0000000000000,弟子,（…………？）,(…………?)
+4901032400090,透,お弟子さん、どうかした……？,"Murid-san, ada apa……?"
+0000000000000,弟子,いえ、……ちょっと,"Tidak,…… sebentar"
+0000000000000,弟子,…………,…………
+info,special_communications/490103240.json,
+Translator,OrangeKabocha,

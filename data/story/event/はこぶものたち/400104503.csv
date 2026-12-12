@@ -1,0 +1,277 @@
+id,name,text,trans
+4001045030010,灯織,────お疲れ様です,────Kerja bagus
+0000000000000,プロデューサー,"おう、お疲れ様
+乗ってくれ","Ya, kerja bagus
+Naiklah"
+4001045030020,灯織,はい,Iya
+4001045030030,灯織,"……すみません
+少しお待たせしてしまいましたよね","……Maaf
+Aku membuatmu menunggu sedikit ya"
+0000000000000,プロデューサー,そんなことないよ,Tidak begitu kok
+4001045030040,灯織,"でも、車がすごく冷えてます
+今日日直で……すみません","Tapi mobilnya sangat dingin
+Hari ini aku piket…… maaf"
+0000000000000,プロデューサー,"ああ……！　それなら俺の方がすまん
+はは、アイドリングさせとくわけにいかないから","Ah……! Kalau begitu aku yang maaf
+Haha, aku tidak bisa membiarkan mesin menyala"
+4001045030050,真乃,"────
+誰もいない……？","────
+Tidak ada orang……?"
+4001045030060,真乃,"『真乃さん　出力した台本類です
+お持ちください　七草』────","『Mano-san ini naskah dan sebagainya yang dicetak
+Silakan bawa Nanakusa』────"
+4001045030070,真乃,"はい
+頂いていきます……っ","Iya
+Saya ambil ya……"
+0000000000000,プロデューサー,……日直って、何するんだっけな,……Piket kelas itu melakukan apa ya
+4001045030080,灯織,────えっ,────Eh
+0000000000000,プロデューサー,"ああ、いや……！
+懐かしいなと思って、日直","Ah, tidak……!
+Terasa nostalgia, piket kelas"
+4001045030090,灯織,"あ、はい……
+そうですね、日誌を書いたり、黒板を消したり……","Ah, iya……
+Begitu ya, menulis jurnal, menghapus papan tulis……"
+0000000000000,プロデューサー,はは、そうだそうだ,"Haha, benar benar"
+4001045030100,灯織,"……すみません、書き終わった日誌を先生に届けたら
+職員室で別の先生に呼び止められてしまって","……Maaf, setelah mengantar jurnal yang selesai ditulis ke guru
+di ruang guru aku dihentikan guru lain"
+0000000000000,プロデューサー,"あ、違うんだ
+遅かったって言いたいんじゃなくて────","Ah, bukan begitu
+Aku tidak bermaksud bilang kamu lama────"
+4001045030110,灯織,"……
+プロデューサー、どうかしました？","……
+Produser, ada apa?"
+0000000000000,プロデューサー,"ええと、うん……すまん
+ちょっと話をしたいなと思ってたんだけど","Um, iya…… maaf
+Aku ingin ngobrol sebentar tapi"
+0000000000000,プロデューサー,なんかヘンな感じだよな、俺,"Rasanya aneh ya, aku"
+4001045030120,灯織,"……ふふっ
+はい、少し","……Fufu
+Iya, sedikit"
+0000000000000,プロデューサー,"ごめんごめん
+灯織の仕事のこと、話したいんだ","Maaf maaf
+Aku ingin bicara soal pekerjaan Hiori"
+4001045030130,真乃,"……
+『走れごはん！　初回しょう料むりょ』……っ","……
+『Berlarilah makanan! Pesanan pertama ongkos kirim gratis』……"
+4001045030140,真乃,"……
+初回……送料無料……キャンペーン実施中……","……
+Pesanan pertama…… ongkos kirim gratis…… kampanye sedang berlangsung……"
+4001045030150,真乃,"……
+『走れごはん！　初回送料無料キャンペーン実施中！』……","……
+『Berlarilah makanan! Kampanye ongkos kirim gratis pesanan pertama sedang berlangsung!』……"
+4001045030160,真乃,『送料』で、区切ろう……,Berhenti di 『ongkos kirim』 ya……
+4001045030170,灯織,……私の仕事ですか,……Pekerjaanku?
+0000000000000,プロデューサー,"うん、もっと増やしたいとか、
+こんなことがやりたいとか","Iya, ingin menambah lebih banyak atau
+ingin melakukan hal seperti ini"
+4001045030180,灯織,"そうですね……今はペースがゆったりしているので
+落ち着いて仕事ができていると思います","Begitu ya…… sekarang temponya santai
+jadi kurasa aku bisa bekerja dengan tenang"
+4001045030190,灯織,でも、もっとできます,Tapi aku bisa lebih banyak
+0000000000000,プロデューサー,"おお、そうか……！
+ありがとう……もちろん、無理してほしいんじゃないんだ","Ooh, begitu……!
+Terima kasih…… tentu saja aku tidak ingin kamu memaksakan diri"
+0000000000000,プロデューサー,"何か、希望があったりするかなって
+落ち着いてるなら、そういうことを考えるいい機会だから","Apa ada harapan
+Kalau sedang tenang, ini kesempatan bagus memikirkan hal seperti itu"
+4001045030200,灯織,なるほど……,Begitu ya……
+4001045030210,灯織,"……すみません、何かこれがっていうのは
+すぐには────","……Maaf, sesuatu yang ini
+tidak bisa langsung────"
+4001045030220,灯織,あ……,Ah……
+4001045030230,灯織,もしかして、真乃とめぐるのことですか,Jangan-jangan soal Mano dan Meguru?
+0000000000000,プロデューサー,え？,Eh?
+4001045030240,灯織,"……っ
+すみません、違いましたか","……
+Maaf, salah ya"
+4001045030250,灯織,"その、ふたりとも忙しくなるから……
+それでかな、と","Itu, keduanya akan sibuk……
+jadi karena itu kah, begitu"
+0000000000000,プロデューサー,"ああ……その、うん
+なんだか、すごくヘンな聞き方になっちゃったな","Ah…… itu, iya
+Cara bertanyaku jadi sangat aneh ya"
+0000000000000,プロデューサー,"すまん。灯織は、自分ももっと仕事をしなきゃって
+……自分に厳しく考えるんじゃないかと思って","Maaf. Aku berpikir Hiori mungkin berpikir dirinya juga harus bekerja lebih banyak
+……dan keras pada diri sendiri"
+4001045030260,灯織,……────,……────
+4001045030270,めぐる,────♪,────♪
+0000000000000,デザイナー,"おっとー、めぐるちゃん
+じっとしてじっとして","Ups, Meguru-chan
+Diam diam"
+4001045030280,めぐる,"あーっ、ごめんなさい！
+寸法ずれちゃいましたか！？","Ah, maaf!
+Ukurannya bergeser ya!?"
+0000000000000,デザイナー,"あはは、大丈夫
+きっちり測り直すからね","Ahaha, tidak apa-apa
+Akan kuukur ulang dengan tepat"
+4001045030290,めぐる,"うわーん
+もう動きません！","Waa
+Aku tidak akan bergerak lagi!"
+0000000000000,デザイナー,"はーい、よろしくお願いします
+──でも嬉しいよねぇ、新しい服仕立てる時って","Siap, mohon bantuannya
+──Tapi senang ya, saat pakaian baru dibuatkan"
+4001045030300,めぐる,"……！
+うん、そうなの！","……!
+Iya, begitu!"
+0000000000000,デザイナー,おっと！　じっとしてくださーい,Ups! Tolong diam
+4001045030310,めぐる,"あっ
+ごめんなさーい……！","Ah
+Maaf……!"
+0000000000000,プロデューサー,────でも、いらない心配だったみたいだ,────Tapi sepertinya kekhawatiran yang tidak perlu
+0000000000000,プロデューサー,"みんな、本当に仲がいいからさ
+ひとりだけ少し状況が違うと、気に病んだりしないかって","Kalian semua benar-benar akrab
+jadi kalau satu orang situasinya sedikit berbeda, aku pikir apa akan kepikiran"
+4001045030320,灯織,"……
+それは……","……
+Itu……"
+0000000000000,プロデューサー,失礼だった,Aku tidak sopan
+4001045030330,灯織,"……ふふ、そうですよ
+いつも報告会をやっていますし","……Fufu, benar loh
+Kami selalu mengadakan laporan"
+4001045030340,灯織,"ふたりが忙しい時に
+私が応援できる方がいいですし","Saat keduanya sibuk
+lebih baik aku bisa mendukung"
+0000000000000,プロデューサー,"うん
+……はは","Iya
+……Haha"
+4001045030350,真乃,"『走れごはん！
+初回送料無料キャンペーン実施中！』……","『Berlarilah makanan!
+Kampanye ongkos kirim gratis pesanan pertama sedang berlangsung!』……"
+4001045030360,真乃,言えた……っ,Bisa mengatakannya……
+0000000000000,プロデューサー,ありがとう,Terima kasih
+0000000000000,プロデューサー,"……でも、何かやりたいことがあったら
+必ず教えてほしい","……Tapi kalau ada hal yang ingin dilakukan
+pastikan beritahu aku"
+0000000000000,プロデューサー,応援されたい時は、ためらわないでくれ,"Saat ingin didukung, jangan ragu"
+0000000000000,off,オン！,On!
+4001045030370,灯織,……,……
+0000000000000,プロデューサー,────俺も少し、探してみるから,────Aku juga akan mencari sedikit
+4001045030380,灯織,……はい,……Iya
+0000000000000,デザイナー,"────はーい、その感じでじっとして
+もうちょっとで終わりますよー……","────Siap, diam seperti itu
+Sebentar lagi selesai……"
+4001045030390,めぐる,はーい！,Siap!
+0000000000000,デザイナー,"いいお洋服になーれって
+おまじないしててねー","Jadilah pakaian yang bagus
+ucapkan mantra ya"
+4001045030400,めぐる,"おまじない……！
+します！","Mantra……!
+Akan kulakukan!"
+4001045030410,めぐる,……────,……────
+0000000000000,プロデューサー,"はは、ちょっと難しいかな
+丈夫で飽きないデザインだと、長く着れるだろ？","Haha, agak sulit ya
+Kalau bahannya kokoh dan desainnya tidak membosankan, bisa dipakai lama kan?"
+0000000000000,めぐる,うん……！,Iya……!
+0000000000000,プロデューサー,"そしたら次々に服を買わなくてもよくなる
+それは、環境に優しくしてるってことにもなる","Kalau begitu tidak perlu terus membeli baju baru
+Itu juga berarti ramah lingkungan"
+0000000000000,ディレクター,"おっしゃっていただいた通りです
+『エシカル』ということをテーマにしているんです","Seperti yang Anda katakan
+Kami bertema 『etis』"
+0000000000000,プロデューサー,"────いえ、はい。ええ……
+はは、そうなんです","────Tidak, iya. Iya……
+Haha, begitu"
+0000000000000,プロデューサー,"少しお伺いできたら……
+営業というわけじゃないんですが────","Kalau bisa saya mampir sebentar……
+Bukan penawaran sih────"
+4001045030430,めぐる,──『エシカル』ってどういう意味なんですか？,──『Etis』 artinya apa?
+0000000000000,デザイナー,"えー？
+あはは。めぐるちゃん、いい言葉知ってるんだなぁ","Eh?
+Ahaha. Meguru-chan tahu kata bagus ya"
+0000000000000,デザイナー,"もしかして、これから作るお洋服のこと
+考えてくれてる？","Jangan-jangan kamu memikirkan pakaian
+yang akan dibuat setelah ini?"
+4001045030440,めぐる,はい！,Iya!
+0000000000000,デザイナー,"おーっと！
+動かない動かないー！","Ups!
+Jangan bergerak jangan bergerak!"
+4001045030450,めぐる,"あっ
+えへへー……","Ah
+Ehehe……"
+4001045030460,真乃,────練習、おしまい……,────Latihan selesai……
+4001045030470,真乃,……,……
+4001045030480,真乃,"灯織ちゃんは、打ち合わせ
+めぐるちゃんは、採寸……","Hiori-chan pertemuan
+Meguru-chan pengukuran……"
+4001045030490,真乃,"……
+メッセは、ちょっとだけ我慢……っ","……
+Pesan, tahan sedikit……"
+0000000000000,デザイナー,"うーんと、そのまま訳すと
+『倫理的』って言葉","Hmm, kalau diterjemahkan apa adanya
+kata 『etis』"
+4001045030500,めぐる,"……！
+りんりてき……","……!
+Etis……"
+0000000000000,デザイナー,"あはは、言葉のことはいいんだぁ
+いっぱい考えようねーってことだから","Ahaha, soal kata tidak apa-apa
+Artinya ayo banyak berpikir"
+4001045030510,めぐる,"……『考える』っていうのは
+環境とかってことなんですか？","……『Berpikir』 itu
+soal lingkungan kah?"
+0000000000000,デザイナー,"あ、打ち合わせとかで聞いてくれたー？
+そうそう、環境もそうだし……着てくれる人もそう","Ah, kamu dengar di pertemuan ya?
+Benar benar, lingkungan juga…… orang yang memakainya juga"
+0000000000000,デザイナー,"誰かの服を着たら、
+あ、自分とこういうとこが違うなーって思うでしょ？","Kalau memakai pakaian seseorang,
+ah, bagian ini berbeda denganku ya begitu pikirmu kan?"
+0000000000000,デザイナー,"そんなふうに、世界にはいろーんな人や命があるなって
+感じられる服になったらいいなぁ","Seperti itu, di dunia ada berbagai orang dan kehidupan ya
+aku harap jadi pakaian yang bisa membuat merasakan itu"
+4001045030520,めぐる,ふーん……！,Hmm……!
+0000000000000,デザイナー,"────はーい、終了
+もう動いていいよー","────Siap, selesai
+Sudah boleh bergerak"
+4001045030530,めぐる,"わーっ！　ありがとうございます！
+それじゃあ──","Wah! Terima kasih banyak!
+Kalau begitu──"
+4001045030540,めぐる,"みんなのこと考える
+いいお洋服になーれ","Memikirkan semuanya
+Jadilah pakaian yang bagus"
+0000000000000,プロデューサー,"────ええ、最近、どうですー？
+あはは、さすがだなぁ","────Iya, akhir-akhir ini bagaimana?
+Ahaha, memang hebat ya"
+0000000000000,プロデューサー,"……はい、ははは。ええ
+ちょっとまた寄らせていただけないかなと思いまして","……Iya, hahaha. Iya
+Aku berpikir ingin mampir lagi sebentar"
+0000000000000,あるアカウント,"『うわっフォロワーさんすごい！
+今月100稼いでる！』","『Wah follower hebat!
+Bulan ini dapat 100!』"
+0000000000000,アカウント２,"『おめでとー！
+俺も頑張んなきゃね！！！！』","『Selamat!
+Aku juga harus semangat!!!!』"
+0000000000000,アカウント３,『おめでと♡』,『Selamat ♡』
+0000000000000,アカウント４,『おめでとう～！』,『Selamat!』
+4001045030550,灯織,────すごい……！,────Hebat……!
+0000000000000,プロデューサー,"……あはは、お久しぶりです！
+ええ、いえ、折り返していただいてほんと────","……Ahaha, lama tidak bertemu!
+Iya, tidak, terima kasih sudah menelepon balik benar-benar────"
+0000000000000,プロデューサー,"────ええ、そうなんです
+少しまた、お話できたらなぁなんて────","────Iya, begitu
+Kalau bisa ngobrol lagi sedikit────"
+0000000000000,あるアカウント,『OK！　深夜帯狙いにいく！！』,『OK! Aku bidik jam tengah malam!!』
+4001045030560,灯織,"ふふっ……
+──────","Fufu……
+──────"
+0000000000000,アカウント５,"『ダメ今月
+単価やばいし、へんなクレーム多いし』","『Bulan ini buruk
+Harga satuan gawat, keluhan aneh banyak』"
+4001045030570,灯織,……,……
+0000000000000,アカウント６,"『ピンクの帽子の配達員最低なんだけど
+歩道めっちゃスピード出してるし子どもの前で信号無視』","『Pengantar topi pink paling buruk
+Di trotoar ngebut sekali dan menerobos lampu di depan anak』"
+0000000000000,アカウント７,"『フーデリろくなやついなくない？
+稼ぐことしか頭にねーしサービスの質がありえない』","『Pengantar makanan tidak ada yang benar kan?
+Hanya memikirkan uang dan kualitas layanannya tidak masuk akal』"
+4001045030580,灯織,"……
+兄やんは、違う……","……
+Niiyan berbeda……"
+4001045030590,灯織,負けるな兄やん……,Jangan kalah niiyan……
+0000000000000,プロデューサー,"────あ、もしもし
+ご無沙汰しております、２８３プロですー……！","────Ah, halo
+Lama tidak bertemu, ini 283Pro……!"
+0000000000000,プロデューサー,"ははは、最近いかがですー？　……ええ
+いえ、またちょっとお伺いできればと────","Hahaha, akhir-akhir ini bagaimana? ……Iya
+Tidak, kalau bisa saya mampir lagi sebentar────"
+info,game_event_communications/400104503.json,
+Translator,Rinka,

@@ -1,0 +1,555 @@
+id,name,text,trans
+0000000000000,アイドル１,"──わー！　お疲れ様ですー！
+このあいだは、ありがとうございました！","──Wah！　Terima kasih atas kerja kerasnya！
+Terima kasih untuk kemarin！"
+4001032080010,透,"──え
+はい","──Eh
+Baik"
+0000000000000,アイドル２,"あ、今日来てたのー？
+全然。この前は楽屋寄らせてもらっただけで────","Ah, hari ini datang ya？
+Tidak apa-apa. Kemarin cuma mampir ke ruang ganti────"
+4001032080020,透,あー……,Aa……
+4001032080030,透,うちらじゃなかった,Bukan ke kita ya
+0000000000000,アイドル３,"あの、おはようございます……！
+新曲できたので、ご挨拶したくて……！","Eh, selamat pagi……！
+Lagu baru jadi, jadi ingin menyapa……！"
+0000000000000,アイドル４,"わー！　超嬉しいーー！　新曲気になってたんですよー！
+あの、うちキャプテンまだ来てなくて────","Wah！　Senang banget！　Aku penasaran lagu barunya lho！
+Eh, kapten kami belum datang────"
+4001032080040,小糸,"……み、みんな……
+知り合いなんだね……","……S-semuanya……
+Saling kenal ya……"
+4001032080050,円香,私たち以外はね,Selain kita ya
+4001032080060,雛菜,"あは～
+雛菜、ケータリング取ってこよ～","Aha～
+Hinana ambil katering dulu ya～"
+0000000000000,中堅アイドルグループ,"おはようございまーす
+本日、よろしくお願いしまーす！","Selamat pagi
+Hari ini, mohon bantuannya！"
+0000000000000,控室のアイドルたち,よろしくお願いしまーす！,Mohon bantuannya！
+4001032080070,透,よろしくお願いしまーす……,Mohon bantuannya……
+0000000000000,アイドル５,あの……,Eh……
+4001032080080,透,ふぁ────,Fwa────
+4001032080090,円香,……浅倉,……Asakura
+4001032080100,透,────え？,────Eh？
+0000000000000,アイドル５,あの……すみません,Eh……Maaf
+4001032080110,透,"え、私？
+はい","Eh, aku？
+Baik"
+0000000000000,アイドル５,そこ……ちょっと詰めた方がいいと思います,Di situ……Kupikir lebih baik agak merapat
+4001032080120,透,あー……,Aa……
+4001032080130,透,すみません,Maaf
+4001032080140,円香,"……外、出よう
+もうリハーサル始まる","……Ayo keluar
+Sebentar lagi gladi mulai"
+4001032080150,小糸,う、うん……,I-iya……
+0000000000000,プロデューサー,"──あれ、善村さん……！
+取材ですか","──Lho, Yoshimura-san……！
+Meliput ya"
+0000000000000,善村記者,"わぁ、こんにちは……！
+ええ","Wah, halo……！
+Iya"
+0000000000000,善村記者,"うかがってますよ、ノクチルさんたちのこと
+……お名前見た時は、ちょっと驚いてしまいましたけど","Aku dengar lho, soal noctchill
+……Waktu lihat namanya, aku agak terkejut sih"
+0000000000000,プロデューサー,"ははっ、ええ
+そういうことになりました","Haha, iya
+Jadi begitu ceritanya"
+0000000000000,拡声器のアナウンス,ご出演の皆様、ステージへお願いしますー！,"Para peserta, silakan ke panggung！"
+0000000000000,プロデューサー,"──あの、お時間あればぜひご覧いただきたいです
+たぶん……","──Eh, kalau ada waktu tolong tonton ya
+Mungkin……"
+0000000000000,プロデューサー,"お時間を無駄にするようなことには、
+なりませんので……！","Tidak akan jadi
+membuang waktu Anda……！"
+0000000000000,拡声器のアナウンス,──それではリハーサルを開始します,──Kalau begitu gladi dimulai
+0000000000000,拡声器のアナウンス,"練習なので、２分間だけ行って終了です！
+本番の勢いで臨んでいただいて構わないですが────","Karena latihan, dilakukan 2 menit saja lalu selesai！
+Boleh menghadapi dengan semangat pertunjukan sebenarnya, tapi────"
+0000000000000,拡声器のアナウンス,"メイクや髪型等、あるいはリハから衣装で出られる方は
+攻守ともに十分気を付けてお願いします！","Makeup, gaya rambut, dan yang tampil dengan kostum sejak gladi
+tolong hati-hati baik menyerang maupun bertahan！"
+0000000000000,会場のアイドルたち,はい……！,Baik……！
+4001032080160,小糸,"……！
+は、はい……！","……！
+B-baik……！"
+0000000000000,拡声器のアナウンス,それでは騎馬を組んでくださーい！,Kalau begitu bentuk kudanya ya！
+4001032080170,雛菜,──ん、しょ……,"──N, hup……"
+4001032080180,透,……あれ、雛菜,"……Lho, Hinana"
+4001032080190,透,切った？　爪,Dipotong？　Kukunya
+4001032080200,小糸,……え,……Eh
+4001032080210,雛菜,"うん～
+切った～","Iya～
+Dipotong～"
+4001032080220,小糸,"ほ、ほんとだ……
+あんな綺麗にしてたのに……！","B-benar……
+Padahal sudah dibuat cantik……！"
+4001032080230,雛菜,"だって変なふうに割れたらやでしょ～？
+優勝した時映るかもしれないし","Soalnya kalau patah aneh tidak enak kan～？
+Saat menang mungkin terekam juga"
+4001032080240,円香,……,……
+4001032080250,透,ふふっ,Fufu
+4001032080260,小糸,う、うん……！,I-iya……！
+0000000000000,拡声器のアナウンス,参ります、よーい────,"Mulai, siap────"
+4001032080270,雛菜,それじゃあ、端っこ行くよ～？,"Kalau begitu, pergi ke pinggir ya～？"
+4001032080280,小糸,う、うん……！,I-iya……！
+4001032080290,小糸,①まず、とにかく逃げること……！,"① Pertama, pokoknya kabur……！"
+4001032080300,小糸,"ほ、他の騎馬に絡まないと、カメラには抜かれないけど
+最後まで残るためには戦わないことが有効……！","K-kalau tidak berhadapan dengan kuda lain, tidak akan disorot kamera
+tapi untuk bertahan sampai akhir, tidak bertarung itu efektif……！"
+4001032080310,透,"──やば
+敵来た、右側……！","──Gawat
+Musuh datang, sebelah kanan……！"
+4001032080320,小糸,"②透ちゃん円香ちゃん雛菜ちゃんは
+自分の方に誰かが近づいてきたら報告……","② Toru-chan Madoka-chan Hinana-chan
+kalau ada yang mendekat ke arahnya, laporkan……"
+4001032080330,小糸,雛菜ちゃんが方向を決定して伝える……！,Hinana-chan menentukan arah lalu menyampaikan……！
+4001032080340,雛菜,"は～い
+じゃ左行くね～","Baik～
+Kalau begitu ke kiri ya～"
+4001032080341,透＆円香,うん……！,Iya……！
+4001032080350,小糸,"③挟まれそうになったら、
+近くで組み合っている騎馬の、強そうな方に加勢する……！","③ Kalau hampir diapit,
+bantu pihak yang terlihat kuat dari kuda yang sedang bertarung di dekat……！"
+4001032080360,円香,……左も来た,……Kiri juga datang
+4001032080370,透,"追ってきてる
+右も","Mengejar
+Kanan juga"
+4001032080380,雛菜,"ん～……
+じゃ、あの紫ジャージ攻めよ～！","N～……
+Kalau begitu, serang jersey ungu itu yuk～！"
+4001032080390,小糸,"④わたしは……
+取ることじゃなくて、取られないことに集中────","④ Aku……
+Fokus bukan mengambil, tapi tidak diambil────"
+4001032080400,小糸,────わ……,────Wah……
+4001032080401,一同,小糸ちゃん……！,Koito-chan……！
+0000000000000,拡声器のアナウンス,はい、そちらのみなさんアウトです……！,"Baik, kalian di sana out……！"
+4001032080402,一同,──────！,──────！
+0000000000000,善村とプロデューサー,あぁ…………！,Aa…………！
+4001032080410,透,"やば
+めっちゃ一瞬","Gawat
+Sebentar banget"
+4001032080420,円香,距離、とってたのに,Padahal sudah menjaga jarak
+0000000000000,拡声器のアナウンス,"──それでは、20分後、本番です……！
+よろしくお願いしまーす！","──Kalau begitu, 20 menit lagi, pertunjukan sebenarnya……！
+Mohon bantuannya！"
+0000000000000,プロデューサー,"──い、いや……すみません
+ちょっと大きなこと言っちゃって……","──A-anu……Maaf
+Aku bilang hal besar……"
+0000000000000,善村記者,"ふふ、プロデューサーさん
+まだリハーサルですよ。勝負はこれから","Fufu, Produser-san
+Masih gladi lho. Pertandingan baru mulai"
+0000000000000,プロデューサー,え、ええ……！,I-iya……！
+0000000000000,善村記者,"でも、ちょっと面白かったですよね
+逃げる作戦をとってたような……","Tapi, agak menarik ya
+Seperti mengambil strategi kabur……"
+0000000000000,プロデューサー,"あぁ……
+あの子たちなりに、色々考えたんだと思います","Aa……
+Kupikir mereka memikirkan macam-macam dengan cara mereka"
+0000000000000,プロデューサー,"優勝するなら出演していいって、
+言ったもので……","Karena aku bilang boleh tampil kalau menang,
+begitu……"
+0000000000000,善村記者,"へぇ、優勝……！
+……あの、でも────","Hee, menang……！
+……Eh, tapi────"
+0000000000000,プロデューサー,"ええ。純粋な競技の番組じゃないですし、
+優勝にそれほど意味はないですよね","Iya. Bukan acara kompetisi murni,
+jadi menang tidak begitu berarti kan"
+0000000000000,善村記者,"──ですよね……一瞬表彰シーンはあるかもですけど
+目玉の子たちのドキュメンタリーみたいな構成ですから……","──Begitu ya……Mungkin ada adegan penghargaan sebentar
+tapi susunannya seperti dokumenter anak-anak unggulan……"
+0000000000000,プロデューサー,"まぁ、カメラはその子たちの悔しがる様子を追うでしょうし
+こっちが勝ったとしても、話題にもならない","Yah, kamera akan mengejar raut kecewa anak-anak itu
+dan meski kita menang, tidak akan jadi topik"
+0000000000000,善村記者,……だったら────,……Kalau begitu────
+4001032080430,小糸,"ご、ごめんね……！
+せっかくいい作戦なのに、わたし……","M-maaf ya……！
+Padahal strateginya bagus, aku……"
+4001032080440,円香,"……それはわからない
+作戦が悪いのかも","……Itu tidak tahu
+Mungkin strateginya yang buruk"
+4001032080450,雛菜,"ん～
+リハーサルだからじゃない？","N～
+Karena gladi bukan？"
+4001032080460,小糸,……え？,……Eh？
+0000000000000,善村記者,"────だったら、どうして
+優勝なんて","────Kalau begitu, kenapa
+menang segala"
+0000000000000,プロデューサー,"……
+難しいんですけど","……
+Sulit sih"
+0000000000000,プロデューサー,"あの子たちは、もともと今回の仕事──
+というか、どの仕事にもそれほど動機がないんですよ","Anak-anak itu, awalnya pekerjaan kali ini──
+atau, pekerjaan apa pun tidak begitu punya motivasi lho"
+0000000000000,プロデューサー,"特にやりたいわけでも、やりたくないわけでもない
+みんなが出るなら……というのが、正直なとこだと思います","Tidak sangat ingin, tidak juga tidak ingin
+Kalau semuanya tampil……itu jujurnya kupikir"
+4001032080470,円香,リハーサルだから、何,"Karena gladi, apa"
+4001032080480,雛菜,へ～？,He～？
+4001032080490,雛菜,"髪とか服とかも直さなきゃいけなくなるし～
+爪、割れるかもしれないしね～","Harus membenahi rambut dan baju juga～
+Kuku bisa patah juga kan～"
+4001032080500,円香,……,……
+4001032080510,雛菜,だから、お友達は攻撃しないのかも～,"Jadi, mungkin teman tidak diserang～"
+4001032080520,小糸,"そ、そっか……
+みんなお友達みたいだもんね……！","B-benar juga……
+Semuanya seperti teman sih ya……！"
+0000000000000,善村記者,…………,…………
+0000000000000,プロデューサー,"もちろん、そんな甘いものじゃないですから、この世界
+──って、はは、この前もそういうお話になりましたよね","Tentu dunia ini tidak semanis itu
+──Eh, haha, kemarin juga jadi obrolan begitu ya"
+0000000000000,善村記者,ええ,Iya
+0000000000000,プロデューサー,"……けど、あの子たち見てると、なんだかそういうことも
+どうでもいいように思える瞬間があって……","……Tapi, melihat anak-anak itu, entah kenapa hal begitu pun
+ada saat terasa tidak penting……"
+0000000000000,善村記者,……,……
+0000000000000,プロデューサー,"みんながやるからやるというのなら、それでもいい
+大人ぶらずに、彼女たちのそのままの感じ方を大事にしたい","Kalau melakukan karena semuanya melakukan, begitu pun boleh
+Tanpa sok dewasa, aku ingin menghargai cara merasa mereka apa adanya"
+0000000000000,プロデューサー,"ただ、何かをやるってことの
+楽しさとか恐さとかが────","Hanya saja, melakukan sesuatu itu
+menyenangkan dan menakutkannya────"
+0000000000000,プロデューサー,"きっと自分たちが思ってる以上に大きいものだってこと
+知ってほしくて","Pasti lebih besar dari yang mereka pikirkan
+Aku ingin mereka tahu"
+0000000000000,善村記者,"────ふふっ
+『優勝』って目標のこと……なんとなくわかりました","────Fufu
+Soal target 『menang』……kurang lebih paham"
+4001032080530,雛菜,"それで、カメラは
+ずっと有名な人たちに向かって動いてたでしょ～？","Lalu, kameranya
+terus bergerak ke orang terkenal kan～？"
+4001032080540,透,"おー
+見てたの、そんなの","Oh
+Kamu lihat yang begitu ya"
+4001032080550,雛菜,"うん～
+見てた～","Iya～
+Lihat～"
+4001032080560,雛菜,"だから、本番になったら
+みんなそっちに行くんじゃない～？","Jadi, saat pertunjukan sebenarnya
+semuanya pergi ke sana bukan～？"
+4001032080570,円香,なるほどね,Begitu ya
+4001032080580,小糸,"そ、それじゃ、カメラのないところに
+ずっと避難してたらいい、のかな……？","K-kalau begitu, ke tempat tanpa kamera
+terus mengungsi saja boleh, ya……？"
+4001032080590,雛菜,あは～,Aha～
+4001032080600,円香,……ふっ,……Fuh
+4001032080610,円香,何しに来たアイドルなの、私たち……,"Idol datang untuk apa, kita……"
+0000000000000,善村記者,"プロデューサーさん
+いっぱい生きろってこと、伝えたいんですね","Produser-san
+Ingin menyampaikan hiduplah yang banyak ya"
+4001032080620,小糸,優勝しにきたアイドル、だもんね……！,"Idol yang datang untuk menang, kan……！"
+4001032080630,透,ふふっ,Fufu
+4001032080640,雛菜,あは～,Aha～
+4001032080650,透,"じゃあ
+それで","Kalau begitu
+Begitu saja"
+0000000000000,オウム,"オキロ　ノロマ
+グズグズ　スルナ！","BANGUN　PEMALAS
+JANGAN　BERLEHA-LEHA！"
+4001032080660,透,────起きてるよ、鳥,"────Sudah bangun kok, burung"
+0000000000000,off,"優勝したら、
+見えてるものが変わるって思う","Kalau menang,
+kupikir yang terlihat akan berubah"
+4001032080670,透,それで、帆を上げる,"Lalu, mengangkat layar"
+4001032080680,透,出撃ー,Berangkat
+0000000000000,拡声器のアナウンス,"──はい、カメラ回ってまーす
+本番５秒前","──Baik, kamera merekam
+5 detik sebelum pertunjukan"
+0000000000000,出場者一同,────────,────────
+0000000000000,拡声器のアナウンス,２、１────,"2, 1────"
+4001032080690,円香,"──あっちの、
+機材の近くに退避でいいんじゃない","──Di sana,
+dekat peralatan mengungsi saja boleh kan"
+4001032080700,雛菜,は～い,Baik～
+4001032080710,透,"オッケー
+じゃ、せーの────","Oke
+Kalau begitu, aba-aba────"
+4001032080720,円香,小糸、大丈夫？,"Koito, tidak apa-apa？"
+4001032080730,小糸,う、うん……！,I-iya……！
+4001032080740,小糸,"──ほんとだ……
+みんな、全然こっちに来ない……！","──Benar……
+Semuanya, sama sekali tidak datang ke sini……！"
+4001032080750,雛菜,"でも止まってたら
+なんか怪しくない～？","Tapi kalau berhenti
+agak mencurigakan bukan～？"
+4001032080760,円香,じゃあ、適当にうろうろして,"Kalau begitu, keliling sekenanya"
+4001032080770,雛菜,"右、左、右～って
+ぎざぎざな感じでいい～？","Kanan, kiri, kanan～
+berzig-zag boleh～？"
+4001032080780,透,いいよ,Boleh kok
+4001032080790,小糸,わ、わたしも大丈夫……！,A-aku juga tidak apa-apa……！
+4001032080800,円香,じゃ、せーの────,"Kalau begitu, aba-aba────"
+4001032080810,小糸,"……！
+な、なんか楽しいね……！","……！
+A-agak menyenangkan ya……！"
+4001032080820,透,"ふふっ
+じゃ、そろそろ左","Fufu
+Kalau begitu, sebentar lagi kiri"
+4001032080830,円香,"ん
+雛菜","N
+Hinana"
+4001032080840,雛菜,"は～い
+左～","Baik～
+Kiri～"
+4001032080850,雛菜,"ん～
+残ってる人たち半分くらい～？","N～
+Yang tersisa sekitar setengah～？"
+4001032080860,透,"やば
+作戦勝ちじゃ────","Gawat
+Kemenangan strategi kan────"
+4001032080870,小糸,"ぴぇ……！
+後ろに一騎……！","Pyeh……！
+Di belakang satu kuda……！"
+4001032080871,一同,──────！,──────！
+4001032080880,円香,真っ直ぐ！　走る,Lurus！　Lari
+4001032080881,透＆雛菜,うんっ────,Iya────
+0000000000000,アイドル６,帽子、もらうねー！,"Topinya, kuambil ya！"
+4001032080890,小糸,ぴぇ……！,Pyeh……！
+0000000000000,アイドル６,────きゃあっ……！,────Kyaa……！
+4001032080891,一同,────！,────！
+4001032080900,円香,狙われてたんだ、あの人,"Dia diincar ya, orang itu"
+4001032080910,透,"────ていうか、やばい
+もう逃げられない","────Malah, gawat
+Sudah tidak bisa kabur"
+0000000000000,善村記者,"す、すごい……！
+残り３騎に入りましたよ……！","H-hebat……！
+Masuk sisa 3 kuda lho……！"
+0000000000000,プロデューサー,"え、ええ……！
+でも……３すくみになってしまいましたね……","I-iya……！
+Tapi……Jadi saling mengunci bertiga ya……"
+4001032080920,円香,"────どうする
+どっちかがどっちかを攻めれば、加勢だろうけど","────Gimana
+Kalau salah satu menyerang yang lain, kita bantu sih"
+4001032080930,小糸,"そ、そうだね……
+両方向かってきたら……！","B-benar juga……
+Kalau datang dari dua arah……！"
+4001032080940,雛菜,"そしたら、
+小糸ちゃんが頑張るしかないね～？","Kalau begitu,
+Koito-chan harus berjuang saja ya～？"
+4001032080950,透,小糸ちゃん、どう？,"Koito-chan, gimana？"
+4001032080960,小糸,"……！
+う、うん…………","……！
+I-iya…………"
+4001032080970,透,ピース・オブ・エイト,Piece of eight
+4001032080980,透,思い出した,Aku ingat
+4001032080990,小糸,"あのね……
+さっき帽子取ろうとしてきた人、ちょっと背が高くて……","Eh ya……
+Orang yang tadi mau mengambil topi, agak tinggi……"
+4001032081000,小糸,"腕も長くて……だ、だから
+普通に戦ったら、負けちゃったと思う……！","Lengannya juga panjang……j-jadi
+kalau bertarung biasa, kupikir akan kalah……！"
+4001032081010,円香,……,……
+4001032081020,円香,あのふたつも、背、高そうだけど,"Dua itu juga, kelihatan tinggi sih"
+4001032081030,小糸,"そ、そう……！
+だから……","B-benar……！
+Jadi……"
+4001032081040,透,"あの
+鳴き声は","Suara
+itu"
+4001032081050,小糸,"め、めちゃくちゃに暴れないと
+負けそう……！","Harus mengamuk habis-habisan
+kalau tidak kelihatan kalah……！"
+4001032081051,一同,……！,……！
+4001032081060,透,小さな湖で,Di danau kecil
+4001032081070,透,"大海賊に
+挑んだ少年たちが","Pada bajak laut besar
+anak-anak yang menantang"
+4001032081080,透,手に入れた鳥,Burung yang didapat
+4001032081090,透,"……ふふっ
+暴れるの？　めちゃくちゃ","……Fufu
+Mengamuk？　Habis-habisan"
+4001032081100,小糸,"う、うん……！
+だって、ゆ、優勝だもんね……！","I-iya……！
+Soalnya, m-menang kan……！"
+4001032081110,円香,当然、そう,"Tentu, begitu"
+4001032081120,雛菜,"あは～
+じゃあ～","Aha～
+Kalau begitu～"
+4001032081130,雛菜,"雛菜たちも
+つま先立ちする～？","Hinana dan yang lain juga
+berjinjit～？"
+4001032081140,透,いいねー,Bagus ya
+4001032081150,透,ピース・オブ・エイト,Piece of eight
+4001032081160,透,"ふふっ
+ジャンプもしよう","Fufu
+Melompat juga yuk"
+4001032081170,透,"それは
+世界を","Itu
+kata-kata"
+4001032081180,透,"手にする者たちの
+言葉","mereka yang meraih
+dunia"
+4001032081190,小糸,じゃ、ジャンプ……！？,J-jump……！？
+4001032081200,透,"死か
+栄光か","Mati
+atau kejayaan"
+4001032081210,円香,いつ？,Kapan？
+4001032081220,透,来たら,Saat datang
+4001032081230,小糸,ぼ、帽子を取られそうになったらってこと……？,S-saat topi hampir diambil maksudnya……？
+4001032081240,透,そう,Benar
+4001032081250,雛菜,３、２、１で～？,"Dengan 3, 2, 1～？"
+4001032081260,透,うん,Iya
+4001032081270,円香,"小糸は？
+すごく揺れるんじゃない","Koito gimana？
+Sangat bergoyang bukan"
+4001032081280,小糸,"……！
+い、いいよ……大丈夫……！","……！
+B-boleh……Tidak apa-apa……！"
+4001032081290,小糸,だって、やるんだもんね……！,"Soalnya, kita melakukannya kan……！"
+4001032081300,円香,……もう、なんでもありか,"……Sudah, apa pun boleh ya"
+4001032081310,雛菜,"あは～！
+来た～！","Aha～！
+Datang～！"
+4001032081311,一同,──────,──────
+4001032081320,透,"ドンと轟く
+砲弾の音","Berdentum
+suara meriam"
+4001032081330,透,"波間にひしめく
+荒くれ者たちの声","Di antara ombak berdesakan
+suara orang-orang kasar"
+4001032081340,透,"ひるがえる
+海賊旗","Berkibar
+bendera bajak laut"
+0000000000000,アイドル７,帽子、もらいます────！,"Topinya, kuambil────！"
+4001032081350,透,行くよ……,Ayo pergi……
+4001032081351,円香＆小糸＆雛菜,──────,──────
+4001032081360,透,"３
+２","3
+2"
+4001032081370,透,１────,1────
+4001032081380,透,その海は、ぼくらの手に落ちる,"Laut itu, jatuh ke tangan kita"
+0000000000000,プロデューサー,────…………,────…………
+0000000000000,プロデューサー,…………ふふっ,…………Fufu
+0000000000000,プロデューサー,はははっ……,Hahaha……
+0000000000000,プロデューサー,"ジャンプして……
+バラバラになるなんてなぁ……！","Melompat……
+lalu tercerai-berai ya……！"
+select,,"優勝なんて、
+いいんだ","Menang segala,
+tidak apa-apa"
+0000000000000,プロデューサー,────なんて言ったら、怒ったかな,"────Kalau bilang begitu, marah ya"
+4001032081390,雛菜,お腹減ったね～,Lapar ya～
+4001032081400,小糸,うん……,Iya……
+4001032081410,小糸,"緊張して、お昼
+あんまり食べれなかったし……","Gugup, makan siang
+tidak begitu bisa makan……"
+4001032081420,円香,どこか寄る？,Mampir ke mana？
+4001032081430,円香,あんまりそういう気分じゃないけど,Tidak begitu mood begitu sih
+4001032081440,透,……え,……Eh
+4001032081450,透,"来る？
+うち","Mau datang？
+Ke rumahku"
+4001032081460,雛菜,"うん～！
+行く！","Iya～！
+Pergi！"
+4001032081470,小糸,"えへへ……
+食べ物は、何か買って帰ろう……！","Ehehe……
+Makanannya, beli sesuatu lalu pulang yuk……！"
+4001032081480,透,"なんかあるよ
+帰れば","Ada sesuatu kok
+Kalau pulang"
+4001032081490,小糸,……,……
+4001032081500,円香,……,……
+4001032081510,円香,"終わったね
+正月","Selesai ya
+Tahun Baru"
+4001032081520,透,うん,Iya
+4001032081530,透,正月終わった,Tahun Baru selesai
+4001032081540,円香,……もう言った,……Sudah kubilang
+4001032081550,小糸,……,……
+4001032081560,雛菜,でも、年が始まるよ～,"Tapi, tahunnya mulai lho～"
+4001032081570,円香,うん,Iya
+4001032081580,円香,年が始まる,Tahunnya mulai
+4001032081590,雛菜,それもう言った～,Itu sudah kubilang～
+4001032081600,透,"なんで、出ることにしたんだっけ
+今日の","Kenapa kita memutuskan tampil ya
+Hari ini"
+4001032081610,小糸,…………,…………
+4001032081620,円香,"知らない
+正月が終わったから","Tidak tahu
+Karena Tahun Baru selesai"
+4001032081630,透,"ふふっ
+あー","Fufu
+Aa"
+4001032081640,透,そうだったかも,Mungkin begitu
+4001032081650,雛菜,でも楽しかったよね～,Tapi menyenangkan kan～
+4001032081660,透,"うん
+ふふふっ","Iya
+Fufufu"
+0000000000000,off,なんかに似てた,Mirip sesuatu
+4001032081670,小糸,"……『勝ったら見える』って言ってたの────
+何が見えたのかな……","……『Kalau menang akan terlihat』 katanya────
+Apa yang terlihat ya……"
+4001032081680,雛菜,"え～？
+何それ～？","Eh～？
+Apa itu～？"
+4001032081690,円香,"あんなの
+それらしいこと言ってるだけ","Yang begitu
+Cuma bilang yang terdengar bagus"
+4001032081700,小糸,そ、そっか……,B-benar juga……
+4001032081710,透,"見たいの、
+小糸ちゃん","Mau lihat,
+Koito-chan"
+4001032081720,小糸,"……！
+え……う……","……！
+Eh……u……"
+4001032081730,小糸,"そういうのが……
+ほ、ほんとにあるんだったら……","Kalau yang begitu……
+b-benar ada……"
+4001032081740,雛菜,勝ってないからね～,Kita tidak menang sih ya～
+4001032081750,小糸,そ、そうだね…………,B-benar juga…………
+4001032081760,透,なんかに似てた,Mirip sesuatu
+4001032081770,透,"なんか、すごく最近見て
+すごく昔から、知ってるものに","Sesuatu yang sangat baru-baru ini kulihat
+dan sangat lama sudah kukenal"
+4001032081780,透,"海に出るつもりじゃ
+なかったけど","Kami tidak berniat
+pergi ke laut, tapi"
+4001032081790,円香,"行こう
+すごく寒い","Ayo pergi
+Dingin banget"
+4001032081800,雛菜,"ん～
+雛菜コンビニ寄る～","N～
+Hinana mampir minimarket～"
+4001032081810,小糸,"透ちゃんのおばさんにも
+何かあったかいの買って行こう","Untuk bibi Toru-chan juga
+beli yang hangat yuk"
+4001032081820,透,"ふふっ
+いいのに","Fufu
+Tidak usah padahal"
+4001032081830,透,"海に出てしまったから
+風を探している","Karena sudah terlanjur ke laut
+mencari angin"
+4001032081840,透,そういう夢に,Pada mimpi seperti itu
+4001032081850,透,────♪,────♪
+4001032081860,円香,うるさい、何,"Berisik, apa"
+4001032081870,透,え,Eh
+4001032081880,透,"呼んでた
+風","Memanggil
+Angin"
+4001032081890,雛菜,"あは～！
+口笛で来るの～？","Aha～！
+Dengan bersiul datang～？"
+4001032081900,透,うん,Iya
+4001032081910,小糸,ほ、ほんと……！,B-benarkah……！
+4001032081920,透,うん,Iya
+4001032081930,雛菜,"────♪
+来た～？","────♪
+Datang～？"
+4001032081940,透,"んー
+まだ","Hm
+Belum"
+4001032081950,小糸,"────
+……ふふっ、来たらすごいね……！","────
+……Fufu, kalau datang hebat ya……！"
+4001032081960,透,"うん
+────♪","Iya
+────♪"
+4001032081970,円香,"うるさい
+来ないけど","Berisik
+Tidak datang sih"
+4001032081980,円香,────♪,────♪
+4001032081981,一同,────あははっ,────Ahaha
+4001032081990,透,帆走準備,Persiapan berlayar
+info,game_event_communications/400103208.json,
+Translator,OrangeKabocha,

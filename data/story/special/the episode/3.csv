@@ -1,0 +1,50 @@
+id,name,text,trans
+special_communications4901039034,同僚マネージャー,──────っと！？,──────Eh!?
+special_communications4901039035,マネージャー,"……！
+ご、ごめんなさい……失礼しました、急いでいて……！","……!
+Ma-maaf…… permisi, aku terburu-buru……!"
+special_communications4901039037,同僚マネージャー,"いや、全然オレはいんだけど……
+……あんたヤバいよ。顔がもう────","Tidak, aku sama sekali tidak apa-apa, sih……
+……Kamu parah, lho. Wajahmu sudah────"
+special_communications4901039039,マネージャー,……,……
+special_communications49010390311,同僚マネージャー,"────ごめん、急いでるの引き留めたいわけじゃないけど
+それ、メシ？　ルカちゃんの？","────Maaf, aku tidak bermaksud menahanmu yang terburu-buru, tapi
+itu makanan? Punya Luca-chan?"
+special_communications49010390312,マネージャー,"あの……ええ……
+ちょっと、今しか出れなくて……","Um…… iya……
+sebentar, aku hanya bisa keluar sekarang……"
+special_communications49010390313,同僚マネージャー,"オレが持ってくよ。どっちみち出てこないんだろうし、
+ドアんとこ掛けとけばいんでしょ？","Aku yang membawanya. Bagaimanapun dia tidak akan keluar, dan
+gantung saja di pintu, kan?"
+special_communications49010390314,マネージャー,"……っ
+あの、ええ……それはまぁ──────","……
+Um, iya…… itu, yah──────"
+special_communications49010390317,同僚マネージャー,"ほんとは社長室呼ばれてんじゃないの？
+……ルカちゃんのこと、そろそろどうするかって","Sebenarnya kamu dipanggil ke ruang presiden, bukan?
+……Soal Luca-chan, sebentar lagi bagaimana"
+special_communications49010390319,マネージャー,──────…………,──────…………
+special_communications49010390320,同僚マネージャー,"行けって。この局面じゃそっちの話のが重大だろ
+……ほらそれ貸して","Pergi saja. Dalam situasi ini pembicaraan itu lebih penting, kan
+……Nah, pinjamkan itu"
+special_communications49010390322,マネージャー,あの……,Um……
+special_communications49010390324,マネージャー,…………あの、ありがとうございます……！,"…………Um, terima kasih banyak……!"
+special_communications49010390331,ルカ,────────────,────────────
+special_communications49010390336,チェインの文面,"『またごはん持っていくから。出てくれなくて大丈夫！
+冷凍だから早めに回収してくれたら嬉しいな。』","'Aku akan membawakan makanan lagi, jadi. Tidak keluar pun tidak apa-apa!
+Karena beku, aku senang kalau kamu mengambilnya cepat.'"
+special_communications49010390337,ルカ,────────…………,────────…………
+special_communications49010390340,マネージャー,────────声を聞かせて,────────Perdengarkan suaramu
+special_communications49010390342,マネージャー,"チェインでもメールでも……
+あの、ツイスタでもいいの──────","Lewat Chain atau email……
+um, lewat Twista juga tidak apa-apa──────"
+special_communications49010390347,ルカ,………………,………………
+special_communications49010390349,ルカ,"……
+…………『寝てた』──────","……
+…………'Aku tidur'──────"
+special_communications49010390352,ルカ,『寝すぎてもう寝れない』,"'Terlalu banyak tidur, aku sudah tidak bisa tidur'"
+special_communications49010390353,ルカ,『泣きすぎてもう泣けない』,"'Terlalu banyak menangis, aku sudah tidak bisa menangis'"
+special_communications49010390354,ルカ,『痛すぎて』──────,'Terlalu sakit'──────
+special_communications49010390358,ルカ,──────────,──────────
+special_communications49010390362,ルカ,──────────…………,──────────…………
+info,special_communications/490103903.json,
+Translator,K,
