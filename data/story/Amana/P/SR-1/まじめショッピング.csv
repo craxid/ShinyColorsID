@@ -1,0 +1,133 @@
+id,name,text,trans
+0000000000000,プロデューサー,"（打ち合わせまで、まだ時間があるな……
+少しぶらぶらするか）","(Sampai rapat masih ada waktu……
+Aku jalan-jalan sebentar.)"
+2014003020010,甘奈,あ、プロデューサーさんだ！,"Ah, Produser-san!"
+0000000000000,プロデューサー,"お、甘奈じゃないか
+偶然だな","Oh, Amana.
+Kebetulan."
+2014003020020,甘奈,プロデューサーさんは、ここで何してるの？,Produser-san sedang apa di sini?
+0000000000000,プロデューサー,"これからユニットの仕事のことで
+依頼先の会社と打ち合わせなんだ","Setelah ini aku rapat dengan perusahaan pemesan
+soal pekerjaan unit."
+2014003020030,甘奈,"えへへ、プロデューサーさん
+甘奈たちのために頑張ってくれてるんだね！","Hehe, Produser-san
+berusaha demi kami!"
+2014003020040,甘奈,"甘奈もプロデューサーさんの頑張りに負けないくらい
+アイドルのお仕事、頑張っちゃうよ☆","Amana juga akan berusaha dalam pekerjaan idol
+agar tidak kalah dari usaha Produser-san☆"
+0000000000000,プロデューサー,"そう言ってくれると、こっちもますますやる気が湧くな
+でも、オフの日はゆっくり休んでくれていいんだからな","Kalau kamu bilang begitu, semangatku semakin muncul.
+Tapi di hari off kamu boleh istirahat santai."
+2014003020050,甘奈,"だいじょーぶ、オンとオフの切り替えが大事なことは、
+甘奈もわかってるから","Tidak apa-apa, Amana juga tahu
+pentingnya beralih on dan off."
+0000000000000,プロデューサー,"そうだな。俺が心配するまでもなかったか
+ところで、甘奈はここで何をしてたんだ？","Betul juga. Aku tidak perlu khawatir.
+Ngomong-ngomong, Amana sedang apa di sini?"
+2014003020060,甘奈,"雑誌で気になってた服があったから、
+ショップまで見にきたんだ☆","Ada pakaian yang menarik perhatianku di majalah,
+jadi aku datang melihatnya ke toko☆"
+0000000000000,プロデューサー,でも手ぶらってことは、何も買わなかったのか？,"Tapi kamu tangan kosong, berarti tidak membeli apa pun?"
+2014003020070,甘奈,うん、すっごくかわいー服だったけどね,"Iya, pakaiannya lucu banget, tapi"
+2014003020080,甘奈,"お値段の方が……
+だから、けっこー悩んだけど買うのはやめといたの","harganya……
+jadi aku cukup bingung, tapi memutuskan tidak membelinya."
+0000000000000,プロデューサー,"オシャレのためなら金を惜しまず、
+ってわけじゃないんだな",Bukan berarti tidak menyayangkan uang demi berdandan.
+2014003020090,甘奈,"まぁ、アイドルでお給料はもらってるけど
+半分は親に預けてるし……出費はできるだけ抑えたいもん","Yah, sebagai idol aku menerima gaji, tapi
+setengahnya kutitipkan ke orang tua…… aku ingin menekan pengeluaran sebisa mungkin."
+select,,"本当に
+しっかりしてるな","Kamu benar-benar
+dapat diandalkan."
+select,,"甘奈の
+好みを知りたいな","Aku ingin tahu
+selera Amana."
+select,,"イベントで
+それを着よう","Di acara
+ayo pakai itu."
+2014003020100,甘奈,"んー……そうかな？
+でも、そう言ってもらえると嬉しいかも","Hmm…… begitu, ya?
+Tapi kalau dibilang begitu aku senang."
+2014003020110,甘奈,"自分ではよくわかんないけど
+小さいころから、しっかり者だって言われてるんだよね","Aku sendiri tidak terlalu tahu, tapi
+sejak kecil aku dibilang dapat diandalkan."
+2014003020120,甘奈,"甘奈がしっかり者？　なのは、
+甜花ちゃんと一緒にいたいって気持ちが強いからかも","Amana dapat diandalkan? Mungkin karena
+perasaanku ingin bersama Tenka-chan kuat."
+0000000000000,プロデューサー,"えらいな、甘奈は
+ちゃんと自立しているよ","Hebat, Amana.
+Kamu benar-benar mandiri."
+2014003020130,甘奈,えへへ、そうかな？,"Hehe, begitu, ya?"
+2014003020140,甘奈,"うーん……でもね、プロデューサーさんにだけは
+知っててほしいことがあるんだよ","Hmm…… tapi ada hal yang ingin kuketahui
+khusus oleh Produser-san."
+0000000000000,プロデューサー,なんだ？,Ada apa?
+2014003020150,甘奈,しっかり者だからって……,Meski dapat diandalkan……
+2014003020160,甘奈,誰にも甘えないってわけじゃないんだよ？,"bukan berarti tidak bermanja kepada siapa pun, lho?"
+0000000000000,プロデューサー,？,?
+2014003020170,甘奈,さぁーて、それは誰のことでしょー？,"Nah, itu soal siapa, ya?"
+0000000000000,プロデューサー,え、誰って……,"Eh, siapa maksudnya……"
+2014003020180,甘奈,えへへ……教えないよ☆,Hehe…… tidak akan kuberitahu☆
+2014003020190,甘奈,"あ、ねぇ、打ち合わせの時間へーき？
+もう行った方がいいんじゃない？","Ah, hei, waktu rapatmu tidak apa-apa?
+Bukankah sebaiknya kamu pergi sekarang?"
+0000000000000,プロデューサー,あ、あぁ、そうだな,"Ah, iya, betul juga."
+2014003020200,甘奈,"頑張ってきてね
+甘奈のプロデューサーさん！","Berusahalah,
+Produser-san Amana!"
+2014003020210,甘奈,へぇ、どうして？,"Heh, kenapa?"
+0000000000000,プロデューサー,"甘奈の好みを知っておけば、
+仕事で衣装を用意するときの参考にできるからな","Kalau aku tahu selera Amana,
+itu bisa jadi referensi saat menyiapkan kostum untuk pekerjaan."
+2014003020220,甘奈,"わぁ、甘奈好みの衣装にしてくれるんだ！
+ありがとー！","Wah, kamu akan membuat kostum sesuai selera Amana!
+Terima kasih!"
+2014003020230,甘奈,"……でもね、それはうれしいけど、アイドルしてると
+今まで自分では選ばなかった服を着るじゃない？","……Tapi itu menyenangkan, tapi kalau menjadi idol
+kita memakai pakaian yang selama ini tidak dipilih sendiri, kan?"
+2014003020240,甘奈,甘奈、あれも結構楽しみなんだ☆,Amana juga cukup menantikan itu☆
+0000000000000,プロデューサー,なるほど、そういう考え方もあるのか,"Begitu, ada juga cara berpikir seperti itu."
+2014003020250,甘奈,"えへ、服を誰かに選んでもらうのは楽しいんだよ
+プロデューサーさん！","Hehe, dipilihkan pakaian oleh seseorang itu menyenangkan,
+Produser-san!"
+0000000000000,プロデューサー,"そうか、
+たしかにそうかもしれないな","Begitu.
+Memang mungkin begitu."
+2014003020260,甘奈,"だからね……今度服を選ぶときは、
+プロデューサーさんも一緒に、来てくれる？","Jadi…… lain kali saat memilih pakaian,
+maukah Produser-san datang bersama?"
+0000000000000,プロデューサー,あ、ああ分かった……覚えておくな,"Ah, iya, aku paham…… aku akan mengingatnya."
+2014003020270,甘奈,"うん☆
+考えておいてね！","Iya☆
+Pikirkan, ya!"
+2014003020280,甘奈,そんなのありなの？,Apa hal seperti itu boleh?
+0000000000000,プロデューサー,"ああ、その服を着てイベントとかに出るなら、
+必要経費としてなんとかなる","Iya, kalau kamu memakai pakaian itu dan tampil di acara dan sebagainya,
+itu bisa diatur sebagai biaya yang diperlukan."
+2014003020290,甘奈,うーん……そんな手が……,Hmm…… ada cara seperti itu……
+2014003020300,甘奈,"……でも、そんなのダメだよ
+経費って結局は会社のお金でしょ？","……Tapi hal seperti itu tidak boleh.
+Biaya pada akhirnya uang perusahaan, kan?"
+2014003020310,甘奈,無駄遣いはいけません！,Pemborosan tidak boleh!
+0000000000000,プロデューサー,"会社の金を無駄遣いか……
+そう言われてしまうと……","Membuang uang perusahaan……
+kalau dibilang begitu……"
+2014003020320,甘奈,"えへ、プロデューサーさんは～
+甘奈のことを考えてくれてるんだよね？","Hehe, Produser-san
+memikirkan Amana, kan?"
+2014003020330,甘奈,それはすっごくうれしいよっ☆,Itu sangat menyenangkan☆
+0000000000000,プロデューサー,そうか、ありがとう,"Begitu, makasih."
+2014003020340,甘奈,でも、今回のことは遠慮しておくね☆,Tapi kali ini aku akan menolak☆
+0000000000000,プロデューサー,"わかったよ
+なんだか気を遣わせてしまったみたいで悪かった","Aku paham.
+Maaf kelihatannya aku membuatmu sungkan."
+2014003020350,甘奈,"ううん。あ、でも
+プロデューサーさんって頼りになるけど……","Tidak. Ah, tapi
+Produser-san bisa diandalkan, tapi……"
+2014003020360,甘奈,"もしかしたら
+甘奈がお財布を握ってたほうがいいのかも、ね？","Mungkin
+lebih baik Amana yang memegang dompet, ya?"
+info,produce_events/201400302.json,,
+Translator,Yuzukicchi,,

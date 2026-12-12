@@ -1,0 +1,75 @@
+id,name,text,trans
+0000000000000,雑貨店店主,"千雪さん
+ちょっといいかな？",Chiyuki-san\nbisa minta waktunya sebentar?
+1016005010010,千雪,"はい……？
+なんでしょうか",Iya……?\nAda apa?
+0000000000000,雑貨店店主,来週、文房具の展示会あるでしょう？,"Minggu depan ada pameran alat tulis, kan?"
+0000000000000,雑貨店店主,"僕、
+用事ができて行けなくなっちゃってね……","Saya\nada urusan, jadi tidak bisa pergi……"
+0000000000000,雑貨店店主,"今回は千雪さんにお任せしたいなって思うんだけど、
+どうかな？","Kali ini saya ingin menyerahkannya pada Chiyuki-san,\nbagaimana?"
+1016005010020,千雪,…………！,…………!
+1016005010030,千雪,"前に一度、ご一緒した展示会ですよね
+私で大丈夫でしょうか……？","Pameran yang pernah kita datangi bersama itu, ya\nApa saya tidak apa-apa……?"
+0000000000000,雑貨店店主,"うん。新しい仕入れ先候補と、
+ゼロからお話をしてもらうことになるから",Iya. Kamu harus berbicara dari nol\ndengan calon pemasok baru
+0000000000000,雑貨店店主,ちょっと難しいかもしれないんだけど……,"Mungkin sedikit sulit, tapi……"
+0000000000000,雑貨店店主,"千雪さんもだいぶ慣れてきたみたいだからね
+ひとつ上の仕事、お願いできたら嬉しい",Chiyuki-san juga sudah cukup terbiasa\nSaya senang kalau kamu bisa mengerjakan tugas yang setingkat lebih tinggi ini
+1016005010040,千雪,"はい……！
+頑張ります、ちゃんと下調べもしていかないとですね","Baik……!\nSaya akan berusaha, saya harus riset dulu dengan benar ya"
+0000000000000,雑貨店店主,うん、いい意気,"Iya, semangat yang bagus"
+0000000000000,雑貨店店主,ふふっ……,Fufu……
+1016005010050,千雪,店長……？,Manajer……?
+0000000000000,雑貨店店主,"ちょっとね、楽しみなんだよ
+どんなの選んで、仕入れてきてくれるのか",Saya hanya sedikit menantikannya\nBarang apa yang akan kamu pilih dan beli
+0000000000000,雑貨店店主,"この間、ハリネズミの
+ぬいぐるみを作ってきてくれたでしょう？","Kemarin, kamu membuatkan\nboneka landak, kan?"
+0000000000000,雑貨店店主,千雪さんのああいうセンス、僕も好きだからね,"Selera Chiyuki-san yang seperti itu, saya juga suka"
+1016005010060,千雪,わあ……,Wah……
+1016005010070,千雪,"えっと、あの……とっても嬉しいです
+頑張りますね！","Ehm, anu…… saya sangat senang\nSaya akan berusaha!"
+0000000000000,雑貨店店主,"うん
+期待してます",Iya\nSaya menantikannya
+1016005010080,千雪,はあ……,Haa……
+1016005010090,千雪,（出展する企業さん、だいたい全部さらったかな？）,"(Perusahaan yang ikut pameran, hampir semuanya sudah saya pelajari, ya?)"
+1016005010100,千雪,"（……回る順番も決めたし
+少し、ゆっくりしてもいいぞ、千雪）","(……Urutan berkelilingnya juga sudah ditentukan\nBoleh santai sedikit, Chiyuki)"
+1016005010110,千雪,"（ふふっ……
+嬉しいな）",(Fufu……\nSenangnya)
+1016005010120,千雪,"（ひとつひとつ、やれることが増えていって……
+少しずつ、素敵なものを広げられていくの……）","(Satu per satu, hal yang bisa saya lakukan bertambah……\nSedikit demi sedikit, hal-hal indah bisa menyebar……)"
+1016005010130,千雪,"（ハリネズミくん、お客さんにも評判よかったし……
+もう一匹作ろうかな……？）","(Landak-kun juga disukai pelanggan……\nBuat satu lagi, ya……?)"
+1016005010140,千雪,あ……,Ah……
+1016005010150,千雪,"……もしもし
+お母さん、どうかした？","……Halo\nIbu, ada apa?"
+1016005010160,千雪,…………,…………
+1016005010170,千雪,"ごめんなさい、
+お店から帰って、バイブ解除しておくの忘れちゃってて","Maaf,\nsepulang dari toko, saya lupa mematikan mode getar"
+0000000000000,千雪の母,"そう、それならよかった
+最近は順調？","Begitu, syukurlah kalau begitu\nBelakangan ini lancar?"
+1016005010180,千雪,"うん
+今度ね、仕入れを少しだけ任されたりして──","Iya\nKali ini, saya dipercaya mengurus sedikit pembelian barang──"
+1016005010190,小さな声,"『そうなのね
+将来は、やっぱりそちらの道で考えているの？』","""Begitu ya\nKe depannya, kamu memang berpikir menempuh jalan itu?"""
+1016005010200,千雪,それは──,Itu──
+1016005010210,千雪,…………,…………
+1016005010220,千雪,今は、いろいろ勉強させてもらってるところ,"Sekarang, saya sedang belajar banyak hal"
+1016005010230,千雪,"素敵だと思うものを作ったり、仕入れたりして
+お客様が喜んでくれるのは嬉しいよ","Membuat hal yang saya anggap indah, membeli barang,\nlalu pelanggan senang, itu membuat saya senang"
+1016005010240,小さな声,『そう……』,"""Begitu……"""
+1016005010250,小さな声,『でも、だんだんわかってきたなら……』,"""Tapi, kalau kamu mulai memahaminya……"""
+1016005010260,小さな声,"『憧れだけじゃすまない、
+大変なところも見えてきているわよね』","""Bukan hanya kekaguman,\nbagian sulitnya juga mulai terlihat, kan"""
+1016005010270,千雪,"それは…………
+そう、なんだけど……","Itu…………\nmemang, begitu sih……"
+1016005010280,小さな声,"『お母さんは、千雪とは違う生き方をしていたから
+わからないこともあるでしょう』","""Ibu menjalani hidup yang berbeda dari Chiyuki,\njadi ada hal yang tidak Ibu pahami"""
+1016005010290,小さな声,"『でも、どんな生き方を選ぶにせよ……
+ちゃんとした大人として──……』","""Tapi, hidup seperti apa pun yang kamu pilih……\nsebagai orang dewasa yang benar──……"""
+1016005010300,千雪,…………うん,…………Iya
+1016005010310,千雪,"わかってるんだ……
+でも、もう少しだけ──","Saya paham……\nTapi, sedikit lagi saja──"
+info,produce_events/101600501.json,,
+Translator,K,,

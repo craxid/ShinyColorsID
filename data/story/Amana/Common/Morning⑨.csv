@@ -1,0 +1,33 @@
+id,name,text,trans
+1014001000910010,甘奈,"感謝の気持ちを伝えるのって、大事でしょ？
+お父さんとお母さんによくプレゼント贈ってるんだ☆","Menyampaikan rasa terima kasih itu penting, kan?
+Aku sering memberi hadiah untuk ayah dan ibu☆"
+0000000000000,プロデューサー,"それはいいな
+ご両親も喜びそうだ","Itu bagus.
+Orang tuamu pasti senang."
+1014001000910020,甘奈,"今度は何か新しい事をしてあげたいんだ
+いいアイデアないかな？","Kali ini aku ingin melakukan hal baru untuk mereka.
+Ada ide bagus tidak?"
+0000000000000,プロデューサー,（プレゼントのアイデアか……）,"(Ide hadiah, ya……)"
+select,,歌って踊る,Bernyanyi dan menari.
+select,,手作りの料理,Masakan buatan sendiri.
+select,,花束,Buket bunga.
+1014001000910030,甘奈,"それいい感じじゃん！
+ふたりに捧げるステージだね☆","Itu terasa bagus!
+Panggung yang dipersembahkan untuk mereka berdua☆"
+1014001000910040,甘奈,よーし、甜花ちゃんとふたりで特訓しよう！,"Baik, aku akan latihan khusus berdua dengan Tenka-chan!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1014001000910050,甘奈,"甘奈、お手伝いでよくご飯は作ってるけど……
+いつもとは違う料理にすればいいのかな？","Amana sering membuat makanan untuk membantu, tapi……
+Apa sebaiknya masakan yang berbeda dari biasanya?"
+1014001000910060,甘奈,"思い切ってお菓子でも作ってみようかな☆
+楽しそう！　チャレンジしてみるね！","Sekalian saja aku coba membuat kue☆
+Kelihatannya seru! Aku akan mencobanya!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1014001000910070,甘奈,花束は前にも贈ったかも,Buket bunga sepertinya pernah kuberikan sebelumnya.
+1014001000910080,甘奈,"あ、でも花なら何回もらってもうれしいよね？
+じゃあ、花束にするよ","Ah, tapi bunga berapa kali diterima pun menyenangkan, kan?
+Kalau begitu buket bunga saja."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101400100091.json,,
+Translator,Aria,,

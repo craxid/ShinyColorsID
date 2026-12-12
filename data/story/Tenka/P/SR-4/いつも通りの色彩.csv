@@ -1,0 +1,93 @@
+id,name,text,trans
+2015007010010,甜花,"ん……
+あ、えと……","Hm……\nAh, anu……"
+2015007010011,甜花,にへへ……,Nihehe……
+0000000000000,プロデューサー,"甜花、どうしたんだ？
+何かあったのか？","Tenka, ada apa?\nTerjadi sesuatu?"
+2015007010020,甜花,"ひゃわっ！
+あ……プロデューサー、さん……",Hyawa!\nAh…… Produser-san……
+2015007010030,甜花,"えと、今日……
+好きなゲームの新作、発売日で……","Anu, hari ini……\nhari rilis game baru kesukaan Tenka……"
+2015007010040,甜花,"このお仕事、終わったら……買いに行くから……
+楽しみで、そわそわしちゃってた……",Setelah pekerjaan ini selesai…… Tenka akan pergi membelinya……\nTenka menantikannya sampai gelisah……
+0000000000000,プロデューサー,はは、そういうことだったのか,"Haha, ternyata begitu."
+0000000000000,プロデューサー,"でも、これから仕事だから
+切り替えて、ちゃんと集中しないとな","Tapi pekerjaan akan dimulai,\njadi alihkan pikiranmu dan fokus dengan benar, ya."
+2015007010050,甜花,"あっ……
+そ、そうだよね……！",Ah……\nB-benar juga……!
+2015007010060,甜花,"甜花、ちゃんと集中、して……
+マッハで、終わらせる……！",Tenka akan fokus dengan benar……\ndan menyelesaikannya secepat kilat……!
+0000000000000,プロデューサー,"甜花、すごかったぞ！
+宣言通り、いつもよりスムーズに仕事を終わらせられたな！","Tenka, kamu hebat!\nSesuai deklarasimu, pekerjaan selesai lebih lancar dari biasanya!"
+2015007010070,甜花,"にへへ……
+ご褒美が、あったから……",Nihehe……\nKarena ada hadiahnya……
+0000000000000,プロデューサー,"（……なるほど。何かご褒美があったほうが、
+甜花のモチベーションが上がるのかもしれないな）","(……Oh. Mungkin kalau ada hadiah,\nmotivasi Tenka meningkat.)"
+0000000000000,プロデューサー,なぁ、甜花,"Hei, Tenka."
+2015007010080,甜花,なに？　プロデューサーさん,Apa? Produser-san.
+0000000000000,プロデューサー,"今度から、仕事が上手くいったら
+ご褒美を準備しておくのはどうだ？","Mulai sekarang, kalau pekerjaan berjalan baik,\nbagaimana kalau aku siapkan hadiah?"
+2015007010090,甜花,えっ……,Eh……
+0000000000000,プロデューサー,"そしたら、甜花が今以上に
+仕事を頑張れるんじゃないかって思ったんだ",Kalau begitu kupikir Tenka bisa berusaha lebih keras\ndalam pekerjaan daripada sekarang.
+2015007010100,甜花,ご褒美……,Hadiah……
+0000000000000,プロデューサー,ああ,Iya.
+select,,どんなご褒美がいい？,Hadiah seperti apa yang kamu mau?
+select,,"甜花がいい仕事を
+するためだからな",Ini demi Tenka bisa bekerja dengan baik.
+select,,甜花は頑張ってるからな,Tenka sudah berusaha keras.
+2015007010110,甜花,"な、何がいいかな……
+えと、えっと……","A-apa yang bagus, ya……\nAnu, anu……"
+2015007010120,甜花,……あ,……Ah.
+0000000000000,プロデューサー,お、その顔は、何かいいの思いついたか？,"Oh, wajah itu, kamu terpikir sesuatu yang bagus?"
+2015007010130,甜花,"う、うん……！
+えっと……お仕事、ちゃんと頑張れたら……",I-iya……!\nAnu…… kalau Tenka bisa berusaha dengan benar dalam pekerjaan……
+2015007010140,甜花,"プロデューサーさんに……
+いっぱい、褒めてほしい、な……！",Tenka ingin……\ndipuji banyak oleh Produser-san……!
+0000000000000,プロデューサー,そんなことでいいのか？,Hanya itu tidak apa-apa?
+2015007010150,甜花,"うん……！
+甜花、プロデューサーさんに褒められるの、好き……！",Iya……!\nTenka suka dipuji Produser-san……!
+0000000000000,プロデューサー,"……そうか、わかった
+甜花からのリクエストだ、全力で応えないとな！","……Begitu, baiklah.\nIni permintaan Tenka, aku harus memenuhinya sepenuh tenaga!"
+2015007010160,甜花,……あ、ありがと……！,"……Ah, terima kasih……!"
+2015007010170,甜花,"プロデューサーさん、甜花が頑張ったら……
+いっぱい、いっぱい、褒めてね……！","Produser-san, kalau Tenka berusaha……\npuji Tenka banyak-banyak, ya……!"
+2015007010180,甜花,"わかった……
+いい仕事、いっぱいする……！",Baiklah……\nTenka akan melakukan banyak pekerjaan bagus……!
+0000000000000,プロデューサー,"おっ、いい意気込みだな
+偉いぞ、甜花！","Oh, semangat yang bagus.\nKamu hebat, Tenka!"
+2015007010190,甜花,にへへ……,Nihehe……
+2015007010200,甜花,…………,…………
+2015007010210,甜花,"……て、甜花が、いい仕事したら……
+プロデューサーさんも、嬉しいんだよね……？","……K-kalau Tenka melakukan pekerjaan bagus……\nProduser-san juga senang, kan……?"
+0000000000000,プロデューサー,"もちろんだ！　頑張って仕事をこなしてくれるたびに
+甜花のことを、誇らしく思うよ","Tentu saja! Setiap kali kamu menyelesaikan pekerjaan dengan usaha keras,\naku merasa bangga padamu."
+2015007010220,甜花,"じ、じゃあ……これからも……
+甜花、いい仕事、いっぱいする……！",K-kalau begitu…… mulai sekarang juga……\nTenka akan melakukan banyak pekerjaan bagus……!
+2015007010230,甜花,"だ、だって……プロデューサーさんが喜んでくれるのが……
+甜花のご褒美だから……！",K-karena…… Produser-san senang……\nitu hadiah Tenka……!
+0000000000000,プロデューサー,"甜花……
+ありがとう、これからも頑張ろうな","Tenka……\nterima kasih, ayo terus berusaha bersama."
+2015007010240,甜花,"にへへ……うん……！
+甜花……頑張る……！",Nihehe…… iya……!\nTenka…… akan berusaha……!
+2015007010250,甜花,そう、甜花、頑張ってる……にへへ,"Begitu, Tenka sudah berusaha…… nihehe."
+0000000000000,プロデューサー,"ああ、だから
+遠慮なんてしないでいいんだぞ","Iya, jadi\nkamu tidak perlu sungkan."
+2015007010260,甜花,"あ……じゃ、じゃあ……
+今日のお仕事の、ご褒美……貰っても、いい……？",Ah…… k-kalau begitu……\nhadiah untuk pekerjaan hari ini…… boleh Tenka terima……?
+0000000000000,プロデューサー,"お、そうだな、今日も頑張ってたもんな
+いいぞ、なんでも言ってくれ","Oh, benar juga, hari ini kamu juga berusaha.\nBoleh, katakan saja apa pun."
+2015007010270,甜花,"ご褒美、に……
+ゲーム買うの、一緒に来てくれる……？",Sebagai hadiah……\nmaukah menemani Tenka membeli game……?
+2015007010280,甜花,ゲーム屋さん、人がいっぱいのとこだから……,Toko game itu tempat yang ramai……
+0000000000000,プロデューサー,"なんだ、そんなことか……
+もちろん、それくらいならお安いご用だよ","Apa, hanya itu……\nTentu, kalau hanya itu mudah."
+2015007010290,甜花,"あ、ありがと、プロデューサーさん……！
+じゃあ、はやく、行こ……！","Ah, terima kasih, Produser-san……!\nKalau begitu ayo cepat pergi……!"
+0000000000000,プロデューサー,"ちょ、ちょっと待て、甜花！
+まだ衣装のままだぞ","T-tunggu sebentar, Tenka!\nKamu masih memakai kostum."
+2015007010300,甜花,あっ、そっか……にへへ……,"Ah, benar juga…… nihehe……"
+2015007010310,甜花,"甜花、マッハで、着替えてくるね……！
+そしたら一緒に……ゲーム屋さん、行こ……！",Tenka akan ganti baju secepat kilat……!\nSetelah itu bersama…… ayo ke toko game……!
+info,produce_events/201500701.json,,
+Translator,kotonekotoP,,

@@ -1,0 +1,40 @@
+id,name,text,trans
+1018001001110010,冬優子,"聞いてよプロデューサー！
+今日、街を歩いてたらファンに声かけられたの！","Dengarkan, Produser!
+Hari ini saat berjalan di kota, saya disapa penggemar!"
+0000000000000,プロデューサー,ファンにか？,Disapa penggemar?
+1018001001110020,冬優子,"そう！　写真撮ってほしいっていうから応じてあげたら、
+すっごい嬉しそうにするの！","Betul! Mereka bilang ingin berfoto, jadi saya penuhi,
+mereka kelihatan sangat senang!"
+0000000000000,プロデューサー,"なるほど、
+そんなことがあったのか……","Begitu,
+hal seperti itu terjadi……"
+select,,ファン想いだな,"Kamu memikirkan penggemar, ya."
+select,,"ファンサービスは
+ほどほどにな","Layanan penggemar
+secukupnya saja."
+select,,素を見せないようにな,"Jangan tunjukkan
+sisi aslimu."
+1018001001110030,冬優子,"…………！
+……違うわよ、そんなんじゃないし","………………!
+……Bukan, bukan begitu."
+1018001001110040,冬優子,"ふゆは、ただ……
+もっとふゆのファンになっちゃえって思っただけ！","Saya cuma……
+berpikir jadilah penggemar saya yang lebih besar lagi!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, kami bisa bicara dengan menyenangkan.)"
+1018001001110050,冬優子,"トーゼンじゃない
+ただ甘い顔すればいいってもんじゃないんだから","Sudah jelas, kan?
+Bukan berarti cukup menunjukkan wajah manis."
+1018001001110060,冬優子,"アイドルだもん
+ふゆだって、そんくらい考えるわよ","Karena saya idol,
+saya juga memikirkan hal sebesar itu."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bisa bicara biasa, ya?)"
+1018001001110070,冬優子,"はあ！？
+ふゆを誰だと思ってんのよ！","Hah!?
+Kamu pikir saya siapa!?"
+1018001001110080,冬優子,"そんなことするわけないでしょ！
+あんた、バカにしてるの！？","Saya nggak mungkin melakukan hal seperti itu!
+Kamu meremehkanku!?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Seharusnya aku bilang hal lain……)
+info,produce_communications/101800100111.json,,
+Translator,Autumn Cloud,,

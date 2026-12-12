@@ -1,0 +1,39 @@
+id,name,text,trans
+6014003070010,甘奈,"あのね、プロデューサーさん
+甘奈やっぱり、今ここにいるのが怖いんだけど","Begini, Produser-san.
+Amana ternyata takut berada di sini sekarang."
+0000000000000,プロデューサー,……──ああ,……──Iya.
+6014003070020,甘奈,……でもね、怖くてよかったとも思ったの,……Tapi aku juga merasa senang karena takut.
+6014003070030,甘奈,"だって甘奈、これから『甘奈のことを見て！』って
+言いに行くんだもん","Soalnya Amana akan pergi mengatakan,
+“Lihatlah Amana!”"
+6014003070040,甘奈,"もしかしたら、それで、
+見る前から『嫌だ』って言われるかもしれない","Mungkin karena itu,
+sebelum melihat pun ada yang bilang “tidak mau”."
+6014003070050,甘奈,"ちゃんと見てくれた人たちから、
+『満足できない』って言われるかもしれない","Dari orang-orang yang benar-benar melihat,
+mungkin ada yang bilang “tidak puas”."
+6014003070060,甘奈,"それを怖いって思うのは普通のことでしょ？
+オーディション落ちたらめーっちゃへこむと思うし","Merasa takut akan hal itu wajar, kan?
+Kalau gagal audisi, aku pasti akan sangat terpuruk."
+0000000000000,プロデューサー,……そうだな,……Begitu ya.
+6014003070070,甘奈,"……そう。落ちたらめーっちゃへこむんだよ
+悲しいし、悔しいの。……きっとそう思うんだと思う","……Iya. Kalau gagal, aku akan sangat terpuruk.
+Sedih dan kesal. ……Aku yakin akan merasa begitu."
+6014003070080,甘奈,"だから、今──……甘奈、ちゃんと、受かりたいんだなって
+そういう実感ができたから、『怖くてよかった』","Jadi sekarang──……Amana bisa merasakan dengan benar
+bahwa aku ingin lulus, karena itu “senang karena takut”."
+0000000000000,プロデューサー,"──そうか。なるほどな
+……でも、じゃあ。怖いままで大丈夫か？","──Begitu. Aku paham.
+……Tapi kalau begitu, apa tidak apa-apa tetap takut?"
+6014003070090,甘奈,"ううんっ、もちろん☆　怖がるのはここまで
+プロデューサーさんの前で置いていくの","Tidak, tentu saja☆ Rasa takut cukup sampai di sini.
+Aku akan meninggalkannya di depan Produser-san."
+6014003070100,甘奈,"怖いのは普通で、
+そう思っちゃうことは怖がらなくていいんだから──","Takut itu wajar,
+dan tidak perlu takut karena merasa begitu──"
+6014003070110,甘奈,"甘奈はバッチリな笑顔で、
+お客さんたちを楽しませてくるだけだよ！","Amana hanya akan menghibur para penonton
+dengan senyum yang sempurna!"
+info,produce_events/601400307.json,,
+Translator,Yuzukicchi,,

@@ -1,0 +1,45 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,Begitu ya... kami tidak bisa ikut serta ya.
+7901001080010,はづき,"……不参加って連絡が来たとき、
+聞き間違いかと思いました","...Saat dihubungi soal tidak ikut serta,
+saya kira saya salah dengar."
+7901001080020,はづき,"私には、どうして彼女が参加できないのか
+ちっともわかりません……！","Saya sama sekali tidak mengerti
+kenapa dia tidak bisa ikut...!"
+7902001080010,社長,"その気持ちはわかるが……これが結果なんだ
+受け入れるより他にあるまい","Aku paham perasaanmu... tapi inilah hasilnya.
+Tidak ada pilihan selain menerimanya."
+7901001080030,はづき,"……私、きっとあの子のファンだったんですね
+だからこの結果が、悔しくてたまらないんです……","...Saya pasti penggemar anak itu ya.
+Makanya hasil ini membuat saya sangat kesal..."
+0000000000000,プロデューサー,"俺もです。彼女のプロデューサーである俺自身が、
+誰よりも彼女のファンでしたから","Saya juga. Sebagai produsernya,
+saya sendiri penggemar terbesarnya."
+0000000000000,プロデューサー,"……社長
+俺、彼女に会いに行ってきます","...Presiden.
+Saya akan menemuinya."
+7902001080020,社長,ああ、そうするといい,"Iya, lakukanlah."
+0000000000000,プロデューサー,"甘奈、残念だが……
+『W.I.N.G.』には参加できない……","Amana, sayang sekali……
+kita tidak bisa ikut “W.I.N.G.”……"
+7014001080010,甘奈,そっか……,Begitu……
+7014001080020,甘奈,……く……,……!
+7014001080030,甘奈,悔し～い！,Kesal!
+0000000000000,プロデューサー,あ、甘奈？,"Ah, Amana?"
+7014001080040,甘奈,"甘奈、こんなに悔しい気持ちになるなんて、
+思わなかったの！","Amana tidak menyangka
+akan merasa sekesal ini!"
+7014001080050,甘奈,めっちゃ悔しいー！,Kesal banget!
+0000000000000,プロデューサー,"（こんなに悔しがるなんて、
+甘奈もアイドルとして成長したんだな……）","(Sampai sekesal ini,
+Amana juga berkembang sebagai idol……)"
+7014001080060,甘奈,プロデューサーさん！,Produser-san!
+0000000000000,プロデューサー,なんだ？,Ada apa?
+7014001080070,甘奈,"『W.I.N.G.』には出られないけど、
+もっと大きなステージに連れて行って欲しいな","Meski tidak bisa tampil di “W.I.N.G.”,
+aku ingin kamu membawaku ke panggung yang lebih besar."
+7014001080080,甘奈,"じゃなきゃこの悔しさは消えないと思うっ！
+甘奈、がんばるからお願いね！","Kalau tidak, kekesalan ini kurasa tidak hilang!
+Amana akan berusaha, jadi tolong, ya!"
+info,produce_events/701400108.json,,
+Translator,Pluie,,

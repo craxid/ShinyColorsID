@@ -1,0 +1,130 @@
+id,name,text,trans
+0,プロデューサー,……,......
+2019004030010,愛依,わっ！！！！,Wah!!!!
+0,プロデューサー,うわっ！？,Wah!?
+2019004030020,愛依,"アッハハ～、プロデューサー
+ナイスリアクション♪","Ahaha~, Produser.
+Reaksi bagus♪"
+0,プロデューサー,め、愛依か……！,"Me, Mei ya……!"
+2019004030030,愛依,"いやぁ～、いい表情だったな～
+撮らなかったの、失敗だったわ～","Wah~, ekspresi bagus ya~
+Nggak memotretnya itu kesalahan~"
+0,プロデューサー,な、なんだ、今のは？,"A, apa barusan itu?"
+2019004030040,愛依,へ？　驚かしただけだけど？,Eh? Aku hanya mengejutkanmu kok?
+0,プロデューサー,"いやいや、そうじゃなくて……
+どうして俺は驚かされたのかってことだ","Nggak nggak, bukan itu……
+Maksudku kenapa aku dikejutkan."
+2019004030050,愛依,"あ～、そゆことかぁ！
+う～ん……練習！？","Ah~, begitu ya!
+Hmm…… latihan!?"
+2019004030060,愛依,"今度文化祭があってさ～
+うちら、お化け屋敷やんだよね～","Sebentar lagi ada festival budaya~
+Kami membuat rumah hantu lho~"
+0,プロデューサー,なるほど……それでか,Begitu ya…… makanya.
+2019004030070,愛依,"いや～……それにしても
+ふ……アハハ……！","Wah~…… tapi
+fu…… ahaha……!"
+2019004030080,愛依,"さっきのプロデューサーの反応、よすぎたわ～
+マジ気持ちよかった！","Reaksi Produser barusan bagus banget~
+Serius terasa enak!"
+0,プロデューサー,……,......
+2019004030090,愛依,"お客さんがみんなあれくらいリアクションしてくれたら
+サイコーなんだけどな～","Kalau semua tamu bereaksi segitu
+terbaik sih, tapi ya~"
+0,プロデューサー,……愛依、待ってくれ,"……Mei, tunggu."
+2019004030100,愛依,え？　何なに～？,Eh? Apa apa~?
+0,プロデューサー,"俺だって、お化け屋敷で『来る』って覚悟してたら
+あそこまでは驚かないぞ？","Aku juga kalau di rumah hantu sudah siap akan datang
+tidak akan terkejut segitu lho?"
+2019004030110,愛依,え～！　本当に～？,Eh~! Benarkah~?
+2019004030120,愛依,"……あ、じゃあさ！
+それ、文化祭に来て証明してみてよ！","……Ah, kalau gitu!
+Buktikan dengan datang ke festival budaya dong!"
+2019004030130,愛依,"うち、本番でもプロデューサーのこと
+絶対驚かしてみせるし！","Di penampilan sungguhan juga aku pasti
+mengejutkan Produser!"
+0,プロデューサー,よし！　いいだろう！　望むところだ,Oke! Baiklah! Itu yang kuharapkan.
+2019004030140,愛依,"勝負勝負～♪
+んじゃ、文化祭来んの、約束ね！","Pertandingan pertandingan~♪
+Kalau gitu janji datang ke festival budaya ya!"
+0,プロデューサー,ああ,Iya.
+select,,"愛依は怖いの
+平気なのか？","Mei, kamu tidak apa-apa
+dengan yang menakutkan?"
+select,,"どんなお化けを
+やるんだ？","Kamu jadi hantu
+seperti apa?"
+select,,準備、大変だろう,Persiapannya pasti berat ya.
+2019004030150,愛依,"あ～……
+それ、聞いちゃう？","Ah~……
+Itu kamu tanyakan?"
+0,プロデューサー,ってことは、あんまり得意じゃないのか,Artinya kamu tidak begitu pandai ya.
+2019004030160,愛依,"そうなの～……けど、 
+やっぱクラスのみんなと盛り上がりたいじゃん？","Begitu~…… tapi 
+aku ingin bersemangat bareng semua teman kelas kan?"
+2019004030170,愛依,"文化祭は昼だし……
+うちは驚かせる側だし！　いけるかなって！","Festival budaya siang hari……
+Aku pihak yang mengejutkan! Kupikir bisa!"
+0,プロデューサー,そうか……,Begitu ya...
+2019004030180,愛依,"そうそう！　そんで、
+絶対プロデューサーのこと驚かせるから！","Iya iya! Lalu
+aku pasti mengejutkan Produser!"
+0,プロデューサー,"ああ、楽しみにしてるよ
+──あ、でも……","Iya, aku menantikannya.
+──Ah, tapi……"
+0,プロデューサー,"俺が学生の頃、お化け屋敷やったクラスで
+夜な夜な変な音がするようになったりとか──","Saat aku pelajar, di kelas yang membuat rumah hantu
+malam demi malam terdengar suara aneh──"
+2019004030190,愛依,"──ぎゃー！！！
+聞きたくな～～～い！！！！","──Gyaa!!!
+Aku nggak mau dengar~~~!!!!"
+2019004030200,愛依,ゾンビ～！,Zombie~!
+0,プロデューサー,"ゾンビか……愛依
+さっきのもう一回やってみてくれるか？","Zombie ya…… Mei.
+Bisa lakukan yang barusan sekali lagi?"
+2019004030210,愛依,え？　いいけど？,Eh? Boleh sih?
+2019004030220,愛依,……わっ！！！！,……Wah!!!!
+0,プロデューサー,"うーん……
+俺も映画とかゲームでちょっと見た程度だけど","Hmm……
+Aku juga hanya sedikit melihat di film dan game sih."
+0,プロデューサー,"ゾンビって今みたいに
+勢いのある感じじゃなかったと思うぞ","Zombie sepertinya bukan yang penuh tenaga
+seperti barusan lho."
+2019004030230,愛依,"え？　そうなん？
+そういやうち、ちゃんと見たことないや","Eh? Begitu ya?
+Kalau dipikir-pikir aku belum pernah melihat dengan benar."
+2019004030240,愛依,"どういうのが正しいゾンビなの？ 
+知ってんなら教えて～♪","Zombie yang benar itu seperti apa? 
+Kalau tahu ajari dong~♪"
+0,プロデューサー,"こう、うめくような感じだよ
+『うぅ～』って","Seperti mengerang gitu lho.
+Uu~ gitu."
+2019004030250,愛依,『うぅ～』……,Uu~……
+2019004030251,,こんなカンジ？,Seperti ini?
+0,プロデューサー,"おぉ、いい感じだぞ！
+それならすぐにできるようになりそうだな","Oh, terasa bagus lho!
+Kalau begitu sepertinya kamu segera bisa."
+2019004030260,愛依,"マジで！？　じゃあ今日一日
+ずっとそういうカンジで話すわ、覚えたいし！","Serius!? Kalau gitu hari ini seharian
+aku bicara seperti itu terus, aku ingin hafal!"
+0,プロデューサー,……仕事の後でやろうな,……Lakukan setelah pekerjaan ya.
+0,プロデューサー,道具とか衣装とか、作る物も多いだろうし,"Alat dan kostum, barang yang dibuat juga banyak kan."
+2019004030270,愛依,ワイワイやりながらだから、ぜーんぜん！,Sambil ramai-ramai jadi sama sekali nggak berat!
+2019004030280,愛依,"しんどくはないんだけど……
+まあ、それなりに時間はかかりそーかな","Nggak berat sih, tapi……
+ya, sepertinya butuh waktu lumayan."
+0,プロデューサー,"先に予定教えてくれたら
+スケジュール、調整しておくぞ","Kalau kasih tahu rencanamu lebih dulu
+aku atur jadwalnya lho."
+0,プロデューサー,"愛依は学生なんだし
+そういう時間も大切にして楽しまないとな","Kamu pelajar, Mei.
+Waktu seperti itu juga harus dihargai dan dinikmati."
+2019004030290,愛依,"……サンキュ！
+さっすがプロデューサー！","……Makasih!
+Memang Produser!"
+2019004030300,愛依,"よーし！　調整してくれる分
+めっちゃくちゃ驚かせちゃうぞ♪","Oke! Sebanding dengan pengaturanmu
+aku akan mengejutkanmu banget♪"
+0,プロデューサー,はは、お手柔らかに頼む,"Haha, tolong pelan-pelan."
+info,produce_events/201900403.json,,
+Translator,Batsu,,

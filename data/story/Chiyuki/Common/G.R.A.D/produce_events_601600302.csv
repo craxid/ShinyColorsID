@@ -1,0 +1,17 @@
+id,name,text,trans
+6016003020010,千雪,──────,──────
+0000000000000,プロデューサー,千雪、やったな……！,"Chiyuki, berhasil ya......!"
+6016003020020,千雪,はい,Ya
+0000000000000,プロデューサー,"ははっ、落ち着いてる
+────堂々としたステージだったもんな","Haha, tenang ya
+────Panggungnya gagah ya"
+6016003020030,千雪,ふふ、そんな……,"Fufu, tidak begitu......"
+6016003020040,千雪,"こっちは勝ちました
+────でも","Yang ini menang
+────Tapi"
+6016003020050,千雪,勝負はこれからなんです,Pertarungannya mulai sekarang
+0000000000000,プロデューサー,"…………
+千雪──────？","............
+Chiyuki──────?"
+info,produce_events/601600302.json,,
+Translator,cloverbunz,,

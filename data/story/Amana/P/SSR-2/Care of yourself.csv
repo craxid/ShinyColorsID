@@ -1,0 +1,115 @@
+id,name,text,trans
+0000000000000,プロデューサー,"はい……はい！
+こちらこそよろしくお願いします！","Baik... baik!
+Saya juga mohon kerja samanya!"
+0000000000000,プロデューサー,"よし……今の件はひと段落だ……
+ちょっと休憩を入れて……","Oke... urusan yang tadi sudah beres...
+Istirahat sebentar..."
+0000000000000,プロデューサー,あれ……？,Lho...?
+0000000000000,プロデューサー,（あ……まずい……急に眠気が……）,(Ah... gawat... tiba-tiba ngantuk...)
+2014006030010,甘奈,"お疲れ様で～す
+……あれ、誰もいな……","Terima kasih atas kerja kerasnya~
+...Lho, nggak ada siapa-siapa..."
+2014006030020,甘奈,"！　プロデューサーさん……？
+プロデューサーさん！","! Produser-san...?
+Produser-san!"
+2014006030030,甘奈,どうしたの！？　ねぇ！　大丈夫！？,Ada apa!? Hei! Nggak apa-apa!?
+0000000000000,プロデューサー,（……ん）,(...Hm)
+2014006030040,甘奈,"──タオルぬるくなってきてる
+交換しないと──","--Handuknya sudah mulai hangat.
+Harus diganti--"
+0000000000000,プロデューサー,あれ……？　甘奈……？,Lho...? Amana...?
+2014006030050,甘奈,"プロデューサーさん！　大丈夫！？
+寝ないで無理するから……","Produser-san! Nggak apa-apa!?
+Karena kamu memaksakan diri tanpa tidur..."
+2014006030060,甘奈,昨日、事務所に泊まりかもって言ってたもんね……,"Kemarin kamu bilang mungkin menginap di kantor, kan..."
+0000000000000,プロデューサー,"ああ……大丈夫だ……ちょっと無理しただけだし
+それより、大変だっただろ？","Ya... nggak apa-apa... cuma sedikit memaksakan diri.
+Ngomong-ngomong, pasti berat ya buatmu?"
+2014006030070,甘奈,え……？　そんなこと……,Eh...? Nggak kok...
+0000000000000,プロデューサー,だいぶ、迷惑かけちゃったみたいだし──,Kayaknya aku sudah banyak merepotkanmu--
+2014006030080,甘奈,──こんな時まで……,--Bahkan di saat seperti ini...
+0000000000000,プロデューサー,……？,...?
+2014006030090,甘奈,"こんな時まで、迷惑かけたとか……
+……そんなふうに言わないで……！","Bahkan di saat seperti ini, bilang merepotkan segala...
+...Jangan bicara seperti itu...!"
+2014006030100,甘奈,"甘奈のこと、気遣ってくれるのは嬉しいよ
+……けど……少しは自分のこと、心配してよ……！","Aku senang kamu perhatian pada Amana.
+...Tapi... khawatirkan dirimu sendiri sedikit dong...!"
+2014006030110,甘奈,プロデューサーさんに何かあったら……甘奈……,Kalau terjadi sesuatu pada Produser-san... Amana...
+0000000000000,プロデューサー,……甘奈……,...Amana...
+0000000000000,プロデューサー,"本当に心配させてごめんな
+今後は、自分のことも考えて、無理をしすぎないようにする","Maaf ya sudah membuatmu khawatir.
+Mulai sekarang aku akan memikirkan diriku juga dan nggak terlalu memaksakan diri."
+2014006030120,甘奈,……約束だよ？,...Janji ya?
+0000000000000,プロデューサー,ああ、絶対にそうする,"Ya, aku pasti akan begitu."
+2014006030130,甘奈,……えへへ、じゃあ……もう安心だね,"...Ehehe, kalau begitu... sekarang sudah tenang ya."
+0000000000000,プロデューサー,ああ,Ya.
+select,,"少し落ち着く時間も
+取らないとな","Aku juga harus mengambil
+waktu untuk menenangkan diri."
+select,,"色々としてくれた
+みたいだな","Kelihatannya kamu sudah
+melakukan banyak hal untukku."
+select,,"ひとりだったら
+どうなっていたことか","Kalau sendirian,
+entah bagaimana jadinya."
+2014006030140,甘奈,"夢中になると、自分のことって
+ついつい後回しにしちゃうよね","Kalau sudah asyik, diri sendiri
+tanpa sadar jadi dinomorduakan ya."
+0000000000000,プロデューサー,"そうだな……でも、それで甘奈に心配かけちゃったし
+もしかするとケガをしてたかもしれないからな","Iya... tapi karena itu aku membuat Amana khawatir,
+dan mungkin saja aku bisa terluka."
+2014006030150,甘奈,うん……無事でよかった……！,Ya... syukurlah kamu nggak apa-apa...!
+0000000000000,プロデューサー,"ありがとう、俺も甘奈を見習って
+予定表にしっかり休みを書いておかないとな","Terima kasih, aku juga harus mencontoh Amana
+dan menulis waktu istirahat dengan benar di jadwal."
+2014006030160,甘奈,えへへ、そのこと、覚えててくれたんだ,"Ehehe, kamu ingat soal itu ya."
+0000000000000,プロデューサー,"もちろんだ、甘奈を見てると
+俺もいろいろ勉強になるよ","Tentu, melihat Amana
+aku juga belajar banyak hal."
+2014006030170,甘奈,そんなにかな……,Sebegitunya ya...
+2014006030180,甘奈,"でも……甘奈のしてることが
+少しでもプロデューサーさんの役に立ってて嬉しいな☆","Tapi... aku senang kalau yang Amana lakukan
+sedikit saja bisa membantu Produser-san☆"
+0000000000000,プロデューサー,"改めてありがとう。タオルを替えてくれたり
+ブランケットかけてくれたり","Sekali lagi terima kasih. Mengganti handuk,
+menyelimutiku, dan sebagainya."
+0000000000000,プロデューサー,"さっきはああ言ってくれたけど
+本当に大変だっただろう","Tadi kamu bilang begitu, tapi
+pasti benar-benar berat ya."
+2014006030190,甘奈,ううん、全然！,"Nggak, sama sekali nggak!"
+2014006030200,甘奈,……そもそも、そんなこと考える余裕もなかったかな,"...Lagipula, kayaknya aku nggak punya waktu untuk memikirkan itu."
+2014006030210,甘奈,"プロデューサーさんが倒れてるのを見て……
+甘奈、必死だったから","Melihat Produser-san tergeletak...
+Amana panik sekali."
+0000000000000,プロデューサー,"ありがとう、甘奈が看てくれたおかげで
+かなり楽になったよ","Terima kasih, berkat Amana merawatku
+aku jauh lebih enakan."
+2014006030220,甘奈,どういたしまして！,Sama-sama!
+2014006030230,甘奈,"プロデューサーさんは……
+いつも、甘奈のことを支えてくれてるから","Produser-san...
+selalu mendukung Amana."
+2014006030240,甘奈,たまには、甘奈が支えてあげなくちゃだもん☆,"Sesekali, Amana juga harus mendukungmu☆"
+0000000000000,プロデューサー,甘奈が来てくれて、本当に助かったよ,"Syukurlah Amana datang, benar-benar tertolong."
+2014006030250,甘奈,"……うん
+そばにいられてよかった……","...Ya.
+Syukurlah aku bisa berada di dekatmu..."
+0000000000000,プロデューサー,"ああ、ありがとう
+本当に助かっ──","Ya, terima kasih.
+Benar-benar tertol--"
+2014006030260,甘奈,"もしかして、プロデューサーさん
+昼から何も食べてない……？","Jangan-jangan, Produser-san
+belum makan apa pun sejak siang...?"
+0000000000000,プロデューサー,……そういえば、食べてなかったかもな……,"...Kalau dipikir-pikir, mungkin memang belum makan..."
+2014006030270,甘奈,"もう、ちゃんと食べないと！
+また倒れちゃうよ？","Aduh, harus makan yang benar!
+Nanti pingsan lagi lho?"
+0000000000000,プロデューサー,そうだな……じゃあ、朝買っておいたコンビニ弁当を……,"Iya... kalau begitu, bento minimarket yang kubeli pagi tadi..."
+2014006030280,甘奈,"ダメ！　今は弱ってるんだから
+体に優しいものにしないと","Nggak boleh! Sekarang kamu lagi lemah,
+harus makanan yang lembut untuk tubuh."
+2014006030290,甘奈,冷蔵庫にあるもので、何か作れないか見てみる！,Aku lihat dulu apakah bisa membuat sesuatu dari bahan di kulkas!
+2014006030300,甘奈,だから、ちょっと待っててね、プロデューサーさん☆,"Jadi tunggu sebentar ya, Produser-san☆"
+info,produce_events/201400603.json,,
+Translator,,,

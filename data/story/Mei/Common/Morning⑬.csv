@@ -1,0 +1,29 @@
+id,name,text,trans
+1019001001310010,愛依,"いつもサンキュ……とか……？
+あ～、ムズい～","Selalu thank you……begitu……?
+A~, sulit~"
+0000000000000,プロデューサー,ファンレターの返事か？,Balasan surat penggemar?
+1019001001310020,愛依,"そ！
+んでも～、うち手紙とかマジ書けない系なんだよね","Benar!
+Tapi~ aku tipe yang benar-benar tidak bisa menulis surat lho"
+0000000000000,プロデューサー,それなら,Kalau begitu
+select,,思ったことを書こう,Tulis yang kamu pikirkan yuk
+select,,"相手を友達だと
+思って","Anggap lawan
+teman"
+select,,何かを参考にしよう,Jadikan sesuatu referensi yuk
+1019001001310030,愛依,確かに！　その方がうちっぽいよね～,Memang! Itu lebih seperti aku ya~
+1019001001310040,愛依,よっしゃ、イッキに書いちゃお！,"Baik, tulis sekaligus ah!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa bicara menyenangkan ya)"
+1019001001310050,愛依,"あ、それなら書きやすそうじゃん！
+やってみるわ～","Ah, kalau begitu sepertinya mudah ditulis kan!
+Coba lakukan ya~"
+1019001001310060,愛依,"あ、でもちょっとラフになりすぎっかな～
+ん～……ま、いっか","Ah, tapi sedikit terlalu santai ya~
+Hm~……yah sudahlah"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, bisa bicara biasa ya)"
+1019001001310070,愛依,それすっと、まんまマネしちゃいそうだしな～……,Kalau begitu sepertinya akan meniru persis ya~……
+1019001001310080,愛依,ん～……もうちょい考えるわ～,Hm~……pikirkan sedikit lagi ya~
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh……gawat. Seharusnya bilang hal lain ya……)
+info,produce_communications/101900100131.json,,
+Translator,Batsu,,

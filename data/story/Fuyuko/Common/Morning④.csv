@@ -1,0 +1,37 @@
+id,name,text,trans
+1018001000410010,冬優子,わああ……！,Waaah……!
+0000000000000,プロデューサー,"冬優子、何を見て――
+ああ、この前取材した雑誌か","Fuyuko, kamu melihat apa――
+Ah, majalah yang meliputmu waktu itu?"
+1018001000410020,冬優子,"ふゆが載ってるなんて、信じられないです……！
+まるで、アイドルみたい……！","Saya nggak percaya saya dimuat……!
+Seperti idol saja……!"
+0000000000000,プロデューサー,（アイドルなんだけどな……）,(Padahal kamu idol……)
+select,,"もっとすごいアイドルに
+なれるぞ","Kamu bisa jadi idol yang
+lebih hebat."
+select,,冬優子だってアイドルだ,Fuyuko juga idol.
+select,,"もうちょっと
+自覚を持とうな","Ayo sedikit lebih
+menyadarinya."
+1018001000410030,冬優子,"あ……
+そ、そうですよね、もっとすごい、アイドルに……！","Ah……
+B-betul, jadi idol yang lebih hebat……!"
+1018001000410040,冬優子,"雑誌に出るくらいで驚かない……
+そんなすごいアイドルに、なっちゃいます！","Nggak kaget hanya karena muncul di majalah……
+Saya akan jadi idol sehebat itu!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, kami bisa bicara dengan menyenangkan.)"
+1018001000410050,冬優子,"そ、そうですね……
+ふゆだって今は、アイドルですもんね！","B-betul, ya……
+Saya sekarang juga idol, kan!"
+1018001000410060,冬優子,"えへへ、
+雑誌の自分が、自分じゃないように見えちゃいました","Ehehe,
+diri saya di majalah kelihatan seperti bukan saya."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bisa bicara biasa, ya?)"
+1018001000410070,冬優子,は、はい……,B-baik……
+1018001000410080,冬優子,"ふゆだって、アイドルですもんね……
+いちいち騒いじゃ、ダメですよね……","Saya juga idol, kan……
+Nggak boleh ribut setiap kali, ya……"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Seharusnya aku bilang hal lain……)
+info,produce_communications/101800100041.json,,
+Translator,Autumn Cloud,,

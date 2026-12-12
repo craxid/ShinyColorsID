@@ -1,0 +1,32 @@
+id,name,text,trans
+6014003100010,甘奈,……せっかく、ここまで来れたのにな,……Padahal aku sudah bisa sampai sejauh ini.
+6014003100020,甘奈,"──ごめんなさい、プロデューサーさん
+甘奈、結果出せなかったや","──Maafkan aku, Produser-san.
+Amana tidak bisa menghasilkan hasil."
+0000000000000,プロデューサー,"……残念なことではあるけど
+謝る必要があることではないな","……Memang disayangkan,
+tapi itu bukan hal yang perlu kamu mintai maaf."
+0000000000000,プロデューサー,"俺は、甘奈が頑張ったって知ってる
+今までの甘奈から、一歩踏み出したんだってことも","Aku tahu Amana sudah berusaha.
+Aku juga tahu kamu sudah melangkah maju dari Amana yang selama ini."
+0000000000000,プロデューサー,"それだって、結果だ
+甘奈はちゃんと結果を出してるよ","Itu pun adalah hasil.
+Amana sudah benar-benar menghasilkan hasil."
+6014003100030,甘奈,──っ……,──……!
+0000000000000,プロデューサー,"それを知ってる人がまだまだ少ないなら、
+これから増やしていけばいい","Kalau orang yang tahu itu masih sedikit,
+tinggal kita tambah mulai sekarang."
+0000000000000,プロデューサー,"そのために俺がいるんだから
+──上手く使ってくれ？","Untuk itu aku ada di sini.
+──Gunakan aku dengan baik, ya?"
+6014003100040,甘奈,～～～～っ、もう！,~~~~! Ya ampun!
+6014003100050,甘奈,"すぐ甘やかす～……！
+プロデューサーさん、甘奈のことダメにするんだもん","Kamu langsung memanjakanku~……!
+Produser-san membuat Amana jadi tidak becus."
+0000000000000,プロデューサー,そうやって注意ができるうちは、全然ダメじゃないだろ？,"Selama kamu masih bisa menegurku begitu, kamu sama sekali tidak tidak becus, kan?"
+6014003100060,甘奈,また～～～～……！,Lagi~~~~……!
+0000000000000,プロデューサー,はは──うん、でも。甘やかしてなんかないよ,"Haha──Iya, tapi aku tidak memanjakanmu."
+0000000000000,プロデューサー,正当な評価だ,Itu penilaian yang wajar.
+6014003100070,甘奈,……──はぁい,……──Baik.
+info,produce_events/601400310.json,,
+Translator,Yuzukicchi,,

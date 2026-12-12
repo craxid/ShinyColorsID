@@ -1,0 +1,41 @@
+id,name,text,trans
+7901001040010,はづき,"残念ですね……。一次審査を突破できたんですし、
+この調子で、と思ったんですけど","Sayang ya…… Padahal dia bisa melewati seleksi pertama,
+saya pikir akan terus seperti ini."
+7901001040020,はづき,現実は、なかなか厳しいですね……,Kenyataannya cukup keras ya……
+7902001040010,社長,"しかし、新人アイドルと新人プロデューサーにしては、
+悪くない結果だった","Namun, untuk idol baru dan Produser baru,
+hasilnya tidak buruk."
+0000000000000,プロデューサー,"でも、まだまだ先にも行けたと思うんです
+俺にもっと力があれば……！","Tapi saya pikir kami masih bisa melangkah lebih jauh.
+Kalau saja saya punya lebih banyak kekuatan……!"
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Saya menghargainya, tapi saya tidak ingin mendengar keluhan."
+7902001040030,社長,"力が足りないのなら、彼女とともに
+これから成長していけばいいだけのことだ","Kalau kekuatanmu kurang, tinggal tumbuh
+bersamanya mulai sekarang."
+0000000000000,プロデューサー,"……そうですね
+彼女に、会いに行ってきます","……Iya ya.
+Saya akan menemuinya."
+7902001040040,社長,ああ、行ってこい,"Iya, pergilah."
+7019001040010,愛依,そっか……,Begitu ya……
+0000000000000,プロデューサー,"……ああ、さっき結果が届いてな
+二次審査、通らなかったんだ","……Iya, hasil barusan sampai.
+Kamu tidak lolos seleksi kedua."
+7019001040020,愛依,やっぱり、うちが失敗したから……,Pasti karena aku gagal……
+0000000000000,プロデューサー,いや、それとこれとは別の問題だ,"Tidak, itu masalah yang berbeda."
+0000000000000,プロデューサー,"でも、すまない、愛依
+俺がもっと早くに対策をしていれば","Tapi maaf, Mei.
+Kalau saja aku lebih cepat mengambil langkah."
+7019001040030,愛依,"プロデューサーは悪くないっしょ
+うちがもっと上手くやれてればよかったワケだし……","Produser nggak salah dong.
+Aku saja yang harusnya bisa tampil lebih baik……"
+7019001040040,愛依,プロデューサー、挽回、できるかな？,"Produser, aku bisa menebusnya nggak ya?"
+0000000000000,プロデューサー,"ああ、きっと大丈夫だ
+だからこれからも頑張っていこう","Iya, pasti bisa.
+Jadi ayo terus berusaha mulai sekarang."
+7019001040050,愛依,"……へこんでたらうちらしくないもんね！
+サンキュ、プロデューサー","……Kalau murung terus bukan gaya kita ya!
+Makasih, Produser."
+7019001040060,愛依,これからもヨロシク！,Mohon bantuannya terus ya!
+info,produce_events/701900104.json,,
+Translator,Batsu,,

@@ -1,0 +1,94 @@
+id,name,text,trans
+2016004020010,千雪,プロデューサーさん、いっぱい来てますよ……！,"Produser-san, banyak yang datang lho……!"
+0000000000000,プロデューサー,……え、うわっ！,"……Eh, wah!"
+2016004020020,千雪,──任せてください！,──Serahkan pada saya!
+2016004020030,千雪,"見てください、プロデューサーさんっ
+ステージクリアですよ！","Lihat, Produser-san\nStage clear lho!"
+0000000000000,プロデューサー,"あ、ありがとう……
+千雪のおかげだよ……",Te-terima kasih……\nberkat Chiyuki……
+2016004020040,千雪,いえいえ、協力プレイですから……！,"Tidak tidak, ini permainan kerja sama……!"
+0000000000000,プロデューサー,……にしても……意外だなぁ,……Meski begitu…… di luar dugaan ya
+2016004020050,千雪,え？,Eh?
+0000000000000,プロデューサー,"……いや、
+こういうの、得意なんだなと思って","……Tidak,\nhal seperti ini kamu mahir ya, begitu kupikir"
+2016004020060,千雪,"……前に、お仕事でこのゲームセンターに来た時に
+甜花ちゃんに教えてもらったことがあって","……Dulu, saat datang ke game center ini untuk pekerjaan\nsaya diajari Tenka-chan"
+2016004020070,千雪,"それが、すっごく楽しかったので……
+ちょっとだけひとりで練習したんです",Itu sangat menyenangkan……\nsaya sedikit latihan sendiri
+0000000000000,プロデューサー,"甜花仕込みだったか……
+どうりで俺よりも上手いわけだ……",Didikan Tenka ya……\npantas kamu lebih mahir dariku……
+2016004020080,千雪,ふふっ、そんなこと……,"Fufu, bukan begitu……"
+2016004020090,千雪,"……私も最初の時は本当にだめだめだったんですけど
+コツを掴めば案外できちゃうものなんですよ","……Saya juga awalnya benar-benar payah, tapi\nkalau menangkap triknya ternyata bisa lho"
+0000000000000,プロデューサー,コツ？,Trik?
+2016004020100,千雪,えっと……例えば──,Ehm…… misalnya──
+2016004020110,千雪,脇をしめて、両目で対象を捉える,"Rapatkan lengan, tangkap target dengan kedua mata"
+0000000000000,プロデューサー,脇をしめて、両目で対象を……,"Rapatkan lengan, target dengan kedua mata……"
+2016004020120,千雪,そうそう、そんな感じです！,"Iya iya, seperti itu!"
+2016004020130,千雪,そして銃が安定したら……バーン！,Lalu kalau senjatanya stabil…… bang!
+0000000000000,プロデューサー,……バーン！,……Bang!
+2016004020140,千雪,リロードも忘れずに,Jangan lupa reload juga
+0000000000000,プロデューサー,"おお
+なるほど……わかりやすいな",Oh\nbegitu…… mudah dipahami ya
+2016004020150,千雪,"ふふ
+ぜんぶ甜花ちゃん先生の受け売りですけど",Fufu\nsemuanya ajaran guru Tenka-chan sih
+0000000000000,プロデューサー,よし、次はいけそうな気がしてきたぞ……！,"Baik, berikutnya sepertinya bisa……!"
+2016004020160,千雪,"その意気ですっ
+それでは次のステージ、行きましょうか♪","Semangat itu\nKalau begitu stage berikutnya, ayo pergi♪"
+2016004020170,千雪,"はぁ……
+楽しかった～……！",Haa……\nmenyenangkan~……!
+2016004020180,千雪,"プロデューサーさん。仕事帰りに
+急にお誘いしてしまって……すみませんでした",Produser-san. Sepulang kerja\ntiba-tiba saya ajak…… maaf ya
+2016004020190,千雪,"……でも
+お付き合いいただき、ありがとうございました",……Tapi\nterima kasih sudah menemani
+0000000000000,プロデューサー,"はは、千雪の気分転換になったならよかった
+それに──","Haha, kalau jadi penyegaran Chiyuki syukurlah\nLalu──"
+select,,生き生きしてたな,Kamu terlihat\nhidup ya
+select,,"こういうのに
+熱中するんだな",Kamu terpikat\nhal seperti ini ya
+select,,頼りになったよ,Kamu bisa\ndiandalkan lho
+2016004020200,千雪,……あ、えっと……,"……Ah, ehm……"
+2016004020210,千雪,"もしかして私、
+ひとりではしゃいじゃってましたか……？",Jangan-jangan saya\nberembira sendiri ya……?
+0000000000000,プロデューサー,"いやいや
+千雪が楽しそうにしてるから、俺も楽しかったよ","Tidak tidak\nKarena Chiyuki terlihat senang, aku juga senang"
+2016004020220,千雪,"そ、そうですか……？
+それなら、よかったです……！","Be-begitu ya……?\nKalau begitu, syukurlah……!"
+0000000000000,プロデューサー,"ああ
+たまにはこういうのもいいもんだな",Iya\nKadang hal seperti ini bagus ya
+2016004020230,千雪,"はい……！　……あの。私、今日、
+とっても楽しくって……それで……",Baik……! ……Anu. Saya hari ini\nsangat senang…… lalu……
+2016004020240,千雪,"次の『たまに』の機会も……
+また、ご一緒させていただけますか……？",Kesempatan 'kadang-kadang' berikutnya pun……\nbolehkah bersama lagi……?
+0000000000000,プロデューサー,"えっ……ああ
+もちろんだよ、俺でよければ","Eh…… iya\ntentu saja, kalau aku tidak apa-apa"
+2016004020250,千雪,"……ありがとうございます
+……ふふ、約束ですよ","……Terima kasih\n……Fufu, janji ya"
+0000000000000,プロデューサー,"急にゲームセンターに寄るなんて言うから、
+何があるんだと思ったよ……","Tiba-tiba kamu bilang mampir game center,\naku pikir ada apa……"
+2016004020260,千雪,そうですか……？,Begitu ya……?
+0000000000000,プロデューサー,でも、千雪の新しい一面が見られてよかった,"Tapi, syukurlah bisa melihat sisi baru Chiyuki"
+2016004020270,千雪,"……！
+そっか……",……!\nBegitu ya……
+2016004020280,千雪,"それなら、私ももっと
+色んなことに挑戦していかなくちゃですね……！","Kalau begitu, saya juga harus\nmenantang berbagai hal lebih banyak ya……!"
+2016004020290,千雪,"シューティングの次は……
+目指せクレーンゲーム名人！　とかでしょうか？",Setelah shooting……\nbidik ahli crane game! Begitu ya?
+0000000000000,プロデューサー,"はは、いいじゃないか
+その時はまた見せてもらえると嬉しいな","Haha, bagus bukan\nSaat itu aku senang kalau kamu tunjukkan lagi"
+2016004020300,千雪,"はいっ
+もちろんです……！",Baik\ntentu saja……!
+2016004020310,千雪,わぁ……本当ですか？,Wah…… sungguhan?
+2016004020320,千雪,"甜花ちゃんと一緒に遊んだ時、
+私も甜花ちゃんのこと、頼もしいなって思ったんです","Saat bermain bersama Tenka-chan,\nsaya juga merasa Tenka-chan bisa diandalkan"
+2016004020330,千雪,"だから……甜花ちゃんに教えてもらったこと、
+ちゃんとできてたみたいで嬉しいです","Karena itu…… hal yang diajarkan Tenka-chan,\nsepertinya bisa saya lakukan dengan benar, saya senang"
+0000000000000,プロデューサー,"そうだったのか
+……それなら",Begitu rupanya\n……Kalau begitu
+0000000000000,プロデューサー,"せっかく千雪に教えてもらったんだ
+俺もちゃんとできるようになって、頼もしくならなきゃな！",Mumpung diajari Chiyuki\naku juga harus bisa dengan benar dan jadi bisa diandalkan!
+2016004020340,千雪,もう……,Duh……
+2016004020350,千雪,"プロデューサーさんったら……
+ふふっ……！",Produser-san ini……\nfufu……!
+info,produce_events/201600402.json,,
+Translator,cloverbunz,,

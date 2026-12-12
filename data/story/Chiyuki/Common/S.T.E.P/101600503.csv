@@ -1,0 +1,72 @@
+id,name,text,trans
+1016005030010,千雪,ん……,Nn……
+1016005030020,千雪,"体はくたくたなのに眠れない、なんてこと
+あるんだなぁ……","Badan saya lelah sekali tapi tidak bisa tidur,\nternyata ada yang seperti itu ya……"
+1016005030030,千雪,…………,…………
+1016005030040,千雪,ちゃんとしないとダメだぞ、桑山千雪……,"Kamu harus benar, Kuwayama Chiyuki……"
+1016005030050,千雪,ね……？,Ya……?
+1016005030060,ハリネズミくん,"『まったくだぞ
+ちゃんと寝ないとダメだぞ、千雪』","""Betul itu\nKamu harus tidur dengan benar, Chiyuki"""
+1016005030070,千雪,……ふふっ、そうね,"……Fufu, iya ya"
+1016005030080,千雪,お休みなさい、ハリネズミくん,"Selamat tidur, Landak-kun"
+1016005030090,千雪,…………、……,"…………, ……"
+0000000000000,客,────せん……,────Permi……
+1016005030100,千雪,…………,…………
+0000000000000,客,あの、すみません……！,"Anu, permisi……!"
+1016005030110,千雪,……！,……!
+1016005030120,千雪,"ご、ごめんなさい……
+はい、ご用をお伺いいたします","Ma-maaf……\nBaik, ada yang bisa saya bantu"
+0000000000000,客,"窓ぎわに吊るされてる苔玉なんですけど……
+うち、賃貸で、天井に大きな穴を開けられなくて","Soal kokedama yang tergantung di dekat jendela……\nRumah saya sewa, jadi tidak bisa membuat lubang besar di langit-langit"
+0000000000000,客,"そんなお部屋でも、
+あんな感じのディスプレイはできますか？","Di kamar seperti itu pun,\napa pajangan seperti itu bisa dibuat?"
+1016005030130,千雪,"ええ、大丈夫ですよ
+目立たない、小さな穴のピンがあるんです","Iya, bisa kok\nAda pin berlubang kecil yang tidak mencolok"
+1016005030140,千雪,"うちもそれを使っていますから……
+実際にご覧になってみますか？",Kami juga memakainya……\nMau lihat langsung?
+0000000000000,客,"そうなんですか？
+……ぜひ見てみたいです！",Begitu ya?\n……Saya ingin lihat!
+1016005030150,千雪,"かしこまりました
+少々お待ちください……",Baik\nTunggu sebentar……
+0000000000000,雑貨店店主,！,!
+0000000000000,雑貨店店主,"千雪さん、気をつけて
+そのはしご、ストッパー使わないと──","Chiyuki-san, hati-hati\nTangga itu, kalau tidak pakai penahannya──"
+1016005030160,千雪,……え？,……Eh?
+1016005030170,千雪,──きゃっ……！！,──Kyaa……!!
+0000000000000,雑貨店店主,……どうしたの千雪さん,"……Ada apa, Chiyuki-san"
+0000000000000,雑貨店店主,"最近ちょっと、
+様子がおかしくないかな……？","Belakangan ini,\nkeadaanmu agak aneh, ya……?"
+0000000000000,雑貨店店主,何かあったのなら、相談してほしい,"Kalau ada sesuatu, saya ingin kamu bercerita"
+1016005030180,千雪,…………,…………
+1016005030190,千雪,すみません、実はその……,"Maaf, sebenarnya……"
+1016005030200,千雪,アイドルの、スカウトを……受けまして,Saya menerima…… tawaran menjadi idol
+0000000000000,雑貨店店主,"……？
+ア、アイドル？？",……?\nI-idol??
+1016005030210,千雪,"はい
+で、でも……",Iya\nTa-tapi……
+1016005030220,千雪,今はレッスンを受けてるだけで、その……,"Sekarang saya hanya ikut pelajaran, jadi……"
+1016005030230,千雪,"本気で
+アイドルを目指しているわけではないんです──",Saya bukan\nbenar-benar berniat menjadi idol──
+1016005030240,千雪,…………,…………
+0000000000000,雑貨店店主,"そうなんだね……
+うーん、何が一番千雪さんと僕にとっていいだろう……","Begitu ya……\nHmm, apa yang paling baik untuk Chiyuki-san dan saya……"
+1016005030250,千雪,"……あの
+私、頑張りますから",……Anu\nSaya akan berusaha
+1016005030260,千雪,"こちらのお仕事も、好きですから……
+ご迷惑をかけないよう、これからは気をつけますから、……","Pekerjaan di sini juga saya sukai……\nAgar tidak merepotkan, mulai sekarang saya akan berhati-hati, jadi……"
+0000000000000,雑貨店店主,…………,…………
+0000000000000,雑貨店店主,千雪さんの欲張り……,Chiyuki-san serakah ya……
+0000000000000,雑貨店店主,ごめん、責めてるつもりじゃなくてね,"Maaf, saya tidak bermaksud menyalahkan"
+0000000000000,雑貨店店主,"ただ、……僕も若い頃は、
+迷っていたことがあるから","Hanya saja, ……saya juga waktu muda\npernah merasa bimbang"
+0000000000000,雑貨店店主,"……事情を聞かせてくれてありがとう、
+僕も、心に留めておこう","……Terima kasih sudah menceritakan keadaannya,\nsaya juga akan mengingatnya"
+1016005030270,千雪,はい……,Baik……
+1016005030280,小さな声,『本当、欲張りだよね……』,"""Benar-benar serakah ya……"""
+1016005030290,小さな声,"『……ちゃんと選ばないなんて、卑怯じゃない？
+もっと大人になりなさい、千雪』","""……Tidak memilih dengan benar itu pengecut, bukan?\nJadilah lebih dewasa, Chiyuki"""
+1016005030300,千雪,（……わかってる）,(……Saya tahu)
+1016005030310,千雪,（わかってるんだ……）,(Saya tahu……)
+1016005030320,千雪,（でも私、……どちらも捨てたくないの）,"(Tapi saya, ……tidak ingin membuang keduanya)"
+info,produce_events/101600503.json,,
+Translator,K,,

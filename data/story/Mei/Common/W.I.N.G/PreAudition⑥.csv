@@ -1,0 +1,20 @@
+id,name,text,trans
+4019001000230010,愛依,うっわあの人、テレビでよく見る人じゃん……！,"Uwa orang itu, orang yang sering kulihat di TV kan……!"
+0000000000000,プロデューサー,（愛依、少し腰が引けちゃってるな）,(Mei sedikit mundur ya)
+select,,"あの人、結構
+優しいらしいぞ","Orang itu cukup
+baik katanya lho"
+select,,"意識しすぎない
+ようにな","Jangan terlalu
+sadar ya"
+select,,気にするな,Jangan dipikirkan.
+4019001000230020,愛依,え、そうなん？　んじゃ後で話しかけてみよ～！,"Eh, masa? Kalau gitu nanti aku coba ajak ngobrol deh~!"
+0000000000000,プロデューサー,（気は紛れたみたいだ）,(Sepertinya pikirannya sudah teralihkan)
+4019001000230030,愛依,"そ、そだよね……よし
+気にしない、気にしない……っと","I-iya juga ya…… oke
+jangan dipikirkan, jangan dipikirkan……"
+0000000000000,プロデューサー,（なんとかなりそうだな）,(Sepertinya bakal baik-baik saja)
+4019001000230040,愛依,いや、んなこと言っても気になんじゃん？,"Ya tapi, walau dibilang begitu tetap kepikiran, kan?"
+0000000000000,プロデューサー,（違うことを言えばよかったな）,(Harusnya aku bilang hal lain saja)
+info,produce_communication_cheers/401900100023.json,,
+Translator,Batsu,,

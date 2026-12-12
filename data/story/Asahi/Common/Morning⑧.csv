@@ -1,0 +1,29 @@
+id,name,text,trans
+1017001000810010,あさひ,うーん……,Hmm……
+0000000000000,プロデューサー,難しい顔をしているな,Wajahmu serius banget
+1017001000810020,あさひ,"宇宙について考えてたら
+どんどんわからなくなってきたんすよ","Aku lagi mikirin alam semesta,
+tapi makin lama makin nggak paham"
+0000000000000,プロデューサー,（それはまたずいぶんと難しいことを……）,(Itu hal yang susah banget ya……)
+select,,宇宙はロマンだ,"Alam semesta
+itu romansa"
+select,,"倉庫の
+望遠鏡を使うか","Mau pakai teleskop
+di gudang nggak?"
+select,,"考えたらもっと
+わからなくなる","Kalau dipikirin
+malah makin
+nggak paham"
+1017001000810030,あさひ,宇宙は確かにロマンっす！,Alam semesta emang romansa!
+1017001000810040,あさひ,ロマン～♪　ロマン～♪,Romansa~♪ Romansa~♪
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya seru juga)"
+1017001000810050,あさひ,"いいんすか！　やったっす～！
+何かわかるかもしれないっすね！　そしたら！","Boleh!? Yay~!
+Mungkin aku bisa paham sesuatu! Terus habis itu!"
+1017001000810060,あさひ,今夜は星を見るっすよ！,Malam ini aku lihat bintang ya!
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan bisa ngobrol normal lah)"
+1017001000810070,あさひ,考えるほどわからなくなるんすね……うーん……,Makin dipikirin makin nggak paham ya…… Hmm……
+1017001000810080,あさひ,じゃあ、そういうことにしておくっす,"Kalau gitu, anggap aja begitu deh"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… Aduh. Harusnya aku bilang hal lain……)
+info,produce_communications/101700100081.json,,
+Translator,Autumn Cloud,,

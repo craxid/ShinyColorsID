@@ -1,0 +1,27 @@
+id,name,text,trans
+1019001000610010,愛依,あ……プロデューサー……おはよ～,Ah……Produser……selamat pagi~
+0000000000000,プロデューサー,疲れてるな、大丈夫か？,"Kamu lelah ya, tidak apa-apa?"
+1019001000610020,愛依,"あ～、別にだいじょーぶだいじょーぶ
+昨日ちょっと、弟と妹の相手してただけだから","A~, tidak apa-apa tidak apa-apa
+Kemarin hanya menemani adik laki-laki dan adik perempuan"
+0000000000000,プロデューサー,（それで少し疲れてるのか……）,(Makanya sedikit lelah ya……)
+select,,"面倒見が
+いいんだな","Kamu pandai
+mengurus ya"
+select,,少し休んだらどうだ,Istirahat sebentar bagaimana
+select,,大変そうだな,Sepertinya berat ya
+1019001000610030,愛依,"うちもお姉ちゃんだしね～
+ふたりの世話すんの多い的な？","Aku juga onee-chan sih~
+Sering mengurus mereka berdua begitu?"
+1019001000610040,愛依,ま、相手すんの楽しいんだけどね♪,Yah menemani mereka seru sih♪
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa bicara menyenangkan ya)"
+1019001000610050,愛依,へーきへーき、次のレッスンまであんま時間ないっしょ？,"Tidak apa-apa tidak apa-apa, sampai lesson berikutnya tidak banyak waktu kan?"
+1019001000610060,愛依,確認とかしとかないとじゃん？,Harus konfirmasi dan sebagainya kan?
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, bisa bicara biasa ya)"
+1019001000610070,愛依,"確かにちょっと疲れっけどね～
+ま、うちの仕事だから","Memang sedikit lelah sih~
+Yah ini pekerjaanku"
+1019001000610080,愛依,んでも昨日はさすがに大変だったわ～……,Tapi kemarin memang berat ya~……
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh……gawat. Seharusnya bilang hal lain ya……)
+info,produce_communications/101900100061.json,,
+Translator,Batsu,,

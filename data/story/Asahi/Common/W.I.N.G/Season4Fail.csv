@@ -1,0 +1,47 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,Gitu ya…… Nggak bisa ikut ya
+7901001080010,はづき,"……不参加って連絡が来たとき、
+聞き間違いかと思いました","……Pas dapat kabar nggak ikut,
+saya kira salah dengar"
+7901001080020,はづき,"私には、どうして彼女が参加できないのか
+ちっともわかりません……！","Saya sama sekali nggak paham
+kenapa dia nggak bisa ikut……!"
+7902001080010,社長,"その気持ちはわかるが……これが結果なんだ
+受け入れるより他にあるまい","Perasaan itu saya paham sih, tapi…… Ini hasilnya.
+Nggak ada cara lain selain menerimanya"
+7901001080030,はづき,"……私、きっとあの子のファンだったんですね
+だからこの結果が、悔しくてたまらないんです……","……Saya pasti penggemarnya ya.
+Makanya hasil ini bikin saya kesal banget……"
+0000000000000,プロデューサー,"俺もです。彼女のプロデューサーである俺自身が、
+誰よりも彼女のファンでしたから","Saya juga. Saya sendiri sebagai Produser-nya
+adalah penggemar terbesarnya soalnya"
+0000000000000,プロデューサー,"……社長
+俺、彼女に会いに行ってきます","……Presiden.
+Saya pergi menemuinya dulu"
+7902001080020,社長,ああ、そうするといい,"Iya, lakukan itu aja"
+0000000000000,プロデューサー,"……あさひ
+残念だが、『W.I.N.G.』には参加できない","……Asahi.
+Sayangnya kita nggak bisa ikut ‘W.I.N.G.’"
+7017001080010,あさひ,"そんな……
+なんで、なんすか……","Nggak mungkin……
+Kenapa, kenapa……"
+7017001080020,あさひ,"わたし、もっとワクワクしたかったっす！
+ひとりじゃなくて……プロデューサーさんと……","Aku mau lebih deg-degan lho!
+Nggak sendirian…… Bareng Produser-san……"
+7017001080030,あさひ,"ここでおしまいなんて
+わたし、諦められないっす……","Kalau berakhir di sini,
+aku nggak bisa menyerah……"
+0000000000000,プロデューサー,……そうだ、諦める必要なんてない,"……Iya, nggak perlu menyerah kok"
+7017001080040,あさひ,え……？,Eh……?
+0000000000000,プロデューサー,"あさひの気持ちが続く限り
+俺はどこまでも力になる","Selama perasaan Asahi berlanjut,
+aku bakal bantu sejauh apa pun"
+0000000000000,プロデューサー,"だからあさひ
+これからも、一緒に頑張っていこう……な？","Makanya Asahi,
+mulai sekarang juga ayo semangat bareng…… ya?"
+7017001080050,あさひ,プロデューサーさん……,Produser-san……
+7017001080060,あさひ,"はいっす！　わたし、まだ終わりにしたくないっす！
+……これからもプロデュース、してほしいっす！","Siap! Aku masih nggak mau mengakhirinya!
+……Mulai sekarang juga tolong produseri aku ya!"
+info,produce_events/701700108.json,,
+Translator,Autumn Cloud,,

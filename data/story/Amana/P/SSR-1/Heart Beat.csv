@@ -1,0 +1,138 @@
+id,name,text,trans
+2014004040010,甘奈,"今度のお仕事は、まず私服でトークをして
+その後にミニライブ、って流れなんだね","Pekerjaan berikutnya, pertama bicara dengan pakaian pribadi,
+lalu mini live, alurnya begitu, ya."
+0000000000000,プロデューサー,"ああ、今まで出たイベントの中では１番の規模になるな
+だから、不安な点があったら聞いてくれ","Iya, di antara acara yang pernah diikuti selama ini skalanya nomor satu.
+Jadi kalau ada yang kamu cemaskan, tanyakan."
+2014004040020,甘奈,"不安てほどじゃないけど……
+トークは基本、フリートーク、なんだよね？","Bukan sampai cemas, tapi……
+bicara pada dasarnya bebas, kan?"
+0000000000000,プロデューサー,ああ、本番でやるのは初めてだったな,"Iya, melakukannya di pertunjukan sebenarnya baru pertama kali."
+0000000000000,プロデューサー,"何回か練習をしたと思うけど
+足りない感じがするなら、またやっておくか？","Kurasa kita sudah latihan beberapa kali, tapi
+kalau terasa kurang, mau melakukannya lagi?"
+2014004040030,甘奈,"ううん、大丈夫！
+プロデューサーさんやみんなと何回も練習したもんね","Tidak, tidak apa-apa!
+Soalnya aku sudah latihan berkali-kali bersama Produser-san dan semua orang."
+0000000000000,プロデューサー,"その後もおさらいしておこう
+トークの後は休憩が入って、ミニライブになる","Setelah itu ayo ulangi juga.
+Setelah bicara ada istirahat, lalu mini live."
+0000000000000,プロデューサー,そこからは衣装になるから、衣装替えも入るぞ,"Dari situ jadi kostum, jadi ada ganti kostum juga."
+2014004040040,甘奈,"うん
+……あ、曲は、２曲で良かったよね","Iya.
+……Ah, lagunya dua lagu cukup, kan."
+0000000000000,プロデューサー,"ああ、出演者それぞれが
+ソロで２曲～３曲歌うことになっている","Iya, setiap penampil
+akan menyanyi solo dua sampai tiga lagu."
+2014004040050,甘奈,"ソロも今まで何回かやってるもんね……
+うん、大丈夫","Solo juga sudah kulakukan beberapa kali selama ini……
+iya, tidak apa-apa."
+0000000000000,プロデューサー,"……やっぱり緊張してるのか、甘奈？
+どことなく固い感じがするけど","……Ternyata kamu gugup, Amana?
+Entah kenapa terasa kaku."
+2014004040060,甘奈,"え？　そんなことないよ
+甘奈はいつも通り☆","Eh? Tidak begitu.
+Amana seperti biasa☆"
+0000000000000,プロデューサー,"……いつもと少し様子が違うことぐらい、わかるぞ
+こういうときくらい、無理をしなくて良い","……Aku tahu keadaanmu sedikit berbeda dari biasanya.
+Hanya saat seperti ini kamu tidak perlu memaksakan diri."
+2014004040070,甘奈,"えへへ……やっぱりわかっちゃうか……
+じゃあ、ひとつだけお願い、しても良いかな？","Hehe…… ternyata ketahuan……
+Kalau begitu boleh aku minta satu hal saja?"
+0000000000000,プロデューサー,ああ、言ってみてくれ,"Iya, katakan."
+2014004040080,甘奈,トークパートで着る衣装なんだけど……,Kostum yang dipakai di bagian bicara……
+2014004040090,甘奈,甘奈が選んでも、良いかな？,Boleh Amana yang memilih?
+0000000000000,プロデューサー,"それは大丈夫だが……
+本番前に負担にならないか？","Itu tidak apa-apa, tapi……
+apa tidak jadi beban sebelum pertunjukan sebenarnya?"
+2014004040100,甘奈,"ううん、負担になんてならないよ
+……ダメ、かな？","Tidak, tidak akan jadi beban.
+……Tidak boleh, ya?"
+0000000000000,プロデューサー,"わかった、甘奈がそうしたいのなら
+そうしよう","Aku paham, kalau Amana ingin begitu
+ayo lakukan begitu."
+2014004040110,甘奈,"良かった……
+ありがと、プロデューサーさん！","Syukurlah……
+terima kasih, Produser-san!"
+2014004040120,甘奈,これでホントに大丈夫になったよ☆,Dengan ini aku benar-benar baik-baik saja☆
+2014004040130,甘奈,"やっぱりかわいーなぁ
+プロデューサーさんと選んだこの服☆","Ternyata lucu.
+Pakaian ini yang kupilih bersama Produser-san☆"
+2014004040140,甘奈,この服を着てたら今日のイベント、乗り切れそう……,"Kalau memakai pakaian ini, acara hari ini kelihatannya bisa kulewati……"
+2014004040150,甘奈,……力を貸してね……,……Pinjamkan kekuatanmu……
+2014004040160,甘奈,……よし！　行こう！,……Baik! Ayo pergi!
+2014004040170,甘奈,えへへ、上手く歌えて良かった☆,"Hehe, syukurlah aku bisa menyanyi dengan baik☆"
+0000000000000,プロデューサー,"お疲れ、甘奈
+良かったぞ！","Terima kasih atas kerja kerasmu, Amana.
+Itu bagus!"
+2014004040180,甘奈,"えへっ
+プロデューサーさんもお疲れ様☆","Hehe.
+Produser-san juga terima kasih atas kerja kerasmu☆"
+0000000000000,プロデューサー,（上手くできてホッとしているようだ）,(Kelihatannya dia lega karena bisa melakukannya dengan baik.)
+select,,落ち着いてやれたな,"Kamu bisa melakukannya
+dengan tenang."
+select,,堂々としていたぞ,"Kamu tampil
+percaya diri."
+select,,歌が特に良かった,"Nyanyianmu
+terutama bagus."
+2014004040190,甘奈,"うん！　大丈夫だって言ったじゃん
+今日の甘奈は無敵なんだから☆","Iya! Sudah kubilang tidak apa-apa.
+Amana hari ini tak terkalahkan☆"
+0000000000000,プロデューサー,"はは、そうみたいだな
+あんなに不安そうだったのに、上手く切り替えられたな","Haha, kelihatannya begitu.
+Padahal kamu terlihat cemas, kamu bisa beralih dengan baik."
+2014004040200,甘奈,……なんでかわかる？,……Kamu tahu kenapa?
+0000000000000,プロデューサー,"そうだな……うーん……
+……どうしてだ？","Begitu…… hmm……
+……Kenapa?"
+2014004040210,甘奈,わからないなら、秘密にしとくね☆,"Kalau tidak tahu, akan kurahasiakan☆"
+0000000000000,プロデューサー,そう言われると気になるじゃないか,Kalau dibilang begitu aku jadi penasaran.
+2014004040220,甘奈,"じゃあ……何か思いついたら、言ってみてほしいな
+そしたら、正解かどうか教えてあげる！","Kalau begitu…… kalau kamu terpikir sesuatu, katakan.
+Lalu aku akan memberitahu benar atau tidak!"
+2014004040230,甘奈,"だから、頑張って考えてみてね☆
+プロデューサーさん","Jadi berusahalah memikirkannya☆
+Produser-san."
+2014004040240,甘奈,そう見えてたなら、嬉しいかな……,"Kalau terlihat begitu, aku senang……"
+2014004040250,甘奈,……わっ,……Wah!
+0000000000000,プロデューサー,危ない！　……大丈夫か？,Awas! ……Kamu baik-baik saja?
+0000000000000,プロデューサー,"きっと疲れが出たんだろう
+歩けそうか？","Pasti kelelahanmu keluar.
+Apa kamu bisa berjalan?"
+2014004040260,甘奈,"えへへ、大丈夫……
+ただ……ちょっとお腹が空いたかも……","Hehe, tidak apa-apa……
+hanya…… aku mungkin sedikit lapar……"
+0000000000000,プロデューサー,"それなら何かお腹に入れた方が良いな
+食べたいものはあるか？","Kalau begitu sebaiknya kamu memasukkan sesuatu ke perut.
+Ada yang ingin kamu makan?"
+2014004040270,甘奈,"じゃあ、前みたいに
+ファミレスで一緒にご飯が食べたいかな☆","Kalau begitu seperti sebelumnya
+aku ingin makan bersama di restoran keluarga☆"
+0000000000000,プロデューサー,"そうだな、確か近くにあったから
+そこで良いか？","Betul juga, seingatku ada di dekat sini,
+di sana tidak apa-apa?"
+2014004040280,甘奈,"うん！　ありがと！
+頑張った後の甘いものって美味しいんだよね☆","Iya! Terima kasih!
+Makanan manis setelah berusaha itu enak, kan☆"
+2014004040290,甘奈,えへへ、今日は何にしようかな～,"Hehe, hari ini mau yang mana, ya."
+0000000000000,プロデューサー,"全体的に良かったけど
+特に歌声が良く響いていて良かったぞ","Secara keseluruhan bagus, tapi
+terutama suara nyanyianmu bergema dengan baik dan bagus."
+2014004040300,甘奈,"ホント？
+えへへ、この間からの練習の成果かも","Benarkah?
+Hehe, mungkin hasil latihan sejak tempo hari."
+2014004040310,甘奈,"前に自主レッスンに付き合ってもらったよね？
+あれからもレッスン頑張ってるんだから☆","Dulu kamu menemaniku latihan mandiri, kan?
+Sejak itu aku juga berusaha latihan☆"
+0000000000000,プロデューサー,"ああ、トレーナーからも
+甘奈は良くやってるって聞いてるよ","Iya, dari pelatih juga
+kudengar Amana melakukannya dengan baik."
+2014004040320,甘奈,"うん、前より上手くなってると思うの
+だからね……","Iya, kurasa aku lebih baik dari sebelumnya.
+Jadi……"
+2014004040330,甘奈,"また今度、プロデューサーさんに向けた歌を
+聴いてもらいたいかな☆","Lain kali aku ingin kamu mendengar
+lagu untuk Produser-san☆"
+info,produce_events/201400404.json,,
+Translator,Yuzukicchi,,

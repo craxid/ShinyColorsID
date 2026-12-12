@@ -1,0 +1,41 @@
+id,name,text,trans
+7902001060010,社長,"やはりここまで来ると、
+乗り越えるべき壁も高かったな……","Memang, kalau sudah sampai sini,
+dinding yang harus dilewati juga tinggi ya……"
+7901001060010,はづき,"結果は残念でしたけど……
+おふたりは立派にやってましたよ！","Hasilnya sayang, tapi……
+kalian berdua sudah melakukannya dengan hebat!"
+7901001060020,はづき,"ここまで来れただけでも、
+胸を張って誇れることだと私は思います","Bisa sampai sini saja sudah patut dibanggakan
+dengan dada tegak, menurut saya."
+7902001060020,社長,"ああ、良い活躍だった
+それはたしかだ","Iya, usaha yang bagus.
+Itu pasti."
+0000000000000,プロデューサー,"……俺もそう思います
+彼女はよくやってくれました","……Saya juga berpikir begitu.
+Dia sudah berusaha dengan baik."
+7901001060030,はづき,"その言葉を、彼女に直接
+言ってあげましょう？","Kata-kata itu, sampaikan langsung
+kepadanya ya?"
+0000000000000,プロデューサー,……はい,……Baik.
+7019001060010,愛依,マジで？　ダメだったの……？,Serius? Nggak lolos……?
+0000000000000,プロデューサー,ああ、その……惜しかったよ,"Iya, itu…… sayang sekali ya."
+7019001060020,愛依,"～～……っ！
+ヤバい悔しいんだけど！","~~……!
+Parah, kesal banget nih!"
+7019001060030,愛依,"せっかくプロデューサーと作戦考えたのに！
+誰にも見てもらえないとか……！","Padahal sudah susah-susah mikirin strategi bareng Produser!
+Kalau nggak ada yang lihat……!"
+0000000000000,プロデューサー,"……俺も悔しいよ、でもきっとまたチャンスはある
+その時に備えて、頑張っていこう","……Aku juga kesal, tapi pasti ada kesempatan lagi.
+Ayo berusaha bersiap untuk saat itu."
+0000000000000,プロデューサー,"そして、今度こそみんなに
+愛依のパフォーマンスを見てもらおう！","Lalu berikutnya, ayo buat semua orang
+melihat penampilanmu, Mei!"
+7019001060040,愛依,"……そだね！
+そのためにも、今から猛特訓しちゃう？","……Iya juga!
+Buat itu, mulai sekarang latihan super keras yuk?"
+0000000000000,プロデューサー,そうだな、早速やろう！,"Iya, ayo langsung mulai!"
+7019001060050,愛依,ガンガン行くからね？　覚悟してよ、プロデューサー！,"Aku bakal gas terus lho? Bersiaplah, Produser!"
+info,produce_events/701900106.json,,
+Translator,,,

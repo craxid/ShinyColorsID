@@ -1,0 +1,50 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,"Begitu, ya... kami tidak bisa ikut, ya."
+7901001080010,はづき,"……不参加って連絡が来たとき、
+聞き間違いかと思いました","...Saat kabar tidak ikut datang,
+saya pikir saya salah dengar."
+7901001080020,はづき,"私には、どうして彼女が参加できないのか
+ちっともわかりません……！","Saya sama sekali tidak paham
+kenapa dia tidak bisa ikut...!"
+7902001080010,社長,"その気持ちはわかるが……これが結果なんだ
+受け入れるより他にあるまい","Perasaan itu saya paham, tapi... inilah hasilnya.
+Tidak ada pilihan selain menerima."
+7901001080030,はづき,"……私、きっとあの子のファンだったんですね
+だからこの結果が、悔しくてたまらないんです……","...Saya pasti penggemar anak itu, ya.
+Jadi hasil ini sangat membuat saya kesal..."
+0000000000000,プロデューサー,"俺もです。彼女のプロデューサーである俺自身が、
+誰よりも彼女のファンでしたから","Saya juga. Saya sendiri sebagai produsernya
+adalah penggemarnya lebih dari siapa pun."
+0000000000000,プロデューサー,"……社長
+俺、彼女に会いに行ってきます","...Shachou.
+Saya pergi menemuinya."
+7902001080020,社長,ああ、そうするといい,"Iya, sebaiknya begitu."
+0000000000000,プロデューサー,"甜花……あのな、最終審査なんだが……
+落選だったよ","Tenka... anu, soal penilaian akhir...
+kamu tidak lulus."
+7015001080010,甜花,"……え……不合格……
+……そ、そんな……","...Eh... tidak lulus...
+...Ti-tidak mungkin..."
+7015001080020,甜花,もう、先に……進めないんだ……,"Tenka tidak bisa maju lagi, ya..."
+7015001080030,甜花,"あの……こんなこと思っていいのか、わかんないけど……
+でも……やっぱり悔しい……","Anu... Tenka tidak tahu boleh berpikir begini atau tidak, tapi...
+tapi Tenka memang kesal..."
+0000000000000,プロデューサー,……甜花は成長したな,"...Kamu sudah berkembang, ya, Tenka."
+7015001080040,甜花,"え……どうして……？
+甜花……予選、落ちたのに……","Eh... kenapa...?
+Padahal Tenka gagal kualifikasi..."
+0000000000000,プロデューサー,"「悔しい」って思えたんだろう？
+それは、甜花が前を向いて進んでた、なによりの証だよ","Kamu bisa merasa 「kesal」, kan?
+Itu bukti terbaik bahwa kamu maju menghadap ke depan, Tenka."
+7015001080050,甜花,「悔しい」が……成長……,「Kesal」 adalah... perkembangan...
+0000000000000,プロデューサー,"そうだ。その気持ちがあれば大丈夫だ
+何度だってやり直せばいい","Benar. Kalau punya perasaan itu, kamu akan baik-baik saja.
+Ulangi saja berkali-kali."
+7015001080060,甜花,"そっか……
+甜花、成長できたんだ……","Begitu, ya...
+Tenka bisa berkembang, ya..."
+7015001080070,甜花,"うん……
+甜花、もっと頑張ってみるね……","Iya...
+Tenka coba berjuang lebih lagi, ya..."
+info,produce_events/701500108.json,,
+Translator,,,

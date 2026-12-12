@@ -1,0 +1,27 @@
+id,name,text,trans
+0000000000000,プロデューサー,"お疲れ様
+リハーサルはどうだった？","Terima kasih atas kerja kerasnya.
+Gladi resiknya bagaimana?"
+6018002020010,冬優子,"こんなもんじゃない？
+ほどほどにはできたわよ","Segini saja, bukan?
+Saya bisa melakukannya secukupnya."
+0000000000000,プロデューサー,ほどほど……か,Secukupnya…… ya.
+6018002020020,冬優子,何よ、その含みありまくりの言い方は,"Apa, cara bicara yang penuh makna itu?"
+0000000000000,プロデューサー,"いや……
+……なんだか、冬優子らしくないと思ってな","Bukan……
+……Entah kenapa, menurutku nggak seperti Fuyuko."
+6018002020030,冬優子,ふゆらしくないってどういうことよ,Nggak seperti saya maksudnya apa?
+0000000000000,プロデューサー,"ほどほどとか、無難にとか……
+……そういうのが、冬優子らしくないってことだ","Secukupnya, dengan aman……
+……Hal seperti itu nggak seperti Fuyuko."
+6018002020040,冬優子,"何言ってんのよ、
+最高にふゆらしいじゃない","Apa yang kamu katakan,
+itu sangat seperti saya, kan?"
+6018002020050,冬優子,"空気読んで、一番望まれてるように振る舞って……
+誰にも嫌われないようにして……","Membaca suasana dan bersikap seperti yang paling diinginkan……
+Supaya nggak dibenci siapa pun……"
+6018002020060,冬優子,"ふゆは、そういうのがいいんだから
+──あんたの言ってること、全然わかんない","Saya memang suka yang seperti itu.
+──Saya sama sekali nggak paham apa yang kamu katakan."
+info,produce_events/601800202.json,,
+Translator,Hitomi,,

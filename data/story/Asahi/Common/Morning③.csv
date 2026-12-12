@@ -1,0 +1,27 @@
+id,name,text,trans
+1017001000310010,あさひ,とぉーう！,Tooooh!
+0000000000000,プロデューサー,あさひ、何やってるんだ……？,"Asahi, kamu lagi ngapain……?"
+1017001000310020,あさひ,"何なんすかねこれ
+プロデューサーさんは何だと思います？","Ini apaan ya.
+Menurut Produser-san apa?"
+0000000000000,プロデューサー,そうだな……,"Hmm, apa ya……"
+select,,"とりあえず
+楽しそうだ","Pokoknya
+kelihatan seru"
+select,,テレビで見た何か,"Sesuatu yang kamu
+lihat di TV?"
+select,,意味はあるのか？,"Emangnya ada
+artinya?"
+1017001000310030,あさひ,"そうなんすよ！　楽しいんすよこれ！
+とぉーう！","Iya! Ini seru lho!
+Tooooh!"
+1017001000310040,あさひ,プロデューサーさんも一緒にどっすか？,Produser-san mau ikut juga nggak?
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya seru juga)"
+1017001000310050,あさひ,思い出したっす！　テレビで見たんすよこれ！,Aku ingat! Ini yang aku lihat di TV!
+1017001000310060,あさひ,でも、なんだったっすかね～,"Tapi, itu apaan ya~"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan bisa ngobrol normal lah)"
+1017001000310070,あさひ,意味っすか？　うーん……ないっすね！,Artinya? Hmm…… Nggak ada!
+1017001000310080,あさひ,でも、意味なんて必要ないっす,"Tapi, arti itu nggak perlu kok"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… Aduh. Harusnya aku bilang hal lain……)
+info,produce_communications/101700100031.json,,
+Translator,Autumn Cloud,,

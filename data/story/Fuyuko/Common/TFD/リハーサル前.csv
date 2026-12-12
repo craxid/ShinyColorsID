@@ -1,0 +1,16 @@
+id,name,text,trans
+6018002010010,冬優子,…………,………………
+0000000000000,プロデューサー,冬優子、今大丈夫か？,"Fuyuko, sekarang nggak apa-apa?"
+6018002010020,冬優子,いいけど、何？,"Boleh, ada apa?"
+0000000000000,プロデューサー,"いや、用事があるわけじゃないんだ
+リハとはいえステージ前で、緊張してないかと思ってな","Bukan, aku nggak ada keperluan.
+Walau gladi resik, di depan panggung, kupikir apa kamu gugup."
+6018002010030,冬優子,"──大丈夫よ
+あんたが心配しないように、無難にやるわ","──Nggak apa-apa.
+Supaya kamu nggak khawatir, saya lakukan dengan aman."
+6018002010040,冬優子,じゃ、行ってくる,"Kalau begitu, saya pergi dulu."
+0000000000000,プロデューサー,"あっ
+冬優子──！","Ah.
+Fuyuko──!"
+info,produce_events/601800201.json,,
+Translator,Hitomi,,

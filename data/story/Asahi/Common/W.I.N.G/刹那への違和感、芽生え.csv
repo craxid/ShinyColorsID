@@ -1,0 +1,104 @@
+id,name,text,trans
+1017001020010,あさひ,ここは……こんな感じっと,"Di sini…… Kayak gini, hop"
+1017001020020,あさひ,それで……ほいっ！,Terus…… Hop!
+0000000000000,プロデューサー,"あさひ、おはよう
+随分と早く来てるんだな","Asahi, selamat pagi.
+Kamu datang pagi banget ya"
+1017001020030,あさひ,"うーん……ちょっと違う……
+ここをこうして……","Hmm…… Agak beda……
+Di sini kayak gini……"
+0000000000000,プロデューサー,（すごい集中力だな……よし、終わるまで少し待とう）,"(Konsentrasinya hebat ya…… Oke, aku tunggu sebentar sampai selesai deh)"
+1017001020040,あさひ,よしっ……！,Oke……!
+0000000000000,プロデューサー,あさひ、おはよう,"Asahi, selamat pagi"
+1017001020050,あさひ,あ、プロデューサーさん、おはよーっす！,"Oh, Produser-san, selamat pagi!"
+0000000000000,プロデューサー,うん、初日から気合が入ってて感心するぞ,"Iya, dari hari pertama semangatmu masuk, aku kagum lho"
+1017001020060,あさひ,"早くやりたくなったんすよ！
+この前見せてもらった映像がすごくて","Aku jadi mau cepat lakukan lho!
+Video yang tempo hari ditunjukin itu hebat soalnya"
+0000000000000,プロデューサー,そうか、それにしてもすごい集中力だな,"Gitu ya, tapi konsentrasimu hebat ya"
+1017001020070,あさひ,？　どういうことっすか？,? Maksudnya gimana?
+0000000000000,プロデューサー,"俺の声が全然聞こえないくらい集中してたみたいだから
+感心してたんだ","Kamu konsentrasi sampai suaraku sama sekali nggak kedengaran,
+jadi aku kagum"
+1017001020080,あさひ,そーだったんすね……気付かなかったっす,Gitu ya…… Aku nggak sadar
+0000000000000,プロデューサー,"（集中すると回りが見えなくなるのか……
+気を付けてあげないと）","(Kalau konsentrasi dia jadi nggak lihat sekitar ya……
+Aku harus perhatikan dia)"
+1017001020090,あさひ,ところで、プロデューサーさんは何の用っすか？,"Ngomong-ngomong, Produser-san ada perlu apa?"
+0000000000000,プロデューサー,初回のレッスンだからな、立ち合いをしようと思ってるんだ,"Ini les pertama soalnya, aku mau mendampingi"
+1017001020100,あさひ,へ～、そうだったんすね,"Hee~, gitu ya"
+1017001020110,あさひ,"それじゃ、わたし張り切っていきますんで
+見ててほしいっす、プロデューサーさん！","Kalau gitu aku semangat melakukannya,
+jadi lihat ya, Produser-san!"
+0000000000000,プロデューサー,いや……この後のレッスンでしっかり見るから大丈夫──,"Nggak…… Di les habis ini aku lihat baik-baik kok, jadi nggak apa-apa──"
+1017001020120,あさひ,……すぅ,……Suu
+1017001020130,あさひ,……っ！,……!
+0000000000000,プロデューサー,（もう聞こえてないみたいだな）,(Kayaknya dia sudah nggak dengar ya)
+0000000000000,プロデューサー,あさひ、お疲れ様,"Asahi, kerja bagus"
+1017001020140,あさひ,お疲れさまっす、プロデューサーさん,"Kerja bagus, Produser-san"
+0000000000000,プロデューサー,初回のレッスンにしては、よくできて──,"Buat les pertama, kamu sudah bagus──"
+1017001020150,あさひ,うーん……,Hmm……
+0000000000000,プロデューサー,あさひ？,Asahi?
+1017001020160,あさひ,あ！　さっきのとこ！,Oh! Bagian tadi!
+0000000000000,プロデューサー,えっ！？,Eh!?
+1017001020170,あさひ,さっきのとこなんすよ！,Bagian tadi lho!
+select,,ステップのところだな,Soal langkahnya ya
+select,,びっくりした,Aku kaget
+select,,"気になるところが
+あるんだな","Ada yang mengganjal
+ya"
+1017001020180,あさひ,"そーっす！
+プロデューサーさん、わかってたっすね！","Iya!
+Produser-san paham ya!"
+1017001020190,あさひ,どうすればいいっすかね！？,Aku harus gimana ya!?
+0000000000000,プロデューサー,もっと体にステップを覚えさせることからだな,Mulai dari bikin badanmu lebih ingat langkahnya ya
+0000000000000,プロデューサー,ひとつひとつのポーズの完成形を意識しながらだな……,Sambil sadar bentuk akhir tiap pose ya……
+1017001020200,あさひ,ふんふん……そうなんすね……！,Hmm-hmm…… Gitu ya……!
+0000000000000,プロデューサー,"っと、すまないな、難しかったよな
+初回にしては充分できて──","Eh, maaf ya, itu susah ya.
+Buat pertama kali sudah cukup bisa──"
+1017001020210,あさひ,え！　もっと聞かせてほしいっすよー！,Eh! Aku mau dengar lebih banyak dong!
+0000000000000,プロデューサー,そ、そうか、わかった、じゃあ続けるぞ,"Gi-gitu ya, siap, kalau gitu kulanjutkan ya"
+1017001020220,あさひ,はいっす～！,Siap~!
+0000000000000,off,off,off
+0000000000000,プロデューサー,いきなり大きな声を出して、どうしたんだ？,"Tiba-tiba bersuara keras, ada apa?"
+1017001020230,あさひ,"もっといい感じにできるんじゃないかって思うんすよ！
+さっきのステップ！","Menurutku bisa lebih bagus lagi lho!
+Langkah tadi!"
+0000000000000,プロデューサー,"ああ、ステップのことを考えていたのか
+ずいぶん真剣に悩んでるんだな","Oh, kamu mikirin langkahnya ya.
+Kamu khawatir serius banget ya"
+1017001020240,あさひ,"そうなんすよー
+映像だともっとスムーズに次のステップに移ってるんすけど","Iya~
+Di video pindah ke langkah berikutnya lebih mulus sih, tapi"
+1017001020250,あさひ,"──直前の足の引きつけが甘いのかな……？
+それとも次のステップを意識できてないだけ……？","──Tarik kakiku sebelumnya kurang ya……?
+Atau aku cuma belum sadar langkah berikutnya……?"
+0000000000000,プロデューサー,……あさひ？,……Asahi?
+1017001020260,あさひ,あ、どしたっすか？　プロデューサーさん？,"Oh, ada apa? Produser-san?"
+0000000000000,プロデューサー,"あ、いや……
+そこまで考えが及ぶなら、初日としては充分すぎるくらいだ","Oh, nggak……
+Kalau pikiranmu sampai sejauh itu, buat hari pertama sudah lebih dari cukup"
+1017001020270,あさひ,"うーん、プロデューサーさんがそう言うなら
+そういうことにしとくっす！","Hmm, kalau Produser-san bilang gitu,
+anggap aja begitu deh!"
+0000000000000,プロデューサー,（この子はもしかしたら……）,(Anak ini jangan-jangan……)
+0000000000000,off,off,off
+0000000000000,プロデューサー,"なら、この後とことんやってみようか
+丁度レッスン場も空いてるみたいだし","Kalau gitu habis ini ayo coba habis-habisan ya.
+Kebetulan tempat lesnya juga kosong kayaknya"
+1017001020280,あさひ,ホントっすか！　感謝するっす！,Serius! Makasih banget!
+0000000000000,プロデューサー,"ああ、だけど無理は禁物だぞ
+課題を克服できたら、今日のレッスンはおしまいだからな","Iya, tapi jangan memaksakan diri lho.
+Kalau tugasnya bisa diatasi, les hari ini selesai soalnya"
+1017001020290,あさひ,オッケーっす！,Oke!
+1017001020300,あさひ,"よーし、とことんやるっすよ～
+あはは、なんかワクワクするっす！","Okeee, ayo lakukan habis-habisan ya~
+Ahaha, entah kenapa deg-degan nih!"
+1017001020310,あさひ,まずは最初のステップなんすけどね──,Pertama langkah pertamanya nih ya──
+0000000000000,プロデューサー,"（──少し突っ走りがちだけど、本当に熱心だ
+これからが楽しみだな）","(──Agak cenderung lari sendiri sih, tapi benar-benar tekun.
+Ke depannya aku nantikan ya)"
+0000000000000,off,off,off
+info,produce_events/101700102.json,,
+Translator,Cheez,,

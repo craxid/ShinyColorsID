@@ -1,0 +1,32 @@
+id,name,text,trans
+6017003040010,あさひ,なんで観に来るんすかねー,Kenapa mereka datang nonton ya
+0000000000000,プロデューサー,……え？,……Eh?
+6017003040020,あさひ,お客さんっす,Penontonnya
+6017003040030,あさひ,"ここにいるの、負けた人ばっかりだから上手くないし、
+観たって面白くないっすよ","Di sini isinya orang yang kalah semua, jadi mereka nggak jago,
+ditonton juga nggak seru lho"
+0000000000000,プロデューサー,"ああ……
+──はは、あさひもおんなじステージに立つんだぞ……？","Oh……
+──Haha, Asahi juga bakal naik panggung yang sama lho……?"
+6017003040040,あさひ,わたしのは面白いっすけどね,Punyaku sih seru kok
+6017003040050,あさひ,"ええっ……！
+ずるいっす！　わたしの方が上手くできるっすよ！","Eeh……!
+Curang! Aku bisa lebih jago lho!"
+0000000000000,プロデューサー,"うん……あさひのパフォーマンスは面白い
+上手いし、鮮やかだよ。でも────","Iya…… Penampilan Asahi itu seru.
+Jago dan cemerlang. Tapi────"
+0000000000000,プロデューサー,"ここに来てくれてる人たちは、
+一度負けた人を、それでも応援したいっていう人たちなんだ","Orang-orang yang datang ke sini itu
+orang yang tetap mau mendukung mereka yang pernah kalah sekali"
+0000000000000,プロデューサー,"上手いか下手かで考えてたら、
+きっと勝てない","Kalau mikirnya cuma soal jago atau nggak,
+pasti nggak bakal menang"
+6017003040060,あさひ,……っ,……!
+0000000000000,プロデューサー,"『毎度ありがとうございます』だ、あさひ
+ちゃんとお客さんを見て、いいステージを届けよう","‘Terima kasih sudah selalu memesan’, Asahi.
+Lihat penontonnya baik-baik, dan sampaikan panggung yang bagus ya"
+6017003040070,あさひ,"……あー
+まぁ、わかったっす！","……Ah.
+Yah, siap deh!"
+info,produce_events/601700304.json,,
+Translator,Dee,,

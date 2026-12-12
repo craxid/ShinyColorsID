@@ -1,0 +1,30 @@
+id,name,text,trans
+4015001000130010,甜花,"い、いつも通り……いつも通りに頑張れば……
+大丈夫……","Se-seperti biasa... kalau Tenka berjuang seperti biasa...
+Tenka akan baik-baik saja..."
+0000000000000,プロデューサー,"（ちょっと気負いすぎてるな……
+少しでも、気持ちを落ち着かせられる言葉は……）","(Dia agak terlalu tegang, ya...
+Kata apa yang bisa sedikit menenangkan perasaannya...)"
+select,,笑ってみよう,Coba tersenyum
+select,,楽しめばいいんだ,Kamu cukup menikmatinya
+select,,難しく考えすぎるな,"Jangan terlalu
+memikirkannya
+sulit-sulit"
+4015001000130020,甜花,"う、うん……にへへ……
+あ……なんか、楽しくなってきた……かも","I-iya... nihehe...
+ah... entah kenapa jadi menyenangkan... mungkin."
+0000000000000,プロデューサー,"（よし！　いい具合にリラックスもできたみたいだな
+余計な力が抜けていいステージになりそうだ）","(Bagus! Sepertinya dia bisa rileks dengan baik.
+Tenaga berlebihnya hilang dan panggungnya akan bagus.)"
+4015001000130030,甜花,"た、楽しく……？　なーちゃんと、
+お話しするみたいに……かな……や、やってみる、ね……","Me-menyenangkan...? Seperti ngobrol
+dengan Naa-chan... ya... Tenka coba, ya..."
+0000000000000,プロデューサー,（肩の力を抜いてあげられたかな）,(Apa aku bisa membuat bahunya rileks?)
+4015001000130040,甜花,"う、うん……簡単に……簡単に……
+あれ……？　このあと、どうするんだっけ……","I-iya... dengan mudah... dengan mudah...
+eh...? Setelah ini bagaimana, ya..."
+0000000000000,プロデューサー,"（落ち着きはしたけど、
+違うことを忘れちゃったみたいだ）","(Dia sudah tenang,
+tapi sepertinya melupakan hal lain.)"
+info,produce_communication_cheers/401500100013.json,,
+Translator,,,

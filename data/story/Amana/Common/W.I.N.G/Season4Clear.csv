@@ -1,0 +1,53 @@
+id,name,text,trans
+0000000000000,プロデューサー,"甘奈、ちょっといいか？
+『W.I.N.G.』のことなんだが……","Amana, boleh sebentar?
+Soal “W.I.N.G.”……"
+7014001070010,甘奈,どーだったの……？,Bagaimana……?
+0000000000000,プロデューサー,甘奈は『W.I.N.G.』に……,Amana di “W.I.N.G.”……
+0000000000000,プロデューサー,"出場が決定した！
+おめでとう！","Keikutsertaanmu diputuskan!
+Selamat!"
+7014001070020,甘奈,"……え？
+ホント？　よかった……！","……Eh?
+Benarkah? Syukurlah……!"
+0000000000000,プロデューサー,"『W.I.N.G.』の舞台に立てるんだぞ
+やったな、甘奈！","Kamu bisa berdiri di panggung “W.I.N.G.”.
+Kamu berhasil, Amana!"
+7014001070030,甘奈,"うん！
+これも、プロデューサーさんのおかげだよね","Iya!
+Ini juga berkat Produser-san."
+7014001070040,甘奈,"ここまで連れてきてくれて
+ありがとー！","Terima kasih sudah membawaku
+sampai sejauh ini!"
+0000000000000,プロデューサー,"おいおい気が早いぞ
+まだ終わったわけじゃないんだ","Hei, hei, terlalu cepat.
+Ini belum berakhir."
+7014001070050,甘奈,えへへへ、わかってるよ～,"Hehehe, aku tahu."
+7014001070060,甘奈,"わかってるけど
+今どうしてもお礼が言いたかったんだー","Aku tahu, tapi
+sekarang aku benar-benar ingin mengucapkan terima kasih."
+7014001070070,甘奈,"だってここまでこられたのは
+プロデューサーさんが甘奈を変えてくれたからだもん","Soalnya aku bisa sampai sejauh ini
+karena Produser-san mengubah Amana."
+0000000000000,プロデューサー,"俺はそんな大層なことはしてないよ
+甘奈が変わったのなら、それは甘奈の努力があったからだ","Aku tidak melakukan hal sebesar itu.
+Kalau Amana berubah, itu karena usaha Amana."
+7014001070080,甘奈,"そんなことないと思うんだけどなー
+でも、そう言ってくれてうれしい☆","Kurasa tidak begitu.
+Tapi aku senang kamu bilang begitu☆"
+0000000000000,プロデューサー,甘奈、ここまで来たら優勝目指して突っ走ろう！,"Amana, kalau sudah sampai sejauh ini, ayo berlari menuju juara!"
+7014001070090,甘奈,"うん！　みんながすっごく楽しめるように
+アイドルとして『W.I.N.G.』を盛り上げていくね！","Iya! Agar semua orang sangat menikmati,
+sebagai idol aku akan memeriahkan “W.I.N.G.”!"
+0000000000000,プロデューサー,"みんなを楽しませるには、まず甘奈も楽しまないとな！
+そうすればきっと結果もついてくるさ","Untuk menghibur semua orang, pertama Amana juga harus menikmatinya!
+Kalau begitu pasti hasilnya mengikuti."
+7014001070100,甘奈,"えへ、
+プロデューサーさん、めっちゃいいこと言うじゃん☆","Hehe,
+Produser-san mengatakan hal yang sangat bagus☆"
+7014001070110,甘奈,甘奈、思いっきり楽しんでくるね！,Amana akan menikmatinya sepuasnya!
+7014001070120,甘奈,"プロデューサーさんのために、みんなのために……
+ぜったいサイコーのステージにしてみせるからっ！","Demi Produser-san, demi semua orang……
+aku pasti akan menjadikannya panggung terbaik!"
+info,produce_events/701400107.json,,
+Translator,Pluie,,

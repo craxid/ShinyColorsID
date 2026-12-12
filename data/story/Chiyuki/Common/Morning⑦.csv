@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000,プロデューサー,そういえば、千雪は朝からしゃっきりしてるよな,Ngomong-ngomong Chiyuki sejak pagi segar ya
+1016001000710010,千雪,"そうですか？
+……ふふ、たしかに、朝ってけっこう好きな時間帯かもです","Begitukah?
+......Fufu, memang pagi mungkin waktu yang cukup saya sukai"
+1016001000710020,千雪,"最近はランニングをするようにもしてるんですよ
+朝に走ると、風がとても気持ちよくて","Akhir-akhir ini juga mulai berlari lho
+Berlari pagi anginnya sangat nyaman"
+0000000000000,プロデューサー,"（今朝を思い出しているのか
+話してる千雪も楽しそうだ）","(Mengingat pagi ini ya
+Chiyuki yang bercerita juga kelihatan senang)"
+select,,俺も走っていいか？,Aku boleh ikut berlari?
+select,,"すれ違う人が
+挨拶してくれるよな","Orang yang berpapasan
+menyapa ya"
+select,,"朝は眠くて、
+俺には無理だな","Pagi mengantuk
+aku tidak bisa"
+1016001000710030,千雪,わぁ、それ、素敵です！,"Waa, itu indah!"
+1016001000710040,千雪,"プロデューサーさんと一緒なら
+いつもよりたくさん走れそうです♪","Kalau bersama Produser-san
+sepertinya bisa berlari lebih banyak dari biasanya♪"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa mengobrol dengan menyenangkan)"
+1016001000710050,千雪,"そうなんですよ
+みなさん笑顔で挨拶をしてくれるので","Benar lho
+Semuanya menyapa dengan senyum"
+1016001000710060,千雪,今日も一日頑張ろうって思えちゃうんですよね♪,Jadi merasa hari ini juga semangat♪
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, bisa mengobrol biasa ya)"
+1016001000710070,千雪,プロデューサーさん、もしかして朝が弱いんですか……？,Produser-san jangan-jangan lemah pagi......?
+1016001000710080,千雪,"ダメですよ？
+あんまり遅くまでダラダラしてたら","Tidak boleh lho?
+Kalau bermalas-malasan sampai terlalu larut"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh...... gawat. Seharusnya mengatakan hal lain......)
+info,produce_communications/101600100071.json,,
+Translator,Edits - Tuna/Doodle,,

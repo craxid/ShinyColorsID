@@ -1,0 +1,103 @@
+id,name,text,trans
+0000000000000,プロデューサー,"（よし、これで今日の分は終わったし
+ひと息ついたら、明日の予定の確認を……）","(Oke, bagian hari ini selesai,
+setelah istirahat sebentar, periksa jadwal besok...)"
+2014006010010,甘奈,おはようございま～す☆,Selamat pagi~☆
+0000000000000,プロデューサー,おお、甘奈。レッスンお疲れ様,"Oh, Amana. Terima kasih atas kerja kerasmu di pelajaran."
+2014006010020,甘奈,あ、プロデューサーさん！　お疲れ様っ☆,"Ah, Produser-san! Terima kasih atas kerja kerasmu☆"
+0000000000000,プロデューサー,なんだかいつもより機嫌がいいな,Kayaknya suasana hatimu lebih baik dari biasanya.
+2014006010030,甘奈,えっへへ～、実はさっきのレッスンでね,"Ehehe~, sebenarnya di pelajaran tadi ya,"
+2014006010040,甘奈,"トレーナーさんに
+少しずつ上達してるって褒められたんだ～","pelatih memujiku,
+katanya aku sedikit demi sedikit makin mahir~"
+0000000000000,プロデューサー,そうか！　さすが甘奈だな,Begitu ya! Memang Amana ya.
+0000000000000,プロデューサー,この前の仕事もいい感じだったし、頼もしい限りだ,"Pekerjaan sebelumnya juga bagus, benar-benar bisa diandalkan."
+2014006010050,甘奈,"プロデューサーさんにも褒められちゃった☆
+ありがとっ！","Dipuji Produser-san juga☆
+Terima kasih!"
+2014006010060,甘奈,それなら……調子のいいうちに……,Kalau begitu... selagi lagi bagus-bagusnya...
+0000000000000,プロデューサー,"すごい数の本だな……
+それ、教科書とか参考書だよな？","Banyak sekali bukunya...
+Itu buku pelajaran dan buku referensi, kan?"
+2014006010070,甘奈,うん。それとスケジュール用のノート！,Ya. Dan buku catatan untuk jadwal!
+2014006010080,甘奈,"色んな授業で課題が重なっちゃったから
+しっかりと予定を立てないとなんだ～","Tugas dari berbagai pelajaran menumpuk,
+jadi aku harus menyusun jadwal dengan benar~"
+0000000000000,プロデューサー,大事なことだよな,Itu hal penting ya.
+2014006010090,甘奈,"うん、後で抜けちゃってたりしたら、困るからね～
+直前になって『あ、忘れてた！』なんてなりたくないし☆","Ya, kalau nanti ada yang terlewat, repot~
+Aku nggak mau di saat terakhir jadi 'Ah, lupa!'☆"
+0000000000000,プロデューサー,そうだな……,Iya ya...
+select,,"それにしても
+しっかりしている","Ngomong-ngomong,
+kamu rapi sekali."
+select,,でもちょっと驚いた,Tapi aku sedikit terkejut.
+select,,しかしすごい量だ,Tapi jumlahnya banyak sekali.
+2014006010100,甘奈,そう言ってもらえると嬉しいな,Aku senang kalau kamu bilang begitu.
+2014006010110,甘奈,"そうだ！　プロデューサーさん、もしよかったら
+スケジュール見てもらってもいいかな？","Oh iya! Produser-san, kalau boleh,
+boleh periksa jadwalku?"
+0000000000000,プロデューサー,ああ、大丈夫だ,"Ya, boleh."
+0000000000000,プロデューサー,"ひと通り見終わったよ
+きっちりしていてすごいと思う","Sudah kulihat semuanya.
+Menurutku rapi dan hebat."
+0000000000000,プロデューサー,"特に締め切りを段階的に設定してあるところとかな
+甘奈くらいの年でここまで考えられる人は中々いないぞ","Terutama bagian tenggatnya diatur bertahap.
+Orang seusia Amana yang bisa berpikir sampai segini jarang lho."
+2014006010120,甘奈,えへへ、ありがと！,"Ehehe, terima kasih!"
+2014006010130,甘奈,"細かくスケジュールを立てておくと、色々と
+いいことがあるんだ☆","Kalau menyusun jadwal secara rinci, ada banyak
+hal baiknya☆"
+2014006010140,甘奈,"焦ったりしなくなるから
+その分、立てた予定に、とっても集中できるの","Jadi nggak panik,
+sehingga bisa sangat fokus pada rencana yang sudah dibuat."
+2014006010150,甘奈,"課題もレッスンも集中してる時の方が、
+たくさん学べるし、楽しいからねっ","Tugas maupun pelajaran, saat fokus
+bisa belajar lebih banyak dan menyenangkan."
+0000000000000,プロデューサー,"集中してると楽しい、か
+すごく、いいことだな","Fokus itu menyenangkan, ya.
+Itu hal yang sangat bagus."
+0000000000000,プロデューサー,"でも、こんなに勉強の予定詰めちゃって
+大変じゃないか？","Tapi, jadwal belajar sebanyak ini
+nggak berat?"
+2014006010160,甘奈,そんなことないよ！,Nggak kok!
+2014006010170,甘奈,"その分、終わった後の遊びの予定も
+しっかり立ててるからね☆　えへへっ","Sebagai gantinya, rencana bermain setelah selesai
+juga sudah kususun dengan benar☆ Ehehe"
+2014006010180,甘奈,あ、もしかして甘奈、こういうの苦手だと思ってた？,"Ah, jangan-jangan kamu kira Amana nggak bisa hal seperti ini?"
+0000000000000,プロデューサー,"いや、すまん
+しっかりしているのは知ってたんだけどな……","Nggak, maaf.
+Aku tahu kamu rapi sih..."
+2014006010181,甘奈,"えへへ、大丈夫だよ
+学校でもたまに、このスケジュール確認してるとね","Ehehe, nggak apa-apa.
+Di sekolah juga kadang saat memeriksa jadwal ini,"
+2014006010190,甘奈,"友達から『甘奈ってマメだよね～、なんか意外～』
+とかよく言われるし","teman-teman sering bilang 'Amana rajin ya~, agak nggak nyangka~'"
+0000000000000,プロデューサー,意外性ってやつだな,Itu yang namanya sisi tak terduga ya.
+2014006010200,甘奈,えへへ、そうかもね☆,"Ehehe, mungkin ya☆"
+0000000000000,プロデューサー,でも、それも間違いなく甘奈の魅力だと思う,Tapi itu juga pasti pesona Amana menurutku.
+2014006010210,甘奈,"ありがと！
+じゃあ、今後もそういうとこ伸ばしていくね☆","Terima kasih!
+Kalau begitu, mulai sekarang sisi itu akan terus kukembangkan☆"
+0000000000000,プロデューサー,これだけあると、かなりかかるんじゃないか？,"Kalau sebanyak ini, bakal makan waktu lama, kan?"
+2014006010220,甘奈,"うーん……ちゃんと予定を組んでみないとだけど……
+だいたい２日くらいかな？","Hmm... harus kususun rencananya dulu sih...
+kira-kira dua hari ya?"
+0000000000000,プロデューサー,"これを２日で！？
+そんなに早くできるのか","Ini dua hari!?
+Bisa secepat itu?"
+2014006010230,甘奈,う～ん、確かにボリュームは多いんだけどね,"Hmm~, memang volumenya banyak sih."
+2014006010240,甘奈,"ほとんどが今までの復習だったから
+まとめてるノートを確認しながらならそのくらいかなって","Sebagian besar pengulangan materi selama ini,
+jadi kalau sambil memeriksa catatan rangkumanku, kira-kira segitu."
+0000000000000,プロデューサー,なるほど……,Begitu ya...
+0000000000000,プロデューサー,"レッスンもしっかりこなしてるのに
+勉強も普段から計画的にやってて、本当に偉いな","Padahal pelajaran juga kamu jalani dengan benar,
+belajar pun selalu terencana, benar-benar hebat."
+2014006010250,甘奈,えへへ、ありがと,"Ehehe, terima kasih."
+2014006010260,甘奈,"でも、甘奈はまだ学生なんだから
+勉強はおろそかにしちゃダメでしょ？","Tapi Amana masih pelajar,
+jadi belajar nggak boleh diabaikan, kan?"
+2014006010270,甘奈,だから、レッスンとしっかり両立しないとね☆,"Karena itu, harus seimbang dengan pelajaran☆"
+info,produce_events/201400601.json,,
+Translator,,,

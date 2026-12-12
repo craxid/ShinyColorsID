@@ -1,0 +1,84 @@
+id,name,text,trans
+1015005020010,甜花,起きる、食べる、学校,"Bangun, makan, sekolah"
+1015005020020,甜花,──進路希望調査票……,──Formulir survei pilihan masa depan...
+0000000000000,教師,全員に渡ったかー？,Semua sudah dapat?
+0000000000000,教師,"えー、その調査票
+提出の締め切りは──","Anu, formulir survei itu
+batas pengumpulannya──"
+1015005020030,甜花,"………！
+クリア……！","........!
+Clear...!"
+1015005020040,甜花,にへへ……,Nihehe...
+1015005020050,甜花,……ふぁ……──,...Faa...──
+1015005020060,甜花,起きる、食べる、ゲーム、寝る,"Bangun, makan, game, tidur"
+1015005020070,甜花,食べる、ゲーム、寝る,"Makan, game, tidur"
+0000000000000,教師,"今返却したテストですが
+30点以下は赤点となります","Soal tes yang baru saya kembalikan,
+nilai 30 ke bawah jadi nilai merah."
+0000000000000,教師,"かつ、赤点の人には週明けまでで
+課題が出されますので、しっかりと取り組むように","Dan yang nilai merah akan diberi tugas
+sampai awal minggu depan, jadi kerjakan dengan benar."
+1015005020080,甜花,…………あぅ……,......Auu............
+1015005020090,甜花,……あ……,...Ah...
+1015005020100,甜花,（だめだった……）,(Tidak bisa...)
+1015005020110,甜花,"（このステージ……
+難しい……）","(Stage ini...
+sulit...)"
+1015005020120,甜花,…………,......
+1015005020130,甜花,……寝よ……,"...Tidur, ya..."
+1015005020140,甜花,落ち込むこと、いっぱいあるけど,"Banyak hal yang membuat murung, tapi"
+1015005020150,甜花,お休みの日、あれば回復,"kalau ada hari libur, Tenka pulih."
+1015005020160,甜花,"──はぁ、はぁ……
+……ひぃ……っ……","──Haa, haa...
+...Hii...t..."
+0000000000000,体育教師,"大崎ー！
+ひとりだけ周回遅れだぞー！","Osaki!
+Hanya kamu yang tertinggal satu putaran!"
+0000000000000,クラスメイト１,"あ、ほんとだー
+大崎さーん、頑張れー","Ah, benar juga.
+Osaki-san, semangat."
+0000000000000,クラスメイト２,……頑張れぇ,...Semangat.
+1015005020170,甜花,"……はぁ……
+…………ひぃっ……","...Haa...
+............Hii..."
+1015005020180,甜花,…………あうぅ……,......Auu............
+1015005020190,甜花,起きる、食べる、ゲーム、寝る,"Bangun, makan, game, tidur"
+1015005020200,甜花,食べる、ゲーム、寝る,"Makan, game, tidur"
+0000000000000,教師,進路希望調査票、金曜までに出しておくように,"Formulir survei pilihan masa depan, kumpulkan sampai Jumat, ya."
+0000000000000,教師,"どうしても記入が難しい人は
+進路担当の先生に相談を──","Yang benar-benar sulit mengisinya
+konsultasikan ke guru penanggung jawab masa depan──"
+0000000000000,大崎家の母,──進路希望調査票……？,──Formulir survei pilihan masa depan...?
+1015005020210,甘奈,うん……！,Iya...!
+0000000000000,大崎家の母,"そっかぁ、２年生でももう
+進路のこと、考えなきゃなのね","Begitu, ya, meski kelas 2
+sudah harus memikirkan masa depan, ya."
+0000000000000,大崎家の母,"とりあえず、書き終わったら
+提出する前に一度見せてね？","Pokoknya kalau sudah selesai menulis,
+sebelum dikumpulkan perlihatkan dulu sekali, ya?"
+1015005020211,甘奈＆甜花,はーい,Iyaaa.
+1015005020220,甜花,…………,......
+1015005020230,甜花,"なーちゃん……
+調査票、もう書いた……？","Naa-chan...
+formulir surveinya sudah ditulis...?"
+1015005020240,甘奈,ううん、まだ……,Belum...
+1015005020250,甜花,"……！
+……だ──","...!
+...Ja──"
+1015005020260,甘奈,"──まだ、すぐ受験ってわけじゃないし
+決めなくてもいいってわかってるんだけど","──Belum waktunya ujian juga,
+dan aku tahu tidak harus memutuskan, tapi"
+1015005020270,甘奈,"第一志望にしたいところがふたつあって
+迷ってるんだ～……","ada dua tempat yang ingin kujadikan pilihan pertama
+dan aku bingung~..."
+1015005020280,甜花,……あ……,...Ah...
+1015005020290,甜花,そ、そう……なんだ……,"Be-begitu, ya..."
+1015005020300,甜花,…………,...........
+1015005020310,甘奈,甜花ちゃんはもう書けた？,Tenka-chan sudah bisa menulis?
+1015005020320,甜花,"──あ……
+えと…………","──Ah...
+anu............"
+1015005020330,甜花,……甜花は、まだ……,...Tenka belum...
+1015005020340,甜花,まだ、何も…………,Masih belum apa-apa............
+info,produce_events/101500502.json,,
+Translator,@kotonekotoP,,

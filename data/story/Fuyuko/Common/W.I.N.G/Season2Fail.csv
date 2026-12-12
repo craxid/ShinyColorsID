@@ -1,0 +1,36 @@
+id,name,text,trans
+7901001040010,はづき,"残念ですね……。一次審査を突破できたんですし、
+この調子で、と思ったんですけど","Sayang sekali…… Padahal dia bisa melewati seleksi pertama,
+saya pikir dengan ritme ini, tapi."
+7901001040020,はづき,現実は、なかなか厳しいですね……,"Kenyataan cukup keras, ya……"
+7902001040010,社長,"しかし、新人アイドルと新人プロデューサーにしては、
+悪くない結果だった","Tapi untuk idol baru dan Produser baru,
+hasilnya nggak buruk."
+0000000000000,プロデューサー,"でも、まだまだ先にも行けたと思うんです
+俺にもっと力があれば……！","Tapi menurutku kami masih bisa pergi lebih jauh.
+Kalau aku punya lebih banyak kekuatan……!"
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Saya menghargainya, tapi saya nggak ingin mendengar keluhan."
+7902001040030,社長,"力が足りないのなら、彼女とともに
+これから成長していけばいいだけのことだ","Kalau kekuatanmu kurang,
+kamu tinggal tumbuh bersama dia mulai sekarang."
+0000000000000,プロデューサー,"……そうですね
+彼女に、会いに行ってきます","……Betul.
+Saya pergi menemuinya."
+7902001040040,社長,ああ、行ってこい,"Iya, pergilah."
+0000000000000,プロデューサー,"冬優子は事務所に来ていない
+けど、結果は伝えないとな……","Fuyuko nggak datang ke kantor.
+Tapi hasilnya harus disampaikan……"
+0000000000000,プロデューサー,"本当は、会ってちゃんと伝えないといけないけど……
+メッセージを送っておくか","Sebenarnya harus bertemu dan menyampaikan dengan benar, tapi……
+Kirim pesan saja."
+0000000000000,プロデューサー,『冬優子、結果は……』,"“Fuyuko, hasilnya……”"
+0000000000000,プロデューサー,"！
+冬優子からの返事だ","!
+Balasan dari Fuyuko."
+7018001040010,冬優子,『ほら、やっぱり』,"“Lihat, memang begitu.”"
+7018001040020,冬優子,『私にアイドルなんて無理だったんだ』,“Saya nggak mungkin jadi idol.”
+0000000000000,プロデューサー,冬優子……,Fuyuko……
+0000000000000,プロデューサー,…………,……………………
+0000000000000,プロデューサー,『俺の目に映る冬優子は、確かにアイドルだったよ』,“Fuyuko yang terlihat di mataku memang idol.”
+info,produce_events/701800104.json,,
+Translator,,,

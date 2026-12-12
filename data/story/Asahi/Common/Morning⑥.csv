@@ -1,0 +1,27 @@
+id,name,text,trans
+1017001000610010,あさひ,プロデューサーさん！　何飲んでるんすか、それ,Produser-san! Kamu minum apa tuh?
+0000000000000,プロデューサー,ああ、これか、栄養ドリンクだ,"Oh, ini ya, minuman nutrisi"
+1017001000610020,あさひ,どんな味がするんすか？　わたしも飲んでみたいっす！,Rasanya kayak apa? Aku juga mau coba minum!
+0000000000000,プロデューサー,そうだな……,"Hmm, gimana ya……"
+select,,"大人にしか
+わからない味だ","Rasa yang cuma
+bisa dipahami
+orang dewasa"
+select,,飲んでみるか,Mau coba minum?
+select,,あさひにはまだ早い,"Buat Asahi
+masih terlalu dini"
+1017001000610030,あさひ,子どもじゃわからないんすね！,Anak-anak nggak bakal paham ya!
+1017001000610040,あさひ,"あはは、じゃあ待つっす！　
+大人になってから飲んでみるっすよー！","Ahaha, kalau gitu aku tunggu deh!
+Nanti kalau sudah dewasa aku coba minum ya!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya seru juga)"
+1017001000610050,あさひ,ありがとっす！　プロデューサーさん！,Makasih! Produser-san!
+1017001000610060,あさひ,"……
+思ったより変な味じゃないっすね","……
+Rasanya nggak seaneh yang kubayangkan ya"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan bisa ngobrol normal lah)"
+1017001000610070,あさひ,え～！　そんなこと言われたら気になるじゃないっすかー！,Eh~! Kalau dibilang gitu aku malah penasaran dong!
+1017001000610080,あさひ,飲みたいっす飲みたいっすー！,"Mau minum, mau minum!"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… Aduh. Harusnya aku bilang hal lain……)
+info,produce_communications/101700100061.json,,
+Translator,Autumn Cloud,,

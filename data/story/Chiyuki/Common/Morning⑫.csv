@@ -1,0 +1,33 @@
+id,name,text,trans
+1016001001210010,千雪,"プロデューサーさん
+シャツのボタンとか、何か繕い物はないですか？","Produser-san
+Kancing kemeja atau ada jahitan yang perlu diperbaiki?"
+0000000000000,プロデューサー,"シャツ……？
+ええと、今はないと思うけど","Kemeja......?
+Anu, sekarang kurasa tidak ada sih"
+1016001001210020,千雪,"ならよかったです
+そういうの、定期的に見直してくださいね？","Kalau begitu syukurlah
+Hal seperti itu periksa berkala ya?"
+0000000000000,プロデューサー,（千雪が、俺の服装を心配してくれているみたいだ）,(Chiyuki sepertinya mengkhawatirkan pakaianku)
+select,,は、はーい,Ba-baik
+select,,いつもすまん,Selalu maaf ya
+select,,心配しすぎだよ,Terlalu khawatir lho
+1016001001210030,千雪,ふふ、いいお返事です……♪,"Fufu, jawaban bagus......♪"
+1016001001210040,千雪,"そういうところって、意外と
+ちゃんと見られてますからね？","Tempat seperti itu ternyata
+benar-benar dilihat orang lho?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa mengobrol dengan menyenangkan)"
+1016001001210050,千雪,"いえいえ～
+……あ、ほら。ここ、糸が出ちゃってます","Tidak tidak~
+......Ah, nah. Di sini benangnya keluar"
+1016001001210060,千雪,"すぐ直しちゃうので
+じっとしててくださいね……","Segera saya perbaiki jadi
+diam saja ya......"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, bisa mengobrol biasa ya)"
+1016001001210070,千雪,"そうですか？
+……すみません","Begitukah?
+......Maaf"
+1016001001210080,千雪,ちょっと、お節介だったかもしれませんね……,Sedikit ikut campur mungkin ya......
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh...... gawat. Seharusnya mengatakan hal lain......)
+info,produce_communications/101600100121.json,,
+Translator,Edits - Tuna/Doodle,,

@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,"おめでとう、千雪
+二次審査も通過したぞ！","Selamat, Chiyuki\nSeleksi kedua juga lolos!"
+7016001030010,千雪,……そう、ですか,"……Begitu, ya"
+0000000000000,プロデューサー,……もしかして、嬉しくないのか？,"……Jangan-jangan, kamu tidak senang?"
+7016001030020,千雪,"あっ……いえっ、そんなことありません！
+すごく、嬉しいです","Ah…… tidak, bukan begitu!\nSaya sangat senang"
+7016001030030,千雪,"でも……もっとちゃんと
+自分のことを考えなくちゃと思ったんです",Tapi…… saya merasa harus lebih benar-benar\nmemikirkan diri saya
+7016001030040,千雪,"ここまで来させてもらえたのは、
+ご縁とか、運とか……","Saya bisa sampai sini berkat\npertemuan, keberuntungan……"
+7016001030050,千雪,"私を想ってくださる、
+いろんな方々の想いのおかげだなって思います","dan perasaan berbagai orang\nyang memikirkan saya, begitu saya rasa"
+7016001030060,千雪,でも、ここから先は違います,"Tapi, mulai dari sini berbeda"
+7016001030070,千雪,"私、ちゃんとしなきゃ、
+またご迷惑をお掛けすることになっちゃいます","Saya harus benar,\nkalau tidak saya akan merepotkan lagi"
+0000000000000,プロデューサー,"迷惑なんてことはないよ
+少なくとも俺は、そんなふうに思ったことはない",Itu bukan merepotkan kok\nSetidaknya aku tidak pernah berpikir begitu
+7016001030080,千雪,"プロデューサーさん……
+ふふ、ありがとうございます","Produser-san……\nFufu, terima kasih"
+7016001030090,千雪,"でも、プロデューサーさんの言葉に
+甘えるわけにはいきません","Tapi, saya tidak boleh\nterlena oleh kata-kata Produser-san"
+7016001030100,千雪,"こういう結果を頂いたからこそ……
+ちゃんと自分と向き合わないと駄目なんです",Justru karena menerima hasil seperti ini……\nsaya harus menghadapi diri sendiri dengan benar
+0000000000000,プロデューサー,まだ、答えは出てないんだな,Jawabannya masih belum keluar ya
+7016001030110,千雪,"はい
+……すみません、プロデューサーさん","Iya\n……Maaf, Produser-san"
+0000000000000,プロデューサー,いや、謝ることじゃないよ,"Tidak, itu bukan hal untuk minta maaf"
+0000000000000,プロデューサー,"急いで考えることはない
+千雪の答えが出るまでいつまでも待つよ","Tidak perlu buru-buru berpikir\nSampai jawaban Chiyuki keluar, aku akan menunggu kapan pun"
+7016001030120,千雪,……ありがとうございます,……Terima kasih
+7016001030130,千雪,"……でも、本当はもうわかってるんです
+私はアイドルを……","……Tapi, sebenarnya saya sudah tahu\nSaya ingin idol……"
+0000000000000,プロデューサー,ん？　何か言ったか？,Nn? Kamu bilang sesuatu?
+7016001030140,千雪,いえ、なんでもありません,"Tidak, bukan apa-apa"
+7016001030150,千雪,"そろそろレッスンの時間ですね……
+いきましょうか、プロデューサーさん！","Sudah waktunya pelajaran ya……\nAyo pergi, Produser-san!"
+info,produce_events/701600103.json,,
+Translator,Kosakyun,,

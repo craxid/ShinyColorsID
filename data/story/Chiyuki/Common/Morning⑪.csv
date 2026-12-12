@@ -1,0 +1,35 @@
+id,name,text,trans
+1016001001110010,千雪,"～♪
+あ、プロデューサーさん。おはようございます","~♪
+Ah, Produser-san. Selamat pagi"
+0000000000000,プロデューサー,"おはよう千雪……なんだ？
+ほうきとちり取りなんて持って","Selamat pagi Chiyuki...... apa?
+Membawa sapu dan pengki"
+1016001001110020,千雪,"いえ、お掃除をしてるだけです
+ほんと、ちょっとした場所だけですけど","Tidak, hanya bersih-bersih
+Benar-benar hanya tempat kecil sih"
+0000000000000,プロデューサー,（そんなことをしてくれていたのか……）,(Dia melakukan hal seperti itu ya......)
+select,,俺も手伝うよ,Aku juga bantu
+select,,ありがとうな,Makasih ya
+select,,"仕事に差し支えない
+程度にな","Sejauh tidak mengganggu
+pekerjaan ya"
+1016001001110030,千雪,"わぁ、本当ですか？
+じゃあ……ちり取り係さんに任命です♪","Waa, benarkah?
+Kalau begitu...... saya angkat jadi petugas pengki♪"
+1016001001110040,千雪,"集めたの、そっちに寄せますね……
+……はい、おしまいです。ありがとうございました♪","Yang terkumpul saya geser ke sana ya......
+......Ya, selesai. Terima kasih banyak♪"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa mengobrol dengan menyenangkan)"
+1016001001110050,千雪,"いえいえ、これでプロデューサーさんも
+気持ちよくお仕事できるなら……","Tidak tidak, kalau dengan ini Produser-san juga
+bisa bekerja dengan nyaman......"
+1016001001110060,千雪,ふふっ、私も嬉しいですから,"Fufu, saya juga senang"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, bisa mengobrol biasa ya)"
+1016001001110070,千雪,"あ……すみません
+何かお役に立てればって思ったんですけど……","Ah...... maaf
+Kupikir bisa membantu sesuatu sih......"
+1016001001110080,千雪,私、ちょっと自覚が足りなかったですね……,Saya sedikit kurang sadar ya......
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh...... gawat. Seharusnya mengatakan hal lain......)
+info,produce_communications/101600100111.json,,
+Translator,Edits - Tuna/Doodle,,

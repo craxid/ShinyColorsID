@@ -1,0 +1,13 @@
+id,name,text,trans
+201900100290010,愛依,"プロデューサー、ちょい誘われちゃって
+断れない系でさ～","Produser, aku diajak sedikit
+tipe yang tidak bisa menolak ya~"
+201900100290020,愛依,一週間後、休んでもいい？,Seminggu lagi boleh istirahat?
+select,,いいよ,Boleh
+select,,ごめん,Maaf
+201900100990010,愛依,おっ、さすがプロデューサーじゃん♪,"Oh, seperti yang diharapkan Produser♪"
+201900100990020,愛依,"え～、無理なん？
+ま、しゃーないか～","E~, tidak bisa?
+Yah apa boleh buat ya~"
+info,produce_communications_promises/20190010029.json,,
+Translator,,,

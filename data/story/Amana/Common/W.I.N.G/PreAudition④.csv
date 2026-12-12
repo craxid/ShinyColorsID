@@ -1,0 +1,30 @@
+id,name,text,trans
+4014001000210010,甘奈,"プロデューサーさんっ！
+今日の甘奈の衣装の感じかわいくない？","Produser-san!
+Kostum Amana hari ini lucu, kan?"
+0000000000000,プロデューサー,（衣装か、どれどれ……）,"(Kostum, ya, coba kulihat……)"
+select,,"特に髪飾りの
+ワンポイントがいい","Terutama aksen
+aksesori rambutnya bagus."
+select,,"後でツイスタに
+アップしよう","Nanti unggah
+ke Twesta."
+select,,いいと思うぞ！,Kurasa bagus!
+4014001000210020,甘奈,"気づいてくれた！？　実はこれ、甘奈が少しデコったんだー
+褒めてもらえて、嬉しいかも☆","Kamu menyadarinya!? Sebenarnya ini Amana hias sedikit.
+Aku senang dipuji☆"
+0000000000000,プロデューサー,"（工夫に気づいてあげられて、
+気分が上がったようだ）","(Aku bisa menyadari usahanya,
+perasaannya kelihatannya naik.)"
+4014001000210030,甘奈,"ファンサービスだね！　
+ファンのみんな、喜んでくれるといいな","Layanan penggemar, ya!
+Semoga para penggemar senang."
+0000000000000,プロデューサー,（いい方向に気分が盛り上がったみたいだな）,(Perasaannya kelihatannya membaik ke arah yang bagus.)
+4014001000210040,甘奈,"あ……うん、ありがと
+じゃあ、行ってくるね","Ah…… iya, terima kasih.
+Kalau begitu aku pergi dulu."
+0000000000000,プロデューサー,"（何か言って欲しかったみたいだが……
+気づけなかったようだ）","(Kelihatannya dia ingin aku mengatakan sesuatu, tapi……
+aku tidak menyadarinya.)"
+info,produce_communication_cheers/401400100021.json,,
+Translator,Pluie,,

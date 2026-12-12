@@ -1,0 +1,26 @@
+id,name,text,trans
+1017001000510010,あさひ,あれ！　プロデューサーさん、何でここに？,"Lho! Produser-san, kok di sini?"
+0000000000000,プロデューサー,いや、ずっとここにいるけどな,"Nggak, dari tadi aku di sini kok"
+1017001000510020,あさひ,あれ、じゃあさっき道で見かけたのって,"Lho, kalau gitu yang tadi aku lihat di jalan itu"
+0000000000000,プロデューサー,（似た人でも見たのか……）,(Dia lihat orang yang mirip ya……)
+select,,実は分身できるんだ,"Sebenarnya aku bisa
+membelah diri"
+select,,似てる人だろう,"Pasti orang
+yang mirip aja"
+select,,実は兄弟だ,"Sebenarnya itu
+saudaraku"
+1017001000510030,あさひ,"え！　ホントっすか！
+プロデューサーさん、忍者だったんすか？","Eh! Serius!
+Produser-san ternyata ninja ya?"
+1017001000510040,あさひ,今度見せてほしいっす！,Kapan-kapan tunjukin dong!
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya seru juga)"
+1017001000510050,あさひ,うーん……似てる人っすか……,Hmm…… Orang yang mirip ya……
+1017001000510060,あさひ,まぁ、そう言われればそうっすね,"Yah, kalau kamu bilang gitu, ya gitu deh"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan bisa ngobrol normal lah)"
+1017001000510070,あさひ,兄弟いるんすね！　プロデューサーさん！,Kamu punya saudara ya! Produser-san!
+1017001000510080,あさひ,"何人兄弟なんすか？　年はどれくらい離れてるんすか？
+さっき会った人はお兄さんっすか？　弟っすか？","Berapa bersaudara? Selisih umurnya berapa?
+Yang tadi aku ketemu itu kakakmu? Atau adikmu?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… Aduh. Harusnya aku bilang hal lain……)
+info,produce_communications/101700100051.json,,
+Translator,Autumn Cloud,,

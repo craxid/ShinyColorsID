@@ -1,0 +1,127 @@
+id,name,text,trans
+2016004030010,千雪,"『──こんなに、素敵な……
+…………嬉しい……』",'──Seindah ini……\n…………Senang……'
+2016004030020,千雪,…………ふぅ……,…………Fuu……
+0000000000000,プロデューサー,"……おお
+千雪か、お疲れ様","……Oh\nChiyuki ya, kerja bagus"
+2016004030030,千雪,"……あ、プロデューサーさん……！
+お疲れ様です","……Ah, Produser-san……!\nTerima kasih atas kerja kerasnya"
+0000000000000,プロデューサー,"台本読みか？
+邪魔しちゃって悪いな……",Membaca naskah ya?\nMaaf mengganggu……
+2016004030040,千雪,"いえ……！
+少し、行き詰まっていたところだったので……",Tidak……!\nSaya sedikit buntu sih……
+0000000000000,プロデューサー,"……そうか
+それなら、リフレッシュになるといいんだけど……","……Begitu ya\nKalau begitu, semoga jadi penyegaran……"
+0000000000000,プロデューサー,"これ、前の現場でもらったから差し入れだ
+コンビニで色々と買ってきてくれたみたいなんだ",Ini oleh-oleh dari lokasi sebelumnya\nsepertinya mereka membeli berbagai hal di minimarket
+2016004030050,千雪,"え、そんな……
+頂いてしまって、いいんですか？","Eh, begitu……\nboleh saya terima?"
+0000000000000,プロデューサー,"はは、さすがにこの量はひとりじゃ食べきれないしな……
+好きなものを選んでくれ","Haha, jumlah segini tidak bisa kumakan sendiri sih……\npilih yang kamu suka"
+2016004030060,千雪,"では……このサンドイッチとお水、
+頂きますね","Kalau begitu…… sandwich dan air ini,\nsaya terima ya"
+0000000000000,プロデューサー,"ああ
+他に、お菓子とかも入ってるみたいだぞ","Iya\nSelain itu, sepertinya ada camilan juga lho"
+0000000000000,プロデューサー,"──これは……食玩だな……
+アクセサリーか……？",──Ini…… mainan makanan ya……\naksesori ya……?
+2016004030070,千雪,わ……懐かしい～……！,Wah…… nostalgik~……!
+0000000000000,プロデューサー,なんのために入ってたんだ……？,Untuk apa dimasukkan ya……?
+2016004030080,千雪,ふふっ……女の子はみんな好きですから,Fufu…… semua gadis menyukainya sih
+0000000000000,プロデューサー,……いるか？,……Mau?
+2016004030090,千雪,"えっ、いいんですか……？
+で、では……お言葉に甘えて","Eh, boleh……?\nKa-kalau begitu…… saya terima tawarannya"
+2016004030100,千雪,──あ、これ……,"──Ah, ini……"
+0000000000000,プロデューサー,？,?
+2016004030110,千雪,"金メッキのネックレスですよ！
+ちょっとだけレアで、当たると嬉しいものなんです","Kalung lapis emas lho!\nSedikit langka, kalau dapat menyenangkan"
+0000000000000,プロデューサー,"ふーん……俺には違いがわからないが……
+そういうもんか……","Hmm…… aku tidak paham bedanya, tapi……\nbegitu ya……"
+2016004030120,千雪,もう……ふふ,Duh…… fufu
+0000000000000,プロデューサー,"……そういえば、読んでた台本、今度のドラマのだよな
+調子はどうなんだ？","……Ngomong-ngomong, naskah yang dibaca itu drama berikutnya, kan\nBagaimana keadaannya?"
+2016004030130,千雪,"……えっと……
+お恥ずかしながら、順調、とは言えないです……","……Ehm……\nmalu sih, tidak bisa dibilang lancar……"
+2016004030140,千雪,"主役ではないですけど……ラブストーリーのお芝居なんて
+初めてなので、なんだか照れが残ってしまって……","Bukan pemeran utama sih, tapi…… akting kisah cinta\nbaru pertama kali, entah kenapa rasa malu masih tersisa……"
+0000000000000,プロデューサー,"そうか……うーん、俺にも何か手伝えることがあったら
+遠慮せず言ってくれよ","Begitu ya…… hmm, kalau ada yang bisa kubantu\nbilang tanpa sungkan ya"
+2016004030150,千雪,"あっ……それでしたら……
+……その。相手役をお願いしてもよいでしょうか……？",Ah…… kalau begitu……\n……Anu. Bolehkah minta jadi lawan main……?
+2016004030160,千雪,ひとりの練習では少し限界を感じていて……,Latihan sendiri sedikit terasa batasnya……
+0000000000000,プロデューサー,──お、おう。棒演技でもよければ……,──O-oke. Kalau akting kaku tidak apa-apa……
+2016004030170,千雪,そんなっ、もちろんです……！,"Tidak, tentu saja……!"
+select,,"どこのページを
+やれば……",Halaman mana\nyang dilakukan……
+select,,えっと、台詞は……,"Ehm, dialognya……"
+select,,ここからでいいか？,Dari sini boleh?
+2016004030180,千雪,"えっと、それでは……このページです。相手の方が
+ネックレスを首にかけてくれるシーンがありまして","Ehm, kalau begitu…… halaman ini. Ada adegan\nlawan main mengalungkan kalung ke leher"
+2016004030190,千雪,"せっかくなので……このネックレスを使って、
+その辺りをお願いできますか……？","Mumpung ada…… pakai kalung ini,\nbisakah minta bagian itu……?"
+0000000000000,プロデューサー,"……わかった
+──それじゃあ、始めるぞ","……Baik\n──Kalau begitu, mulai ya"
+0000000000000,プロデューサー,"……
+『このネックレスを……』",……\n'Kalung ini……'
+2016004030200,千雪,…………,…………
+0000000000000,プロデューサー,『……君…………に……』,'……Untuk…………mu……'
+2016004030210,千雪,……っ,……
+0000000000000,プロデューサー,"…………
+……千雪",…………\n……Chiyuki
+2016004030220,千雪,は、はいっ！,Ba-baik!
+0000000000000,プロデューサー,すまん、このネックレス……外せる金具がなくて,"Maaf, kalung ini…… tidak ada pengait yang bisa dibuka"
+2016004030230,千雪,"あ……！　そ、そうでしたね！！
+おもちゃですもんね……！　すみませんっ、あはは……！","Ah……! Be-betul ya!!\nMainan sih ya……! Maaf, ahaha……!"
+2016004030240,千雪＆プロデューサー,…………,…………
+2016004030250,千雪,"……あのっ、お忙しいところ、
+ありがとうございました！","……Anu, di tengah kesibukan,\nterima kasih!"
+2016004030260,千雪,"おかげで、結構感じが掴めた気がするので……
+この調子で、撮影まで、頑張りますね……！","Berkat itu, saya merasa cukup menangkap rasanya……\ndengan keadaan ini, sampai pemotretan, saya akan berusaha ya……!"
+2016004030270,千雪,"ちょうどネックレスを贈られるシーンがあるので……
+さっきのおもちゃを使ってやってみてもいいでしょうか？",Kebetulan ada adegan diberi kalung……\nbolehkah mencoba pakai mainan tadi?
+0000000000000,プロデューサー,"ネックレスのシーン……
+このページか",Adegan kalung……\nhalaman ini ya
+2016004030280,千雪,"それじゃあ、プロデューサーさん
+お願いします","Kalau begitu, Produser-san\nmohon bantuannya"
+0000000000000,プロデューサー,"あ、ああ……！　えーと……
+『こ、このネックレス、を……キミニ……』","Ah, iya……! Ehm……\n'Ka-kalung ini, untuk……mu……'"
+2016004030290,千雪,……ふふ,……Fufu
+0000000000000,プロデューサー,"──す、すまん！　下手すぎたか……
+これじゃあ練習にならないよな……",──Ma-maaf! Terlalu payah ya……\nkalau begini tidak jadi latihan ya……
+2016004030300,千雪,"あ……ごめんなさいっ、あまりにも
+いつものプロデューサーさんと違ったので、つい……！","Ah…… maaf, karena terlalu\nberbeda dari Produser-san biasanya, tanpa sadar……!"
+0000000000000,プロデューサー,や、やっぱり、俺が相手にならない方が……,"Me-memang, lebih baik aku tidak jadi lawan……"
+2016004030310,千雪,"いえ……！　よろしければ
+もう一度プロデューサーさんにお願いしたいです",Tidak……! Kalau boleh\nsaya ingin minta Produser-san sekali lagi
+2016004030320,千雪,"プロデューサーさんは、
+いつも真剣に向き合ってくださるので……",Produser-san\nselalu menghadapi dengan serius……
+2016004030330,千雪,"そういう方にお相手していただくことで
+私も、しっかりとこの役に向き合える気がするんです",Dengan dilawani orang seperti itu\nsaya merasa bisa menghadapi peran ini dengan benar
+0000000000000,プロデューサー,"そうか……千雪がそこまで言ってくれるんだ、
+俺も覚悟を決めて頑張ってみるよ……！","Begitu ya…… Chiyuki sampai bilang begitu,\naku juga membulatkan tekad dan berusaha……!"
+2016004030340,千雪,"はい……！
+よろしくお願いします、プロデューサーさんっ","Baik……!\nMohon bantuannya, Produser-san"
+2016004030350,千雪,"……はい
+右から４番目の台詞から、お願いします","……Baik\nDari dialog keempat dari kanan, mohon"
+0000000000000,プロデューサー,"これか……
+よし、始めるぞ……！","Ini ya……\nbaik, mulai ya……!"
+0000000000000,プロデューサー,"……ごほん
+『世界中に、ふたりきりみたいだ』",……Ehem\n'Seperti hanya berdua di dunia ini'
+2016004030360,千雪,……え,……Eh
+0000000000000,プロデューサー,"……えっと
+『今夜、この特別な景色を君と──』","……Ehm\n'Malam ini, pemandangan istimewa ini bersamamu──'"
+2016004030370,千雪,…………,…………
+0000000000000,プロデューサー,"……千雪？
+……って、あれ……？","……Chiyuki?\n……Eh, lho……?"
+0000000000000,プロデューサー,"ここ、千雪の役が出てくるシーンじゃないな……！？
+すまん！！　間違えた……",Ini bukan adegan peran Chiyuki muncul ya……!?\nMaaf!! Aku salah……
+2016004030380,千雪,"あ、あはは……！
+ちょっと、びっくりしちゃいました……！","Ah, ahaha……!\nsaya sedikit kaget……!"
+0000000000000,プロデューサー,あー……ははは……！　すまんすまん……！,Ah…… hahaha……! Maaf maaf……!
+2016004030390,千雪,"……えっと、正しくはこのページです
+もう一度、始めましょうか……！","……Ehm, yang benar halaman ini\nSekali lagi, ayo mulai……!"
+0000000000000,プロデューサー,"そ、そうだな……！
+じゃあ、気を取り直して……さっそくやっていこう！","I-iya ya……!\nKalau begitu, tenangkan diri…… langsung lakukan yuk!"
+2016004030400,千雪,"は、はいっ
+お願い、いたします……！",Ba-baik\nmohon bantuannya……!
+info,produce_events/201600403.json,,
+Translator,cloverbunz,,

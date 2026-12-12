@@ -1,0 +1,158 @@
+id,name,text,trans
+0000000000000,スタッフ１,"────……断線してるんじゃないか？
+ケーブルを変えてみたら…………────","────...Bukankah kabelnya putus?
+Bagaimana kalau ganti kabelnya............────"
+0000000000000,スタッフ２,"……いや……こっちもダメだ……
+まいったな……────","...Tidak... yang ini juga tidak bisa...
+repot, ya...────"
+3015019010010,甜花,"……
+……スタッフさん、大変そう……","...
+...Staf terlihat kesulitan..."
+3015019010020,千雪,"うん……
+収録、まだ始まりそうにないね……","Iya...
+rekaman sepertinya belum akan dimulai, ya..."
+0000000000000,スタッフ１,"────お待たせしていてすみません……！
+機材の不具合で、今原因を調べているところでして……","────Maaf membuat Anda menunggu...!
+Ada kerusakan peralatan, sekarang kami sedang mencari penyebabnya..."
+3015019010030,千雪,"焦らずで大丈夫ですよ
+私たちは待っているだけなので","Tidak perlu terburu-buru, tidak apa-apa.
+Kami hanya menunggu."
+3015019010040,甜花,"は、はい……！
+お待ちして、ます……！","B-baik...!
+Kami menunggu...!"
+0000000000000,スタッフ１,"そうですか……
+ご迷惑をお掛けして申し訳ございません……","Begitu...
+Maaf sudah merepotkan..."
+0000000000000,スタッフ１,おふたりとも、この後のスケジュールは……,Jadwal kalian berdua setelah ini...
+3015019010050,千雪,今日は、こちらだけです,Hari ini hanya di sini.
+3015019010060,甜花,"ドーナツとか、エッグタルトとか……
+差し入れ、いっぱい……あって……","Donat, egg tart...
+kiriman banyak... ada..."
+3015019010070,甜花,"ココアとかも、あって……
+だから、えと……いっぱい、待てます……！","Cokelat panas juga ada...
+jadi, um... kami bisa menunggu lama...!"
+3015019010080,千雪,"それに、雑誌もあるもんね
+ふふっ、落ち着いちゃう","Lagipula, ada majalah juga, kan?
+Huhu, jadi tenang."
+3015019010090,千雪,"まるで
+小さなブックカフェにいるみたいで","Seperti berada
+di kafe buku kecil."
+3015019010100,甜花,うん……！,Iya...!
+3015019010110,千雪,"ですから、私たちは大丈夫です
+お気遣いなく","Jadi, kami tidak apa-apa.
+Tidak perlu khawatir."
+0000000000000,スタッフ１,"ありがとうございます……
+なるべく早く、再開させますので……────！","Terima kasih...
+Kami akan memulai lagi secepat mungkin...────!"
+3015019010120,甜花,……,......
+3015019010130,千雪,"……甜花ちゃん？
+何か気になる本があったの？","...Tenka-chan?
+Ada buku yang menarik perhatianmu?"
+3015019010140,甜花,ん、えと……,"Mm, um..."
+3015019010150,甜花,"この……
+『緊張を取る本』って、やつ……","Ini...
+yang ""Buku Menghilangkan Ketegangan""..."
+3015019010160,千雪,"緊張を取る……
+収録前に活かせるかもね","Menghilangkan ketegangan...
+Mungkin bisa dimanfaatkan sebelum rekaman."
+3015019010170,甜花,うん……,Iya...
+3015019010180,甜花,"…………
+……ふむふむ……","............
+...Hm, hm..."
+3015019010190,千雪,"『好きな香りを嗅ぐ』
+私、これやってたな","""Mencium aroma kesukaan""
+Saya pernah melakukan ini."
+3015019010200,千雪,"ハーブティーを飲んだり、手首にアロマを付けたり
+本番前の心を落ち着けるのに、すごくよかった","Minum teh herbal, memakai aroma di pergelangan tangan,
+sangat bagus untuk menenangkan hati sebelum tampil."
+3015019010210,甜花,"そっか、だから……千雪さん……
+いい匂い、してた……！","Begitu, jadi...
+Chiyuki-san... wangi...!"
+3015019010220,千雪,"ふふ、最初の頃とか
+特に色々試してたの","Huhu, di awal-awal
+saya mencoba berbagai hal."
+3015019010230,甜花,"……あ、甜花……
+これ、やったこと……ある……","...Ah, Tenka...
+pernah melakukan ini..."
+3015019010240,甜花,『ご褒美を用意する』……！,"""Menyiapkan hadiah""...!"
+3015019010250,千雪,"ふふっ、それ
+頑張ろうって思えて、とっても素敵な方法ね","Huhu, itu cara yang sangat indah
+untuk membuatmu ingin berusaha."
+3015019010260,甜花,"うん……
+緊張して、だめかもって……なった時……","Iya...
+saat Tenka tegang dan merasa tidak bisa..."
+3015019010270,甜花,"プロデューサーさんが……
+用意して、くれて……","Produser-san...
+menyiapkannya..."
+3015019010280,甜花,"ご褒美、あるって思うと……
+頑張れた……！","Saat berpikir ada hadiah...
+Tenka bisa berusaha...!"
+3015019010290,千雪,ご褒美の効果、てきめん♪,Efek hadiah langsung terasa♪
+3015019010300,甜花,にへへ……,Nihehe...
+0000000000000,スタッフ２,"────……どうする……
+もうどうにもならないし、別のブースは空いてないか？","────...Bagaimana ini...
+Sudah tidak bisa apa-apa, apa bilik lain kosong?"
+0000000000000,スタッフ１,"いや、そう思ってさっき確認したんだが
+今日に限ってどこも埋まってて……","Tidak, aku berpikir begitu dan tadi memeriksa,
+tapi khusus hari ini semuanya penuh..."
+0000000000000,スタッフ２,"まいったな……今日中に録っておかないとまずいだろ？
+他のスタジオに連絡を取ってみて……────","Repot, ya... kalau tidak direkam hari ini gawat, kan?
+Coba hubungi studio lain...────"
+0000000000000,スタッフ２,────すみません、お待たせして……！,────Maaf membuat Anda menunggu...!
+0000000000000,スタッフ２,"結論ですが、別のブースで収録することになりました！
+ただ、かなり時間が空いてしまうのですが……","Kesimpulannya, kami akan merekam di bilik lain!
+Hanya saja, waktunya akan cukup kosong..."
+0000000000000,スタッフ２,"拘束時間が長くなってしまうので
+事務所さんの方は問題ないでしょうか……？","Waktu terikatnya jadi lebih lama,
+apakah pihak kantor tidak masalah...?"
+3015019010310,千雪,"おそらく、問題ないと思います
+甜花ちゃんは？","Mungkin tidak masalah, menurut saya.
+Tenka-chan bagaimana?"
+3015019010320,甜花,うん……,Iya...
+3015019010330,千雪,"私の方で事務所に確認しますので
+少々お待ちいただいてもいいでしょうか？","Saya akan memastikan ke kantor,
+boleh menunggu sebentar?"
+0000000000000,スタッフ２,"はい……！
+すみません、お願いします……！","Baik...!
+Maaf, mohon bantuannya...!"
+3015019010340,千雪,"お疲れ様です。現場で問題がありましたので
+連絡しました","Kerja bagus. Ada masalah di lokasi,
+jadi saya menghubungi."
+3015019010350,千雪,"機材トラブルの影響で、収録時間が
+長引いてしまいそうなんです、問題ないですか？","Karena masalah peralatan, waktu rekaman
+sepertinya akan memanjang, apakah tidak masalah?"
+3015019010360,千雪,"……ありがとうございます
+また終了次第、連絡します","...Terima kasih.
+Saya akan menghubungi lagi setelah selesai."
+3015019010370,千雪,"お待たせしました
+問題ないそうです","Maaf menunggu.
+Katanya tidak masalah."
+0000000000000,スタッフ２,"ありがとうございます……！
+助かります……","Terima kasih...!
+Sangat membantu..."
+0000000000000,スタッフ２,"それでは、ブースが空くまで
+お待ちいただくことになりますが……","Kalau begitu, sampai biliknya kosong
+Anda akan menunggu, tapi..."
+0000000000000,スタッフ２,"ここでお待ちいただいてもこちらは問題ありませんが、
+よければ外に出られていても大丈夫ですよ","Menunggu di sini pun tidak masalah bagi kami,
+kalau berkenan keluar juga tidak apa-apa."
+0000000000000,スタッフ２,大体２時間後くらいに戻ってきていただければ,Kembalilah sekitar 2 jam lagi.
+3015019010380,千雪,"お気遣いありがとうございます
+甜花ちゃん、どうしようか？","Terima kasih atas perhatiannya.
+Tenka-chan, bagaimana?"
+3015019010390,甜花,"甜花……落ち着ければ……
+どこでも、いい……","Tenka... kalau bisa tenang...
+di mana saja boleh..."
+3015019010400,千雪,落ち着くところ……,Tempat yang menenangkan...
+3015019010410,甜花,"お菓子と、飲み物……いっぱいあって……
+いっぱい……待てる、とこ……","Ada banyak camilan dan minuman...
+tempat bisa menunggu lama..."
+3015019010411,甜花＆千雪,……ブックカフェ！,...Kafe buku!
+3015019010420,甜花,にへへ……,Nihehe...
+3015019010430,千雪,ふふっ、決まり♪,"Huhu, diputuskan♪"
+3015019010440,千雪,"では
+お言葉に甘えて外出させていただきます","Kalau begitu,
+saya terima tawarannya dan akan keluar."
+0000000000000,スタッフ２,わかりました、お気をつけて！,"Baik, berhati-hatilah!"
+info,produce_events/301501901.json,,
+Translator,kotonekotoP,,

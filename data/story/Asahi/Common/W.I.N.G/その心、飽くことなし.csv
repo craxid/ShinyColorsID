@@ -1,0 +1,146 @@
+id,name,text,trans
+0000000000000,プロデューサー,よし、今日はこんなところにしておこう,"Oke, hari ini sampai sini aja"
+1017001040010,あさひ,"プロデューサーさん、今日もありがとっす！
+お疲れっす！","Produser-san, makasih buat hari ini juga!
+Kerja bagus!"
+0000000000000,プロデューサー,ああ、お疲れ様,"Iya, kerja bagus"
+0000000000000,プロデューサー,"（あれ以降、ステップにこだわりすぎて
+無理をすることもなくなったみたいだな……）","(Sejak waktu itu, kayaknya dia nggak lagi memaksakan diri
+karena terlalu terpaku langkah ya……)"
+0000000000000,プロデューサー,よし、俺は残りの仕事を片付けるか,"Oke, aku bereskan sisa kerjaan deh"
+0000000000000,プロデューサー,"もうこんな時間か……
+最後に戸締りを確認して……と","Sudah jam segini ya……
+Terakhir cek kunci pintu…… Nah"
+0000000000000,プロデューサー,あれ？　倉庫の明りが……,Lho? Lampu gudangnya……
+0000000000000,プロデューサー,誰かいるのか……？,Ada orang ya……?
+1017001040020,あさひ,"あ、プロデューサーさん！
+お疲れさまっす！","Oh, Produser-san!
+Kerja bagus!"
+0000000000000,プロデューサー,"あさひ！　帰ったんじゃなかったのか！
+……何してるんだ？","Asahi! Bukannya kamu sudah pulang!
+……Kamu ngapain?"
+1017001040030,あさひ,"今は発声の本を読んでたっす！
+前の映像のヒント、あるんじゃないかと思って！","Sekarang aku lagi baca buku vokal!
+Kupikir mungkin ada petunjuk buat video sebelumnya!"
+0000000000000,プロデューサー,"いや、そうじゃなくてだな
+あまり無理しちゃダメだって、何回も言ってるだろ？","Nggak, bukan itu maksudku.
+Jangan terlalu memaksakan diri, sudah kubilang berkali-kali kan?"
+0000000000000,プロデューサー,……もしかして、ずっとこの調子なのか？,……Jangan-jangan dari tadi kamu kayak gini terus ya?
+1017001040040,あさひ,そっす！　でもなんでそんなこと聞くんすか？,Iya! Tapi kenapa tanya gitu?
+1017001040050,あさひ,"あ、レッスンのあとにライブに行ったりもしてるっす！
+やっぱ生で見ると色んなことが見えるんすよね！","Oh, habis les aku juga pergi ke live lho!
+Memang kalau lihat langsung banyak hal yang kelihatan ya!"
+0000000000000,プロデューサー,"──あさひ……確かにあさひの探求心とか
+貪欲な姿勢は俺も頼もしいと思う","──Asahi…… Memang rasa ingin tahu dan
+sikap rakus Asahi menurutku juga meyakinkan"
+0000000000000,プロデューサー,"でもな……それ以前にこういう無理が重なって
+あさひが体を壊しちゃったら、どうしようもないんだぞ","Tapi ya…… Sebelum itu, kalau pemaksaan kayak gini menumpuk
+dan badan Asahi rusak, nggak ada gunanya lho"
+1017001040060,あさひ,……ごめんなさいっす,……Maaf ya
+0000000000000,プロデューサー,わかってくれたか、ありがとな、あさひ,"Kamu paham ya, makasih, Asahi"
+0000000000000,プロデューサー,"前も言ったが、あさひはまだアイドルになったばかりなんだ
+だから、焦らずゆっくりと──","Sudah kubilang sebelumnya, Asahi baru aja jadi idol.
+Makanya jangan buru-buru, pelan-pelan aja──"
+1017001040070,あさひ,それはいやっす！,Itu aku nggak mau!
+0000000000000,プロデューサー,あさひ……？,Asahi……?
+1017001040080,あさひ,"頭から離れてくれないんっすよ！
+あの輝きとかドキドキが……","Nggak mau hilang dari kepalaku!
+Kilau dan debar itu……"
+1017001040090,あさひ,"絶対ああなりたいって、
+わたしもなんでかわかんないっすけど……","Aku mau pasti jadi kayak gitu,
+aku juga nggak tahu kenapa sih, tapi……"
+1017001040100,あさひ,"とにかくあの気持ちを確かめないと
+納得いかないっす！","Pokoknya kalau nggak memastikan perasaan itu,
+aku nggak puas!"
+1017001040110,あさひ,"プロデューサーさんが
+心配してくれるのは嬉しいっすけど……","Produser-san khawatir
+itu bikin aku senang sih, tapi……"
+1017001040120,あさひ,"でも……それでも、じっとしてらんないっす！
+わたしは、もっと……！","Tapi…… Walau begitu, aku nggak bisa diam aja!
+Aku mau lebih……!"
+0000000000000,プロデューサー,あさひ……,Asahi……
+select,,わかった,Siap
+select,,"それでも
+無理はダメだ","Walau begitu
+jangan memaksakan
+diri ya"
+select,,少し動いてみてくれるか,"Bisa coba
+bergerak sedikit
+nggak?"
+0000000000000,プロデューサー,わかった,Siap
+0000000000000,プロデューサー,"あさひの想い、しっかりと受け止めた
+明日、しっかり話し合おう","Perasaan Asahi sudah kuterima baik-baik.
+Besok ayo bicarakan baik-baik ya"
+1017001040130,あさひ,……どゆことっすか？,……Maksudnya gimana?
+0000000000000,プロデューサー,無理をしすぎないラインは引かせてもらうけど,"Batas biar nggak terlalu memaksakan diri bakal kutarik sih, tapi"
+0000000000000,プロデューサー,"あさひのやりたいことを
+最大限やれるスケジュールを組むんだ","Aku bakal susun jadwal biar hal yang Asahi mau lakukan
+bisa dilakukan semaksimal mungkin"
+1017001040140,あさひ,"！　あはは、さすがっす、プロデューサーさん！
+明日からもレッスンレッスン、っすね～！","! Ahaha, memang hebat, Produser-san!
+Mulai besok juga les, les ya~!"
+0000000000000,プロデューサー,"いや、たまには休息も必要だ
+毎日こんな調子じゃ、体を壊してしまう","Nggak, kadang istirahat juga perlu.
+Kalau setiap hari kayak gini, badanmu bakal rusak"
+0000000000000,プロデューサー,"けど、これまでよりは色々できるようにする
+……何度も言うが、無理はするなよ。約束だ","Tapi aku bikin kamu bisa lakukan macam-macam lebih dari sebelumnya.
+……Sudah kubilang berkali-kali, jangan memaksakan diri ya. Janji"
+1017001040150,あさひ,"はい、約束っす～！
+これでもーっと色々研究できるっすね！","Siap, janji~!
+Dengan ini aku bisa meneliti macam-macam lebih banyak ya!"
+1017001040160,あさひ,ワクワクが止まんないっすね、プロデューサーさん！,"Deg-degannya nggak berhenti ya, Produser-san!"
+0000000000000,off,off,off
+0000000000000,プロデューサー,それでも無理はダメだ,Walau begitu jangan memaksakan diri ya
+1017001040170,あさひ,"え、なんでっすか？
+わたし、早く上手くなりたいっす！","Eh, kenapa?
+Aku mau cepat jago lho!"
+0000000000000,プロデューサー,"もちろん、その熱意は嬉しいぞ
+アイドルとして大切な考え方の１つだとも思う","Tentu semangat itu bikin aku senang.
+Menurutku itu juga salah satu cara pikir penting sebagai idol"
+0000000000000,プロデューサー,"だけど、さっきも話したように
+あさひが無理をして倒れたら、みんなが悲しむことになる","Tapi kayak yang tadi kubicarakan,
+kalau Asahi memaksakan diri dan tumbang, semua orang bakal sedih"
+0000000000000,プロデューサー,"あさひが目指してるのは
+ファンを悲しませるようなアイドルなのか？","Yang Asahi tuju itu
+idol yang bikin penggemar sedih ya?"
+1017001040180,あさひ,"それは……違うっす！
+そんなの全然楽しくないっす！","Itu…… Bukan!
+Yang kayak gitu sama sekali nggak seru!"
+0000000000000,プロデューサー,"だったら、やりすぎはダメだ　
+な？","Kalau gitu jangan berlebihan ya.
+Ya?"
+0000000000000,プロデューサー,"それに、あさひの代わりは誰にも務まらないんだ
+だから、もっと自分を大事にしてくれ","Terus, pengganti Asahi nggak ada yang bisa.
+Makanya lebih sayangi dirimu ya"
+1017001040190,あさひ,……プロデューサーさん,……Produser-san
+1017001040200,あさひ,"わたし、誓うっす！
+もう絶対無理しないって！","Aku bersumpah!
+Aku nggak bakal memaksakan diri lagi!"
+0000000000000,off,off,off
+0000000000000,プロデューサー,少し動いてみてくれるか,Bisa coba bergerak sedikit nggak?
+1017001040210,あさひ,"へ？
+こんな感じっすか？","He?
+Kayak gini ya?"
+0000000000000,プロデューサー,あさひ、何か違和感を覚えないか？,"Asahi, kamu nggak merasa ada yang aneh?"
+1017001040220,あさひ,違和感……っすか？,Aneh…… ya?
+0000000000000,プロデューサー,少しだが、いつもよりキレが悪く見える,"Sedikit sih, ketajamanmu kelihatan lebih buruk dari biasanya"
+1017001040230,あさひ,"……そっすね
+プロデューサーさんが言うなら、きっとそうっす","……Iya ya.
+Kalau Produser-san bilang gitu, pasti gitu deh"
+0000000000000,プロデューサー,"ああ。そのステップをずっと見てきた
+俺が言うんだから、間違いない","Iya. Aku yang selama ini lihat langkah itu
+yang bilang, jadi nggak salah"
+0000000000000,プロデューサー,"いいか、あさひ。根を詰めて頑張りすぎると
+かえって明日に疲れが残るってこともあるんだぞ","Dengar ya, Asahi. Kalau terlalu memaksakan semangat,
+malah bisa bikin capeknya tersisa besok lho"
+0000000000000,プロデューサー,"早く成長したいなら、しっかり休みもとるべきだ
+急がば回れ、なんて言ったりもするだろ？","Kalau mau cepat tumbuh, istirahat juga harus diambil baik-baik.
+Ada pepatah kalau buru-buru malah memutar kan?"
+1017001040240,あさひ,ふんふん、自分の体のことも気を遣わなきゃならないんすね,"Hmm-hmm, badan sendiri juga harus diperhatikan ya"
+0000000000000,プロデューサー,"ああ、万全なコンディションでこそ
+しっかりとしたパフォーマンスができるんだ","Iya, cuma dengan kondisi sempurna
+penampilan yang mantap bisa dilakukan"
+1017001040250,あさひ,わかったっす！　プロデューサーさん！　ありがとっす！,Siap! Produser-san! Makasih!
+0000000000000,off,off,off
+info,produce_events/101700104.json,,
+Translator,Autumn Cloud/Cheez,,

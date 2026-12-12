@@ -1,0 +1,23 @@
+id,name,text,trans
+0000000000000,プロデューサー,やったな、甘奈……！,"Kamu berhasil, Amana……!"
+6014003050010,甘奈,──……やった……？,──……Berhasil……?
+0000000000000,プロデューサー,ああ……！,Iya...!
+6014003050020,甘奈,"……そっか……！
+うん……甘奈……やった──……！！","……Begitu……!
+Iya…… Amana…… berhasil──……!!"
+6014003050030,甘奈,"甘奈、やったよ……！
+プロデューサーさん……！","Amana berhasil……!
+Produser-san……!"
+0000000000000,プロデューサー,"確かに見てた
+おめでとう……！","Aku benar-benar melihatnya.
+Selamat……!"
+6014003050040,甘奈,ありがとう──！,Terima kasih──!
+6014003050050,甘奈,"……うん。甘奈、大丈夫
+このまま、頑張れる──","……Iya. Amana baik-baik saja.
+Begini terus, aku bisa berusaha──"
+6014003050060,甘奈,──絶対、決勝でも頑張ってみせるから,──Aku pasti akan berusaha juga di final.
+6014003050070,甘奈,"ついてきて……！
+ね……！？","Ikutlah bersamaku……!
+Ya……!?"
+info,produce_events/601400305.json,,
+Translator,Yuzukicchi,,

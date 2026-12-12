@@ -1,0 +1,64 @@
+id,name,text,trans
+0000000000000,プロデューサー,……荷物はこれで全部かな,……Barang bawaan ini semua ya
+2016008030010,千雪,はい、ありがとうございます,"Baik, terima kasih"
+0000000000000,プロデューサー,"撮影の後は俺も近くの部屋に泊まってるから、
+何かあったら呼んでくれ","Setelah pemotretan aku juga menginap di kamar dekat,\nkalau ada apa-apa panggil ya"
+2016008030020,千雪,はい,Baik
+0000000000000,プロデューサー,"メイクさんにも手伝ってもらって、
+日焼け対策は入念にな！","Minta bantuan makeup juga,\npersiapan anti sengatan matahari dengan teliti ya!"
+2016008030030,千雪,はい,Baik
+0000000000000,プロデューサー,"他には……確認しておきたいこととか、
+言っておきたいことはないか？","Selain itu…… hal yang ingin dicek,\nhal yang ingin dikatakan tidak ada?"
+2016008030040,千雪,……はい,……Baik
+2016008030050,千雪,（……もしも夕日が綺麗だったら）,(……Kalau matahari terbenam indah)
+0000000000000,カメラマン,"──桑山さん、表情が少し硬いね
+緊張してる？","──Kuwayama-san, ekspresinya sedikit kaku ya\nGugup?"
+2016008030060,千雪,……あ、いえ……,"……Ah, tidak……"
+2016008030070,千雪,"そんなことは……
+ないんですけど……！",Bukan begitu……\nsi……!
+2016008030080,千雪,"──すみません、気を付けるので
+もう一度お願いします……！","──Maaf, saya akan berhati-hati\ntolong sekali lagi……!"
+0000000000000,プロデューサー,──撮影お疲れ様、千雪,"──Pemotretan kerja bagus, Chiyuki"
+0000000000000,プロデューサー,"後半はどんどん表情も柔らかくなっていったし、
+いい撮影だったと思うよ","Di paruh kedua ekspresi makin lembut,\npemotretan yang bagus menurutku"
+2016008030090,千雪,"そうでしょうか……！
+……でしたら、よかったです","Begitu ya……!\n……Kalau begitu, syukurlah"
+2016008030100,千雪,…………,…………
+2016008030110,千雪,"（伝えられずに飲み込んだ言葉に、
+意味はあるのかな）",(Apa kata yang ditelan tanpa tersampaikan\nada artinya ya)
+2016008030120,千雪,"（飲み込んで混ざり合えば、
+きっとなくなってしまうのに）",(Kalau ditelan dan tercampur\npasti akan hilang sih)
+2016008030130,千雪,──……本当は,──……Sebenarnya
+2016008030140,千雪,『次の撮影、緊張してしまって……』,"'Pemotretan berikutnya, saya gugup……'"
+2016008030150,千雪,"『プロデューサーさん
+緊張をほぐす方法って、ご存知ですか？』",'Produser-san\napakah Anda tahu cara meredakan kegugupan?'
+2016008030160,千雪,……なんて,……Begitu
+2016008030170,千雪,"…………
+──ううん、だめだめ","…………\n──Tidak, tidak boleh tidak boleh"
+2016008030180,千雪,しっかりしなくちゃ……！,Saya harus kuat……!
+0000000000000,プロデューサー,──千雪？,──Chiyuki?
+2016008030190,千雪,"えっ
+プ、プロデューサーさん……！",Eh\nPr-Produser-san……!
+0000000000000,プロデューサー,"どうしたんだ……？
+撮影の後、部屋に戻ってないのか？","Ada apa……?\nSetelah pemotretan, kamu tidak kembali ke kamar?"
+2016008030200,千雪,"あ、はい……！
+もうすぐ夕暮れ時かなって思ったので","Ah, iya……!\nSaya pikir sebentar lagi senja"
+2016008030210,千雪,"せっかくですし
+日が沈むのを見てからにしようかなと……",Mumpung di sini\nsaya pikir setelah melihat matahari terbenam saja……
+0000000000000,プロデューサー,"そうか
+冷えてきたから、風邪を引かないよう気を付けてくれよ","Begitu ya\nSudah dingin, hati-hati jangan masuk angin ya"
+2016008030220,千雪,"……はい
+ありがとうございます",……Baik\nterima kasih
+2016008030230,千雪,"……プロデューサーさんも、
+海を見に来られたんですか？",……Produser-san juga\ndatang melihat laut ya?
+0000000000000,プロデューサー,"ああ
+こういう時じゃなきゃ、見られる機会もないからさ","Iya\nKalau bukan saat seperti ini, tidak ada kesempatan melihat sih"
+2016008030240,千雪,……そうなんですね,……Begitu ya
+0000000000000,プロデューサー,……夕日、綺麗だなあ,……Matahari terbenam indah ya
+2016008030250,千雪,……もしも夕日が綺麗だったら──,……Kalau matahari terbenam indah──
+2016008030260,千雪,──緊張……,──Kegugupan……
+0000000000000,プロデューサー,……？,……?
+2016008030270,千雪,"緊張を、ほぐす方法……！
+──って、ご存知、ですか……？","Cara meredakan kegugupan……!\n──Eh, apakah Anda tahu……?"
+info,produce_events/201600803.json,,
+Translator,cloverbunz,,

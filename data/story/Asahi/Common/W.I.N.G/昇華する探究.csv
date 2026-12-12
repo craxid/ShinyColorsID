@@ -1,0 +1,141 @@
+id,name,text,trans
+0000000000000,プロデューサー,"あさひ、いよいよだな
+何か不安なこととか、ないか？","Asahi, akhirnya ya.
+Ada yang bikin kamu cemas nggak?"
+1017001050010,あさひ,ないっす！,Nggak ada!
+0000000000000,プロデューサー,そうやって言い切ってくれると、頼もしい限りだ,"Kalau kamu bisa bilang tegas gitu, meyakinkan banget"
+1017001050020,あさひ,"だって、プロデューサーさん
+わたしのお願い、叶えてくれたっす！","Soalnya Produser-san
+sudah wujudkan permintaanku!"
+0000000000000,プロデューサー,"約束したからな、当然のことだよ
+……まぁ、ちょっと負荷は高かったかもしれないが……","Soalnya aku sudah janji, itu wajar kok.
+……Yah, bebannya mungkin agak tinggi sih, tapi……"
+1017001050030,あさひ,"そのおかげで、思いっきり楽しめそうっす！
+わたしの、初めてのステージ……","Berkat itu aku kayaknya bisa menikmati sepuasnya!
+Panggung pertamaku……"
+1017001050040,あさひ,さて、そろそろっすよね！,"Nah, sebentar lagi ya!"
+0000000000000,プロデューサー,ああ、そうだな、ここで見守って──,"Iya, iya, aku awasi di sini──"
+1017001050050,あさひ,……,……
+0000000000000,プロデューサー,（集中しているんだな……）,(Dia lagi konsentrasi ya……)
+1017001050060,あさひ,……プロデューサーさん,……Produser-san
+0000000000000,プロデューサー,"ん？
+どうかしたか？","Hm?
+Ada apa?"
+1017001050070,あさひ,今、不思議な気持ちっす,Sekarang perasaanku aneh
+1017001050080,あさひ,"空を飛んでるみたいで……でも全然不安じゃなくて
+ドキドキしてて……でも落ち着いてて","Kayak terbang di langit…… Tapi sama sekali nggak cemas,
+jantungku berdebar…… Tapi aku tenang"
+1017001050090,あさひ,……とにかくわたし、早くステージに立ちたいっす,……Pokoknya aku mau cepat naik panggung
+0000000000000,プロデューサー,その気持ち、全てステージにぶつけてこい！,"Perasaan itu, tumpahkan semuanya ke panggung!"
+1017001050100,あさひ,はいっす！,Siap!
+1017001050110,あさひ,"みんな～、今日はありがとっす！
+わたしも会えて嬉しいっすよ～","Semuanya~, makasih buat hari ini!
+Aku juga senang bisa ketemu kalian lho~"
+1017001050120,あさひ,"すっごい盛り上がってるっすね～！
+じゃあ、そろそろ次の曲行くっすよ～！","Heboh banget ya~!
+Kalau gitu sebentar lagi lanjut lagu berikutnya ya~!"
+1017001050130,あさひ,……,……
+1017001050140,あさひ,──っ！,──!
+0000000000000,プロデューサー,"（あさひのこだわりがしっかりと見て取れる
+一分の隙も無い完成度だ）","(Ketekunan Asahi kelihatan jelas.
+Kesempurnaan tanpa celah sedikit pun)"
+0000000000000,プロデューサー,"（それにしても、あさひがパフォーマンスを始めると
+会場の空気まで変わったかのようになる）","(Tapi pas Asahi mulai tampil,
+udara venue kayak berubah ya)"
+0000000000000,プロデューサー,"（引き込まれているのもあるんだろうけど
+何か特別なものを感じる……これは一体……）","(Penontonnya tertarik sih,
+tapi aku merasa sesuatu yang istimewa…… Ini apa ya……)"
+1017001050150,あさひ,……,……
+0000000000000,プロデューサー,あさひ、お疲れ様！　すごい完成度だったぞ,"Asahi, kerja bagus! Kesempurnaannya hebat lho"
+1017001050160,あさひ,……,……
+0000000000000,プロデューサー,……あさひ、どうした、大丈夫か？,"……Asahi, ada apa, kamu nggak apa-apa?"
+1017001050170,あさひ,……,……
+0000000000000,プロデューサー,あさひ！,Asahi!
+1017001050180,あさひ,"！　あ、プロデューサーさんお疲れさまっす！　
+わたし、どうだったっすか？","! Oh, Produser-san kerja bagus!
+Aku gimana?"
+0000000000000,プロデューサー,"ああ、最高のステージだったよ！
+それより、ぼーっとしてどうしたんだ？","Iya, panggung terbaik lho!
+Ngomong-ngomong, kamu melamun ada apa?"
+1017001050190,あさひ,？　なんのことっすか？,? Maksudnya apa?
+0000000000000,プロデューサー,（気づいていない……のか？）,(Dia nggak sadar…… ya?)
+1017001050200,あさひ,"それよりもプロデューサーさん！
+わたし、ようやくやりたいことができた感じがするっす！","Daripada itu Produser-san!
+Aku merasa akhirnya bisa lakukan hal yang mau kulakukan!"
+select,,"見ていて
+伝わってきた","Pas lihat,
+rasanya tersampaikan"
+select,,"目的が達成できて
+よかったな","Syukurlah tujuanmu
+tercapai ya"
+select,,"怖いくらい
+良かったよ","Bagusnya sampai
+seram lho"
+0000000000000,,"★選択肢①【見ていて
+伝わってきた】",★Pilihan ①
+0000000000000,プロデューサー,見ていて伝わってきた,Pas lihat rasanya tersampaikan
+0000000000000,プロデューサー,"間違いなく、あさひにしかできないライブだった
+これがあさひなんだって、みんな感じたんじゃないかな","Nggak salah lagi, itu live yang cuma bisa dilakukan Asahi.
+Semua orang pasti merasa ‘ini Asahi’ kan"
+1017001050210,あさひ,"それ、すごいっす！
+わたしだけにしかできないライブ……","Itu hebat!
+Live yang cuma bisa kulakukan……"
+0000000000000,プロデューサー,"ああ、そうだ
+他の人にはできない、あさひだけの表現だ","Iya, iya.
+Orang lain nggak bisa, itu ekspresi khusus Asahi"
+1017001050220,あさひ,"なんか……なんか、言葉にできないっすけど嬉しいっす！
+わたしのことが、誰かに伝わるって……","Entah kenapa…… Entah kenapa, nggak bisa diungkapkan pakai kata tapi aku senang!
+Soal diriku tersampaikan ke seseorang……"
+0000000000000,プロデューサー,そうか！　なら、これからもみんなに伝えていかないとだな,Gitu ya! Kalau gitu mulai sekarang harus sampaikan ke semua orang ya
+1017001050230,あさひ,はいっす！,Siap!
+1017001050240,あさひ,……でもなんでだろう,……Tapi kenapa ya
+0000000000000,プロデューサー,？,?
+1017001050250,あさひ,わたしにとって、アイドルって……,"Buatku, idol itu……"
+0000000000000,off,off,off
+0000000000000,,"★選択肢②【目的が達成できて
+よかったな】",★Pilihan ②
+0000000000000,プロデューサー,そうか。目的が達成できてよかったな,Gitu ya. Syukurlah tujuanmu tercapai ya
+1017001050260,あさひ,はいっす！,Siap!
+1017001050270,あさひ,プロデューサーさんがいてくれたからっすよ！,Karena ada Produser-san lho!
+0000000000000,プロデューサー,"いや、俺はただサポートしただけだ
+これはあさひの力だぞ","Nggak, aku cuma mendukung aja.
+Ini kekuatan Asahi lho"
+1017001050280,あさひ,そっすかね？,Gitu ya?
+0000000000000,プロデューサー,"ああ、そうだ、あさひの強いこだわりが
+ここまでのパフォーマンスを作り出したんだ","Iya, iya, ketekunan kuat Asahi
+yang bikin penampilan sampai sejauh ini"
+1017001050290,あさひ,うーん……,Hmm……
+1017001050300,あさひ,"やっぱりプロデューサーさんのおかげっすよ！
+だとしたら！","Memang berkat Produser-san lho!
+Kalau gitu!"
+1017001050310,あさひ,"助けがなかったら、きっとダメだったっす！
+そう思えるんすよね","Kalau nggak ada bantuan, pasti gagal!
+Aku bisa mikir gitu lho"
+0000000000000,off,off,off
+0000000000000,,"★選択肢③【怖いくらい
+良かったよ】",★Pilihan ③
+0000000000000,プロデューサー,怖いくらい良かったよ,Bagusnya sampai seram lho
+1017001050320,あさひ,？　怖い、っすか？,? Seram ya?
+1017001050330,あさひ,それってよくないことっすよね？,Itu hal yang nggak bagus kan?
+0000000000000,プロデューサー,"いや、そうじゃない
+怖いってことはそれだけ引き込まれたってことだよ","Nggak, bukan gitu.
+Seram itu artinya aku tertarik sejauh itu lho"
+0000000000000,プロデューサー,"あさひがパフォーマンスを始めた瞬間
+客席が静かになったの、気付かなかったか？","Pas Asahi mulai tampil,
+tempat penonton jadi sunyi, kamu nggak sadar?"
+1017001050340,あさひ,"そうだったんすか？
+わたし、パフォーマンスのことあんまり覚えてなくて","Gitu ya?
+Aku nggak terlalu ingat penampilannya"
+0000000000000,プロデューサー,それだけ集中してたってことなんだな,Itu artinya kamu konsentrasi sejauh itu ya
+1017001050350,あさひ,"なんか、ふわーって気持ちになって
+気付いたら体が動いてて……","Entah kenapa perasaanku melayang,
+pas sadar badanku bergerak……"
+1017001050360,あさひ,なんて言ったらいいんすかね……難しいっす！,Aku harus bilang gimana ya…… Susah!
+1017001050370,あさひ,"でも、とにかく今までで一番楽しかったっす！
+まだまだステージに立ちたいっすよ！","Tapi pokoknya itu paling seru selama ini!
+Aku masih mau naik panggung lho!"
+0000000000000,プロデューサー,あさひなら立てるさ、望むだけ、何度でもな,"Kalau Asahi bisa naik kok, sebanyak yang kamu mau, berkali-kali pun"
+1017001050380,あさひ,……はいっす！,……Siap!
+0000000000000,off,off,off
+info,produce_events/101700105.json,,
+Translator,Autumn Cloud,,

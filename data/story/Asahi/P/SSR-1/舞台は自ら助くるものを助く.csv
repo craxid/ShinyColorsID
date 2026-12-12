@@ -1,0 +1,116 @@
+id,name,text,trans
+2017004040010,あさひ,うーん……,Hmm……
+0000000000000,プロデューサー,"あさひ、イベントの前半戦、お疲れ様！
+いい出来だったぞ","Asahi, kerja bagus paruh pertama eventnya!
+Hasilnya bagus lho"
+0000000000000,プロデューサー,この調子で後半も──,Dengan laju ini paruh keduanya juga──
+2017004040020,あさひ,──今日のステージは……何が……,──Panggung hari ini…… Apa yang……
+0000000000000,プロデューサー,……何か気になっているみたいだな,……Kayaknya ada yang mengganjal ya
+2017004040030,あさひ,考えても考えても答えが出ないんすよ,"Walau kupikir terus, jawabannya nggak keluar lho"
+2017004040040,あさひ,"いつも違うんす
+ステージで感じる楽しさが","Selalu beda lho.
+Rasa seru yang kurasakan di panggung"
+0000000000000,プロデューサー,楽しさの違い……か,Perbedaan rasa serunya…… ya
+select,,"あさひにとって
+大事なことだな","Buat Asahi
+itu hal penting ya"
+select,,"まずは後半戦を
+楽しもう","Pertama ayo nikmati
+paruh keduanya"
+select,,"どういうふうに
+違うと感じるんだ","Bedanya terasa
+kayak gimana?"
+2017004040050,あさひ,大事なこと……,Hal penting……
+0000000000000,プロデューサー,"ああ、あさひはいつも楽しいことを探しているだろ
+だからこそ、きっと今回もそれが気になるんだと思う","Iya, Asahi selalu mencari hal seru kan?
+Makanya pasti kali ini juga itu yang mengganjal menurutku"
+2017004040060,あさひ,そうっす！　そうなんすよ！,Iya! Iya lho!
+0000000000000,あさひ,なのに、なんで答えが出ないんすかね……,"Padahal gitu, kenapa jawabannya nggak keluar ya……"
+0000000000000,プロデューサー,これはあくまで俺の意見でしかないんだけどな,"Ini cuma pendapatku aja sih, tapi ya"
+0000000000000,プロデューサー,"あさひの中には、生まれたばかりの
+色んな気持ちがあると思うんだ","Di dalam Asahi menurutku ada macam-macam
+perasaan yang baru lahir"
+0000000000000,プロデューサー,"だから、まだその気持ちを言い表す言葉が
+見つからないんじゃないかな","Makanya kata buat mengungkapkan perasaan itu
+belum ketemu ya"
+2017004040070,あさひ,"生まれたばかりの気持ち……
+だから……言葉にできない……","Perasaan yang baru lahir……
+Makanya…… Nggak bisa diungkapkan pakai kata……"
+2017004040080,あさひ,じゃあ、まだ答えはわからない……？,Kalau gitu jawabannya masih nggak tahu……?
+0000000000000,プロデューサー,"焦ることはないよ
+ゆっくりと表現できるようになるのを待とう","Nggak usah buru-buru kok.
+Ayo tunggu pelan-pelan sampai bisa diungkapkan ya"
+0000000000000,プロデューサー,"あさひがアイドルを続けていれば、
+いつか自然に答えが出るよ","Kalau Asahi terus jadi idol,
+suatu hari jawabannya bakal keluar alami lho"
+2017004040090,あさひ,けど、それで答えがわかるんすか？,Tapi dengan itu jawabannya bisa tahu ya?
+0000000000000,プロデューサー,わかるかもしれ──,Mungkin bisa pah──
+2017004040100,あさひ,──やったっす！　早く後半、始まらないっすかねぇ,──Yay! Paruh keduanya nggak cepat mulai ya
+0000000000000,プロデューサー,"まぁまぁ、まだ話は終わってないから
+ちょっと待ってくれって","Sabar, sabar, ceritanya belum selesai soalnya,
+tunggu sebentar dong"
+2017004040110,あさひ,？,?
+0000000000000,プロデューサー,"わかるかもしれないし、
+ずっとわからないかもしれない","Mungkin bisa paham,
+dan mungkin selamanya nggak paham"
+0000000000000,プロデューサー,そう言いたかったんだよ,Itu yang mau kubilang lho
+2017004040120,あさひ,わからないかもしれないんすか……,Mungkin nggak paham ya……
+0000000000000,プロデューサー,"ああ
+……けどな、それは全部あさひ次第だよ","Iya.
+……Tapi ya, itu semuanya tergantung Asahi lho"
+2017004040130,あさひ,わたし次第……,Tergantung aku……
+0000000000000,プロデューサー,"そうだ。ひとつひとつ
+目の前のことにあさひが全力で取り組むこと","Iya. Satu per satu
+Asahi hadapi hal di depan mata dengan sekuat tenaga"
+0000000000000,プロデューサー,それが、きっと一番の近道だよ,Itu pasti jalan pintas terbaik lho
+2017004040140,あさひ,……,……
+2017004040150,あさひ,"そっすね！
+今はとにかく全力で取り組んでくるっす！","Iya ya!
+Sekarang pokoknya aku hadapi dengan sekuat tenaga ya!"
+2017004040160,あさひ,"どういうふうに……っすか
+うーん……","Kayak gimana…… ya.
+Hmm……"
+2017004040170,あさひ,……,……
+0000000000000,プロデューサー,"（聞き方が悪かったかな……
+ちょっと質問を変えてみよう……）","(Cara tanyaku buruk ya……
+Coba ganti pertanyaannya sedikit deh……)"
+0000000000000,プロデューサー,"それじゃあ、今までで一番印象に残っているのは
+どのステージだ？","Kalau gitu panggung yang paling berkesan selama ini
+yang mana?"
+2017004040180,あさひ,この前のイベントっす！,Event tempo hari!
+0000000000000,プロデューサー,それはなんでだと思う？,Menurutmu kenapa itu?
+2017004040190,あさひ,"こうしたいっていうのがどんどん浮かんできて
+止まらなかったっす！","Hal yang mau kulakukan kayak gini terus muncul
+dan nggak berhenti!"
+0000000000000,プロデューサー,"ありがとう
+じゃあ、他にパッと思い浮かぶのはあるか？","Makasih.
+Kalau gitu ada lagi yang langsung kepikiran nggak?"
+2017004040200,あさひ,……先月のミニライブっすかね……,……Mini live bulan lalu ya……
+2017004040210,あさひ,"反応がよかったんすよ
+お客さん、近かったんで","Reaksinya bagus lho.
+Penontonnya dekat soalnya"
+2017004040220,あさひ,だから、やりたいことをやってみたんす,Makanya aku coba lakukan hal yang mau kulakukan
+2017004040230,あさひ,そしたら、もっと盛り上がったっす！,Terus makin heboh lho!
+0000000000000,プロデューサー,なるほどな……,Gitu ya……
+0000000000000,プロデューサー,"あさひの楽しさは、もしかしたら『気付き』
+に根付いているのかもな","Rasa seru Asahi mungkin berakar di ‘kesadaran’
+ya"
+0000000000000,プロデューサー,"そこから『次はこうしたい！』っていう
+気持ちが生まれてくるからどんどん新しいことをしたくなる","Dari situ perasaan ‘berikutnya mau kayak gini!’
+lahir, jadi makin mau lakukan hal baru"
+0000000000000,プロデューサー,それが要因のひとつになってるんじゃないかな,Itu salah satu faktornya ya
+2017004040240,あさひ,気付き……,Kesadaran……
+0000000000000,プロデューサー,"もちろん、それだけじゃないとは思うし
+あくまで推測だから","Tentu menurutku bukan cuma itu,
+dan ini cuma dugaan soalnya"
+0000000000000,プロデューサー,"あさひにとって納得いく答えかはわからない
+だから、ここから先は自分と向き合ってみてほしい","Aku nggak tahu itu jawaban yang memuaskan buat Asahi atau nggak.
+Makanya mulai sini coba hadapi dirimu sendiri ya"
+2017004040250,あさひ,"……プロデューサーさん
+ありがとっす！","……Produser-san,
+makasih!"
+2017004040260,あさひ,"もしかしたら、これで何かわかるかもっす！
+今日のイベントの後、色々考えてみるっすよ！","Mungkin dengan ini aku bisa paham sesuatu!
+Habis event hari ini aku coba pikirkan macam-macam ya!"
+info,produce_events/201700404.json,,
+Translator,Autumn Cloud,,

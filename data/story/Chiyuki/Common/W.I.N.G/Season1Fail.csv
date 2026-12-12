@@ -1,0 +1,33 @@
+id,name,text,trans
+7902001020010,社長,"結果は聞いた
+……ここまでだったようだな",Saya dengar hasilnya\n……Sepertinya sampai di sini ya
+0000000000000,プロデューサー,……はい。目標には、届きませんでした,"……Baik. Targetnya, tidak tercapai"
+7901001020010,はづき,"『W.I.N.G.』はあらゆるアイドルが
+憧れるステージですからね",'W.I.N.G.' adalah panggung yang diimpikan\nsemua idol
+7901001020020,はづき,"道はとっても険しかった、
+ということなのでしょう……","Jalannya sangat terjal,\nbegitu rupanya……"
+0000000000000,プロデューサー,結果を出せず、申し訳ありませんでした……,Maaf saya tidak bisa memberi hasil……
+7902001020020,社長,"……私たちに謝っている場合じゃない
+彼女が、お前を待っているだろう？","……Ini bukan saatnya minta maaf ke kami\nDia menunggumu, kan?"
+7902001020030,社長,つらいだろうが、これもプロデューサーの仕事だ,"Pasti berat, tapi ini juga pekerjaan produser"
+0000000000000,プロデューサー,……行ってきます,……Saya pergi dulu
+0000000000000,プロデューサー,"すまない、千雪……
+一次審査、通過出来なかった……","Maaf, Chiyuki……\nseleksi pertama, tidak bisa lolos……"
+7016001020010,千雪,"……そうですか
+頑張ろうと決めたのが、遅かったのかもしれません……",……Begitu ya\nMungkin keputusan saya untuk berusaha terlambat……
+7016001020020,千雪,"大丈夫ですよ
+私、そんなにショックじゃないんです",Tidak apa-apa kok\nSaya tidak terlalu terkejut
+0000000000000,プロデューサー,千雪……？,Chiyuki……?
+7016001020030,千雪,"雑貨のお仕事も、アイドルのお仕事も、
+どっちもすごく楽しくて……","Pekerjaan pernak-pernik, pekerjaan idol,\nkeduanya sangat menyenangkan……"
+7016001020040,千雪,"今回はこういう結果だったけど、
+頑張り続けようって思えるんです","Kali ini hasilnya begini, tapi\nsaya merasa ingin terus berusaha"
+0000000000000,プロデューサー,"ああ、そうか……
+千雪には、俺が励まされるよ","Iya, begitu ya……\nChiyuki malah menyemangatiku"
+0000000000000,プロデューサー,"なら、俺も言うことは一つだ
+これからもよろしくな、千雪","Kalau begitu, yang kukatakan hanya satu\nMulai sekarang pun mohon bantuannya ya, Chiyuki"
+7016001020050,千雪,プロデューサーさん……！,Produser-san……!
+7016001020060,千雪,"はい！　もっともっと……
+笑顔を広めていかなきゃですね……！",Baik! Lebih banyak lagi……\nharus menyebarkan senyum ya……!
+info,produce_events/701600102.json,,
+Translator,Kosakyun,,

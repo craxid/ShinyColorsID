@@ -1,0 +1,26 @@
+id,name,text,trans
+4015001000110010,甜花,"えっと、最初のステップの後は……
+あ、あれ、どうするんだっけ……？","Anu, setelah langkah pertama...
+a-eh, bagaimana, ya...?"
+0000000000000,プロデューサー,（甜花、だいぶ緊張してるみたいだな……）,"(Tenka kelihatan cukup gugup, ya...)"
+select,,一緒に思い出してみよう,Ayo ingat-ingat bareng
+select,,"とりあえず深呼吸を
+してみよう","Pokoknya ayo coba
+tarik napas dalam-dalam"
+select,,"今までのレッスンを
+思い出すんだ","Ingat lesson
+sampai sekarang"
+4015001000110020,甜花,"う、うん……ワン、ツー、スリーで……あ、思い出せた……
+にへへ……プロデューサーさんとなら、上手くできそう……","I-iya... satu, dua, tiga, lalu... ah, Tenka ingat...
+nihehe... kalau bareng Produser-san, sepertinya Tenka bisa melakukannya dengan baik..."
+0000000000000,プロデューサー,（よし、緊張を解してあげられたな）,"(Bagus, aku bisa meredakan kegugupannya.)"
+4015001000110030,甜花,"うん……すー……はー……あ、思い出した……
+ありがと……プロデューサーさん……","Iya... suu... haa... ah, Tenka ingat...
+terima kasih... Produser-san..."
+0000000000000,プロデューサー,（本番前にちゃんと落ち着けたみたいだな）,(Sepertinya dia bisa tenang dengan benar sebelum tampil.)
+4015001000110040,甜花,"レ、レッスン……上手くできなかった……
+もしかしたら……また失敗しちゃうかも……","Le-lesson... tidak bisa Tenka lakukan dengan baik...
+Mungkin Tenka akan gagal lagi..."
+0000000000000,プロデューサー,（気分を沈ませてしまったようだ……）,(Sepertinya aku membuat suasana hatinya murung...)
+info,produce_communication_cheers/401500100011.json,,
+Translator,,,

@@ -1,0 +1,21 @@
+id,name,text,trans
+4017001000110010,あさひ,わたし、どっすか？,Aku gimana?
+0000000000000,プロデューサー,（唐突な質問だな……）,(Pertanyaan yang tiba-tiba ya……)
+select,,"ワクワクが
+伝わってくる","Deg-degannya
+terasa sampai sini"
+select,,みなぎってるな,"Penuh
+daya ya"
+select,,"気になるところ
+はないぞ","Nggak ada yang
+perlu dikhawatirkan lho"
+4017001000110020,あさひ,あ！　そっすか！　そう見えるんすね！　やった！,Oh! Gitu ya! Kelihatannya gitu ya! Yay!
+0000000000000,プロデューサー,（どうやら望んだ答えだったようだ）,(Kayaknya itu jawaban yang dia harapkan)
+4017001000110030,あさひ,そう見えるんすね……なるほどなるほど,"Kelihatannya gitu ya…… Gitu ya, gitu ya"
+0000000000000,プロデューサー,（これでよかったのか）,(Kayaknya gini sudah benar)
+4017001000110040,あさひ,"そんなことないと思うんすけど……
+うーん……まぁそういうことにしておくっす","Menurutku nggak gitu sih……
+Hmm…… Yah, anggap aja begitu deh"
+0000000000000,プロデューサー,（何か言えばよかったな）,(Harusnya aku bilang sesuatu ya)
+info,produce_communication_cheers/401700100011.json,,
+Translator,Autumn Cloud,,

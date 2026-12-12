@@ -1,0 +1,81 @@
+id,name,text,trans
+0000000000000,プロデューサー,あさひ、お疲れ様！,"Asahi, kerja bagus!"
+0000000000000,プロデューサー,"今日のイベントは大成功だってさ
+スポンサーさんがまたお願いしたいって","Event hari ini sukses besar katanya.
+Sponsornya mau minta lagi katanya"
+2017009110010,あさひ,そっすか……,Gitu ya……
+0000000000000,プロデューサー,"詳しくは帰りの車で話すよ
+さ、支度できたなら行こう","Detailnya kubicarakan di mobil pulang ya.
+Nah, kalau persiapanmu selesai ayo pergi"
+2017009110020,あさひ,プロデューサーさん、先帰っていいっすよ,"Produser-san, boleh pulang duluan kok"
+0000000000000,プロデューサー,"えっ……
+どうしたんだ、突然","Eh……
+Ada apa, tiba-tiba?"
+2017009110030,あさひ,"行きたいところあるんで
+じゃ！","Ada tempat yang mau kutuju soalnya.
+Dadah!"
+0000000000000,プロデューサー,えっ、あさひ──！？,"Eh, Asahi──!?"
+2017009110040,あさひ,んー──……,Hmm──……
+0000000000000,プロデューサー,あさひ……はぁ、はぁ……,"Asahi…… Hah, hah……"
+2017009110050,あさひ,あ、プロデューサーさん,"Oh, Produser-san"
+0000000000000,プロデューサー,"ここ、さっきのステージじゃないか
+何か、忘れ物でも……","Ini panggung tadi kan?
+Ada yang ketinggalan atau……"
+2017009110060,あさひ,"上見るっす！
+ここの天井、すごくないっすか？","Lihat atas dong!
+Langit-langit di sini hebat nggak?"
+0000000000000,プロデューサー,"天井？
+確かに、ガラスがドーム状でかっこいいよな","Langit-langit?
+Memang kacanya bentuk kubah dan keren ya"
+0000000000000,プロデューサー,これをわざわざ見に戻ったのか？,Kamu sengaja balik buat lihat ini ya?
+2017009110070,あさひ,あのガラス……上から覗けないっすかね？,Kaca itu…… Nggak bisa ngintip dari atas ya?
+0000000000000,プロデューサー,え？,Eh?
+2017009110080,あさひ,"えーっと、どっか、もっと高いところは……
+あっ、あれっす！","Eeh, di mana tempat yang lebih tinggi……
+Oh, itu!"
+2017009110090,あさひ,プロデューサーさん、それじゃ！,"Produser-san, kalau gitu dadah!"
+0000000000000,プロデューサー,"あっ、また……！　待ってくれ、あさひ！
+一緒に……","Oh, lagi……! Tunggu dong, Asahi!
+Bareng……"
+0000000000000,プロデューサー,"はぁ……はぁ……
+やっと追いついた","Hah…… Hah……
+Akhirnya kekejar"
+2017009110100,あさひ,プロデューサーさんも来たっすか？,Produser-san juga datang ya?
+0000000000000,プロデューサー,はぁ……ダメだろ、ひとりでどっかに行っちゃ……,"Hah…… Nggak boleh dong, pergi ke mana-mana sendiri……"
+2017009110110,あさひ,"ほらほら！
+早く見てほしいっすー！","Nih, nih!
+Cepat lihat dong!"
+0000000000000,プロデューサー,"お……よくこんな場所見つけたな
+ここからドームの中がばっちり見える","Oh…… Kamu bisa nemu tempat kayak gini ya.
+Dari sini dalam kubahnya kelihatan jelas"
+2017009110120,あさひ,歩いてる人、人形みたいっす！,Orang yang jalan kayak boneka!
+0000000000000,プロデューサー,"あっ、そうか、これ……
+スノードームみたいなんだ","Oh, iya juga, ini……
+Kayak snow globe ya"
+2017009110130,あさひ,思ったとおりっす！,Sesuai dugaanku!
+2017009110140,あさひ,ん、そうだ……,"Hm, iya juga……"
+0000000000000,プロデューサー,うん？　どうした？,Hm? Ada apa?
+2017009110150,あさひ,"この上におっきい人がいたら、
+これひっくり返して遊ぶんすかね？","Kalau di atas sini ada orang besar,
+dia bakal balik ini dan main ya?"
+0000000000000,プロデューサー,"大きい人が、これを見たら……
+うん、そうしたいと思うかもな","Kalau orang besar lihat ini……
+Iya, mungkin dia mau gitu ya"
+2017009110160,あさひ,わくわくするっす！,Aku deg-degan!
+2017009110170,あさひ,こっちを覗いたりとか……,Kayak ngintip ke sini……
+2017009110180,あさひ,"雪を降らしてくる人が
+いるかもしれないっすね……","Mungkin ada orang yang
+menurunkan salju ya……"
+0000000000000,プロデューサー,……────,……────
+0000000000000,プロデューサー,……あさひは、どっちがいい？,……Asahi lebih suka yang mana?
+0000000000000,プロデューサー,"スノードームをひっくり返すのと、
+大きい人がいて、ひっくり返されるのと","Membalik snow globe,
+atau ada orang besar dan dibalik?"
+2017009110190,あさひ,うーん……どっちか、っすか……？,Hmm…… Salah satu ya……?
+2017009110200,あさひ,"自分のスノードームを
+自分でひっくり返したいっす！","Snow globe-ku sendiri
+mau kubalik sendiri!"
+0000000000000,プロデューサー,ははっ、そうだな,"Haha, iya ya"
+0000000000000,プロデューサー,それがいい,Itu bagus
+info,produce_events/201700911.json,,
+Translator,XN-Salad,,

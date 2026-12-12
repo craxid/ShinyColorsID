@@ -1,0 +1,22 @@
+id,name,text,trans
+4018001000120010,冬優子,"わあ、あの子、すごく可愛いです……
+あっちの子は、スタイルいい……！","Wah, anak itu sangat lucu……
+Anak di sana badannya bagus……!"
+0000000000000,プロデューサー,（他のアイドルが気になってるみたいだな……）,(Kelihatannya dia memikirkan idol lain……)
+select,,他人のことは気にするな,Jangan pedulikan orang lain.
+select,,冬優子だって負けてない,Fuyuko juga nggak kalah.
+select,,冬優子も可愛いぞ,"Fuyuko juga lucu, lho."
+4018001000120020,冬優子,"はい！　他の人は他の人、ふゆはふゆですよね！
+ふゆにしかできないこと……頑張って、やってきます！","Baik! Orang lain adalah orang lain, saya adalah saya, kan!
+Hal yang hanya bisa saya lakukan…… saya akan berusaha dan melakukannya!"
+0000000000000,プロデューサー,（よし、切り替えできたみたいだな）,"(Oke, kelihatannya dia bisa beralih.)"
+4018001000120030,冬優子,"そ、そうでしょうか……？
+でも、プロデューサーさんが言うなら、そうなんですよね！","B-begitu, ya……?
+Tapi kalau Produser-san bilang begitu, memang begitu, kan!"
+0000000000000,プロデューサー,（少しは前向きになれたかな）,"(Sedikit jadi positif, ya?)"
+4018001000120040,冬優子,"プロデューサーさん、ありがとうございます……
+……えへへ、そう言ってくれるとこ、優しいですね……","Produser-san, terima kasih……
+……Ehehe, kamu baik bilang begitu……"
+0000000000000,プロデューサー,（あんまり信じられてないみたいだ……）,(Kelihatannya dia nggak terlalu percaya……)
+info,produce_communication_cheers/401800100012.json,,
+Translator,,,

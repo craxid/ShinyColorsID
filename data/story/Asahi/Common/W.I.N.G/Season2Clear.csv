@@ -1,0 +1,30 @@
+id,name,text,trans
+0000000000000,プロデューサー,あさひ、ちょっと報告が──,"Asahi, ada laporan sebentar──"
+7017001030010,あさひ,二次審査の結果っすか？,Hasil seleksi kedua ya?
+0000000000000,プロデューサー,え？　あ、ああ,"Eh? Oh, iya"
+7017001030020,あさひ,どうだったんすか！？,Gimana!?
+0000000000000,プロデューサー,おめでとう、通過してたぞ,"Selamat, kamu lolos lho"
+7017001030030,あさひ,やったっす～！,Yay~!
+0000000000000,プロデューサー,……！,……!
+7017001030040,あさひ,ん？　どうしたんすか？　プロデューサーさん,Hm? Ada apa? Produser-san
+0000000000000,プロデューサー,いや、今回はちゃんと喜んでくれたみたいだから……,"Nggak, kali ini kayaknya kamu benar-benar senang soalnya……"
+7017001030050,あさひ,だって、嬉しいっすから！,Soalnya aku senang!
+7017001030060,あさひ,"いてもたってもいられないっす！
+まだまだ楽しいことがあるってことっすよね！","Aku nggak bisa diam nih!
+Masih ada hal seru lagi kan!"
+0000000000000,プロデューサー,"そうだな……
+確かにこれから先、たくさん機会はある","Iya ya……
+Memang ke depan banyak kesempatan"
+0000000000000,プロデューサー,"でも、その分厳しい戦いにもなる
+気を抜かずに行こう","Tapi sebanding itu pertarungannya juga berat.
+Ayo jalan tanpa lengah"
+7017001030070,あさひ,はいっす！,Siap!
+7017001030080,あさひ,あ、でもプロデューサーさん！,"Oh, tapi Produser-san!"
+7017001030090,あさひ,その分すごい人たちに出会えるってことっすよね！,Sebanding itu kita bisa ketemu orang hebat kan!
+0000000000000,プロデューサー,ああ、もちろんそうなるな,"Iya, tentu bakal gitu"
+7017001030100,あさひ,あはは、ワクワクしてきたっす！,"Ahaha, aku deg-degan nih!"
+7017001030110,あさひ,早く色んな人のパフォーマンスが見てみたいっす！,Aku mau cepat lihat penampilan macam-macam orang!
+0000000000000,プロデューサー,そうか、楽しみにしてくれて何よりだ,"Gitu ya, syukurlah kamu menantikannya"
+0000000000000,プロデューサー,明日からも頑張っていこう！,Mulai besok juga ayo semangat!
+info,produce_events/701700103.json,,
+Translator,Autumn Cloud,,

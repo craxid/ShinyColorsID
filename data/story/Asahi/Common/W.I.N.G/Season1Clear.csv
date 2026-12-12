@@ -1,0 +1,34 @@
+id,name,text,trans
+7017001010010,あさひ,ここで、こうして……ターン！,"Di sini, kayak gini…… Putar!"
+7017001010020,あさひ,うーん……,Hmm……
+0000000000000,プロデューサー,あさひ、一次審査の結果が──,"Asahi, hasil seleksi pertama──"
+7017001010030,あさひ,──あ、ちょうどよかったっす、プロデューサーさん！,"──Oh, pas banget, Produser-san!"
+7017001010040,あさひ,この前のステップ、また見てもらいたいんすけど！,"Langkah yang tempo hari, aku mau kamu lihat lagi dong!"
+0000000000000,プロデューサー,"あ、ああ、もちろんいいんだが
+ちょっと今は先に話さなくちゃならないことがある","Oh, iya, tentu boleh sih,
+tapi sekarang ada yang harus kubicarakan dulu sebentar"
+7017001010050,あさひ,？　なんすか？,? Apa?
+0000000000000,プロデューサー,『W.I.N.G.』の一次審査、無事に通過したぞ,Seleksi pertama ‘W.I.N.G.’ berhasil kamu lewati lho
+7017001010060,あさひ,一次審査……そうなんすね,Seleksi pertama…… Gitu ya
+0000000000000,プロデューサー,ん？　あまり嬉しくないか？,Hm? Kamu nggak terlalu senang ya?
+7017001010070,あさひ,嬉しい？,Senang?
+7017001010080,あさひ,うーん、どうなんすかね……,"Hmm, gimana ya……"
+0000000000000,プロデューサー,"そ、そうか……
+まぁ、わかったよ","Gi-gitu ya……
+Yah, siap deh"
+0000000000000,プロデューサー,ところで、この前のステップの話だったよな？,"Ngomong-ngomong, soal langkah tempo hari kan?"
+7017001010090,あさひ,そっすよ！　プロデューサーさん！,Iya! Produser-san!
+7017001010100,あさひ,"あれからわたしなりに色々試してみたんす！
+だから、見て欲しいっす","Sejak itu aku coba macam-macam dengan caraku!
+Makanya aku mau kamu lihat"
+0000000000000,プロデューサー,わかった、見せてみてくれ,"Siap, tunjukkan dong"
+7017001010110,あさひ,ありがとっす！,Makasih!
+7017001010120,あさひ,このステップなんすけどね？,Langkah ini nih ya?
+0000000000000,プロデューサー,"（あくまでパフォーマンスを
+磨き上げることにこだわる姿勢……）","(Sikap yang terus terpaku mengasah
+penampilannya……)"
+0000000000000,プロデューサー,"（危なっかしい面もあるが
+あさひはすごい才能の持ち主なのかもしれないな……）","(Ada sisi yang mengkhawatirkan sih,
+tapi Asahi mungkin punya bakat hebat ya……)"
+info,produce_events/701700101.json,,
+Translator,Autumn Cloud,,

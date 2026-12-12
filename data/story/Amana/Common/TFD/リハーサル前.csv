@@ -1,0 +1,18 @@
+id,name,text,trans
+0000000000000,プロデューサー,……どうした、大丈夫か？,"……Kenapa, kamu baik-baik saja?"
+6014002010010,甘奈,"あっ……プロデューサさん
+ごめん、なんか……緊張しちゃってて","Ah…… Produser-san.
+Maaf, entah kenapa…… aku gugup."
+0000000000000,プロデューサー,"今日はリハーサルだ
+もう少し、肩の力を抜いてもいいんだぞ","Hari ini gladi resik.
+Kamu boleh sedikit lebih santai."
+6014002010020,甘奈,えへへ……ちょっと気合入りすぎちゃった、かな……！,Hehe…… mungkin aku terlalu bersemangat……!
+0000000000000,プロデューサー,"気合を入れるのは良いことだ
+でも、千雪や甜花も一緒にいるんだから","Bersemangat itu bagus.
+Tapi ada Chiyuki dan Tenka bersamamu."
+6014002010030,甘奈,"う、うん！　そうだよね
+甘奈も……千雪さんや甜花ちゃんみたいに……","I-iya! Betul juga.
+Amana juga…… seperti Chiyuki-san dan Tenka-chan……"
+0000000000000,プロデューサー,（……）,(……)
+info,produce_events/601400201.json,,
+Translator,Yuzukicchi,,

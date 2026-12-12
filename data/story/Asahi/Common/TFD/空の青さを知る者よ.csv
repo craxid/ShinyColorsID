@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000,プロデューサー,──学校終わりに現場直行なんて、忙しくて悪いな,"──Maaf ya langsung ke lokasi habis sekolah, bikin sibuk"
+1017002010010,あさひ,"平気っす！
+お仕事、楽しいっすから！","Nggak apa-apa kok!
+Kerja itu seru soalnya!"
+0000000000000,プロデューサー,……そうか,……Gitu ya
+1017002010020,あさひ,"今日は何をするっすか？
+ステージ出るっすか？","Hari ini ngapain?
+Aku naik panggung ya?"
+0000000000000,プロデューサー,"いや……今日はバラエティの収録だ
+大丈夫か？","Nggak…… Hari ini rekaman acara varietas.
+Nggak apa-apa?"
+1017002010030,あさひ,"もちろん、どんとこいっす！
+芸人さんとかタレントさん、みんな面白いっすもん！","Tentu, ayo sini!
+Komedian dan talent, semuanya seru soalnya!"
+0000000000000,プロデューサー,はは、頼もしい限りだ,"Haha, meyakinkan banget"
+1017002010040,あさひ,はいっす！,Siap!
+1017002010050,あさひ,"……わたし、面白そうなこと探して、
+色んなことしてきたっすけど……","……Aku mencari hal yang kelihatan seru
+dan sudah lakukan macam-macam sih, tapi……"
+1017002010060,あさひ,"アイドルはなんか違うんす
+キラキラしてて、キラキラがいつまでも消えなくて……","Idol itu entah kenapa beda.
+Berkilau, dan kilaunya nggak hilang selamanya……"
+1017002010070,あさひ,それって、プロデューサーさんがいるからっす！,Itu karena ada Produser-san!
+1017002010080,あさひ,だから、もっと色んなお仕事持ってきてほしいっす！,Makanya bawakan lebih banyak macam-macam kerjaan ya!
+0000000000000,プロデューサー,おお、やる気いっぱいだな,"Oh, semangatmu penuh ya"
+1017002010090,あさひ,満タンっすよ！,Penuh banget lho!
+1017002010100,あさひ,"…………ずっと同じ教室にいるより、
+毎日色んな人に出会って、新しいことがあって……","…………Daripada terus di kelas yang sama,
+setiap hari ketemu macam-macam orang, ada hal baru……"
+1017002010110,あさひ,"わたしは……
+そういう毎日が、好きっす","Aku……
+Suka hari-hari kayak gitu"
+info,produce_events/101700201.json,,
+Translator,XN-Salad,,

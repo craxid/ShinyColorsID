@@ -1,0 +1,37 @@
+id,name,text,trans
+7902001020010,社長,"結果は聞いた
+……ここまでだったようだな","Saya dengar hasilnya.
+……Sepertinya sampai di sini ya."
+0000000000000,プロデューサー,……はい。目標には、届きませんでした,……Baik. Targetnya tidak tercapai.
+7901001020010,はづき,"『W.I.N.G.』はあらゆるアイドルが
+憧れるステージですからね","W.I.N.G. adalah panggung yang diimpikan
+semua idol."
+7901001020020,はづき,"道はとっても険しかった、
+ということなのでしょう……","Jalannya sangat terjal,
+begitu rupanya……"
+0000000000000,プロデューサー,結果を出せず、申し訳ありませんでした……,Maaf saya tidak bisa memberikan hasil……
+7902001020020,社長,"……私たちに謝っている場合じゃない
+彼女が、お前を待っているだろう？","……Ini bukan saatnya minta maaf kepada kami.
+Dia menunggumu, kan?"
+7902001020030,社長,つらいだろうが、これもプロデューサーの仕事だ,"Pasti berat, tapi ini juga pekerjaan Produser."
+0000000000000,プロデューサー,……行ってきます,……Saya pergi dulu.
+7019001020010,愛依,え～、ダメだったってマジで～～？,"Eh~, nggak lolos itu serius~~?"
+0000000000000,プロデューサー,ああ……残念ながら、一次審査を通過できなかった,"Iya…… sayang sekali, kamu tidak lolos seleksi pertama."
+7019001020020,愛依,"そっかー、イケたと思ったのに～
+マジでショックなんだけど～……","Begitu ya, padahal kupikir bisa~
+Serius syok banget nih~……"
+0000000000000,プロデューサー,"……愛依には間違いなくポテンシャルがあった
+それを引き出せなかった俺の責任だ","……Mei jelas punya potensi.
+Ini tanggung jawabku karena tidak bisa mengeluarkannya."
+0000000000000,プロデューサー,"だからこそ、これで諦めず頑張って欲しい……
+俺も今回の結果を反省して、挽回することを約束するよ","Makanya aku ingin kamu tidak menyerah dan tetap berusaha……
+Aku juga akan merenungi hasil kali ini dan berjanji menebusnya."
+7019001020030,愛依,プロデューサー……,Produser……
+7019001020040,愛依,"そだね、まだアイドル始めたばっかだし
+続けていけば、どうにかなるっしょ！","Iya juga, aku baru mulai jadi idol.
+Kalau terus lanjut, pasti ada jalan dong!"
+0000000000000,プロデューサー,"ああ、その意気だ！
+一緒に頑張っていこう……！","Iya, semangat itu!
+Ayo terus berusaha bersama……!"
+info,produce_events/701900102.json,,
+Translator,Batsu,,

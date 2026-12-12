@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,"……わっ、と！　しまったな、コーヒーが……
+すぐに拭かないと……","......Wa! Gawat, kopinya......
+Harus segera dilap......"
+1016001000210010,千雪,あ……！　プロデューサーさん、ちょっと待ってください,Ah......! Produser-san tunggu sebentar
+1016001000210020,千雪,"上から拭き取るだけじゃシミになっちゃいます
+応急処置をするので、脱いでもらってもいいですか？","Hanya mengelap dari atas akan jadi noda
+Saya lakukan penanganan darurat, boleh dilepas?"
+0000000000000,プロデューサー,あ、あぁ……すまない,A-ah...... maaf
+select,,"千雪の旦那さんに
+なる人は幸せだな","Orang yang jadi
+suami Chiyuki
+pasti bahagia ya"
+select,,よく知ってるんだな,"Kamu tahu
+banyak ya"
+select,,でも、自分でやるよ,"Tapi aku lakukan
+sendiri saja"
+1016001000210030,千雪,"だ、旦那さんって……！？
+急に何を言うんですか、プロデューサーさんっ","Su-suami......!?
+Tiba-tiba mengatakan apa, Produser-san"
+1016001000210040,千雪,……もう。からかわないでください……！,......Ya ampun. Jangan menggoda saya......!
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa mengobrol dengan menyenangkan)"
+1016001000210050,千雪,"はい。服飾を勉強した時に、
+こういうことも学んだんです","Ya. Saat belajar fashion
+saya juga belajar hal seperti ini"
+1016001000210060,千雪,"……は～い、できました
+もうこぼしちゃダメですよ、プロデューサーさん","......Ya, selesai
+Jangan tumpahkan lagi lho, Produser-san"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, bisa mengobrol biasa ya)"
+1016001000210070,千雪,あ、ご、ごめんなさい……！,"Ah, ma-maaf......!"
+1016001000210080,千雪,いきなり脱げなんて……お嫌でしたよね……？,Tiba-tiba menyuruh melepas...... tidak suka ya......?
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh...... gawat. Seharusnya mengatakan hal lain......)
+info,produce_communications/101600100021.json,,
+Translator,Edits - Tuna/Doodle,,

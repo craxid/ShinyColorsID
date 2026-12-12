@@ -1,0 +1,22 @@
+id,name,text,trans
+4017001000220010,あさひ,う～、ちょっとドキドキしてきたっす！,"Uu~, jantungku agak berdebar nih!"
+0000000000000,プロデューサー,（緊張しているのかな？）,(Dia tegang ya?)
+select,,"ワクワクしている
+証拠じゃないか","Itu bukti kamu
+deg-degan kan?"
+select,,緊張とは珍しいな,"Tegang itu
+jarang ya buatmu"
+select,,深呼吸しよう,"Ayo tarik
+napas dalam"
+4017001000220020,あさひ,そっすよね！　緊張してるのかと思ったっす！,Iya ya! Kupikir aku tegang!
+0000000000000,プロデューサー,（よし、上手く切り替えられたぞ）,"(Oke, berhasil ganti suasana ya)"
+4017001000220030,あさひ,"緊張……確かに緊張してるのかもしれないっす
+なるほど、この感じが……","Tegang…… Memang mungkin aku tegang ya.
+Gitu ya, rasa kayak gini……"
+0000000000000,プロデューサー,（興味に切り替わったみたいだな）,(Kayaknya minatnya berubah ya)
+4017001000220040,あさひ,"す～、は～……大丈夫そうっすね
+あ、でもさっきまでの感覚も悪くなかったんすけど……","Suu~, haa~…… Kayaknya nggak apa-apa ya.
+Oh, tapi rasa yang tadi juga nggak buruk sih……"
+0000000000000,プロデューサー,（悪い緊張ではなかったのか……）,(Bukan tegang yang buruk ya……)
+info,produce_communication_cheers/401700100022.json,,
+Translator,Autumn Cloud,,

@@ -1,0 +1,33 @@
+id,name,text,trans
+0000000000000,プロデューサー,千雪、なんだか楽しそうだけど,Chiyuki kelihatan senang ya
+1016001001410010,千雪,"ええ、さっき
+はづきさんとお茶の約束をしたんです","Ya, barusan
+berjanji minum teh dengan Hazuki-san"
+1016001001410020,千雪,"はづきさん、素敵なお店をよく知ってるので
+約束の日がすごく楽しみで……♪","Hazuki-san tahu banyak toko indah jadi
+sangat tidak sabar hari janjinya......♪"
+0000000000000,プロデューサー,へぇ、そうなんだな,"Wah, begitu ya"
+select,,"どんな話を
+するんだ？","Membicarakan
+apa?"
+select,,どこに行くんだ？,Pergi ke mana?
+select,,いつ行くんだ？,Kapan pergi?
+1016001001410030,千雪,"ええと、そうですね……
+プロデューサーさんの話……とか？","Anu, benar ya......
+Cerita Produser-san...... misalnya?"
+1016001001410040,千雪,……なんちゃって、冗談です、ふふっ♪,"......Bercanda, fufu♪"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa mengobrol dengan menyenangkan)"
+1016001001410050,千雪,"いろんなハーブの揃ったお店です
+すっごくリラックスできるらしいんです","Toko dengan berbagai herbal
+Katanya sangat bisa rileks"
+1016001001410060,千雪,"あ、でも……
+はづきさん、すぐ眠くなっちゃうかも……","Ah, tapi......
+Hazuki-san mungkin segera mengantuk......"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, bisa mengobrol biasa ya)"
+1016001001410070,千雪,え？　次のオフですけど……,Eh? Libur berikutnya sih......
+1016001001410080,千雪,"ふふ、もしかして……
+プロデューサーさん、気になるんですか？","Fufu, jangan-jangan......
+Produser-san penasaran?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh...... gawat. Seharusnya mengatakan hal lain......)
+info,produce_communications/101600100141.json,,
+Translator,Edits - Tuna/Doodle,,

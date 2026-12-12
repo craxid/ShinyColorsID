@@ -1,0 +1,47 @@
+id,name,text,trans
+7902001020010,社長,"結果は聞いた
+……ここまでだったようだな","Aku sudah dengar hasilnya.
+...Sepertinya sampai di sini saja."
+0000000000000,プロデューサー,……はい。目標には、届きませんでした,...Iya. Kami tidak mencapai target.
+7901001020010,はづき,"『W.I.N.G.』はあらゆるアイドルが
+憧れるステージですからね","W.I.N.G. adalah panggung yang diimpikan
+semua idol, ya."
+7901001020020,はづき,"道はとっても険しかった、
+ということなのでしょう……","Jalannya memang sangat terjal,
+begitu rupanya..."
+0000000000000,プロデューサー,結果を出せず、申し訳ありませんでした……,Maaf saya tidak bisa memberikan hasil...
+7902001020020,社長,"……私たちに謝っている場合じゃない
+彼女が、お前を待っているだろう？","...Ini bukan saatnya minta maaf kepada kami.
+Gadis itu menunggumu, kan?"
+7902001020030,社長,つらいだろうが、これもプロデューサーの仕事だ,"Memang berat, tapi ini juga pekerjaan produser."
+0000000000000,プロデューサー,……行ってきます,...Saya pergi dulu.
+0000000000000,プロデューサー,"甘奈『W.I.N.G.』の第１審査の結果だが……
+残念ながら、通過できなかった","Amana, soal hasil penilaian pertama “W.I.N.G.”……
+sayangnya kita tidak bisa lolos."
+7014001020010,甘奈,"そっかー
+ダメだったんだね","Begitu.
+Tidak bisa, ya."
+0000000000000,プロデューサー,"俺の力不足もある
+だから……あまり落ち込まないようにな","Ada juga kekuranganku.
+Jadi…… jangan terlalu terpuruk."
+7014001020020,甘奈,"甘奈はだいじょーぶ！　
+甘奈こそごめんね、突破できなくて","Amana baik-baik saja!
+Amana yang minta maaf karena tidak bisa menembusnya."
+7014001020030,甘奈,"プロデューサーさん、
+あんなに頑張ってくれたのに……","Padahal Produser-san
+sudah berusaha begitu keras……"
+0000000000000,プロデューサー,俺のことは気にしなくていい,Tidak perlu memikirkanku.
+7014001020040,甘奈,"それにしても、アイドルの世界は厳しいねー
+甘奈の頑張りが足りなかったんだね、きっと","Meski begitu, dunia idol keras, ya.
+Usaha Amana pasti kurang."
+0000000000000,プロデューサー,"いや、甘奈は頑張ってたと思うぞ
+それに、まだアイドルになったばかりだ。チャンスはある","Tidak, kurasa Amana sudah berusaha.
+Lagipula kamu baru saja menjadi idol. Kesempatan masih ada."
+7014001020050,甘奈,"ありがとー、プロデューサーさん！
+甘奈はこれからなんだよね","Terima kasih, Produser-san!
+Amana baru mulai, kan."
+7014001020060,甘奈,"だからもっとアイドルのことを教えて欲しいなぁ☆
+甘奈はまだまだ成長するからね！","Jadi aku ingin kamu mengajariku lebih banyak soal idol☆
+Amana masih akan berkembang!"
+info,produce_events/701400102.json,,
+Translator,Pluie,,

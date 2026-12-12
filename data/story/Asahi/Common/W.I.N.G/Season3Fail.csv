@@ -1,0 +1,36 @@
+id,name,text,trans
+7902001060010,社長,"やはりここまで来ると、
+乗り越えるべき壁も高かったな……","Memang sampai sejauh ini,
+dinding yang harus dilewati juga tinggi ya……"
+7901001060010,はづき,"結果は残念でしたけど……
+おふたりは立派にやってましたよ！","Hasilnya sayang sih, tapi……
+Kalian berdua sudah melakukannya dengan hebat lho!"
+7901001060020,はづき,"ここまで来れただけでも、
+胸を張って誇れることだと私は思います","Bisa sampai sejauh ini aja
+menurut saya sudah bisa dibanggakan dengan dada tegak"
+7902001060020,社長,"ああ、良い活躍だった
+それはたしかだ","Iya, perjuangannya bagus.
+Itu memang benar"
+0000000000000,プロデューサー,"……俺もそう思います
+彼女はよくやってくれました","……Saya juga mikir gitu.
+Dia sudah berusaha dengan baik"
+7901001060030,はづき,"その言葉を、彼女に直接
+言ってあげましょう？","Kata-kata itu, bilang langsung ke dia yuk?"
+0000000000000,プロデューサー,……はい,……Iya
+0000000000000,プロデューサー,"あさひ
+三次審査は……残念だが……","Asahi.
+Seleksi ketiganya…… Sayangnya……"
+7017001060010,あさひ,ダメ……だったんすか……,Gagal…… ya……
+7017001060020,あさひ,わたし、何やってたんすかね……,Aku ini ngapain ya……
+7017001060030,あさひ,"プロデューサーさんの言う事
+もっとちゃんと聞いてたら……","Kalau saja aku lebih dengar
+kata Produser-san baik-baik……"
+7017001060040,あさひ,……わたしがひとりで突っ走らなければ……,……Kalau saja aku nggak lari sendiri……
+7017001060050,あさひ,もっと違う結果だったかもしれないのに,Padahal hasilnya mungkin beda
+0000000000000,プロデューサー,いや、俺の方こそ、もっと早くに気付ければ……,"Nggak, aku juga, kalau saja lebih cepat sadar……"
+7017001060060,あさひ,……なんで、こんなに,……Kenapa sesedih ini
+7017001060070,あさひ,"なんでこんなに悲しいっすか？
+プロデューサーさん……","Kenapa sesedih ini ya?
+Produser-san……"
+info,produce_events/701700106.json,,
+Translator,Autumn Cloud,,

@@ -1,0 +1,48 @@
+id,name,text,trans
+7902001060010,社長,"やはりここまで来ると、
+乗り越えるべき壁も高かったな……","Memang setelah sampai sejauh ini,
+dinding yang harus dilewati juga tinggi..."
+7901001060010,はづき,"結果は残念でしたけど……
+おふたりは立派にやってましたよ！","Hasilnya memang disayangkan, tapi...
+Anda berdua sudah melakukannya dengan hebat!"
+7901001060020,はづき,"ここまで来れただけでも、
+胸を張って誇れることだと私は思います","Bisa sampai sejauh ini saja,
+saya rasa patut dibanggakan dengan dada tegak."
+7902001060020,社長,"ああ、良い活躍だった
+それはたしかだ","Iya, perjuangan yang bagus.
+Itu pasti."
+0000000000000,プロデューサー,"……俺もそう思います
+彼女はよくやってくれました","...Saya juga berpikir begitu.
+Dia sudah melakukannya dengan baik."
+7901001060030,はづき,"その言葉を、彼女に直接
+言ってあげましょう？","Kata-kata itu, sampaikan langsung
+kepadanya ya?"
+0000000000000,プロデューサー,……はい,...Baik.
+0000000000000,プロデューサー,"甘奈、第３審査だが……
+ダメだったよ……","Amana, soal penilaian ketiga……
+tidak bisa……"
+7014001060010,甘奈,そう、なんだ……,Begitu……
+7014001060020,甘奈,"最近はがんばってたつもりだったけど
+ダメ、だったんだ……","Belakangan ini kupikir aku sudah berusaha,
+tapi tidak bisa……"
+0000000000000,プロデューサー,甘奈、あまり気を落とすなよ？,"Amana, jangan terlalu terpuruk, ya?"
+7014001060030,甘奈,"うん、大丈夫
+大丈夫、なんだけど……","Iya, tidak apa-apa.
+Tidak apa-apa, tapi……"
+7014001060040,甘奈,"『W.I.N.G.』行きたかったなぁ
+……そう思うのが遅すぎたのかな？","Aku ingin pergi ke “W.I.N.G.”.
+……Apa aku terlambat menyadarinya?"
+0000000000000,プロデューサー,"『W.I.N.G.』だけがすべてじゃない
+アイドルとしての甘奈には、まだ先があるだろ？","“W.I.N.G.” bukan segalanya.
+Amana sebagai idol masih punya masa depan, kan?"
+7014001060050,甘奈,"そっか
+これからも甘奈はアイドルなんだもんね","Begitu.
+Mulai sekarang pun Amana adalah idol."
+7014001060060,甘奈,"なら、今のうちにもっとやれることを全力でやりたい！
+ファンをもっと笑顔にしたいな！","Kalau begitu, selagi sekarang aku ingin melakukan yang bisa kulakukan sekuat tenaga!
+Aku ingin membuat penggemar lebih tersenyum!"
+7014001060070,甘奈,"アイドルとしてやりたいことはまだいっぱいあるよ！
+プロデューサーさん、これからも一緒に走ってこうね☆","Hal yang ingin kulakukan sebagai idol masih banyak!
+Produser-san, mulai sekarang juga ayo berlari bersama☆"
+info,produce_events/701400106.json,,
+Translator,Pluie,,

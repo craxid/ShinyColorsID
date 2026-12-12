@@ -1,0 +1,123 @@
+id,name,text,trans
+2018004020010,冬優子,………………,………………
+0000000000000,プロデューサー,……冬優子、何やってるんだ,"……Fuyuko, kamu ngapain"
+2018004020020,冬優子,"見てわかんない？
+ツイスタよ、ツイスタ","Lihat saja tidak tahu?
+Twesta, Twesta"
+2018004020030,冬優子,"今日、雑誌の発売日でしょ
+どんな感じの評判か、ふゆの名前で検索してるの","Hari ini hari terbit majalah kan
+Saya mencari nama Fuyu untuk melihat reputasinya seperti apa"
+2018004020040,冬優子,"あ、安心しなさい
+いいねなんて残さないで、ちゃんとスクショしてるから","Ah, tenang saja
+Saya tidak meninggalkan like, saya screenshot dengan benar kok"
+0000000000000,プロデューサー,調べてるって……,Mencari ya……
+2018004020050,冬優子,"何よ、当然じゃない
+市場調査は大事でしょ、商売なんだから","Apa, tentu saja kan
+Riset pasar itu penting, ini bisnis lho"
+2018004020060,冬優子,ちゃ～んと話題になってるか、調べなきゃ,Saya harus memeriksa apakah benar-benar jadi topik
+0000000000000,プロデューサー,"はは、しっかりしてるな……
+一応、それをやるのは、俺の仕事なんだけど……","Haha, kamu teliti ya……
+Sebenarnya melakukan itu pekerjaanku sih……"
+2018004020070,冬優子,"それも当然、わかってんに決まってんでしょ
+しっかりやってもらわなきゃ困るわよ","Itu juga tentu, sudah pasti saya tahu
+Kalau kamu tidak melakukannya dengan benar saya repot lho"
+2018004020080,冬優子,"でも、ふゆ自身が評判を見るのも大事じゃない
+世間にふゆがどう思われてるかって","Tapi penting juga Fuyu sendiri melihat reputasi kan
+Bagaimana masyarakat memandang Fuyu"
+0000000000000,プロデューサー,……確かに、冬優子の言うことは正しいな,"……memang, yang kamu katakan benar"
+0000000000000,プロデューサー,けど、無理はしすぎるなよ,Tapi jangan terlalu memaksakan diri lho
+2018004020090,冬優子,──わかってるわよ、なに心配してんだか,"──saya tahu kok, apa yang kamu khawatirkan sih"
+2018004020100,冬優子,……ふふ、大体狙い通りの反応ね,"……fufu, reaksinya kira-kira sesuai target ya"
+2018004020110,冬優子,ほら、あんたも見てみなさいよ,"Hei, kamu juga lihat dong"
+0000000000000,プロデューサー,どれどれ……？,Mana mana……?
+0000000000000,プロデューサー,"（もともとのファン、他の記事目当てに雑誌を見た人
+色んな反応があるな……）","(Penggemar lama, orang yang melihat majalah demi artikel lain
+ada berbagai reaksi ya……)"
+select,,"『すっごく
+可愛かったです』","『Sangat
+imut』"
+select,,『かっこよかったです』,『Keren』
+select,,"（『この子、
+性格悪そう』）","(『Anak ini
+kelihatan berwatak buruk』)"
+2018004020120,冬優子,"ふふ、当然よね！
+いいこと言うじゃない！","Fufu, tentu saja ya!
+Mereka bilang hal bagus kan!"
+2018004020130,冬優子,そんな感じの、他にもあるでしょ？,"Yang seperti itu, ada lagi kan?"
+0000000000000,プロデューサー,"……『もっとふゆちゃんの可愛いピンナップが見たい』
+『ふゆちゃんの可愛さが憧れ！』","……『Ingin melihat pin-up imut Fuyu-chan lebih banyak』
+『Keimutan Fuyu-chan adalah impian!』"
+2018004020140,冬優子,"いいじゃない！　ほら、もっと！
+ふゆを褒め称える言葉を読み上げなさい！","Bagus kan! Ayo, lagi!
+Bacakan kata-kata yang memuji Fuyu!"
+0000000000000,プロデューサー,"……これ、俺が読まないでも、
+自分で探せば見つかるんじゃ……？","……ini, meski aku tidak membacanya,
+kalau kamu cari sendiri akan ketemu kan……?"
+2018004020150,冬優子,"ふふ、あんたの口から聞く方が気分がいいのよ
+アイドルの精神衛生管理も仕事でしょ？","Fufu, mendengarnya dari mulut kamu lebih enak
+Mengelola kesehatan mental idol juga pekerjaan kan?"
+0000000000000,プロデューサー,はは、そういうことか……,"Haha, begitu ya……"
+2018004020160,冬優子,ほら、まだ終わりなんて言ってないでしょ,"Hei, saya belum bilang selesai kan"
+2018004020170,冬優子,"もっともっと、
+ふゆの可愛さを賞賛する言葉をよこしなさいっ！","Lebih dan lebih lagi,
+berikan kata-kata yang memuji keimutan Fuyu!"
+2018004020180,冬優子,"…………
+ったく、わかってないわよね","…………
+dasar, mereka tidak mengerti ya"
+2018004020190,冬優子,"ふゆはかっこいいんじゃなくて、
+可愛いの！　そこのとこ考えてよね","Fuyu bukan keren,
+tapi imut! Pikirkan bagian itu dong"
+0000000000000,プロデューサー,"……『可愛いもかっこいいもこなす冬優子ちゃん、
+本当にかっこいいって思います』","……『Fuyuko-chan yang bisa imut dan keren,
+saya pikir benar-benar keren』"
+0000000000000,プロデューサー,"『ストレイライトの冬優子ちゃん、
+すっごくかっこよかった！』","『Fuyuko-chan Straylight,
+sangat keren!』"
+2018004020200,冬優子,………………っ！,………………!
+2018004020210,冬優子,バカ！　なんでかっこいいの方ばっか言うのよ！,Bodoh! Kenapa hanya bilang yang keren sih!
+0000000000000,プロデューサー,俺も同意見、だからかな,Mungkin karena aku juga sependapat
+2018004020220,冬優子,へ？,He?
+0000000000000,プロデューサー,"もちろん、可愛い衣装は冬優子に似合うけど……
+それだけじゃない、かっこいいも似合うと思うんだ","Tentu saja kostum imut cocok untukmu, tapi……
+bukan hanya itu, kurasa yang keren juga cocok"
+0000000000000,プロデューサー,"せっかくどっちも似合うのに、
+片方だけなんてもったいないだろ？","Padahal dua-duanya cocok,
+sayang kan kalau hanya satu sisi?"
+2018004020230,冬優子,………………,………………
+0000000000000,プロデューサー,いや、でも冬優子が本当に嫌なら……,"Tidak, tapi kalau kamu benar-benar tidak suka……"
+2018004020240,冬優子,"……ったく！　全然？　不本意だけど？
+あんたはふゆのプロデューサーだし……","……dasar! Sama sekali? Meski tidak sesuai keinginan saya?
+Kamu produser Fuyu sih……"
+2018004020250,冬優子,"真逆のことをするから、
+ギャップで可愛さが引き立つことも、あるかもだし……","Karena melakukan hal yang berlawanan,
+keimutan saya mungkin menonjol karena gap……"
+2018004020260,冬優子,"しょうがないから、
+あんたの計画に乗ってあげる。感謝しなさい！","Apa boleh buat,
+saya ikuti rencana kamu. Berterima kasihlah!"
+0000000000000,プロデューサー,（……これはやめよう、違うのを……）,"(……yang ini lewati saja, yang lain……)"
+2018004020270,冬優子,……あんた今、何見たの？,……kamu barusan lihat apa?
+0000000000000,プロデューサー,い、いや別に──,"T-tidak, bukan apa-apa──"
+0000000000000,プロデューサー,……あっ,……ah
+2018004020280,冬優子,"どれ見てたのよ……
+……………………","Kamu lihat yang mana sih……
+……………………"
+0000000000000,プロデューサー,冬優子、意見を必要以上に気にすることは……,"Fuyuko, kamu tidak perlu terlalu memedulikan pendapat……"
+2018004020290,冬優子,"──はっ
+これ書いたやつ、大正解じゃない","──hah
+Orang yang menulis ini benar sekali kan"
+0000000000000,プロデューサー,…………,…………
+2018004020300,冬優子,"ふゆはね、こいつの言う通り性格が悪いの
+そんなのわかりきってるわよ","Fuyu ya, seperti kata orang ini wataknya buruk
+Hal seperti itu sudah jelas"
+2018004020310,冬優子,"『性格悪そう』って思われてるなら思わせとけばいいわ
+……『性格悪い』とこ、ふゆは絶対見せてやんないから","Kalau dianggap 『kelihatan berwatak buruk』 biarkan saja mereka berpikir begitu
+……bagian 『berwatak buruk』 itu, Fuyu tidak akan pernah menunjukkannya"
+2018004020320,冬優子,"作り物みたいにきらきらで、完璧なアイドル……
+ふゆは、最後までそれしか見せてやんないんだからね","Idol sempurna berkilau seperti buatan……
+Fuyu hanya akan menunjukkan itu sampai akhir lho"
+2018004020330,冬優子,だから、あんたも協力してよね,Jadi kamu juga kerja sama ya
+0000000000000,プロデューサー,"……ああ
+一緒に冬優子を、最高のアイドルにしよう","……ya
+Ayo bersama jadikan kamu idol terbaik, Fuyuko"
+info,produce_events/201800402.json,,
+Translator,,,

@@ -1,0 +1,33 @@
+id,name,text,trans
+7902001060010,社長,"やはりここまで来ると、
+乗り越えるべき壁も高かったな……","Memang, kalau sudah sampai sini,\ndinding yang harus dilewati juga tinggi ya……"
+7901001060010,はづき,"結果は残念でしたけど……
+おふたりは立派にやってましたよ！","Hasilnya sayang, tapi……\nkalian berdua sudah melakukannya dengan hebat!"
+7901001060020,はづき,"ここまで来れただけでも、
+胸を張って誇れることだと私は思います","Bisa sampai sini saja,\nsudah patut dibanggakan dengan dada tegak, menurut saya"
+7902001060020,社長,"ああ、良い活躍だった
+それはたしかだ","Iya, usaha yang bagus\nItu pasti"
+0000000000000,プロデューサー,"……俺もそう思います
+彼女はよくやってくれました",……Saya juga berpikir begitu\nDia sudah berusaha dengan baik
+7901001060030,はづき,"その言葉を、彼女に直接
+言ってあげましょう？","Kata-kata itu, sampaikan langsung\nke dia ya?"
+0000000000000,プロデューサー,……はい,……Baik
+0000000000000,プロデューサー,三次審査の結果だが……すまない、通過出来なかった,"Hasil seleksi ketiga…… maaf, tidak bisa lolos"
+7016001060010,千雪,……だめだったんですね,……Tidak berhasil ya
+7016001060020,千雪,"ふふ、プロデューサーさん
+ドンマイ、です！","Fufu, Produser-san\nJangan dipikirkan!"
+0000000000000,プロデューサー,"ああ、落ち込むことはない
+──って、あれ？","Iya, tidak perlu murung\n──Eh, lho?"
+7016001060030,千雪,大丈夫です、プロデューサーさん,"Tidak apa-apa, Produser-san"
+7016001060040,千雪,『W.I.N.G』だけが、すべてじゃない……ですから,'W.I.N.G' saja bukan segalanya…… soalnya
+0000000000000,プロデューサー,千雪……,Chiyuki……
+7016001060050,千雪,"私、プロデューサーさんのおかげで、
+好きなことを何にも手放さずに活動していられるんです","Saya, berkat Produser-san,\nbisa beraktivitas tanpa melepaskan hal yang saya sukai apa pun"
+7016001060060,千雪,このぐらいで参っちゃうわけには、いかないです,Saya tidak boleh menyerah hanya karena ini
+0000000000000,プロデューサー,"ああ……！
+もう、迷いはないんだな",Iya……!\nSudah tidak ada keraguan ya
+7016001060070,千雪,"ええ、プロデューサーさん
+私、もっと頑張れる気がします","Iya, Produser-san\nSaya merasa bisa lebih berusaha"
+0000000000000,プロデューサー,（俺も、千雪のためにもっと頑張らなきゃな……！）,(Aku juga harus lebih berusaha demi Chiyuki……!)
+info,produce_events/701600106.json,,
+Translator,Kosakyun,,

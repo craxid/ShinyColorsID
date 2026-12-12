@@ -1,0 +1,131 @@
+id,name,text,trans
+2015014020010,甜花,……♪,...♪
+2015014020020,甜花,"（にへへ……
+シュークリーム、もういっこ……！）","(Nihehe...
+Satu krim puff lagi...!)"
+2015014020030,甜花,あ────！,Ah────!
+2015014020040,甜花,"（ど、どうしよ……！
+クリーム、ブランケットに落としちゃった……！）","(Ba-bagaimana ini...!
+Krimnya jatuh ke selimut...!)"
+2015014020050,甜花,"（拭いても……
+あんまり取れない……！！）","(Dilap pun...
+tidak terlalu hilang...!!)"
+2015014020060,甜花,あうぅ……,Auu...
+2015014020070,甜花,"（バレたら……怒られ──
+ない、かもだけど……）","(Kalau ketahuan... mungkin Tenka tidak akan dimarahi...
+tapi...)"
+2015014020080,甜花,"（たぶん、寝ながらお菓子は……
+禁止になる……！）","(Mungkin makan camilan sambil berbaring...
+akan dilarang...!)"
+2015014020090,甜花,……────,...────
+2015014020100,甜花,"（じゃあ……誰にもバレずに
+ブランケット、洗って……証拠隠滅、しか……！）","(Kalau begitu... satu-satunya cara adalah mencuci selimut
+tanpa ketahuan siapa pun... dan menghilangkan bukti...!)"
+2015014020110,甜花,（どこで、洗おう……）,(Di mana Tenka mencucinya...)
+2015014020120,甜花,…………,............
+2015014020130,甜花,（か、川……とか……？）,(Di... sungai...?)
+2015014020140,甜花,"（……で、でも……甜花……
+川でお洗濯のやり方……わかんない……）","(...T-tapi... Tenka...
+tidak tahu cara mencuci di sungai...)"
+2015014020150,甜花,…………,............
+2015014020160,甜花,"……！
+あ、そだ──！","...!
+Ah, benar juga──!"
+2015014020170,甜花,おお…………,Oh............
+2015014020180,甜花,（すごい……！）,(Luar biasa...!)
+2015014020190,甜花,（甜花、できた……！）,(Tenka berhasil...!)
+2015014020200,甜花,"（ひとりで、ちゃんと……
+コインランドリー……初めて……！）","(Sendirian, dengan benar...
+laundry koin... untuk pertama kalinya...!)"
+2015014020210,甜花,…………,............
+2015014020220,甜花,"（──あ……
+自販機……）","(──Ah...
+Mesin penjual otomatis...)"
+2015014020230,甜花,"（待ってる間……
+ココアでも、飲もっかな……）","(Sambil menunggu...
+minum cokelat panas, mungkin...)"
+2015014020240,甜花,ふぅ…………,Huh............
+2015014020250,甜花,"──……
+……あ……","──...
+...Ah..."
+2015014020260,甜花,ココア、美味しい……,Cokelat panasnya enak...
+2015014020270,甜花,…………,............
+2015014020280,甜花,（た……楽しい……！）,(Me... menyenangkan...!)
+2015014020290,甜花,にへへ……,"Nihehe...
+"
+2015014020300,甜花,"ぐるぐる……
+ごうんごうん……！","Berputar-putar...
+gemuruh, gemuruh...!"
+2015014020310,甜花,"『も、もしもし……？
+プロデューサーさん……何……？』","""H-halo...?
+Produser-san... ada apa...?"""
+0000000000000,プロデューサー,"甜花、お疲れ様
+今度の仕事について伝えたいことがあってさ","Tenka, kerja bagus.
+Ada yang ingin aku sampaikan soal pekerjaan berikutnya."
+0000000000000,プロデューサー,"電話の方が早いと思ってな──
+今大丈夫か？","Aku pikir lewat telepon lebih cepat──
+sekarang tidak apa-apa?"
+2015014020320,甜花,"『う、うん……！
+大丈夫……だけど……』","""I-iya...!
+Tidak apa-apa... tapi..."""
+2015014020330,甜花,"『えと……いっこ、プロデューサーさんに
+聞きたいこと、ある……！』","""Um... ada satu hal yang ingin Tenka
+tanyakan kepada Produser-san...!"""
+0000000000000,プロデューサー,ん？,Hm?
+2015014020340,甜花,"『プロデューサーさん……
+今日ずっと、事務所こない……よね……！？』","""Produser-san...
+hari ini tidak datang ke kantor sama sekali... kan...!?"""
+2015014020350,甜花,『あと……はづきさんも……！』,"""Lalu... Hazuki-san juga...!"""
+0000000000000,プロデューサー,ああ、その予定だけど……,"Iya, rencananya begitu, tapi..."
+0000000000000,プロデューサー,"何か用事でもあるのか？
+それなら、遅くなるかもしれないけど事務所に──","Apa ada keperluan?
+Kalau begitu, mungkin agak malam, tapi aku akan ke kantor──"
+2015014020360,甜花,"『や、いい……！
+大丈夫……！　用事ないよ……！』","""Tidak, tidak usah...!
+Tidak apa-apa...! Tidak ada keperluan...!"""
+0000000000000,プロデューサー,そ、そうか？,B-begitu?
+0000000000000,プロデューサー,……ところで甜花、今どこにいるんだ？,"...Ngomong-ngomong Tenka, kamu sekarang di mana?"
+2015014020370,甜花,『え……』,"""Eh..."""
+2015014020380,甜花,『そ……外だよ……！』,"""Di... luar...!"""
+select,,"なんかすごい音が
+聞こえるんだが……","Aku mendengar suara
+berisik sekali..."
+select,,それなら後でかけ直すよ,"Kalau begitu, aku
+telepon lagi nanti."
+select,,そ、そうか……？,B-begitu...?
+0000000000000,プロデューサー,ゴウンゴウン、みたいな……,"Seperti gemuruh-gemuruh, begitu..."
+2015014020390,甜花,『あ、うん……！』,"""Ah, iya...!"""
+2015014020400,甜花,"『その──
+工事……！　工事やってるから……！』","""Itu──
+konstruksi...! Sedang ada konstruksi...!"""
+2015014020410,甜花,『たぶん、その音……！』,"""Mungkin itu suaranya...!"""
+0000000000000,プロデューサー,"おお……
+そ、そうか……？","Oh...
+b-begitu...?"
+2015014020420,甜花,"『──！
+できた……！』","""──!
+Selesai...!"""
+2015014020430,甜花,"『あ──工事、工事がね……？
+工事が……にへへ……』","""Ah──konstruksinya, ya...?
+Konstruksinya... nihehe..."""
+0000000000000,プロデューサー,…………甜花……？,............Tenka...?
+2015014020440,甜花,『え……！』,"""Eh...!"""
+2015014020450,甜花,"『……う、うん……！
+わかった……！　そう、だね……！』","""...I-iya...!
+Baik...! Benar juga, ya...!"""
+2015014020460,甜花,"『あと１時間くらいしたら、
+大丈夫だから……！』","""Sekitar 1 jam lagi,
+Tenka akan bisa...!"""
+2015014020470,甜花,『よろしく、お願いしまーす……！』,"""Mohon bantuannya...!"""
+2015014020480,甜花,『うん、そう……！』,"""Iya, begitu...!"""
+2015014020490,甜花,『──あ、できた……！』,"""──Ah, selesai...!"""
+0000000000000,プロデューサー,え？,Eh?
+2015014020500,甜花,"『じ、じゃなくて……
+信号……！　信号変わった……！』","""B-bukan...
+lampu lalu lintas...! Lampunya berubah...!"""
+2015014020510,甜花,『だから、じゃあね……！』,"""Jadi, sampai jumpa...!"""
+0000000000000,プロデューサー,"…………
+伝言、伝えそびれたな……","............
+Aku gagal menyampaikan pesannya..."
+info,produce_events/201501402.json,,
+Translator,@kotonekotoP,,

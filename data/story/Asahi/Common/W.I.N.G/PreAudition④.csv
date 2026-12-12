@@ -1,0 +1,21 @@
+id,name,text,trans
+4017001000210010,あさひ,"プロデューサーさん、わたし、今日はなんか
+いつもよりいい感じなんす！","Produser-san, hari ini aku entah kenapa
+rasanya lebih bagus dari biasanya!"
+0000000000000,プロデューサー,（気分が乗っているみたいだ）,(Kayaknya perasaannya lagi naik ya)
+select,,"たくさん練習
+したもんな","Kamu latihan
+banyak soalnya"
+select,,勝てそうだな,"Kayaknya
+bisa menang ya"
+select,,"いつも通りで
+大丈夫だ","Kayak biasanya aja
+nggak apa-apa kok"
+4017001000210020,あさひ,はいっす！　めいっぱい、成果を見せるっす！,Siap! Aku tunjukkan hasilnya sepuasnya!
+0000000000000,プロデューサー,（しっかり成果が披露できるといいな）,(Semoga hasilnya bisa ditampilkan dengan baik ya)
+4017001000210030,あさひ,そっすね、いつもよりはそんな気がするっす,"Iya ya, rasanya lebih gitu dari biasanya"
+0000000000000,プロデューサー,（よし、気負いはないみたいだ）,"(Oke, kayaknya dia nggak tegang ya)"
+4017001000210040,あさひ,そんなもんっすかねぇ……,Segitu aja ya……
+0000000000000,プロデューサー,（リラックスさせようと思ったが、逆効果だったか）,"(Kupikir mau bikin dia santai, tapi malah kebalikannya ya)"
+info,produce_communication_cheers/401700100021.json,,
+Translator,Autumn Cloud,,

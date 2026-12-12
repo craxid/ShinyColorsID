@@ -1,0 +1,92 @@
+id,name,text,trans
+0000000000000,スタッフ,"１日目の撮影はこれで終了でーす！
+お疲れ様でしたー！","Syuting hari pertama selesai sampai di sini!
+Terima kasih atas kerja kerasnya!"
+2014009010010,甘奈,お疲れ様でした～！,Terima kasih atas kerja kerasnya~!
+0000000000000,プロデューサー,甘奈、初めてのドラマの撮影どうだった？,"Amana, bagaimana syuting drama pertamamu?"
+2014009010020,甘奈,あ、プロデューサーさん、お疲れ様！,"Ah, Produser-san, terima kasih atas kerja kerasmu!"
+2014009010030,甘奈,みんな優しいし、いいお仕事ができそう☆,"Semua orang baik, kayaknya bisa jadi pekerjaan yang bagus☆"
+0000000000000,プロデューサー,それはよかった,Syukurlah.
+0000000000000,プロデューサー,"けど、撮影期間長いから
+頑張りすぎないようにするんだぞ","Tapi masa syutingnya panjang,
+jadi jangan terlalu memaksakan diri ya."
+0000000000000,プロデューサー,"少しでも調子が悪いと感じたら、
+すぐに言って──","Kalau merasa sedikit saja nggak enak badan,
+segera bilang--"
+0000000000000,プロデューサー,──寒くなってきたな──,--Mulai dingin ya--
+0000000000000,プロデューサー,──けほっ……！,--Uhuk...!
+2014009010040,甘奈,"……プロデューサーさん大丈夫？
+咳してるけど……","...Produser-san nggak apa-apa?
+Kamu batuk..."
+0000000000000,プロデューサー,"朝はなんともなかったんだけどな……
+撮影中に冷えたのかも……","Pagi tadi nggak apa-apa sih...
+Mungkin kedinginan waktu syuting..."
+2014009010050,甘奈,じゃ、早く部屋に戻って──,"Kalau begitu, cepat kembali ke kamar--"
+0000000000000,プロデューサー,──ああ、あったかくするよ,"--Ya, aku akan menghangatkan diri."
+2014009010060,甘奈,！　うん！,! Ya!
+0000000000000,プロデューサー,体調管理はしっかりしないといけないからな,Menjaga kondisi tubuh harus benar ya.
+2014009010070,甘奈,"えへへ、そうだね……！
+自分は大切にしないと、だもんね","Ehehe, iya ya...!
+Diri sendiri harus dijaga, kan."
+2014009010080,甘奈,"あ、それなら
+あとでお医者さんのところにも行こ？","Ah, kalau begitu
+nanti pergi ke dokter juga yuk?"
+select,,"医者
+苦手なんだよな","Aku nggak suka
+dokter."
+select,,そうだな……,Iya juga ya...
+select,,"行ってくるよ
+だけど","Aku akan pergi,
+tapi..."
+2014009010090,甘奈,そうなの……？,Begitu ya...?
+0000000000000,プロデューサー,ああ、注射とか特にダメでな,"Ya, terutama suntikan, aku nggak bisa."
+2014009010100,甘奈,"針、怖いもんね
+甘奈もあんまり得意じゃないかも……","Jarum memang menakutkan ya.
+Amana juga nggak terlalu bisa..."
+2014009010110,甘奈,……,...
+2014009010120,甘奈,あ、そうだ……！,"Ah, iya...!"
+2014009010130,甘奈,"プロデューサーさん！
+甘奈、ついて行くね！","Produser-san!
+Amana ikut ya!"
+0000000000000,プロデューサー,え？,Eh?
+2014009010140,甘奈,"ちっちゃい頃
+お母さんがそばにいたら平気だったもん！","Waktu kecil,
+kalau Ibu di dekatku aku nggak apa-apa!"
+2014009010150,甘奈,誰かが一緒ならきっと安心じゃないかな,"Kalau ada yang menemani, pasti lebih tenang kan."
+0000000000000,プロデューサー,"甘奈、ありがとう
+でも大丈夫だ。我慢はできるから","Amana, terima kasih.
+Tapi nggak apa-apa. Aku bisa menahannya."
+0000000000000,プロデューサー,このあとちゃんと行ってくるよ,Setelah ini aku akan pergi dengan benar.
+0000000000000,プロデューサー,"確かにちゃんと診てもらった方がよさそうだ
+悪化したらまずいし","Memang kayaknya lebih baik diperiksa dengan benar.
+Kalau memburuk, gawat."
+2014009010160,甘奈,うん、それがいいよ！,"Ya, itu yang terbaik!"
+0000000000000,プロデューサー,……けほっ……！,...Uhuk...!
+2014009010170,甘奈,やっぱり風邪っぽいね……,Memang kayaknya flu ya...
+2014009010180,甘奈,！,!
+2014009010190,甘奈,プロデューサーさん、ちょっとしゃがんでくれる？,"Produser-san, bisa jongkok sebentar?"
+0000000000000,プロデューサー,？　ああ……,? Ya...
+2014009010200,甘奈,"甘奈のコートだから、袖は通せないと思うけど
+……少しでもあったかくした方がいいかなって……","Ini mantel Amana, jadi lengannya mungkin nggak muat,
+tapi... kupikir lebih baik sedikit lebih hangat..."
+0000000000000,プロデューサー,"ありがとう、甘奈
+ちょっとだけ借りるな","Terima kasih, Amana.
+Kupinjam sebentar ya."
+0000000000000,プロデューサー,おお、すごくあったかいな,"Wah, hangat sekali."
+2014009010210,甘奈,"えへへ、よかった
+明日からはちゃんとあったかくして外出ようね☆","Ehehe, syukurlah.
+Mulai besok pakai pakaian hangat yang benar saat keluar ya☆"
+0000000000000,プロデューサー,"甘奈も予防のために
+うがいとかしてくれ","Amana juga untuk pencegahan
+berkumur dan sebagainya ya."
+2014009010220,甘奈,うん、そうするね！,"Ya, akan kulakukan!"
+2014009010230,甘奈,だ、け、ど！,Ta-pi!
+0000000000000,プロデューサー,ど、どうした？,A-ada apa?
+2014009010240,甘奈,こういう時くらいは自分のことだけ気にしちゃっていいの！,"Di saat seperti ini, kamu boleh memikirkan dirimu sendiri saja!"
+2014009010250,甘奈,"甘奈のことは気にしない！
+かえって疲れちゃうでしょ？","Jangan khawatirkan Amana!
+Malah jadi capek, kan?"
+0000000000000,プロデューサー,けど、やっぱり気になっちゃうしなぁ,"Tapi, tetap saja aku khawatir..."
+2014009010260,甘奈,それよりも、今は自分の体調管理だよ！,"Daripada itu, sekarang jaga kondisi tubuhmu sendiri!"
+info,produce_events/201400901.json,,
+Translator,Yuzukicchi,,

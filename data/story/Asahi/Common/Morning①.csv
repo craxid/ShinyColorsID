@@ -1,0 +1,28 @@
+id,name,text,trans
+1017001000110010,あさひ,～♪,~♪
+0000000000000,プロデューサー,"おはよう、あさひ
+何かいいことでもあったのか？","Selamat pagi, Asahi.
+Ada hal baik apa nih?"
+1017001000110020,あさひ,すごい晴れてるじゃないっすか！,Cerah banget kan di luar!
+0000000000000,プロデューサー,晴れてる……？,Cerah……?
+select,,"いいことが
+ありそうだよな","Kayaknya bakal ada
+hal baik nih"
+select,,洗濯物がよく乾くな,"Cucian bakal
+cepat kering"
+select,,"何か関係が
+あるのか？","Emangnya ada
+hubungannya?"
+1017001000110030,あさひ,プロデューサーさんもそう思うっすよね！,Produser-san juga mikir gitu kan!
+1017001000110040,あさひ,"何かいいこと起きるっすよ～、きっと！
+ちょっと外出て探してくるっす！","Pasti ada hal baik yang terjadi~, yakin deh!
+Aku keluar sebentar buat nyarinya ya!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya seru juga)"
+1017001000110050,あさひ,なるほど～、わたしにはない発想っす！,"Gitu ya~, aku nggak kepikiran sampai situ!"
+1017001000110060,あさひ,面白いこと言うっすね！　プロデューサーさん！,Kamu ngomong hal yang menarik ya! Produser-san!
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan bisa ngobrol normal lah)"
+1017001000110070,あさひ,そう言われるとないっすね～……,"Kalau dibilang gitu, emang nggak ada ya~……"
+1017001000110080,あさひ,じゃあ、面白いこともなさそっすね、今日は,"Kalau gitu, hari ini kayaknya nggak ada yang seru ya"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… Aduh. Harusnya aku bilang hal lain……)
+info,produce_communications/101700100011.json,,
+Translator,Autumn Cloud,,

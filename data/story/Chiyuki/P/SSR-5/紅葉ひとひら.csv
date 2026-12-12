@@ -1,0 +1,81 @@
+id,name,text,trans
+2016012010010,千雪,お茶、淹れますね,Saya buatkan teh ya.
+0000000000000,プロデューサー,"えっ？
+いいよ、今レッスンから帰ってきたばかりなのに","Eh?\nTidak usah, kamu baru pulang dari pelajaran."
+2016012010020,千雪,"今日はダンスのキレがいいって
+先生に褒められちゃったんです","Hari ini guru memuji saya,\nkatanya gerakan dansa saya tajam."
+2016012010030,千雪,だから、絶好調なんですよ♪,Karena itu saya sedang dalam kondisi terbaik♪
+2016012010040,千雪,それに、私も飲むので……,"Lagi pula saya juga mau minum, jadi..."
+0000000000000,プロデューサー,じゃあ、絶好調な千雪にお願いしようかな,"Kalau begitu, aku minta tolong pada Chiyuki\nyang sedang dalam kondisi terbaik."
+2016012010050,千雪,はい……！　ちょっと待っててくださいね,Baik...! Tunggu sebentar ya.
+0000000000000,プロデューサー,"ああ
+そうだ、じゃあ、何かお茶請け……","Iya.\nOh iya, kalau begitu camilan pendamping tehnya..."
+0000000000000,プロデューサー,うーん……そうだなぁ,Hmm... begitu ya.
+0000000000000,プロデューサー,千雪、温泉饅頭ともみじ饅頭、どっちがいい？,"Chiyuki, kamu mau onsen manjuu atau momiji manjuu?"
+2016012010060,千雪,もみじ饅頭……！,Momiji manjuu...!
+0000000000000,プロデューサー,うん、わかった,"Iya, mengerti."
+2016012010070,千雪,わぁ……！　可愛いなぁ……！,Wah...! Lucu sekali...!
+0000000000000,プロデューサー,"ははっ
+千雪は饅頭も可愛がるんだな","Haha.\nChiyuki juga menyayangi manjuu, ya."
+2016012010080,千雪,"だって、このちょっと丸くてぽてっとしたところとか
+可愛いと思いません？","Soalnya, bentuknya yang agak bulat dan montok ini,\nmenurutmu tidak lucu?"
+0000000000000,プロデューサー,確かに、ちょっと可愛いかもしれないな,"Memang, mungkin agak lucu."
+2016012010090,千雪,"ふふっ
+いただきます……！",Fufu.\nSelamat makan...!
+0000000000000,プロデューサー,いただきます,Selamat makan.
+2016012010100,千雪,あっ……プロデューサーさん、ほら,"Ah... Produser-san, lihat."
+2016012010110,千雪,ほら、窓の外も紅葉ですよ,"Lihat, di luar jendela juga ada daun musim gugur."
+0000000000000,プロデューサー,本当だ……綺麗だな,Benar... indah sekali.
+2016012010120,千雪,"紅葉を見ながらもみじ饅頭を食べるって
+なんかすごく贅沢な気分……！","Makan momiji manjuu sambil melihat daun musim gugur,\nrasanya mewah sekali...!"
+0000000000000,プロデューサー,"そうだな
+そんなこと、考えたこともなかったけど","Iya.\nAku tidak pernah memikirkan hal seperti itu, tapi"
+0000000000000,プロデューサー,こういう千雪の感性は大事にしないとな,kepekaan Chiyuki seperti ini harus kuhargai.
+2016012010130,千雪,私の感性……ですか……,Kepekaan saya... ya...
+0000000000000,プロデューサー,饅頭まで可愛がるとことかな,Seperti menyayangi manjuu juga.
+2016012010140,千雪,"もう……！
+だって可愛いじゃないですか","Duh...!\nSoalnya lucu, kan?"
+select,,千雪らしいな,"Chiyuki sekali, ya."
+select,,温泉饅頭も捨てがたいな,Onsen manjuu juga\nsayang dilewatkan.
+select,,もうすっかり秋だな,"Sudah benar-benar\nmusim gugur, ya."
+2016012010150,千雪,そうですか？,Begitu ya?
+0000000000000,プロデューサー,うん,Iya.
+2016012010160,千雪,"──もう……！
+プロデューサーさんだけわかって……",──Duh...!\nHanya Produser-san yang mengerti...
+2016012010170,千雪,説明してください,Tolong jelaskan pada saya.
+0000000000000,プロデューサー,え？　いや……,Eh? Tidak...
+0000000000000,プロデューサー,"ごめんな
+勝手に『千雪らしい』なんて──",Maaf.\nAku sembarangan bilang 'Chiyuki sekali'──
+2016012010180,千雪,"──ああっ、その
+私、責めたりしたわけじゃなくて……！","──Ah, itu...\nSaya bukan menyalahkanmu, kok...!"
+0000000000000,プロデューサー,"……ふっ
+はははっ……！",...Pfft.\nHahaha...!
+2016012010190,千雪,"……！？
+な、なんでしょう……！　すみません……！",...!?\nA-apa...! Maaf...!
+0000000000000,プロデューサー,いや、すまんすまん……,"Tidak, maaf, maaf..."
+0000000000000,プロデューサー,千雪らしいよ、やっぱり,"Memang Chiyuki sekali, ya."
+2016012010200,千雪,温泉饅頭もいいですよね、素朴で,"Onsen manjuu juga enak ya, sederhana."
+2016012010210,千雪,"でも、こういう凝った形をしてるもの見ると、
+やっぱり惹かれちゃうんです……！","Tapi kalau melihat yang bentuknya rumit seperti ini,\nsaya tetap tertarik...!"
+0000000000000,プロデューサー,"確かに、
+雑貨とか可愛らしい置物みたいにも見えるもんなぁ","Memang,\nterlihat seperti barang-barang lucu atau pajangan kecil juga."
+2016012010220,千雪,"ふふっ
+はい……",Fufu.\nIya...
+0000000000000,プロデューサー,"でも、最近は可愛い温泉饅頭もあるぞ
+うさぎの形してたりとかな","Tapi belakangan ini ada juga onsen manjuu yang lucu, lho.\nSeperti berbentuk kelinci."
+2016012010230,千雪,わ、そんなのがあるんですね……！,"Wah, ada yang seperti itu ya...!"
+0000000000000,プロデューサー,今度出張で見かけたら買ってくるよ,"Lain kali kalau kulihat saat perjalanan dinas, akan kubelikan."
+2016012010240,千雪,"素敵……
+ありがとうございます",Indah sekali...\nTerima kasih banyak.
+2016012010250,千雪,そうですね……,"Iya, benar..."
+2016012010260,千雪,秋も、大好きな季節です,Musim gugur juga musim kesukaan saya.
+2016012010270,千雪,"空も綺麗だし、紅葉も……
+本当に素敵で、それに……","Langitnya indah, daun musim gugurnya...\nbenar-benar indah, lalu..."
+2016012010280,千雪,食べ物も美味しいですしね,makanannya juga enak.
+0000000000000,プロデューサー,"ははっ
+俺は確かに食欲の秋だな","Haha.\nKalau aku, memang nafsu makan musim gugur."
+2016012010290,千雪,ふふっ,Fufu.
+2016012010300,千雪,"食べすぎないように、
+お互いに気を付けなきゃ、ですね","Kita harus saling mengingatkan\nuntuk tidak makan berlebihan, ya."
+info,produce_events/201601201.json,,
+Translator,cloverbunz,,

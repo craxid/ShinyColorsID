@@ -1,0 +1,96 @@
+id,name,text,trans
+2015009030010,甜花,"『──内側から鍵のかかった密室、
+これはまさに不可能犯罪という他ない』","“──Ruang tertutup yang terkunci dari dalam,\nini memang tidak lain kejahatan mustahil.”"
+2015009030020,甜花,"『……しかし、この完全密室
+たったひとりだけは破ることが可能です』",“……Namun ruang tertutup sempurna ini\nhanya satu orang yang bisa membobolnya.”
+2015009030030,甜花,『……つまり、状況からしゅいさつするに……』,"“……Jadi, dari situasi disimpulkan……”"
+0000000000000,プロデューサー,（──ん？）,(──Hm?)
+2015009030040,甜花,………………,……………………
+2015009030041,甜花,……あうう……,……Auu……
+0000000000000,プロデューサー,"大丈夫だ甜花！
+ここまでちゃんと読めてたじゃないか！","Tidak apa-apa, Tenka!\nSampai sini kamu bisa membacanya dengan benar!"
+0000000000000,プロデューサー,"せっかく主演に抜擢されたんだ
+探偵役、練習すればばっちりこなせるようになるさ","Kamu terpilih jadi pemeran utama.\nPeran detektif, kalau latihan pasti bisa dilakukan sempurna."
+2015009030050,甜花,"そ、そうだよね……！
+次は、ちゃんと……！","B-begitu, ya……!\nBerikutnya dengan benar……!"
+2015009030060,甜花,"『──状況から推察するに、
+はんこ、犯行が可能なのはただひとり……』","“──Dari situasi disimpulkan,\nhanko, yang bisa melakukan kejahatan hanya satu orang……”"
+2015009030070,甜花,『………………』,“……………………”
+2015009030080,甜花,……あう……,……Au……
+0000000000000,プロデューサー,（甜花、ドツボに嵌ってしまってるな……）,(Tenka terjebak kebuntuan……)
+select,,発声練習をしてみよう,Ayo coba latihan vokal.
+select,,一緒に読んでみよう,Ayo baca bersama.
+select,,どんな台本だったっけ？,Naskahnya seperti apa?
+0000000000000,プロデューサー,"あめんぼあかいなあいうえお
+……ほら、甜花も","Amenbo akai na a i u e o.\n……Lihat, Tenka juga."
+2015009030090,甜花,"え、えと……
+あめんぼあかいなあいうえお",A-anu……\namenbo akai na a i u e o.
+0000000000000,プロデューサー,"ほら、俺より全然発声がいいじゃないか
+さすが甜花だな","Lihat, vokalisasimu jauh lebih bagus dariku.\nMemang Tenka."
+2015009030100,甜花,"そ、そうかな……
+に、にへへ……","B-begitu, ya……\nn-nihehe……"
+0000000000000,プロデューサー,"ああ……
+──そうだ、早口言葉なんかも言えるんじゃないか？","Iya……\n──Benar, kamu juga bisa bilang tongue twister, kan?"
+2015009030110,甜花,早口言葉……？,Tongue twister……?
+0000000000000,プロデューサー,"ああ、そうだな……
+……みぎめみぎみみみみみみみぎめ！","Iya, begitu, ya……\n……Migi me migi mimi mimimi migi me!"
+0000000000000,プロデューサー,"……正しくは、右目、右耳、右耳、右目、だ
+本当は３回言うんだけどな……","……Yang benar mata kanan, telinga kanan, telinga kanan, mata kanan.\nSebenarnya dikatakan 3 kali……"
+2015009030120,甜花,え、えと……えと……目、耳、耳、目……？,"A-anu…… anu…… mata, telinga, telinga, mata……?"
+2015009030130,甜花,"──右目右耳右耳右目、右目右耳右耳右目、
+右目右耳右耳右目……！","──Mata kanan telinga kanan telinga kanan mata kanan, mata kanan telinga kanan telinga kanan mata kanan,\nmata kanan telinga kanan telinga kanan mata kanan……!"
+2015009030140,甜花,"…………っ！
+……言え、た……？",…………!\n……Tenka bisa bilang……?
+0000000000000,プロデューサー,ああ、ちゃんと言えたじゃないか！,"Iya, kamu bisa bilang dengan benar!"
+0000000000000,プロデューサー,"俺も言えない早口言葉だって言えるんだ
+台本くらい、簡単に読めるよ、甜花なら",Tongue twister yang aku juga tidak bisa kamu bisa bilang.\nNaskah saja mudah dibaca kalau Tenka.
+2015009030150,甜花,甜花なら……,Kalau Tenka……
+2015009030160,甜花,"て、甜花……
+もう一回、やってみる……！",T-Tenka akan coba sekali lagi……!
+2015009030170,甜花,"だ、だから……
+プロデューサーさん、そこで……見てて……！","J-jadi……\nProduser-san, lihat Tenka di sana……!"
+0000000000000,プロデューサー,"自分のセリフだけを読んでるから、
+流れがつかみにくくなってるんじゃないか？","Karena hanya membaca dialog sendiri,\nalurnya jadi sulit ditangkap, kan?"
+2015009030180,甜花,いいの……？,Boleh……?
+0000000000000,プロデューサー,"チェック用の台本、まだ返してなかったはずだし──
+あ、でも、演技力は期待しないでくれよな","Naskah cek sepertinya belum kukembalikan──\nah, tapi jangan harapkan kemampuan akting."
+2015009030190,甜花,うん、へたっぴでも……大丈夫……！,"Iya, meski payah tidak apa-apa……!"
+0000000000000,プロデューサー,はは……,Haha……
+2015009030200,甜花,"『──内側から鍵のかかった密室、
+これはまさに不可能犯罪という他ない』","“──Ruang tertutup yang terkunci dari dalam,\nini memang tidak lain kejahatan mustahil.”"
+0000000000000,プロデューサー,"『容疑者は全員鍵のかかった部屋にいた！
+犯行は不可能だ！』",“Semua tersangka berada di ruangan terkunci!\nKejahatan mustahil!”
+2015009030210,甜花,"『一見そうでしょう。しかし、このふたつの密室、
+たったひとりだけ破ることが可能です』",“Sekilas begitu. Namun dua ruang tertutup ini\nhanya satu orang yang bisa membobolnya.”
+0000000000000,プロデューサー,"『誰だ！？
+犯人は──誰だっていうんだ！』",“Siapa!?\nPelakunya──siapa katamu!”
+2015009030220,甜花,"『──状況から推察するに、
+犯行が可能なのはただひとり……』","“──Dari situasi disimpulkan,\nyang bisa melakukan kejahatan hanya satu orang……”"
+0000000000000,プロデューサー,（よし……！）,(Baik……!)
+0000000000000,プロデューサー,"──あ、あっと、えっと……
+『そ、それはいったい──！？』","──Ah, ah, anu……\n“I-itu sebenarnya──!?”"
+2015009030230,甜花,『……犯人は、あなたです！』,“……Pelakunya Anda!”
+2015009030240,甜花,"え、えと……
+洋館……閉じこめられちゃって……事件、起きて……",A-anu……\nmereka terjebak di rumah bergaya Barat…… dan kejadian terjadi……
+2015009030250,甜花,"でも……女の子の、探偵が……
+色んな謎、解いて……敵、やっつけて……",Tapi detektif perempuan……\nmemecahkan berbagai misteri…… dan mengalahkan musuh……
+2015009030260,甜花,すごい……かっこいい……！,Hebat…… keren……!
+0000000000000,プロデューサー,"なるほど……
+──それで、そのかっこいい探偵が甜花なんだな",Begitu……\n──Lalu detektif keren itu Tenka.
+2015009030270,甜花,え……,Eh……
+2015009030280,甜花,"え、えと、そうだけど……
+でも、甜花じゃ……","A-anu, begitu, tapi……\ntapi Tenka tidak……"
+0000000000000,プロデューサー,"甜花は、なってみたくないか？
+すごくてかっこいい探偵に",Tenka tidak ingin jadi seperti itu?\nDetektif yang hebat dan keren.
+2015009030290,甜花,なりたい……でも……,Tenka ingin jadi…… tapi……
+0000000000000,プロデューサー,"でも、なんて心配しなくて大丈夫さ
+甜花がやりたいなら、みんな全力でサポートする","Tapi tidak perlu khawatir.\nKalau Tenka ingin melakukannya, semua orang mendukung sepenuh tenaga."
+2015009030300,甜花,みんな……,Semua orang……
+0000000000000,プロデューサー,"ひとりだと、できないかもって思うこともあるかもしれない
+でも、甜花の力になるみんなを信じれば……どうだ？",Sendiri mungkin ada hal yang kamu pikir tidak bisa.\nTapi kalau percaya semua orang yang jadi kekuatan Tenka…… bagaimana?
+2015009030310,甜花,"そう、だよね……
+みんな、すごくて……すごいから……","Begitu, ya……\nsemua orang hebat…… dan hebat, jadi……"
+2015009030320,甜花,"きっと……
+甜花も、どうにかしてくれる……はず……！",Pasti……\nmereka akan mengurus Tenka juga……!
+info,produce_events/201500903.json,,
+Translator,"@kotonekotoP, Rinka",,

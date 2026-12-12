@@ -1,0 +1,46 @@
+id,name,text,trans
+1015002010010,甜花,すー……すー……,Suu... suu...
+0000000000000,プロデューサー,──甜花……甜花,──Tenka... Tenka.
+1015002010020,甜花,"んー……
+すー……すー……","Ng...
+suu... suu..."
+0000000000000,プロデューサー,"あんまりソファで眠っていると、
+身体を痛くするぞ？","Kalau terlalu banyak tidur di sofa,
+badanmu akan sakit, lho?"
+0000000000000,プロデューサー,"ちゃんと家に帰った方がいい……
+──甜花","Sebaiknya pulang ke rumah dengan benar...
+──Tenka."
+1015002010030,甜花,"……ふえっ……
+あ、えと…………おはようございます……","...Fuee...
+ah, anu............ selamat pagi..."
+0000000000000,プロデューサー,"ああ、おはよう
+もう夕方だけどな","Iya, selamat pagi.
+Padahal sudah sore, sih."
+1015002010040,甜花,"夕方……！？
+た、たくさん寝ちゃった……ふあぁ……","Sore...!?
+Te-Tenka tidur banyak... fuaa..."
+0000000000000,プロデューサー,"いや、甜花があんまり気持ちよさそうで、
+俺もなかなか起こせなかったよ","Tidak, kamu kelihatan sangat nyaman, Tenka,
+aku juga jadi tidak bisa membangunkanmu."
+1015002010050,甜花,……にへへ……,...Nihehe...
+1015002010060,甜花,甜花、今日のレッスンも……頑張った……！,Tenka di lesson hari ini juga sudah berjuang...!
+1015002010070,甜花,"だから、ご褒美……！
+いっぱい、お昼寝……！","Jadi ini hadiah...!
+Tidur siang banyak...!"
+0000000000000,プロデューサー,"そうかそうか。そのご褒美は大切だな
+ゆっくり休めたか？","Begitu, ya. Hadiah itu penting, ya.
+Apa kamu bisa istirahat dengan santai?"
+1015002010080,甜花,"うん……！
+夢の中でも……寝てた……","Iya...!
+Di mimpi juga Tenka tidur..."
+0000000000000,プロデューサー,"はは、夢の中でもか？
+甜花は本当に眠り姫だなあ","Haha, di mimpi juga?
+Kamu sungguh putri tidur, ya, Tenka."
+1015002010110,甜花,"にへへ……
+夢でも、ぽかぽか……ひなたぼっこ……","Nihehe...
+di mimpi juga hangat... berjemur..."
+1015002010120,甜花,"いつまでもいつまでも、お昼寝しましたとさ……
+めでたし、めでたし……すぅ……","Tenka tidur siang selamanya, selamanya, katanya...
+bahagia selamanya... suu..."
+info,produce_events/101500211.json,,
+Translator,kotonekotoP/Doodle(Tuna),,

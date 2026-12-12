@@ -1,0 +1,33 @@
+id,name,text,trans
+0000000000000,プロデューサー,"何か悩んでるみたいだな
+どうしたんだ？","Kelihatannya kamu sedang bingung.
+Kenapa?"
+1014001001010010,甘奈,"あのね、プロデューサーさん
+今度、甜花ちゃんに何かプレゼントしたいんだ","Begini, Produser-san.
+Nanti aku ingin memberi hadiah untuk Tenka-chan."
+1014001001010020,甘奈,うーん……何がいいか迷うなぁー,Hmm…… Aku bingung apa yang bagus.
+0000000000000,プロデューサー,（甜花へのプレゼントか……）,"(Hadiah untuk Tenka, ya……)"
+select,,レッスン用のスニーカー,Sneakers untuk latihan.
+select,,やっぱりお菓子かな,"Kue saja, ya."
+select,,新しいパソコンとか,"Komputer baru, misalnya."
+1014001001010030,甘奈,"スニーカーかぁ、確かに甜花ちゃん、
+最近すごいレッスンがんばってるから実用性高いかも","Sneakers, ya. Memang Tenka-chan
+belakangan ini giat latihan, jadi mungkin sangat berguna."
+1014001001010040,甘奈,"甘奈にはなかった発想だよ！
+ありがと☆","Itu ide yang tidak terpikir oleh Amana!
+Terima kasih☆"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1014001001010050,甘奈,"お菓子か
+意外性はないけど、確実だね☆","Kue, ya.
+Tidak mengejutkan, tapi pasti disukai☆"
+1014001001010060,甘奈,"よーし、
+甜花ちゃんが喜ぶお菓子の組み合わせを考えよっと","Baik,
+aku pikirkan kombinasi kue yang akan membuat Tenka-chan senang."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1014001001010070,甘奈,"うーん……
+喜んでくれるとは思うんだけど～","Hmm……
+Kurasa dia akan senang, sih."
+1014001001010080,甘奈,ちょっと、女子高生のお財布事情的に厳しいかなー,Tapi agak berat untuk dompet siswi SMA.
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101400100101.json,,
+Translator,Aria,,

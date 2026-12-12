@@ -1,0 +1,83 @@
+id,name,text,trans
+0000000000000,プロデューサー,──綺麗な色だな,──Warna yang indah ya
+2016008020010,千雪,わ、プロデューサーさん……！,"Wah, Produser-san……!"
+2016008020020,千雪,"今戻られたんですね
+お疲れ様です",Anda baru kembali ya\nterima kasih atas kerja kerasnya
+0000000000000,プロデューサー,うん、お疲れ様,"Iya, kerja bagus"
+0000000000000,プロデューサー,"……って、飲み物の色よりもこっちの方を
+先に言うべきだったな……すまん","……Eh, daripada warna minuman, ini yang\nharusnya kukatakan dulu ya…… maaf"
+2016008020030,千雪,ふふっ、いえいえ……！,"Fufu, tidak tidak……!"
+2016008020040,千雪,これ、レモネードなんです,Ini lemonade
+2016008020050,千雪,事務所に来る途中のカフェで見つけて……,Saya menemukannya di kafe dalam perjalanan ke kantor……
+2016008020060,千雪,"綺麗だし飲みたくなって
+買っちゃいました",indah dan saya ingin minum\njadi saya beli
+0000000000000,プロデューサー,"へえ……！
+そんなものがあるんだな",Hee……!\nAda hal seperti itu ya
+2016008020070,千雪,"はい
+青と黄色のグラデーションなんて、珍しいですよね",Iya\nGradasi biru dan kuning langka ya
+0000000000000,プロデューサー,そうだな、初めて見たよ,"Iya ya, baru pertama kali kulihat"
+0000000000000,プロデューサー,"……ちなみに、味はちゃんと
+レモネードなのか……？","……Ngomong-ngomong, rasanya benar-benar\nlemonade ya……?"
+2016008020080,千雪,"あ……
+実は、まだ一口も飲んでないんです","Ah……\nsebenarnya, saya belum minum seteguk pun"
+2016008020090,千雪,…………,…………
+2016008020100,千雪,"せっかく綺麗なグラデーションなのに、
+混ざってしまうから……","Padahal gradasinya indah,\nkarena akan tercampur……"
+0000000000000,プロデューサー,そうか……,Begitu ya……
+select,,"また買えば
+いいんじゃないか？","Beli lagi saja\nbagus, bukan?"
+select,,"それじゃあ、
+写真を撮っておくとか","Kalau begitu,\nfoto saja"
+select,,"それは
+もったいないと思うぞ",Itu\nsayang menurutku lho
+2016008020110,千雪,そ、それはそうなんですけど……！,"I-itu memang begitu, tapi……!"
+2016008020120,千雪,"でも、
+そういうことじゃなくって……！","Tapi,\nbukan maksud begitu……!"
+0000000000000,プロデューサー,"……？
+何か、千雪なりのこだわりがあるんだな……",……?\nAda kelekatan khas Chiyuki ya……
+0000000000000,プロデューサー,俺でよければ話を聞くが……,"Kalau aku tidak apa-apa, aku dengar ceritanya……"
+2016008020130,千雪,"……い、いえっ
+そんな、大したことではないんです……！",……Ti-tidak\nbukan hal besar kok……!
+2016008020140,千雪,──ええと、だから,"──Ehm, karena itu"
+2016008020150,千雪,"それでは、ひと思いにいただきます……！
+──えいっ","Kalau begitu, saya minum sekaligus ya……!\n──Ei"
+0000000000000,プロデューサー,"おお……
+ど、どうだ……？",Oh……\nBa-bagaimana……?
+2016008020160,千雪,"……ちゃんとレモネードですっ
+甘くて美味しくて──",……Benar-benar lemonade\nmanis dan enak──
+2016008020170,千雪,……少しだけ、苦いです,……sedikit pahit
+2016008020180,千雪,"……そ、それはもう
+撮り終えてまして……",……I-itu sudah\nsaya foto……
+0000000000000,プロデューサー,"えっ、そうか……
+それなら……うーん","Eh, begitu ya……\nkalau begitu…… hmm"
+2016008020190,千雪,"す、すみません……！
+そんなに真剣に考えていただいてしまって……",Ma-maaf……!\nAnda sampai memikirkannya seserius itu……
+0000000000000,プロデューサー,"あ、いや
+俺こそ大したアドバイスもできずに……すまない","Ah, tidak\naku juga tidak bisa memberi saran besar…… maaf"
+0000000000000,プロデューサー,……でも、色々考えるよりもさ,"……Tapi, daripada memikirkan berbagai hal"
+0000000000000,プロデューサー,"千雪がレモネードを飲みたいと
+思って買ったなら……",kalau Chiyuki membeli karena ingin\nminum lemonade……
+0000000000000,プロデューサー,"素直にその気持ちを大切にするのが
+一番いいと思うぞ",menghargai perasaan itu dengan jujur\nyang terbaik menurutku lho
+0000000000000,プロデューサー,レモネードのことだけに限らないけどな,Tidak terbatas lemonade saja sih
+2016008020200,千雪,"わ……な、なんだかご心配をおかけして
+しまったみたいで……すみません",Wah…… a-aku sepertinya membuat Anda khawatir\n……maaf
+2016008020210,千雪,"ありがとうございます、
+プロデューサーさん","Terima kasih,\nProduser-san"
+2016008020220,千雪,"……？
+そ、そうでしょうか……",……?\nBe-begitu ya……
+0000000000000,プロデューサー,"ああ
+冷たくて美味しいうちに飲んだ方が",Iya\nLebih baik minum selagi dingin dan enak
+0000000000000,プロデューサー,"……なんというか、
+そのレモネードのため……？　にもなるんじゃないかな","……Bagaimana ya,\ndemi lemonade itu……? juga mungkin"
+2016008020230,千雪,…………,…………
+0000000000000,プロデューサー,"……はは
+なんか変なこと言っちゃったけど……","……Haha\naku bilang hal aneh sih, tapi……"
+2016008020240,千雪,"……いえ
+そうですよね",……Tidak\niya ya
+2016008020250,千雪,レモネード、素直に飲むことにします……！,"Lemonade, saya minum dengan jujur ya……!"
+0000000000000,プロデューサー,おう,Oke
+0000000000000,プロデューサー,……どうだ？,……Bagaimana?
+2016008020260,千雪,……ふふ、美味しいです,"……Fufu, enak"
+info,produce_events/201600802.json,,
+Translator,cloverbunz,,

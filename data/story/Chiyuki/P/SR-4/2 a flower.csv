@@ -1,0 +1,60 @@
+id,name,text,trans
+2016009110010,千雪,……いい香り……,……Wangi yang enak……
+0000000000000,プロデューサー,ああ、そうだな,"Iya, betul ya"
+2016009110020,千雪,"ふふ、なんだか
+お仕事を頑張ったぶん、癒されますね……！","Fufu, entah kenapa\nsebesar usaha bekerja, kita disembuhkan ya……!"
+0000000000000,プロデューサー,……癒される、か……,……Disembuhkan ya……
+2016009110030,千雪,……？,……?
+0000000000000,プロデューサー,"いや、『花の香りに癒される』って
+あまり考えたことがなかったからさ","Tidak, 'disembuhkan wangi bunga'\naku tidak terlalu pernah memikirkannya"
+2016009110040,千雪,ええっ、そうなんですか……！,"Ee, begitu ya……!"
+0000000000000,プロデューサー,"はは、俺には改めて花の香りを嗅ぐような機会も
+そうないからな","Haha, aku juga tidak terlalu punya kesempatan\nmencium wangi bunga lagi"
+0000000000000,プロデューサー,"だから、今日はここに来れて
+新鮮で楽しいよ","Karena itu, hari ini bisa datang ke sini\nsegar dan menyenangkan"
+2016009110050,千雪,"そうですか……！
+でしたら、よかったです","Begitu ya……!\nKalau begitu, syukurlah"
+2016009110060,千雪,"少し、付き合っていただいてしまって
+悪いなと思ってたので……！",Saya merasa tidak enak karena\nsedikit membuat Anda menemani……!
+0000000000000,プロデューサー,"そうだったのか……？
+そんなふうに思わなくていいんだからな",Begitu ya……?\nTidak perlu berpikir begitu lho
+2016009110070,千雪,……ふふ、ありがとうございます,"……Fufu, terima kasih"
+2016009110080,千雪,──私、お花屋さんによく来るんです,──Saya sering datang ke toko bunga
+0000000000000,プロデューサー,……？,……?
+2016009110090,千雪,"嬉しいことがあった日とか、
+……なんでもなかった日とか","Hari ada hal menyenangkan,\n……hari tidak ada apa-apa"
+2016009110100,千雪,"その日の気分のお花を買って、お部屋に飾る
+ということをやっていて……","membeli bunga sesuai suasana hari itu dan menghias kamar,\nhal seperti itu saya lakukan……"
+0000000000000,プロデューサー,……──やっていて……？,……──Lakukan……?
+2016009110110,千雪,"ええと、それで……
+ある意味日記のようなものといいますか……","Ehm, lalu……\ndalam arti tertentu seperti buku harian, atau……"
+2016009110120,千雪,"そういうことが、
+私の中で最近のブームになってるんですけど──","Hal seperti itu\nbelakangan ini jadi tren dalam diri saya, tapi──"
+2016009110130,千雪,"……って、すみません
+またよくわからない話をしてしまって","……Eh, maaf\nsaya bicara hal yang tidak jelas lagi"
+0000000000000,プロデューサー,いやいや、そんなことないぞ,"Tidak tidak, bukan begitu"
+0000000000000,プロデューサー,"それに、千雪の考えとか好きなものについては
+もっと教えてくれると嬉しいよ","Lalu, soal pemikiran dan hal yang disukai Chiyuki\naku senang kalau kamu lebih memberitahuku"
+0000000000000,プロデューサー,"それがきっと、アイドル桑山千雪を
+輝かせることに繋がると思うからさ",Itu pasti terhubung untuk membuat\nidol Kuwayama Chiyuki bersinar
+2016009110140,千雪,プロデューサーさん……！,Produser-san……!
+2016009110150,千雪,"はいっ
+ありがとうございます",Baik\nTerima kasih
+0000000000000,プロデューサー,おう！,Oke!
+2016009110160,千雪,"──それじゃあ
+今日のお花、決めましたっ","──Kalau begitu\nbunga hari ini, sudah saya putuskan"
+2016009110170,千雪,買ってくるので、少し待っていていただけますか？,"Saya beli dulu, bisa tunggu sebentar?"
+0000000000000,プロデューサー,"おお、そうか
+わかったよ","Oh, begitu ya\nBaik"
+0000000000000,プロデューサー,…………,…………
+0000000000000,プロデューサー,千雪──,Chiyuki──
+2016009110180,千雪,……？,……?
+0000000000000,プロデューサー,今日は千雪にとって、どんな日だったんだ？,Hari ini bagi Chiyuki hari seperti apa?
+2016009110190,千雪,"──！
+……ふふっ",──!\n……Fufu
+2016009110200,千雪,"今日は、プロデューサーさんに
+もうひとつ私のことを知ってもらえて嬉しかったです","Hari ini, saya senang Produser-san\nbisa mengenal satu hal lagi tentang saya"
+2016009110210,千雪,"だから──
+そんな気持ちがこもったお花にしましたっ",Karena itu──\nsaya memilih bunga yang mengandung perasaan seperti itu
+info,produce_events/201600911.json,,
+Translator,,,

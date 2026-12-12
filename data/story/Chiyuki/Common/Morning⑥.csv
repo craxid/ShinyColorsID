@@ -1,0 +1,31 @@
+id,name,text,trans
+1016001000610010,千雪,～♪,~♪
+0000000000000,プロデューサー,……千雪、メガネをかけることあるんだな,......Chiyuki kadang memakai kacamata ya
+1016001000610020,千雪,"はい。お裁縫とか、作業をするときはかけるんですけど……
+……変ですか？","Ya. Saat menjahit dan bekerja memakainya sih......
+......Aneh?"
+0000000000000,プロデューサー,いや……,Tidak......
+select,,よく似合ってる,Sangat cocok
+select,,"いつもと雰囲気が
+変わるよな","Suasananya berubah
+dari biasanya ya"
+select,,変じゃない,Tidak aneh
+1016001000610030,千雪,ふふ。ありがとうございます,Fufu. Terima kasih
+1016001000610040,千雪,……でも、そう言われるとちょっと照れちゃうなぁ,......Tapi kalau dibilang begitu sedikit malu ya
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa mengobrol dengan menyenangkan)"
+1016001000610050,千雪,"自分ではわからないですけど……
+そうかもしれないですね","Saya sendiri tidak tahu sih......
+mungkin begitu ya"
+1016001000610060,千雪,"小物って、つけるだけで
+雰囲気を変えちゃいますもんね","Aksesori hanya dengan memakainya
+mengubah suasana ya"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, bisa mengobrol biasa ya)"
+1016001000610070,千雪,"本当ですか？
+それならよかったです","Benarkah?
+Kalau begitu syukurlah"
+1016001000610080,千雪,"……あ、すみません
+すぐに作業、終わらせちゃいますので","......Ah, maaf
+Segera saya selesaikan pekerjaannya"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh...... gawat. Seharusnya mengatakan hal lain......)
+info,produce_communications/101600100061.json,,
+Translator,Edits - Tuna/Doodle,,

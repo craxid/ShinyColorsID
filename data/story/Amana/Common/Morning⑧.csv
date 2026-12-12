@@ -1,0 +1,32 @@
+id,name,text,trans
+0000000000000,プロデューサー,料理のレシピサイトを見てるのか？,Kamu sedang melihat situs resep masakan?
+1014001000810010,甘奈,"そうだよ
+今日の夕食は甘奈が作るんだ","Iya.
+Makan malam hari ini Amana yang membuat."
+1014001000810020,甘奈,"何にしようかなー
+甜花ちゃんにも何が食べたいか聞かないと","Mau buat apa, ya.
+Aku juga harus tanya Tenka-chan mau makan apa."
+0000000000000,プロデューサー,（夕飯を作っているのか、えらいな）,"(Dia membuat makan malam, hebat.)"
+select,,美味しいんだろうな,Pasti enak.
+select,,意外だな,Tidak kusangka.
+select,,栄養も考えないとな,"Kamu juga harus
+memikirkan nutrisinya."
+1014001000810030,甘奈,"えへ、
+家族はみんな美味しいって言ってくれるかな","Hehe,
+keluargaku semua bilang masakanku enak."
+1014001000810040,甘奈,"昔から家のお手伝いしてきたからねー
+料理するのも慣れてるんだ☆","Sejak dulu aku membantu pekerjaan rumah,
+jadi memasak pun sudah terbiasa☆"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1014001000810050,甘奈,"えへ、
+そう言われること多いかも","Hehe,
+aku memang sering dibilang begitu."
+1014001000810060,甘奈,でも、こう見えて、ちゃーんと作れるんだよ？,"Tapi meski kelihatan begini, aku bisa memasak dengan baik, lho?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1014001000810070,甘奈,そんなの当然だよー,Itu sudah tentu.
+1014001000810080,甘奈,"甘奈、いつも栄養バランスばっちりな料理を
+作ってるんだよ？","Amana selalu membuat masakan
+dengan keseimbangan gizi yang sempurna, lho?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101400100081.json,,
+Translator,Aria,,

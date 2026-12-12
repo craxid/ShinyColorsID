@@ -1,0 +1,38 @@
+id,name,text,trans
+7902001020010,社長,"結果は聞いた
+……ここまでだったようだな","Saya sudah dengar hasilnya.
+...Sepertinya sampai di sini, ya."
+0000000000000,プロデューサー,……はい。目標には、届きませんでした,...Baik. Kami tidak mencapai target.
+7901001020010,はづき,"『W.I.N.G.』はあらゆるアイドルが
+憧れるステージですからね","『W.I.N.G.』 adalah panggung yang
+dikagumi semua idol, kan."
+7901001020020,はづき,"道はとっても険しかった、
+ということなのでしょう……","Jalannya sangat terjal,
+begitu, ya..."
+0000000000000,プロデューサー,結果を出せず、申し訳ありませんでした……,Maaf saya tidak bisa menghasilkan hasil...
+7902001020020,社長,"……私たちに謝っている場合じゃない
+彼女が、お前を待っているだろう？","...Ini bukan saatnya minta maaf pada kami.
+Dia menunggumu, kan?"
+7902001020030,社長,つらいだろうが、これもプロデューサーの仕事だ,"Pasti berat, tapi ini juga pekerjaan produser."
+0000000000000,プロデューサー,……行ってきます,...Saya pergi dulu.
+0000000000000,プロデューサー,"甜花、第一審査の結果だが……
+残念ながら落選だったよ","Tenka, soal hasil penilaian pertama...
+sayang sekali kamu tidak lulus."
+7015001020010,甜花,"そっか……
+やっぱり……こんなもの、だよね……","Begitu, ya...
+memang segini saja, ya..."
+0000000000000,プロデューサー,（まずいな……かなり落ち込んでる）,(Gawat... dia sangat murung.)
+7015001020020,甜花,"せっかく、なーちゃんが誘ってくれたのに……
+甜花……期待に応えられなかった……","Padahal Naa-chan sudah mengajak Tenka...
+Tenka tidak bisa memenuhi harapannya..."
+0000000000000,プロデューサー,"アイドルとしての甜花はまだまだこれからなんだから、
+簡単に諦める必要はないと思うぞ","Sebagai idol kamu masih akan terus berkembang, Tenka,
+jadi menurutku kamu tidak perlu cepat menyerah."
+7015001020030,甜花,プロデューサーさん……,Produser-san...
+0000000000000,プロデューサー,"甘奈の期待に応えるためにも、気を取り直して
+一緒に頑張ろう、な？","Demi memenuhi harapan Amana juga, tenangkan dirimu
+dan ayo berjuang bareng, ya?"
+7015001020040,甜花,そうだよね……甜花、もう１回……頑張りましゅ！,"Benar juga, ya... Tenka akan berjuang sekali lagi!"
+7015001020050,甜花,……あう,...Auu.
+info,produce_events/701500102.json,,
+Translator,,,

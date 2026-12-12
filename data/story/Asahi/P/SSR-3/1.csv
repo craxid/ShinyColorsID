@@ -1,0 +1,134 @@
+id,name,text,trans
+0000000000000,プロデューサー,ただ今戻りまし──,Aku sudah pul──
+2017007010010,あさひ,"あ！　
+そこどいて！","Ah!
+Minggir dari sana!"
+0000000000000,プロデューサー,"え？
+わっ──！","Eh?
+Wah──!"
+0000000000000,プロデューサー,──紙飛行機……？,──Pesawat kertas……?
+2017007010020,あさひ,"あーあ
+いい感じで飛んでたんすよ！　今の！","Yah.
+Padahal tadi terbangnya bagus! Yang barusan!"
+0000000000000,プロデューサー,"そ、そうだったのか……じゃないじゃない……
+事務所の中でこんなことしたら危ないだろ──","B-begitu, ya…… bukan, bukan itu……
+Melakukan hal seperti ini di dalam kantor itu berbahaya, kan──"
+0000000000000,プロデューサー,"──ん？
+これは、テーマパークの優待……","──Hmm?
+Ini kupon istimewa taman hiburan……"
+0000000000000,プロデューサー,"って、あさひ！
+これ、前にもらったやつじゃないか！","Eh, Asahi!
+Ini yang kamu terima sebelumnya, kan!"
+2017007010030,あさひ,"あ～！　なんで広げちゃうんすか！
+まだ飛ばしたかったのに！","Ah~! Kenapa dibuka!?
+Padahal aku masih mau menerbangkannya!"
+0000000000000,プロデューサー,"いやいや……！
+こんなことしたら、くれた人に失礼だよ","Jangan, jangan……!
+Kalau begini, nggak sopan kepada orang yang memberikannya."
+0000000000000,プロデューサー,"それに、
+折り曲げたりすると使えなくなるかもしれないし──","Lagipula,
+kalau dilipat bisa jadi nggak bisa dipakai──"
+2017007010040,あさひ,使わないっすよ,"Aku nggak akan memakainya, kok."
+0000000000000,プロデューサー,"え？　どうしてだ！？
+ここ、すごい人気のテーマパークなんだぞ？","Eh? Kenapa!?
+Ini taman hiburan yang sangat populer, lho?"
+0000000000000,プロデューサー,"チケットも全然取れなくて
+アトラクションも長蛇の列らしいし","Tiketnya juga susah banget didapat,
+dan wahana-wahananya antre panjang, katanya."
+2017007010050,あさひ,"じゃあ、プロデューサーさんにあげるっすよ
+わたしは別にいいんで","Kalau begitu, kuberikan ke Produser-san saja.
+Aku sih nggak masalah."
+0000000000000,プロデューサー,あさひ、テーマパークとか嫌いなのか？,"Asahi nggak suka taman hiburan, ya?"
+2017007010060,あさひ,んー、よくわからないっすけど……,"Hmm, aku kurang tahu, sih……"
+0000000000000,プロデューサー,"おっ、じゃあ調べてみよう
+確かガイドブックを──","Oh, kalau begitu ayo kita cari tahu.
+Seingatku buku panduannya──"
+2017007010070,あさひ,あ、そんなのあったんすね,"Ah, ada barang seperti itu juga, ya."
+0000000000000,プロデューサー,一緒にもらったじゃないか,"Kita menerimanya bersama, kan?"
+2017007010080,あさひ,知らなかったっす,Aku nggak tahu.
+0000000000000,プロデューサー,"じゃあ、ちょっと見てみないか
+もしかしたら興味を引かれるかもしれないぞ","Kalau begitu, mau lihat sebentar?
+Mungkin ada yang menarik perhatianmu, lho."
+2017007010090,あさひ,"うーん……
+わかったっす","Hmm……
+Oke."
+0000000000000,プロデューサー,"ありがとう
+そうだな……例えば……","Terima kasih.
+Begitu, ya…… misalnya……"
+0000000000000,プロデューサー,これなんて面白そうじゃないか,"Yang ini kelihatannya seru, bukan?"
+select,,"世界の大道芸人集合
+特別ステージ","Panggung spesial
+para seniman jalanan
+dunia berkumpul"
+select,,"遊園地の
+マスコット","Maskot
+taman hiburan"
+select,,ジェットコースター,Roller coaster
+0000000000000,プロデューサー,なんか面白い人がたくさん見られそうじゃないか,"Kelihatannya kamu bisa melihat banyak orang menarik, bukan?"
+2017007010100,あさひ,へ～、そんなのあるんすね,"Wah~, ada yang seperti itu, ya."
+0000000000000,プロデューサー,"ああ
+しかも観客参加のコーナーもあるみたいで──","Iya.
+Lagipula sepertinya ada sudut partisipasi penonton juga──"
+2017007010110,あさひ,──……,──……
+2017007010120,あさひ,"あ……！　これ面白そうっすね！
+やってみたいっす！","Ah……! Ini kelihatannya seru!
+Aku mau mencobanya!"
+0000000000000,プロデューサー,"どれどれ……『超高速ダブルダッチ』……？
+確か曲芸の大縄跳びみたいなやつだよな……","Mana, mana…… “Double Dutch Super Cepat”……?
+Seingatku itu semacam lompat tali besar akrobatik, ya……"
+0000000000000,プロデューサー,"いやいや、これはさすがに参加型じゃないだろ
+第一、素人には無理じゃ──","Jangan, jangan, ini jelas bukan tipe partisipasi, kan?
+Pertama-tama, orang awam nggak akan bisa──"
+2017007010130,あさひ,行くっすよ～！,Aku pergi~!
+2017007010140,あさひ,123456789──！,123456789──!
+2017007010150,あさひ,──とうっ！,──Hup!
+0000000000000,プロデューサー,"（参加できるかは置いておいて……
+あさひならやってのけるかもな……）","(Bisa ikut atau nggak dikesampingkan dulu……
+Kalau Asahi, mungkin dia bisa melakukannya……)"
+2017007010160,あさひ,楽しみになってきたっすね～,"Aku jadi nggak sabar, nih~"
+2017007010170,あさひ,これが面白いんすか？,"Ini seru, ya?"
+0000000000000,プロデューサー,"ああ！　
+ほら、なんだか夢がある感じがしないか","Iya!
+Lihat, terasa seperti ada impian, bukan?"
+2017007010180,あさひ,……きぐるみがっすか？,……Kostum maskotnya?
+0000000000000,プロデューサー,う、うん……えっと、なんだ──,"I-iya…… ehm, apa, ya──"
+0000000000000,プロデューサー,"ダンスしたり、色んなパフォーマンスで
+楽しませてくれたりするし……","Mereka menari dan menghibur dengan
+berbagai pertunjukan……"
+2017007010190,あさひ,へ～、そうなんすね,"Wah~, begitu, ya."
+2017007010200,あさひ,……いっすよ、行くっす！,"……Oke, ayo pergi!"
+0000000000000,プロデューサー,ほんとか？,Benarkah?
+2017007010210,あさひ,"きぐるみ着て踊るってどんな感じっすかね～
+わたしもやってみたいっす","Menari sambil memakai kostum maskot itu rasanya bagaimana, ya~
+Aku juga mau mencobanya."
+0000000000000,プロデューサー,"これ、すごいらしいんだよ！
+一番高い場所で見える景色が迫力あるとかで","Yang ini katanya luar biasa, lho!
+Pemandangan dari tempat tertingginya sangat mengesankan, katanya."
+2017007010220,あさひ,どんな景色なんすか？,Pemandangan seperti apa?
+0000000000000,プロデューサー,"え、いや……
+それは俺も見たことないからわからないけど……","Eh, bukan……
+Aku juga belum pernah melihatnya, jadi nggak tahu, sih……"
+2017007010230,あさひ,ふーん……そうなんすね……,"Hmm…… begitu, ya……"
+0000000000000,プロデューサー,（うっ……！　何か他の話題を探さないと……）,(Uh……! Aku harus mencari topik lain……)
+0000000000000,プロデューサー,じゃあ、これなんかどうだ？,"Kalau begitu, yang ini bagaimana?"
+0000000000000,プロデューサー,"園内限定でしか食べられないハンバーガー！
+美味しそうだぞ！　俺も食べてみたいなぁ","Hamburger yang hanya bisa dimakan di dalam taman!
+Kelihatannya enak, lho! Aku juga mau mencobanya."
+2017007010240,あさひ,……,……
+0000000000000,プロデューサー,あさひ？,Asahi?
+2017007010250,あさひ,"プロデューサーさん
+すごく行きたいんすね","Produser-san
+sangat ingin pergi, ya."
+0000000000000,プロデューサー,……いや、なんというか──,"……Bukan, bagaimana, ya──"
+2017007010260,あさひ,"プロデューサーさんがそこまで楽しそうに思うってことは
+なんかあるんすかね……","Kalau Produser-san sampai sesenang itu membayangkannya,
+berarti ada sesuatu di sana, ya……"
+2017007010270,あさひ,……,……
+2017007010280,あさひ,"わかったっす
+行くっす！","Oke.
+Ayo pergi!"
+0000000000000,プロデューサー,そうか！　ありがとうな！　あさひ！,"Begitu! Terima kasih, Asahi!"
+2017007010290,あさひ,？　なんでわたしがお礼言われるんすか？,? Kenapa aku yang diberi terima kasih?
+0000000000000,プロデューサー,はは、それもそうだな,"Haha, iya juga, ya."
+info,produce_events/201700701.json,,
+Translator,nkei,,

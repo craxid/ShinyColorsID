@@ -1,0 +1,30 @@
+id,name,text,trans
+4014001000120010,甘奈,"レッスンの成果出し切れるかな？
+……ちょっぴり不安かも","Apa aku bisa menunjukkan hasil latihan?
+……Aku sedikit cemas."
+0000000000000,プロデューサー,"（よし、何か言葉をかけて
+甘奈の不安を拭い去ろう……）","(Baik, aku akan mengatakan sesuatu
+untuk menghilangkan kecemasan Amana……)"
+select,,"ちょっと
+ステップしてみよう！","Coba lakukan
+langkahnya sebentar!"
+select,,"自分を
+信じれば大丈夫だ","Kalau percaya
+pada diri sendiri, tidak apa-apa."
+select,,"少しくらい
+不安な方がいい","Sedikit cemas
+justru lebih baik."
+4014001000120020,甘奈,"えーっと……ワン、ツー……あ、大丈夫そう！
+これをそのまま披露すればいいんだね。ありがと！","Anu…… satu, dua…… ah, kelihatannya tidak apa-apa!
+Aku tinggal menampilkannya seperti ini. Terima kasih!"
+0000000000000,プロデューサー,（どうやら不安は取り除けたようだな）,(Kelihatannya kecemasannya hilang.)
+4014001000120030,甘奈,"……そーだね……そうしてみる！
+うんっ、ありがと、気持ちだけは楽になったかな","……Betul juga…… aku akan mencobanya!
+Iya, terima kasih, perasaanku jadi lebih ringan."
+0000000000000,プロデューサー,（少しは楽になってもらえたかな）,(Apa dia jadi sedikit lebih ringan?)
+4014001000120040,甘奈,"うーん……そういうものなのかなぁ？
+甘奈にはちょっとわかんないかもー","Hmm…… apa memang begitu?
+Amana mungkin sedikit tidak paham."
+0000000000000,プロデューサー,（うーん、甘奈はこういう考え方はしないようだ）,"(Hmm, Amana kelihatannya tidak berpikir seperti ini.)"
+info,produce_communication_cheers/401400100012.json,,
+Translator,,,

@@ -1,0 +1,143 @@
+id,name,text,trans
+2018004030010,冬優子,──ねえ、手、貸して,"──hei, pinjam tanganmu"
+0000000000000,プロデューサー,え？,Eh?
+2018004030020,冬優子,"……だから、手ぇ貸してって言ってんじゃない
+ほら","……makanya, saya bilang pinjam tanganmu kan
+Ayo"
+0000000000000,プロデューサー,あ、ああ……,A-ah……
+0000000000000,プロデューサー,…………握手？,…………jabat tangan?
+2018004030030,冬優子,…………,…………
+2018004030040,冬優子,"わあ！　初めて来て下さった方ですね！
+ありがとうございます！","Wah! Kamu yang baru pertama datang ya!
+Terima kasih!"
+0000000000000,プロデューサー,！？,!?
+2018004030050,冬優子,"外、寒くなかったですか？
+えへへ……でも、ふゆの握手会に来てくれて嬉しいです♡","Di luar tidak dingin?
+Ehehe…… tapi saya senang kamu datang ke acara jabat tangan Fuyu♡"
+0000000000000,プロデューサー,ふ、冬優子……？,F-Fuyuko……?
+2018004030060,冬優子,"はい！
+なんですか？","Ya!
+Ada apa?"
+0000000000000,プロデューサー,……………………,……………………
+2018004030070,冬優子,……………………,……………………
+0000000000000,プロデューサー,……………………,……………………
+2018004030080,冬優子,……………………,……………………
+2018004030090,冬優子,"…………はー……
+……あんた、ほんとにアドリブ力ないわね","…………haa……
+……kamu benar-benar tidak punya kemampuan improvisasi ya"
+0000000000000,プロデューサー,どういう意味だ……？,Maksudnya……?
+2018004030100,冬優子,"どう見たってこれ、アイドルの握手会でしょ
+あんたも少しはファンらしくしなさいよ","Bagaimana pun dilihat ini acara jabat tangan idol kan
+Kamu juga bersikaplah sedikit seperti penggemar"
+0000000000000,プロデューサー,……そんなの、わかるわけないだろ……,……mana mungkin aku tahu hal seperti itu……
+0000000000000,プロデューサー,つまり、握手会の練習をしてたってことか？,Artinya kamu sedang latihan acara jabat tangan?
+2018004030110,冬優子,"そ
+質問のパターンとか、色々予想はしてるんだけどね","Benar
+Saya sudah memperkirakan pola pertanyaan dan berbagai hal sih"
+2018004030120,冬優子,"ひとりで考えるにも限界があるじゃない？
+だから、他の人の発想も参考にしようと思って","Berpikir sendiri ada batasnya kan?
+Jadi saya pikir memakai ide orang lain sebagai referensi"
+0000000000000,プロデューサー,それで俺か,Makanya aku ya
+2018004030130,冬優子,"そういうこと
+──じゃ、改めて","Begitu
+──kalau begitu, sekali lagi"
+2018004030140,冬優子,訊きたいことがあったら、なんでも聞いてください♡,"Kalau ada yang ingin ditanyakan, tanya apa saja ya♡"
+0000000000000,プロデューサー,うーん、そうだなぁ……,"Hmm, begitu ya……"
+select,,"好きな食べ物は
+なんですか？","Makanan favoritmu
+apa?"
+select,,……………………,……………………
+select,,可愛い衣装ですね,Kostumnya imut ya
+0000000000000,プロデューサー,好きな食べ物はなんですか？,Makanan favoritmu apa?
+2018004030150,冬優子,"そうですね～……
+甘～いケーキや、クリームいっぱいのパンケーキ……","Begitu ya~……
+Kue yang manis, pancake penuh krim……"
+2018004030160,冬優子,"あ、最近はタピオカも好きです！
+友達に教えてもらったお店、イチゴラテのが美味しくて……","Ah, akhir-akhir ini saya juga suka tapioka!
+Toko yang diberitahu teman, latte stroberinya enak……"
+2018004030170,冬優子,"お兄さんも、
+美味しいものを知ってたら、教えてほしいです♡","Kakak juga,
+kalau tahu makanan enak, saya ingin diberitahu♡"
+0000000000000,プロデューサー,……………………,……………………
+2018004030180,冬優子,…………何よ、その顔,…………apa sih wajah itu
+0000000000000,プロデューサー,いや、なんでもないよ,"Tidak, bukan apa-apa"
+2018004030190,冬優子,"顔全体になんでもなくないって書いてあんのよ
+言いたいことがあるなら言いなさい","Seluruh wajahmu tertulis bukan bukan apa-apa
+Kalau ada yang ingin dikatakan, katakan saja"
+0000000000000,プロデューサー,…………カツカレー弁当,…………bento kari katsu
+2018004030200,冬優子,！,!
+0000000000000,プロデューサー,"昨日、美味しそうに食べてたなと思ってさ
+俺のから揚げも１個取られたし","Kemarin kamu kelihatan makan dengan nikmat
+Karaage-ku juga diambil satu kan"
+2018004030210,冬優子,"…………！
+『食べるか？』って言ったのはそっちじゃない","…………!
+Yang bilang 『mau makan?』 itu kamu kan"
+0000000000000,プロデューサー,"そうだけどなぁ……
+そっか、パンケーキやタピオカの方がよかったか……","Memang sih……
+Begitu ya, pancake atau tapioka lebih baik ya……"
+2018004030220,冬優子,"…………
+あんたの前でかわい子ぶったって意味ないじゃない……","…………
+Berlagak imut di depan kamu tidak ada artinya kan……"
+2018004030230,冬優子,…………この、バカプロデューサー！,…………dasar produser bodoh!
+0000000000000,プロデューサー,……………………,……………………
+2018004030240,冬優子,……………………,……………………
+2018004030250,冬優子,……また？,……lagi?
+0000000000000,プロデューサー,いや、改めて質問って言われても思い浮かばなくてな……,"Tidak, disuruh bertanya lagi pun tidak terpikir……"
+2018004030260,冬優子,"何それ。プロデューサーなんだから、
+アイドルのことを知るのも仕事でしょ？","Apa itu. Kamu produser,
+mengetahui idol juga pekerjaan kan?"
+0000000000000,プロデューサー,"だからこそだよ
+知りたいことは、冬優子に直接聞いちゃってるからな……","Justru karena itu
+Hal yang ingin kuketahui sudah langsung kutanyakan padamu……"
+2018004030270,冬優子,！,!
+0000000000000,プロデューサー,"今さら、わからないこととか……
+うーん……","Sekarang hal yang tidak kuketahui……
+hmm……"
+2018004030280,冬優子,"……わからないことはないとか、
+なんかストーカーっぽいわね","……tidak ada yang tidak kamu ketahui,
+entah kenapa seperti penguntit ya"
+0000000000000,プロデューサー,そういう意味じゃないだろ……,Bukan maksud begitu kan……
+2018004030290,冬優子,"ふふ、そんな大口叩くならいいわ
+今からクイズ出してあげる","Fufu, kalau kamu sesumbar begitu baiklah
+Sekarang saya beri kuis"
+2018004030300,冬優子,"ふゆの誕生日や血液型、ふゆのことを知ってる
+なんて言うなら、ちゃんと答えられるわよね？","Ulang tahun dan golongan darah Fuyu, kalau kamu bilang
+tahu tentang Fuyu, kamu bisa menjawab dengan benar kan?"
+0000000000000,プロデューサー,……よし、受けて立つぞ,"……baik, aku terima tantangannya"
+2018004030310,冬優子,"負けたら罰ゲームだからね！
+じゃ、第一問──","Kalau kalah ada hukuman lho!
+Kalau begitu, pertanyaan pertama──"
+2018004030320,冬優子,"わあっ！　ありがとうございます♡
+雑誌の方も見てくれましたか？","Wah! Terima kasih♡
+Majalahnya juga sudah kamu lihat?"
+0000000000000,プロデューサー,"えっと……
+はい、とてもよかったです","Ehm……
+ya, sangat bagus"
+2018004030330,冬優子,どんなところがですか？,Bagian mana?
+0000000000000,プロデューサー,"え、えっと……
+どんなところ……？","E-ehm……
+bagian mana……?"
+2018004030340,冬優子,"はい！
+どんなところが、よかったですか？","Ya!
+Bagian mana yang bagus?"
+0000000000000,プロデューサー,"えー……っと……
+衣装、とか……","E~……hm……
+kostum, misalnya……"
+2018004030350,冬優子,それはもう聞きました♡,Itu sudah saya dengar♡
+0000000000000,プロデューサー,……………………,……………………
+2018004030360,冬優子,……………………,……………………
+2018004030370,冬優子,"……はー……
+褒める構えで来たならちゃんと褒めなさいよ","……haa……
+Kalau datang dengan kesiapan memuji, pujilah dengan benar"
+0000000000000,プロデューサー,"そこまで追及されると思わなかったんだよ
+──まさか、ファンの人にもそれ、やってないよな？","Aku tidak menyangka akan ditanya sejauh itu
+──jangan-jangan kamu juga melakukan itu ke penggemar?"
+2018004030380,冬優子,"やるわけないでしょ
+ありがとうございます～♡　って、ちゃんと応えてるわよ","Mana mungkin saya lakukan
+Saya menjawab dengan benar 『terima kasih~♡』 kok"
+2018004030390,冬優子,……あーあ、もう、仕方ないわね,"……aah, aduh, apa boleh buat ya"
+2018004030400,冬優子,"──あんた、次やる時はもっとちゃんと、
+ふゆを褒める言葉をたっぷり準備しときなさいよね！","──kamu, lain kali lakukan dengan lebih benar,
+siapkan banyak kata-kata untuk memuji Fuyu ya!"
+info,produce_events/201800403.json,,
+Translator,,,

@@ -1,0 +1,23 @@
+id,name,text,trans
+4019001000130010,愛依,プロデューサー、今日のステージ、なんかまぶしくない？,"Produser, panggung hari ini entah kenapa silau kan?"
+0000000000000,プロデューサー,（照明が気になるみたいだ）,(Sepertinya dia peduli pencahayaan)
+select,,じっと見て、慣らそう,Tatap terus dan biasakan yuk
+select,,調整、頼んでみる,"Coba minta
+penyesuaian"
+select,,"変わらないと
+思うけど","Kurasa tidak
+berubah sih"
+4019001000130020,愛依,"ま、それしかないよね～
+サンキュ、ちょっと慣らしてくんね！","Yah hanya itu ya~
+Thank you, aku biasakan sebentar ya!"
+0000000000000,プロデューサー,（不安要素を減らせたな）,(Faktor khawatir berkurang ya)
+4019001000130030,愛依,"マジで？　あ～でも、迷惑になっちゃうっしょ？
+気持ちだけもらっとくわ！　サンキュ！","Serius? A~ tapi jadi merepotkan kan?
+Perasaannya saja kuterima! Thank you!"
+0000000000000,プロデューサー,（とりあえず大丈夫そうかな）,(Untuk sementara sepertinya tidak apa-apa ya)
+4019001000130040,愛依,"え～、そんなもん？
+絶対まぶしいと思うんだけど～","E~, begitu saja?
+Padahal kupikir pasti silau~"
+0000000000000,プロデューサー,（思った以上に気になっているみたいだ）,(Sepertinya dia lebih peduli dari yang kupikir)
+info,produce_communication_cheers/401900100013.json,,
+Translator,Batsu,,

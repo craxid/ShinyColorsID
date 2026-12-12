@@ -1,0 +1,21 @@
+id,name,text,trans
+4016001000120010,千雪,"審査員のみなさんにも、ちゃんと笑顔になってほしいんです
+でも、それって難しいことですよね……","Para juri pun, saya ingin mereka benar-benar tersenyum\nTapi, itu sulit ya……"
+0000000000000,プロデューサー,（何か、アドバイスをしてあげたほうがいいかな）,(Apa sebaiknya aku memberi saran)
+select,,"千雪も楽しめば
+うまくいく","Kalau Chiyuki juga\nmenikmatinya, akan lancar"
+select,,"あまり考えすぎない
+ようにな",Jangan terlalu\nbanyak berpikir ya
+select,,"雰囲気に呑まれ
+なければ大丈夫","Kalau tidak terbawa\nsuasana, tidak apa-apa"
+4016001000120020,千雪,"そうですね……。笑顔、私から広げなきゃ……
+楽しいオーディションになるように、やってみます！","Iya ya…… Senyum, harus saya sebarkan……\nAgar audisinya menyenangkan, saya coba!"
+0000000000000,プロデューサー,（いい表情になったな……これならきっと大丈夫だ！）,(Wajahnya jadi bagus…… kalau begini pasti tidak apa-apa!)
+4016001000120030,千雪,"……そうですね。今の私には、まだ望みが大きいですよね
+自然に、頑張ってみます","……Iya ya. Bagi saya sekarang, harapan itu masih terlalu besar ya\nSecara alami, saya akan berusaha"
+0000000000000,プロデューサー,（まだ少し固いか……）,(Masih sedikit kaku ya……)
+4016001000120040,千雪,"そうですね、雰囲気に……
+私、緊張しちゃってるのかもしれませんね……","Iya ya, suasana……\nSaya mungkin gugup ya……"
+0000000000000,プロデューサー,（緊張を煽ってしまったかもしれないな……）,(Mungkin aku malah membuat kegugupannya bertambah……)
+info,produce_communication_cheers/401600100012.json,,
+Translator,Tuna/Doodle,,

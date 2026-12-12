@@ -1,0 +1,30 @@
+id,name,text,trans
+4014001000220010,甘奈,"ねぇねぇ、プロデューサーさん、
+どういうアピールしたら審査員の人たち喜んでくれるかな","Hei, hei, Produser-san,
+daya tarik seperti apa yang akan membuat para juri senang?"
+0000000000000,プロデューサー,"（アドバイスを求めているようだ
+ここはビシッと……）","(Kelihatannya dia meminta saran.
+Di sini dengan tegas……)"
+select,,"決めポーズ前で
+ジャンプしてみよう","Coba melompat
+sebelum pose penentu."
+select,,"特別なことは
+しないで大丈夫","Tidak melakukan hal istimewa
+juga tidak apa-apa."
+select,,ガンガンアゲていこう,Ayo naikkan semangatnya habis-habisan!
+4014001000220020,甘奈,"おぉっ！　それすごく盛り上がりそうだよっ☆
+曲のイメージにも合いそうだし、さっすが～！","Oh! Itu kelihatannya sangat meriah☆
+Sepertinya cocok dengan citra lagunya, memang hebat!"
+0000000000000,プロデューサー,（よかった、具体的なアドバイスが功を奏したようだ）,"(Syukurlah, saran konkret kelihatannya berhasil.)"
+4014001000220030,甘奈,"そうだね、急に新しいことをやるのはやめたほうがいいよね
+普段通り、普段通りっと……","Betul juga, sebaiknya tidak tiba-tiba melakukan hal baru.
+Seperti biasa, seperti biasa……"
+0000000000000,プロデューサー,"（少し物足りなさそうだが、
+しっかり力を出し切ってくれそうだ）","(Kelihatannya sedikit kurang puas, tapi
+dia pasti akan menunjukkan kemampuannya dengan benar.)"
+4014001000220040,甘奈,"うーん……確かにそうなんだけど……
+具体的にどうしたらいいかな～……","Hmm…… memang begitu, tapi……
+secara konkret aku harus bagaimana……"
+0000000000000,プロデューサー,（ちょっとアバウトすぎたようだ……）,(Kelihatannya sedikit terlalu kabur……)
+info,produce_communication_cheers/401400100022.json,,
+Translator,Pluie,,

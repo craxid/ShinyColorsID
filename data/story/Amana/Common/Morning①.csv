@@ -1,0 +1,43 @@
+id,name,text,trans
+1014001000110010,甘奈,"ええっと、この問題の解き方は教科書の……
+おっ、あったあった☆","Hmm, cara menyelesaikan soal ini ada di buku teks……
+Oh, ketemu, ketemu☆"
+0000000000000,プロデューサー,"お、偉いな
+勉強してるのか","Oh, hebat.
+Kamu sedang belajar, ya."
+1014001000110020,甘奈,"そうだよー
+今度、小テストがあるんだ","Iya, betul.
+Nanti akan ada kuis kecil."
+0000000000000,プロデューサー,"なるほど
+結構、難しい内容が多いんだな","Begitu, ya.
+Isinya banyak yang cukup sulit, ya."
+select,,"こんなに難しいのも
+できるのか","Soal sesulit ini pun
+kamu bisa mengerjakannya?"
+select,,俺は解けないな,Aku tidak bisa menyelesaikannya.
+select,,"アイドルと
+ちゃんと両立するんだぞ","Jalani juga sebagai idol
+dengan seimbang, ya."
+1014001000110030,甘奈,"うん
+難しいけど、頑張って勉強してるからね☆","Iya.
+Memang sulit, tapi aku belajar dengan giat☆"
+1014001000110040,甘奈,"実は甘奈って、意外と成績良いんだよ？
+今度も良い点数とっちゃうんだからー！","Sebenarnya nilai Amana lumayan bagus, lho?
+Kali ini juga akan dapat nilai bagus!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1014001000110050,甘奈,"今は解けなくても、
+学生の頃だったらできたんじゃないかな？","Meski sekarang tidak bisa,
+dulu waktu masih pelajar pasti bisa, kan?"
+1014001000110060,甘奈,"プロデューサーさんって、学生の時どんなだったんだろ？
+いろいろ想像しちゃうかも","Produser-san dulu waktu masih pelajar seperti apa, ya?
+Aku jadi membayangkan macam-macam."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1014001000110070,甘奈,"そんなのとーぜんだよ？
+もしかしてちょっと心配してたりする？","Itu sudah tentu, kan?
+Jangan-jangan kamu sedikit khawatir?"
+1014001000110080,甘奈,"アイドルも勉強もちゃんと両立していくつもりだから
+そこは信用していいよ、プロデューサーさん","Aku berniat menyeimbangkan jadi idol dan belajar dengan baik,
+jadi soal itu percayalah padaku, Produser-san."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101400100011.json,,
+Translator,,,

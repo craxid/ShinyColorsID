@@ -1,0 +1,41 @@
+id,name,text,trans
+1018001000310010,冬優子,"あの、プロデューサーさんっ！
+プロデューサーさんに食べてほしくって、作りました！","Anu, Produser-san!
+Saya membuatnya karena ingin Produser-san memakannya!"
+0000000000000,プロデューサー,"冬優子、どうしたんだ？
+これ……スコーンか？","Fuyuko, ada apa?
+Ini…… scone?"
+1018001000310020,冬優子,"えへへ、あんまり自信ないんですけど……
+どうぞ、召しあがってください♡","Ehehe, saya kurang percaya diri, sih……
+Silakan dimakan♡"
+0000000000000,プロデューサー,"（うん、美味しい……
+かなり甘めの仕上がりだな……）","(Iya, enak……
+Hasilnya cukup manis, ya……)"
+select,,"もっと甘くない方が
+好きだな","Aku lebih suka yang
+nggak terlalu manis."
+select,,美味しい！,Enak!
+select,,"みんなにも
+食べてもらおう","Ayo minta semua orang
+memakannya juga."
+1018001000310030,冬優子,"わあ……！
+プロデューサーさんは、大人の味がお好みなんですね！","Wah……!
+Produser-san menyukai rasa dewasa, ya!"
+1018001000310040,冬優子,"ふゆ、また作ってきます！
+今度は、美味しいって言わせちゃいますよ♡","Saya buat lagi!
+Kali ini akan kubuat kamu bilang enak♡"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, kami bisa bicara dengan menyenangkan.)"
+1018001000310050,冬優子,"本当ですか！
+えへへ、嬉しいですっ！","Benarkah!
+Ehehe, saya senang!"
+1018001000310060,冬優子,ふゆ、また作ってきますね！,"Saya buat lagi, ya!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bisa bicara biasa, ya?)"
+1018001000310070,冬優子,"え……っ！？
+……あ、も、もちろん、いいんですけど……","Eh……!?
+……Ah, t-tentu saja boleh, sih……"
+1018001000310080,冬優子,"プロデューサーさんにって作ってきたお菓子だから……
+少し、寂しいなって……","Karena ini kue yang kubuat untuk Produser-san……
+saya sedikit kesepian……"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Seharusnya aku bilang hal lain……)
+info,produce_communications/101800100031.json,,
+Translator,Autumn Cloud,,

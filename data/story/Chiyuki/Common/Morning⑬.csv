@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000,プロデューサー,千雪、何縫ってるんだ……エプロン？,Chiyuki menjahit apa...... celemek?
+1016001001310010,千雪,はい。家で使ってるものなんですけど、ほつれちゃって,Ya. Yang dipakai di rumah tapi robek
+1016001001310020,千雪,結構お気に入りだったので、もう少し使いたいんです,Cukup favorit jadi ingin memakainya sedikit lagi
+0000000000000,プロデューサー,"（縫う作業に迷いがない……
+さすがに、手馴れてるみたいだな）","(Pekerjaan menjahitnya tanpa ragu......
+Memang sepertinya sudah terbiasa ya)"
+select,,"千雪はエプロンが
+似合いそうだな","Chiyuki sepertinya cocok
+memakai celemek ya"
+select,,"大事に
+使ってるんだな","Memakainya dengan
+penuh perhatian ya"
+select,,"衣装に
+使ってみるか？","Mau coba pakai
+untuk kostum?"
+1016001001310030,千雪,"ええ、そうですか？
+ふふ……そう言われると、嬉しいかもです","Eh, begitukah?
+Fufu...... kalau dibilang begitu mungkin senang"
+1016001001310040,千雪,でも、なんか照れちゃうなぁ……♪,Tapi rasanya malu ya......♪
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa mengobrol dengan menyenangkan)"
+1016001001310050,千雪,"ええ
+新しいエプロンを買うのも素敵なんですけど……","Ya
+Membeli celemek baru juga indah sih......"
+1016001001310060,千雪,"せっかくなら、もっと可愛くしてあげて
+長生きしてもらいたいなって思うんです♪","Mumpung begini membuatnya lebih lucu
+dan ingin membuatnya berumur panjang♪"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, bisa mengobrol biasa ya)"
+1016001001310070,千雪,い、衣装にですか……アイドルの、ですよね？,U-untuk kostum...... idol ya?
+1016001001310080,千雪,"……どうしましょう、考えてもみませんでした……
+でも、可愛いかもしれませんね！","......Bagaimana ya, belum pernah memikirkannya......
+Tapi mungkin lucu ya!"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh...... gawat. Seharusnya mengatakan hal lain......)
+info,produce_communications/101600100131.json,,
+Translator,Edits - Tuna/Doodle,,

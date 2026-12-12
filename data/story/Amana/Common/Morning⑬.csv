@@ -1,0 +1,41 @@
+id,name,text,trans
+1014001001310010,甘奈,"ねぇ、プロデューサーさん！
+この小物、めっちゃかわいくない？","Hei, Produser-san!
+Aksesori kecil ini lucu banget, kan?"
+0000000000000,プロデューサー,"ああ、
+俺から見ても可愛いな","Iya,
+menurutku juga lucu."
+1014001001310020,甘奈,"これね、千雪さんが作ってくれたんだよ！
+本当にすごいよねー","Ini dibuatkan oleh Chiyuki-san!
+Benar-benar hebat, kan."
+0000000000000,プロデューサー,(甘奈が嬉しそうにしているな、よし、ここは）,"(Amana kelihatan senang. Baik, sekarang.)"
+select,,"いいお姉さんが
+できたな","Kamu dapat
+kakak yang baik, ya."
+select,,"千雪は
+本当に器用だな！","Chiyuki memang
+sangat terampil!"
+select,,"前に取れたボタンを
+直してくれた","Dulu dia memperbaiki
+kancingku yang lepas."
+1014001001310030,甘奈,"うん！
+優しくていいお姉ちゃんって感じ！","Iya!
+Rasanya seperti kakak yang baik dan lembut!"
+1014001001310040,甘奈,"プロデューサーさん
+千雪さんと同じユニットにしてくれて、ありがと☆","Produser-san,
+terima kasih sudah memasukkanku ke unit yang sama dengan Chiyuki-san☆"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1014001001310050,甘奈,"ね！　しかも、こんなにかわいーのを作っちゃうなんて、
+センスもすごいよね","Kan! Apalagi dia bisa membuat yang selucu ini,
+seleranya juga hebat."
+1014001001310060,甘奈,甜花ちゃんも同じのを作ってもらったんだよ☆,Tenka-chan juga dibuatkan yang sama☆
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1014001001310070,甘奈,"千雪さん、よく気が付くし、
+さっすがーって感じだよね","Chiyuki-san peka,
+memang terasa hebat, kan."
+1014001001310080,甘奈,"あ、でもプロデューサーさんって、
+細かい裁縫とか苦手だったりする？","Ah, tapi Produser-san
+kurang bisa menjahit yang detail seperti ini?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101400100131.json,,
+Translator,Aria,,

@@ -1,0 +1,150 @@
+id,name,text,trans
+0000000000000,プロデューサー,"（２８３プロダクションに入社して数か月……
+いよいよ俺が、アイドルをプロデュースする時が来た）","(Beberapa bulan sejak masuk 283 Production...
+akhirnya waktu aku memproduseri idol datang.)"
+0000000000000,プロデューサー,"（ずっと憧れていた仕事をようやく任されたんだ、
+これから精一杯頑張るぞ！）","(Pekerjaan yang selalu kukagumi akhirnya dipercayakan padaku,
+mulai sekarang aku akan berjuang sekuat tenaga!)"
+0000000000000,プロデューサー,"おはようございます！
+って、天井社長……？","Selamat pagi!
+Eh, Amai Shachou...?"
+1902001010010,社長,おはよう、お前を待っていたぞ,"Selamat pagi, saya menunggumu, lho."
+0000000000000,プロデューサー,"（この２８３プロダクションを束ねる
+天井社長……あいかわらずダンディな雰囲気だ）","(Amai Shachou yang memimpin 283 Production ini...
+suasana dandy-nya seperti biasa.)"
+1902001010020,社長,"お前には今日から、アイドルを
+プロデュースしてもらうと伝えていたが……","Saya sudah menyampaikan mulai hari ini kamu
+memproduseri idol, tapi..."
+1902001010030,社長,"素晴らしい結果を期待させてもらう
+私は甘くないぞ","Saya mengharapkan hasil luar biasa.
+Saya tidak lunak, lho."
+0000000000000,プロデューサー,は、はい！　よろしくお願いします！,Ba-baik! Mohon bantuannya!
+1902001010040,社長,よろしい。では、仕事の説明ははづきに任せて……,Bagus. Kalau begitu penjelasan pekerjaan kuserahkan pada Hazuki...
+0000000000000,プロデューサー,？　はづきさんはどこにも……あっ！？,? Hazuki-san tidak ada di mana pun... ah!?
+0000000000000,プロデューサー,（そ、ソファの裏で誰かが倒れてる！？）,(A-ada seseorang jatuh di belakang sofa!?)
+1901001010010,はづき,"……ふわぁ～？
+なんですか～急に大きな声出して～……","...Fuaa~?
+Ada apa~ tiba-tiba mengeluarkan suara besar~..."
+1902001010050,社長,は、はづき……なぜ床で寝ているんだ,Ha-Hazuki... kenapa kamu tidur di lantai?
+1901001010020,はづき,"すみません、ソファへ着く前に
+眠気に負けてしまいまして～……","Maaf, sebelum sampai sofa
+saya kalah oleh kantuk~..."
+1902001010060,社長,せっかくまじめな雰囲気を出したというのに……,Padahal saya sudah membuat suasana serius...
+1902001010070,社長,"……ともかく！
+彼に仕事の説明をしてくれ","...Pokoknya!
+Jelaskan pekerjaan padanya."
+1901001010030,はづき,"はい、もちろんです
+プロデューサーさん、どうぞ～","Baik, tentu saja.
+Produser-san, silakan~"
+0000000000000,プロデューサー,"ありがとうございます
+……あいかわらず、わかりやすくまとまってますね、資料","Terima kasih.
+...Seperti biasa, materinya dirangkum dengan mudah dipahami, ya."
+0000000000000,プロデューサー,（はづきさん、こういうところは頼れるんだよな……）,(Hazuki-san memang bisa diandalkan untuk hal seperti ini...)
+1901001010040,はづき,"ありがとうございます
+それじゃあ、さっそくお仕事の説明に入りますね～","Terima kasih.
+Kalau begitu ayo langsung masuk penjelasan pekerjaan, ya~"
+1901001010050,はづき,まず、今回のプロデュースの目標についてですが……,Pertama-tama soal target produksi kali ini...
+1901001010060,はづき,"ワンダーアイドルノヴァ・グランプリ……
+通称『W.I.N.G.』への出場を目指してください","Wonder Idol Nova Grand Prix...
+sebutan umumnya targetkan tampil di 『W.I.N.G.』."
+0000000000000,プロデューサー,『W.I.N.G.』……ですか,『W.I.N.G.』... ya.
+1901001010070,はづき,"はい
+新人アイドルの祭典とも言われる、すごいライブなんです","Baik.
+Live hebat yang disebut festival idol pemula juga, kok."
+1901001010080,はづき,"祭典と言われるだけあって、この『W.I.N.G.』は
+出場資格を手に入れるまでが厳しいんです……","Karena disebut festival, 『W.I.N.G.』 ini
+sampai mendapat kualifikasi tampil itu ketat, kok..."
+1901001010090,はづき,"エントリーしたアイドルは開催前まで、
+全４回のシーズンごとに審査を受けます","Idol yang mendaftar sampai sebelum penyelenggaraan
+menerima penilaian tiap total 4 musim."
+1901001010100,はづき,"その時、一定のランクに達していないと、
+出場資格を失ってしまうんです","Saat itu kalau tidak mencapai rank tertentu,
+dia kehilangan kualifikasi tampil, kok."
+1901001010110,はづき,"ですので、精一杯頑張っていきましょ～！
+私もたくさんサポートさせていただきますね～","Jadi ayo berjuang sekuat tenaga~!
+Saya juga akan banyak mendukung, ya~"
+1902001010080,社長,"……少しアドバイスをしておくが、
+お前は、２８３プロダクションのプロデューサーだ","...Saya beri sedikit saran,
+kamu adalah produser 283 Production."
+1902001010090,社長,"担当アイドルと他のアイドルたちを
+交流させることも重要になってくる","Membuat idol yang kamu tangani berinteraksi
+dengan idol lain juga jadi penting."
+1902001010100,社長,互いに影響しあうことで目指せる高みもあるだろう,"Dengan saling memengaruhi, ada ketinggian yang bisa dituju, ya."
+1902001010110,社長,"まあ、まずは思うようにやってみるといい
+結果がついてくるかは、お前とアイドルの頑張り次第だ","Yah, pertama-tama coba lakukan sesukamu saja.
+Apa hasil mengikuti tergantung perjuanganmu dan idol."
+1901001010120,はづき,"では、そろそろお仕事に移ってもらいましょうか
+今回プロデュースするアイドルは──","Kalau begitu ayo segera pindah ke pekerjaan.
+Idol yang diproduseri kali ini──"
+1901001010220,はづき,"オーディションで選んでください～
+こちらは、オーディションを受ける子たちの資料になります","Pilihlah di audisi~.
+Ini materi anak-anak yang menerima audisi."
+0000000000000,プロデューサー,"なるほど……わかりました
+じゃあ、行ってきますね","Begitu, ya... mengerti.
+Kalau begitu saya pergi dulu, ya."
+1015001010010,？？？,……,......
+0000000000000,プロデューサー,"大崎甜花さん、ですね
+今日はよろしくお願いします","Osaki Tenka-san, ya.
+Hari ini mohon bantuannya."
+1015001010020,甜花,"ひゃっ！
+……は、はい……よろしくお願いします……","Hya!
+...Ba-baik... mohon bantuannya..."
+0000000000000,プロデューサー,"えーと……ごめんね
+驚かせちゃったかな？","Anu... maaf, ya.
+Apa aku mengejutkanmu?"
+1015001010030,甜花,"い、いえ……
+あの……","Ti-tidak...
+anu..."
+1015001010040,甜花,"甜花……あんまり、他の人と話さないから……
+ちょっと、びっくりしちゃっただけ……です……","Tenka tidak terlalu ngobrol dengan orang lain, jadi...
+Tenka hanya sedikit terkejut..."
+0000000000000,プロデューサー,"そうなんだ。でもオーディションだからって
+あんまり緊張せずに、楽しく話してもらえばいいからね","Begitu, ya. Tapi meski audisi,
+jangan terlalu gugup, ngobrol dengan menyenangkan saja boleh, kok."
+1015001010050,甜花,"楽しく話す……
+え、えっと……頑張ります……","Ngobrol dengan menyenangkan...
+e-anu... Tenka akan berjuang..."
+0000000000000,プロデューサー,"それで、大崎さんはどうしてアイドルになろうと
+思ったのかな？","Lalu, Osaki-san, kenapa kamu berpikir ingin jadi idol?"
+1015001010060,甜花,"えっと……甜花はアイドルって……
+よくわかんないけど……","Anu... Tenka tidak terlalu paham idol, tapi..."
+1015001010070,甜花,"なーちゃんが、一緒にアイドルになろうって……
+言ってくれたから……です……",Karena Naa-chan bilang ayo jadi idol bareng...
+0000000000000,プロデューサー,なーちゃん？,Naa-chan?
+1015001010080,甜花,"あ、えっと……なーちゃんは……甜花の妹で……
+甘奈ちゃん、だから……なーちゃんって、呼んでる……","Ah, anu... Naa-chan adik Tenka...
+karena Amana-chan, jadi Tenka memanggilnya Naa-chan..."
+0000000000000,プロデューサー,"（妹……書類に双子の妹がいると書いてあったな
+あの子のことか）","(Adik... di dokumen tertulis ada adik kembar, ya.
+Anak itu, ya.)"
+0000000000000,プロデューサー,"そうなんだ。妹さんの言葉でアイドルになろうって
+思えるぐらい、妹さんのことが好きなんだね","Begitu, ya. Sampai bisa berpikir ingin jadi idol karena kata adikmu,
+kamu sayang adikmu, ya."
+1015001010090,甜花,"はい……なーちゃんは……いつも優しくて、元気で……
+甜花、大好き……","Baik... Naa-chan selalu baik dan ceria...
+Tenka sayang..."
+0000000000000,プロデューサー,いい子なんだね,"Anak baik, ya."
+1015001010100,甜花,"にへへ……
+甜花、アイドルなんて……できるのかなって、思うけど……","Nihehe...
+Tenka berpikir apa bisa jadi idol, tapi..."
+1015001010110,甜花,"でもなーちゃん、あんなふうに、言ってくれたから……
+なーちゃんのためにも、頑張ろうって……思います……","Tapi karena Naa-chan bilang begitu...
+Tenka berpikir akan berjuang demi Naa-chan juga..."
+0000000000000,プロデューサー,なるほど……,"Begitu, ya..."
+0000000000000,プロデューサー,"（妹さんのことを話すときの笑顔……
+この笑顔を見てるとこっちまで楽しくなってくるな）","(Senyum saat membicarakan adiknya...
+Kalau melihat senyum ini, aku juga jadi senang.)"
+0000000000000,プロデューサー,"（周りから魅力を引き出してあげれば
+すごいアイドルになるのかもしれない！）","(Kalau menarik pesonanya dari sekitar,
+dia mungkin jadi idol hebat!)"
+0000000000000,プロデューサー,よし、君は合格だ！,"Baik, kamu lulus!"
+1015001010120,甜花,え……本当……？,Eh... sungguh...?
+1015001010130,甜花,甜花が……アイドル……？,Tenka jadi idol...?
+0000000000000,プロデューサー,"ああ、俺が君のプロデューサーだ
+よろしく、甜花さん","Iya, aku produser kamu.
+Mohon bantuannya, Tenka-san."
+1015001010140,甜花,は、はい……,Ba-baik...
+1015001010150,甜花,甜花……頑張りましゅ！,Tenka akan berjuang!
+1015001010160,甜花,あ、頑張ります……！,"Ah, Tenka akan berjuang...!"
+info,produce_events/101500101.json,,
+Translator,Pie,,

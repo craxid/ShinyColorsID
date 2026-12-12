@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,パンプキンパイの香りがするアロマなぁ──,Aroma pai labu ya--
+0000000000000,プロデューサー,"（試供品、つい受け取っちゃったけど……
+いやー……珍しいよな……。季節柄ってやつか……？）","(Sampelnya tanpa sadar kuterima sih...
+Wah... langka ya... Karena musimnya kah...?)"
+0000000000000,プロデューサー,"まぁでもせっかくもらったし、
+ちょっとぐらい試してみるか……！","Yah, mumpung sudah dapat,
+coba sedikit ya...!"
+0000000000000,プロデューサー,────────え？,--------Eh?
+0000000000000,off,気がつくと、見知らぬ部屋の中にいた,"Saat sadar, aku berada di kamar yang nggak kukenal."
+0000000000000,off,"目の前には異世界の甜花
+──どうやらまた迷い込んでしまったらしい","Di depan mata ada Tenka dari dunia lain.
+--Kayaknya aku tersesat lagi."
+0000000000000,off,"脱出しようと調べた唯一の扉には鍵がかかっていて
+開けるためには番号が必要だった","Satu-satunya pintu yang kuperiksa untuk kabur terkunci,
+dan untuk membukanya perlu nomor."
+0000000000000,off,"『番号、甜花と勝負して……当ててみせて……』と
+甜花は言った────","'Nomornya, bertanding dengan Tenka... dan tebak...' begitu
+kata Tenka----"
+0000000000000,プロデューサー,"甜花……どうしたんだよ
+お札もちゃんと貼ってるのに……","Tenka... ada apa sih.
+Padahal jimatmu terpasang dengan benar..."
+4902200430010,甜花,"……？
+お札貼ってても、お腹……空くよ……？","...?
+Meski jimat terpasang, perut... lapar lho...?"
+4902200430020,甜花,"にへへ……
+やっぱり、いい匂い……","Nihehe...
+Memang baunya enak..."
+4902200430030,甜花,"……────
+あ……ゲーム、しなきゃだった……","...----
+Ah... kita harus bermain game..."
+4902200430040,甜花,────早く……しよ……？,----Cepat... yuk...?
+info,special_communications/490220043.json,,
+Translator,kotonekotoP,,

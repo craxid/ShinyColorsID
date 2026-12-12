@@ -1,0 +1,13 @@
+id,name,text,trans
+5017001000120010,あさひ,いち、に、さん、し,"Satu, dua, tiga, empat"
+0000000000000,プロデューサー,あさひ、今回のオーディションは残念だったな,"Asahi, audisi kali ini sayang ya"
+5017001000120020,あさひ,ご、ろく、しち、はち、ここで、こう！,"Lima, enam, tujuh, delapan, di sini, kayak gini!"
+0000000000000,プロデューサー,（あさひ、さっそく原因を探っているのか……）,(Asahi langsung mencari penyebabnya ya……)
+5017001000120030,あさひ,うーん、まだ何かが違う……,"Hmm, masih ada yang beda……"
+5017001000120040,あさひ,あ！　プロデューサーさん、お疲れっす,"Oh! Produser-san, kerja bagus"
+0000000000000,プロデューサー,"気になるところがあるんだな
+この後、レッスン室取っておくから一緒に原因を探そう","Ada yang mengganjal ya.
+Habis ini ruang lesnya kuambilkan, ayo cari penyebabnya bareng"
+5017001000120050,あさひ,はいっす！　ありがとっす！　プロデューサーさん！,Siap! Makasih! Produser-san!
+info,produce_communication_auditions/501700100012.json,,
+Translator,Autumn Cloud,,

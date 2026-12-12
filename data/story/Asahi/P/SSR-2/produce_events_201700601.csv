@@ -1,0 +1,183 @@
+id,name,text,trans
+0000000000000,プロデューサー,──おっ……と,──Oh…… Hop
+0000000000000,プロデューサー,"……なんだこれ
+配置が変わってる……？","……Apa ini.
+Penataannya berubah ya……?"
+0000000000000,プロデューサー,"おわっ……！
+ちょっ……────","Uwa……!
+Sebentar……────"
+0000000000000,プロデューサー,"はぁ……
+このへん、もはや巣って感じだな","Hah……
+Sekitar sini sudah kayak sarang ya"
+0000000000000,プロデューサー,"──こんなアンバランスに
+なんでも積んどくから……","──Menumpuk apa pun
+nggak seimbang kayak gini soalnya……"
+0000000000000,プロデューサー,"……？
+なんだこれ。こんなのあったか────","……?
+Apa ini. Yang kayak gini ada ya────"
+select,,……『世界の謎』,……‘Misteri Dunia’
+select,,え、簡易\nテント……？,"Eh, tenda
+sederhana……?"
+select,,棒……？,Tongkat……?
+0000000000000,プロデューサー,"この本って────
+あー……なるほど","Buku ini────
+Ah…… Gitu ya"
+0000000000000,プロデューサー,"──あっ、おーい
+あさひ","──Oh, hei.
+Asahi"
+0000000000000,プロデューサー,"ちょっと聞きたいんだけど、
+下の倉庫の中、なんか触ったりしたか？","Aku mau tanya sebentar,
+di dalam gudang bawah kamu sentuh sesuatu nggak?"
+2017006010010,あさひ,"あ、はいっす
+色々触ったっす！","Oh, iya.
+Aku sentuh macam-macam!"
+0000000000000,プロデューサー,"ああ……えっと
+整理してくれたとか？","Iya…… Eeh,
+kamu rapikan atau semacamnya ya?"
+2017006010020,あさひ,"整理じゃないっすけど
+あの部屋、借りてるっす！","Bukan rapikan sih, tapi
+ruangan itu kupinjam lho!"
+0000000000000,プロデューサー,えっ、借りて……？,"Eh, pinjam……?"
+2017006010030,あさひ,色々置いてるんっすよ,Aku taruh macam-macam lho
+2017006010040,あさひ,"大事なものも結構あるから、
+あんまり触らないでほしいっす","Barang penting juga cukup banyak,
+jadi jangan terlalu disentuh ya"
+0000000000000,プロデューサー,いやいや、あさひ──,"Nggak, nggak, Asahi──"
+2017006010050,あさひ,"あっ、でもわたしのいる時だったら案内するっすよ！
+これから改造して基地にするっすから！","Oh, tapi kalau pas aku ada, aku pandu lho!
+Mulai sekarang aku ubah jadi markas soalnya!"
+2017006010060,あさひ,"知ってるっすか！？
+海の底には色んな謎が眠ってるんす！","Kamu tahu nggak!?
+Di dasar laut ada macam-macam misteri tidur lho!"
+0000000000000,プロデューサー,"……ああ
+『世界の謎』────","……Iya.
+‘Misteri Dunia’────"
+2017006010070,あさひ,"そうっす！　謎の遺跡とか、変な生き物の巣とか……！
+あそこは、そういう感じにしたいんすよ！","Iya! Kayak reruntuhan misterius, sarang makhluk aneh……!
+Di sana mau kubikin rasa kayak gitu lho!"
+0000000000000,プロデューサー,"────ははっ、そうか
+うん……","────Haha, gitu ya.
+Iya……"
+0000000000000,プロデューサー,"……わかったよ、俺も興味わいてきた
+助手にしてくれるか？","……Siap deh, aku juga jadi tertarik.
+Boleh jadi asistenmu nggak?"
+2017006010080,あさひ,"ほんとっすか！
+いいっすよ！","Serius!
+Boleh kok!"
+0000000000000,プロデューサー,"そのかわり……
+倉庫はみんなも使うから、今より基地を広げないこ──","Sebagai gantinya……
+Gudangnya dipakai semua orang juga, jadi jangan lebarkan markasnya dari sekarang──"
+2017006010090,あさひ,"あははっ、やった～
+助手っす助手っす～！","Ahaha, yay~
+Asisten, asisten~!"
+2017006010100,あさひ,"じゃあ案内するっすよ！
+早く早く！　行くっす！","Kalau gitu aku pandu ya!
+Cepat, cepat! Ayo pergi!"
+0000000000000,プロデューサー,──あ、ちょっと待ってくれ……！,"──Oh, tunggu sebentar dong……!"
+0000000000000,プロデューサー,"（はは……色々ツッコみたいけど
+しばらく様子見かな────）","(Haha…… Aku mau tegur macam-macam sih,
+tapi lihat keadaan sebentar deh────)"
+0000000000000,プロデューサー,"……
+しっかり張られてるな…………","……
+Terpasang mantap ya…………"
+2017006010110,あさひ,"あっ、プロデューサーさん
+そこ、どいてほしいっす","Oh, Produser-san.
+Di situ, minggir dong"
+0000000000000,プロデューサー,"──おう、あさひか
+すまんな。ちょっとここ今、取込み中だ","──Iya, Asahi ya.
+Maaf ya. Di sini sekarang lagi sibuk nih"
+2017006010120,あさひ,……？,……?
+0000000000000,プロデューサー,"誰か、ここにテント張ってるみたいでさ
+このままにしとけなく──","Kayaknya ada yang pasang tenda di sini,
+jadi nggak bisa kubiarkan kayak gini──"
+2017006010130,あさひ,"これっすか？　わたしの基地っす
+プロデューサーさんも入りたいんすか？","Ini ya? Markasku lho.
+Produser-san juga mau masuk ya?"
+0000000000000,プロデューサー,"え……
+あ、いや────","Eh……
+Oh, nggak────"
+2017006010140,あさひ,"どっちっすか？
+忙しいんすから、入るなら早くするっす！","Yang mana?
+Aku sibuk soalnya, kalau mau masuk cepat dong!"
+0000000000000,プロデューサー,あ、ああ……じゃあ────,A-aku paham…… kalau begitu────
+0000000000000,プロデューサー,"──なんにもないみたいだけど……
+基地なのか？","──Kelihatannya nggak ada apa-apa, ya……
+Ini markas?"
+2017006010150,あさひ,"はいっす！
+これから色々増やすっすよ！","Iya!
+Nanti akan aku tambahi macam-macam!"
+2017006010160,あさひ,"今はなんにもなくて真っ暗だけど
+この中いると色んなイメージが浮かんでくるんっすよね……","Sekarang memang kosong dan gelap gulita, tapi kalau berada di sini,
+berbagai bayangan muncul di kepalaku……"
+2017006010170,あさひ,"どんな感じにするか、迷ってるんっすよ！
+砂漠とか、謎の島とか、空の上の要塞とか──","Aku masih bingung mau menjadikannya seperti apa!
+Gurun, pulau misterius, benteng di atas langit, atau──"
+2017006010180,あさひ,"あー！
+どんな基地になるっすかね～！","Wah!
+Kira-kira akan jadi markas seperti apa, ya~!"
+0000000000000,プロデューサー,──あさひ……,──Asahi……
+0000000000000,プロデューサー,"仕方ない、
+ほんとはこんなとこで勝手しちゃいけないんだけど──","Yah, mau bagaimana lagi.
+Sebenarnya aku nggak boleh membiarkan ini di sini, tapi──"
+0000000000000,プロデューサー,"しばらく見逃してもらうようにするから
+あさひはこのスペースの外のもの、もう触らないこと","Aku akan minta izin supaya dibiarkan dulu untuk sementara,
+jadi Asahi, jangan sentuh lagi barang di luar area ini."
+2017006010190,あさひ,"……？
+まぁ、触らないのはいいっすけど","……?
+Yah, nggak menyentuhnya sih nggak masalah."
+0000000000000,プロデューサー,"『はい』な！
+よろしく頼む！","Jawabnya “iya”, ya!
+Kumohon, lho!"
+0000000000000,プロデューサー,"（やれやれ……
+でも──）","(Hadeh……
+Tapi──)"
+0000000000000,プロデューサー,"あんな楽しそうにされたんじゃ、
+取り上げられないよ──","Kalau dia sesenang itu,
+aku jadi nggak tega mengambilnya──"
+0000000000000,プロデューサー,"──誰か拾ってきたのか……？
+何に使うんだこんな枝…………","──Ada yang memungut ini, ya……?
+Ranting seperti ini mau dipakai buat apa…………?"
+0000000000000,プロデューサー,……なんか、色々置いてあるな,……Kelihatannya ada macam-macam barang ditaruh di sini.
+0000000000000,プロデューサー,"わぁっ……！
+まずい────","Wah……!
+Gawat────"
+2017006010200,あさひ,──何してるんすか？,──Kamu lagi ngapain?
+0000000000000,プロデューサー,"……す、すまん
+何もやってないんだが────","……M-maaf.
+Aku nggak ngapa-ngapain, kok────"
+2017006010210,あさひ,"わっ！　すごいっす！
+ぐちゃぐちゃっす！　巣みたいになってるっす！","Wah! Keren banget!
+Berantakan banget! Jadi kayak sarang!"
+2017006010220,あさひ,"こんなふうにしたかったんすよ！
+これ、プロデューサーさんがやったんすか！？","Aku memang mau menjadikannya seperti ini!
+Ini Produser-san yang melakukannya!?"
+0000000000000,プロデューサー,"い、いや……巣……？
+あさひ、ここで何かやってるのか？","B-bukan…… sarang……?
+Asahi, kamu lagi ngapain di sini?"
+2017006010230,あさひ,"ここ、ツバメの巣の真似してるんっす！
+色んなものでできた、いい感じの基地にしたいんっすよ！","Di sini aku lagi meniru sarang burung walet!
+Aku mau menjadikannya markas keren yang terbuat dari macam-macam barang!"
+2017006010240,あさひ,"これはだいぶいい感じっす！
+すごいっすすごいっす～！","Ini terasa pas banget!
+Keren, keren banget~!"
+0000000000000,プロデューサー,"──ま、待ってくれあさひ……！
+ここ、倉庫だからな！","──T-tunggu dulu, Asahi……!
+Ini gudang, lho!"
+2017006010250,あさひ,……っ,……!
+0000000000000,プロデューサー,あ、いや……すまん,"A-ah, bukan…… maaf."
+0000000000000,プロデューサー,"巣を作るっていうのはさ……面白い発想だと思う
+けど、ここはみんなで使う場所だからさ","Membuat sarang itu…… menurutku ide yang menarik.
+Tapi tempat ini dipakai semua orang."
+0000000000000,プロデューサー,"もうちょっと、そのことを考えながら
+やってみてくれたら嬉しい","Aku akan senang kalau kamu memikirkan hal itu
+sedikit lagi sambil mencobanya."
+2017006010260,あさひ,……えー、それじゃつまらなくなるっすよ,"……Eeh, kalau begitu nanti jadi nggak seru."
+0000000000000,プロデューサー,あっ、あさひ────！,"Ah, Asahi────!"
+0000000000000,プロデューサー,"──……ふぅ
+ちょっと、様子見てみるか……","──……Huh.
+Aku awasi sebentar, deh……"
+0000000000000,プロデューサー,"でも、さすがに……
+ここはもうちょっと、片付けるからな────！","Tapi, ya ampun……
+Tempat ini harus aku rapikan sedikit lagi────!"
+info,produce_events/201700601.json,,
+Translator,"Dee (Half, not sure who was TLing this before me)",,

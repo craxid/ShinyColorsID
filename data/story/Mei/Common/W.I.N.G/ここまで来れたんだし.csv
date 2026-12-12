@@ -1,0 +1,45 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,"Kamu, bagaimana pendapatmu tentang idol yang kamu tangani?"
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","……Memang kami kalah, tapi
+saya pikir dia idol terbaik."
+6902001070020,社長,……！　そうか……,……! Begitu ya……
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね","Fufu.
+Kata yang ingin Presiden dengar keluar begitu saja ya."
+6901001070020,はづき,"もし違う言葉が出てきたら、
+説教してやるって言って聞かなかったのに","Kalau kata lain yang keluar,
+beliau bilang akan menceramahi dan tidak mau dengar, padahal."
+6902001070030,社長,"……うるさいぞ。とにかく、
+そういうことなら私から言うことはない","……Berisik. Pokoknya,
+kalau begitu tidak ada yang perlu saya katakan."
+6902001070040,社長,"さあ、早くその最高のアイドルに
+会いに行ってこい","Ayo, cepat temui
+idol terbaik itu."
+0000000000000,プロデューサー,……はい！,……Baik!
+0000000000000,プロデューサー,（さて、愛依にどう声をかけてやれば……）,"(Nah, bagaimana aku menyapa Mei……)"
+6019001070010,愛依,"あっ、プロデューサー
+これ飲む？","Ah, Produser.
+Mau minum ini?"
+0000000000000,プロデューサー,お、おう……ありがとう,"Oh, iya…… terima kasih."
+6019001070020,愛依,"どう？
+やっぱ頑張った後は喉乾くっしょ？","Gimana?
+Habis berusaha keras pasti haus kan?"
+0000000000000,プロデューサー,"ああ……
+それより、俺の力不足で……悪かったな","Iya……
+Daripada itu, karena kekuranganku…… maaf ya."
+0000000000000,プロデューサー,"愛依なら優勝できていたはずだったのに
+プロデューサーである俺が不甲斐ないばかりに──","Padahal kamu harusnya bisa menang, Mei.
+Karena aku sebagai Produser tidak becus──"
+6019001070030,愛依,"ちょ、なに言っちゃってんのプロデューサー！
+謝るとか違うし……てかそれ、うちのセリフじゃん","Eh, Produser ngomong apa sih!
+Minta maaf itu salah…… malah itu kalimatku dong."
+6019001070040,愛依,"そもそもプロデューサーと出会ってなきゃ
+うち、ここにいないし","Lagipula kalau nggak ketemu Produser,
+aku nggak akan ada di sini."
+6019001070050,愛依,"だからさ、謝んのとかなしにして
+次に進むしかないっしょ、プロデューサー！","Makanya, nggak usah minta maaf,
+kita tinggal melangkah ke berikutnya dong, Produser!"
+0000000000000,プロデューサー,愛依……そうだな！　これからもよろしく頼む,Mei…… benar juga! Mohon bantuannya terus ya.
+info,produce_events/601900107.json,,
+Translator,,,

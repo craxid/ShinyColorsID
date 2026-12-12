@@ -1,0 +1,23 @@
+id,name,text,trans
+4018001000130010,冬優子,"ふゆの出番、もうすぐみたいです……！
+出番前のアドバイス、お願いします……！","Giliran saya sepertinya sebentar lagi……!
+Tolong beri saran sebelum tampil……!"
+0000000000000,プロデューサー,（アドバイスか……）,"(Saran, ya……)"
+select,,審査員を見つめよう,Ayo tatap juri.
+select,,ライバルにも注目だ,Perhatikan saingan juga.
+select,,自分のことだけ考えよう,Ayo pikirkan diri sendiri saja.
+4018001000130020,冬優子,"はい！　ふゆの想いが届くように、審査員さんを見て……
+いっぱい、頑張ってきますね！","Baik! Supaya perasaan saya sampai, saya lihat juri……
+Saya akan berusaha banyak!"
+0000000000000,プロデューサー,（よし、いい笑顔だ）,"(Oke, senyum yang bagus.)"
+4018001000130030,冬優子,"ライバル……
+ふゆにないところとか、きっと勉強になりますね！","Saingan……
+Hal yang nggak saya miliki pasti jadi pelajaran, ya!"
+0000000000000,プロデューサー,（まあ、上手くやれそうかな）,"(Yah, sepertinya dia bisa melakukannya dengan baik.)"
+4018001000130040,冬優子,"そ、そうですね……！
+レッスン通りにできれば……大丈夫ですよね……","B-betul……!
+Kalau bisa seperti pelajaran…… nggak apa-apa, kan……"
+0000000000000,プロデューサー,"（もうちょっと違うことを
+言えばよかったかな……）",(Seharusnya aku bilang hal lain sedikit……)
+info,produce_communication_cheers/401800100013.json,,
+Translator,,,

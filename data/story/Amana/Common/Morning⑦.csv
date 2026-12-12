@@ -1,0 +1,37 @@
+id,name,text,trans
+1014001000710010,甘奈,"あっ、プロデューサーさん！
+聞いて聞いてー","Ah, Produser-san!
+Dengar, dengar."
+0000000000000,プロデューサー,"どうしたんだ、甘奈？
+随分と嬉しそうだけど","Kenapa, Amana?
+Kamu kelihatan senang sekali."
+1014001000710020,甘奈,"えへ
+今度ね、いつも通ってるショップでセールがあるんだ☆","Hehe.
+Nanti di toko yang selalu kudatangi akan ada sale☆"
+0000000000000,プロデューサー,（甘奈はセールを楽しみにしているようだ）,(Amana kelihatannya menantikan sale.)
+select,,"俺も広告は
+見るようにしてる","Aku juga berusaha
+melihat iklan."
+select,,好きなだけ買えるな,Kamu bisa beli sepuasnya.
+select,,混みそうだな,Kelihatannya akan ramai.
+1014001000710030,甘奈,"広告のチェックは大切だよね！
+どんなの買おうかなって考えるの楽しいもん！","Mengecek iklan itu penting, kan!
+Memikirkan mau beli apa itu menyenangkan!"
+1014001000710040,甘奈,"ちゃーんとお小遣い貯めてあるし、
+ほしかった服、ばっちりゲットしちゃうよ☆","Aku sudah menabung uang saku dengan baik,
+jadi pakaian yang kuinginkan akan kudapatkan☆"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1014001000710050,甘奈,"セールだからって、買いすぎちゃダメなんだよ？
+セーブしないと☆","Meski sale, tidak boleh belanja berlebihan, lho?
+Harus menahan diri☆"
+1014001000710060,甘奈,"ホントは好きなだけ買いたいけどねー
+我慢、我慢！","Sebenarnya ingin beli sepuasnya, sih.
+Tahan, tahan!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1014001000710070,甘奈,"混んでるとこで買うから楽しいんだよ！
+すっごくテンション上がるんだから","Belanja di tempat ramai itu menyenangkan!
+Semangatku naik banget."
+1014001000710080,甘奈,これって女の子だけの感覚なのかなー？,Apa ini perasaan yang hanya dirasakan perempuan?
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101400100071.json,,
+Translator,Batsu,,

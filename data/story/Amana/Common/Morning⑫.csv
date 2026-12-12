@@ -1,0 +1,33 @@
+id,name,text,trans
+1014001001210010,甘奈,"プロデューサーさんっ
+机の周りがちょーっと散らかってる気がするんだけど","Produser-san,
+sekitar mejamu terasa sedikit berantakan."
+0000000000000,プロデューサー,あぁ、最近忙しくてついな……,"Ah, belakangan ini aku sibuk, jadi tanpa sadar……"
+1014001001210020,甘奈,よーし、じゃあ甘奈が片付けてあげるね☆,"Baik, kalau begitu Amana yang merapikannya☆"
+0000000000000,プロデューサー,（どうしようか……）,"(Bagaimana, ya……)"
+select,,"しっかり気づけて、
+甘奈は偉いな","Kamu menyadarinya dengan baik,
+Amana hebat."
+select,,ありがとう、助かるよ,"Terima kasih, sangat membantu."
+select,,"あとで
+まとめて片付けるよ","Nanti akan kurapikan
+sekaligus."
+1014001001210030,甘奈,"えへへー
+甘奈、整理整頓は得意だしね☆","Hehe.
+Amana memang pandai merapikan dan mengatur☆"
+1014001001210040,甘奈,"それに、プロデューサーさんのことは
+甘奈がしっかり見てないとって思ってるし☆","Lagipula kurasa Amana harus
+mengawasi Produser-san dengan baik☆"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1014001001210050,甘奈,"いえいえ、
+いつもお世話になってますからね～","Tidak, tidak.
+Soalnya aku selalu merepotkanmu."
+1014001001210060,甘奈,でも、普段からしっかり片づけようね,"Tapi biasakan merapikan dari keseharian, ya."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1014001001210070,甘奈,後回しにするのは良くないよー！,Menunda-nunda itu tidak baik!
+1014001001210080,甘奈,"今やっちゃおう！
+ね？　プロデューサーさん？","Ayo kerjakan sekarang!
+Ya? Produser-san?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101400100121.json,,
+Translator,Aria,,

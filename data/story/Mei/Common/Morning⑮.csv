@@ -1,0 +1,31 @@
+id,name,text,trans
+1019001001510010,愛依,冬優子ちゃんって女子力高いと思わない～？,Fuyuko-chan femininnya tinggi menurutmu kan~?
+0000000000000,プロデューサー,ああ、俺から見てもそう思うぞ,"Ya, dari pandanganku juga begitu lho"
+1019001001510020,愛依,"うちもアイドルなんだし、
+ちっとは見習ったほうがいいんかな～","Aku juga idol,
+apakah lebih baik mencontoh sedikit ya~"
+0000000000000,プロデューサー,（冬優子のスタイルが気になってるのか）,(Dia penasaran gaya Fuyuko ya)
+select,,"参考にするのは
+いいんじゃないか","Menjadikannya referensi
+bagus kan"
+select,,"自分は自分で
+いいんじゃないか","Dirimu adalah dirimu
+bagus kan"
+select,,"とりあえず持ち物を
+マネてみるとか","Untuk sementara coba tiru
+barang bawaan misalnya"
+1019001001510030,愛依,そだね！　やってみるわ～,Benar juga! Coba lakukan ya~
+1019001001510040,愛依,どんなふうに参考にすっかな～♪,Bagaimana cara menjadikannya referensi ya~♪
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa bicara menyenangkan ya)"
+1019001001510050,愛依,まぁ、それはそうかもだけどさ～,Yah itu mungkin benar sih~
+1019001001510060,愛依,"でも、いいなって思ったりするじゃん？
+冬優子ちゃんみたいな可愛いカンジ","Tapi berpikir bagus kan?
+Rasa imut seperti Fuyuko-chan"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, bisa bicara biasa ya)"
+1019001001510070,愛依,え～……うちには似合わないんじゃね？,E~……tidak cocok untukku kan?
+1019001001510080,愛依,"ほら、冬優子ちゃんの雰囲気だから
+似合うカンジだし？","Lihat, karena suasana Fuyuko-chan
+terasa cocok kan?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh……gawat. Seharusnya bilang hal lain ya……)
+info,produce_communications/101900100151.json,,
+Translator,Batsu,,

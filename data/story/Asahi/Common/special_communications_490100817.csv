@@ -1,0 +1,22 @@
+id,name,text,trans
+4901008170010,あさひ,"プロデューサーさん！
+右と左のチョコ、どっちかあげるっす！","Produser-san!
+Cokelat kanan sama kiri, aku kasih salah satunya ya!"
+0000000000000,プロデューサー,"え？　なんだ急に！？
+えーっと……じゃあ、右！","Eh? Kok tiba-tiba!?
+Eeeh…… Kalau gitu, kanan!"
+4901008170020,あさひ,"はい！　じゃ、左はわたしの分！
+せーので食べるっすよ～、せー──……","Oke! Berarti yang kiri bagianku!
+Kita makan bareng pas hitungan ya~, satu──……"
+4901008170030,あさひ,あっ！　どっちかが当たりで、どっちかが外れっすから！,"Oh! Salah satunya yang beruntung, satunya yang zonk lho!"
+0000000000000,プロデューサー,えっ？,Eh?
+4901008170040,あさひ,せーの！,"Satu, dua, makan!"
+0000000000000,プロデューサー,"……
+……うん、美味しい！　ありがとな、あさ──","……
+……Hm, enak! Makasih ya, Asa──"
+4901008170050,あさひ,──……うぅ～……苦い……,──……Uu~…… Pahit……
+0000000000000,プロデューサー,だ、大丈夫か……？,Ka-kamu nggak apa-apa……?
+0000000000000,プロデューサー,……口直しに甘いチョコ食べるか……？,"……Buat penghilang rasa pahit, mau makan cokelat manis nggak……?"
+4901008170060,あさひ,うう、食べるっす……んん,"Uu, aku makan…… Hmm"
+info,special_communications/490100817.json,,
+Translator,,,

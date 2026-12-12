@@ -1,0 +1,22 @@
+id,name,text,trans
+4019001000210010,愛依,今日のオーディションっていつもより長いんだよね？,Audisi hari ini lebih lama dari biasanya kan?
+0000000000000,プロデューサー,（何か気になることがあるみたいだ）,(Sepertinya ada yang dia pedulikan)
+select,,"今のうちに
+リラックスしとこう","Selagi sekarang
+rileks yuk"
+select,,"確か今日、
+用事があるんだよな","Kalau tidak salah hari ini
+ada urusan kan"
+select,,きつそうか,Sepertinya berat?
+4019001000210020,愛依,そだね！　ちょっと深呼吸とかしとく～,Benar juga! Tarik napas dalam sebentar~
+0000000000000,プロデューサー,（しっかり肩の力を抜いてくれるといいな）,(Semoga dia bisa melepas ketegangan bahu dengan benar)
+4019001000210030,愛依,"まぁ、そこまでの用じゃないからこっちのが大事だけどさ
+一応の確認ってカンジ～","Yah bukan urusan sejauh itu jadi ini lebih penting sih
+Terasa konfirmasi untuk jaga-jaga~"
+0000000000000,プロデューサー,（これで、より集中してくれそうだ）,(Dengan ini sepertinya dia lebih fokus ya)
+4019001000210040,愛依,"いやいやここまで来てさ
+さすがにそんなこと言わないって～","Tidak tidak sudah sampai sini
+aku tidak akan bilang begitu~"
+0000000000000,プロデューサー,（逆効果だったみたいだ）,(Sepertinya efek sebaliknya ya)
+info,produce_communication_cheers/401900100021.json,,
+Translator,,,

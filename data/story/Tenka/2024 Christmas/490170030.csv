@@ -1,0 +1,48 @@
+id,name,text,trans
+0000000000000,プロデューサー,"甜花、ほら
+つかまって","Tenka, ini,
+pegang."
+4901700300010,甜花,ま、待って……！,T-tunggu...!
+4901700300020,甜花,"甜花、ひとりで……
+滑ってみる……！",Tenka ingin coba meluncur... sendirian...!
+4901700300030,甜花,……、……！,"..., ...!"
+4901700300040,甜花,"……、甜花……！
+ちょっと、滑れ────","..., Tenka...!
+Sedikit bisa meluncur----"
+4901700300050,甜花,────……ひゃあ！,----...Hya!
+0000000000000,プロデューサー,おっと……────！,Ops...----!
+0000000000000,プロデューサー,……大丈夫か！？,...Nggak apa-apa!?
+4901700300060,甜花,"う、うん……
+ごめんなさい……","Y-ya...
+Maaf..."
+4901700300070,甜花,"やっぱ、ダメだった……
+けど……","Memang nggak bisa...
+tapi..."
+4901700300080,甜花,"立つだけなら……
+ちょっと、できそう……だった……！","Kalau cuma berdiri...
+sedikit kayaknya bisa... tadi...!"
+0000000000000,プロデューサー,"おう、頑張ったな……！
+チャレンジしようって気持ちがえらいぞ！","Oh, kamu sudah berusaha...!
+Perasaan ingin mencoba itu hebat lho!"
+4901700300090,甜花,にへへ……,Nihehe...
+0000000000000,プロデューサー,"ほら、俺の手につかまって
+一緒に滑ろう","Ini, pegang tanganku,
+ayo meluncur bersama."
+0000000000000,プロデューサー,……甜花、怖くないか？,"...Tenka, nggak takut?"
+4901700300100,甜花,"えと……
+うん、気持ちいい……","Ehm...
+Ya, enak rasanya..."
+4901700300110,甜花,"なんか、くるくる回って……
+踊ってる、みたい……","Entah kenapa berputar-putar...
+seperti menari..."
+0000000000000,プロデューサー,"ははっ。手、離さないようにな
+勢いでぴゅーんって飛んでいっちゃうから","Haha. Jangan lepas tanganku ya.
+Nanti kamu terbang karena momentum."
+4901700300120,甜花,"……！
+わかった……！","...!
+Paham...!"
+4901700300130,甜花,"プロデューサーさんも……離しちゃ、ダメ……
+だよ……","Produser-san juga... nggak boleh melepas...
+lho..."
+info,special_communications/490170030.json,,
+Translator,kotonekotoP,,

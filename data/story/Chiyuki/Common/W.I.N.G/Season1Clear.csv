@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,千雪、一次審査通ったぞ！,"Chiyuki, kamu lolos seleksi pertama!"
+7016001010010,千雪,"えっ？　一次審査って……
+もしかして『W.I.N.G.』のですか？",Eh? Seleksi pertama itu……\njangan-jangan 'W.I.N.G.'?
+0000000000000,プロデューサー,ああ、そうだ！,"Iya, betul!"
+7016001010020,千雪,わぁ、本当ですか……！,"Wah, sungguhan……!"
+7016001010030,千雪,"嬉しいです
+まだ一次かもしれませんけど……","Saya senang\nMungkin baru seleksi pertama, tapi……"
+7016001010040,千雪,私には、すごいご褒美です……！,"Bagi saya, ini hadiah yang luar biasa……!"
+0000000000000,プロデューサー,"はは、
+千雪、すごく頑張ってたからな","Haha,\nChiyuki sudah sangat berusaha"
+7016001010050,千雪,"そんな……
+やりたくてやってただけなんですよ",Tidak……\nsaya hanya melakukan karena ingin
+7016001010060,千雪,"わからないことばっかりですけど、
+でも、レッスンも仕事も、本当に楽しくて……","Banyak hal yang tidak saya tahu, tapi\npelajaran dan pekerjaan, benar-benar menyenangkan……"
+0000000000000,プロデューサー,"それでも千雪が努力していたことにかわりないぞ
+二つのことを、どっちもきちんとやってたからな","Meski begitu, Chiyuki tetap berusaha\nKamu mengerjakan dua hal itu dengan benar"
+7016001010070,千雪,"そうでしょうか……
+ふふ、ありがとうございます","Begitu ya……\nFufu, terima kasih"
+7016001010080,千雪,こうなったら、次も頑張らなきゃ……ですね,"Kalau sudah begini, berikutnya juga harus berusaha…… ya"
+7016001010090,千雪,"神頼みというわけじゃないですけど
+お守りでも……作ろうかな……","Bukan berarti bergantung pada dewa, tapi\nbuat jimat…… ya……"
+0000000000000,プロデューサー,はは、千雪らしくていいんじゃないか？,"Haha, itu khas Chiyuki, bagus bukan?"
+7016001010100,千雪,そうですか？,Begitu ya?
+7016001010110,千雪,"じゃあ、その時はプロデューサーさんの分も
+お揃いで作りますね♪","Kalau begitu, saat itu bagian Produser-san juga\nsaya buat kembaran ya♪"
+0000000000000,プロデューサー,"俺もいいのか？
+俺にはどんなご利益があるんだろうな",Aku juga boleh?\nBerkah apa yang akan kudapat ya
+7016001010120,千雪,"それは……
+私に声をかけたことを後悔しないご利益、でしょうか","Itu……\nberkah agar tidak menyesal telah menyapa saya, mungkin"
+0000000000000,プロデューサー,"ははっ、それなら意味ないな
+俺は千雪のこと、一瞬でも後悔したことはないよ","Haha, kalau begitu tidak ada artinya\nAku tidak pernah menyesali Chiyuki sedetik pun"
+0000000000000,プロデューサー,むしろ、ありがとな……,"Malah, terima kasih ya……"
+7016001010130,千雪,"プ、プロデューサーさん……
+はい……！",Pr-Produser-san……\nBaik……!
+info,produce_events/701600101.json,,
+Translator,Kosakyun,,

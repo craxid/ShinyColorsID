@@ -1,0 +1,28 @@
+id,name,text,trans
+1017001000410010,あさひ,うーん……,Hmm……
+0000000000000,プロデューサー,クロスワードか,Teka-teki silang ya
+1017001000410020,あさひ,最後のひとつ……何すかねぇこれ,Yang terakhir satu ini…… Apaan ya ini
+0000000000000,プロデューサー,これは……,Ini……
+select,,"解き終わったら
+こっちにもあるぞ","Kalau selesai,
+di sini juga ada lho"
+select,,一緒に考えようか,"Mau mikir
+bareng nggak?"
+select,,たぶん答えは……,Kayaknya jawabannya……
+1017001000410030,あさひ,あ！　それまだやったことないやつっす！,Oh! Itu yang belum pernah aku kerjain!
+1017001000410040,あさひ,"楽しみが増えたっす～！　やったっす～！
+プロデューサーさん、ありがとっす～","Keseruannya nambah~! Yay~!
+Produser-san, makasih~"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya seru juga)"
+1017001000410050,あさひ,"一緒に考えるっすか？
+プロデューサーさんならわかるっすかね……","Mikir bareng?
+Kalau Produser-san mungkin tahu ya……"
+1017001000410060,あさひ,"試しに見てほしいっす！
+これなんすけどね……","Coba lihat dong!
+Yang ini nih……"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan bisa ngobrol normal lah)"
+1017001000410070,あさひ,あ！　絶対言っちゃダメっすよ！,Ah! Pokoknya jangan bilang ya!
+1017001000410080,あさひ,わたしの楽しみ、取っちゃ嫌っす！,Aku nggak suka keseruanku diambil!
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… Aduh. Harusnya aku bilang hal lain……)
+info,produce_communications/101700100041.json,,
+Translator,Autumn Cloud,,

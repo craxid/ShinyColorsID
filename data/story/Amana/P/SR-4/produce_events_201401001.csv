@@ -1,0 +1,81 @@
+id,name,text,trans
+0000000000000,プロデューサー,ただいま戻りました──,Aku kembali──
+0000000000000,プロデューサー,"…………？
+なんだ……？　猫……？","…………?
+Apa……? Kucing……?"
+0000000000000,プロデューサー,けど、事務所にいるわけ──,Tapi tidak mungkin ada di kantor──
+0000000000000,プロデューサー,"また聞こえた……！
+リビングの方から……？","Terdengar lagi……!
+Dari arah ruang tamu……?"
+2014010010010,甘奈,"お腹空いちゃったのかな～
+今、ミルク用意するね～","Apa kamu lapar?
+Sekarang aku siapkan susu."
+2014010010020,甘奈,"うんうん、いい子だから
+ちょ～っと待ってるんだよ～","Iya, iya, anak baik,
+tunggu sebentar."
+2014010010030,甘奈,"は～い、できた～
+た～んと召し上がれ～！","Ini, selesai.
+Makanlah banyak-banyak!"
+2014010010040,甘奈,"よしよ～し、ちゃ～んと全部飲んで
+偉いね～","Baik, baik, minum semuanya dengan benar,
+hebat."
+2014010010050,甘奈,"ん～？
+なでなでしてほしいのかな～？","Hmm?
+Apa kamu ingin dielus?"
+2014010010060,甘奈,なでなでなで……,"Elus, elus, elus……"
+2014010010070,甘奈,かわい～～～！！！,Lucu!!!
+0000000000000,プロデューサー,"おはよう、甘奈
+その猫、可愛いな","Selamat pagi, Amana.
+Kucing itu lucu."
+2014010010080,甘奈,！？,!?
+2014010010090,甘奈,ぷ、プロデューサーさん……！？,P-Produser-san……!?
+2014010010100,甘奈,……見てた……？,……Kamu melihat……?
+0000000000000,プロデューサー,"ちょっと前からな
+邪魔したら悪いかと思って","Sejak sebentar tadi.
+Kupikir tidak enak kalau mengganggu."
+2014010010110,甘奈,～～～！！！,~~~!!!
+2014010010120,甘奈,──っていう訳でね,──Begitulah ceritanya.
+2014010010130,甘奈,"公園でこの子と遊んでたら
+懐かれちゃったの","Saat bermain dengan anak ini di taman,
+dia jadi dekat denganku."
+2014010010140,甘奈,"連れてきちゃダメだってわかっては
+いたんだけどね","Aku tahu tidak boleh membawanya,
+tapi"
+2014010010150,甘奈,"今日雨が降るって話だったから
+ほっとけなくて……","katanya hari ini hujan,
+jadi aku tidak bisa membiarkannya……"
+0000000000000,プロデューサー,一時的なら、気にしなくて大丈夫だぞ,"Kalau sementara, tidak perlu khawatir."
+0000000000000,プロデューサー,"甘奈のことだ
+ちゃんと何か考えてるだろうし","Kalau Amana,
+kamu pasti memikirkan sesuatu dengan benar."
+2014010010160,甘奈,"プロデューサーさん……
+ありがと","Produser-san……
+terima kasih."
+0000000000000,プロデューサー,"けど、その子
+この後どうするんだ？","Tapi anak itu
+setelah ini akan bagaimana?"
+2014010010170,甘奈,"残念だけど、うちだと飼えないから、
+飼い主さん探し、しようと思ってるよ","Sayang sekali, di rumahku tidak bisa memeliharanya,
+jadi aku berniat mencari pemiliknya."
+0000000000000,プロデューサー,あてはあるのか？,Apa ada tujuan?
+2014010010180,甘奈,"まずは友達に聞いてみる
+飼いたい子、いるかもだからね","Pertama aku akan tanya teman.
+Mungkin ada anak yang ingin memeliharanya."
+2014010010190,甘奈,"それと、ネットも使おうと思ってるよ
+いくつかちゃんとしたサイト、見つけたから","Lalu aku berniat memakai internet juga.
+Soalnya aku menemukan beberapa situs yang benar."
+0000000000000,プロデューサー,ちゃんと調べたんだな,Kamu memeriksanya dengan benar.
+2014010010200,甘奈,"うん、こういうのはしっかりやらないとだもん
+命を預かるんだから","Iya, hal seperti ini harus dilakukan dengan benar.
+Soalnya menitipkan nyawa."
+0000000000000,プロデューサー,"協力できることがあったら言ってくれ
+手伝うよ","Kalau ada yang bisa kubantu, katakan.
+Aku akan membantu."
+2014010010210,甘奈,"ありがと、プロデューサーさん！
+何かあったら、お願いするね！","Terima kasih, Produser-san!
+Kalau ada apa-apa, aku akan minta tolong!"
+2014010010220,甘奈,"待ってて……！
+安心して暮らせるところ、見つけるから！","Tunggu……!
+Aku akan menemukan tempat yang bisa kamu tinggali dengan tenang!"
+info,produce_events/201401001.json,,
+Translator,Yuzukicchi,,

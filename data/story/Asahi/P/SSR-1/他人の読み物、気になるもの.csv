@@ -1,0 +1,91 @@
+id,name,text,trans
+0000000000000,プロデューサー,あさひ、撮影お疲れ様,"Asahi, kerja bagus pemotretannya"
+2017004010010,あさひ,お疲れっす～！,Kerja bagus~!
+0000000000000,プロデューサー,"俺は事務所に戻るけど、
+あさひはどうする？","Aku balik kantor sih,
+tapi Asahi gimana?"
+2017004010020,あさひ,遊んでくっす！,Aku main dulu ya!
+2017004010030,あさひ,"このショッピングモール、
+見たことないものがいっぱいありそうっすから！","Mal belanja ini
+kayaknya banyak hal yang belum pernah kulihat soalnya!"
+0000000000000,プロデューサー,わかった、あまり遅くならないようにな,"Siap, jangan terlalu malam ya"
+2017004010040,あさひ,"はいっす！
+プロデューサーさん、また明日っす！","Siap!
+Produser-san, sampai besok!"
+0000000000000,プロデューサー,ああ、また明日,"Iya, sampai besok"
+0000000000000,プロデューサー,さて、俺は帰るとするか,"Nah, aku pulang deh"
+0000000000000,プロデューサー,"（うーん……でも、撮影少し早めに終わったしな……
+せっかくだし俺も何かしていこうか）","(Hmm…… Tapi pemotretannya selesai agak lebih awal ya……
+Mumpung di sini aku juga lakukan sesuatu deh)"
+0000000000000,プロデューサー,（お、本屋か）,"(Oh, toko buku ya)"
+0000000000000,プロデューサー,"（そういえば、ちょっと気になっている本があるんだよな
+寄っていくか）","(Iya juga, ada buku yang agak kupenasaran sih.
+Mampir deh)"
+0000000000000,プロデューサー,（なるほどな……これはなかなかためになる──）,(Gitu ya…… Ini cukup bermanfaat──)
+2017004010050,あさひ,……,……
+0000000000000,プロデューサー,（ん？　何か視線を感じる──）,(Hm? Aku merasa ada tatapan──)
+0000000000000,プロデューサー,！　あさひ！？　どうしてここに──,! Asahi!? Kenapa di sini──
+2017004010060,あさひ,──その本、面白いっすか！？,──Buku itu seru ya!?
+0000000000000,プロデューサー,え、あぁ、これか……,"Eh, iya, ini ya……"
+select,,読んでみるか,Mau coba baca nggak?
+select,,あさひに合うかなぁ,"Cocok buat Asahi
+nggak ya"
+select,,面白いぞ,Seru lho
+0000000000000,,★選択肢①【読んでみるか】,★Pilihan ①
+2017004010070,あさひ,ありがとっす！,Makasih!
+2017004010080,あさひ,この本書いた人って、有名な人っすか？,Orang yang nulis buku ini orang terkenal ya?
+0000000000000,プロデューサー,"ああ、有名な企業の社長でな、その人の仕事に対する
+考え方とかが書いてある本なんだ","Iya, presiden perusahaan terkenal, buku yang nulis
+cara pikir orang itu soal kerja lho"
+2017004010090,あさひ,"そうみたいっすね……
+──最初の何ページかでどんな本かはわかったっす……","Kayaknya gitu ya……
+──Dari beberapa halaman pertama aku paham buku kayak apa……"
+0000000000000,プロデューサー,すごいな、少し読んだだけでわかるなんて,"Hebat ya, cuma baca sedikit aja paham"
+2017004010100,あさひ,……,……
+2017004010110,あさひ,……そっすかねぇ……,……Gitu ya……
+0000000000000,プロデューサー,"……
+読むなら買うか……？","……
+Kalau mau baca, kubelikan ya……?"
+2017004010120,あさひ,……,……
+0000000000000,プロデューサー,（……聞こえてないな）,(……Dia nggak dengar ya)
+0000000000000,プロデューサー,（もう少し待ってから声をかけるとするか……）,(Aku tunggu sebentar lagi baru panggil dia deh……)
+0000000000000,プロデューサー,"これ、ビジネス系の新書だから
+あさひが読んでもあまり面白くないかもしれないぞ","Ini buku baru soal bisnis soalnya,
+walau Asahi baca mungkin nggak terlalu seru lho"
+2017004010130,あさひ,え～、そんなのわからないじゃないっすか！,"Eeh, yang kayak gitu nggak tahu kan!"
+2017004010140,あさひ,"なんでもやってみた方が、面白いことが
+見つかりやすいっす！","Kalau coba lakukan apa pun, hal seru
+lebih gampang ketemu!"
+0000000000000,プロデューサー,確かに、それもそうだな……,Memang itu juga benar ya……
+0000000000000,プロデューサー,"決めつけて悪かったよ、あさひ
+ほら、これ","Maaf sudah memutuskan sendiri, Asahi.
+Nih, ini"
+2017004010150,あさひ,ありがとっす！　早速読むっすよ～♪,Makasih! Langsung kubaca ya~♪
+0000000000000,プロデューサー,"後で感想、聞かせてくれ
+あさひがこれをどう読むか、気になるからな","Nanti ceritain kesanmu ya.
+Aku penasaran Asahi baca ini gimana soalnya"
+2017004010160,あさひ,"いいっすね！
+わたしも話したいっす！","Bagus ya!
+Aku juga mau cerita!"
+0000000000000,プロデューサー,"この人の書いた本、ためになるからな
+よく読むんだよ","Buku yang ditulis orang ini bermanfaat soalnya.
+Aku sering baca lho"
+0000000000000,プロデューサー,"他のビジネス書とは違って、
+すごく実践的な内容が書かれているんだ","Beda dari buku bisnis lain,
+isinya sangat praktis lho"
+0000000000000,プロデューサー,"──ほら、このページ！
+こんなに鋭く分析している本は他になくて……","──Nih, halaman ini!
+Buku yang menganalisis setajam ini nggak ada lain……"
+2017004010170,あさひ,そうなんすね……！　ふんふん……,Gitu ya……! Hmm-hmm……
+0000000000000,プロデューサー,"ああ、すまん
+ちょっとしゃべりすぎちゃったな","Oh, maaf.
+Aku agak kebanyakan ngomong ya"
+2017004010180,あさひ,そんなことないっすよ！,Nggak gitu kok!
+2017004010190,あさひ,"その話、すっごい面白そうっす！
+だからもっと話してくれないっすか？","Cerita itu kelihatannya seru banget!
+Makanya bisa cerita lebih banyak nggak?"
+0000000000000,プロデューサー,お、興味あるか？,"Oh, kamu tertarik ya?"
+2017004010200,あさひ,はいっす～,Iya~
+0000000000000,プロデューサー,それなら、もうちょっと話させてもらおうかな,Kalau gitu biar aku cerita sedikit lagi ya
+info,produce_events/201700401.json,,
+Translator,Autumn Cloud,,

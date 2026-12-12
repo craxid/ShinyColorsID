@@ -1,0 +1,44 @@
+id,name,text,trans
+1018002010010,冬優子,お疲れ様で──,Terima kasih atas kerja──
+0000000000000,冬優子,……なんだ、いたんだ,"……Apa, ternyata kamu ada."
+0000000000000,プロデューサー,"ああ、今日は外での仕事がなかったから、書類消化の日だ
+冬優子はレッスン上がりか？","Iya, hari ini nggak ada pekerjaan di luar, jadi hari menyelesaikan dokumen.
+Fuyuko baru selesai pelajaran?"
+1018002010020,冬優子,ええ、ボイトレ終わり,"Iya, latihan vokal selesai."
+0000000000000,冬優子,──……,──……
+0000000000000,プロデューサー,……？,……?
+0000000000000,プロデューサー,え？　どうしたんだ、このコーヒー,"Eh? Ada apa, kopi ini?"
+1018002010030,冬優子,"それ飲んで一息つきなさいよ
+あんた、気付いてないかもだけど、すごい顔してるから","Minum itu dan istirahatlah.
+Kamu mungkin nggak sadar, tapi wajahmu parah."
+0000000000000,プロデューサー,"そ、そうか……
+ありがとな、冬優子","B-begitu, ya……
+Terima kasih, Fuyuko."
+1018002010040,冬優子,……それ、ふゆのコーヒーよりよっぽど大事なお仕事なの？,……Itu pekerjaan yang jauh lebih penting daripada kopi saya?
+0000000000000,プロデューサー,え、あ、いや……,"Eh, ah, bukan……"
+1018002010050,冬優子,はあ……,Hah……
+1018002010060,冬優子,"折角のコーヒー、片手間でなんて悲しいです……
+頑張って淹れたから、ちゃんと味わってほしいなって……","Kopi yang sudah susah payah dibuat, diminum sambil melakukan hal lain itu menyedihkan……
+Saya berusaha menyeduhnya, jadi saya ingin kamu menikmatinya dengan benar……"
+0000000000000,プロデューサー,"…………
+……ああ、そうだな。ありがとう、冬優子","…………
+……Ah, betul. Terima kasih, Fuyuko."
+1018002010070,冬優子,"……別に。あんたが倒れようとどうなろうと、
+プロデューサーの代わりはいるんだから","……Nggak juga. Walau kamu tumbang atau apa pun,
+ada pengganti Produser, kok."
+0000000000000,プロデューサー,手厳しいな……,"Keras, ya……"
+1018002010080,冬優子,何よ、不満でもあるの？,"Apa, kamu punya keluhan?"
+1018002010090,冬優子,"……ま、もし他のプロデューサーだったら、
+きっと今のふゆはいなかったんだけど","……Yah, kalau Produser lain,
+pasti saya yang sekarang nggak ada, sih."
+1018002010100,冬優子,"あんた以外に、冬優子って呼んでいいなんて、
+言ってやるつもりないから","Selain kamu, saya nggak berniat bilang
+boleh memanggil saya Fuyuko."
+1018002010110,冬優子,……なんか、勝手に呼んでくるやつはいるけどね,"……Yah, ada orang yang memanggil seenaknya, sih."
+0000000000000,プロデューサー,はは……,Haha……
+1018002010120,冬優子,……でも……,……Tapi……
+1018002010130,冬優子,"あんたにとってのアイドルはふゆだけじゃなくて……
+ふゆ以外の誰かでも、よかったのよね","Idol untukmu bukan cuma saya……
+orang selain saya pun nggak apa-apa, kan?"
+info,produce_events/101800201.json,,
+Translator,Hitomi,,

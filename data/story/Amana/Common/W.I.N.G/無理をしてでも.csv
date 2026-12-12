@@ -1,0 +1,48 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,"Kau, bagaimana pendapatmu tentang idol yang kau tangani?"
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","...Memang kami kalah, tapi
+saya rasa dialah idol terbaik."
+6902001070020,社長,……！　そうか……,...! Begitu ya...
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね","Fufu.
+Kata yang ingin didengar Presiden keluar persis seperti itu ya."
+6901001070020,はづき,"もし違う言葉が出てきたら、
+説教してやるって言って聞かなかったのに","Kalau kata lain yang keluar,
+beliau bersikeras akan menceramahimu."
+6902001070030,社長,"……うるさいぞ。とにかく、
+そういうことなら私から言うことはない","...Berisik. Pokoknya,
+kalau begitu tidak ada yang perlu kukatakan."
+6902001070040,社長,"さあ、早くその最高のアイドルに
+会いに行ってこい","Ayo, cepat temui idol terbaik itu."
+0000000000000,プロデューサー,……はい！,...Baik!
+0000000000000,プロデューサー,"甘奈『W.I.N.G.』のステージが終わったばかりなんだ
+無理しないで、もう練習を終えたらどうだ？","Amana, panggung “W.I.N.G.” baru saja selesai.
+Jangan memaksakan diri, bagaimana kalau latihan diakhiri saja?"
+6014001070010,甘奈,"プロデューサーさん……
+ううん、今は無理したい気分なんだ","Produser-san……
+tidak, sekarang aku sedang ingin memaksakan diri."
+6014001070020,甘奈,"甘奈がもっと早くアイドルに本気になってたら……
+もっと鏡と向かいあっていれば、もしかしたらって……","Kalau Amana lebih cepat serius menjadi idol……
+kalau lebih berhadapan dengan cermin, mungkin saja……"
+0000000000000,プロデューサー,甘奈……,Amana……
+6014001070030,甘奈,"アイドルとして上を目指そうって気持ち、
+持つのが遅すぎたんだよね","Perasaan ingin mengincar yang lebih tinggi sebagai idol,
+aku terlambat memilikinya."
+6014001070040,甘奈,"それが今回の結果につながったんだと思うと、
+めっちゃ悔しくて……","Saat memikirkan itu terhubung ke hasil kali ini,
+aku kesal banget……"
+0000000000000,プロデューサー,"……遅すぎた、なんてことはないぞ
+輝くチャンスなら、これからいくらでもあるんだ","……Tidak ada kata terlambat.
+Kesempatan bersinar mulai sekarang ada banyak."
+0000000000000,プロデューサー,"甘奈なら、そのチャンスを必ず掴める
+アイドルに対して、本気になれたんだから","Kalau Amana, pasti bisa meraih kesempatan itu.
+Soalnya kamu sudah bisa serius terhadap idol."
+6014001070050,甘奈,"プロデューサーさん……
+えへ、ありがと……！","Produser-san……
+hehe, terima kasih……!"
+6014001070060,甘奈,"……じゃあ、これから甘奈、本気でいくよ！
+プロデューサーさん、ビシバシ鍛えてねっ","……Kalau begitu mulai sekarang Amana akan serius!
+Produser-san, latih aku dengan keras!"
+info,produce_events/601400107.json,,
+Translator,Pluie,,

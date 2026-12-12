@@ -1,0 +1,125 @@
+id,name,text,trans
+2014004020010,甘奈,"ふー、
+できたぁー","Huh,
+selesai."
+0000000000000,プロデューサー,"うん
+しっかり合ってたな！","Iya.
+Sudah cocok dengan benar!"
+2014004020020,甘奈,"ありがと！　自分でもちょっと思ったんだー！
+やっぱり見ててもらえると、気付くことが多いよね！","Terima kasih! Aku sendiri juga sedikit berpikir begitu!
+Memang kalau dilihat, banyak hal yang disadari!"
+2014004020030,甘奈,"でも、ごめんね
+お休みなのにレッスンに付き合ってもらっちゃって","Tapi maaf.
+Padahal hari libur, kamu menemaniku latihan."
+0000000000000,プロデューサー,"いや、気にしないで良い
+むしろ俺は嬉しいぞ","Tidak, tidak perlu dipikirkan.
+Justru aku senang."
+0000000000000,プロデューサー,最近の甘奈は前にもまして頑張ってくれてるからな,Amana belakangan ini berusaha lebih dari sebelumnya.
+0000000000000,プロデューサー,"こうして休みの日までレッスンする姿を見られるのは
+プロデューサーとして本望だ","Bisa melihatmu latihan sampai hari libur seperti ini
+adalah keinginan tulusku sebagai produser."
+2014004020040,甘奈,"えへへ……
+ありがと、プロデューサーさん","Hehe……
+terima kasih, Produser-san."
+2014004020050,甘奈,"……うーん
+……でも、言葉だけじゃ足りない気がするな～","……Hmm.
+……Tapi rasanya kata-kata saja tidak cukup."
+2014004020060,甘奈,"そうだ！
+甘奈、プロデューサーさんのために１曲、歌うね☆","Betul!
+Amana akan menyanyikan satu lagu untuk Produser-san☆"
+0000000000000,プロデューサー,"ん？
+歌ってくれるのか？","Hm?
+Kamu akan menyanyi untukku?"
+2014004020070,甘奈,"うん！
+だから、聴いてもらっても良いかな？","Iya!
+Jadi bolehkah kamu mendengarkannya?"
+2014004020080,甘奈,"あっ！　でも、甘奈が歌ってもお礼にはならないよね
+えへへ……何か他に……","Ah! Tapi kalau Amana menyanyi tidak jadi terima kasih, kan.
+Hehe…… sesuatu yang lain……"
+0000000000000,プロデューサー,"いいや
+甘奈の歌なら大歓迎だ","Tidak.
+Kalau lagu Amana aku sangat menyambutnya."
+2014004020090,甘奈,良かった！,Syukurlah!
+2014004020100,甘奈,"それじゃあ、プロデューサーさんのために歌います！
+……聴いてください","Kalau begitu aku akan menyanyi untuk Produser-san!
+……Dengarkan, ya."
+2014004020110,甘奈,"プロデューサーさん……
+どーだった、かな？","Produser-san……
+bagaimana?"
+select,,上手だったぞ,Kamu pandai.
+select,,"少し気になるところが
+あった","Ada bagian yang
+sedikit mengganjal."
+select,,何度でも聴きたくなる,"Membuatku ingin mendengarnya
+berkali-kali."
+2014004020120,甘奈,えへへ、そう言ってもらえて良かった☆,"Hehe, syukurlah dibilang begitu☆"
+0000000000000,プロデューサー,"よく頑張ってるから着実に実力が付いてるんだろう
+頼もしいな","Karena kamu berusaha dengan baik, kemampuanmu pasti bertambah.
+Dapat diandalkan."
+0000000000000,プロデューサー,"この調子で行けば
+トップアイドルも夢じゃないな！","Kalau dengan semangat ini,
+idol papan atas bukan mimpi!"
+2014004020130,甘奈,"そんなー
+ちょっと褒めすぎだよ、プロデューサーさん","Ya ampun.
+Kamu sedikit terlalu memujiku, Produser-san."
+0000000000000,プロデューサー,"いいや、自信持っていこう
+それだけのことを甘奈はしてるよ","Tidak, ayo percaya diri.
+Amana melakukan sebanyak itu."
+2014004020140,甘奈,"ありがと、これからもしっかり練習するから
+見守っててほしいな","Terima kasih, mulai sekarang juga aku akan latihan dengan benar,
+jadi aku ingin kamu mengawasiku."
+0000000000000,プロデューサー,ああ、もちろんだ,"Iya, tentu saja."
+0000000000000,プロデューサー,"甘奈、わざわざ俺のために、ありがとうな
+嬉しかったぞ","Amana, terima kasih sudah repot-repot demi aku.
+Aku senang."
+2014004020150,甘奈,えへっ、喜んでもらえて良かった☆,"Hehe, syukurlah kamu senang☆"
+0000000000000,プロデューサー,"すごく上手いし、安定してるんだけど……
+もう１回、Ｂメロから歌ってくれないか？","Sangat pandai dan stabil, tapi……
+maukah menyanyi sekali lagi dari B-melodi?"
+2014004020160,甘奈,"うん、わかった
+Ｂメロからだね","Iya, aku paham.
+Dari B-melodi, ya."
+0000000000000,プロデューサー,"あ、いやすまん！
+ちょっと待ってくれ","Ah, tidak, maaf!
+Tunggu sebentar."
+0000000000000,プロデューサー,"俺のために歌ってくれたんだよな……
+つい、余計なことを……","Kamu menyanyi demi aku, kan……
+aku tanpa sadar mengatakan hal yang tidak perlu……"
+2014004020170,甘奈,"ううん、甘奈のためにアドバイスしてくれるの
+すっごく嬉しいよ","Tidak, aku sangat senang
+Produser-san memberi saran demi Amana."
+2014004020180,甘奈,"そんなプロデューサーさんの期待に
+甘奈も全力で応えていきたいんだ","Amana juga ingin memenuhi harapan Produser-san seperti itu
+sekuat tenaga."
+2014004020190,甘奈,"プロデューサーさん、長く付き合わせちゃって悪いけど
+もう１回Ｂメロから聴いててもらえるかな？","Produser-san, maaf membuatmu lama menemaniku, tapi
+boleh dengarkan sekali lagi dari B-melodi?"
+0000000000000,プロデューサー,"ああ、もちろん良いぞ
+納得いくまでやろう！","Iya, tentu saja boleh.
+Ayo lakukan sampai kamu puas!"
+2014004020200,甘奈,"うんっ、わかった！
+ありがと、プロデューサーさん☆","Iya, aku paham!
+Terima kasih, Produser-san☆"
+2014004020210,甘奈,"ホント？
+何度でもなんて……めっちゃ嬉しいっ☆","Benarkah?
+Berkali-kali…… aku senang banget☆"
+0000000000000,プロデューサー,"ああ、本当に良かったぞ
+音源で聴くのとではやっぱり違うな","Iya, benar-benar bagus.
+Memang berbeda dari mendengarnya dari sumber suara."
+0000000000000,プロデューサー,"すごく良い歌声だった
+良かったら、また俺のために歌ってくれないか","Suara nyanyian yang sangat bagus.
+Kalau boleh, maukah menyanyi lagi demi aku?"
+2014004020220,甘奈,え、あ、うんっ！,"Eh, ah, iya!"
+2014004020230,甘奈,"ぷ、プロデューサーさんのためなら、
+何度でも歌っちゃうよ……！","De-demi Produser-san,
+aku akan menyanyi berkali-kali……!"
+0000000000000,プロデューサー,じゃあ、また今度の楽しみにしておくよ,Kalau begitu akan kunantikan lain kali.
+0000000000000,プロデューサー,"今日は甘奈の歌で元気をもらえた
+ありがとう","Hari ini aku mendapat semangat dari lagu Amana.
+Terima kasih."
+2014004020240,甘奈,えへへ、喜んでもらえて良かった……,"Hehe, syukurlah kamu senang……"
+2014004020250,甘奈,"それじゃあ、これからもーっと練習しておくね
+今度聴いてもらう時は、今よりもっと上手く歌いたいから☆","Kalau begitu, mulai sekarang aku akan latihan lebih banyak lagi.
+Lain kali kamu mendengarkanku, aku ingin bernyanyi jauh lebih bagus dari sekarang☆"
+info,produce_events/201400402.json,,
+Translator,,,

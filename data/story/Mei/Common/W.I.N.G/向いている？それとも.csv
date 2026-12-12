@@ -1,0 +1,108 @@
+id,name,text,trans
+1019001020010,愛依,プロデューサー、おっはよ～,"Produser, pagi~"
+0000000000000,プロデューサー,"おはよう、愛依
+さっそく今日の予定を話していいか？","Selamat pagi, Mei.
+Boleh langsung bicara jadwal hari ini?"
+1019001020020,愛依,オッケーオッケー、どんなカンジ～？,"Oke oke, seperti apa~?"
+0000000000000,プロデューサー,今日は基本的なレッスンをひと通り体験してもらおうと思う,Hari ini aku pikir kamu akan mencoba pelajaran dasar satu putaran.
+0000000000000,プロデューサー,"スカウトの時、アイドルのこと全然知らなそうだったろ？
+手始めにな","Saat scout, kamu sepertinya tidak tahu apa-apa soal idol kan?
+Sebagai permulaan."
+1019001020030,愛依,"え～やるじゃんプロデューサー！
+うちに合わせてくれたんだ～♪","Eh~ hebat juga Produser!
+Kamu menyesuaikan denganku ya~♪"
+0000000000000,プロデューサー,"はは、これがプロデューサーの仕事だからな
+じゃ、レッスン場に移動しよう","Haha, ini pekerjaan Produser soalnya.
+Kalau begitu ayo pindah ke tempat pelajaran."
+1019001020040,愛依,"……っと、どーだった？
+言われた通り、いちおーやってみたけど","……nah, bagaimana?
+Seperti yang dibilang, sudah kucoba sih."
+0000000000000,プロデューサー,"お疲れ様、愛依
+ひとつ聞きたいんだが、もしかして何か習ってたか？","Kerja bagus, Mei.
+Aku mau tanya satu hal, jangan-jangan kamu belajar sesuatu?"
+1019001020050,愛依,"あ、わかる？　
+うち近所のばーちゃんにシュージ習ってた系～","Ah, ketahuan? 
+Aku belajar shuji dari nenek di lingkungan rumah gitu~"
+0000000000000,プロデューサー,"いやすまん、そうじゃなくて……
+歌とか……ダンスとか","Tidak, maaf, bukan begitu……
+Maksudku nyanyi…… atau menari."
+1019001020060,愛依,"あ、そっち系ね！
+うーん全然、友達とカラオケ行くくらい？","Ah, yang itu ya!
+Hmm sama sekali nggak, paling karaoke bareng teman?"
+0000000000000,プロデューサー,なるほどな……,Begitu ya...
+1019001020070,愛依,え、もしかしてうちってけっこーいいカンジ？,"Eh, jangan-jangan aku lumayan bagus?"
+0000000000000,プロデューサー,"ああ、ダンスも歌も未経験にしてはよくできてるよ
+無理をしてる感じもしなかった","Iya, menari dan menyanyi pun kamu melakukannya dengan baik untuk yang belum berpengalaman.
+Tidak terasa memaksakan diri juga."
+1019001020080,愛依,マジ！？　ヤベーじゃん！,Serius!? Parah dong!
+1019001020090,愛依,"じゃあさじゃあさ、さっそく次んとこ行っちゃう？
+ホンモノのアイドル、見れんだよね？","Kalau gitu, kalau gitu, langsung pergi ke tempat berikutnya yuk?
+Bisa lihat idol sungguhan kan?"
+0000000000000,プロデューサー,ああ、そろそろちょうどいい時間だし、移動しよう,"Iya, waktunya sudah pas, ayo pindah."
+0000000000000,アイドル,みんな～！　ありがと～！,Semuanya~! Makasih~!
+0000000000000,スタッフ,はい、オッケーです！,"Baik, oke!"
+1019001020100,愛依,……すげー……,……hebat……
+0000000000000,プロデューサー,愛依、どうだった？,"Mei, bagaimana?"
+1019001020110,愛依,"これマジで練習なん！？
+なんかそのまま本番ってカンジでヤバくない！？","Ini serius latihan!?
+Rasanya langsung penampilan sungguhan, parah nggak sih!?"
+1019001020120,愛依,それに今の人……マジすげー,Lagipula orang barusan…… serius hebat.
+0000000000000,プロデューサー,"そうだな
+今日はその空気を感じて欲しかったんだ","Benar.
+Hari ini aku ingin kamu merasakan suasana itu."
+0000000000000,スタッフ,"あ、お疲れ様です！
+その子が見学の……","Ah, kerja bagus!
+Anak itu yang akan melihat-lihat……"
+0000000000000,プロデューサー,"お疲れ様です
+ええ、これからを期待しているアイドルです","Kerja bagus.
+Iya, dia idol yang kami harapkan ke depannya."
+0000000000000,スタッフ,"ちょうどリハーサルから本番まで時間がありますので
+よかったらステージに上がってみますか？","Kebetulan ada waktu dari gladi sampai penampilan sungguhan,
+kalau mau coba naik panggung?"
+0000000000000,プロデューサー,ありがとうございます！　是非よろしくお願いします！,Terima kasih! Mohon bantuannya!
+0000000000000,プロデューサー,愛依、せっかくだし、行こうか,"Mei, mumpung ada kesempatan, ayo pergi."
+1019001020130,愛依,行く行く～,Ayo ayo~
+1019001020140,愛依,……す、すご……,"……he, hebat……"
+0000000000000,プロデューサー,ステージの上からの景色は随分違ってみえるだろう,Pemandangan dari atas panggung terlihat jauh berbeda kan.
+1019001020150,愛依,あ、そ、そだね……,"Ah, i, iya ya……"
+1019001020160,愛依,……このカンジ……なんか昔……,……Perasaan ini…… seperti dulu……
+0000000000000,プロデューサー,……愛依？　大丈夫か？,……Mei? Kamu baik-baik saja?
+1019001020170,愛依,え？　あ、ああ……へーき！,"Eh? Ah, iya…… baik-baik saja!"
+select,,大丈夫か？,Kamu baik-baik saja?
+select,,"初めは誰だって
+緊張するよ","Awalnya siapa pun
+gugup kok."
+select,,"もしかして、
+こういうのは苦手か","Jangan-jangan,
+hal seperti ini kelemahanmu?"
+1019001020180,愛依,よゆーよゆー……、すごすぎて驚いちゃった的な？,"Santai santai……, terlalu hebat jadi kaget gitu?"
+0000000000000,プロデューサー,そうか、それならいいんだけど……,"Begitu ya, kalau begitu baiklah, tapi……"
+1019001020190,愛依,"にしてもステージの上ってめっちゃ暑くね？
+こんな中で踊るとか、そーとー体力いるっしょ？","Tapi di atas panggung panas banget ya?
+Menari di tempat seperti ini butuh stamina lumayan dong?"
+0000000000000,プロデューサー,"そうだな、それに本番はお客さんも入るから
+さらにすごい熱気になるぞ","Benar, lagipula penampilan sungguhan ada penonton masuk,
+jadi makin panas lho."
+1019001020200,愛依,まーじー！？　今から体力つけとかないとヤバいじゃん！,"Se, serius!? Kalau nggak bangun stamina dari sekarang parah dong!"
+0000000000000,プロデューサー,"そうだな
+それなら体力づくりメインのメニューを組むよ","Benar.
+Kalau begitu aku susun menu utama membangun stamina."
+1019001020210,愛依,サンキュ、プロデューサー、ヨロシクね！,"Makasih, Produser, mohon bantuannya ya!"
+0000000000000,プロデューサー,"ステージに立つ経験なんてなかなかないからな
+最初から堂々としていられる子なんてそうそういないぞ","Pengalaman berdiri di panggung itu jarang.
+Anak yang bisa percaya diri sejak awal tidak banyak lho."
+1019001020220,愛依,だ、だよね～,"I, iya ya~"
+0000000000000,プロデューサー,だんだんと慣れていけばいいさ,Pelan-pelan terbiasa saja boleh.
+1019001020230,愛依,サンキュ、うち、頑張っちゃうから,"Makasih, aku akan berusaha kok."
+0000000000000,プロデューサー,はは、頼もしいな,"Haha, bisa diandalkan ya."
+1019001020240,愛依,すぐに乗り越えちゃうから、見といてよね～！,"Aku akan segera mengatasinya, lihat saja ya~!"
+1019001020250,愛依,かもしんないわ～,Mungkin saja~
+1019001020260,愛依,"あっ！　なんかさ、パパっとリラックスできちゃう
+裏技とかあったりしない？",Ah! Ada trik rahasia buat langsung rileks nggak?
+1019001020270,愛依,こういう時、使えたりすんじゃん？,Di saat seperti ini bisa dipakai kan?
+0000000000000,プロデューサー,なんだかんだで深呼吸が一番いいと思うぞ,Bagaimanapun napas dalam itu paling baik menurutku.
+1019001020280,愛依,やっぱし～？,Memang ya~?
+0000000000000,プロデューサー,けど、正しいやり方はあるからな、教えるよ,"Tapi ada cara yang benar, aku ajarkan ya."
+1019001020290,愛依,マジで～？　ちょー助かる～,Serius~? Membantu banget~
+info,produce_events/101900102.json,,
+Translator,Batsu,,

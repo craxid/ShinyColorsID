@@ -1,0 +1,54 @@
+id,name,text,trans
+1014002010010,甘奈,"──コーヒー、お待たせしました☆
+ブラックで良いんだよねー？","──Kopi, maaf menunggu☆
+Hitam tidak apa-apa, kan?"
+0000000000000,プロデューサー,"ああ、ありがとう
+悪いな……資料を届けに来ただけなのに","Iya, terima kasih.
+Maaf…… padahal aku hanya datang mengantar materi."
+1014002010020,甘奈,"ううん、わざわざ来てくれたんだもん
+玄関で済ますなんてできないよー","Tidak, soalnya kamu sudah repot-repot datang.
+Aku tidak bisa menyelesaikannya di pintu masuk."
+1014002010030,甘奈,"あっ、でも忙しいなら、
+本当に無理しなくていいからね……？","Ah, tapi kalau kamu sibuk,
+benar-benar tidak usah memaksakan diri……?"
+0000000000000,プロデューサー,"はは、今日は大丈夫だ
+じゃあ……ありがたくいただくよ","Haha, hari ini tidak apa-apa.
+Kalau begitu…… aku terima dengan terima kasih."
+1014002010040,甘奈,"どうぞ！　召し上がれー
+美味しく淹れられてるかな？","Silakan! Selamat menikmati.
+Apa aku menyeduhnya dengan enak?"
+0000000000000,プロデューサー,…………ああ、美味しい,"…………Iya, enak."
+1014002010050,甘奈,よかったぁ☆　えへへっ……,Syukurlah☆ Hehe……
+1014002010060,甘奈,"なんかプロデューサーさんが、
+うちにいるのって不思議な感じだね","Entah kenapa Produser-san berada
+di rumahku terasa aneh."
+1014002010070,甘奈,……嬉しいかも☆,……Mungkin aku senang☆
+1014002010080,甘奈,"──あっ、そうだ！
+プロデューサーさんに見せたい写真があったの！","──Ah, betul!
+Ada foto yang ingin kutunjukkan kepada Produser-san!"
+1014002010090,甘奈,"小さい頃の甜花ちゃんと甘奈が、
+お遊戯会でね、一緒に歌って踊った時の……ほらこれ！","Saat Tenka-chan dan Amana masih kecil,
+di acara bermain kami bernyanyi dan menari bersama…… lihat ini!"
+0000000000000,プロデューサー,"お、ふたりとも可愛い服を着て……
+はは、この時からアイドルみたいだな","Oh, kalian berdua memakai pakaian lucu……
+haha, sejak saat ini sudah seperti idol."
+1014002010100,甘奈,"でしょ！　やっぱりそう思うでしょー！
+だから、見せたいなって思ってたんだ","Kan! Kamu memang berpikir begitu, kan!
+Jadi aku ingin menunjukkannya."
+1014002010110,甘奈,"──この小さかった甘奈を、
+本物のアイドルにしてくれたのはプロデューサーさん","──Amana yang kecil ini
+menjadi idol sungguhan berkat Produser-san."
+1014002010120,甘奈,"甘奈ね、アイドルになってよかったって……
+心の底から思ってる。──だから本当にありがとう","Amana merasa dari lubuk hati
+senang menjadi idol. ──Jadi benar-benar terima kasih."
+1014002010130,甘奈,"えへへっ……この時に比べたら、
+今の甘奈、ちょっとは成長できたかな……？","Hehe…… Dibandingkan saat ini,
+Amana sekarang sedikit berkembang, ya……?"
+1014002010140,甘奈,"あっ、でも変わってないとこもあるかも
+癖とか、苦手な食べ物とか……あと──","Ah, tapi ada juga yang tidak berubah.
+Kebiasaan, makanan yang tidak disukai…… lalu──"
+1014002010150,甘奈,"甘奈の大好きとか……この時からずーっと……
+なーんにも変わってないんだなーって……","Hal yang sangat disukai Amana juga…… sejak saat ini selalu……
+tidak berubah sama sekali……"
+info,produce_events/101400201.json,,
+Translator,Yuzukicchi,,

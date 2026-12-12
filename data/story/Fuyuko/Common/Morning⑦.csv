@@ -1,0 +1,37 @@
+id,name,text,trans
+1018001000710010,冬優子,"あ、メッセージ……
+……もう","Ah, pesan……
+……Ampun."
+0000000000000,プロデューサー,冬優子、どうしたんだ？,"Fuyuko, ada apa?"
+1018001000710020,冬優子,"家族がね、ふゆが載ってる雑誌を見たんだって
+……ちょっと恥ずかしいわね","Keluarga saya bilang mereka melihat majalah yang memuat saya.
+……Sedikit malu, ya."
+0000000000000,プロデューサー,なるほど……,Begitu……
+select,,"もっと大きい
+仕事を見せてあげよう","Ayo tunjukkan pekerjaan
+yang lebih besar."
+select,,良い家族じゃないか,"Keluarga yang baik, bukan?"
+select,,"確かに、
+少し恥ずかしいな","Memang,
+sedikit malu."
+1018001000710030,冬優子,"あはは！
+それ、いいわね！","Ahaha!
+Itu bagus!"
+1018001000710040,冬優子,"いつどこにいてもふゆが目に入る……
+そんな毎日にしてあげるわ！","Kapan pun dan di mana pun saya terlihat……
+Saya akan membuat hari-hari seperti itu!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, kami bisa bicara dengan menyenangkan.)"
+1018001000710050,冬優子,"まあ……確かにね
+ふゆのこと、応援してくれるし……","Yah…… memang.
+Mereka mendukung saya……"
+1018001000710060,冬優子,"良い家族って、いまいちよくわかんないけど……
+悪くはない、かな","Keluarga yang baik itu saya kurang paham, sih……
+Nggak buruk, mungkin."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bisa bicara biasa, ya?)"
+1018001000710070,冬優子,……あんたに言われると、ちょっと腹立つわね,"……Kalau dibilang olehmu, saya sedikit kesal."
+1018001000710080,冬優子,"ふゆが言うのはいいけど、
+他人に言われるといやなの。わかる？","Kalau saya yang bilang nggak apa-apa, tapi
+kalau dibilang orang lain saya nggak suka. Paham?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Seharusnya aku bilang hal lain……)
+info,produce_communications/101800100071.json,,
+Translator,Autumn Cloud,,

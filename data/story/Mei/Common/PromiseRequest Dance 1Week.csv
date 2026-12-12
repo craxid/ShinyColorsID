@@ -1,0 +1,11 @@
+id,name,text,trans
+201900100220010,愛依,あ～、もうちょい体動かしたい系～,"A~, ingin gerakkan badan sedikit lagi ya~"
+201900100220020,愛依,プロデューサー、一週間後ダンスレッスンしたいんだけど,"Produser, seminggu lagi aku ingin lesson tari sih"
+select,,いいよ,Boleh
+select,,ごめん,Maaf
+201900100990010,愛依,おっ、さすがプロデューサーじゃん♪,"Oh, seperti yang diharapkan Produser♪"
+201900100990020,愛依,"え～、無理なん？
+ま、しゃーないか～","E~, tidak bisa?
+Yah apa boleh buat ya~"
+info,produce_communications_promises/20190010022.json,,
+Translator,,,

@@ -1,0 +1,27 @@
+id,name,text,trans
+1017001001510010,あさひ,"プロデューサーさん、この間
+すごい人見つけたんすよ！","Produser-san, tempo hari
+aku nemu orang hebat lho!"
+0000000000000,プロデューサー,へぇ、どんな人だ？,"Hee, orang kayak apa?"
+1017001001510020,あさひ,それがですね、急に踊りだしたんすよ！,"Itu tuh ya, dia tiba-tiba mulai menari lho!"
+0000000000000,プロデューサー,（なるほどな……）,(Gitu ya……)
+select,,"どんなダンス
+だったんだ？","Tarian kayak apa
+tuh?"
+select,,あさひみたいだな,Kayak Asahi ya
+select,,俺も見てみたいな,"Aku juga
+pengin lihat"
+1017001001510030,あさひ,えーっとっすね……こんな感じっす！,"Eeeh, gimana ya…… Kayak gini nih!"
+0000000000000,,よっ……ほっ……っと,Yop…… Hop…… Top
+1017001001510040,あさひ,それでその後が──,Terus habis itu──
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya seru juga)"
+1017001001510050,あさひ,え？　わたしみたいっすか？,Eh? Kayak aku?
+1017001001510060,あさひ,どんなところがっすか？　教えてほしいっす,Bagian mananya? Kasih tahu dong
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan bisa ngobrol normal lah)"
+1017001001510070,あさひ,あ、でもその人、すぐいなくなっちゃったんすよ,"Oh, tapi orang itu langsung pergi lho"
+1017001001510080,あさひ,"残念っす……プロデューサーさんに
+見せてあげられないっす","Sayang banget…… Aku nggak bisa
+nunjukin ke Produser-san"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… Aduh. Harusnya aku bilang hal lain……)
+info,produce_communications/101700100151.json,,
+Translator,Autumn Cloud,,

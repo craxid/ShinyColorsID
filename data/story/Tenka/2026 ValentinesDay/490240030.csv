@@ -1,0 +1,29 @@
+id,name,text,trans
+0000000000000,プロデューサー,甜花、これって……,"Tenka, ini..."
+4902400300010,甜花,『愛の魔法薬』……売ってた……！,'Ramuan ajaib cinta'... dijual...!
+0000000000000,プロデューサー,"おお、じゃあこれを食べたら
+もっと甜花のファンになっちゃうかもな","Oh, kalau begitu kalau makan ini
+aku mungkin jadi penggemar Tenka lebih lagi ya."
+4902400300020,甜花,"（にへへ……そしたら……
+なんでも、いいよって……言ってくれるかも……）","(Nihehe... kalau begitu...
+dia mungkin akan bilang apa pun boleh...)"
+0000000000000,プロデューサー,"早速ひとつ食べてみよう
+いただきます──","Langsung coba makan satu ya.
+Selamat makan--"
+4902400300030,甜花,"ど、どう……？
+プロデューサーさん……甜花のこと、好き……？","B-bagaimana...?
+Produser-san... suka Tenka...?"
+0000000000000,プロデューサー,"ん？
+うん、もちろん","Hm?
+Ya, tentu."
+4902400300040,甜花,"じゃ、甜花……
+本番まで、寝てたいな……","Kalau begitu, Tenka...
+ingin tidur sampai tampil sebenarnya..."
+0000000000000,プロデューサー,"なんだって？
+ちゃんと起きてなきゃダメだよ","Apa katamu?
+Kamu harus bangun dengan benar."
+4902400300050,甜花,"（愛情度……
+まだ、足りてない……）","(Tingkat kasih sayangnya...
+masih kurang...)"
+info,special_communications/490240030.json,,
+Translator,kotonekotoP,,

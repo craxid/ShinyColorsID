@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,どうした？　少し元気ないな,Kenapa? Kamu kelihatan sedikit tidak bersemangat.
+1014001000610010,甘奈,"うーん
+最近、少しハードだったからちょっと疲れてるのかもね","Hmm.
+Belakangan ini agak berat, jadi mungkin aku sedikit capek."
+1014001000610020,甘奈,"でも、大丈夫だよ☆
+今日もがんばらないとね！","Tapi tidak apa-apa☆
+Hari ini juga harus semangat!"
+0000000000000,プロデューサー,（ここはひとつ、元気づけよう）,(Di sini aku semangati dia.)
+select,,俺も一緒に頑張るぞ,Aku juga akan berusaha bersamamu.
+select,,"ストレッチをすると
+少し楽になるぞ","Kalau melakukan peregangan,
+akan sedikit lebih lega."
+select,,"時々、
+休むのも大事だぞ","Kadang-kadang,
+istirahat juga penting."
+1014001000610030,甘奈,"ほんとー？
+えへへ、それなら甘奈もがんばれちゃうかな☆","Benarkah?
+Hehe, kalau begitu Amana juga bisa berusaha☆"
+1014001000610040,甘奈,"励ましてくれたんだよね？
+ありがと、プロデューサーさん！","Kamu menyemangatiku, kan?
+Terima kasih, Produser-san!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1014001000610050,甘奈,"こうかな？
+……んー、確かにちょっと身体が軽くなった気がするよ！","Begini?
+……Hmm, benar, badanku terasa sedikit lebih ringan!"
+1014001000610060,甘奈,"これから疲れた時は
+ストレッチをしてみるね！","Mulai sekarang kalau capek,
+aku akan mencoba peregangan!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1014001000610070,甘奈,"うん
+休むのが大事だってこと、甘奈もわかってるよ","Iya.
+Amana juga tahu istirahat itu penting."
+1014001000610080,甘奈,"でも、レッスンも大事だから、
+普段からの管理を気を付けるね！","Tapi latihan juga penting,
+jadi aku akan berhati-hati mengatur keseharian."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101400100061.json,,
+Translator,,,

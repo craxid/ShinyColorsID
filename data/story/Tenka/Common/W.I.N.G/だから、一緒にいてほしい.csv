@@ -1,0 +1,49 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,Kamu berpikir bagaimana soal idol yang kamu tangani?
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","...Memang kami kalah, tapi
+saya pikir dia idol terbaik."
+6902001070020,社長,……！　そうか……,"...! Begitu, ya..."
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね","Fufu.
+Kata yang ingin Shachou dengar keluar persis, ya."
+6901001070020,はづき,"もし違う言葉が出てきたら、
+説教してやるって言って聞かなかったのに","Kalau kata lain yang keluar,
+dia bilang akan menceramahimu dan tidak mau dengar, padahal."
+6902001070030,社長,"……うるさいぞ。とにかく、
+そういうことなら私から言うことはない","...Berisik, lho. Pokoknya
+kalau begitu tidak ada yang perlu saya bilang padamu."
+6902001070040,社長,"さあ、早くその最高のアイドルに
+会いに行ってこい","Ayo, cepat pergi temui
+idol terbaik itu."
+0000000000000,プロデューサー,……はい！,...Baik!
+6015001070010,甜花,"はぁ……はぁ……
+ふぅ……","Haa... haa...
+fuu..."
+0000000000000,プロデューサー,"甜花……ひとりで練習してたのか……
+悔しい気持ちはわかるけど、無理はするな","Tenka... kamu latihan sendiri, ya...
+Aku paham perasaan kesalmu, tapi jangan memaksakan diri."
+6015001070020,甜花,"プロデューサーさん……
+でも……","Produser-san...
+tapi..."
+6015001070030,甜花,"甜花……本当に悔しくて……
+どうすればいいのかわかんない……","Tenka sungguh kesal...
+dan tidak tahu harus bagaimana..."
+0000000000000,プロデューサー,"だからって、甜花もつらいだろう
+休むときには休んだほうがいいぞ","Meski begitu kamu juga berat, kan, Tenka.
+Saat istirahat sebaiknya istirahat, lho."
+6015001070040,甜花,"でも……このままじゃ、いけないんだって……
+それだけはわかるから……","Tapi Tenka tidak boleh begini terus...
+hanya itu yang Tenka tahu, jadi..."
+0000000000000,プロデューサー,"（……甜花は本当に成長したんだな
+アイドルとしても……）","(...Tenka sungguh sudah berkembang, ya.
+Sebagai idol juga...)"
+6015001070050,甜花,"だから……レッスン、する……
+プロデューサーさん……見てて……","Jadi Tenka akan lesson...
+Produser-san... lihat Tenka, ya..."
+0000000000000,プロデューサー,"……ああ、わかった。でも今日だけじゃない
+甜花が活躍できるように、これからも傍で支えていくよ","...Iya, mengerti. Tapi bukan hanya hari ini,
+agar kamu bisa bersinar, mulai sekarang juga aku akan mendukung di sisimu, Tenka."
+6015001070060,甜花,にへへ……プロデューサーさん、ありがと……,"Nihehe... Produser-san, terima kasih..."
+info,produce_events/601500107.json,,
+Translator,,,

@@ -1,0 +1,114 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──お疲れ、千雪
+だいぶ巻いたなぁ？","──Kerja bagus, Chiyuki.\nSelesainya jauh lebih cepat, ya?"
+2016010030010,千雪,"ふふっ、私が巻いたんじゃないです
+現場……とってもいい雰囲気でしたから","Fufu, bukan saya yang mempercepatnya.\nSuasana di lokasinya... sangat bagus, soalnya."
+0000000000000,プロデューサー,"うん。こんなサクサクいくなんて思ってなくてさ
+千雪も、よく頑張ってくれた",Iya. Aku tidak menyangka akan selancar ini.\nChiyuki juga sudah berusaha dengan baik.
+0000000000000,プロデューサー,今のうちに昼メシにしとこう,"Selagi bisa, ayo makan siang dulu."
+2016010030020,千雪,"わぁ、やったぁ……♪
+今日は一日ゼリーかなって、覚悟してたんです……！","Wah, asyik...♪\nSaya sudah siap-siap kalau hari ini cuma makan jeli seharian...!"
+0000000000000,プロデューサー,"はは、なんでもいいぞ
+がっつりいこう！","Haha, pesan apa saja boleh.\nAyo makan yang mengenyangkan!"
+2016010030030,千雪,"はい……！
+それじゃあ──",Baik...!\nKalau begitu──
+0000000000000,プロデューサー,──いやぁ……がっつりだな,"──Wah... benar-benar mengenyangkan, ya."
+2016010030040,千雪,がっつりです……,Mengenyangkan sekali...
+0000000000000,プロデューサー,"めちゃくちゃ本格的な店じゃないか……
+千雪、こんなの食べきれるのか","Ini restoran yang sangat autentik, bukan...\nChiyuki, kamu sanggup menghabiskan yang seperti ini?"
+2016010030050,千雪,……も、もちろんです,...T-tentu saja.
+0000000000000,プロデューサー,頼もしいな……,"Bisa diandalkan, ya..."
+2016010030060,千雪,"プロデューサーさんは、
+どれにされます？","Produser-san,\nkamu mau pesan yang mana?"
+0000000000000,プロデューサー,"ええと、そうだな……
+よし────","Ehm, begitu ya...\nBaik,────"
+select,,"デリシャス
+チーズバーガー",Delicious\nCheeseburger
+select,,"ダブル
+ビッグバーガー",Double\nBig Burger
+select,,"グッドスパイシー
+バーガー",Good Spicy\nBurger
+0000000000000,プロデューサー,千雪は？,Kalau Chiyuki?
+2016010030070,千雪,私は……ええと,Saya... ehm.
+2016010030080,千雪,"──すみません、
+デリシャスチーズバーガーもう１つお願いします……！","──Permisi,\nsatu Delicious Cheeseburger lagi, tolong...!"
+0000000000000,プロデューサー,あれ,Eh?
+2016010030090,千雪,サイドメニューとかは、大丈夫でした？,"Menu pendampingnya bagaimana, sudah cukup?"
+0000000000000,プロデューサー,"ああ、うん
+俺は……ウーロン茶だけでいいや","Ah, iya.\nAku... teh oolong saja."
+2016010030100,千雪,"はい
+──それじゃあ、ウーロン茶を２つで","Baik.\n──Kalau begitu, teh oolongnya dua."
+0000000000000,店員,"──かしこまりました
+お待ちくださいませ","──Baik, mohon ditunggu sebentar."
+0000000000000,プロデューサー,"ははっ
+まったく一緒のメニューじゃないか","Haha.\nPesanan kita sama persis, ya?"
+2016010030110,千雪,"はい
+だって──",Iya.\nSoalnya──
+2016010030120,千雪,"プロデューサーさんが食べてると
+なんでも美味しそうなんですもん……","kalau Produser-san yang makan,\nsemuanya terlihat enak..."
+0000000000000,プロデューサー,ええ、そんなことないよ,"Eh, tidak begitu, kok."
+2016010030130,千雪,"ふふふ、プロデューサーさんには
+わからないですから","Fufufu, Produser-san\ntidak akan mengerti, soalnya."
+0000000000000,プロデューサー,そうかなぁ,"Begitu, ya?"
+2016010030140,千雪,そうです……！,Begitu...!
+2016010030150,千雪,ふふっ,Fufu.
+0000000000000,プロデューサー,"いやぁ、ほんとにでかい
+はははっ──","Wah, benar-benar besar.\nHahaha──"
+0000000000000,プロデューサー,これ、どうやって食べたらいいんだ？,Ini bagaimana cara makannya?
+2016010030160,千雪,"ええと……
+ぎゅーって潰すって、聞いたことはあるんですけど……","Ehm...\nSaya pernah dengar harus ditekan sampai pipih, tapi..."
+2016010030170,千雪,"こうやって……
+ん、しょ──",Seperti ini...\nHup──
+0000000000000,プロデューサー,"──あっ、千雪のやつは難しいだろ
+ベーコンはともかく、アボカドは柔らかいし……","──Ah, punya Chiyuki pasti sulit.\nBacon-nya sih tidak apa-apa, tapi alpukatnya lembut..."
+0000000000000,プロデューサー,ナイフとか、もらおうか？,Mau aku mintakan pisau atau semacamnya?
+2016010030180,千雪,い、いえ……ダメです……,T-tidak... tidak boleh...
+2016010030190,千雪,────んっ……！,────Hup...!
+0000000000000,プロデューサー,千雪……！？,Chiyuki...!?
+2016010030200,千雪,"…………
+んんんーん……",............\nMmm...
+0000000000000,プロデューサー,"……あっ、しゃべらなくていいから
+食べてくれ！","...Ah, tidak usah bicara,\nmakan saja!"
+2016010030210,千雪,…………,............
+0000000000000,プロデューサー,だ、大丈夫か……,K-kamu tidak apa-apa...?
+2016010030220,千雪,"……ふふふっ
+美味しいです……！",...Fufufu.\nEnak sekali...!
+0000000000000,プロデューサー,"……！
+ははは、そっか！","...!\nHahaha, begitu ya!"
+2016010030230,千雪,はい,Iya!
+2016010030240,千雪,ガブーって、いかなきゃ……,Saya harus menggigitnya besar-besar...
+2016010030250,千雪,ハンバーガーなんですから！,Soalnya ini hamburger!
+0000000000000,プロデューサー,"──辛っ……！
+思ったより、くるな……！",──Pedas...!\nLebih terasa dari yang kuduga...!
+0000000000000,プロデューサー,"水、水……
+──ああー……","Air, air...\n──Ah..."
+2016010030260,千雪,………………,................
+0000000000000,プロデューサー,……千雪、けっこういけるんだな,"...Chiyuki, kamu cukup tahan juga, ya."
+2016010030270,千雪,"……
+い、いえ……",...\nT-tidak...
+2016010030280,千雪,"すっごく辛いのに……
+なんだかやめられなくって",Padahal pedas sekali...\ntapi entah kenapa saya tidak bisa berhenti.
+0000000000000,プロデューサー,"はは、それはわかる
+口に入れた時は、そうでもないんだけどなぁ","Haha, aku mengerti.\nWaktu masuk mulut sih tidak terlalu terasa, ya."
+2016010030290,千雪,"そうなんです……！
+むしろ、パンの甘みの方を感じるんですけど……","Iya, benar...!\nMalah rasa manis rotinya yang lebih terasa, tapi..."
+0000000000000,プロデューサー,"そうそう！
+後からじわじわきて、水くれーってなって──","Benar, benar!\nSetelah itu pedasnya datang perlahan, sampai ingin minta air──"
+2016010030300,千雪,"わかります！
+でも、またひと口欲しくなるんですよね……！","Saya mengerti!\nTapi tetap ingin menggigit sekali lagi, ya...!"
+2016010030310,千雪＆プロデューサー,──はははっ……,──Hahaha...
+0000000000000,プロデューサー,"あぁ……こんなこと考えちゃダメだけど
+ビールが欲しいなぁ……","Ah... aku tidak boleh berpikir begini, tapi\nrasanya ingin minum bir..."
+2016010030320,千雪,"あ、悪いこと言ってます
+プロデューサーさん","Ah, Produser-san mengatakan\nhal yang nakal."
+0000000000000,プロデューサー,はは、冗談だよ,"Haha, bercanda, kok."
+2016010030330,千雪,"ふふふ、私も
+ビールがあったらなぁ……って","Fufufu, saya juga berpikir,\nkalau ada bir..."
+2016010030340,千雪,"──今度は……
+ごくごくできるタイミングがいいです……！",──Sekarang ini...\nwaktu yang pas untuk meneguknya banyak-banyak...!
+0000000000000,プロデューサー,"おう、望むところだ
+でも、桑山千雪のスケジュールはパンパンだからな？","Oh, aku siap.\nTapi jadwal Kuwayama Chiyuki padat sekali, lho?"
+2016010030350,千雪,は、はい……！,B-baik...!
+2016010030360,千雪,それは、すーっごく頑張りますから♪,Itu karena saya akan berusaha sekuat tenaga♪
+info,produce_events/201601003.json,,
+Translator,cloverbunz,,

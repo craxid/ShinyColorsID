@@ -1,0 +1,109 @@
+id,name,text,trans
+0000000000000,プロデューサー,おはようございま──,Selamat pag──
+0000000000000,プロデューサー,──うわっ！,──Wah!
+0000000000000,プロデューサー,なんだ……？,Apa ini……?
+0000000000000,プロデューサー,"……あさひがもらったぬいぐるみ……
+ずっと置きっぱなしにしてるのか……","……Boneka yang diterima Asahi……
+Dibiarkan tergeletak terus, ya……"
+2017007040010,あさひ,──おはよっす～！,──Selamat pagi~!
+0000000000000,プロデューサー,あ、あさひ、ちょうどいいところに,"Ah, Asahi, pas sekali."
+2017007040020,あさひ,"えぇ～、なんすか！？
+今、急いでるんすよ！","Eeh~, apa!?
+Sekarang aku lagi buru-buru!"
+0000000000000,プロデューサー,？　何かあったのか？,? Ada apa?
+2017007040030,あさひ,外に変な虫がいたんすよ！,Di luar ada serangga aneh!
+2017007040040,あさひ,"だから、網取りに来たっす！
+捕まえてくるっす～！","Makanya aku datang mengambil jaring!
+Aku akan menangkapnya~!"
+0000000000000,プロデューサー,"……
+ぬいぐるみには目もくれなかったな……","……
+Dia sama sekali nggak melirik bonekanya……"
+0000000000000,プロデューサー,…………,…………
+2017007040050,あさひ,む～、もういなかったっす～,"Hmm~, dia sudah nggak ada~"
+0000000000000,プロデューサー,あさひ、ちょっといいかな,"Asahi, boleh sebentar?"
+2017007040060,あさひ,なんすか～,Apa~?
+0000000000000,プロデューサー,"虫もいいんだけどさ
+くまやうさぎのこと、俺は気になる","Serangga sih boleh saja, tapi
+aku mengkhawatirkan beruang dan kelinci itu."
+0000000000000,プロデューサー,ちょっと悲しそうにしてるぞ,"Mereka kelihatan agak sedih, lho."
+2017007040070,あさひ,えー？,Eeh?
+0000000000000,プロデューサー,"ほら、あそこに置きっぱなしになってるだろ
+遊園地でもらったぬいぐるみ","Lihat, mereka dibiarkan tergeletak di sana, kan?
+Boneka yang kamu dapat di taman hiburan."
+0000000000000,プロデューサー,"いいのか？
+ぬいぐるみにも心があるんだぞー？","Nggak apa-apa?
+Boneka juga punya hati, lho?"
+2017007040080,あさひ,そんなわけないっすよ,Nggak mungkin.
+0000000000000,プロデューサー,"それがあるんだよ
+長い時間が経つと、ぬいぐるみにも意思が生まれるんだ","Ada, lho.
+Kalau waktu yang lama berlalu, boneka juga akan punya kehendak."
+0000000000000,プロデューサー,付喪神っていうんだけど……知ってるか？,Namanya tsukumogami…… kamu tahu?
+2017007040090,あさひ,"知らないっす……
+本当っすか……？","Aku nggak tahu……
+Benarkah……?"
+0000000000000,プロデューサー,"ああ！　
+ただし、かなり長く大切にしたら……だけどな","Iya!
+Tapi kalau dirawat dengan sangat lama…… sih."
+2017007040100,あさひ,……どのくらいっすか？,……Berapa lama?
+0000000000000,プロデューサー,うーん……100年はかかるかもなぁ,Hmm…… mungkin butuh 100 tahun.
+2017007040110,あさひ,ふーん……,Hmm……
+select,,……,……
+select,,"もう、悲しませない
+ようにできるか？","Mulai sekarang, bisa kamu buat
+mereka nggak sedih lagi?"
+select,,……試してみるか？,……Mau mencobanya?
+2017007040120,あさひ,"…………プロデューサーさん
+これ持って帰りたいっす","…………Produser-san,
+aku mau membawa ini pulang."
+0000000000000,プロデューサー,"はは、よし。じゃあ家まで車で運ぼうか
+抱えて持っていくには大変だしな","Haha, oke. Kalau begitu kuantar sampai rumah naik mobil, ya?
+Membawanya sambil dipeluk akan merepotkan."
+0000000000000,プロデューサー,あ、そういえば……,"Ah, ngomong-ngomong……"
+2017007040130,あさひ,ん？　どうしたんすか？,Hmm? Ada apa?
+0000000000000,プロデューサー,"いや、このぬいぐるみ、
+名前とかあるのかなと思って","Bukan, aku kepikiran apa boneka ini
+punya nama atau semacamnya."
+2017007040140,あさひ,ないっすね,Nggak ada.
+0000000000000,プロデューサー,付けたほうがいいんじゃないか？,Bukannya lebih baik diberi nama?
+2017007040150,あさひ,うーん……,Hmm……
+2017007040160,あさひ,うさぎ！　ねこ！　クマ！,Kelinci! Kucing! Beruang!
+0000000000000,プロデューサー,おいおい、そのまんまじゃないか,"Hei, hei, itu apa adanya banget, kan?"
+2017007040170,あさひ,わかればいいっすよ！,"Asal bisa dipahami, nggak masalah!"
+2017007040180,あさひ,"…………
+生きてるかもしれないんすよね……？","…………
+Mereka mungkin hidup, kan……?"
+2017007040190,あさひ,わかったっす、持って帰るっすよ,"Oke, aku bawa pulang."
+2017007040200,あさひ,わっ！,Wah!
+0000000000000,プロデューサー,大丈夫か！？,Kamu nggak apa-apa!?
+2017007040210,あさひ,"大丈夫っす
+ぬいぐるみがクッションになってくれたっす","Nggak apa-apa.
+Bonekanya jadi bantalan untukku."
+0000000000000,プロデューサー,"もしかして、早速あさひのことを
+守ってくれたんじゃないか？","Jangan-jangan mereka sudah langsung
+melindungimu, Asahi?"
+2017007040220,あさひ,"それはないんじゃないっすかね
+プロデューサーさん、さっき100年って言ったっす！","Itu nggak mungkin, deh.
+Produser-san tadi bilang 100 tahun!"
+0000000000000,プロデューサー,それもそうだな……うん……,"Iya juga, ya…… iya……"
+2017007040230,あさひ,プロデューサーさん、せっかちっすね！,"Produser-san nggak sabaran, ya!"
+2017007040240,あさひ,…………そっすね！,…………Betul juga!
+2017007040250,あさひ,あ！　でも100年はちょっと長すぎるっすね！,"Ah! Tapi 100 tahun agak terlalu lama, ya!"
+0000000000000,プロデューサー,"確かに
+あさひも俺もお年寄りになっちゃうな","Memang.
+Asahi dan aku akan jadi kakek-nenek."
+2017007040260,あさひ,……,……
+2017007040270,あさひ,"もっと短くならないっすかね！
+一週間とか！","Nggak bisa lebih singkat, ya!
+Seminggu atau semacamnya!"
+0000000000000,プロデューサー,さすがにそれは無理だろう,Itu jelas nggak mungkin.
+2017007040280,あさひ,"えぇ～、でも
+100年も待てないっすよ～！","Eeh~, tapi
+aku nggak bisa menunggu 100 tahun~!"
+0000000000000,プロデューサー,"まぁ、それならとりあえず一週間
+大切にしてみるんだ","Yah, kalau begitu untuk sementara coba rawat
+baik-baik selama seminggu."
+2017007040290,あさひ,"うーん……
+そっすね、そうしてみるっす","Hmm……
+Betul, aku coba begitu."
+info,produce_events/201700704.json,,
+Translator,nkei,,

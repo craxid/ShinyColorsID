@@ -1,0 +1,63 @@
+id,name,text,trans
+0000000000000,プロデューサー,"お疲れ様、冬優子
+今日も頑張ったな","Terima kasih atas kerja kerasnya, Fuyuko.
+Hari ini juga kamu berusaha, ya."
+1018002020010,冬優子,"トーゼン
+あさひと愛依もいないし、楽勝だったわ","Sudah jelas.
+Asahi dan Mei juga nggak ada, jadi kemenangan mudah."
+1018002020020,冬優子,"あいつらがいないとこんなにスムーズなのね
+──ねえ、あいつら要るの？","Tanpa mereka, selancar ini, ya.
+──Hei, mereka diperlukan?"
+0000000000000,プロデューサー,"はは……
+今日はこれで終わりだから、一旦事務所に帰るか","Haha……
+Hari ini selesai sampai sini, jadi ayo kembali ke kantor dulu."
+1018002020030,冬優子,はいはい、じゃあ駐車場に……,"Iya, iya, kalau begitu ke tempat parkir……"
+0000000000000,プロデューサー,"──……ああ、そうだ
+冬優子、缶コーヒーは飲めるか？","──……Ah, betul.
+Fuyuko, kamu bisa minum kopi kaleng?"
+1018002020040,冬優子,"？
+え、大丈夫だけど……","?
+Eh, nggak apa-apa, sih……"
+0000000000000,プロデューサー,"そうか
+ちょっと待っててくれ","Begitu.
+Tunggu sebentar."
+0000000000000,プロデューサー,──はい,──Ini.
+1018002020050,冬優子,……急にどうしたの？,……Tiba-tiba ada apa?
+0000000000000,プロデューサー,別に何ってわけじゃないんだが……,"Bukan apa-apa, sih……"
+0000000000000,プロデューサー,いつかの……いや、いつものお礼だ,"Terima kasih yang waktu itu…… bukan, terima kasih yang biasa."
+0000000000000,プロデューサー,いつも、ありがとな,"Selalu terima kasih, ya."
+1018002020060,冬優子,────…………,────……………………
+1018002020070,冬優子,…………,……………………
+1018002020080,冬優子,──っあはは、あんた何言ってんの？,"──Ahaha, apa yang kamu katakan?"
+0000000000000,プロデューサー,え？,Eh?
+1018002020090,冬優子,"コーヒーに罪はないし
+これはこれで、もらってあげるけど……","Kopi nggak bersalah,
+dan yang ini akan saya terima, tapi……"
+1018002020100,冬優子,"いつも健気に頑張るふゆへのお礼を、
+まさか自販機の缶コーヒーで済ますつもりじゃないわよね？","Terima kasih untuk saya yang selalu berusaha dengan tekun,
+kamu nggak bermaksud menyelesaikannya dengan kopi kaleng mesin penjual otomatis, kan?"
+0000000000000,プロデューサー,そ、それは……,I-itu……
+1018002020110,冬優子,"いい豆使って、ふゆのことを心から想いながら淹れて……
+それくらい、トーゼンじゃない？","Menyeduh sambil memikirkan saya dari hati dengan biji yang bagus……
+Sebesar itu sudah jelas, kan?"
+1018002020120,冬優子,"あ、コーヒーには甘いものも必要よね
+ふゆ、駅前にできたケーキ屋さんのケーキ食べたいな～","Ah, kopi juga butuh yang manis, ya.
+Saya ingin makan kue dari toko kue yang baru buka di depan stasiun~"
+0000000000000,プロデューサー,駅前って……,Di depan stasiun itu……
+0000000000000,プロデューサー,"あっ！
+あの、毎朝行列になってるとこのか！？","Ah!
+Yang setiap pagi antre itu!?"
+1018002020130,冬優子,"いつものお礼、なんて言って
+ふゆを労うなら、そのくらい当然よねぇ？","Bilang terima kasih yang biasa dan
+menghargai saya, sebesar itu sudah sewajarnya, kan?"
+1018002020140,冬優子,"あ、ふゆはシブーストと、
+１日限定５個のフルーツタルトね","Ah, saya chiboust dan
+fruit tart terbatas 5 buah sehari, ya."
+0000000000000,プロデューサー,…………まったく、仕方ないな,"………………Ampun, mau bagaimana lagi."
+1018002020150,冬優子,……ふふっ,……Hehe.
+1018002020160,冬優子,"ふゆのことを想いながら丁寧に淹れたいいコーヒーと、
+美味しいケーキでのんびり過ごす時間……","Kopi bagus yang diseduh dengan teliti sambil memikirkan saya dan
+waktu santai dengan kue enak……"
+1018002020170,冬優子,楽しみにしてますね、プロデューサーさん♡,"Saya menantikannya, Produser-san♡"
+info,produce_events/101800202.json,,
+Translator,Hitomi,,

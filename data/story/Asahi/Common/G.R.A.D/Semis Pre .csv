@@ -1,0 +1,32 @@
+id,name,text,trans
+0000000000000,プロデューサー,"……ええと、あさひ
+頑張ろうな","……Eeh, Asahi.
+Ayo semangat ya"
+6017003010010,あさひ,当たり前っすよ,Tentu dong!
+0000000000000,プロデューサー,"おう……！
+もう本番だ。練習してきたことしかステージでは出ない","Iya……!
+Sudah waktunya tampil. Yang keluar di panggung cuma yang sudah dilatih"
+0000000000000,プロデューサー,今できることは、心をこめること────,Yang bisa kita lakukan sekarang cuma menyampaikan sepenuh hati────
+0000000000000,プロデューサー,"審査してくれる人、見てくれるお客さんに、
+ありがとうっていう気持ちを届けるだけだ","Kita cuma perlu menyampaikan rasa terima kasih
+ke juri dan penonton yang melihat"
+6017003010020,あさひ,"……？
+プロデューサーさん、負けるって思ってるっすか？","……?
+Produser-san mikir kita bakal kalah ya?"
+0000000000000,プロデューサー,"いや、違う……！
+そうじゃないんだけど────","Nggak, bukan gitu……!
+Bukan begitu maksudku, tapi────"
+6017003010030,あさひ,練習、いっぱいしたから大丈夫っすよ,"Latihannya sudah banyak, jadi nggak apa-apa kok!"
+0000000000000,プロデューサー,いや、いっぱいって────,"Nggak, banyak itu────"
+6017003010040,あさひ,"プロデューサーさん
+最近やな感じっすね","Produser-san
+belakangan ini terasa nggak enak ya"
+6017003010050,あさひ,"わたしが楽しみにしてること、
+全部やな感じにするっす","Semua hal yang aku nantikan,
+kamu bikin terasa nggak enak semua"
+0000000000000,プロデューサー,"…………！
+い、いや……すまん、あさひ────","…………!
+N-nggak…… Maaf, Asahi────"
+0000000000000,プロデューサー,────あさひ…………,────Asahi…………
+info,produce_events/601700301.json,,
+Translator,Dee,,

@@ -1,0 +1,138 @@
+id,name,text,trans
+2019004020010,愛依,…………は～タピうま～……,…………hah~ tapioca enak~……
+2019004020020,愛依,"……ん？ 
+プロデューサーは電話してるのか～……","……Hm? 
+Produser lagi telepon ya~……"
+0,プロデューサー,……はい、そちらの件でしたら──……,"……Baik, kalau soal itu──……"
+2019004020030,愛依,…………,…………
+0,プロデューサー,──プライオリティ高めで対応しますので……,──Saya tangani dengan prioritas tinggi……
+2019004020040,愛依,…………？,…………?
+0,プロデューサー,はい、引き続きよろしくお願いします……！,"Baik, mohon bantuannya terus……!"
+2019004020050,愛依,…………,…………
+0,プロデューサー,ふぅ……,Fuh……
+2019004020060,愛依,…………？,…………?
+0,プロデューサー,"愛依、どうしたんだ？
+難しい顔して","Mei, ada apa?
+Wajahmu serius."
+2019004020070,愛依,"……プロデューサーが
+謎の言葉使ってた……！","……Produser
+memakai kata misterius……!"
+0,プロデューサー,謎の言葉？　なんのことだ？,Kata misterius? Apa maksudnya?
+2019004020080,愛依,"ほら、さっき電話でしゃべってた！
+あの『なんとかティ』的なやつ！","Itu, yang barusan kamu bicarakan di telepon!
+Yang seperti entah apa-ti itu!"
+0,プロデューサー,"ティ……？　もしかして
+『プライオリティ』のことか？","Ti……? Jangan-jangan
+maksudmu priority?"
+2019004020090,愛依,"それそれ！
+それって、どーゆー意味なん？","Itu itu!
+Itu artinya apa?"
+0,プロデューサー,"…………
+愛依はどういう意味だと思う？","…………
+Menurutmu artinya apa, Mei?"
+2019004020100,愛依,"え～！
+わかんないから聞いてんのに～","Eh~!
+Aku tanya karena nggak tahu~"
+2019004020110,愛依,"ん～……　なんとかティーって言ってたし、
+お茶的な？","Hmm…… kamu bilang entah apa-ti,
+seperti teh gitu?"
+2019004020120,愛依,"あ、うちが飲んでるこれもタピ入った
+ミルクティーだし","Ah, yang kuminum ini juga milk tea
+berisi tapioca."
+2019004020130,愛依,そういうカンジ……とか！？,Seperti itu…… gitu!?
+0,プロデューサー,……あはは！,……Ahaha!
+2019004020140,愛依,"えっ　ちょ……笑うとかヒドくない？
+うちは真剣なのに～……","Eh, eh…… ketawa itu jahat nggak sih?
+Padahal aku serius~……"
+0,プロデューサー,いや、すまんすまん……,"Tidak, maaf maaf..."
+0,プロデューサー,"『プライオリティ』はな、
+ビジネスで使われる言葉で……","Priority itu
+kata yang dipakai dalam bisnis……"
+0,プロデューサー,"意味としては、
+『優先順位』ってことかな","Artinya
+urutan prioritas mungkin."
+2019004020150,愛依,へえ～……,Eh~……
+select,,"英語の授業でも 
+習うんじゃないか？","Di pelajaran bahasa Inggris juga
+kamu belajar kan?"
+select,,"愛依もすぐに
+覚えられるだろ","Kamu juga pasti segera
+hafal, Mei."
+select,,"ちょっと面白い
+言葉もある","Ada juga kata
+yang agak menarik."
+2019004020160,愛依,"いやいや、そんなんうちが
+覚えてるわけないっしょ！","Nggak nggak, yang seperti itu
+mana mungkin kuhafal dong!"
+2019004020170,愛依,英語とかちょー苦手だし……！,Bahasa Inggris itu aku payah banget……!
+0,プロデューサー,そうか……,Begitu ya...
+0,プロデューサー,"それならせっかくだし
+この機会に覚えておこう！","Kalau begitu mumpung kesempatan,
+hafalkan sekarang yuk!"
+2019004020180,愛依,ええ～……マジ？,Ehh~…… serius?
+0,プロデューサー,"ああ、テストにも出るかも
+しれないだろ？","Iya, mungkin keluar di ujian
+kan?"
+2019004020190,愛依,まあ、確かに……？,"Ya, benar juga……?"
+0,プロデューサー,"愛依にはアイドルも、友達と遊んだりするのも
+全力でやってほしいけど──……","Aku ingin kamu melakukan idol dan main bareng teman
+sekuat tenaga, Mei, tapi──……"
+0,プロデューサー,"勉強もちゃんと
+『プライオリティ』高めで頼むな！","Belajar juga tolong
+dengan priority tinggi ya!"
+2019004020200,愛依,へ、そ～かな～？,"Eh, be, begitu ya~?"
+0,プロデューサー,"だって愛依は流行りの言葉……みたいなの、
+よく使ってるだろ？","Soalnya kamu sering memakai kata yang sedang tren…… gitu kan, Mei?"
+2019004020210,愛依,"あ～……
+けどうち的には普通っていうか……","Ah~……
+Tapi menurutku itu biasa gitu……"
+2019004020220,愛依,"友達とかと話してるうちに
+自然と使っちゃうみたいな……","Saat ngobrol bareng teman
+tanpa sadar memakainya gitu……"
+0,プロデューサー,"それだよ
+最初は意味のわからないような言葉でも……","Itu dia.
+Awalnya kata yang tidak dipahami artinya pun……"
+0,プロデューサー,"段々と使っているうちに馴染んできて
+自然に、普通に使えるようになる","Selagi dipakai pelan-pelan jadi terbiasa
+dan bisa memakainya secara alami dan biasa."
+0,プロデューサー,そういうもんじゃないか？,Begitu kan?
+2019004020230,愛依,"ん～……確かに、そうかも……
+──あっ、じゃあさじゃあさ！","Hmm…… memang mungkin begitu……
+──Ah, kalau gitu kalau gitu!"
+2019004020240,愛依,"今からそのビジネスの言葉？　を 
+たくさん使って話してみて！","Mulai sekarang coba bicara memakai banyak
+kata bisnis itu dong!"
+0,プロデューサー,"え、ええ……！？
+うーん……","Eh, ehh……!?
+Hmm……"
+0,プロデューサー,"ええと……なるはやでレスポンスしたいが……
+もう少しバッファが無いとな……","Anu…… aku ingin merespons secepatnya, tapi……
+kalau tidak ada buffer sedikit lagi……"
+2019004020250,愛依,アッハハ、なにそれどゆこと～？,"Ahaha, apa itu artinya apa~?"
+2019004020260,愛依,どんなん？,Seperti apa?
+0,プロデューサー,『アイスブレイク』っていう言葉だよ,Kata ice break lho.
+0,プロデューサー,"打ち合わせの前に雑談をして雰囲気を和ませることで……
+氷が解けることと緊張が解けることをかけているんだ","Mengobrol sebelum rapat untuk melunakkan suasana……
+Itu permainan kata es mencair dan ketegangan mencair."
+0,プロデューサー,"初めて聞いた時に面白いなと思ったから
+よく覚えてるんだよ","Saat pertama dengar kupikir menarik
+jadi kuingat baik-baik."
+2019004020270,愛依,へー……,Eh……
+2019004020280,愛依,"……なんか今の聞いたら
+アイス食べたくなってきた！","……Entah kenapa dengar barusan
+aku jadi ingin makan es!"
+0,プロデューサー,え──,Eh──
+2019004020290,愛依,"ちょっと買ってこよ～っと
+プロデューサーもなんかいる？","Aku beli sebentar ya~
+Produser juga mau sesuatu?"
+0,プロデューサー,"そ、そうだな……
+じゃあ愛依と同じやつを頼む","I, iya ya……
+Kalau begitu pesan yang sama denganmu, Mei."
+2019004020300,愛依,オッケー♪,Oke♪
+0,プロデューサー,"（……まぁ、愛依が楽しそうだし……
+これでいいか…………）","(……Ya, Mei terlihat senang sih……
+Begini boleh ya…………)"
+2019004020310,愛依,『あいすぶれいく』さいこーじゃん！,Ice break terbaik dong!
+0,プロデューサー,（……いいのか…………？）,(……Boleh ya…………?)
+info,produce_events/201900402.json,,
+Translator,Batsu,,

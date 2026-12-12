@@ -1,0 +1,62 @@
+id,name,text,trans
+2015012040010,甜花,『プロデューサーさん』,“Produser-san.”
+2015012040020,甜花,『事務所のキッチン、借りていいですか』,“Boleh Tenka pinjam dapur kantor?”
+0000000000000,プロデューサー,『ああ、大丈夫だよ』,"“Iya, tidak apa-apa.”"
+0000000000000,プロデューサー,『何かあったのか？』,“Terjadi sesuatu?”
+2015012040030,甜花,『詳しくは聞かないでください』,“Tolong jangan tanya detailnya.”
+2015012040040,甜花,（──今日は……２月14日……）,(──Hari ini 14 Februari……)
+2015012040050,甜花,"（甜花、バレンタインのお仕事、
+いっぱいだった……）",(Pekerjaan Valentine Tenka banyak……)
+2015012040060,甜花,"（それで、バレンタイン気分、なりすぎて……
+当日のこと、忘れてた……！）",(Lalu Tenka terlalu jadi suasana Valentine……\ndan lupa hari H……!)
+2015012040070,甜花,"（プロデューサーさんに
+あげるチョコ、ない……！）",(Tidak ada cokelat untuk diberikan ke Produser-san……!)
+2015012040080,甜花,"（だから甜花は……
+これから、作る──！）",(Jadi Tenka sekarang akan membuatnya──!)
+2015012040090,甜花,"プロデューサーさん……
+キッチン、ありがと……！",Produser-san……\nterima kasih dapurnya……!
+0000000000000,プロデューサー,"あ、あぁ
+大丈夫だよ",I-iya.\nTidak apa-apa.
+0000000000000,プロデューサー,しかし甜花、大荷物だな……,Tapi Tenka barangnya banyak……
+2015012040100,甜花,"う、うん……！
+ちょっとね……！",I-iya……!\nsedikit……!
+0000000000000,プロデューサー,ちょっと、か……,"Sedikit, ya……"
+2015012040110,甜花,"うん……！
+ちょっと……！",Iya……!\nsedikit……!
+2015012040120,甜花,"詳しくは……
+後で、ちゃんと……わかるから……！",Detailnya nanti akan tahu dengan benar……!
+2015012040130,甜花,だから、それまで──,Jadi sampai saat itu──
+2015012040140,甜花,絶対、覗かないでね……！,"Sama sekali jangan mengintip, ya……!"
+0000000000000,プロデューサー,（──と、言ってはいたが……）,(──Meski dia bilang begitu……)
+0000000000000,プロデューサー,（キッチン、視界に入るんだよなぁ……）,(Dapur masuk bidang pandang……)
+0000000000000,プロデューサー,"（それに、すでにチョコレートの匂いが
+すごいぞ、甜花……！）","(Dan bau cokelat sudah luar biasa, Tenka……!)"
+0000000000000,プロデューサー,…………,…………
+0000000000000,プロデューサー,（──けど、約束は守らないとな）,(──Tapi harus menepati janji.)
+2015012040150,甜花,"プロデューサーさん……
+もう、いいよ……！",Produser-san……\nsudah boleh……!
+2015012040160,甜花,こっち、来て……！,Kemari……!
+0000000000000,プロデューサー,"こんなにたくさん……
+ありがとうな、甜花……！","Sebanyak ini……\nterima kasih, Tenka……!"
+2015012040170,甜花,にへへ……！,Nihehe……!
+0000000000000,プロデューサー,"それに、わざわざ手作りしてくれる
+なんて、嬉しいよ",Dan aku senang kamu sengaja membuat sendiri.
+2015012040180,甜花,う、うん……,I-iya……
+2015012040190,甜花,"ほんとは、途中のコンビニで
+チョコ、買おうかな、って……ちょっと思った……",Sebenarnya Tenka sedikit berpikir membeli cokelat\ndi minimarket perjalanan……
+0000000000000,プロデューサー,はは……,Haha……
+2015012040200,甜花,"でも……今の甜花の気持ち、伝えるには
+手作りが一番かな、って……","Tapi untuk menyampaikan perasaan Tenka sekarang\nmembuat sendiri paling bagus, Tenka pikir……"
+2015012040210,甜花,"いつも、甜花に色々してくれて……
+ありがと……",Terima kasih selalu melakukan berbagai hal untuk Tenka……
+2015012040220,甜花,"けど……
+もらう、ばっかじゃなくて……",Tapi bukan hanya menerima……
+2015012040230,甜花,"甜花からも……プロデューサーさんに
+色々あげたい、です……！",Tenka juga ingin memberi berbagai hal ke Produser-san……!
+0000000000000,プロデューサー,甜花……！,Tenka……!
+2015012040240,甜花,"デパートの……みたいに、
+綺麗じゃないけど……",Meski tidak seindah department store……
+2015012040250,甜花,気持ちが大事……！！,Perasaan penting……!!
+2015012040260,甜花,……だよね……？,……Kan……?
+info,produce_events/201501204.json,,
+Translator,kotonekotoP,,

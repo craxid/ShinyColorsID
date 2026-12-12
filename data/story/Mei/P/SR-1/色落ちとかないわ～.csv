@@ -1,0 +1,81 @@
+id,name,text,trans
+2019003020010,愛依,"よっと……迎えに来てくれて
+サンキュ、プロデューサー","Hop…… makasih sudah menjemputku,
+Produser."
+0000000000000,プロデューサー,"今日の行き先は電車だと行きづらいからな
+気にしないでくれ","Tujuan hari ini sulit dicapai dengan kereta.
+Jangan dipikirkan."
+2019003020020,愛依,"アハハ、送迎とかちょー
+アイドルってカンジすんね～！","Ahaha, antar-jemput itu
+terasa seperti idol banget ya~!"
+0000000000000,プロデューサー,"はは、そうかもな
+これくらいで良かったら、いつでもやるぞ","Haha, mungkin ya.
+Kalau hanya segini, kapan pun kulakukan lho."
+2019003020030,愛依,"マジで～！？
+じゃあ、今度ドライブでもする？","Serius~!?
+Kalau gitu lain kali jalan-jalan naik mobil yuk?"
+0000000000000,プロデューサー,"もちろん
+仕事以外はダメだからな","Tentu saja.
+Di luar pekerjaan tidak boleh lho."
+2019003020040,愛依,"アハハ、わかってるよ～
+ちょっと言ってみただけ～","Ahaha, aku paham kok~
+Aku cuma bilang saja~"
+2019003020050,愛依,行き先ってここからどんくらいなの？,Tujuannya dari sini berapa lama?
+0000000000000,プロデューサー,２時間くらいかな？,Sekitar dua jam mungkin?
+2019003020060,愛依,へぇ～結構かかんだね,Eh~ lumayan lama ya.
+0000000000000,プロデューサー,"ああ、そうなんだよ
+愛依はゆっくりしてくれてていいからな","Iya, begitu.
+Kamu santai saja boleh, Mei."
+2019003020070,愛依,うん、テキトーにスマホでもいじってるよ,"Iya, aku main ponsel seadanya saja."
+2019003020080,愛依,…………,…………
+0000000000000,プロデューサー,…………,…………
+2019003020090,愛依,ふぁ～……,Huah~……
+2019003020100,愛依,"あのさ～、すげー長く運転してるっぽいけど
+疲れたりしないの～","Hei~, kamu kelihatan menyetir lama banget,
+nggak capek~?"
+0000000000000,プロデューサー,そういえば、疲れたな,"Kalau dipikir-pikir, capek ya."
+2019003020110,愛依,"もうすぐサービスエリアみたいだし
+ちょっと休んだほうがよくない？","Sebentar lagi sepertinya area layanan,
+lebih baik istirahat sebentar nggak?"
+0000000000000,プロデューサー,"そうさせてもらうよ、ありがとう
+愛依もゆっくり休んでくれ","Aku lakukan itu, terima kasih.
+Kamu juga istirahat santai ya, Mei."
+2019003020120,愛依,"サンキュ、うちは体ほぐしたいから
+少しうろついたりしてくるわ！","Makasih, aku mau melenturkan badan
+jadi jalan-jalan sebentar ya!"
+2019003020130,愛依,お待たせ～,Maaf menunggu~
+0000000000000,プロデューサー,ああ、おかえり,"Iya, selamat datang kembali."
+2019003020140,愛依,…………,…………
+2019003020150,愛依,"ねぇ、プロデューサー
+うちの髪、どう思う？","Hei, Produser.
+Menurutmu rambutku bagaimana?"
+0000000000000,プロデューサー,"？
+特に変なところはないと思うけど","?
+Menurutku tidak ada yang aneh sih."
+2019003020160,愛依,そっかなー、少し色落ちしてるカンジしない？,"Begitu ya, terasa warnanya sedikit pudar nggak?"
+0000000000000,プロデューサー,うーん……俺にはわからないな……,Hmm…… aku tidak tahu ya……
+2019003020170,愛依,"え～？
+もっと近くで見てみ？　ほら──","Eh~?
+Coba lihat lebih dekat? Nih──"
+2019003020180,愛依,この辺、結構キてない？,Bagian ini lumayan parah nggak?
+0000000000000,プロデューサー,"ん……？
+どこのことを言ってるんだ……？","Hm……?
+Bagian mana yang kamu maksud……?"
+2019003020190,愛依,"この辺だって～
+周りと色違って見えるっしょ～？","Bagian ini lho~
+Warnanya terlihat beda dari sekitar kan~?"
+0000000000000,プロデューサー,"あー……言われてみると
+確かに違うな……","Ah…… kalau dibilang begitu
+memang beda ya……"
+2019003020200,愛依,"やっぱ、そうだよね～！
+うんうん、なんかスッキリした～","Kan, benar ya~!
+Iya iya, entah kenapa lega~"
+2019003020210,愛依,"よし、週末に美容院行こっと
+今決めたし","Oke, akhir pekan pergi ke salon deh.
+Baru kuputuskan."
+0000000000000,プロデューサー,はは、綺麗に染まったらいいな,"Haha, semoga terwarnai dengan cantik ya."
+2019003020220,愛依,"染め直したら、また見てもらうから
+感想、ヨロシクね～","Kalau sudah diwarnai ulang, akan kutunjukkan lagi
+jadi beri kesan ya~"
+info,produce_events/201900302.json,,
+Translator,Batsu,,

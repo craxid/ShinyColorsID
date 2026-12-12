@@ -1,0 +1,125 @@
+id,name,text,trans
+2019003010010,愛依,"ねぇ、プロデューサー
+ここで勉強、やらしてよ！","Hei, Produser.
+Biarkan aku belajar di sini dong!"
+0000000000000,プロデューサー,？　ああ、大丈夫だぞ,"? Iya, boleh kok."
+2019003010020,愛依,"マジ！？　助かったー……
+サンキュ、プロデューサー","Serius!? Tertolong……
+Makasih, Produser."
+2019003010030,愛依,"……よっしゃ～！
+じゃあ、さっそくやってくし！","……yes~!
+Kalau gitu langsung kukerjakan!"
+2019003010040,愛依,…………,…………
+2019003010050,愛依,"ん～……何、この問題……
+わっかんない……","Hmm…… apa soal ini……
+Nggak paham……"
+2019003010060,愛依,"……おっ、なんか来てる～
+誰からだろ…………プッ！","……Oh, ada yang masuk~
+Dari siapa ya…………puh!"
+2019003010070,愛依,アハハ、マジウケる～,"Ahaha, lucu banget~"
+0000000000000,プロデューサー,"（あれ？　愛依、勉強してたんじゃないのか？
+さっそくスマホをいじってるみたいだけど……）","(Eh? Mei, bukannya kamu belajar?
+Sepertinya langsung main ponsel sih……)"
+0000000000000,プロデューサー,"（まあ、今だけかもしれないし、
+ちょっと様子を見ておこう……）","(Ya, mungkin hanya sekarang,
+aku lihat dulu keadaannya……)"
+2019003010080,愛依,"……って、ヤバいヤバい
+課題やんないと……","……eh, parah parah.
+Harus kerjakan tugas……"
+2019003010090,愛依,…………,…………
+2019003010100,愛依,"ん～……
+これもわかんないし……","Hmm……
+Ini juga nggak paham……"
+2019003010110,愛依,あ～！　ヤバい～～！,Ah~! Parah~~!
+0000000000000,プロデューサー,（やっぱり集中できてないな……）,(Memang dia tidak bisa konsentrasi ya……)
+0000000000000,プロデューサー,（よし、ここはひとつ……）,"(Oke, di sini aku coba……)"
+0000000000000,プロデューサー,"愛依、勉強頑張って疲れただろう
+コーヒー淹れるけど、飲むか？","Mei, kamu capek belajar keras kan.
+Aku buatkan kopi, mau minum?"
+2019003010120,愛依,"プロデューサー……
+アハハ……うちはまだ大丈夫かな～……","Produser……
+Ahaha…… aku masih baik-baik saja mungkin~……"
+0000000000000,プロデューサー,"課題、たくさんあるみたいだし
+根を詰めすぎないようにな","Tugasnya kelihatan banyak,
+jangan terlalu memaksakan diri ya."
+2019003010130,愛依,"そうなんだけどさ～
+この状況は、うちのせいっていうか……","Iya sih, tapi~
+Situasi ini karena aku gitu……"
+0000000000000,プロデューサー,"少し溜めちゃっただけだろう？
+そんなに気を落とさなくても──","Kamu hanya menumpuknya sedikit kan?
+Tidak usah terlalu murung──"
+2019003010140,愛依,"──実は、これ
+テストの補習で出された課題なんだよね～……","──Sebenarnya ini
+tugas dari pelajaran tambahan ujian lho~……"
+0000000000000,プロデューサー,……そうだったのか……,……Begitu……
+0000000000000,プロデューサー,……いつまでにやらなくちゃいけないんだ？,……Sampai kapan harus dikerjakan?
+2019003010150,愛依,……週明け,……Awal minggu.
+0000000000000,プロデューサー,週明けって……今日、金曜日だぞ？,Awal minggu…… hari ini Jumat lho?
+2019003010160,愛依,"わかってるって～
+でも、つい後回しにしたり、友達と遊んじゃったから……","Aku tahu kok~
+Tapi aku menundanya dan main bareng teman……"
+2019003010170,愛依,"これはヤバい！　って思って
+事務所でやってみようと思ったんだけどさ～……","Kupikir ini parah!
+Lalu kupikir coba kerjakan di kantor sih~……"
+0000000000000,プロデューサー,なるほどな……,Begitu ya...
+select,,"わからない問題は
+どれなんだ？","Soal yang tidak kamu pahami
+yang mana?"
+select,,スマホを預かろうか？,Mau aku simpan ponselmu?
+select,,状況を整理しよう,Ayo rapikan situasinya.
+2019003010180,愛依,え、教えてくれんの！？,"Eh, kamu mau mengajariku!?"
+0000000000000,プロデューサー,まぁ、わかる範囲で良ければ,"Ya, kalau sebatas yang kupahami boleh."
+2019003010190,愛依,"マジサンキュ！
+じゃ、この問題、わかる？","Makasih banget!
+Kalau gitu soal ini paham?"
+0000000000000,プロデューサー,"ああ、愛依がさっき解いた問題があるだろう
+それが複雑になってるだけだから、同じ方法で大丈夫だ","Iya, ada soal yang barusan kamu selesaikan kan, Mei.
+Ini hanya jadi lebih rumit, cara yang sama baik-baik saja."
+2019003010200,愛依,"……！
+おぉ、マジだ！","……!
+Oh, benar!"
+2019003010210,愛依,よっし、じゃあ次の問題は？,"Oke, kalau gitu soal berikutnya?"
+0000000000000,プロデューサー,"それは確か……
+あぁ、前のページの例を参考に解くんだ","Itu kalau tidak salah……
+Ah, selesaikan dengan contoh halaman sebelumnya sebagai acuan."
+2019003010220,愛依,……なるほど～……！,……Begitu ya~……!
+2019003010230,愛依,"マジサンキュ、プロデューサー！
+これならいけそうな気がする！","Makasih banget, Produser!
+Kalau begini rasanya bisa!"
+2019003010240,愛依,"えっ！？
+な、なんで……？","Eh!?
+Ke, kenapa……?"
+0000000000000,プロデューサー,スマホがあると集中できないだろうからな,Kalau ada ponsel kamu tidak bisa konsentrasi kan.
+2019003010250,愛依,そ、そうかもしんないけど……でもさ～……！,"Mu, mungkin sih, tapi ya~……!"
+0000000000000,プロデューサー,"……愛依
+俺だって本当はこんなことしたくないんだ","……Mei.
+Aku juga sebenarnya tidak ingin melakukan ini."
+0000000000000,プロデューサー,"でも、このまま愛依の学業に遅れが出るのは見過ごせない
+だから、心を鬼にしてだな……！","Tapi aku tidak bisa membiarkan belajarmu tertinggal begini.
+Jadi aku harus mengeraskan hati……!"
+2019003010260,愛依,"うぅ……そうだよね
+うち、このままじゃマズいもんね……","Uu…… iya juga ya.
+Kalau begini terus aku gawat ya……"
+2019003010270,愛依,"わかった！　プロデューサー
+お願い、これ預かっといて！","Baiklah! Produser.
+Tolong simpan ini!"
+0000000000000,プロデューサー,よし！　わかった、確かに預かったからな,"Oke! Baiklah, sudah kusimpan dengan pasti."
+2019003010280,愛依,よっし、今度こそ集中するぞ～,"Oke, kali ini aku konsentrasi~"
+2019003010290,愛依,う、うん……,"I, iya……"
+0000000000000,プロデューサー,あと何ページくらいあるんだ？,Tinggal berapa halaman lagi?
+2019003010300,愛依,えーっと……わかんないけどかなり！,Anu…… nggak tahu tapi banyak!
+0000000000000,プロデューサー,じゃあ、まずはそこから把握しよう,Kalau begitu pertama ayo pahami dari situ.
+2019003010310,愛依,？　それってなんか意味あんの～？,? Itu ada artinya~?
+0000000000000,プロデューサー,"ああ、１日あたりにどれくらいやればいいか
+とかがわかるからな","Iya, jadi tahu berapa banyak yang harus dikerjakan per hari."
+0000000000000,プロデューサー,"あと３日でこれ全部って言われるより
+今日はこれだけってわかった方が、気持ちが楽だろ？","Daripada dibilang semua ini dalam tiga hari,
+kalau tahu hari ini hanya segini perasaan lebih ringan kan?"
+2019003010320,愛依,"あ～……確かに！
+プロデューサーすげー！","Ah~…… benar juga!
+Produser hebat!"
+2019003010330,愛依,"早速やってみるわ～！
+マジ、サンキュ！","Langsung kucoba ya~!
+Serius makasih!"
+info,produce_events/201900301.json,,
+Translator,Batsu,,

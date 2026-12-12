@@ -1,0 +1,22 @@
+id,name,text,trans
+4018001000210010,冬優子,"ねえ、あんた！
+ちょっとテンション上がるようなこと言いなさいよ！","Hei, kamu!
+Bilang sesuatu yang menaikkan semangat sedikit!"
+0000000000000,プロデューサー,（テンションが上がる言葉か……）,"(Kata yang menaikkan semangat, ya……)"
+select,,今日も冬優子は最高だ,Hari ini juga Fuyuko yang terbaik.
+select,,いつも通りやろう,Ayo lakukan seperti biasa.
+select,,油断はするなよ,"Jangan lengah, ya."
+4018001000210020,冬優子,"トーゼンでしょ！
+審査員の連中にも見せつけて、結果で証明してやるわ！","Sudah jelas, kan!
+Saya akan menunjukkannya kepada para juri dan membuktikannya dengan hasil!"
+0000000000000,プロデューサー,（よし、いい笑顔になったな）,"(Oke, senyumnya jadi bagus.)"
+4018001000210030,冬優子,"あんた、それ真顔で言うからタチ悪いわよね……
+まあいいわ、頭の片隅くらいには入れといてあげる","Kamu bilang itu dengan wajah serius, jadi menyebalkan, ya……
+Yah, nggak apa-apa, saya simpan di sudut kepala saja."
+0000000000000,プロデューサー,（まあ、いつも通りのテンションかな）,"(Yah, semangat seperti biasa, ya?)"
+4018001000210040,冬優子,"そうね、いつも通りやれば、きっと大丈夫なんだから……
+慌てないように……","Betul, kalau melakukan seperti biasa pasti nggak apa-apa……
+Supaya nggak panik……"
+0000000000000,プロデューサー,（か、かえって緊張させちゃったか……？）,(A-aku malah membuatnya gugup……?)
+info,produce_communication_cheers/401800100021.json,,
+Translator,,,

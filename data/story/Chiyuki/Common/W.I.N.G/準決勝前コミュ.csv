@@ -1,0 +1,21 @@
+id,name,text,trans
+6016001010010,千雪,ふぅ……,Fuu……
+0000000000000,プロデューサー,千雪、緊張してるのか？,"Chiyuki, kamu gugup?"
+6016001010020,千雪,"はい。少し……
+でも……きっと大丈夫だと思うんです",Iya. Sedikit……\nTapi…… saya rasa pasti tidak apa-apa
+6016001010030,千雪,"私、前に進むことしかできないんだって……
+ちゃんとわかった気がして",Saya hanya bisa maju ke depan……\nsaya merasa benar-benar memahaminya
+0000000000000,プロデューサー,はは……そうか,Haha…… begitu ya
+6016001010040,千雪,"それに、
+プロデューサーさんが応援してくれてますから","Lalu,\nProduser-san mendukung saya"
+0000000000000,プロデューサー,"……ああ、それは間違いないぞ
+ずっと千雪のそばにいるからな","……Iya, itu pasti\nAku selalu di sisi Chiyuki"
+6016001010050,千雪,ふふ、ありがとうございます……,"Fufu, terima kasih……"
+6016001010060,千雪,"止まりそうになったら、
+怒ってくれますか……？","Kalau saya sepertinya akan berhenti,\nmaukah Anda memarahi saya……?"
+0000000000000,プロデューサー,"はは、うん……
+ちゃんと、怒るよ","Haha, iya……\naku akan memarahimu dengan benar"
+6016001010070,千雪,"はい……
+じゃあ、行ってきますね！","Baik……\nKalau begitu, saya pergi dulu ya!"
+info,produce_events/601600101.json,,
+Translator,Tuna/Doodle,,

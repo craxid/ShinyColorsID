@@ -1,0 +1,24 @@
+id,name,text,trans
+6016002030010,千雪,──……,──……
+0000000000000,プロデューサー,もう、ライブをやり切ったみたいな顔してるな,Kamu sudah seperti selesai live saja wajahnya
+6016002030020,千雪,"えっ！？
+そ、そんなこと、言わないでください～……",Eh!?\nJa-jangan bilang begitu~……
+6016002030030,千雪,"私、これからのステージ、
+楽しみにしてるんですから……！","Saya menantikan panggung yang akan datang,\ntahu……!"
+0000000000000,プロデューサー,"はは、すまんすまん 
+……ずいぶん満足そうな顔をしてると思ったからさ","Haha, maaf maaf\n……Kukira kamu terlihat sangat puas"
+6016002030040,千雪,そ、そうでしょうか……,Be-begitu ya……
+6016002030050,千雪,"……でも、もしかしたら
+気持ちが顔に出ちゃってたかもしれません","……Tapi, mungkin saja\nperasaan saya terlihat di wajah"
+6016002030060,千雪,"プロデューサーさんに見送ってもらって、
+甘奈ちゃんと甜花ちゃんが笑顔で隣を歩いてくれて──","Diantar Produser-san,\nAmana-chan dan Tenka-chan berjalan di samping saya sambil tersenyum──"
+6016002030070,千雪,"夢みたいなステージで、
+ファンのみなさんを笑顔に、って思いながら歌う","Di panggung seperti mimpi,\nsaya bernyanyi sambil berpikir ingin membuat penggemar tersenyum"
+6016002030080,千雪,"……こんなに素敵なことって、きっと、
+なかなかないですから","……Hal seindah ini, pasti\njarang ada"
+0000000000000,プロデューサー,"……ああ、そうかもしれないな
+せっかくだ、思いっきり楽しんできてくれ","……Iya, mungkin begitu\nMumpung ada kesempatan, bersenang-senanglah sepuasnya"
+0000000000000,プロデューサー,行ってらっしゃい、千雪,"Selamat jalan, Chiyuki"
+6016002030090,千雪,──行ってきます、プロデューサーさん,"──Saya pergi dulu, Produser-san"
+info,produce_events/601600203.json,,
+Translator,Tuna/Doodle,,

@@ -1,0 +1,109 @@
+id,name,text,trans
+0000000000000,プロデューサー,今日も遅くまで悪いな、千雪,"Hari ini juga sampai larut, maaf ya, Chiyuki"
+2016003020010,千雪,"いえ
+お疲れさまです、プロデューサーさん","Tidak\nTerima kasih atas kerja kerasnya, Produser-san"
+0000000000000,プロデューサー,すぐ送るよ、腹減っただろ？,"Aku antar segera, kamu lapar kan?"
+2016003020020,千雪,"大丈夫です。プロデューサーさんこそ、
+お腹が空いてるんじゃありません？","Tidak apa-apa. Produser-san sendiri,\napa tidak lapar?"
+0000000000000,プロデューサー,鋭いな、実のところ俺もぺっこぺこなんだ……,"Tajam ya, sebenarnya aku juga sangat lapar……"
+2016003020030,千雪,ふふ、でしたら、夕食をご一緒しませんか？,"Fufu, kalau begitu, maukah makan malam bersama?"
+0000000000000,プロデューサー,"ええ？
+そんなプライベートな時間まで……悪いよ",Ee?\nSampai waktu pribadi begitu…… aku tidak enak
+2016003020040,千雪,いいえ～、私もぺっこぺこなんです,"Tidak~, saya juga sangat lapar"
+0000000000000,プロデューサー,"そうか？
+じゃあ……千雪は何が食べたい？",Begitu ya?\nKalau begitu…… Chiyuki ingin makan apa?
+2016003020050,千雪,"プロデューサーさんは、
+何を召し上がるつもりだったんですか？",Produser-san\nberniat menyantap apa?
+0000000000000,プロデューサー,"俺は、召し上がるっていうか……
+牛丼でも食おうかなって","Aku, bukan menyantap sih……\nberpikir makan gyudon saja"
+2016003020060,千雪,わぁ！　牛丼！,Wah! Gyudon!
+0000000000000,プロデューサー,……え？,……Eh?
+2016003020070,千雪,私、牛丼屋さんに行きたいです！,Saya ingin pergi ke warung gyudon!
+0000000000000,プロデューサー,"え、いや、
+せっかくならもうちょっと値の張るものをおごるよ","Eh, tidak,\nmumpung kesempatan, aku traktir yang sedikit lebih mahal"
+2016003020080,千雪,"いえいえ、ダメです
+もう牛丼に決まりです","Tidak tidak, tidak boleh\nSudah diputuskan gyudon"
+0000000000000,プロデューサー,で、でもな……,Ta-tapi……
+2016003020082,千雪,ふふっ、お腹が鳴ってますよ〜,"Fufu, perut Anda bunyi lho~"
+2016003020090,千雪,"プロデューサーさんのお腹も、
+牛丼がいいって言ってるみたい",Perut Produser-san juga\nseperti bilang gyudon saja
+0000000000000,プロデューサー,はは、お恥ずかしい……,"Haha, memalukan……"
+2016003020100,千雪,じゃあ、連れていってください♪,"Kalau begitu, antar saya ya♪"
+0000000000000,プロデューサー,"……よし！
+じゃあ、行くか！","……Baik!\nKalau begitu, ayo pergi!"
+2016003020110,千雪,"プロデューサーさん、
+ごちそうさまでした～","Produser-san,\nterima kasih atas makanannya~"
+0000000000000,プロデューサー,"いや、気にしないでくれ。
+せっかくの機会なのにファストフードだったし","Tidak, jangan dipikirkan.\nPadahal kesempatan langka, malah makanan cepat saji"
+0000000000000,プロデューサー,……でも、今日の牛丼、なんかいつもよりおいしかったな,"……Tapi, gyudon hari ini entah kenapa lebih enak dari biasanya"
+2016003020120,千雪,"あら……
+私も、とってもおいしかったですよ",Wah……\nPunya saya juga sangat enak lho
+0000000000000,プロデューサー,そっか、千雪がそう言ってくれてよかったよ,"Begitu ya, senang Chiyuki bilang begitu"
+2016003020130,千雪,"誰かと一緒に食べると、楽しくて
+すごく、幸せな感じがして……",Makan bersama seseorang itu menyenangkan\ndan terasa sangat bahagia……
+0000000000000,プロデューサー,"なんか、いつもよりくつろげた気がするよ
+千雪のおかげかもな","Entah kenapa, aku merasa lebih santai dari biasanya\nMungkin berkat Chiyuki ya"
+2016003020140,千雪,"ふふ、そんな……
+プロデューサーさん、最近お疲れでしょう？","Fufu, begitu……\nProduser-san belakangan ini lelah, kan?"
+0000000000000,プロデューサー,"い、いや
+そんなことはないぞ",Ti-tidak\nbukan begitu
+2016003020150,千雪,"もう……
+そのくらい、わかっちゃいますよ",Duh……\nhal sebesar itu saya tahu lho
+2016003020152,千雪,"いっつも
+私たちのために駆け回ってくださってて……",Anda selalu\nberlari ke sana kemari demi kami……
+2016003020160,千雪,"……私にできることがあったら、
+なんでも、言ってくださいね","……Kalau ada yang bisa saya lakukan,\nbilang apa pun ya"
+0000000000000,プロデューサー,千雪……,Chiyuki……
+select,,"何もしてくれなくて
+いいんだぞ？",Tidak perlu melakukan\napa pun lho?
+select,,笑顔が見れたら十分だ,Cukup kalau bisa\nmelihat senyummu
+select,,"疲れに効く
+アイテムを教えてくれ",Beritahu benda yang\nmanjur untuk lelah
+0000000000000,プロデューサー,"今日も、俺が早く飯を食えるように、
+気を遣ってくれたんだな……","Hari ini juga, agar aku bisa cepat makan,\nkamu memperhatikan ya……"
+2016003020170,千雪,"いえ、そんな……
+私にできることだなんて、おこがましいですね……","Tidak, begitu……\nhal yang bisa saya lakukan, lancang ya……"
+0000000000000,プロデューサー,"い、いや、そういう意味じゃなくて……！
+千雪には、もう充分助けられてるってことだ","Ti-tidak, bukan maksud begitu……!\nMaksudku Chiyuki sudah cukup membantuku"
+0000000000000,プロデューサー,"千雪は俺のためじゃなくて、
+みんなのためにがんばってほしい","Chiyuki bukan demi aku,\naku ingin kamu berusaha demi semua orang"
+2016003020180,千雪,"プ、プロデューサーさんのためにがんばるのは、
+ダメですか……？","Pr-berusaha demi Produser-san,\napa tidak boleh……?"
+0000000000000,プロデューサー,え……？,Eh……?
+2016003020190,千雪,い、いえ……ごめんなさい,Ti-tidak…… maaf
+2016003020200,千雪,"その……はい。ファンのみなさんと、
+プロデューサーさんのために、がんばります……！","Anu…… baik. Demi semua penggemar dan\nProduser-san, saya akan berusaha……!"
+0000000000000,,★選択肢②【笑顔が見れたら十分だ】,★Pilihan ②【Cukup kalau bisa melihat senyummu】
+2016003020210,千雪,プ、プロデューサーさん……,Pr-Produser-san……
+0000000000000,プロデューサー,"あ、すまん、変なこと言ったか……！？
+いや、俺はさっきみたいに……","Ah, maaf, apa aku bilang hal aneh……!?\nTidak, aku seperti tadi……"
+2016003020220,千雪,"いえ……ふふっ
+私が笑顔をお見せするのは当然ですよ",Tidak…… fufu\nSaya menunjukkan senyum itu sudah sewajarnya
+2016003020230,千雪,"それが、アイドルです
+でも……",Itulah idol\nTapi……
+2016003020240,千雪,"それだけじゃなくて、
+必要って思ってくれたら……嬉しいんです","Bukan hanya itu,\nkalau Anda merasa membutuhkannya…… saya senang"
+0000000000000,プロデューサー,"ち、千雪……？
+えっと……",Chi-Chiyuki……?\nEhm……
+2016003020250,千雪,"さ、さあ、早く帰りましょ、プロデューサーさん
+絶対、６時間は寝てくださいね？","A-ayo, cepat pulang, Produser-san\nPasti, tidur enam jam ya?"
+0000000000000,プロデューサー,あ、ああ……おうっ！,"Ah, iya…… oke!"
+2016003020260,千雪,"まあ
+それならたーくさん、ご紹介できますよ♪",Wah\nKalau itu saya bisa memperkenalkan banyak lho♪
+2016003020270,千雪,"リラックス効果のあるアイテムって、
+いまは雑貨屋さんにもたくさんあって……","Benda berefek relaksasi,\nsekarang di toko pernak-pernik juga banyak……"
+2016003020280,千雪,"そうですね……アロマ加湿器とか、
+マッサージクッションとか！","Begitu ya…… pelembap aroma,\nbantal pijat!"
+0000000000000,プロデューサー,お、いいな！,"Oh, bagus!"
+2016003020290,千雪,今度、何か持ってきますね～,"Lain kali, saya bawa sesuatu ya~"
+0000000000000,プロデューサー,ああ、頼むよ,"Iya, tolong ya"
+2016003020300,千雪,"ふふ……
+なんか、かえって気を遣ってもらっちゃいましたね","Fufu……\nentah kenapa, malah saya yang diperhatikan ya"
+0000000000000,プロデューサー,え……？,Eh……?
+2016003020310,千雪,"いえ、いつか、プロデューサーさんに
+本当に頼ってもらえるようになりたいなって……","Tidak, suatu hari nanti, saya ingin jadi orang yang\nbenar-benar bisa diandalkan Produser-san……"
+0000000000000,プロデューサー,……？,……?
+2016003020320,千雪,"独り言です
+さ、帰りましょう～","Bicara sendiri\nAyo, pulang~"
+info,produce_events/201600302.json,,
+Translator,Tuna/Doodle,,

@@ -1,0 +1,25 @@
+id,name,text,trans
+1019001001210010,愛依,おっ、プロデューサー、おっはよ～♪,"Oh, Produser, selamat pagi~♪"
+0000000000000,プロデューサー,"ご機嫌だな
+何かあったのか？","Kamu gembira ya
+Ada sesuatu?"
+1019001001210020,愛依,なんだと思う～？　当ててみ～,Menurutmu apa~? Tebak dong~
+0000000000000,プロデューサー,そうだな……,Begitu ya……
+select,,"レッスンで
+褒められた","Dipuji
+di lesson"
+select,,"自撮りが
+上手くいった","Selfie
+berhasil"
+select,,面白い番組があった,Ada acara seru
+1019001001210030,愛依,そ！　昨日ちょー褒められた系でさ～,Benar! Kemarin sangat dipuji ya~
+1019001001210040,愛依,プロデューサーにも見せたかったわ～♪,Aku ingin tunjukkan Produser juga~♪
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa bicara menyenangkan ya)"
+1019001001210050,愛依,そうそう！　この写真なんだけど……,Benar benar! Foto ini sih……
+1019001001210060,愛依,って違うし！　もっと考えてみ～？,Eh salah! Pikirkan lebih dong~?
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, bisa bicara biasa ya)"
+1019001001210070,愛依,え～、自主トレしてんの知ってるよね～,"E~, kamu tahu aku latihan mandiri kan~"
+1019001001210080,愛依,テレビ見る時間、あんま取れてないし～,Waktu nonton TV tidak begitu dapat~
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh……gawat. Seharusnya bilang hal lain ya……)
+info,produce_communications/101900100121.json,,
+Translator,Batsu,,

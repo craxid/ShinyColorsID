@@ -1,0 +1,39 @@
+id,name,text,trans
+7901001040010,はづき,"残念ですね……。一次審査を突破できたんですし、
+この調子で、と思ったんですけど","Sayang sekali, ya... Padahal dia bisa menembus penilaian pertama,
+saya pikir dengan tempo ini, tapi..."
+7901001040020,はづき,現実は、なかなか厳しいですね……,"Kenyataannya cukup keras, ya..."
+7902001040010,社長,"しかし、新人アイドルと新人プロデューサーにしては、
+悪くない結果だった","Tapi untuk idol pemula dan produser pemula,
+hasilnya tidak buruk."
+0000000000000,プロデューサー,"でも、まだまだ先にも行けたと思うんです
+俺にもっと力があれば……！","Tapi saya pikir kami masih bisa pergi lebih jauh.
+Kalau saya punya lebih banyak kekuatan...!"
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Saya menghargainya, tapi saya tidak ingin mendengar keluhan, lho."
+7902001040030,社長,"力が足りないのなら、彼女とともに
+これから成長していけばいいだけのことだ","Kalau kekuatanmu kurang,
+kamu cukup berkembang bersamanya mulai sekarang."
+0000000000000,プロデューサー,"……そうですね
+彼女に、会いに行ってきます","...Benar juga.
+Saya pergi menemuinya."
+7902001040040,社長,ああ、行ってこい,"Iya, pergilah."
+0000000000000,プロデューサー,"二次審査の結果だが……
+落選だった","Soal hasil penilaian kedua...
+kamu tidak lulus."
+7015001040010,甜花,"うん……
+だめだったんだ……","Iya...
+Tenka gagal, ya..."
+0000000000000,プロデューサー,甜花は本当によく頑張ってたんだけどな……,"Padahal kamu sudah sangat berjuang, Tenka..."
+7015001040020,甜花,でも……結果、出なかった……,Tapi... hasilnya tidak keluar...
+0000000000000,プロデューサー,"……なあ、甜花。ゆっくりでもいいから
+自分のペースで頑張っていけばいいんじゃないか？","...Hei, Tenka. Pelan-pelan juga boleh,
+bagaimana kalau berjuang dengan temponya sendiri?"
+7015001040030,甜花,甜花のペースで……,Dengan tempo Tenka...
+0000000000000,プロデューサー,"ああ、そうだ
+俺もちゃんとサポートするから","Iya, benar.
+Aku juga akan mendukungmu dengan benar."
+7015001040040,甜花,"……うん
+もうちょっと、頑張ってみるね……","...Iya.
+Tenka coba berjuang sedikit lagi, ya..."
+info,produce_events/701500104.json,,
+Translator,,,

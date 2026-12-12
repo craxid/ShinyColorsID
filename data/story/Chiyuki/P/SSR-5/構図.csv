@@ -1,0 +1,76 @@
+id,name,text,trans
+2016012110010,千雪,────…………,────............
+2016012110020,千雪,"うーん、構図……
+決まらない……","Hmm, komposisinya...\nbelum bisa saya putuskan..."
+2016012110030,千雪,紅葉をメインに描いて……,Daun musim gugur sebagai fokus utama...
+2016012110040,千雪,"……
+それから────",...\nLalu────
+0000000000000,プロデューサー,おーい、千雪,"Hei, Chiyuki."
+2016012110050,千雪,────プロデューサーさん,────Produser-san.
+0000000000000,プロデューサー,車、入っててくれればよかったのに,"Kamu menunggu di mobil saja juga boleh, padahal."
+0000000000000,プロデューサー,──寒くないか？,──Kamu tidak kedinginan?
+2016012110060,千雪,ええ……！,Tidak...!
+2016012110070,千雪,"ふふ
+なんだか、もったいなくって",Fufu.\nEntah kenapa rasanya sayang.
+0000000000000,プロデューサー,ん？,Hm?
+2016012110080,千雪,"夕方の色、
+もっと眺めてたいなーって","Warna sore hari,\nsaya ingin memandangnya lebih lama."
+0000000000000,プロデューサー,──あぁ……,──Ah...
+0000000000000,プロデューサー,"うん
+いい色だ",Iya.\nWarnanya bagus.
+2016012110090,千雪,"ええ
+いい色なんです",Iya.\nWarnanya bagus.
+2016012110091,千雪＆プロデューサー,ははっ……,Haha...
+0000000000000,プロデューサー,──あ,──Ah.
+0000000000000,プロデューサー,紅葉、落ちてる,Ada daun musim gugur yang jatuh.
+2016012110100,千雪,"……わ
+どこから来たんでしょう","...Wah.\nDari mana datangnya, ya?"
+2016012110101,千雪＆プロデューサー,────！,────!
+0000000000000,プロデューサー,"ち、千雪、すまん
+ぶつかっちゃったな────！","C-Chiyuki, maaf.\nAku menabrakmu────!"
+2016012110110,千雪,"わ、あの……！
+いえ……！","Wah, anu...!\nTidak...!"
+2016012110120,千雪,ご、ごめんなさい……,M-maaf...
+0000000000000,プロデューサー,いや、俺こそ……！,"Tidak, aku yang harus minta maaf...!"
+0000000000000,プロデューサー,"大丈夫か？
+おでこのとこ────",Kamu tidak apa-apa?\nDahimu────
+2016012110130,千雪,"ぜ、全然……！
+プロデューサーさんこそ────",S-saya tidak apa-apa sama sekali...!\nProduser-san yang────
+2016012110131,千雪＆プロデューサー,────あー……！,────Ah...!
+2016012110140,千雪,もみじー……！,Daun momijinya...!
+2016012110150,千雪,"──ふふっ
+ふふふっ……",──Fufu.\nFufufu...
+2016012110160,千雪,飛んでっちゃうんだもんなぁ……,"Daunnya terbang pergi, ya..."
+2016012110170,千雪,"────
+ええと、構図は…………","────\nEhm, komposisinya..."
+2016012110180,千雪,"コートの人影……
+ふたつ……────",Siluet orang bermantel...\ndua orang...────
+2016012110190,千雪,────,────
+0000000000000,プロデューサー,"────拾ってくるよ！
+待っててくれ……",────Aku ambilkan!\nTunggu sebentar...
+2016012110200,千雪,"ああ、いえ……！
+そんな、いいんです────","Ah, tidak...!\nTidak usah, tidak apa-apa────"
+0000000000000,プロデューサー,"なんかさ、
+大事な葉っぱって気がするんだ","Entah kenapa,\nrasanya itu daun yang penting."
+2016012110210,千雪,────え？,────Eh?
+2016012110220,千雪,────やめた,────Tidak jadi.
+2016012110230,千雪,"──
+大事な……？",──\nPenting...?
+0000000000000,プロデューサー,うん、なんていうか,"Iya, bagaimana ya."
+0000000000000,プロデューサー,"あれも、千雪の夕方の……
+大事な一色なんじゃないかなって","Itu juga, warna sore Chiyuki...\nmungkin salah satu warna pentingnya."
+2016012110240,千雪,…………！,............!
+2016012110250,千雪,────ふふっ……,────Fufu...
+2016012110260,千雪,夕空……,Langit sore...
+2016012110270,千雪,"それから……
+紅葉、一枚────",Lalu...\nsehelai daun musim gugur────
+2016012110280,千雪,"──うん
+それだけ",──Iya.\nHanya itu.
+0000000000000,プロデューサー,"おーい……！
+見つけたぞー！",Hei...!\nKetemu!
+2016012110290,千雪,わぁ……！,Wah...!
+2016012110300,千雪,"……だって
+それで十分",...Soalnya\nitu sudah cukup.
+2016012110310,千雪,全部の気持ちが、描けてるんだもん────,Semua perasaan saya sudah tergambar di sana────
+info,produce_events/201601211.json,,
+Translator,cloverbunz,,

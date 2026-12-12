@@ -1,0 +1,82 @@
+id,name,text,trans
+2016012040010,千雪,ワン、ツー、スリーフォー……,"One, two, three, four..."
+2016012040020,千雪,ファイブ、シックス、セブン、エイト……！,"Five, six, seven, eight...!"
+2016012040030,千雪,できた……！,Bisa...!
+0000000000000,プロデューサー,"おっ
+できるようになったな！","Oh.\nKamu sudah bisa, ya!"
+2016012040040,千雪,プロデューサーさん……！？,Produser-san...!?
+0000000000000,プロデューサー,ははっ、千雪、お疲れ様,"Haha, Chiyuki, kerja bagus."
+2016012040050,千雪,"いつからいたんですか？
+全然気付かなかった……",Sejak kapan kamu di sana?\nSaya sama sekali tidak menyadari...
+0000000000000,プロデューサー,ついさっきからだよ,"Baru saja, kok."
+0000000000000,プロデューサー,千雪、頑張ってるなって思って,"Aku berpikir, Chiyuki berusaha keras, ya."
+0000000000000,プロデューサー,はい、差し入れ,"Nih, oleh-oleh untukmu."
+2016012040060,千雪,わ、もみじ饅頭……,"Wah, momiji manjuu..."
+2016012040070,千雪,ふふっ、覚えててくれたんですね,"Fufu, kamu mengingatnya, ya."
+0000000000000,プロデューサー,"喜んでくれるんなら、嬉しいよ
+なんかスーパーで見かけて、つい……","Kalau kamu senang, aku juga senang.\nAku melihatnya di supermarket, jadi tanpa sadar..."
+2016012040080,千雪,"嬉しい……
+ありがとうございます",Saya senang...\nTerima kasih banyak.
+2016012040090,千雪,しまってきますね……！,Saya simpan dulu ya...!
+0000000000000,プロデューサー,あれ、食べないのか？,"Eh, tidak dimakan?"
+2016012040100,千雪,"は、はい……！
+だって──",B-baik...!\nSoalnya──
+2016012040110,千雪,"レッスン終わって、糖分欲しいよーって時に
+ぱくぱく食べちゃうの、もったいないですもん……！","Kalau setelah pelajaran selesai dan saya ingin gula,\nlalu memakannya dengan lahap, rasanya sayang...!"
+0000000000000,プロデューサー,"……！
+いや、気にしなくったって……","...!\nTidak, tidak usah dipikirkan..."
+2016012040120,千雪,"ふふっ
+気にしますー……！",Fufu.\nSaya memikirkannya...!
+2016012040130,千雪,──だって、ほら,"──Soalnya, lihat."
+2016012040140,千雪,こんなに素敵な秋の日なんですから,Hari musim gugur ini indah sekali.
+0000000000000,プロデューサー,ああ……,Ah...
+2016012040150,千雪,紅葉は、もっとちゃんと楽しまないと,Daun musim gugur harus dinikmati dengan lebih benar.
+0000000000000,プロデューサー,……そっか,...Begitu ya.
+2016012040160,千雪,はい,Iya.
+2016012040161,千雪＆プロデューサー,────！,────!
+2016012040170,千雪,"あ、あの……
+気にしないでください……！",A-anu...\nTolong jangan dipikirkan...!
+0000000000000,プロデューサー,"い、いや、すまんな
+そりゃあ、腹は減ってるよな────","T-tidak, maaf.\nYa, kamu pasti lapar────"
+2016012040180,千雪,"あの、違うんです……あっ
+違ってないんですけど、その……！","Anu, bukan begitu... ah,\nbukan berarti salah juga, tapi...!"
+0000000000000,プロデューサー,ははは、うん────,"Hahaha, iya────"
+select,,"おにぎりでも
+買ってこよう","Aku belikan\nonigiri saja, ya."
+select,,リクエストしてくれ,Silakan minta\napa saja.
+select,,着替えてきてくれ,Ganti baju dulu\nsaja.
+0000000000000,プロデューサー,着替えててくれ,Ganti bajulah dulu.
+2016012040190,千雪,あの、そんな……！,"Anu, jangan begitu...!"
+0000000000000,プロデューサー,いいからいいから,"Tidak apa-apa, tidak apa-apa."
+2016012040200,千雪,でも……,Tapi...
+0000000000000,プロデューサー,"差し入れはさ、
+目の前で食べてもらえると倍嬉しいから"," Oleh-oleh itu,\nkalau dimakan di depan mata, rasanya dua kali lebih menyenangkan."
+2016012040210,千雪,……！,...!
+0000000000000,プロデューサー,な？,Ya?
+2016012040220,千雪,……！,...!
+0000000000000,プロデューサー,"もみじ饅頭は
+綺麗な秋のためにとっておいてくれるんだよな","Momiji manjuu itu\nmemang harus disimpan untuk musim gugur yang indah, kan?"
+0000000000000,プロデューサー,"だから、何か千雪のためのもの
+俺に準備させてくれ","Karena itu, biarkan aku menyiapkan\nsesuatu untuk Chiyuki."
+2016012040230,千雪,ぷ、プロデューサーさん……！,P-Produser-san...!
+0000000000000,プロデューサー,どうだ？,Bagaimana?
+2016012040240,千雪,"は、はい……！
+ふふっ……",B-baik...!\nFufu...
+2016012040250,千雪,あぁ、もう、なんといいますか──,"Ah, duh, bagaimana mengatakannya──"
+2016012040260,千雪,嬉しくって、ほっぺたが熱いです……,Saya senang sekali sampai pipi saya terasa panas...
+2016012040270,千雪,……！,...!
+0000000000000,プロデューサー,"何か、さっとかきこめるもの
+食べにいこう",Ayo makan sesuatu yang bisa cepat\ndihabiskan.
+2016012040280,千雪,"ぷ、プロデューサーさん……！
+そんな、お気遣いいただいてしまったら────",P-Produser-san...!\nKalau kamu seperhatian itu pada saya────
+0000000000000,プロデューサー,気遣ってくれたのは、千雪だろ？,"Yang perhatian itu Chiyuki, kan?"
+2016012040290,千雪,……プロデューサーさん,...Produser-san.
+0000000000000,プロデューサー,"ほんの差し入れだったんだけど
+お腹空いてるのに、こうしてとっておいてくれてさ","Padahal itu hanya oleh-oleh kecil,\ntapi meski lapar, kamu menyimpannya seperti ini."
+2016012040300,千雪,"いえ……
+そんなこと……",Tidak...\nBukan begitu...
+0000000000000,プロデューサー,"ほらほら、いい秋の天気なんだ
+暮れないうちに出るぞ！","Ayo, ayo, cuaca musim gugurnya bagus.\nKita keluar sebelum gelap!"
+2016012040310,千雪,はい……！,Baik...!
+info,produce_events/201601204.json,,
+Translator,cloverbunz,,

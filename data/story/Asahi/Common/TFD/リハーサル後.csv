@@ -1,0 +1,32 @@
+id,name,text,trans
+0000000000000,プロデューサー,お疲れ様、あさひ,"Kerja bagus, Asahi"
+6017002020010,あさひ,"……プロデューサーさん
+ステージ、どうだったっすか？","……Produser-san.
+Panggungnya gimana?"
+0000000000000,プロデューサー,"そうだなぁ……
+……あさひは、どう思う？","Gimana ya……
+……Menurut Asahi gimana?"
+6017002020020,あさひ,……わたしは完璧にできたって、思うっす,……Menurutku aku berhasil sempurna
+0000000000000,プロデューサー,"そうか
+──でも、本番まではまだ日もあるんだ","Gitu ya.
+──Tapi sampai tampil beneran masih ada hari juga lho"
+0000000000000,プロデューサー,より良い本番のために、できることはいっぱいあるからな,"Buat tampil beneran yang lebih bagus, masih banyak yang bisa dilakukan soalnya"
+6017002020030,あさひ,──……,──……
+6017002020040,あさひ,本番のために頑張って──,"Berusaha buat tampil beneran, terus──"
+6017002020050,あさひ,──トップアイドルに、なれたとして──……,──Kalaupun jadi idol top──……
+6017002020060,あさひ,その先に、なにがあるんすかね……？,"Di balik itu, ada apa ya……?"
+0000000000000,プロデューサー,あさひ……？,Asahi……?
+6017002020070,あさひ,…………,…………
+6017002020080,あさひ,…………あれ,…………Lho
+6017002020090,あさひ,"ごめんなさい
+ちょっとぼーっとしてたみたいっす","Maaf.
+Kayaknya aku agak melamun"
+6017002020100,あさひ,"──とにかく、
+本番も、バッチリ成功させるっすから……","──Pokoknya,
+tampil benerannya juga bakal kubikin sukses sempurna kok, jadi……"
+6017002020110,あさひ,"心配しないでいいっすよ
+……わたし、誰よりも完璧に、やるんで","Nggak usah khawatir kok.
+……Aku bakal lakukan lebih sempurna dari siapa pun"
+6017002020120,あさひ,……じゃ、ちょっとスタッフさんとこ行ってくるっす,"……Kalau gitu, aku ke staf sebentar ya"
+info,produce_events/601700202.json,,
+Translator,XN-Salad,,

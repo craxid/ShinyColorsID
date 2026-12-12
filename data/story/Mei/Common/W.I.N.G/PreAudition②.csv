@@ -1,0 +1,20 @@
+id,name,text,trans
+4019001000120010,愛依,んんっ！,Hm!
+0000000000000,プロデューサー,（のどの調子が悪いのか？）,(Kondisi tenggorokannya buruk?)
+select,,軽く声出し、しとくか,Keluarkan suara ringan yuk
+select,,のど飴、いるか,Permen tenggorokan perlu?
+select,,"カラオケで
+歌いすぎたりしたか","Terlalu banyak nyanyi
+di karaoke?"
+4019001000120020,愛依,"サンキュ！　別に調子は悪くないんだけどさ
+ちょっと出が不安だったんだよね～","Thank you! Kondisinya tidak buruk sih
+Hanya sedikit khawatir keluarnya lho~"
+0000000000000,プロデューサー,（調子は悪くないみたいだ）,(Kondisinya sepertinya tidak buruk)
+4019001000120030,愛依,"ん～、調子は悪くないから大丈夫っぽいけど
+ま、一応もらっとくわ！","Hm~, karena kondisinya tidak buruk sepertinya tidak apa-apa, tapi
+yah untuk jaga-jaga aku terima!"
+0000000000000,プロデューサー,（気休めにはなったかな）,(Jadi penghiburan ya)
+4019001000120040,愛依,いやいや、さすがにうちもそこまではやんないよ？,"Tidak tidak, aku juga tidak akan sejauh itu lho?"
+0000000000000,プロデューサー,（悪い勘繰りをしてしまった）,(Aku curiga buruk ya)
+info,produce_communication_cheers/401900100012.json,,
+Translator,Batsu,,

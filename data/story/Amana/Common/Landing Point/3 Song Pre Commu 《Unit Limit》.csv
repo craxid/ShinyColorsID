@@ -1,0 +1,31 @@
+id,name,text,trans
+0000000000000,プロデューサー,３人とも、お疲れ様！,"Kalian bertiga, terima kasih atas kerja kerasnya!"
+0000000000000,プロデューサー,"はい、ドリンク
+それとタオル","Ini minuman.
+Dan handuk."
+5004004040001,一同,ありがとうございます……！,Terima kasih banyak……!
+0000000000000,プロデューサー,"ライブももう終盤だな
+すごくいいライブで、楽しませてもらってるよ","Live juga sudah memasuki bagian akhir.
+Live yang sangat bagus, aku menikmatinya."
+5004004040010,千雪,"わぁ……！
+そんな……ありがとうございます","Wah……!
+Tidak begitu…… terima kasih banyak."
+5004004040020,千雪,"だけど──
+私たち、まだまだなんです……！","Tapi──
+kami masih belum cukup……!"
+0000000000000,プロデューサー,え……？,Eh...?
+5004004040030,甘奈,"そうそうっ
+甘奈たち、まだ『やりきった』って気持ちじゃないもんっ！","Betul, betul!
+Kami belum merasa “sudah melakukan semuanya”!"
+5004004040040,甜花,"うん……！
+甜花も……まだ、できるよ……！","Iya……!
+Tenka juga…… masih bisa……!"
+0000000000000,プロデューサー,みんな──,Kalian semua──
+5004004040050,千雪,"──だから、プロデューサーさん
+この後のライブも、楽しみにしていてください……！","──Jadi, Produser-san,
+nantikan juga live setelah ini……!"
+0000000000000,プロデューサー,"──ははっ
+ああ、楽しみにしてるよ！","──Haha.
+Iya, aku menantikannya!"
+info,produce_events/500400404.json,,
+Translator,kotonekotoP,,

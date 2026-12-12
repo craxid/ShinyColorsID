@@ -1,0 +1,116 @@
+id,name,text,trans
+2016010040010,千雪,えーと──,Ehm──
+2016010040020,千雪,"『明日、朝10ですよね
+いつものスタジオ直行します』","'Besok jam 10 pagi, ya?\nSaya akan langsung ke studio seperti biasa.'"
+2016010040030,千雪,──送信,──Kirim.
+2016010040040,千雪,"……あ
+既読",...Ah.\nSudah dibaca.
+2016010040050,千雪,"早いなぁ、プロデューサーさん
+──えい","Cepat sekali, Produser-san.\n──Hup."
+2016010040060,千雪,『♪』,'♪'
+2016010040070,千雪,"ふふっ、気合い入ってますよー
+私","Fufu, saya sedang bersemangat, lho.\nSaya ini."
+2016010040080,千雪,"──プロデューサーさん、
+お忙しいのかな……","──Produser-san,\napakah sedang sibuk..."
+2016010040090,千雪,いつもはすぐに……,Biasanya langsung...
+0000000000000,プロデューサー,"──あっ、触っちゃったけど……
+今のメッセか？","──Ah, aku menyentuhnya, tapi...\nIni pesan yang barusan?"
+0000000000000,プロデューサー,"誰だろう
+千雪ってことないよな……？","Siapa, ya?\nJangan-jangan Chiyuki...?"
+0000000000000,プロデューサー,"……
+まだちょっとかかるからなぁ……",...\nMasih agak lama...
+select,,"ちょっと
+停めるか……","Berhenti\nsebentar, ya...?"
+select,,"待ってて
+くれよ……",Tunggu\nsebentar ya...
+select,,──そういえば……,──Ngomong-ngomong...
+0000000000000,プロデューサー,高速降りるまでは、待っててくれよ……,"Tunggu sampai aku keluar dari jalan tol, ya..."
+0000000000000,プロデューサー,"──あ、やっぱり千雪だ
+ええと……『うん　朝10　頼むな！』","──Ah, benar Chiyuki.\nEhm... 'Iya, jam 10 pagi. Tolong ya!'"
+0000000000000,プロデューサー,"『すまん　運転中で』
+──送信","'Maaf, aku sedang menyetir.'\n──Kirim."
+0000000000000,プロデューサー,あ、それから……,"Ah, lalu ini juga..."
+0000000000000,プロデューサー,『♪』,'♪'
+2016010040100,千雪,あ……,Ah...
+2016010040110,千雪,ふふっ、プロデューサーさん……！,"Fufu, Produser-san...!"
+2016010040120,千雪,"──……
+気を遣ってもらっちゃったなぁ",──...\nKamu sudah perhatian pada saya.
+0000000000000,プロデューサー,"──千雪、お疲れ
+今日は気合い入ってたな！","──Chiyuki, kerja bagus.\nHari ini kamu bersemangat sekali!"
+2016010040130,千雪,は、はい……！,B-baik...!
+2016010040140,千雪,"──ふふっ
+伝わったんだったら、よかったです……！","──Fufu.\nKalau semangat saya tersampaikan, saya senang...!"
+0000000000000,プロデューサー,……？,...?
+2016010040150,千雪,"気合いは、メッセで伝えるんじゃなくて
+現場で伝えなきゃって……思って","Saya berpikir, semangat itu harus disampaikan\ndi lokasi, bukan lewat pesan..."
+2016010040160,千雪,"昨日、運転中でいらっしゃったのに
+失礼しました","Kemarin saya mengirim pesan saat kamu sedang menyetir,\nmaaf ya."
+0000000000000,プロデューサー,"あぁ、そのことか
+俺こそ、すぐ返せずにごめんな","Ah, soal itu.\nAku yang minta maaf karena tidak bisa langsung membalas."
+2016010040170,千雪,"そんなの当然です……！
+私が、頼りすぎで……",Tentu saja kamu tidak bisa...!\nSaya yang terlalu bergantung...
+0000000000000,プロデューサー,"頼ってもらえなきゃ、
+俺がいる意味ないだろ？","Kalau kamu tidak bergantung padaku,\nuntuk apa aku ada, kan?"
+2016010040180,千雪,"……
+プロデューサーさん……",...\nProduser-san...
+2016010040190,千雪,"──思いっきりお仕事でお返ししますね……
+プロデューサーさん……！",──Saya akan membalasnya dengan bekerja sekuat tenaga...\nProduser-san...!
+0000000000000,プロデューサー,"──あれっ、通行止めか！？
+こんなんじゃ先方にも遅刻しちゃうぞ……","──Eh, jalannya ditutup!?\nKalau begini aku bisa terlambat ke tempat tujuan..."
+0000000000000,プロデューサー,"──はぁ……
+ぎりセーフか……！",──Hah...\nNyaris saja...!
+0000000000000,プロデューサー,"えーと、メッセ……
+あっ、やっぱり千雪だ……","Ehm, pesannya...\nAh, benar dari Chiyuki..."
+0000000000000,プロデューサー,『そう　朝10　返信遅れてごめんな！』,"'Iya, jam 10 pagi. Maaf balasnya terlambat!'"
+2016010040200,千雪,……あ,...Ah.
+2016010040210,千雪,ふふ、いいえ……,"Fufu, tidak apa-apa..."
+0000000000000,プロデューサー,──ええと,──Ehm.
+0000000000000,プロデューサー,"もう少し具体的なスケジュールって出ますか？
+そのあたり集中しそうでして……",Apakah jadwal yang lebih rinci bisa dikeluarkan?\nSepertinya sekitar waktu itu akan padat...
+2016010040220,千雪,そうだぞ、私,"Benar juga, saya ini."
+2016010040230,千雪,"プロデューサーさん
+あんなに忙しいんだから……","Produser-san\nsesibuk itu, soalnya..."
+2016010040240,千雪,手の離せない時だって、あるんだぞ,Pasti ada saatnya kamu tidak bisa lepas dari pekerjaan.
+0000000000000,プロデューサー,いえ、出せたらでいいんです,"Tidak, kalau bisa dikeluarkan saja sudah cukup."
+0000000000000,プロデューサー,"はは
+わりと、頑張り過ぎちゃうので──",Haha.\nYang biasanya berusaha terlalu keras itu──
+0000000000000,プロデューサー,桑山は,Kuwayama.
+2016010040250,千雪,"──ふふっ……
+頑張らなきゃ",──Fufu...\nSaya harus berusaha.
+0000000000000,プロデューサー,"ベストなタイミングで
+現場に入ってもらいたいんですよ",Saya ingin dia masuk ke lokasi\npada waktu yang paling tepat.
+2016010040260,千雪,"私のこと、
+ちゃんと見ていてくださるんだもん……",Kamu selalu memperhatikan saya\ndengan benar...
+0000000000000,プロデューサー,"明日、朝10って伝えてるよな……？
+──あー……いかん、気になる……","Besok jam 10 pagi, sudah kusampaikan, kan...?\n──Ah... tidak, aku jadi kepikiran..."
+2016010040270,千雪,"……！
+あれ、プロデューサーさん……","...!\nEh, Produser-san..."
+2016010040280,千雪,──はい、桑山です,"──Ya, Kuwayama di sini."
+0000000000000,プロデューサー,"『あ、千雪
+すまん、今大丈夫か？』","'Ah, Chiyuki.\nMaaf, sekarang kamu bisa bicara?'"
+2016010040290,千雪,は、はい……！,B-bisa...!
+0000000000000,プロデューサー,"『急に悪いな。明日のことなんだけど、
+朝10いつものスタジオって、俺伝えてたか……？』","'Maaf mendadak. Soal besok,\njam 10 pagi di studio seperti biasa, sudah kusampaikan belum...?'"
+2016010040300,千雪,"……
+プロデューサーさん……？",...\nProduser-san...?
+2016010040310,千雪,"──ふふっ、はい
+さっきその確認でメッセしたんですけど……","──Fufu, sudah.\nTadi saya mengirim pesan untuk memastikan itu, tapi..."
+0000000000000,プロデューサー,"『──ああー！　そうなのか！
+あれ、やっぱり千雪だったかぁ！』",'──Ah! Begitu ya!\nTernyata memang dari Chiyuki!'
+2016010040320,千雪,……？,...?
+0000000000000,プロデューサー,"『いや、すまん。運転中だったんだ
+着信でつい触って……』","'Tidak, maaf. Aku sedang menyetir,\nwaktu ada pesan masuk aku tidak sengaja menyentuhnya...'"
+2016010040330,千雪,ああ、そうなんですね……？,"Ah, begitu ya...?"
+0000000000000,プロデューサー,"『うん。なんとなく千雪かなって思ったら、
+明日の時間変更のこと、伝えたかどうか心配になってさ』","'Iya. Entah kenapa aku merasa itu dari Chiyuki, lalu aku khawatir\napakah perubahan jam besok sudah kusampaikan atau belum.'"
+0000000000000,プロデューサー,『すまん……！』,'Maaf...!'
+2016010040340,千雪,"いえ、謝られることなんて……！
+明日のことは、ちゃんとうかがってます","Tidak, tidak ada yang perlu dimaafkan...!\nSoal besok, saya sudah mendengarnya dengan jelas."
+2016010040350,千雪,"──ふふっ、でも
+おんなじこと、気になってたんですね","──Fufu, tapi\nkita kepikiran hal yang sama, ya."
+0000000000000,プロデューサー,『うん、そうだな……ははっ』,"'Iya, benar... Haha.'"
+2016010040360,千雪,やっぱり……,Ternyata memang...
+0000000000000,プロデューサー,『ん？』,'Hm?'
+2016010040370,千雪,プロデューサーさんだなぁ……,Produser-san sekali...
+info,produce_events/201601004.json,,
+Translator,cloverbunz,,

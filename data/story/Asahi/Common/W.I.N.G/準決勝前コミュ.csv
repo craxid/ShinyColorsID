@@ -1,0 +1,18 @@
+id,name,text,trans
+0000000000000,プロデューサー,"あさひ、いよいよ『W.I.N.G.』の舞台だ
+準備はいいか？","Asahi, akhirnya panggung ‘W.I.N.G.’ ya.
+Persiapannya sudah siap?"
+6017001010010,あさひ,もう出ていいんすか！　じゃあ行ってくるっす！,Aku sudah boleh keluar ya! Kalau gitu aku pergi ya!
+0000000000000,プロデューサー,待て待て！　出番はもう少し後だから……,"Tunggu, tunggu! Giliranmu masih sedikit lagi soalnya……"
+0000000000000,プロデューサー,まぁ、でもその調子なら何も心配はいらないな,"Yah, tapi kalau semangatmu gitu aku nggak perlu khawatir ya"
+6017001010020,あさひ,待ちきれないっすよ～、早く出番来ないっすか～？,"Aku nggak sabar lho~, giliranku nggak cepat datang ya~?"
+6017001010030,あさひ,"最高の舞台で、最高のパフォーマンス……
+あ～！　ワクワクするっす～","Di panggung terbaik, penampilan terbaik……
+Ah~! Aku deg-degan~"
+0000000000000,プロデューサー,そのワクワク、俺にも伝わってくるぞ,Deg-degan itu tersampaikan ke aku juga lho
+0000000000000,プロデューサー,"よし……そろそろいいぞ！
+ファンにもその感情、伝えてこい！","Oke…… Sebentar lagi boleh lho!
+Sampaikan perasaan itu ke penggemar juga ya!"
+6017001010040,あさひ,はいっす！,Siap!
+info,produce_events/601700101.json,,
+Translator,Autumn Cloud,,

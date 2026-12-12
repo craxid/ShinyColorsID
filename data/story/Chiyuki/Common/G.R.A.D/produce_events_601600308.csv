@@ -1,0 +1,37 @@
+id,name,text,trans
+6016003080001,千雪＆プロデューサー,イエーイ……！,Yay......!
+0000000000000,プロデューサー,"おかえり、千雪
+お疲れ様！","Selamat datang, Chiyuki
+Kerja bagus!"
+6016003080010,千雪,"──ふふふふっ
+プロデューサーさん","──Fufufufu
+Produser-san"
+6016003080011,千雪＆プロデューサー,イエーイ……！,Yay......!
+0000000000000,プロデューサー,"あははっ
+なんだなんだ！","Ahaha
+Ada apa ada apa!"
+6016003080020,千雪,"ふふっ、すみません……！
+なんだろう────","Fufu, maaf......!
+Apa ya────"
+6016003080030,千雪,────なんだか、全部吹き飛んじゃって……！,────Rasanya semuanya hilang......!
+6016003080040,千雪,"私、勝って嬉しいみたいです
+今、嬉しくって、楽しくって────","Saya sepertinya senang menang
+Sekarang senang dan menyenangkan────"
+6016003080050,千雪,アイドルの自分が、好きみたいで,Sepertinya suka diri idol
+6016003080060,千雪,"落ちたって受かったって、
+『千雪は千雪』ですから","Gagal atau lulus
+『Chiyuki adalah Chiyuki』"
+6016003080070,千雪,"『ただの千雪』が…………
+アイドルの千雪に負けたみたいな気がして","『Chiyuki biasa』............
+rasanya kalah dari Chiyuki idol"
+0000000000000,プロデューサー,……そうか,......Begitu ya
+0000000000000,プロデューサー,"俺も、嬉しい
+楽しい────！","Aku juga senang
+Menyenangkan────!"
+6016003080080,千雪,プロデューサーさん……,Produser-san......
+0000000000000,プロデューサー,"千雪のおかげだ
+『桑山千雪』の────","Berkat Chiyuki
+『Kuwayama Chiyuki』────"
+0000000000000,プロデューサー,な？,Ya?
+info,produce_events/601600308.json,,
+Translator,cloverbunz,,

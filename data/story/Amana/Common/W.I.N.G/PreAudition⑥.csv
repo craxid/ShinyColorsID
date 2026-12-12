@@ -1,0 +1,24 @@
+id,name,text,trans
+4014001000230010,甘奈,ファンのみんなのためにも負けられないな……,Demi para penggemar juga aku tidak boleh kalah……
+0000000000000,プロデューサー,"（いつもより少し力んでいるようだな……
+よし、ここは……）","(Kelihatannya dia lebih tegang dari biasanya……
+Baik, di sini……)"
+select,,これを見てくれ,Lihat ini.
+select,,"その気持ちがあれば
+大丈夫だ！","Kalau punya perasaan itu,
+tidak apa-apa!"
+select,,少し力を抜こう！,Ayo sedikit santai!
+4014001000230020,甘奈,"あ、最初にもらったファンレター。懐かしいな……
+……よし！　プロデューサーさん、行ってくるね！","Ah, surat penggemar yang pertama kuterima. Nostalgia……
+……Baik! Produser-san, aku pergi dulu!"
+0000000000000,プロデューサー,（甘奈の緊張が闘志になったようだ）,(Kegugupan Amana kelihatannya jadi semangat juang.)
+4014001000230030,甘奈,"そうだよね！
+甘奈、ファンのみんなのためならがんばれるよ！","Betul juga!
+Amana bisa berusaha demi para penggemar!"
+0000000000000,プロデューサー,（少しは緊張がほぐせたようだ）,(Kegugupannya kelihatannya sedikit hilang.)
+4014001000230040,甘奈,"でも、勝ちたいって思うと力を抜きづらくって……
+うーん、どうしようかなぁ……","Tapi kalau berpikir ingin menang, sulit untuk santai……
+hmm, bagaimana, ya……"
+0000000000000,プロデューサー,（少しかける言葉を間違えてしまったみたいだ）,(Kelihatannya kata yang kusampaikan sedikit salah.)
+info,produce_communication_cheers/401400100023.json,,
+Translator,,,

@@ -1,0 +1,28 @@
+id,name,text,trans
+1017001001410010,あさひ,む～……！,Hmph……!
+0000000000000,プロデューサー,そんなにむくれてどうしたんだ？,Kamu cemberut gitu ada apa?
+1017001001410020,あさひ,さっき、廊下で跳んでたら冬優子ちゃんに怒られたっす～,"Barusan pas aku lompat di koridor, aku dimarahi Fuyuko-chan~"
+0000000000000,プロデューサー,（なるほど、それで）,"(Gitu ya, makanya)"
+select,,"ぶつかりそうに
+なったとか","Mungkin kamu hampir
+nabrak dia"
+select,,それはそうだろう,"Ya memang
+begitu kan"
+select,,"意味のないことは
+やめた方がいいぞ","Hal yang nggak ada
+artinya mending
+berhenti deh"
+1017001001410030,あさひ,"ちょうど冬優子ちゃんが階段から上がってきたとこ
+だったっすよ","Pas banget Fuyuko-chan baru naik dari tangga
+waktu itu"
+1017001001410040,あさひ,……でも確かにそれがなきゃ転ぶとこだったっすね,"……Tapi memang kalau nggak ada dia, aku bakal jatuh ya"
+0000000000000,,明日、お礼言うっす！,Besok aku bilang terima kasih deh!
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya seru juga)"
+1017001001410050,あさひ,プロデューサーさんもそう言うんすね……,Produser-san juga bilang gitu ya……
+1017001001410060,あさひ,でも、ふたりがそう言うなら止めとくっす,"Tapi kalau kalian berdua bilang gitu, aku berhenti deh"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan bisa ngobrol normal lah)"
+1017001001410070,あさひ,いや、意味はあるんすよ！,"Nggak, ada artinya kok!"
+1017001001410080,あさひ,いいことがあって、思わずジャンプしちゃったんす！,"Ada hal baik, jadi aku spontan lompat!"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… Aduh. Harusnya aku bilang hal lain……)
+info,produce_communications/101700100141.json,,
+Translator,Autumn Cloud,,

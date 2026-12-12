@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,"冬優子、おめでとう！
+『W.I.N.G.』に出場できるぞ！","Fuyuko, selamat!
+Kamu bisa ikut “W.I.N.G.”, lho!"
+7018001070010,冬優子,……そう、なんだ,"……Begitu, ya."
+7018001070020,冬優子,"……でも本番はこれからだし
+気を引き締めなくちゃね","……Tapi acara sebenarnya mulai sekarang,
+saya harus mengencangkan semangat."
+0000000000000,プロデューサー,"なんだ、冷静だな
+もしかして、あんまり嬉しくないのか？","Apa, kamu tenang, ya.
+Jangan-jangan kamu nggak begitu senang?"
+7018001070030,冬優子,"うっさい！
+……そういうこと言わないで","Berisik!
+……Jangan bilang begitu."
+7018001070040,冬優子,……ほんとは、飛び跳ねたいくらい嬉しいの,……Sebenarnya saya senang sampai ingin melompat.
+7018001070050,冬優子,"でも、喜ぶのは『W.I.N.G.』で優勝するまで
+とっとくことにしたの","Tapi saya memutuskan menyimpan rasa senang
+sampai menang di “W.I.N.G.”."
+7018001070060,冬優子,"だから、本当に喜ぶのは優勝した時だけ
+こんなところでなんか、喜んでやらないんだから","Makanya saya benar-benar senang hanya saat menang.
+Di tempat seperti ini saya nggak akan senang."
+0000000000000,プロデューサー,そうか、冬優子らしいな,"Begitu, seperti Fuyuko, ya."
+7018001070070,冬優子,……言っとくけど、あんたもだから,"……Saya bilang, kamu juga begitu."
+0000000000000,プロデューサー,え？,Eh?
+7018001070080,冬優子,"あんたも、この後『W.I.N.G.』で優勝して
+好きなだけ喜ばせてあげる","Kamu juga, setelah ini menang di “W.I.N.G.”
+dan saya buat senang sepuasnya."
+7018001070090,冬優子,"だから今、参加できるだけで
+みっともなく騒がないでよね","Makanya sekarang, hanya karena bisa ikut,
+jangan ribut memalukan, ya."
+0000000000000,プロデューサー,……ああ、わかったよ,"……Iya, aku paham."
+0000000000000,プロデューサー,"でも、
+あんまり気負いすぎないようにな","Tapi,
+jangan terlalu membebani diri."
+7018001070100,冬優子,"……今まで何も背負わないようにしてたんだもん
+こんくらい、軽いもんよ","……Selama ini saya berusaha nggak memikul apa pun.
+Sebesar ini ringan, kok."
+info,produce_events/701800107.json,,
+Translator,,,

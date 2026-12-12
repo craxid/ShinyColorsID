@@ -1,0 +1,126 @@
+id,name,text,trans
+0000000000000,プロデューサー,"（そういや、例の書類どこやったっけな
+この辺かな……）","(Ngomong-ngomong, dokumen itu kutaruh di mana ya?
+Di sekitar sini kah...)"
+0000000000000,プロデューサー,おわっ！,Wah!
+2014006020010,甘奈,"大丈夫！？
+なんかすごい音したけど──","Nggak apa-apa!?
+Tadi ada suara keras--"
+0000000000000,プロデューサー,ああ、大丈夫だ……心配してくれてありがとう,"Ya, nggak apa-apa... terima kasih sudah khawatir."
+2014006020020,甘奈,プロデューサーさんがケガしなくてよかった！,Syukurlah Produser-san nggak terluka!
+2014006020021,甘奈,あ……でもだいぶ紙が崩れちゃってるね……,Ah... tapi kertasnya banyak yang berantakan ya...
+0000000000000,プロデューサー,"ああ、すぐに片づけないと……
+えーっと、確かこれは……","Ya, harus segera dibereskan...
+Ehm, yang ini kalau nggak salah..."
+2014006020030,甘奈,"甘奈も手伝うね！
+この辺の紙はどうしたらいいかな？","Amana bantu juga ya!
+Kertas di sekitar sini harus diapakan?"
+0000000000000,プロデューサー,"ありがとう、それはもう使わない書類だから
+この辺に置いておいてくれるか？　後でまとめて捨てるよ","Terima kasih, itu dokumen yang sudah nggak dipakai,
+bisa taruh di sekitar sini? Nanti kubuang sekaligus."
+2014006020040,甘奈,うん！　わかった！,Ya! Paham!
+2014006020050,甘奈,"この辺のファイルは……
+日付順に並べとくね☆","Berkas di sekitar sini...
+kuurutkan berdasarkan tanggal ya☆"
+2014006020060,甘奈,後は……,Lalu...
+0000000000000,プロデューサー,"よし、まとまったな……
+甘奈、手伝ってくれてありがとう！　本当に助かったよ","Oke, sudah terkumpul...
+Amana, terima kasih sudah membantu! Benar-benar tertolong."
+2014006020070,甘奈,えへへ、どういたしまして☆,"Ehehe, sama-sama☆"
+2014006020080,甘奈,"ところで、プロデューサーさん
+片付けしている時に、他にも気になったところがあるんだ","Ngomong-ngomong, Produser-san,
+waktu beres-beres tadi ada hal lain yang menggangguku."
+0000000000000,プロデューサー,そうか、どの辺りだ？,"Begitu ya, bagian mana?"
+2014006020090,甘奈,あっちの方とか！　なんか散らかってない？,"Yang di sana itu! Kayaknya berantakan, kan?"
+0000000000000,プロデューサー,確かにそうだな……,Memang begitu ya...
+2014006020100,甘奈,"この際だし、一気にやっちゃお！
+『お片付け大作戦』だよ、プロデューサーさん☆","Mumpung begini, kita bereskan sekaligus yuk!
+Ini 'Operasi Besar Beres-beres', Produser-san☆"
+0000000000000,プロデューサー,でも、これ以上手伝わせるのも悪いし……,"Tapi, nggak enak kalau membuatmu membantu lebih dari ini..."
+2014006020110,甘奈,"いいの！　こういうのは
+ふたりでやった方がすぐできちゃうでしょ？","Nggak apa-apa! Yang seperti ini
+lebih cepat selesai kalau dikerjakan berdua, kan?"
+2014006020120,甘奈,それに、甘奈、整理整頓するの、結構好きなんだ☆,"Lagipula, Amana lumayan suka merapikan sesuatu☆"
+2014006020130,甘奈,"ねぇ、プロデューサーさーん！
+この空箱は取っとく？　どこかのお土産のみたいだけど","Hei, Produser-san!
+Kotak kosong ini disimpan? Kayaknya bekas oleh-oleh dari suatu tempat."
+0000000000000,プロデューサー,"小物入れに使えるかもと思って取っておいたが……
+結局は使わなかったし、捨てるか","Kupikir bisa dipakai untuk wadah barang kecil jadi kusimpan...
+Tapi akhirnya nggak kupakai, buang saja ya."
+2014006020140,甘奈,"オッケー！
+じゃあ、次は……っと","Oke!
+Kalau begitu, berikutnya..."
+2014006020150,甘奈,あれ？　これなんだろ？,Lho? Ini apa ya?
+select,,何かのメモだな……,Kayaknya memo sesuatu...
+select,,"オーディションの
+ポスターだな","Poster
+audisi ya."
+select,,"社長のインタビューが
+載った雑誌だ","Majalah yang memuat
+wawancara Presiden."
+0000000000000,プロデューサー,なんて書いてある？,Tertulis apa?
+2014006020160,甘奈,"『洗剤』と……
+『何か美味しそうなスイーツ』……？　だって","'Deterjen' dan...
+'sesuatu manis yang kelihatan enak'...? Katanya."
+0000000000000,プロデューサー,ああ、それ、俺の買い物のメモだ！,"Ah, itu memo belanjaku!"
+2014006020170,甘奈,えっへへ、なんか面白い組み合わせ☆,"Ehehe, kombinasi yang menarik☆"
+2014006020180,甘奈,洗剤は多分切れたから買わなきゃだったんだよね？,"Deterjennya mungkin habis jadi harus beli, kan?"
+2014006020190,甘奈,"でも、もう１つの……
+『何か美味しそうなスイーツ』ってかわいー感じ！","Tapi yang satunya...
+'sesuatu manis yang kelihatan enak' itu terasa lucu!"
+0000000000000,プロデューサー,はは、そうかな,"Haha, begitu ya?"
+0000000000000,プロデューサー,"確か、甘奈が美味しそうにプリンを食べてたのを見て
+俺も何か食べたくなったんだっけ","Kalau nggak salah, aku melihat Amana makan puding dengan lahap,
+lalu aku juga jadi ingin makan sesuatu."
+2014006020200,甘奈,え～、言ってくれれば分けてあげたのに～,"Eh~, padahal kalau bilang, kubagi lho~"
+0000000000000,プロデューサー,でも、甘奈の楽しみを邪魔したら悪いだろ？,"Tapi, nggak enak kalau mengganggu kesenangan Amana, kan?"
+2014006020210,甘奈,そんなことないんだけどな～,Nggak kok~
+2014006020220,甘奈,"じゃあ、もし今度同じようなことがあったら
+その時は分けてあげるっ☆","Kalau begitu, kalau lain kali hal yang sama terjadi,
+saat itu kubagi ya☆"
+2014006020230,甘奈,そうなんだ！　見てみてもいいかな？,Begitu ya! Boleh kulihat?
+0000000000000,プロデューサー,ああ、もちろん,"Ya, tentu."
+2014006020240,甘奈,わー、なつかしー！,"Wah, nostalgia~!"
+0000000000000,プロデューサー,"確かに懐かしく感じるな
+方々に貼りに行ったっけ","Memang terasa nostalgia ya.
+Dulu kutempel di berbagai tempat."
+2014006020250,甘奈,じゃあそのうちの１枚が、甘奈たちが見たやつだったんだ！,Kalau begitu salah satunya adalah yang kami lihat!
+2014006020260,甘奈,"甘奈、このポスターのお陰で
+オーディションのこと知ったんだよ☆","Berkat poster ini,
+Amana jadi tahu soal audisi☆"
+0000000000000,プロデューサー,これがきっかけだったのか,Itu awalnya ya.
+0000000000000,プロデューサー,"なら、このポスターに感謝しないとな
+甘奈みたいな素敵なアイドルに出会わせてくれたんだから","Kalau begitu, harus berterima kasih pada poster ini.
+Karena sudah mempertemukanku dengan idol seindah Amana."
+2014006020270,甘奈,それなら、甘奈もだよ！,"Kalau begitu, Amana juga!"
+2014006020280,甘奈,"ポスターさん！　甘奈とプロデューサーさんを
+出会わせてくれて、ありがと☆　えへへ","Poster-san! Terima kasih sudah mempertemukan
+Amana dan Produser-san☆ Ehehe"
+2014006020290,甘奈,"へ～。社長さん、インタビュー受けたことあるんだ
+どれどれ～……","Wah~. Presiden pernah diwawancarai ya.
+Coba lihat~..."
+2014006020300,甘奈,"『易きに甘んずることなかれ！
+常日頃、自分自身に厳しく言い聞かせ──』……","'Jangan puas dengan jalan yang mudah!
+Setiap hari, katakan dengan tegas pada diri sendiri--'..."
+2014006020310,甘奈,……なるほど～,...Begitu ya~
+2014006020320,甘奈,さっすが社長さん！　威厳のあるメッセージだったね！,Memang Presiden! Pesannya berwibawa ya!
+0000000000000,プロデューサー,"ああ、カッコいいよな
+俺もこんなことが言えるようになれるといいが","Ya, keren ya.
+Andai aku juga bisa mengatakan hal seperti itu."
+2014006020330,甘奈,"プロデューサーさんは、自分らしく答えた方が
+良さが出ると思うな～……","Produser-san kalau menjawab dengan caramu sendiri
+kayaknya sisi baikmu akan keluar~..."
+2014006020340,甘奈,"そうだ！　プロデューサーさんの記事ってある？
+甘奈、見てみたいな！","Oh iya! Ada artikel tentang Produser-san?
+Amana ingin melihatnya!"
+0000000000000,プロデューサー,俺の記事はないな,Artikel tentangku nggak ada.
+2014006020350,甘奈,"そうなんだ……でも、いつかインタビューされたら
+いいね☆","Begitu ya... tapi semoga suatu hari
+kamu diwawancarai ya☆"
+0000000000000,プロデューサー,"いや、俺のことはいいよ
+それよりも、甘奈の記事が増えるように頑張らないと","Nggak, soal aku nggak usah.
+Daripada itu, aku harus berusaha agar artikel tentang Amana bertambah."
+2014006020360,甘奈,そっか……そうだよね……ありがと！,Begitu ya... iya juga ya... terima kasih!
+2014006020370,甘奈,じゃあ、甘奈ももっと頑張っちゃうね！,"Kalau begitu, Amana juga akan berusaha lebih keras!"
+info,produce_events/201400602.json,,
+Translator,,,

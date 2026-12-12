@@ -1,0 +1,57 @@
+id,name,text,trans
+0000000000000,プロデューサー,……,......
+0000000000000,プロデューサー,！,!
+0000000000000,プロデューサー,またか……替え、取りに行くか,Lagi…… aku ambil pengganti.
+0000000000000,プロデューサー,……,......
+0000000000000,プロデューサー,おぉ、甘奈、おはよう,"Oh, Amana, selamat pagi."
+2014007110010,甘奈,おはよー、プロデューサーさん,"Selamat pagi, Produser-san."
+0000000000000,プロデューサー,……,......
+2014007110020,甘奈,？　どうしたの、プロデューサーさん、じーっと見て,"? Kenapa, Produser-san, menatapku lekat-lekat?"
+0000000000000,プロデューサー,あぁ……,Ah……
+0000000000000,プロデューサー,……いや、なんでもないよ,"……Tidak, bukan apa-apa."
+2014007110030,甘奈,そうなの……？,Begitu……?
+2014007110040,甘奈,……うーん……,……Hmm……
+2014007110050,甘奈,あ！　そっか！,Ah! Begitu!
+0000000000000,甘奈,……えへへ、今日は大丈夫だよ☆,"……Hehe, hari ini tidak apa-apa☆"
+2014007110060,甘奈,心配してくれてありがと！,Terima kasih sudah mengkhawatirkanku!
+2014007110070,甘奈,"そうだプロデューサーさん！
+最近甘いもの、足りてる？","Betul, Produser-san!
+Belakangan ini apa kamu cukup makanan manis?"
+0000000000000,プロデューサー,？　急にどうしたんだ？,? Kenapa tiba-tiba?
+2014007110080,甘奈,まぁまぁ、いいからいいから,"Yah, yah, tidak apa-apa, tidak apa-apa."
+0000000000000,プロデューサー,"……そうだな……そう言われると
+ちょっと足りてないな","……Begitu…… kalau dibilang begitu
+aku sedikit kurang."
+2014007110090,甘奈,"そんなプロデューサーさんに
+おすすめのお店があるよっ！","Untuk Produser-san seperti itu
+ada toko rekomendasi!"
+2014007110100,甘奈,"最近、近くにケーキ屋さんができたんだけどね
+めっちゃ美味しいお店なんだ～！","Belakangan ini di dekat sini ada toko kue,
+toko yang sangat enak!"
+2014007110110,甘奈,しかも……雨の日は全品半額になるんだよっ！,Lagipula…… di hari hujan semua barang jadi setengah harga!
+0000000000000,プロデューサー,お、じゃあ今日は……,"Oh, kalau begitu hari ini……"
+2014007110120,甘奈,そういうことっ！　だから、一緒に行かない？,Betul! Jadi maukah pergi bersama?
+0000000000000,プロデューサー,いいぞ、仕事の後でいいか,"Boleh, setelah pekerjaan tidak apa-apa?"
+2014007110130,甘奈,"やった！　甘奈もこれからレッスンだから
+終わったら、迎えに行くねっ","Hore! Amana juga setelah ini latihan,
+jadi setelah selesai aku akan menjemputmu."
+0000000000000,プロデューサー,ありがとう、楽しみにしてるよ,"Terima kasih, aku menantikannya."
+0000000000000,プロデューサー,おぉ、美味しいな！,"Oh, enak!"
+2014007110140,甘奈,ねー！　甘すぎないからどんどん食べられちゃう！,"Kan! Karena tidak terlalu manis, bisa terus dimakan!"
+2014007110150,甘奈,……。んー！　さいこー,……. Hmm! Terbaik.
+0000000000000,プロデューサー,"しかもこの値段だしな、思わずふたつ目とか
+頼んだりしちゃいそうだよ","Lagipula dengan harga ini, aku tanpa sadar mungkin
+memesan yang kedua."
+2014007110160,甘奈,雨の日、さまさまだよね☆,Hari hujan memang berkat☆
+2014007110170,甘奈,"このお店のおかげで雨音を聞くと
+うきうきするようになっちゃった","Berkat toko ini, saat mendengar suara hujan
+aku jadi bersemangat."
+0000000000000,プロデューサー,いいところが見つかってよかったな,Syukurlah kamu menemukan tempat bagus.
+2014007110180,甘奈,"うん！　一回濡れちゃったくらいで
+雨の日が嫌いになったらもったいないもん☆","Iya! Hanya karena sekali basah,
+kalau jadi benci hari hujan sayang☆"
+2014007110190,甘奈,同じ一日なら、せっかくだし楽しく過ごしたいよね,"Kalau hari yang sama, sekalian aku ingin melewatinya dengan menyenangkan."
+0000000000000,プロデューサー,甘奈らしい考え方だな,Cara berpikir khas Amana.
+2014007110200,甘奈,えへへ、わかってもらえて嬉しいな☆,"Hehe, aku senang kamu memahaminya☆"
+info,produce_events/201400711.json,,
+Translator,Yuzukicchi,,

@@ -1,0 +1,114 @@
+id,name,text,trans
+2016007040010,千雪,『湖に咲いた花が揺れる夜』,'Malam bunga yang mekar di danau bergoyang'
+2016007040020,千雪,『心の棘は時を刻む』,'Duri hati mengukir waktu'
+2016007040030,千雪,『神様も知らない　秘密の花園』,'Taman bunga rahasia yang bahkan Tuhan tidak tahu'
+2016007040040,千雪,『夜が明ける前に会いに来て──』,'Datanglah menemuiku sebelum fajar──'
+2016007040050,千雪,……ふふっ,……Fufu
+0000000000000,プロデューサー,"──おお
+お疲れ様、千雪","──Oh\nkerja bagus, Chiyuki"
+2016007040060,千雪,"あ、プロデューサーさん！
+お疲れ様です～！","Ah, Produser-san!\nTerima kasih atas kerja kerasnya~!"
+2016007040070,千雪,"見てくださいっ
+これ──",Lihat\nini──
+0000000000000,プロデューサー,"お……花束か
+どうしたんだ？",Oh…… buket ya\nAda apa?
+2016007040080,千雪,"はい……！
+さっきスタッフさんが渡してくださったんです",Iya……!\nTadi staf memberikannya
+2016007040090,千雪,"今回のミュージックビデオのテーマが
+『シークレットガーデン』だったから、って","karena tema video musik kali ini\n'Secret Garden', katanya"
+0000000000000,プロデューサー,"そうか
+よかったな、千雪","Begitu ya\nsyukurlah ya, Chiyuki"
+2016007040100,千雪,はいっ,Baik
+2016007040110,千雪,…………,…………
+0000000000000,プロデューサー,"？
+あれ、着替えに行かないのか？","?\nLho, tidak pergi ganti baju?"
+2016007040120,千雪,──あ、ええと……,"──Ah, ehm……"
+2016007040130,千雪,"……せっかくなので、このお花と一緒に
+記念撮影とか、できればなぁって……","……Mumpung ada, bersama bunga ini\nkalau bisa foto kenangan, begitu……"
+0000000000000,プロデューサー,……！,……!
+0000000000000,プロデューサー,"おお、そうかそうか……！
+確か、鞄の中にこないだのデジカメが──","Oh, begitu begitu……!\nSepertinya, di tas ada kamera digital tempo hari──"
+0000000000000,プロデューサー,……あったあった,……Ada ada
+0000000000000,プロデューサー,それじゃあ撮るぞ、千雪,"Kalau begitu kufoto ya, Chiyuki"
+2016007040140,千雪,……はーいっ,……Baik
+0000000000000,プロデューサー,"──うん、
+綺麗に撮れたよ","──Iya,\nterfoto indah lho"
+2016007040150,千雪,……ありがとうございます,……Terima kasih
+select,,……いい撮影だったよな,……Pemotretan yang bagus ya
+select,,なれたんじゃないか？,"Kamu sudah bisa\njadi itu, bukan?"
+select,,完成が楽しみだな,Aku menantikan\nselesainya ya
+2016007040160,千雪,"はい……！
+お芝居のパートもあったので、緊張しちゃいましたけど","Iya……!\nAda bagian akting juga, jadi saya gugup sih"
+2016007040170,千雪,"童話の世界に入れたみたいで
+素敵な体験でした……！",Seperti masuk dunia dongeng\npengalaman yang indah……!
+0000000000000,プロデューサー,"設定とか、台詞も
+３人で頑張って作ってたもんな",Pengaturan dan dialog juga\ndibuat bertiga dengan berusaha ya
+2016007040180,千雪,"そうなんです
+監督さん、色々と提案を受け入れてくださったので……",Betul\nSutradara menerima berbagai usulan……
+0000000000000,プロデューサー,……そういえば,……Ngomong-ngomong
+0000000000000,プロデューサー,"千雪の言ってた台詞──
+『湖に咲いた花が～』ってやつ",Dialog yang Chiyuki bilang──\n'bunga yang mekar di danau~' itu
+0000000000000,プロデューサー,あれは、何か意味を込めてたりするのか？,Apa ada makna yang dimasukkan?
+2016007040190,千雪,あぁ、それはですね──,"Ah, itu ya──"
+2016007040200,千雪,"それは…………
+……秘密です",Itu…………\n……rahasia
+0000000000000,プロデューサー,"ええっ
+……そうか……",Ee\n……Begitu ya……
+2016007040210,千雪,"や、やっぱり……
+恥ずかしいので……",Me-memang……\nmalu sih……
+2016007040220,千雪,"『神様も知らない』ということで……！
+……ふふ","'Bahkan Tuhan tidak tahu', jadi……!\n……Fufu"
+2016007040230,千雪,……？,……?
+0000000000000,プロデューサー,憧れの、物語のヒロインにさ,Heroine cerita yang diimpikan
+2016007040240,千雪,"あっ……ええと
+──だったら、いいなあ……！","Ah…… ehm\n──Kalau begitu, senang ya……!"
+2016007040250,千雪,"……そうだ
+私、着替えてきますね……！",……Iya\nsaya ganti baju dulu ya……!
+0000000000000,プロデューサー,"ああ
+お花、預かっとくよ",Iya\nBunganya kutitipkan ya
+2016007040260,千雪,"はい
+…………ありがとうございます",Baik\n…………Terima kasih
+0000000000000,プロデューサー,"いやいや、
+預かっておくくらいでそんな──","Tidak tidak,\nhanya menitipkan sampai begitu──"
+2016007040270,千雪,……そ、それだけじゃなくて……！,……Bu-bukan hanya itu……!
+2016007040280,千雪,"……私は、いつもプロデューサーさんの優しさに
+手を引かれている気がします",……Saya merasa selalu ditarik\noleh kebaikan Produser-san
+2016007040290,千雪,だから、その…………,"Karena itu, anu…………"
+0000000000000,プロデューサー,"……ならよかったよ、俺は、言うなれば──
+千雪にとっての魔法使いでいたいからさ","……Kalau begitu syukurlah, aku, istilahnya──\ningin jadi penyihir bagi Chiyuki"
+0000000000000,プロデューサー,"──なんて、おこがましいか
+すまん、変なこと言っちゃったな！　はは","──Eh, lancang ya\nmaaf, aku bilang hal aneh ya! Haha"
+2016007040300,千雪,"いえっ、そんなことないですよ……！
+…………そんなこと……","Tidak, bukan begitu lho……!\n…………Bukan begitu……"
+2016007040310,千雪,"……あ、私、今度こそ
+着替えてきますね……！","……Ah, saya kali ini benar-benar\nganti baju dulu ya……!"
+0000000000000,プロデューサー,"ああ
+お疲れ様、千雪","Iya\nkerja bagus, Chiyuki"
+0000000000000,プロデューサー,"ミュージックビデオ、
+３人とも頑張っていたからな","Video musik,\nkalian bertiga berusaha ya"
+2016007040320,千雪,はい……！,Iya……!
+2016007040330,千雪,"今回は、甘奈ちゃんと甜花ちゃんと
+アイディアを出し合ったので……","Kali ini, saya mengeluarkan ide\nbersama Amana-chan dan Tenka-chan……"
+2016007040340,千雪,"ふたりの知らなかったことも、
+ふたりから見た自分のことも知れて、楽しかったです","Hal yang tidak saya ketahui dari mereka berdua,\ndiri saya dilihat dari mereka juga saya ketahui, menyenangkan"
+0000000000000,プロデューサー,"そうか……
+それはよかった",Begitu ya……\nsyukurlah
+2016007040350,千雪,"はい♪
+また、こういうことができたらいいなって思います",Iya♪\nSaya berpikir ingin melakukan hal seperti ini lagi
+0000000000000,プロデューサー,ああ、そうだな,"Iya, betul ya"
+2016007040360,千雪,──あ、今度はお花畑での撮影もしてみたいですっ,"──Ah, berikutnya saya ingin pemotretan di ladang bunga"
+2016007040370,千雪,"それから、アルストロメリアで
+星降る夜のドライブとか","Lalu, berkendara malam berbintang\nbersama ALSTROEMERIA"
+2016007040380,千雪,"とびきり大人っぽいショーとか、
+今までとは違う方向性も……！","Pertunjukan sangat dewasa,\narah yang berbeda dari sebelumnya juga……!"
+0000000000000,プロデューサー,"おお……たくさんだな
+しっかり覚えておくよ……！",Oh…… banyak ya\nAkan kuingat baik-baik……!
+2016007040390,千雪,"……ふふ
+ありがとうございます",……Fufu\nterima kasih
+0000000000000,プロデューサー,けど、取り急ぎは──,"Tapi, yang mendesak──"
+0000000000000,プロデューサー,"完成版が上がってきたらさ
+甘奈と甜花と、４人で最初に観ようか","kalau versi selesai sudah datang\nbersama Amana dan Tenka, berempat ayo tonton pertama"
+2016007040400,千雪,"はいっ、
+もちろんです……！","Baik,\ntentu saja……!"
+info,produce_events/201600704.json,,
+Translator,cloverbunz,,

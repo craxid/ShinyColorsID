@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,なんか音がしてるな,"Ada suara, ya."
+1014001000510010,甘奈,"あ、甜花ちゃんからメッセ届いてる
+画像付きだー","Ah, ada pesan dari Tenka-chan.
+Ada gambarnya juga."
+1014001000510020,甘奈,"えへへ、
+相変わらずかわいーな～、甜花ちゃんは","Hehe,
+Tenka-chan tetap lucu seperti biasa."
+0000000000000,プロデューサー,（甘奈、嬉しそうだな……）,(Amana kelihatan senang……)
+select,,本当に仲がいいな,"Kalian benar-benar
+akrab, ya."
+select,,"甘奈の方が
+お姉さんみたいだ","Amana lebih
+seperti kakak."
+select,,"俺も仲のいい兄弟が
+欲しかった","Aku juga ingin punya
+saudara yang akrab."
+1014001000510030,甘奈,"当然だよー！
+甘奈、甜花ちゃんのことめっちゃ好きなんだ☆","Tentu saja!
+Amana suka banget sama Tenka-chan☆"
+1014001000510040,甘奈,"甜花ちゃんとメッセしてるだけでも元気になってくるよ
+どんな返事してくれるかなー？","Bertukar pesan dengan Tenka-chan saja sudah membuatku bersemangat.
+Balasannya akan seperti apa, ya?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1014001000510050,甘奈,たまに言われるかな、それ,Kadang aku dibilang begitu.
+1014001000510060,甘奈,"でも、甘奈はそう思ったことないよ
+甜花ちゃんのこと頼りにしてるもん","Tapi Amana tidak pernah merasa begitu.
+Soalnya aku mengandalkan Tenka-chan."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1014001000510070,甘奈,えへへー、うらやましい？,"Hehe, iri, ya?"
+1014001000510080,甘奈,でも、甜花ちゃんは甘奈だけのお姉ちゃんだからね！,Tapi Tenka-chan adalah kakak hanya untuk Amana!
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101400100051.json,,
+Translator,,,

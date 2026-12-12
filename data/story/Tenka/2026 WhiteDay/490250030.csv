@@ -1,0 +1,27 @@
+id,name,text,trans
+0000000000000,プロデューサー,ハッピーホワイトデー、甜花,"Selamat White Day, Tenka."
+4902500300010,甜花,"デビ太郎だ……！
+これ、作ったの……プロデューサーさん……？","Debitaro...!
+Ini kamu yang membuat... Produser-san...?"
+0000000000000,プロデューサー,"ああ、そんなに凝ったものじゃないけどな
+ケーキキットのアレンジだし","Ya, bukan yang terlalu rumit sih.
+Ini modifikasi set kue."
+4902500300020,甜花,でも、ちゃんとデビ太郎……,Tapi benar-benar Debitaro...
+0000000000000,プロデューサー,"まだまだ。イチゴとか用意してあるから
+好きなだけデコレーションしていいよ","Masih belum. Aku menyiapkan stroberi dan sebagainya,
+jadi hias sepuasmu boleh lho."
+4902500300030,甜花,"え……！
+これ全部、いいの……？","Eh...!
+Semua ini boleh...?"
+0000000000000,プロデューサー,どうぞ、好きなだけ,"Silakan, sepuasmu."
+4902500300040,甜花,"にへへ……
+プロデューサーさんも、手伝って……","Nihehe...
+Produser-san juga bantu..."
+0000000000000,プロデューサー,"いいぞ
+じゃあ俺はデビ太郎の角から──……","Boleh.
+Kalau begitu aku dari tanduk Debitaro--..."
+4902500300050,甜花,"（愛情度……
+やっぱ、足りてた……かも……）","(Tingkat kasih sayangnya...
+memang sudah cukup... mungkin...)"
+info,special_communications/490250030.json,,
+Translator,,,

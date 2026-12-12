@@ -1,0 +1,35 @@
+id,name,text,trans
+6017003020010,あさひ,勝ったっす勝ったっす～！,"Aku menang, aku menang~!"
+0000000000000,プロデューサー,"──お、おう……！
+やったな、あさひ……！","──O-oh……!
+Berhasil ya, Asahi……!"
+6017003020020,あさひ,"あはは～、いっぱい練習したっすから
+次は優勝っすね～！","Ahaha~, soalnya aku latihan banyak,
+berikutnya juara ya~!"
+0000000000000,プロデューサー,"……っ、あさひ
+確かに、予選はいい出来で終えられたけど────","……! Asahi.
+Memang kualifikasinya selesai dengan hasil bagus sih, tapi────"
+6017003020030,あさひ,"わたしが楽しみにしてること、
+全部やな感じにするっす","Semua hal yang aku nantikan,
+kamu bikin terasa nggak enak semua"
+6017003020040,あさひ,それはプロデューサーさんのやりたいことじゃないんすか？,Itu yang Produser-san mau lakukan ya?
+0000000000000,プロデューサー,"──────
+────そうだな、あさひ","──────
+────Iya ya, Asahi"
+0000000000000,プロデューサー,"（……あさひにとって、どうすることがいいことなのか
+ちゃんと考えなきゃいけない……）","(……Aku harus mikir baik-baik apa yang baik
+buat Asahi……)"
+0000000000000,プロデューサー,"うん
+優勝目指して、明日からまた頑張ろう！","Iya.
+Ayo incar juara dan mulai besok semangat lagi!"
+6017003020050,あさひ,はいっす～,Siap~
+0000000000000,プロデューサー,"それからもうひとつ
+──俺も出前、見学させてくれ","Terus satu lagi.
+──Aku juga biarin lihat antar pesanannya ya"
+6017003020060,あさひ,……えっ？,……Eh?
+0000000000000,プロデューサー,"俺もしっかり付き合わせてくれ
+一緒にやりたいって、師匠に頼んでみるよ","Biarin aku ikut dengan benar juga.
+Aku bakal minta ke gurumu biar bisa ikut bareng"
+6017003020070,あさひ,ほんとっすか～～～～！？,Serius~~~!?
+info,produce_events/601700302.json,,
+Translator,Dee,,

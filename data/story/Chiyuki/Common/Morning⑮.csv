@@ -1,0 +1,40 @@
+id,name,text,trans
+1016001001510010,千雪,"プロデューサーさん、ご相談したいことがあって……
+こういった器具って、なにを買ったらいいんでしょうか？","Produser-san, ada yang ingin saya konsultasikan......
+Alat seperti ini sebaiknya membeli apa?"
+0000000000000,プロデューサー,これは……トレーニング用品のカタログか？,Ini...... katalog perlengkapan latihan?
+1016001001510020,千雪,"はい。アイドルのレッスン以外にも
+自宅でもっと気軽に運動したいと思ってて……","Ya. Selain latihan idol
+saya ingin berolahraga lebih santai di rumah......"
+0000000000000,プロデューサー,（千雪は健康に気を使っているみたいだな）,(Chiyuki sepertinya memperhatikan kesehatan ya)
+select,,一緒に調べてみるか,"Mau coba cari
+bersama?"
+select,,"トレーナーの人に
+聞いてみるか","Coba tanya
+pelatih?"
+select,,"まずはレッスン
+だけに集中しよう","Pertama fokus
+latihan saja yuk"
+1016001001510030,千雪,"わぁ、ありがとうございます！
+こういうの、詳しくなくって……","Waa, terima kasih!
+Saya tidak paham hal seperti ini......"
+1016001001510040,千雪,"もしよかったら、
+お店にも一緒に行ってみませんか？","Kalau mau
+mau pergi ke toko bersama juga?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa mengobrol dengan menyenangkan)"
+1016001001510050,千雪,"本当ですか……！
+ありがとうございます！","Benarkah......!
+Terima kasih banyak!"
+1016001001510060,千雪,"プロの方のお話でしたら
+とっても参考になりますもんね","Kalau cerita profesional
+sangat jadi referensi ya"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, bisa mengobrol biasa ya)"
+1016001001510070,千雪,"あ……確かに
+そのほうがいいかもしれませんね……","Ah...... memang
+mungkin lebih baik begitu ya......"
+1016001001510080,千雪,"無理にやって、身体を壊したりしちゃったら
+ご迷惑になりますし……","Kalau memaksakan dan merusak tubuh
+akan merepotkan......"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh...... gawat. Seharusnya mengatakan hal lain......)
+info,produce_communications/101600100151.json,,
+Translator,Edits - Tuna/Doodle,,

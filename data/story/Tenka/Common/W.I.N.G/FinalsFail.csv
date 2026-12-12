@@ -1,0 +1,27 @@
+id,name,text,trans
+6015001020010,甜花,"ま、負けちゃった……
+ごめんなさい……プロデューサーさん……","Te-Tenka kalah...
+maaf... Produser-san..."
+6015001020020,甜花,"や……やっぱり甜花には……
+無理だったのかな……","Te-Tenka memang...
+tidak bisa, ya..."
+0000000000000,プロデューサー,"そんなことはないよ
+甜花は立派にパフォーマンスしてた","Tidak begitu, kok.
+Kamu tampil dengan hebat, Tenka."
+0000000000000,プロデューサー,"ただ今回は、相手に運が味方したんだろう
+甜花はよく頑張ってたよ","Hanya saja kali ini keberuntungan berpihak ke lawan, ya.
+Kamu sudah berjuang dengan baik, Tenka."
+6015001020030,甜花,頑張った、けど……負けてる……,"Tenka sudah berjuang, tapi... kalah..."
+6015001020040,甜花,応援してくれたみんな……ガッカリ、してないかな……,"Apa semua orang yang mendukung Tenka kecewa, ya..."
+0000000000000,プロデューサー,"ガッカリする人なんていないさ
+ファンのみんなも、甜花が頑張ったのはわかってるから","Tidak ada orang yang kecewa, kok.
+Semua penggemar juga tahu kamu sudah berjuang, Tenka."
+6015001020050,甜花,"そうだと……いいけど……
+でも、もう終わっちゃったし……","Kalau begitu syukurlah, sih...
+tapi sudah selesai juga..."
+0000000000000,プロデューサー,"……あまり考えすぎるな
+とにかく、事務所に戻って一度落ち着こう","...Jangan terlalu dipikirkan.
+Pokoknya ayo kembali ke kantor dan tenang dulu."
+6015001020060,甜花,うん……,Iya...
+info,produce_events/601500102.json,,
+Translator,,,

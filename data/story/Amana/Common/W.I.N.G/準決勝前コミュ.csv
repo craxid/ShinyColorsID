@@ -1,0 +1,23 @@
+id,name,text,trans
+0000000000000,プロデューサー,もうすぐ出番だな。甘奈、緊張してないか？,"Sebentar lagi giliranmu. Amana, apa kamu gugup?"
+6014001010010,甘奈,大丈夫大丈夫……,"Tidak apa-apa, tidak apa-apa……"
+6014001010020,甘奈,あっ！,Ah!
+6014001010030,甘奈,"ごめん！　プロデューサーさん……
+お水、こぼしちゃった","Maaf! Produser-san……
+aku menumpahkan air."
+0000000000000,プロデューサー,……やっぱり緊張してるみたいだな,……Ternyata kamu gugup.
+6014001010040,甘奈,"え、えへへー……バレちゃったかー
+しょーじき言うと、ちょっとだけ緊張してるんだ","Eh, hehe…… ketahuan, ya.
+Jujur saja, aku sedikit gugup."
+0000000000000,プロデューサー,"大丈夫だ、自分を信じよう
+今の甘奈ならきっと行けるさ","Tidak apa-apa, ayo percaya pada diri sendiri.
+Amana sekarang pasti bisa."
+6014001010050,甘奈,"プロデューサーさん……ありがと
+甘奈、自分を信じてみる","Produser-san…… terima kasih.
+Amana akan mencoba percaya pada diri sendiri."
+6014001010060,甘奈,"それじゃあプロデューサーさん
+甘奈、行ってくるね！","Kalau begitu, Produser-san.
+Amana pergi dulu!"
+0000000000000,プロデューサー,ああ！　行ってこい！,Iya! Pergilah!
+info,produce_events/601400101.json,,
+Translator,Pluie,,

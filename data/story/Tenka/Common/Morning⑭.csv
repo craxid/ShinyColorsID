@@ -1,0 +1,37 @@
+id,name,text,trans
+1015001001410010,甜花,"プロデューサーさん……
+甜花、どうかな？","Produser-san...
+Menurutmu Tenka bagaimana?"
+0000000000000,プロデューサー,どうって……何がだ？,Bagaimana... apanya?
+1015001001410020,甜花,"なーちゃんに……前よりも
+元気だねって……言われたんだ……","Naa-chan bilang...
+Tenka lebih ceria... dari sebelumnya..."
+0000000000000,プロデューサー,"そういうことか
+そうだな、今の甜花は……","Oh, itu maksudmu.
+Begitu, ya, Tenka yang sekarang..."
+select,,自信がついたからかな,Mungkin karena sudah lebih percaya diri
+select,,見違えるようだよ,"Kamu terlihat sangat berbeda, lho"
+select,,前から元気だったぞ,"Dari dulu kamu sudah ceria, kok"
+1015001001410030,甜花,"自信……そういえば、前より……
+ひとりで、いろいろできる……気がする……","Percaya diri... kalau dipikir-pikir, sekarang Tenka merasa...
+bisa melakukan banyak hal sendiri..."
+1015001001410040,甜花,"にへへ……プロデューサーさんも……なーちゃんも……
+甜花より、甜花のこと知ってるね……","Nihehe... Produser-san dan Naa-chan...
+lebih kenal Tenka daripada Tenka sendiri, ya..."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1015001001410050,甜花,"プロデューサーさんも、そう思う……？
+甜花、あんまり変わってない気がする……けど……","Produser-san juga berpikir begitu...?
+Tenka merasa tidak banyak berubah... tapi..."
+1015001001410060,甜花,"ふたりが、そう言ってくれるなら、そうなのかな……
+……ちょっと嬉しい、な……","Kalau kalian berdua bilang begitu, mungkin memang begitu, ya...
+...Tenka sedikit senang..."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan bisa ngobrol biasa.)"
+1015001001410070,甜花,"そうかな……？
+甜花……少しは変わったのかなって、思うけど……","Begitu, ya...?
+Tenka pikir... Tenka sudah sedikit berubah, sih..."
+1015001001410080,甜花,"プロデューサーさん……
+甜花、元気に見えない……？","Produser-san...
+Tenka tidak terlihat ceria...?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh... gawat. Harusnya aku bilang hal lain saja...)
+info,produce_communications/101500100141.json,,
+Translator,,,

@@ -1,0 +1,42 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,Begitu ya…… tidak bisa ikut ya.
+7901001080010,はづき,"……不参加って連絡が来たとき、
+聞き間違いかと思いました","……Saat kabar tidak ikut datang,
+saya kira salah dengar."
+7901001080020,はづき,"私には、どうして彼女が参加できないのか
+ちっともわかりません……！","Saya sama sekali tidak paham
+kenapa dia tidak bisa ikut……!"
+7902001080010,社長,"その気持ちはわかるが……これが結果なんだ
+受け入れるより他にあるまい","Perasaan itu saya paham, tapi…… ini hasilnya.
+Tidak ada pilihan selain menerimanya."
+7901001080030,はづき,"……私、きっとあの子のファンだったんですね
+だからこの結果が、悔しくてたまらないんです……","……Saya pasti penggemar anak itu ya.
+Karena itu hasil ini membuat saya sangat kesal……"
+0000000000000,プロデューサー,"俺もです。彼女のプロデューサーである俺自身が、
+誰よりも彼女のファンでしたから","Saya juga. Saya sendiri sebagai Produsernya,
+lebih dari siapa pun adalah penggemarnya."
+0000000000000,プロデューサー,"……社長
+俺、彼女に会いに行ってきます","……Presiden.
+Saya akan menemuinya."
+7902001080020,社長,ああ、そうするといい,"Iya, lakukan itu."
+0000000000000,プロデューサー,"あと一歩だったが
+『W.I.N.G.』には出場できなかった……","Tinggal selangkah lagi, tapi
+kita tidak bisa tampil di W.I.N.G.……"
+7019001080010,愛依,そっか……,Begitu ya……
+7019001080020,愛依,でもまぁ、うちら……やりきったよね！,"Tapi ya, kita…… sudah berjuang habis-habisan kan!"
+7019001080030,愛依,"やれることやって無理だったんなら
+しゃーないっしょ！　また頑張ってこー","Kalau sudah melakukan yang bisa dilakukan dan tetap nggak bisa,
+ya mau bagaimana lagi dong! Ayo berusaha lagi."
+0000000000000,プロデューサー,愛依……,Mei……
+0000000000000,プロデューサー,ああ、そうだな……！,"Iya, benar juga……!"
+7019001080040,愛依,"そうそう！
+うちとプロデューサーなら、今度こそいけるって♪","Iya iya!
+Kalau aku dan Produser, berikutnya pasti bisa♪"
+0000000000000,プロデューサー,"ははっ、ありがとう
+プロデューサーなのに、逆に励まされてしまったな","Haha, terima kasih.
+Padahal aku Produser, malah aku yang disemangati."
+7019001080050,愛依,"たまにはこーいうのも、悪くないっしょ？
+これからもヨロシクね！","Sesekali begini juga nggak buruk kan?
+Mohon bantuannya terus ya!"
+info,produce_events/701900108.json,,
+Translator,,,

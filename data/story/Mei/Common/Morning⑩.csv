@@ -1,0 +1,33 @@
+id,name,text,trans
+1019001001010010,愛依,"プロデューサーってさ～
+友達と電話すっときどんくらいする～？","Produser ya~
+kalau telepon dengan teman seberapa lama~?"
+0000000000000,プロデューサー,"考えたことなかったな……
+どうしてだ？","Tidak pernah kupikirkan ya……
+Kenapa?"
+1019001001010020,愛依,いやうちさ、ついつい長電話しちゃうんだよね～,"Tidak, aku tanpa sadar telepon lama lho~"
+0000000000000,プロデューサー,（気にしてるのか？）,(Dia memedulikannya?)
+select,,"仲が良くて
+いいじゃないか","Akrab itu
+bagus kan"
+select,,"メリハリを
+つければ大丈夫","Kalau beri batas tegas
+tidak apa-apa"
+select,,"時計を見ながら
+話そう","Ayo bicara sambil
+lihat jam"
+1019001001010030,愛依,あれ、そう思ってくれちゃう？,"Eh, kamu berpikir begitu?"
+1019001001010040,愛依,"でも確かに楽しいもんね～
+サンキュ！　気にすることなかったわ！","Tapi memang seru sih~
+Thank you! Tidak perlu dipedulikan!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa bicara menyenangkan ya)"
+1019001001010050,愛依,"電話すっときはガッツリしちゃって
+他のことすっときはしっかり！　みたいな？","Saat telepon lakukan habis-habisan
+dan saat lakukan hal lain dengan benar! Begitu?"
+1019001001010060,愛依,まぁ、そりゃそーだよね～,Yah memang begitu ya~
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, bisa bicara biasa ya)"
+1019001001010070,愛依,まぁ、ありっちゃありだよね～,Yah boleh sih boleh ya~
+1019001001010080,愛依,あ、でも話、集中できなくなっかも……,"Ah, tapi pembicaraan mungkin tidak bisa fokus……"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh……gawat. Seharusnya bilang hal lain ya……)
+info,produce_communications/101900100101.json,,
+Translator,Batsu,,

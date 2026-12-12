@@ -1,0 +1,27 @@
+id,name,text,trans
+6018001020010,冬優子,"はー……
+はー……","Hah……
+Hah……"
+0000000000000,プロデューサー,……冬優子、お疲れ様,"……Fuyuko, terima kasih atas kerja kerasnya."
+6018001020020,冬優子,"…………っ
+……あれだけ偉そうにしてこのザマ","…………!
+……Sudah sok hebat begitu, hasilnya begini."
+6018001020030,冬優子,"笑っていいわよ
+それとも、プロデュースを無駄にしたって怒る？","Tertawa saja boleh.
+Atau kamu marah karena produksinya sia-sia?"
+0000000000000,プロデューサー,"そんなこと、するわけないだろ
+冬優子は、本当に本当に、頑張った","Nggak mungkin aku melakukan hal seperti itu.
+Fuyuko benar-benar, benar-benar berusaha."
+6018001020040,冬優子,"やめてよ、そんな安い慰め
+頑張るなんて、誰でもできることじゃない","Berhenti, penghiburan murahan seperti itu.
+Berusaha itu hal yang bisa dilakukan siapa saja, kan?"
+0000000000000,プロデューサー,……そう思えるのが、冬優子のすごいところだよ,……Bisa berpikir begitu adalah hal hebat dari Fuyuko.
+0000000000000,プロデューサー,"本気を出してからの冬優子の努力は
+そこらの人が簡単に追いつけるものじゃない","Usaha Fuyuko setelah serius
+bukan hal yang mudah dikejar orang biasa."
+6018001020050,冬優子,……あんたに言われてもねー,"……Walau dibilang olehmu, ya."
+6018001020060,冬優子,"でも、その安い慰めが嬉しいんだから……
+……ふゆも、単純かもしんないわね","Tapi penghiburan murahan itu membuat saya senang……
+……Saya juga mungkin sederhana, ya."
+info,produce_events/601800102.json,,
+Translator,,,

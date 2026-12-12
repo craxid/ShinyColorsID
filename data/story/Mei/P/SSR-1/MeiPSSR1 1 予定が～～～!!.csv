@@ -1,0 +1,123 @@
+id,name,text,trans
+2019004010010,愛依,──よしっ……！,──Oke……!
+2019004010020,愛依,"うんうん……オッケー……！ 
+いいカンジなんじゃん！？","Iya iya…… oke……! 
+Terasa bagus nggak!?"
+2019004010030,愛依,"はー、なんとかできたかも……！
+これで明日は何も考えないで遊べるぞ～！","Hah, sepertinya berhasil……!
+Dengan ini besok bisa main tanpa mikir apa-apa~!"
+2019004010040,愛依,おっ！　メッセ、いいタイミング～！,"Oh! Pesan, waktunya pas~!"
+2019004010050,愛依,明日の待ち合わせ場所、決まった的なやつかな～？,Tempat ketemuan besok sudah ditentukan gitu ya~?
+0,プロデューサー,"愛依、レッスンお疲れ様
+ちょっと話が──","Mei, kerja bagus di pelajaran.
+Ada yang mau kubicarakan──"
+2019004010060,愛依,──あぁ～～……,──Ahh~~……
+0,プロデューサー,"……どうした
+レッスンで何かあったのか……？","……Ada apa?
+Ada sesuatu di pelajaran……?"
+2019004010070,愛依,あ、プロデューサー……！,"Ah, Produser……!"
+2019004010080,愛依,"んーん、そっちは全然！
+てかむしろ、ずっとできなかったとこ克服したし！","Nggak, yang itu sama sekali nggak!
+Malah bagian yang lama nggak bisa kulakukan sudah kuatasi!"
+0,プロデューサー,"おぉ！　すごいじゃないか
+日頃の努力の成果だな！","Oh! Hebat dong.
+Hasil usaha sehari-hari ya!"
+2019004010090,愛依,アッハハ～！　でしょでしょ～──,Ahaha~! Kan kan~──
+2019004010100,愛依,"──じゃないじゃない！！！
+ちょっとやらかしちゃってさ～……","──Bukan bukan!!!
+Aku sedikit bikin kacau~……"
+0,プロデューサー,……何があったんだ？,……Ada apa?
+2019004010110,愛依,"学校のみんなと遊ぶ予定だったんだけど
+別のグループの子たちとも約束してて～……","Aku ada rencana main bareng semua teman sekolah,
+tapi juga janji dengan anak kelompok lain~……"
+0,プロデューサー,ダブルブッキングってことか,Maksudnya bentrok jadwal ya.
+2019004010120,愛依,そうなんだ～……,Begitu~……
+2019004010130,愛依,"明日思いっきり遊ぶために
+レッスンも頑張ったのにな～……！","Padahal demi main sepuasnya besok
+aku berusaha di pelajaran juga~……!"
+2019004010140,愛依,は～マジやらかした……どうしよ……,Hah~ benar-benar kacau…… gimana nih……
+0,プロデューサー,……どちらかの予定をずらすことはできないのか？,……Salah satu rencananya tidak bisa digeser?
+2019004010150,愛依,"うーん……
+でも、それだとどっちかを優先することになんじゃん？","Hmm……
+Tapi kalau begitu artinya memprioritaskan salah satu kan?"
+2019004010160,愛依,"どっちかをヒイキしてるっぽくは 
+したくないってゆーか……","Aku nggak mau terlihat
+memihak salah satu gitu……"
+0,プロデューサー,"そうか
+愛依は友達みんなを大切にしてるんだな","Begitu ya.
+Kamu menghargai semua temanmu ya, Mei."
+2019004010170,愛依,そんなの、別に普通のことじゃない？,Hal seperti itu bukannya biasa?
+2019004010180,愛依,"てか、どっちかを選んだら
+うちが気になっちゃって楽しめなさそうってだけかも","Lagipula kalau memilih salah satu
+aku kepikiran dan sepertinya nggak bisa senang saja mungkin."
+0,プロデューサー,それなら──,Kalau begitu──
+select,,全部行くしかない！,Harus pergi semuanya!
+select,,"日にちを間違えてたり
+しないか？","Kamu tidak salah
+hari kan?"
+select,,"神頼みでも
+してみるか？","Mau coba
+minta tolong Tuhan?"
+0,プロデューサー,愛依！,Mei!
+2019004010190,愛依,えっ！　何なに……！？,Eh! Apa apa……!?
+0,プロデューサー,"愛依ならなんとかなる！
+全部行ける！　気合だ！","Kalau kamu pasti bisa, Mei!
+Pergi semuanya! Semangat!"
+2019004010200,愛依,えっ？　気合……？,Eh? Semangat……?
+2019004010210,愛依,……気合……,……Semangat……
+2019004010220,愛依,"……っ！　アハハハハ！
+気合か～！","……! Ahahaha!
+Semangat ya~!"
+2019004010230,愛依,よっし、ごちゃごちゃ考えんのや～めた！,"Oke, berhenti mikir berbelit-belit!"
+0,プロデューサー,その意気だ！,Semangat itu bagus!
+2019004010240,愛依,"元はと言えばうちが悪いんだし！
+全部行ってくるわ！","Awalnya aku yang salah!
+Aku pergi semuanya!"
+2019004010250,愛依,気合で！,Dengan semangat!
+0,プロデューサー,"焦ってる時って、見落としがあったりするし
+メッセージ、もう一回見てみたらどうだ？","Saat panik kadang ada yang terlewat.
+Coba lihat pesannya sekali lagi bagaimana?"
+2019004010260,愛依,え～……さすがにそれはないと思うけどな～,Eh~…… rasanya nggak mungkin sih~
+0,プロデューサー,まぁまぁ騙されたと思って,"Ya ya, anggap saja tertipu."
+2019004010270,愛依,"最初の約束が……日曜……
+だから明日っしょ～？","Janji pertama…… Minggu……
+Jadi besok kan~?"
+2019004010280,愛依,"もうひとつが～日……
+じゃなくて月……","Satu lagi~ hari……
+bukan, Senin……"
+2019004010290,愛依,……あ……,……Ah……
+2019004010300,愛依,アッハハ～……,Ahaha~……
+0,プロデューサー,よかったな,Syukurlah ya.
+2019004010310,愛依,"プロデューサー
+マジありがとね……！","Produser.
+Serius makasih ya……!"
+2019004010320,愛依,それで何か起きたらホントに神だよね～……,Kalau dengan itu sesuatu terjadi benar-benar Tuhan ya~……
+2019004010330,愛依,"ま、やるだけやってみる！ 
+プロデューサー、一緒に祈って！","Ya, kucoba saja! 
+Produser, berdoa bareng aku!"
+0,プロデューサー,おう！,Oke!
+2019004010340,愛依,…………,…………
+0,プロデューサー,……どうか愛依が助かりますように……,……Semoga Mei tertolong……
+2019004010350,愛依,……！,……!
+2019004010360,愛依,…………,…………
+2019004010370,愛依,……ありがとね、プロデューサー,"……Makasih ya, Produser."
+2019004010380,愛依,"けど、やっぱうち……ちゃんと謝って
+予定、両方ともずらしてもらうことにするわ！","Tapi ternyata aku…… akan minta maaf dengan benar
+dan meminta kedua rencana digeser!"
+2019004010390,愛依,"そのほうがどっちとも
+楽しく遊べる気がするし！","Begitu rasanya bisa main senang
+bareng keduanya!"
+0,プロデューサー,"……そうか
+確かに、そうかもな","……Begitu ya.
+Memang mungkin begitu."
+2019004010400,愛依,"そうそう！　でもそれだと
+明日の予定無くなっちゃうし──","Iya iya! Tapi kalau begitu
+rencana besok hilang──"
+2019004010410,愛依,"次の約束までに、もっとダンス完璧にしといて、
+何も考えないで遊べるようにしたいからさ！","Sampai janji berikutnya aku mau menyempurnakan tarianku lagi,
+supaya bisa main tanpa mikir apa-apa!"
+2019004010420,愛依,"……自主レッスン！
+付き合ってくんない？　プロデューサー！","……Pelajaran mandiri!
+Mau temani aku? Produser!"
+info,produce_events/201900401.json,,
+Translator,Batsu,,

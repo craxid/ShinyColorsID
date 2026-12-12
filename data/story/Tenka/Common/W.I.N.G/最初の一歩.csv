@@ -1,0 +1,131 @@
+id,name,text,trans
+1015001020010,甜花,"CD……あ、新しく出たので……
+買ってください……","CD... ah, baru keluar, jadi...
+tolong beli, ya..."
+1015001020020,甜花,あ……CD……,Ah... CD...
+1015001020030,甜花,はぁ……,Haa...
+0000000000000,プロデューサー,お疲れ様、甜花,"Terima kasih atas kerja kerasmu, Tenka."
+1015001020040,甜花,あ、プロデューサーさん……,"Ah, Produser-san..."
+0000000000000,プロデューサー,"よく頑張ってたけど……
+最初はやっぱり緊張しちゃうよな","Kamu sudah berjuang dengan baik, tapi...
+awalnya memang gugup, ya."
+1015001020050,甜花,……うん……CD……ダメだった……,...Iya... CD... gagal...
+1015001020060,甜花,"なーちゃんと千雪さんは……
+ちゃんと、できてたのに……","Padahal Naa-chan dan Chiyuki-san
+bisa melakukannya dengan benar..."
+0000000000000,プロデューサー,"甘奈たちは甘奈たち、甜花は甜花だよ
+仕事に慣れてきたら甜花もできるようになるさ","Amana dan yang lain adalah mereka, kamu adalah kamu, Tenka.
+Kalau sudah terbiasa kerja, kamu juga jadi bisa, kok."
+1015001020070,甜花,そう、なのかな……,"Begitu, ya..."
+1015001020080,甜花,"甜花、なんもできなくて……
+みんなに頼ってばっかだった……","Tenka tidak bisa apa-apa...
+dan selalu mengandalkan semua orang..."
+1015001020090,甜花,"なーちゃんにも……
+いっぱい、助けてもらったし……","Naa-chan juga
+banyak membantu Tenka..."
+0000000000000,プロデューサー,"困ったときに、助け合えるのがユニットだからな
+その辺りはあまり気にする必要はないよ","Saat kesulitan, saling membantu itulah unit, kan.
+Soal itu kamu tidak perlu terlalu memikirkannya, kok."
+0000000000000,プロデューサー,"……そういえば、ユニットのメンバーとはどうだ？
+って言っても、甘奈は問題ないだろうけど","...Oh iya, bagaimana dengan anggota unit?
+Meski kubilang begitu, Amana tidak masalah, sih."
+1015001020100,甜花,"なーちゃんのおかげで、千雪さん、とも……
+ちょっとずつだけど、話せるようになった……かな……","Berkat Naa-chan, dengan Chiyuki-san juga...
+sedikit demi sedikit Tenka jadi bisa ngobrol... mungkin..."
+1015001020110,甜花,"アイドルになっても……なーちゃんはすごくて……
+キラキラしてて……","Meski sudah jadi idol... Naa-chan hebat...
+dan berkilau..."
+1015001020120,甜花,甜花も……なーちゃん見てると……元気になれる……,Tenka juga kalau melihat Naa-chan jadi bersemangat...
+0000000000000,プロデューサー,"たしかに、甘奈の元気いっぱいさは
+俺も見習いたいくらいだからな","Memang keceriaan Amana yang penuh
+aku juga ingin mencontohnya, kok."
+1015001020130,甜花,にへへ……プロデューサーさんも……そう思うよね……,"Nihehe... Produser-san juga berpikir begitu, kan..."
+0000000000000,プロデューサー,ああ。でも、甜花には甜花の良さがあると思うけどな,"Iya. Tapi menurutku kamu punya sisi baikmu sendiri, Tenka."
+0000000000000,プロデューサー,"アイドルの仕事を頑張っていけば、
+甘奈にはない魅力を持った、いいアイドルになれると思うぞ","Kalau kamu berjuang di pekerjaan idol,
+menurutku kamu bisa jadi idol bagus dengan pesona yang tidak dimiliki Amana, lho."
+1015001020140,甜花,そうなれたら……いい、けど……,"Kalau bisa begitu enak, sih, tapi..."
+0000000000000,プロデューサー,"（ピンと来てないみたいだな……
+甜花の魅力をうまく引き出してあげたいけど……）","(Sepertinya dia tidak paham, ya...
+Aku ingin menarik pesona Tenka dengan baik, tapi...)"
+0000000000000,プロデューサー,甜花……,Tenka...
+select,,"もっと自信を
+もっていこう","Ayo lebih
+percaya diri"
+select,,"これからも努力を
+続けていこう","Ayo teruskan usaha
+mulai sekarang juga"
+select,,周りと自分を比べすぎだ,"Kamu terlalu membandingkan
+diri dengan sekitar"
+1015001020150,甜花,自信……,Percaya diri...
+0000000000000,プロデューサー,"ああ。甜花は、自分を過小評価しすぎだ
+もっと自分に自信を持とう","Iya. Kamu terlalu meremehkan dirimu sendiri, Tenka.
+Ayo lebih percaya diri."
+1015001020160,甜花,"でも……甜花、なんもできない……
+なのに……自信だけあっても……","Tapi... Tenka tidak bisa apa-apa...
+padahal meski hanya percaya diri..."
+0000000000000,プロデューサー,なにもできないってことは、ないと思うけどな……,"Menurutku bukan tidak bisa apa-apa, sih..."
+0000000000000,プロデューサー,"じゃあ、簡単なものでもいいから
+甜花ひとりでの仕事もやってみようか","Kalau begitu, yang mudah juga boleh,
+ayo coba pekerjaanmu sendiri juga, Tenka."
+1015001020170,甜花,"え……甜花……ひとりで……？
+そんなの……無理……","Eh... Tenka sendiri...?
+Hal seperti itu mustahil..."
+0000000000000,プロデューサー,"もちろん俺もついていくよ。少しずつひとりの仕事に
+慣れていけば、何か変わるんじゃないかな","Tentu saja aku juga ikut, kok. Sedikit demi sedikit terbiasa
+pekerjaan sendiri, bukankah sesuatu akan berubah?"
+1015001020180,甜花,甜花が……変われる……,Tenka bisa berubah...
+1015001020190,甜花,"わかった……できるか、わかんないけど……
+甜花、頑張ってみるね……","Mengerti... Tenka tidak tahu bisa atau tidak, tapi...
+Tenka coba berjuang, ya..."
+0000000000000,プロデューサー,"まだアイドルになったばっかりなんだ
+経験を積めば、徐々にできるようになってくるよ","Kamu baru saja jadi idol, kan.
+Kalau mengumpulkan pengalaman, perlahan kamu jadi bisa, kok."
+1015001020200,甜花,"甜花も、頑張りたい……
+でも、何すれば……いいんだろ……","Tenka juga ingin berjuang...
+tapi apa yang harus Tenka lakukan, ya..."
+0000000000000,プロデューサー,"そうだな……
+まずは目の前の仕事に集中することかな","Begitu, ya...
+pertama-tama fokus pada pekerjaan di depan mata, ya."
+1015001020210,甜花,"でも、お仕事してても……またなーちゃんたちに……
+頼っちゃう……","Tapi meski kerja... Tenka akan mengandalkan
+Naa-chan dan yang lain lagi..."
+0000000000000,プロデューサー,"（なるほど……ユニットの仕事だけだと、
+甜花に自信をつけさせるのは難しいのかもな）","(Begitu, ya... kalau hanya pekerjaan unit,
+sulit memberi Tenka percaya diri, mungkin.)"
+0000000000000,プロデューサー,"……甜花、今ならそんなに大きい仕事もないから、
+ひとりでの仕事もやってみようか","...Tenka, sekarang tidak ada pekerjaan besar,
+ayo coba pekerjaan sendiri juga?"
+1015001020220,甜花,"え……甜花、ひとりで……？
+……でも……きっと失敗しちゃう……","Eh... Tenka sendiri...?
+...Tapi... Tenka pasti gagal..."
+0000000000000,プロデューサー,"そのときは、俺もフォローするよ
+最初から、全部ひとりでやるわけじゃないから大丈夫だ","Saat itu aku juga mendukungmu, kok.
+Bukan dari awal semua sendiri, jadi tidak apa-apa."
+1015001020230,甜花,"……できるか、わかんないけど……でもなーちゃんたちに
+迷惑かけなくなれるなら……やってみる……","...Tenka tidak tahu bisa atau tidak, tapi kalau bisa
+tidak merepotkan Naa-chan dan yang lain, Tenka coba..."
+1015001020240,甜花,"でも……甜花……
+できないことばっかだから……","Tapi... Tenka...
+hanya hal yang tidak bisa, jadi..."
+0000000000000,プロデューサー,"今はできないことがたくさんあるかもしれないけど、
+甜花は変わる努力を始めたばかりだろう？","Sekarang mungkin banyak hal yang tidak bisa, tapi
+kamu baru mulai usaha berubah, kan, Tenka?"
+0000000000000,プロデューサー,その成果が出てくるのは、もう少し先のことだと思うぞ,"Hasilnya keluar menurutku sedikit lagi di depan, lho."
+1015001020250,甜花,"でも、それまで……
+なーちゃんたちに迷惑、かけちゃう……","Tapi sampai saat itu...
+Tenka akan merepotkan Naa-chan dan yang lain..."
+0000000000000,プロデューサー,"うーん……じゃあしばらくは、
+甜花ひとりで仕事をしてみようか","Hmm... kalau begitu untuk sementara
+ayo coba kerja sendiri, Tenka?"
+1015001020260,甜花,"え……ひとり……って、なーちゃん、いないの……？
+そ、そんなこと……できるの？","Eh... sendiri berarti Naa-chan tidak ada...?
+Ha-hal seperti itu bisa Tenka lakukan?"
+0000000000000,プロデューサー,そんなに多くはないけど、ソロの仕事もなくはないからな,"Tidak terlalu banyak, tapi pekerjaan solo bukan tidak ada, kok."
+0000000000000,プロデューサー,その中で、できることを見つけていけばいいんじゃないか？,"Di dalamnya, bagaimana kalau menemukan hal yang bisa kamu lakukan?"
+1015001020270,甜花,ひとりで仕事……ちょっと、こわいけど……,"Kerja sendiri sedikit menakutkan, tapi..."
+1015001020280,甜花,"甜花……ひとりで頑張ってみるね……
+ありがとう、プロデューサーさん……","Tenka coba berjuang sendiri, ya...
+terima kasih, Produser-san..."
+info,produce_events/101500102.json,,
+Translator,,,

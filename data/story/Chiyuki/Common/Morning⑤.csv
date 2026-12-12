@@ -1,0 +1,41 @@
+id,name,text,trans
+0000000000000,プロデューサー,"おはよう、千雪
+何を作っているんだ？","Selamat pagi, Chiyuki
+Sedang membuat apa?"
+1016001000510010,千雪,"おはようございます
+少し材料が余ったので、ぬいぐるみを作っていたんです","Selamat pagi
+Sedikit bahan tersisa jadi membuat boneka"
+1016001000510020,千雪,"そうだ、プロデューサーさんにも
+とびっきり可愛いのをお作りしましょうか♪","Oh ya, untuk Produser-san juga
+saya buatkan yang sangat lucu yuk♪"
+0000000000000,プロデューサー,"（今作っているのも
+すごく可愛らしいデザインのものみたいだが……）","(Yang sekarang dibuat juga
+sepertinya desain sangat lucu sih......)"
+select,,"千雪が作ったもの
+なら嬉しいよ","Kalau buatan
+Chiyuki senang"
+select,,"可愛いのなんて、
+照れるよ","Yang lucu
+membuat malu"
+select,,"千雪が持っていた
+ほうがいいと思う","Menurutku Chiyuki
+saja yang memegangnya"
+1016001000510030,千雪,わぁ、そんな……,"Waa, begitu......"
+1016001000510040,千雪,"ふふ。じゃあ、どんなぬいぐるみがいいか
+教えていただかなきゃですね……♪","Fufu. Kalau begitu boneka seperti apa yang bagus
+harus diberitahu ya......♪"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa mengobrol dengan menyenangkan)"
+1016001000510050,千雪,ふふ、そうですか？,"Fufu, begitu ya?"
+1016001000510060,千雪,"可愛いものとプロデューサーさん……
+きっとお似合いになるって、思いますよ？","Hal lucu dan Produser-san......
+pasti cocok menurut saya lho?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, bisa mengobrol biasa ya)"
+1016001000510070,千雪,"そうですか……
+プロデューサーさんがそうおっしゃるなら……","Begitu ya......
+Kalau Produser-san bilang begitu......"
+1016001000510080,千雪,"でも、遠慮なさらず
+もらってほしいなって思います","Tapi jangan sungkan
+saya ingin kamu menerimanya"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh...... gawat. Seharusnya mengatakan hal lain......)
+info,produce_communications/101600100051.json,,
+Translator,Edits - Tuna/Doodle,,

@@ -1,0 +1,26 @@
+id,name,text,trans
+1019001001410010,愛依,ねぇねぇ、プロデューサー、ちょっと聞いてよ～,"Hei hei, Produser, dengarkan sebentar dong~"
+0000000000000,プロデューサー,何かあったのか？,Ada sesuatu?
+1019001001410020,愛依,"あさひちゃん、ほっぺめっちゃ柔らかいんだよ～
+うち、ついつい触っちゃうんだよね～","Asahi-chan pipinya sangat lembut lho~
+Aku tanpa sadar menyentuhnya lho~"
+0000000000000,プロデューサー,（そうなのか）,(Begitu ya)
+select,,怒られないのか,Tidak dimarahi?
+select,,ほどほどにな,Secukupnya ya
+select,,やめなさい,Hentikan
+0000000000000,,★選択肢①【怒られないのか】,★Pilihan①
+1019001001410030,愛依,それがさ、逆にニコニコして触らしてくれんの！,"Itu ya, sebaliknya dia tersenyum dan membiarkan disentuh!"
+1019001001410040,愛依,なんか、触ってる時のうちの反応が面白いんだって～,Entah kenapa reaksiku saat menyentuh seru katanya~
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa bicara menyenangkan ya)"
+0000000000000,,★選択肢②【ほどほどにな】,★Pilihan②
+1019001001410050,愛依,そりゃそうっしょ～,Ya tentu kan~
+1019001001410060,愛依,うちだってやりすぎて嫌われたくないし～,Aku juga tidak ingin dibenci karena berlebihan~
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, bisa bicara biasa ya)"
+0000000000000,,★選択肢③【やめなさい】,★Pilihan③
+1019001001410070,愛依,なんで～、あさひちゃんは嫌がってないけど～……？,"Kenapa~, Asahi-chan tidak keberatan sih~……?"
+1019001001410080,愛依,"……！？　
+もしかして、実は怒ってたりしてた的な……？","……!?
+Jangan-jangan sebenarnya dia marah begitu……?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh……gawat. Seharusnya bilang hal lain ya……)
+info,produce_communications/101900100141.json,,
+Translator,Batsu,,

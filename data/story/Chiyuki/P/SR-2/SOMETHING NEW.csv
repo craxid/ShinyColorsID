@@ -1,0 +1,126 @@
+id,name,text,trans
+2016005020010,千雪,"プロデューサーさんっ
+お疲れ様です",Produser-san\nterima kasih atas kerja kerasnya
+0000000000000,プロデューサー,"撮影、順調だな
+ひとまずお疲れ様",Pemotretannya lancar ya\nUntuk sementara kerja bagus
+2016005020020,千雪,はいっ、ありがとうございます♪,"Baik, terima kasih♪"
+0000000000000,プロデューサー,"おっ
+千雪、楽しそうだな",Oh\nChiyuki terlihat senang ya
+2016005020030,千雪,"あ……そ、そうでしょうか……？
+ちょっと、その……舞い上がってしまいました……","Ah…… be-begitu ya……?\nSedikit, anu…… saya terbawa suasana……"
+2016005020040,千雪,"今日の撮影、セットも衣装もすごく素敵で……
+髪の毛にお花が咲いたのなんて初めてですし……！","Pemotretan hari ini, set dan kostumnya sangat indah……\nbunga mekar di rambut saya baru pertama kali……!"
+0000000000000,プロデューサー,"……まぁ、確かにそうかもな
+…………","……Yah, memang mungkin begitu\n…………"
+2016005020050,千雪,"あ、あの……？
+あんまりじっと見られると、恥ずかしいです……","Ah, anu……?\nKalau dilihat terus, saya malu……"
+0000000000000,プロデューサー,"……あぁ、す、すまん
+……でも、すごく千雪らしいし、良い衣装だと思う","……Ah, ma-maaf\n……Tapi, sangat khas Chiyuki dan kostumnya bagus menurutku"
+2016005020060,千雪,"私らしい……
+……それなら、何よりです","Khas saya……\n……Kalau begitu, syukurlah"
+0000000000000,プロデューサー,"あぁ
+それに、千雪がこんなに楽しんでくれてるんだから","Iya\nLalu, Chiyuki sangat menikmatinya"
+0000000000000,プロデューサー,きっと、この撮影は最後まで良いものになるよ,Pasti pemotretan ini akan bagus sampai akhir
+2016005020070,千雪,ありがとうございます……！,Terima kasih……!
+2016005020080,千雪,"……プロデューサーさん。私、アイドルになってから
+今までよりもずっと色んなことを楽しめている気がします","……Produser-san. Saya, sejak jadi idol\nmerasa bisa menikmati berbagai hal jauh lebih dari sebelumnya"
+select,,スイカとか？,Semangka ya?
+select,,今回の衣装もな,Kostum kali ini juga ya
+select,,"知り合いが
+増えたからかな？",Karena kenalan\nbertambah ya?
+2016005020090,千雪,"はい……！
+覚えていてくださったんですね",Iya……!\nAnda mengingatnya ya
+0000000000000,プロデューサー,"あぁ
+スイカを食べてる千雪、ずいぶんと楽しそうだったからな",Iya\nChiyuki yang makan semangka terlihat sangat senang
+2016005020100,千雪,"ふふっ、今までの私だったら
+あんなこと、考えなかったと思います","Fufu, kalau saya yang dulu\nsepertinya tidak akan memikirkan hal seperti itu"
+2016005020110,千雪,"子どもの頃は、あんなにたくさんのことに
+憧れを持っていたはずなのに",Padahal waktu kecil saya mengagumi\nbanyak hal seperti itu
+2016005020120,千雪,"いざ大人になると、
+忘れてしまったり、諦めてしまったりして……","Begitu jadi dewasa,\nsaya melupakannya, melepaskannya……"
+0000000000000,プロデューサー,"……でも、千雪はやりたいことに挑戦しているだろう
+そういうところ、俺はすごいと思うぞ","……Tapi, Chiyuki menantang hal yang ingin dilakukan, kan\nSisi itu menurutku hebat lho"
+2016005020130,千雪,"そんな……私が今、そう見えているのなら……
+プロデューサーさんのおかげなんですよ",Tidak…… kalau saya sekarang terlihat begitu……\nitu berkat Produser-san lho
+0000000000000,プロデューサー,俺の……？,Berkatku……?
+2016005020140,千雪,"はい、何事もやってみなければわからない
+なんて当たり前のことを思えるようになったのも──","Iya, saya bisa berpikir hal wajar bahwa\ntidak tahu kalau tidak mencoba apa pun──"
+2016005020150,千雪,"プロデューサーさんが
+私とアイドルを引き合わせてくれたから、なんです",karena Produser-san\nmempertemukan saya dengan idol
+0000000000000,プロデューサー,"い、いや……そんなこと……
+……大げさだよ",Ti-tidak…… hal seperti itu……\n……berlebihan lho
+2016005020150,千雪＆プロデューサー,…………,…………
+2016005020160,千雪,──あ、もう撮影が始まるみたいですね,"──Ah, pemotretannya sepertinya mulai lagi ya"
+0000000000000,プロデューサー,"そ、そうか
+……休憩、ちょっと短かったな",I-iya ya\n……Istirahatnya sedikit singkat ya
+2016005020170,千雪,"……はい。……でも、充分リフレッシュになりました
+それじゃあ、行ってきますね","……Iya. ……Tapi, cukup menyegarkan\nKalau begitu, saya pergi dulu ya"
+0000000000000,プロデューサー,"あぁ
+残りの撮影も……楽しんでな",Iya\nSisa pemotretannya juga…… nikmati ya
+2016005020180,千雪,はいっ、そうなんです,"Baik, memang begitu"
+2016005020190,千雪,"アイドルになる前は、こんなふうに
+自分を着飾ることなんてありませんでしたから","Sebelum jadi idol, saya tidak pernah\nmendandani diri seperti ini"
+0000000000000,プロデューサー,"……そうか？　千雪は俺が初めて会った時から
+綺麗だったけど……",……Begitu ya? Chiyuki sejak pertama kutemui\nsudah cantik sih……
+2016005020200,千雪,"そ、そうでしょうか……？
+…………でも",Be-begitu ya……?\n…………Tapi
+2016005020210,千雪,"自分がこんなに可愛らしい服を着るとか、誰かに
+選んでもらうとか、誰かのためにお洒落をするとか……","Saya memakai pakaian seimut ini, dipilihkan seseorang,\nberdandan demi seseorang……"
+2016005020220,千雪,"そういうの、
+考えたこともなかったんです",Hal seperti itu\ntidak pernah saya pikirkan
+0000000000000,プロデューサー,そうだったのか……,Begitu rupanya……
+2016005020230,千雪,"だから私、今はアイドルとして、女の子として……
+そういった楽しさをもっともっと味わいたくって","Karena itu saya sekarang sebagai idol, sebagai gadis……\ningin lebih menikmati kesenangan seperti itu"
+0000000000000,プロデューサー,"……！
+……千雪……やっぱり──",……!\n……Chiyuki…… memang──
+2016005020240,千雪,"──あ
+撮影再開、みたいですね",──Ah\nPemotretannya mulai lagi ya
+0000000000000,プロデューサー,"……お、そうか
+行けるか？","……Oh, begitu ya\nBisa pergi?"
+2016005020250,千雪,"あ、ちょっと待ってください
+……ん、と……","Ah, tunggu sebentar\n……Nn, eh……"
+2016005020260,千雪,"よしっ
+プロデューサーさん。衣装、乱れてませんよね？","Baik\nProduser-san. Kostum saya tidak berantakan, kan?"
+0000000000000,プロデューサー,"あぁ
+バッチリ決まってるぞ",Iya\nSempurna lho
+2016005020270,千雪,"ふふ、ありがとうございます
+それでは、行ってきますねっ","Fufu, terima kasih\nKalau begitu, saya pergi dulu ya"
+0000000000000,プロデューサー,……,……
+0000000000000,プロデューサー,"（千雪……やっぱりその笑顔は、初対面の時と同じだ
+……変わらずずっと、魅力的な人だよ）",(Chiyuki…… senyum itu memang sama seperti saat pertama bertemu\n……selalu orang yang menarik)
+0000000000000,プロデューサー,"（俺も……千雪の笑顔をもっともっとたくさんの人に
+届けられるよう、頑張っていかないと！）",(Aku juga…… harus berusaha agar senyum Chiyuki\nbisa sampai ke lebih banyak orang!)
+0000000000000,プロデューサー,"ほら、千雪のまわりには……
+個性豊かな面々がいて、毎日が刺激的だろう","Lihat, di sekitar Chiyuki……\nada orang-orang berkepribadian kaya, tiap hari merangsang, kan"
+2016005020280,千雪,"そうですね……確かに、妹みたいな子たちと
+たくさんお話して、色々なことを教えてもらって","Iya ya…… memang, saya banyak bicara dengan anak-anak seperti adik,\ndiajari berbagai hal"
+2016005020290,千雪,"そして、気付かなかったことに気付いたりして……
+ふふ、とっても楽しい生活です","Lalu, menyadari hal yang tidak saya sadari……\nfufu, hidup yang sangat menyenangkan"
+0000000000000,プロデューサー,"それは良かった
+みんなにとっても、千雪の存在は刺激になっていると思うぞ","Syukurlah\nBagi semua orang pun, keberadaan Chiyuki jadi rangsangan menurutku"
+2016005020300,千雪,"そうでしょうか……！
+だったら、嬉しいです","Begitu ya……!\nKalau begitu, saya senang"
+2016005020310,千雪,"……私、本当に、今の環境は
+かけがえのないものだなって思ってます",……Saya benar-benar berpikir lingkungan sekarang\nadalah hal yang tak tergantikan
+2016005020320,千雪,"それも……あの日
+プロデューサーさんに出会えたからで──",Itu juga…… karena hari itu\nsaya bertemu Produser-san──
+2016005020330,千雪,"だから、私……
+運命なんじゃないかって思うんです","Karena itu, saya……\nberpikir jangan-jangan ini takdir"
+0000000000000,プロデューサー,……運命……,……Takdir……
+2016005020340,千雪,"あ、えっと、みんなに……
+……プロデューサーさんに、出会えたこと……","Ah, ehm, bertemu semua orang……\n……bertemu Produser-san……"
+2016005020350,千雪,"それに……今この場所に立てていること……とか
+そういう全部が、です",Lalu…… bisa berdiri di tempat ini sekarang…… atau\nsemua hal seperti itu
+0000000000000,プロデューサー,"……そうか
+千雪がそう思ってくれているのなら──",……Begitu ya\nKalau Chiyuki berpikir begitu──
+2016005020360,千雪,──あっ,──Ah
+0000000000000,プロデューサー,……撮影、始まるみたいだな,……Pemotretannya sepertinya mulai ya
+2016005020370,千雪,"すみません……その
+お話が途中なのに……",Maaf…… anu\npadahal pembicaraannya di tengah……
+0000000000000,プロデューサー,……いや、いいんだ,"……Tidak, tidak apa-apa"
+0000000000000,プロデューサー,"……もう言われるまでもないことだと思うけど
+めいっぱい、楽しんでくるんだぞ","……Mungkin tidak perlu dibilang lagi, tapi\nnikmati sepuasnya lho"
+2016005020380,千雪,"はいっ
+行ってきますね、プロデューサーさん","Baik\nSaya pergi dulu ya, Produser-san"
+info,produce_events/201600502.json,,
+Translator,Tuna/Doodle,,

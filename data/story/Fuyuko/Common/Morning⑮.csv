@@ -1,0 +1,38 @@
+id,name,text,trans
+1018001001510010,冬優子,"あーもう！
+腹立つわね、あの中学生！","Ah, ampun!
+Menyebalkan, anak SMP itu!"
+0000000000000,プロデューサー,"中学生……って、あさひのことか？
+それに、これは……ダンスの教本……？","Anak SMP…… maksudmu Asahi?
+Lagipula ini…… buku pelajaran tari……?"
+1018001001510020,冬優子,"前回のレッスン、あいつばっか褒められたの
+ふゆだってちゃんとできてたってのに……","Pelajaran sebelumnya, cuma dia yang dipuji.
+Padahal saya juga bisa melakukannya dengan benar……"
+0000000000000,プロデューサー,"そういうことか……
+なら……","Begitu, ya……
+Kalau begitu……"
+select,,いいところを吸収しよう,Ayo serap sisi baiknya.
+select,,"ふたりは
+ライバルなんだな","Kalian berdua
+saingan, ya."
+select,,負けずに追いつこう,Ayo kejar tanpa kalah.
+0000000000000,,★選択肢①【いいところを吸収しよう】PREFECT,★Pilihan① PERFECT
+1018001001510030,冬優子,"いいところ……
+そうね、せっかく向こうが油断してるとこなんだし","Sisi baik……
+Betul, lagipula dia sedang lengah."
+1018001001510040,冬優子,"あいつのいいところ、ぜーんぶ盗んで、
+ふゆのものにしてやるんだから！","Semua sisi baiknya akan saya curi
+dan jadikan milik saya!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, kami bisa bicara dengan menyenangkan.)"
+0000000000000,,★選択肢②【ふたりはライバルなんだな】GOOD,★Pilihan② GOOD
+1018001001510050,冬優子,ライバルなんて、まだ言えないわよ,Saingan masih belum bisa dibilang begitu.
+1018001001510060,冬優子,ふゆ、あいつに負けてばっかなんだから……,Saya selalu kalah darinya……
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bisa bicara biasa, ya?)"
+0000000000000,,★選択肢③【負けずに追いつこう】NORMAL,★Pilihan③ NORMAL
+1018001001510070,冬優子,"追いついて……それで終わり？
+ふゆはね、負けたくないんじゃなくて勝ちたいの！","Mengejar…… lalu selesai?
+Saya bukan nggak mau kalah, tapi mau menang!"
+1018001001510080,冬優子,それとも、ふゆはあいつに勝てないって言いたいの？,Atau maksudmu saya nggak bisa menang darinya?
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Seharusnya aku bilang hal lain……)
+info,produce_communications/101800100151.json,,
+Translator,Autumn Cloud,,

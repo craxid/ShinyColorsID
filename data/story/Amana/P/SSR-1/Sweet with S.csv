@@ -1,0 +1,162 @@
+id,name,text,trans
+2014004010010,甘奈,プロデューサーさん、おつかれさま☆,"Produser-san, terima kasih atas kerja kerasmu☆"
+0000000000000,プロデューサー,"甘奈こそ、お疲れ様
+仕事、大変だったろ？","Amana juga, terima kasih atas kerja kerasmu.
+Pekerjaannya berat, ya?"
+2014004010020,甘奈,"ぜーんぜん！　スタッフさんたち、すっごくやさしかったし
+甘奈、楽しかったよ！","Sama sekali nggak! Para stafnya baik banget,
+Amana senang sekali!"
+0000000000000,プロデューサー,"そうか！　終わった後、カメラマンさんから
+甘奈はすごく飲み込みが早いって褒められてな","Begitu ya! Setelah selesai, kameramannya memujimu,
+katanya Amana cepat sekali menangkap arahan."
+0000000000000,プロデューサー,"外のスタッフからも
+そう言ってもらえると嬉しいな","Aku senang staf dari luar juga
+mengatakan hal seperti itu."
+2014004010030,甘奈,"えへ、そんなに褒められると
+ちょっとムズムズするかも","Ehe, dipuji seperti itu membuatku
+sedikit geli rasanya."
+0000000000000,プロデューサー,"そのご褒美ってわけじゃないが
+好きなのを注文してくれ","Ini bukan hadiah sih,
+tapi pesan saja yang kamu suka."
+2014004010040,甘奈,"え、ホント？
+そんな、悪いよ～","Eh, serius?
+Wah, jadi nggak enak~"
+0000000000000,プロデューサー,"そんなに気にするな
+ほら、何が良い？","Jangan terlalu dipikirkan.
+Nah, mau apa?"
+2014004010050,甘奈,"やったー！
+じゃあ、どれにしよーかな～☆","Yay!
+Kalau begitu, pilih yang mana ya~☆"
+2014004010060,甘奈,"えへへ～、どれも美味しそーだな～
+やっぱり甘いものが良いかな～","Ehehe~, semuanya kelihatan enak ya~
+Kayaknya yang manis saja deh~"
+2014004010070,甘奈,"あ！　プロデューサーさん！
+ソフトクリーム、おススメなんだって！","Ah! Produser-san!
+Katanya es krim soft serve-nya rekomendasi!"
+0000000000000,プロデューサー,確かに……濃厚なバニラの香りと口触り……だとさ,Memang sih... katanya aroma dan tekstur vanilanya kaya...
+2014004010080,甘奈,"そう言われると食べたくなっちゃうよね～
+あ！　でもこのピーチパフェもすごいかも！","Kalau dibilang begitu jadi ingin makan ya~
+Ah! Tapi parfait persik ini juga kelihatan hebat!"
+2014004010090,甘奈,"桃１個分まるごと使用だって！　これも良いな～
+甜花ちゃんも好きそうだし、一緒に食べたいかも☆","Katanya memakai satu buah persik utuh! Ini juga bagus ya~
+Tenka-chan kayaknya suka juga, jadi ingin makan bareng dia☆"
+2014004010100,甘奈,"他にも色々あるな～！
+これだけあると迷っちゃうよね☆","Masih banyak yang lain ya~!
+Kalau sebanyak ini, jadi bingung memilih ya☆"
+2014004010110,甘奈,うーん……,Hmm...
+2014004010120,甘奈,よし！　決めた、ソフトクリームにする！,"Oke! Sudah kuputuskan, es krim soft serve!"
+0000000000000,プロデューサー,"良いのか？
+遠慮しないで、なんでも好きなものを頼んでくれ","Nggak apa-apa?
+Jangan sungkan, pesan saja apa pun yang kamu suka."
+2014004010130,甘奈,"ううん、遠慮なんてしてないよ！
+最初に気になったからこれが良いなって思ったの☆","Nggak, aku nggak sungkan kok!
+Karena ini yang pertama menarik perhatianku, kupikir ini saja☆"
+2014004010140,甘奈,"それより、
+プロデューサーさんは頼むもの決めた？","Ngomong-ngomong,
+Produser-san sudah memutuskan mau pesan apa?"
+0000000000000,プロデューサー,ああ、決めたぞ,"Ya, sudah."
+2014004010150,甘奈,じゃあ、店員さーん！,"Kalau begitu, Mbak/Mas pelayan!"
+2014004010160,甘奈,"えーっと、ソフトクリームをひとつと……
+プロデューサーさんは？","Ehm, satu es krim soft serve dan...
+Produser-san apa?"
+select,,ピーチパフェにしよう,Aku parfait persik saja.
+select,,コーヒーにしよう,Aku kopi saja.
+select,,大盛りの定食にしよう,Aku set menu porsi besar saja.
+2014004010170,甘奈,"店員さん
+ピーチパフェをお願いします","Mbak/Mas pelayan,
+parfait persiknya satu, ya."
+2014004010180,甘奈,"でも、意外かも。プロデューサーさんが
+パフェ食べるイメージってなかったな～","Tapi, nggak nyangka ya. Aku nggak membayangkan
+Produser-san makan parfait."
+0000000000000,プロデューサー,"見てたら美味しそうだし、頼んでみたんだ
+……お、来たぞ","Kulihat kelihatan enak, jadi kupesan saja.
+...Oh, sudah datang."
+2014004010190,甘奈,"ありがとうございます☆
+じゃあ甘奈はこっちで……はい、プロデューサーさん！","Terima kasih☆
+Kalau begitu Amana yang ini... ini, Produser-san!"
+0000000000000,プロデューサー,"おお、ありがとう甘奈
+じゃあ、このパフェも食べて良いぞ","Oh, terima kasih, Amana.
+Kalau begitu, parfait ini juga boleh kamu makan."
+2014004010200,甘奈,えっ、プロデューサーさんが食べるんじゃないの？,"Eh, bukannya Produser-san yang mau makan?"
+0000000000000,プロデューサー,"メニューを見てる時、甜花と食べたいって言ってたろ？
+食べたいものは遠慮しないで頼んだら良いんだよ","Waktu melihat menu, kamu bilang ingin makan ini bareng Tenka, kan?
+Kalau ada yang ingin dimakan, pesan saja tanpa sungkan."
+2014004010210,甘奈,"そっか……えへへ……
+プロデューサーさん、ありがと","Begitu ya... Ehehe...
+Produser-san, terima kasih."
+2014004010220,甘奈,"あ！　せっかくだしどっちも半分こしようよ！
+こういうのって、一緒に食べた方が美味しいもんね","Ah! Mumpung begitu, dua-duanya kita bagi dua saja yuk!
+Yang seperti ini lebih enak kalau dimakan bersama, kan?"
+0000000000000,プロデューサー,"そうか？
+じゃあ、お言葉に甘えようかな","Begitu ya?
+Kalau begitu, aku terima tawarannya deh."
+2014004010230,甘奈,"きーまりっ！
+じゃあ、分けるね！","Sudah diputuskan!
+Kalau begitu, kubagi ya!"
+2014004010240,甘奈,"……はい、プロデューサーさんの分！
+えへへ、美味しそうだね☆","...Ini, bagian Produser-san!
+Ehehe, kelihatan enak ya☆"
+2014004010250,甘奈,"店員さん
+もうひとつはドリンクバーでお願いします","Mbak/Mas pelayan,
+satunya lagi drink bar, ya."
+2014004010260,甘奈,"……でもプロデューサーさん、コーヒーで良いの？
+いつも事務所で飲んでるでしょ？","...Tapi Produser-san, kopi saja nggak apa-apa?
+Kamu selalu minum itu di kantor, kan?"
+0000000000000,プロデューサー,"ここのは意外に美味しいんだ
+じゃあ、取ってこようかな","Kopi di sini ternyata enak.
+Kalau begitu, kuambilkan ya."
+2014004010270,甘奈,"荷物見てるね☆
+いってらっしゃーい！","Aku jagain barangnya ya☆
+Silakan!"
+2014004010280,甘奈,プロデューサーさん、お帰りなさーい,"Produser-san, selamat datang kembali~"
+2014004010290,甘奈,"へー、プロデューサーさんってブラック派？
+何も入れないんだー","Wah, Produser-san tim kopi hitam ya?
+Nggak dicampur apa-apa ya."
+0000000000000,プロデューサー,"そうだな、何も入れないことが多いな
+甘奈は、ブラック苦手なのか？","Ya, seringnya nggak kucampur apa-apa.
+Amana nggak suka kopi hitam?"
+2014004010300,甘奈,"そもそも飲もうと思ったことないかも
+ほら、なんか大人の飲むものってカンジがするから☆","Kayaknya aku bahkan belum pernah kepikiran untuk meminumnya.
+Soalnya terasa seperti minuman orang dewasa☆"
+0000000000000,プロデューサー,"そう言われると俺も、社会人になってから
+飲むようになったかもな","Kalau dibilang begitu, aku juga mungkin mulai meminumnya
+setelah jadi pekerja kantoran."
+2014004010310,甘奈,"そうなんだね！　ブラック飲んでるプロデューサーさん
+大人って感じがしてちょっとかっこいいかも","Begitu ya! Produser-san yang minum kopi hitam
+terasa dewasa dan sedikit keren."
+0000000000000,プロデューサー,"はは、そうか？
+お、ソフトクリーム来たぞ","Haha, begitu ya?
+Oh, es krim soft serve-nya datang."
+2014004010320,甘奈,"ありがと
+じゃあプロデューサーさん、いただきます","Terima kasih.
+Kalau begitu Produser-san, selamat makan."
+2014004010330,甘奈,うーん、甘くて美味しー☆,"Hmm, manis dan enak~☆"
+2014004010340,甘奈,"店員さん
+もうひとつはこの定食でお願いします","Mbak/Mas pelayan,
+satunya lagi set menu ini, ya."
+2014004010350,甘奈,"……プロデューサーさん
+思いっきり食べるんだねー","...Produser-san
+makannya lahap sekali ya."
+0000000000000,プロデューサー,"ああ、結構腹が減っててな
+昼食が軽かったし","Ya, aku lumayan lapar.
+Makan siangnya ringan juga."
+2014004010360,甘奈,"コンビニのおにぎりだけだったよね
+プロデューサーさん","Cuma onigiri minimarket, kan,
+Produser-san?"
+2014004010370,甘奈,やっぱ、ちゃーんと食べなきゃだよ,Memang harus makan yang benar ya.
+0000000000000,プロデューサー,"そうするよ
+お、来た来た","Akan kulakukan.
+Oh, datang, datang."
+2014004010380,甘奈,わぁ、やっぱり結構な量があるね～！,"Wah, porsinya memang lumayan banyak ya~!"
+0000000000000,プロデューサー,"仕事の後はこれくらいがちょうど良いんだよな
+うん、うまい","Setelah kerja, segini pas sekali.
+Ya, enak."
+2014004010390,甘奈,"へぇ～
+ぺろっといっちゃいそうな勢いだねー","Wah~
+Kayaknya bakal habis dalam sekejap ya."
+2014004010400,甘奈,"甘奈、男の人ががっつり食べてるのって
+お父さんくらいしか見たことないから新鮮かも","Amana baru pernah melihat laki-laki makan lahap
+cuma ayah, jadi ini terasa segar."
+2014004010410,甘奈,なんだか気になっちゃうな☆,Entah kenapa jadi kepikiran☆
+info,produce_events/201400401.json,,
+Translator,,,

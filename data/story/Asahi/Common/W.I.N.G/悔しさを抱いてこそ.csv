@@ -1,0 +1,36 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,Kamu mikir apa soal idol yang kamu tangani?
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","……Memang kami kalah sih,
+tapi menurut saya dialah idol terbaik"
+6902001070020,社長,……！　そうか……,……! Gitu ya……
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね","Hihi.
+Kata yang mau didengar Presiden keluar apa adanya ya"
+6901001070020,はづき,"もし違う言葉が出てきたら、
+説教してやるって言って聞かなかったのに","Kalau kata lain yang keluar,
+dia bilang mau ceramahin dan nggak mau dengar lho"
+6902001070030,社長,"……うるさいぞ。とにかく、
+そういうことなら私から言うことはない","……Berisik. Pokoknya
+kalau gitu nggak ada yang perlu kukatakan"
+6902001070040,社長,"さあ、早くその最高のアイドルに
+会いに行ってこい","Ayo, cepat pergi temui
+idol terbaik itu"
+0000000000000,プロデューサー,……はい！,……Iya!
+0000000000000,プロデューサー,あさひ、大丈夫か……？,"Asahi, kamu nggak apa-apa……?"
+6017001070010,あさひ,わたし、気持ちの整理がつかないっす,Perasaanku nggak bisa rapi
+6017001070020,あさひ,"プロデューサーさん
+あの時、こうしていれば、ああしていれば","Produser-san.
+Waktu itu, kalau aku gini, kalau aku gitu"
+6017001070030,あさひ,"そういうのが、頭の中で
+ずっとぐるぐる回ってるんすよ","Hal kayak gitu di kepalaku
+terus berputar-putar lho"
+0000000000000,プロデューサー,……ああ、俺も同じだ,"……Iya, aku juga sama"
+0000000000000,プロデューサー,悔しいな……,Kesal ya……
+6017001070040,あさひ,悔しい……そうっす、悔しいっす,"Kesal…… Iya, kesal"
+0000000000000,,今、生まれてはじめて悔しいっす！,"Sekarang, pertama kali seumur hidup aku kesal!"
+6017001070050,あさひ,"でも、だからこそ……次は絶対……
+絶対絶対、ぜったい！　やってみせるっす！","Tapi justru karena itu…… Berikutnya pasti……
+Pasti, pasti, pasti! Aku tunjukkan!"
+info,produce_events/601700107.json,,
+Translator,Autumn Cloud/Cheez,,

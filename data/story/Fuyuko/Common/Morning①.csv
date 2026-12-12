@@ -1,0 +1,33 @@
+id,name,text,trans
+0000000000000,プロデューサー,"おっと、何か落ちて──
+これ、冬優子のスマホのストラップか？","Ups, ada yang jatuh──
+Ini strap ponsel Fuyuko?"
+1018001000110010,冬優子,"あっ、ありがとうございます！
+金具が壊れちゃったみたいですね……","Ah, terima kasih!
+Sepertinya bagian logamnya rusak……"
+1018001000110020,冬優子,"これ、お友達にもらったものなんです
+ふゆはわかんないんですけど、アニメキャラらしくて……","Ini pemberian teman saya.
+Saya nggak tahu, tapi sepertinya karakter anime……"
+0000000000000,プロデューサー,（マスコットキャラかな……）,"(Karakter maskot, ya……)"
+select,,変わったデザインだな,"Desainnya unik, ya."
+select,,可愛いな,"Lucu, ya."
+select,,変なデザインだな,"Desainnya aneh, ya."
+1018001000110030,冬優子,"そ、そうですかぁ……？
+すっごく可愛い子だって、思うんですけど……","B-begitu, ya……?
+Menurut saya dia anak yang sangat lucu, sih……"
+1018001000110040,冬優子,"ふゆ、周りのみんなから
+センスが独特ってよく言われるんです……えへへ","Saya sering dibilang orang-orang di sekitar
+selera saya unik…… ehehe."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, kami bisa bicara dengan menyenangkan.)"
+1018001000110050,冬優子,"はい！
+目がくりくりしてて可愛いですよね","Iya!
+Matanya bulat besar dan lucu, kan?"
+1018001000110060,冬優子,ふゆもお気に入りのストラップなんです！,Itu strap favorit saya!
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bisa bicara biasa, ya?)"
+1018001000110070,冬優子,確かに、ちょっと変わった子ですけど……,"Memang dia anak yang sedikit unik, sih……"
+1018001000110080,冬優子,"でもでも、大事なお友達にもらった子なんです
+そう言われると、ちょっと……ショックです……","Tapi, tapi, dia anak pemberian teman penting saya.
+Kalau dibilang begitu, saya sedikit…… kaget……"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Seharusnya aku bilang hal lain……)
+info,produce_communications/101800100011.json,,
+Translator,Autumn Cloud,,

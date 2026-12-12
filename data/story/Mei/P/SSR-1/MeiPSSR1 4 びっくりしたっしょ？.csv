@@ -1,0 +1,64 @@
+id,name,text,trans
+0,プロデューサー,"（中々に雰囲気はあったけど……まぁ大丈夫だったな
+これなら愛依との勝負は俺の勝ちかな……？）","(Suaranya lumayan, tapi…… ya baik-baik saja.
+Kalau begini pertandingan dengan Mei aku yang menang mungkin……?)"
+0,プロデューサー,（お！　明かりが見えた！　あそこが出口だな……）,(Oh! Terlihat cahaya! Di sana pintu keluar ya……)
+0,プロデューサー,！　あれ……？　急に暗くなったぞ……,! Eh……? Tiba-tiba gelap lho……
+2019004040010,？？？,うぅ～……,Uu~……
+0,プロデューサー,……！,……!
+2019004040020,？？？,あぁあ～～～～！！！！,Aaaa~~~~!!!!
+0,プロデューサー,うわぁっ！！！！,Wahh!!!!
+0,プロデューサー,……,......
+0,プロデューサー,（……我ながらあそこまで驚くとは……）,(……Aku sendiri tidak menyangka terkejut segitu……)
+2019004040030,愛依,──わっ！　おっ待たせ～！,──Wah! Maaf menunggu~!
+0,プロデューサー,……！　お、おぉ……,"……! Oh, oh……"
+2019004040040,愛依,"何なに～？　もしかしてまだビビってる～？
+うち、そんなに怖かったんだ～♪","Apa apa~? Jangan-jangan masih takut~?
+Aku semenakutkan itu ya~♪"
+0,プロデューサー,ああ、正直なとこ、かなり怖かったよ,"Iya, sejujurnya cukup menakutkan."
+2019004040050,愛依,"アッハハ～、じゃ、勝負はうちの勝ちだね～
+なんかご褒美もらっちゃおっかな～","Ahaha~, kalau gitu pertandingan ini aku yang menang ya~
+Minta hadiah apa ya~"
+0,プロデューサー,俺の完敗だしな……何がいい？,Aku kalah total sih…… mau apa?
+2019004040060,愛依,え～、それじゃあ～……♪,"Eh~, kalau begitu~……♪"
+2019004040070,愛依,クレープ！　クレープ食べたい！,Crepe! Aku mau makan crepe!
+0,プロデューサー,ああ、いいぞ！,"Iya, boleh!"
+0,プロデューサー,"それにしても、一度安心させてから
+驚かすなんて、よく考えたな愛依","Tapi membuatku lega dulu lalu
+mengejutkan, kamu memikirkannya baik-baik ya, Mei."
+2019004040080,愛依,へ？　何それ？,Eh? Apa itu?
+0,プロデューサー,？　そういう仕掛けじゃなかったのか？,? Itu bukan jebakannya?
+2019004040090,愛依,……,……
+2019004040100,愛依,"……あ！
+そういえば出口のとこの電球、切れかかってたかも","……Ah!
+Kalau dipikir-pikir lampu di pintu keluar mungkin hampir putus."
+0,プロデューサー,ていうことは……,Artinya……
+2019004040110,愛依,うちがラッキーだったやつかぁ～,Aku yang beruntung ya~
+2019004040120,愛依,アハハ、プロデューサー、めっちゃお腹鳴ってるし,"Ahaha, Produser, perutmu bunyi banget."
+0,プロデューサー,そういえば少し腹減ってきたな,Kalau dipikir-pikir aku sedikit lapar ya.
+2019004040130,愛依,じゃ、早く行こ行こ～♪,Kalau gitu cepat pergi yuk~♪
+2019004040140,愛依,ん～！　ちょー美味しい,Hmm! Enak banget.
+0,プロデューサー,ああ、お店のと変わらないレベルだな,"Iya, levelnya tidak kalah dari toko ya."
+2019004040150,愛依,"だね～。おっ！　プロデューサーはイチゴにしたんだ～！
+そっちも美味しそうじゃん！","Iya~. Oh! Produser pilih stroberi ya~!
+Yang itu juga kelihatan enak dong!"
+0,プロデューサー,"愛依が頼んだバナナと迷ったんだけどな
+イチゴがおススメって書いてあったから","Aku bimbang dengan pisang yang kamu pesan, Mei,
+tapi tertulis stroberi rekomendasi."
+2019004040160,愛依,"そっち、ひと口ちょーだい！
+うちのにはイチゴ入ってないから食べてみたいし！","Yang itu, minta sesuap dong!
+Punyaku nggak ada stroberinya jadi ingin coba!"
+0,プロデューサー,え──,Eh──
+2019004040170,愛依,あ～……んっ！,Ah……hap!
+2019004040180,愛依,"…うま！
+イチゴもめっちゃ美味しいじゃん！","…enak!
+Stroberinya juga enak banget dong!"
+2019004040190,愛依,"……って、あ……
+ごめん、プロデューサー！","……eh, ah……
+Maaf, Produser!"
+2019004040200,愛依,自分の分、取られたくない系だった？,Kamu tipe yang nggak mau bagianmu diambil ya?
+0,プロデューサー,いや、そういうことじゃなくてだな,"Tidak, bukan begitu."
+2019004040210,愛依,──なら、うちのやつひと口あげるよ,──Kalau gitu kuberi sesuap punyaku.
+2019004040220,愛依,はい！　あ～ん♪,Nih! A~n♪
+info,produce_events/201900404.json,,
+Translator,Batsu,,

@@ -1,0 +1,36 @@
+id,name,text,trans
+1018001000810010,冬優子,"プロデューサー
+ちょっとこの企画書見てくれる？","Produser,
+boleh lihat proposal ini sebentar?"
+0000000000000,プロデューサー,"ああ
+『あのアイドルの意外な一面大公開』……これがどうした？","Oh.
+“Pengungkapan Besar Sisi Tak Terduga Idol Itu”…… ini kenapa?"
+1018001000810020,冬優子,"意外な一面って言われても、
+ふゆ、何すればいいかわかんないんだけど……","Walau dibilang sisi tak terduga,
+saya nggak tahu harus melakukan apa……"
+0000000000000,プロデューサー,冬優子の意外な一面か……,"Sisi tak terduga Fuyuko, ya……"
+select,,実は面倒見がいい,"Sebenarnya pandai
+merawat orang lain."
+select,,実は可愛い,Sebenarnya lucu.
+select,,"普段の冬優子を
+見せたらどうだ？","Bagaimana kalau menunjukkan
+Fuyuko yang biasa?"
+1018001000810030,冬優子,"な、なに言ってんのよ……！？
+ふゆが、そんなことあるわけないでしょ……！","A-apa yang kamu katakan……!?
+Saya nggak mungkin begitu, kan……!"
+1018001000810040,冬優子,"……あんたがそういうなら、
+そう見えることもあるかも、しれないけど……","……Tapi kalau kamu bilang begitu,
+mungkin ada kalanya saya kelihatan begitu……"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, kami bisa bicara dengan menyenangkan.)"
+1018001000810050,冬優子,ふゆが可愛いのは、意外でもなんでもない事実でしょ！,"Kelucuan saya bukan hal tak terduga, melainkan fakta, kan!"
+1018001000810060,冬優子,"……ま、改めてふゆの可愛さをわかってもらう、
+ってのなら、ありかもしれないわね","……Yah, kalau untuk membuat orang memahami lagi kelucuan saya,
+mungkin boleh juga."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bisa bicara biasa, ya?)"
+1018001000810070,冬優子,それ、本気で言ってんの？,Itu kamu bilang serius?
+1018001000810080,冬優子,"ギャグのつもりならいいけど……
+全然面白くないから","Kalau maksudnya lelucon sih nggak apa-apa, tapi……
+sama sekali nggak lucu."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Seharusnya aku bilang hal lain……)
+info,produce_communications/101800100081.json,,
+Translator,Autumn Cloud,,

@@ -1,0 +1,25 @@
+id,name,text,trans
+1019001000910010,愛依,あ～♪,A~♪
+0000000000000,プロデューサー,"おはよう、愛依
+朝から自主練か、偉いぞ","Selamat pagi, Mei
+Latihan mandiri sejak pagi ya, hebat lho"
+1019001000910020,愛依,"サンキュ！
+苦手なとこ練習してんだ～","Thank you!
+Aku latihan bagian lemah~"
+0000000000000,プロデューサー,（何か言った方がいいかな……）,(Lebih baik bilang sesuatu ya……)
+select,,前より上達してるぞ,Kamu lebih mahir dari sebelumnya lho
+select,,繰り返しは大事だな,Pengulangan penting ya
+select,,"他には何か
+やってるのか","Selain itu ada
+ yang kamu lakukan?"
+1019001000910030,愛依,え、やっぱ？　うちもそう思ってたんだ～！,"Eh, sudah kuduga? Aku juga berpikir begitu~!"
+1019001000910040,愛依,プロデューサーも言うなら間違いないっしょ～！,Kalau Produser juga bilang pasti benar kan~!
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa bicara menyenangkan ya)"
+1019001000910050,愛依,それしか思いつかないかんね～,Hanya itu yang terpikir ya~
+1019001000910060,愛依,もっかいやっとこーっと,Lakukan sekali lagi ah
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, bisa bicara biasa ya)"
+1019001000910070,愛依,え？　他に～？　あ～……,Eh? Selain itu~? A~……
+1019001000910080,愛依,ってヤバ！　今んとこコツ忘れた！,Eh gawat! Trik barusan lupa!
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh……gawat. Seharusnya bilang hal lain ya……)
+info,produce_communications/101900100091.json,,
+Translator,Batsu,,

@@ -1,0 +1,44 @@
+id,name,text,trans
+7901001040010,はづき,"残念ですね……。一次審査を突破できたんですし、
+この調子で、と思ったんですけど","Sayang sekali ya... Padahal dia lolos seleksi pertama,
+saya kira akan terus begitu."
+7901001040020,はづき,現実は、なかなか厳しいですね……,Kenyataannya memang keras ya...
+7902001040010,社長,"しかし、新人アイドルと新人プロデューサーにしては、
+悪くない結果だった","Namun untuk idol pemula dan produser pemula,
+hasilnya tidak buruk."
+0000000000000,プロデューサー,"でも、まだまだ先にも行けたと思うんです
+俺にもっと力があれば……！","Tapi saya rasa kami masih bisa melangkah lebih jauh.
+Kalau saja saya lebih mampu...!"
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Aku menghargaimu, tapi bukan keluhan yang ingin kudengar."
+7902001040030,社長,"力が足りないのなら、彼女とともに
+これから成長していけばいいだけのことだ","Kalau kemampuanmu kurang, tinggal tumbuh
+bersamanya mulai sekarang."
+0000000000000,プロデューサー,"……そうですね
+彼女に、会いに行ってきます","...Benar juga.
+Saya akan menemuinya."
+7902001040040,社長,ああ、行ってこい,"Iya, pergilah."
+0000000000000,プロデューサー,"甘奈、第２審査の結果だが……
+突破できなかった……","Amana, soal hasil penilaian kedua……
+kita tidak bisa menembusnya……"
+7014001040010,甘奈,"そっか……
+まだまだ力不足だったんだ……","Begitu……
+Kemampuanku masih kurang……"
+7014001040020,甘奈,"ゴメンね、せっかくレッスンとか
+付き合ってもらったりしたのに……結果、出せなくて","Maaf, padahal kamu sudah menemaniku latihan dan sebagainya……
+tapi aku tidak bisa menghasilkan hasil."
+0000000000000,プロデューサー,"甘奈……
+謝ることなんてないぞ","Amana……
+tidak ada yang perlu kamu mintai maaf."
+7014001040030,甘奈,でも……,Tapi……
+0000000000000,プロデューサー,"甘奈には、これからがあるだろ？
+アイドル活動は終わってないぞ","Amana masih punya masa depan, kan?
+Aktivitas idol belum berakhir."
+0000000000000,プロデューサー,これからも一緒にがんばろう！,Mulai sekarang juga ayo berusaha bersama!
+7014001040040,甘奈,"そう……だよね
+プロデューサーさんがそう言ってくれるなら、甘奈だって！","Betul…… juga.
+Kalau Produser-san bilang begitu, Amana juga!"
+7014001040050,甘奈,"まだまだがんばるから
+これからもよろしくね！","Aku masih akan berusaha,
+jadi mohon bantuannya mulai sekarang juga!"
+info,produce_events/701400104.json,,
+Translator,Pluie,,

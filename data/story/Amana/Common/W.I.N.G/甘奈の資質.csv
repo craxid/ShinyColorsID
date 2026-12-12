@@ -1,0 +1,148 @@
+id,name,text,trans
+1014001020010,甘奈,"わぁーすごい
+この子たち、みーんなアイドルなんだぁ","Wah, hebat.
+Anak-anak ini semua idol."
+0000000000000,プロデューサー,"甘奈と似たような立場の、新人アイドル達だな
+今日は新人ユニットが何組も出るライブイベントなんだ","Mereka idol baru dengan posisi mirip Amana.
+Hari ini acara live yang diikuti beberapa unit baru."
+0000000000000,プロデューサー,"とはいえ
+『W.I.N.G.』ほどじゃないから、緊張するなよ","Meski begitu
+ini tidak seperti “W.I.N.G.”, jadi jangan gugup."
+1014001020020,甘奈,『W.I.N.G.』って……？,“W.I.N.G.” itu……?
+1014001020021,甘奈,ああ！　それって、あのすごいやつのことだよね！,"Ah! Itu yang hebat itu, kan!"
+1014001020030,甘奈,ちゃーんと、わかってるよ！,Aku tahu dengan benar!
+0000000000000,プロデューサー,"（良かった、緊張してないようで……
+甘奈、リラックスできているみたいだな）","(Syukurlah, kelihatannya dia tidak gugup……
+Amana kelihatannya bisa santai.)"
+0000000000000,スタッフ,次、大崎甘奈さん、お願いしまーす！,"Berikutnya, Osaki Amana-san, silakan!"
+0000000000000,プロデューサー,"ほら甘奈、出番だ
+元気よく行ってこい！","Lihat, Amana, giliranmu.
+Pergilah dengan semangat!"
+1014001020040,甘奈,うん！　プロデューサーさん、行ってくるね！,"Iya! Produser-san, aku pergi dulu!"
+1014001020050,甘奈,"みんなー！　今日は、よっろしくー！
+楽しんでいこうねー！","Semuanya! Hari ini mohon bantuannya!
+Ayo menikmatinya!"
+1014001020060,甘奈,"えへ、ありがとー！
+甘奈もみんなのこと、大好きだよー！","Hehe, terima kasih!
+Amana juga suka banget sama kalian semua!"
+0000000000000,プロデューサー,"（甘奈、堂々としているな
+うん、お客さんにちゃんとレスもできている）","(Amana tampil percaya diri.
+Iya, dia juga bisa merespons penonton dengan benar.)"
+0000000000000,プロデューサー,"（デビューしたてで、
+イベントにもまだ不慣れなはずなのに、すごいぞ）","(Padahal baru debut
+dan seharusnya belum terbiasa acara, dia hebat.)"
+1014001020070,甘奈,プロデューサーさん、たっだいまー！,"Produser-san, aku pulang!"
+0000000000000,プロデューサー,"甘奈、お疲れ様！
+良かったぞ！","Amana, terima kasih atas kerja kerasmu!
+Itu bagus!"
+0000000000000,プロデューサー,"これからがすごく楽しみだ！
+この調子でがんばれば『W.I.N.G.』も夢じゃない！","Mulai sekarang sangat kunantikan!
+Kalau berusaha dengan semangat ini, “W.I.N.G.” bukan mimpi!"
+1014001020080,甘奈,"えへへ、ありがと！
+ステージ、すっごく楽しかったー！","Hehe, terima kasih!
+Panggungnya menyenangkan banget!"
+1014001020090,甘奈,"お客さんもめっちゃ応援してくれたんだー
+うれしかったぁ","Para penonton juga mendukungku banget.
+Aku senang."
+0000000000000,プロデューサー,そうか、それなら良かった,"Begitu, kalau begitu syukurlah."
+0000000000000,プロデューサー,"ステージが楽しめるっていうのは、
+アイドルとして大事なことだからな","Bisa menikmati panggung
+adalah hal penting sebagai idol."
+1014001020100,甘奈,えへへ、そうなんだー,"Hehe, begitu."
+1014001020110,甘奈,"アイドルとして大事なこと、かぁ
+う～ん……","Hal penting sebagai idol, ya.
+Hmm……"
+0000000000000,プロデューサー,どうした？,Ada apa?
+1014001020120,甘奈,"ね、プロデューサーさん
+甘奈、どうかな？","Hei, Produser-san.
+Amana bagaimana?"
+0000000000000,プロデューサー,"（……どうかなって、どういうことだろう
+さっき褒めたけど、それじゃだめだったのか……？）","(……Bagaimana maksudnya
+tadi aku memujinya, apa itu tidak cukup……?)"
+0000000000000,プロデューサー,……すまん、どういう意味だ？,"……Maaf, maksudnya?"
+1014001020130,甘奈,えっと……甘奈、アイドルできそうかな？,Anu…… apa Amana kelihatannya bisa menjadi idol?
+select,,"甘奈なら、
+きっとできるよ","Kalau Amana,
+pasti bisa."
+select,,"充分スタート地点に
+立てている","Kamu sudah cukup berdiri
+di titik awal."
+select,,"何か不安に思うことが
+あるのか","Apa ada hal
+yang kamu cemaskan?"
+0000000000000,プロデューサー,ルックスとダンス、それに歌,"Penampilan dan tarian, lalu nyanyian."
+0000000000000,プロデューサー,"新人アイドルとは思えないほどのものを、
+甘奈はちゃんと持っている","Hal yang tidak terasa seperti idol baru
+benar-benar dimiliki Amana."
+1014001020140,甘奈,"プロデューサーさんってば、褒めすぎだよ～
+えへ、でも嬉しい。ありがとっ！","Produser-san terlalu memujiku.
+Hehe, tapi aku senang. Terima kasih!"
+0000000000000,プロデューサー,事実を言ったまでだ,Aku hanya mengatakan fakta.
+0000000000000,プロデューサー,"だけど、急にどうしたんだ？
+ステージで何かあったのか？","Tapi kenapa tiba-tiba?
+Apa ada sesuatu di panggung?"
+1014001020150,甘奈,"えっ……？
+うーん……特別、何かあったってわけじゃないよー？","Eh……?
+Hmm…… bukan berarti ada sesuatu yang khusus?"
+1014001020160,甘奈,"ただ、他の子たちの頑張りを見てると
+本当にやっていけるのかなって心配しちゃって","Hanya saja saat melihat usaha anak-anak lain,
+aku jadi khawatir apa aku benar-benar bisa melakukannya."
+1014001020170,甘奈,"でも、プロデューサーさんが大丈夫って言うなら
+安心したかも！　うん、ありがとっ！","Tapi kalau Produser-san bilang tidak apa-apa,
+aku jadi tenang! Iya, terima kasih!"
+0000000000000,プロデューサー,"あぁ、甘奈はいいアイドルになれる
+自信を持っていこう！","Iya, Amana bisa menjadi idol yang bagus.
+Ayo percaya diri!"
+1014001020180,甘奈,ホント？,Benarkah?
+0000000000000,プロデューサー,"あぁ、本当だ
+俺は今日のステージを見て、安心したよ","Iya, benar.
+Aku melihat panggung hari ini dan merasa tenang."
+0000000000000,プロデューサー,"甘奈は問題なくアイドルとしてやっていけそうだし
+何も心配ないなって","Amana kelihatannya bisa menjalani sebagai idol tanpa masalah
+dan tidak ada yang perlu dikhawatirkan."
+1014001020190,甘奈,"プロデューサーさん、そんなふうに思ってくれてたんだ
+でもね、甘奈は……","Produser-san berpikir seperti itu.
+Tapi Amana……"
+0000000000000,プロデューサー,大丈夫だ,Tidak apa-apa.
+1014001020200,甘奈,え？,Eh?
+0000000000000,プロデューサー,甘奈には、甜花がいるじゃないか,"Amana punya Tenka, kan."
+1014001020210,甘奈,"あ、そっか
+甘奈には甜花ちゃんが……","Ah, betul juga.
+Amana punya Tenka-chan……"
+0000000000000,プロデューサー,"それに千雪だっているしな
+それでも、アイドルやっていくのは不安に思うか？","Lalu ada Chiyuki juga.
+Meski begitu, apa kamu masih cemas menjalani idol?"
+1014001020220,甘奈,……ううん、思わないかも,"……Tidak, mungkin tidak."
+1014001020230,甘奈,"そうだよね、
+みんなと一緒に頑張っていければ大丈夫だよね！","Betul juga,
+kalau bisa berusaha bersama semua orang, tidak apa-apa!"
+0000000000000,プロデューサー,"あぁ、もちろんだ！
+これから頑張っていこうな、甘奈！","Iya, tentu saja!
+Mulai sekarang ayo berusaha, Amana!"
+0000000000000,プロデューサー,"さっきのステージ、
+立派にこなせていたじゃないか","Panggung tadi
+kamu bisa melakukannya dengan baik, kan."
+1014001020240,甘奈,不安っていうほどじゃないんだけどねー,"Bukan sampai cemas, sih."
+1014001020250,甘奈,"周りのアイドルたちのすっごいやる気を見てたら……
+甘奈、それについていけるのかなって","Saat melihat semangat hebat para idol di sekitar……
+apa Amana bisa mengikuti mereka."
+0000000000000,プロデューサー,"（甘奈……そんなことを思っていたのか……
+これは、もっとちゃんと話を聞いた方がいいな）","(Amana…… memikirkan hal seperti itu……
+Ini sebaiknya kudengarkan lebih benar.)"
+0000000000000,プロデューサー,"甘奈
+この後、事務所に行かないか？","Amana.
+Setelah ini, maukah pergi ke kantor?"
+1014001020260,甘奈,え？　なんで？,Eh? Kenapa?
+0000000000000,プロデューサー,"立ち話じゃなくて、もっとしっかり相談をしよう
+甘奈には、大事なことだろう？","Bukan bicara sambil berdiri, ayo konsultasi lebih benar.
+Bagi Amana ini hal penting, kan?"
+1014001020270,甘奈,"プロデューサーさん……
+甘奈のこと、ちゃんと考えてくれてるんだね","Produser-san……
+kamu benar-benar memikirkan Amana."
+0000000000000,プロデューサー,"当たり前じゃないか
+俺は甘奈のプロデューサーなんだからな","Tentu saja.
+Soalnya aku produser Amana."
+1014001020280,甘奈,プロデューサーさん、ありがとっ！,"Produser-san, terima kasih!"
+1014001020290,甘奈,じゃあ、とことん話聞いてもらうねっ,Kalau begitu dengarkan ceritaku sampai tuntas.
+info,produce_events/101400102.json,,
+Translator,,,

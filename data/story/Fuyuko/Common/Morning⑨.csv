@@ -1,0 +1,36 @@
+id,name,text,trans
+0000000000000,プロデューサー,"冬優子、それは……
+料理の本を読んでるのか？","Fuyuko, itu……
+Kamu membaca buku masakan?"
+1018001000910010,冬優子,"うん
+最近仕事ばっかでしてなかったからね","Iya.
+Belakangan ini saya cuma bekerja dan nggak melakukannya."
+1018001000910020,冬優子,"たまには新しいの作りたいなー……って
+何よ、変な顔して","Kadang-kadang saya ingin membuat yang baru……
+Apa, sih, wajahmu aneh begitu?"
+0000000000000,プロデューサー,ああ、いや……,"Ah, bukan……"
+select,,今度食べさせてくれ,Lain kali beri aku makan.
+select,,意外だな,"Di luar dugaan, ya."
+select,,ちゃんと作れるのか？,"Kamu bisa membuatnya
+dengan benar?"
+1018001000910030,冬優子,"な……っ
+……だ、ダメなわけじゃ、ないけど……","A-apa……
+……B-bukan nggak boleh, sih……"
+1018001000910040,冬優子,"ふゆの手料理は特別なんだから
+ちゃーんとわかってるんでしょうね？","Masakan rumahan saya spesial, lho.
+Kamu paham dengan benar, kan?"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, kami bisa bicara dengan menyenangkan.)"
+1018001000910050,冬優子,意外と家庭的って、結構ポイント高いのよ？,"Di luar dugaan keibuan itu poinnya cukup tinggi, lho?"
+1018001000910060,冬優子,"あははっ、仕事の時に上手く活かせたら、
+もっとふゆの人気が出るかもね！","Ahaha, kalau bisa dimanfaatkan dengan baik saat bekerja,
+mungkin saya jadi lebih populer!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bisa bicara biasa, ya?)"
+1018001000910070,冬優子,"あったりまえでしょ
+これでもそこそこ得意なんだから","Sudah jelas, kan?
+Saya cukup pandai dalam hal ini."
+1018001000910080,冬優子,"人を見かけで判断しないでよ
+あんた、プロデューサーでしょ？","Jangan menilai orang dari penampilan.
+Kamu Produser, kan?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Seharusnya aku bilang hal lain……)
+info,produce_communications/101800100091.json,,
+Translator,Autumn Cloud,,

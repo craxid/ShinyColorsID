@@ -1,0 +1,68 @@
+id,name,text,trans
+1015004060010,甜花,──それでね……,"──Lalu, ya..."
+1015004060020,甜花,"甜花、ライブで……
+なんて喋ったか……あんまり覚えてない、けど……","Tenka tidak terlalu ingat
+apa yang Tenka bicarakan di live, tapi..."
+1015004060030,甜花,"お客さん……
+嬉しそうだったり、泣いてくれてたりしてて……","Penonton kelihatan senang
+dan ada yang menangis..."
+1015004060040,甜花,"その景色は、
+すっごく……覚えてる……","Pemandangan itu
+sangat Tenka ingat..."
+0,プロデューサー,……そうか,"...Begitu, ya."
+0,プロデューサー,"きっと、お客さんに
+甜花の気持ちが届いたんだな","Pasti perasaanmu sampai
+ke penonton, Tenka."
+1015004060050,甜花,う、うん……！,I-iya...!
+1015004060060,甜花,……頑張って、よかった……,...Syukurlah Tenka berjuang...
+1015004060070,甜花,あと、プロデューサーさんも……,Lalu Produser-san juga...
+1015004060080,甜花,"いっぱい頑張ってくれて……
+ありがと……","sudah banyak berjuang...
+terima kasih..."
+0,プロデューサー,……！,...!
+0,プロデューサー,"はは……
+そりゃあ、プロデューサーだからなあ","Haha...
+ya karena aku produser, sih."
+0,プロデューサー,……けど、どういたしまして,...Tapi sama-sama.
+1015004060090,甜花,"うん……
+にへへ……","Iya...
+nihehe..."
+0,プロデューサー,"ああ、電話だ
+すまん、ちょっと出るな","Ah, telepon.
+Maaf, aku angkat sebentar, ya."
+1015004060100,甜花,あ、うん……！,"Ah, iya...!"
+0,プロデューサー,"──いえいえ
+今後ともどうぞよろしくお願いいたします！","──Tidak, tidak.
+Mohon kerja samanya juga ke depannya!"
+0,プロデューサー,はい、それでは失礼いたします──,"Baik, kalau begitu permisi──"
+0,プロデューサー,……すまん、話の途中だったのに,"...Maaf, padahal kita sedang bicara."
+1015004060110,甜花,う、ううん……！,Ti-tidak apa-apa...!
+1015004060120,甜花,…………,............
+1015004060130,甜花,"プロデューサーさん……
+ライブ……終わっても、忙しそう……だね","Produser-san...
+meski live sudah selesai, kelihatan sibuk, ya."
+0,プロデューサー,"ははっ
+この前のライブが評判だからな","Haha.
+Karena live sebelumnya dapat reputasi bagus, kan."
+0,プロデューサー,甜花も俺も、忙しくなるぞ……！,"Kamu dan aku akan jadi sibuk, Tenka...!"
+1015004060140,甜花,わ……,Wa...
+0,プロデューサー,"──というわけで
+これからも頑張らなきゃだな","──Jadi
+kita harus berjuang mulai sekarang, ya."
+1015004060150,甜花,……うん,...Iya.
+1015004060160,甜花,"……──
+甜花ね……","...──
+Tenka, ya..."
+1015004060170,甜花,"プロデューサーさんが、頑張ってるって
+知ってるけど……言うね","Tenka tahu Produser-san sedang berjuang,
+tapi Tenka bilang, ya."
+1015004060180,甜花,頑張れ、プロデューサーさん……！,"Semangat, Produser-san...!"
+0,プロデューサー,……！,...!
+0,プロデューサー,……それじゃあ、俺からも言わせてくれ,...Kalau begitu biarkan aku juga bilang.
+0,プロデューサー,頑張れ、甜花！,"Semangat, Tenka!"
+1015004060190,甜花,"にへへ……
+うん……！","Nihehe...
+iya...!"
+1015004060191,甜花＆プロデューサー,頑張れ、頑張れ──,"Semangat, semangat──"
+info,produce_events/101500406.json,,
+Translator,kotonekotoP,,

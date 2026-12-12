@@ -1,0 +1,30 @@
+id,name,text,trans
+4015001000220010,甜花,"うん……大丈夫、大丈夫……
+プロデューサーさん……甜花のこと、見ててね……","Iya... tidak apa-apa, tidak apa-apa...
+Produser-san... lihat Tenka, ya..."
+0000000000000,プロデューサー,"（少しずつ自信がでてきたみたいだな
+後押しをしてやれる言葉は……）","(Sepertinya dia sedikit demi sedikit jadi percaya diri.
+Kata apa yang bisa mendorongnya...)"
+select,,"ファンのみんなにも
+見てもらおう！","Ayo perlihatkan juga
+ke semua penggemar!"
+select,,目に焼き付けておくよ,Aku akan mengukirnya di mata
+select,,ファイトだ！,Semangat!
+4015001000220020,甜花,"う、うん……っ！　ちょっと怖いけど……
+み、みんなの応援に……応えたい、から……っ","I-iya...! Sedikit menakutkan, tapi...
+Tenka ingin menjawab dukungan semua orang...!"
+0000000000000,プロデューサー,"（自信に弾みをつけてあげられたみたいだ
+ファンからの期待を、力に変えられそうだな！）","(Sepertinya aku bisa memberi dorongan pada percaya dirinya.
+Harapan penggemar bisa dia ubah jadi kekuatan!)"
+4015001000220030,甜花,"にへへ……ちょっと恥ずかしい……
+でも……見ててくれるから……頑張れる、よ……！","Nihehe... sedikit malu...
+tapi karena Produser-san melihat, Tenka bisa berjuang, lho...!"
+0000000000000,プロデューサー,（うん、いい感じに和んだみたいだな）,"(Iya, sepertinya suasana jadi baik.)"
+4015001000220040,甜花,"ひゃっ……？　う、うん……
+が、頑張ってくる、ね……","Hya...? I-iya...
+Te-Tenka akan berjuang, ya..."
+0000000000000,プロデューサー,"（元気づけてあげたかったが、
+甜花を驚かせてしまったようだ……）","(Aku ingin menyemangatinya,
+tapi sepertinya malah mengejutkan Tenka...)"
+info,produce_communication_cheers/401500100022.json,,
+Translator,,,

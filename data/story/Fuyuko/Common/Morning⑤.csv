@@ -1,0 +1,35 @@
+id,name,text,trans
+1018001000510010,冬優子,おはようございますっ！,Selamat pagi!
+0000000000000,プロデューサー,"冬優子、おはよう
+珍しく、ずいぶんぎりぎりの時間だな","Fuyuko, selamat pagi.
+Tumben waktunya sangat mepet, ya."
+1018001000510020,冬優子,"その……
+……えへへ、ちょっと寝坊しちゃって","Anu……
+……Ehehe, saya sedikit bangun kesiangan."
+0000000000000,プロデューサー,"（……冬優子のことだから、
+何か事情があっても言わないだろうな）","(……Karena ini Fuyuko,
+walau ada keadaan apa pun dia nggak akan bilang, ya.)"
+select,,冬優子は優しいんだな,"Fuyuko baik, ya."
+select,,明日からは気を付けよう,Mulai besok berhati-hatilah.
+select,,本当はどうなんだ？,Sebenarnya ada apa?
+1018001000510030,冬優子,"…………！
+えへへ、実は来る途中、道案内をしてたんです","………………!
+Ehehe, sebenarnya dalam perjalanan ke sini saya menunjukkan jalan."
+1018001000510040,冬優子,"プロデューサーさんには……
+なんでもお見通しなんですね♡","Kepada Produser-san……
+semuanya kelihatan, ya♡"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, kami bisa bicara dengan menyenangkan.)"
+1018001000510050,冬優子,"はぁい！
+明日からは、気を付けます","Baik!
+Mulai besok saya akan berhati-hati."
+1018001000510060,冬優子,えへへ、ごめんなさい♡,"Ehehe, maaf♡"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bisa bicara biasa, ya?)"
+1018001000510070,冬優子,"ど、どうって……
+ふゆが嘘ついてるっていうんですか？","A-apa maksudnya……
+Maksudmu saya berbohong?"
+1018001000510080,冬優子,"ひどいです……
+プロデューサーさん……","Kejam……
+Produser-san……"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Seharusnya aku bilang hal lain……)
+info,produce_communications/101800100051.json,,
+Translator,Autumn Cloud,,

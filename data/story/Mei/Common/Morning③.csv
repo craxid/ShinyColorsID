@@ -1,0 +1,27 @@
+id,name,text,trans
+0000000000000,プロデューサー,愛依、さっきからスマホ鳴ってるぞ,"Mei, dari tadi smartphone-mu berbunyi lho"
+1019001000310010,愛依,はいはーい、サンキュ、プロデューサー,"Ya ya, thank you, Produser"
+1019001000310020,愛依,うっわ……！　メッセ20件も来てるし！,Uwa……! Pesan datang 20 lho!
+0000000000000,プロデューサー,（すごい数だな……）,(Jumlah hebat ya……)
+select,,友達が多いんだな,Temanmu banyak ya
+select,,"バッテリーが
+厳しそうだ","Baterainya
+sepertinya berat"
+select,,返信が大変そうだ,Balasnya sepertinya berat
+1019001000310030,愛依,"そんなことないけどね～
+これ、だいたい仲良いグループの通知だから","Tidak begitu sih~
+Ini kira-kira notifikasi grup yang akrab"
+1019001000310040,愛依,ま、でもみんなちょーいい子なんだけど♪,Yah tapi semuanya anak sangat baik sih♪
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa bicara menyenangkan ya)"
+1019001000310050,愛依,"あ、わかる～？
+１日もたないんだよね～","Ah, mengerti~?
+Tidak tahan sehari lho~"
+1019001000310060,愛依,マジで充電器手放せないんだけど,Benar-benar tidak bisa lepas dari charger sih
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, bisa bicara biasa ya)"
+1019001000310070,愛依,え～、そんなことなくない？,"E~, tidak begitu kan?"
+1019001000310080,愛依,"あ、もしかしてプロデューサー
+こういうの面倒だと思っちゃうタイプ～？","Ah, jangan-jangan Produser
+tipe yang menganggap hal seperti ini merepotkan~?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh……gawat. Seharusnya bilang hal lain ya……)
+info,produce_communications/101900100031.json,,
+Translator,Batsu,,

@@ -1,0 +1,20 @@
+id,name,text,trans
+4014001000130010,甘奈,プロデューサーさん、今日の甘奈、どうかな？,"Produser-san, Amana hari ini bagaimana?"
+0000000000000,プロデューサー,（……そうだな）,(……Begitu.)
+select,,少し髪がハネてる,Rambutmu sedikit mencuat.
+select,,調子はよさそうだな,Kondisimu kelihatan\nbagus ya.
+select,,超イケてるよ！,Kamu keren banget!
+4014001000130020,甘奈,"え！？　あ、ホントだ！　気付かなかったよ
+……よし、これで完璧だね！　教えてくれてありがとっ☆","Eh!? Ah, benar! Aku tidak sadar.
+……Baik, dengan ini sempurna! Terima kasih sudah memberitahuku☆"
+0000000000000,プロデューサー,（うん、これで気になるところはなくなったようだ）,"(Iya, dengan ini kelihatannya tidak ada lagi yang mengganjal.)"
+4014001000130030,甘奈,"うん、確かに調子は良いかな！
+じゃあ、行ってくるね！","Iya, memang kondisiku bagus!
+Kalau begitu aku pergi dulu!"
+0000000000000,プロデューサー,（いつも通りの甘奈だ）,(Amana seperti biasa.)
+4014001000130040,甘奈,"えぇっ……あ、うん。そうだね
+プロデューサーさんがそんなテンションで話すの珍しいね","Eh…… ah, iya. Betul juga.
+Jarang Produser-san bicara dengan semangat seperti itu."
+0000000000000,プロデューサー,（少しびっくりさせてしまったようだ……）,(Kelihatannya aku sedikit mengejutkannya……)
+info,produce_communication_cheers/401400100013.json,,
+Translator,,,

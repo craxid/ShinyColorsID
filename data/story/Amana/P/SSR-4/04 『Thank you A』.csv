@@ -1,0 +1,106 @@
+id,name,text,trans
+0000000000000,プロデューサー,……,...
+0000000000000,プロデューサー,"……よし！
+完全に治ったぞ！","...Oke!
+Sudah sembuh total!"
+0000000000000,プロデューサー,"……
+甘奈が看病してくれたおかげだな……","...
+Berkat Amana merawatku ya..."
+0000000000000,プロデューサー,──今出ます！,--Aku keluar sekarang!
+2014009040010,甘奈,"プロデューサーさん、おはよう
+……もう大丈夫そうだね……！","Produser-san, selamat pagi.
+...Kayaknya sudah nggak apa-apa ya...!"
+0000000000000,プロデューサー,"ああ！
+この通り、全快だよ！","Ya!
+Seperti ini, sudah sembuh total!"
+2014009040020,甘奈,えへへ、やったね☆,"Ehehe, berhasil ya☆"
+0000000000000,プロデューサー,ああ！,Ya!
+0000000000000,プロデューサー,"今日からは撮影
+しっかり立ち会えるぞ","Mulai hari ini aku bisa mendampingi syuting
+dengan benar."
+0000000000000,プロデューサー,甘奈が看病してくれたおかげだよ,Berkat Amana merawatku.
+2014009040030,甘奈,えへへ、役に立てたみたいでうれしい……,"Ehehe, aku senang kayaknya bisa membantu..."
+0000000000000,プロデューサー,"本当に助かった
+こんなに手厚く看病してもらったの、初めてだよ","Benar-benar tertolong.
+Ini pertama kali aku dirawat setulus ini."
+2014009040040,甘奈,もう～、褒めすぎだって～,"Aduh~, kamu memuji berlebihan~"
+0000000000000,プロデューサー,そんなことないぞ,Nggak kok.
+2014009040050,甘奈,"……プロデューサーさんにだったから
+ちょっとだけ特別に……","...Karena untuk Produser-san,
+sedikit saja kubuat spesial..."
+0000000000000,プロデューサー,ん？,Hm?
+2014009040060,甘奈,なんでもない！,Bukan apa-apa!
+0000000000000,プロデューサー,"そうか？
+じゃ、そろそろ出発し──","Begitu ya?
+Kalau begitu, ayo segera berangkat--"
+0000000000000,プロデューサー,──けほっ,--Uhuk
+2014009040070,甘奈,……大丈夫！？,...Nggak apa-apa!?
+0000000000000,プロデューサー,咳だけはまだ少し出るみたいだな……,Kayaknya batuknya saja masih sedikit keluar ya...
+0000000000000,プロデューサー,"……甘奈、先に行っててもらえるか？
+咳止めの薬、飲んでくるから","...Amana, bisa pergi duluan?
+Aku mau minum obat batuk dulu."
+2014009040080,甘奈,ううん、待ってるよ,"Nggak, aku menunggu."
+2014009040090,甘奈,"病み上がりのプロデューサーさんを
+ひとりにしておくの、嫌だもん","Aku nggak mau membiarkan Produser-san yang baru sembuh
+sendirian."
+0000000000000,プロデューサー,"甘奈……
+ありがとう、じゃあ、ちょっとだけ待っててくれ","Amana...
+Terima kasih, kalau begitu tunggu sebentar ya."
+2014009040100,甘奈,うん！,Ya!
+0000000000000,プロデューサー,待たせてすまん！,Maaf sudah membuatmu menunggu!
+2014009040110,甘奈,"大丈夫だよ☆
+じゃ、行こっか！","Nggak apa-apa☆
+Kalau begitu, ayo pergi!"
+select,,ああ、行こう,"Ya, ayo pergi."
+select,,"長く休んだこと
+監督に謝罪しよう","Aku akan minta maaf pada sutradara
+karena lama istirahat."
+select,,けど、よかったよ,"Tapi, syukurlah."
+2014009040120,甘奈,"あ！　プロデューサーさん
+ネクタイが曲がってるかも！","Ah! Produser-san,
+dasimu kayaknya miring!"
+0000000000000,プロデューサー,"……おぉ、本当だ……
+はは、病み上がりだとダメだな","...Oh, benar...
+Haha, kalau baru sembuh memang nggak bagus ya."
+2014009040130,甘奈,ちょっと待ってね,Tunggu sebentar ya.
+2014009040140,甘奈,……,...
+2014009040150,甘奈,これでよし、と！,Dengan ini beres!
+0000000000000,プロデューサー,ありがとう、じゃ、今度こそ行こう,"Terima kasih, kalau begitu kali ini ayo pergi."
+2014009040160,甘奈,うん！,Ya!
+0000000000000,プロデューサー,こういうことはしっかりしないとな,Hal seperti ini harus dilakukan dengan benar ya.
+2014009040170,甘奈,甘奈も一緒に行った方がいい……？,Amana ikut juga lebih baik...?
+0000000000000,プロデューサー,いや、甘奈は悪くないんだから大丈夫だ,"Nggak, Amana nggak salah jadi nggak apa-apa."
+2014009040180,甘奈,……プロデューサーさん……どうだった……？,...Produser-san... bagaimana...?
+0000000000000,プロデューサー,甘奈のおかげで褒められたよ,"Berkat Amana, aku dipuji."
+2014009040190,甘奈,……どういうこと……？,...Maksudnya...?
+0000000000000,プロデューサー,"『まだ新人なのに、とてもしっかりやっていた
+本人の力もあるけど、君がよく育てているからだろう』って","'Padahal masih pemula, dia bekerja dengan sangat rapi.
+Ada kemampuan dirinya juga, tapi pasti karena kamu membimbingnya dengan baik.'"
+0000000000000,プロデューサー,そう言われたよ,Begitu katanya.
+0000000000000,プロデューサー,"それにしても、甘奈ほどの子を担当できているなんて、
+俺は本当に恵まれてるな","Ngomong-ngomong, bisa menangani anak sehebat Amana,
+aku benar-benar beruntung ya."
+2014009040200,甘奈,……それは違うよ、プロデューサーさん,"...Itu salah, Produser-san."
+2014009040210,甘奈,"プロデューサーさんが頑張ってくれるから
+甘奈だって頑張れるの","Karena Produser-san berusaha keras,
+Amana juga bisa berusaha."
+2014009040220,甘奈,"だから、今回褒められたのは
+プロデューサーさんの、努力の結果だよ！","Karena itu, pujian kali ini
+adalah hasil usaha Produser-san!"
+2014009040230,甘奈,ん？,Hm?
+0000000000000,プロデューサー,ほら、今日は特に重要なシーンだし,"Lihat, hari ini adegan yang sangat penting,"
+0000000000000,プロデューサー,万全な体調で見届けたかったからさ,jadi aku ingin menyaksikannya dalam kondisi tubuh terbaik.
+2014009040240,甘奈,……,...
+2014009040250,甘奈,"『えへへ、君のぜーんぶ
+私、大好きだよっ☆』","'Ehehe, semua tentangmu
+aku suka sekali☆'"
+0000000000000,プロデューサー,！　今日の撮影のセリフか……！,! Itu dialog syuting hari ini ya...!
+0000000000000,プロデューサー,"相当練習したみたいだな
+すごく引き込まれたよ","Kayaknya kamu latihan banyak sekali ya.
+Aku sangat terbawa suasana."
+2014009040260,甘奈,"やったね！
+本番はもっと頑張っちゃうから期待してて！","Berhasil!
+Saat tampil sebenarnya aku akan berusaha lebih lagi, jadi nantikan ya!"
+2014009040270,甘奈,えへへっ,Ehehe
+info,produce_events/201400904.json,,
+Translator,Yuzukicchi,,

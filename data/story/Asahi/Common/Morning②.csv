@@ -1,0 +1,24 @@
+id,name,text,trans
+0000000000000,プロデューサー,うわ！　なんだこれ！,Uwa! Apa ini!
+1017001000210010,あさひ,プロデューサーさんじゃないっすか,"Oh, Produser-san toh"
+1017001000210020,あさひ,どうしたんすか？　そんなにびっくりして,Ada apa? Kok kaget banget gitu
+0000000000000,プロデューサー,（散らかしたことに気付いていないのか……）,(Dia nggak sadar sudah bikin berantakan ya……)
+select,,探し物はこれだな,Yang kamu cari ini kan
+select,,早く片付けなさい,Cepat bereskan
+select,,足の踏み場が……,"Nggak ada tempat
+buat berpijak……"
+1017001000210030,あさひ,なんでわかったっすか！？,Kok kamu tahu!?
+1017001000210040,あさひ,"何か面白い力でも持ってるんすか！　プロデューサーさん
+もっと見せてほしいっす","Kamu punya kekuatan aneh ya! Produser-san
+Tunjukin lagi dong"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya seru juga)"
+1017001000210050,あさひ,"片付けるんすか？
+……まぁ、確かに散らかってるっすね","Dibereskan?
+……Yah, emang berantakan sih ya"
+1017001000210060,あさひ,よぉーし、やるっすよ～！,"Okeee, aku kerjain ya~!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan bisa ngobrol normal lah)"
+1017001000210070,あさひ,まだまだ歩けるじゃないっすか！,Masih bisa jalan kok!
+1017001000210080,あさひ,あっちとか、あとそっちとか！,"Di situ tuh, terus di sana juga!"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… Aduh. Harusnya aku bilang hal lain……)
+info,produce_communications/101700100021.json,,
+Translator,Autumn Cloud,,

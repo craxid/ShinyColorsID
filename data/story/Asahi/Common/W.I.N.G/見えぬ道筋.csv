@@ -1,0 +1,102 @@
+id,name,text,trans
+0000000000000,プロデューサー,あさひ、おはよう,"Asahi, selamat pagi"
+0000000000000,プロデューサー,……いないか、ということは……,"……Dia nggak ada ya, artinya……"
+1017001030010,あさひ,よっ……はっ……ほっ……！,Yop…… Hah…… Hop……!
+1017001030020,あさひ,"……違うなぁ……
+なかなか上手くいかない……","……Beda ya……
+Nggak berhasil-berhasil……"
+1017001030030,あさひ,じゃあ、ここをこうして……,Kalau gitu di sini kayak gini……
+1017001030040,あさひ,……,……
+1017001030050,あさひ,ん～～～……？,Hmm~~~……?
+0000000000000,プロデューサー,"やっぱりここか
+あさひ、おはよう","Memang di sini ya.
+Asahi, selamat pagi"
+1017001030060,あさひ,ん～～～～！,Hmm~~~~!
+0000000000000,プロデューサー,あさひ？,Asahi?
+1017001030070,あさひ,……あ！　プロデューサーさん、おはよっす！,"……Oh! Produser-san, selamat pagi!"
+0000000000000,プロデューサー,ああ、おはよう,"Iya, selamat pagi"
+0000000000000,プロデューサー,"ところで、この間から同じ練習をしているようだけど
+……大丈夫か？","Ngomong-ngomong, dari tempo hari kayaknya kamu latihan yang sama sih,
+……Kamu nggak apa-apa?"
+1017001030080,あさひ,"そうなんすよ！
+なんでなんすかね……？","Iya!
+Kenapa ya……?"
+0000000000000,プロデューサー,ん？,Hm?
+1017001030090,あさひ,全然、この映像の通りにならないんすよ,Sama sekali nggak jadi kayak video ini lho
+0000000000000,プロデューサー,"映像の通りに……
+それが理由で、そのステップを続けていたのか","Kayak video……
+Itu alasannya kamu terus lakukan langkah itu ya?"
+0000000000000,プロデューサー,"でも俺が見る限り
+もうほとんどできてると思うけどな","Tapi sejauh yang kulihat
+menurutku hampir bisa kok"
+1017001030100,あさひ,でも、完璧に同じではないじゃないっすか？,Tapi nggak sama sempurna kan?
+1017001030110,あさひ,どうやったらこんなふうになれるんすかね～……,Gimana caranya biar bisa kayak gini ya~……
+0000000000000,プロデューサー,"そうだな……まず、あさひは現状で
+かなりよくできていると断ったうえでだけどな","Gimana ya…… Pertama, dengan catatan Asahi sekarang
+sudah cukup bagus sih, tapi ya"
+1017001030120,あさひ,ふんふん……！,Hmm-hmm……!
+select,,全体の動きを見直そう,"Ayo tinjau ulang
+gerakan keseluruhannya"
+select,,焦りすぎはよくない,"Terlalu buru-buru
+nggak bagus"
+select,,ステップは完璧だ,Langkahmu sempurna
+0000000000000,プロデューサー,全体の動きを見直そう,Ayo tinjau ulang gerakan keseluruhannya
+0000000000000,プロデューサー,"今のあさひに必要なのは、高度な技術じゃない
+バランス感覚だ","Yang Asahi perlukan sekarang bukan teknik tingkat tinggi,
+tapi rasa keseimbangan"
+1017001030130,あさひ,バランス感覚？,Rasa keseimbangan?
+0000000000000,プロデューサー,"ああ。あれも見せよう、これも見せようと考えすぎると
+かえって見栄えが悪くなることがあるからな","Iya. Kalau terlalu mikir mau tunjukkan ini, mau tunjukkan itu,
+malah bisa bikin tampilannya buruk soalnya"
+0000000000000,プロデューサー,"ファンに見せたいことをひとつに絞って
+それを見せるために一番いい動きを考えるんだ","Persempit hal yang mau ditunjukkan ke penggemar jadi satu,
+lalu pikirkan gerakan terbaik buat menunjukkannya"
+1017001030140,あさひ,ふんふん……勉強になるっす……,Hmm-hmm…… Jadi pelajaran nih……
+0000000000000,プロデューサー,"（……こうやって熱心に耳を傾ける姿を見てると
+あさひの成長が早いのも、うなずけるよな）","(……Lihat dia dengar tekun kayak gini,
+pertumbuhan Asahi cepat juga masuk akal ya)"
+1017001030150,あさひ,他にもないっすか？　もっと聞きたいっす！,Ada lagi nggak? Aku mau dengar lebih banyak!
+0000000000000,プロデューサー,わかった、じゃあ他にもちょっと難しいことを教えるぞ,"Siap, kalau gitu kuajarin hal lain yang agak susah ya"
+1017001030160,あさひ,"やった！　嬉しいっす！
+心して聞くっす、プロデューサーさん！","Yay! Aku senang!
+Aku dengar baik-baik, Produser-san!"
+0000000000000,off,off,off
+0000000000000,プロデューサー,焦りすぎはよくない,Terlalu buru-buru nggak bagus
+0000000000000,プロデューサー,"今教えることはできるけど、色々言い過ぎても
+よくないからな","Sekarang bisa kuajarin sih, tapi kalau kebanyakan bilang macam-macam
+nggak bagus soalnya"
+1017001030170,あさひ,え～！　わたし早く知りたいっす！,Eeh! Aku mau cepat tahu lho!
+0000000000000,,知りたい知りたい知りたい～！,"Mau tahu, mau tahu, mau tahu~!"
+0000000000000,プロデューサー,"ま、まあ落ち着け……
+あさひはまだアイドルになったばかりだ","Te-tenang dulu……
+Asahi baru aja jadi idol"
+0000000000000,プロデューサー,"焦る気持ちもわかるが、色々と教えすぎると
+あさひは無理をしちゃいそうで心配なんだよ","Perasaan buru-burumu aku paham sih, tapi kalau terlalu banyak kuajarin macam-macam,
+aku khawatir Asahi bakal memaksakan diri lho"
+0000000000000,プロデューサー,だから、もう少しゆっくりといこう,Makanya ayo jalan sedikit lebih pelan ya
+1017001030180,あさひ,うーん……楽しみは後に取っとくってことっすね……？,Hmm…… Artinya kesenangannya disimpan buat nanti ya……?
+1017001030190,あさひ,"あはは、ならそういうことにしとくっす
+プロデューサーさん！","Ahaha, kalau gitu anggap aja begitu deh,
+Produser-san!"
+0000000000000,off,off,off
+0000000000000,プロデューサー,ステップは完璧だ,Langkahmu sempurna
+1017001030200,あさひ,ホントっすか！？,Serius!?
+0000000000000,プロデューサー,"ああ、たくさん練習しただけあって
+これ以上ないくらいにできてると思うぞ","Iya, sesuai kamu latihan banyak,
+menurutku sudah bisa sampai nggak ada lagi di atasnya lho"
+0000000000000,プロデューサー,"だからその分、ほかの部分の完成度が気になるんだ
+まあ、どれもレベルが高くはあるんだけどな","Makanya sebanding itu aku penasaran kesempurnaan bagian lain.
+Yah, semuanya levelnya tinggi sih, tapi ya"
+1017001030210,あさひ,じゃあ、他も完璧にするっす！,Kalau gitu bagian lain juga kubikin sempurna!
+0000000000000,プロデューサー,"そうだな。でも、例の映像をただ真似るだけじゃ
+完璧だとは言えないぞ","Iya ya. Tapi kalau cuma meniru video itu aja
+nggak bisa dibilang sempurna lho"
+0000000000000,プロデューサー,"ここまでしっかり固めたステップを軸にしながら
+あさひに合った、パフォーマンスを身につけていくんだ","Sambil jadikan langkah yang sudah kamu mantapkan sejauh ini porosnya,
+kamu kuasai penampilan yang cocok buat Asahi ya"
+1017001030220,あさひ,"プロデューサーさん、ありがとっす！
+わたし、もっともっとやれそうっす！","Produser-san, makasih!
+Aku kayaknya bisa lebih banyak lagi!"
+0000000000000,off,off,off
+info,produce_events/101700103.json,,
+Translator,Autumn Cloud/Cheez,,

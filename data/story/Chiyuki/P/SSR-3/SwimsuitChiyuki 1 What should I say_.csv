@@ -1,0 +1,81 @@
+id,name,text,trans
+0000000000000,プロデューサー,千雪……？,Chiyuki……?
+2016008010010,千雪,"──わ、プロデューサーさん……！？
+おはようございますっ","──Wah, Produser-san……!?\nSelamat pagi"
+0000000000000,プロデューサー,"おはよう
+やっぱり千雪だったか",Selamat pagi\nMemang Chiyuki ya
+0000000000000,プロデューサー,こんな朝早くから……ランニングか？,Sepagi ini…… lari ya?
+2016008010020,千雪,"は、はいっ
+寮から軽く走ってきたんです",I-iya\nSaya berlari ringan dari asrama
+2016008010030,千雪,"それで今は、公園で何してたかっていうと
+休憩しているところで……","Lalu sekarang, soal apa yang saya lakukan di taman\nsaya sedang istirahat……"
+0000000000000,プロデューサー,はは、見てればわかるよ,"Haha, kalau melihat juga paham lho"
+2016008010040,千雪,"……そ、そうですよね！
+あはは……！",……I-iya ya!\nAhaha……!
+0000000000000,プロデューサー,でも、朝から走るなんて頑張ってるな,"Tapi, berlari sejak pagi kamu berusaha ya"
+2016008010050,千雪,いえ、そんなことないんです……！,"Tidak, bukan begitu……!"
+2016008010060,千雪,"ただ最近は日中の気温が高いから、
+朝早くに走っちゃおうって決めているだけで……","Hanya belakangan ini suhu siang tinggi,\nsaya memutuskan berlari pagi-pagi saja……"
+2016008010070,千雪,"……それに、それを言うなら
+プロデューサーさんもですよ","……Lalu, kalau bilang begitu\nProduser-san juga lho"
+0000000000000,プロデューサー,……？,……?
+2016008010080,千雪,こんな朝早くから、どうされたんですか……？,"Sepagi ini, Anda kenapa……?"
+0000000000000,プロデューサー,"ああ……
+俺も、千雪と同じような感じだよ",Ah……\naku juga sama seperti Chiyuki
+0000000000000,プロデューサー,"日中は暑いからな……
+少しでも涼しいうちに出勤しちゃおうと思ってさ",Siang panas sih……\naku berpikir berangkat kerja selagi sedikit sejuk
+2016008010090,千雪,ふふ、そうだったんですね,"Fufu, begitu rupanya"
+0000000000000,プロデューサー,……なんかさ、夏の朝って特別な感じがするよな,"……Entah kenapa, pagi musim panas terasa istimewa ya"
+0000000000000,プロデューサー,"昼前には暑くなるし
+束の間の涼しさだからなのか──",Sebelum siang jadi panas\nkarena kesejukan sesaat ya──
+0000000000000,プロデューサー,"この瞬間は今だけなんだって思うよ
+……って、当たり前のことなんだけどな","Aku berpikir momen ini hanya sekarang\n……eh, itu hal yang wajar sih"
+2016008010100,千雪,"……あ、私も、ベンチに座りながら
+ぼーっとそんなことを思ってたところです……！","……Ah, saya juga, sambil duduk di bangku\nmelamun memikirkan hal seperti itu……!"
+0000000000000,プロデューサー,千雪もそうだったか,Chiyuki juga begitu ya
+0000000000000,プロデューサー,──空気が気持ちいいな,──Udaranya enak ya
+2016008010110,千雪,……はい,……Iya
+0000000000000,プロデューサー,"──そういえば千雪、今日は
+午後から事務所で撮影の打ち合わせの予定だよな？","──Ngomong-ngomong Chiyuki, hari ini\nsore ada jadwal rapat pemotretan di kantor, kan?"
+2016008010120,千雪,はい……！,Iya……!
+0000000000000,プロデューサー,"午後もまたよろしく頼むよ……って
+もうこんな時間か……！",Sore juga mohon bantuannya ya…… eh\nsudah waktu ini ya……!
+0000000000000,プロデューサー,"──というか
+千雪はランニングの途中だったんだよな",──Ngomong-ngomong\nChiyuki sedang di tengah lari ya
+0000000000000,プロデューサー,邪魔してしまってすまない……,Maaf mengganggu……
+2016008010130,千雪,いっ、いえ……！,Ti-tidak……!
+0000000000000,プロデューサー,──それじゃあ,──Kalau begitu
+select,,"日焼けには
+気を付けるんだぞ",Hati-hati\nsengatan matahari ya
+select,,また事務所でな,Sampai jumpa\ndi kantor ya
+select,,無理はしないようにな,Jangan memaksakan diri ya
+2016008010140,千雪,"はい……！
+水着での撮影も控えてますもんね……！",Baik……!\nPemotretan baju renang juga menunggu sih ya……!
+0000000000000,プロデューサー,ああ、そうだな,"Iya, betul ya"
+2016008010150,千雪,"…………プロデューサーさん
+その、今日は──","…………Produser-san\nanu, hari ini──"
+2016008010160,千雪,"……き、今日の打ち合わせ、
+頑張りますね！　あはは……！","……Ra-rapat hari ini,\nsaya akan berusaha ya! Ahaha……!"
+0000000000000,プロデューサー,"……？
+お、おう",……?\nO-oke
+0000000000000,プロデューサー,それじゃあ、また後でな,"Kalau begitu, sampai nanti ya"
+2016008010170,千雪,"（プロデューサーさん、
+その、今日は──）","(Produser-san,\nanu, hari ini──)"
+2016008010180,千雪,朝から、お話しできて嬉しかったです,"Sejak pagi, saya senang bisa bicara"
+2016008010190,千雪,…………なんて,…………Begitu
+2016008010200,千雪,あ、はい……！,"Ah, baik……!"
+2016008010210,千雪,……また、後ほど──,……Sampai nanti──
+2016008010220,千雪,…………,…………
+2016008010230,千雪,（……『邪魔』だなんて……）,(……'Mengganggu' begitu……)
+2016008010240,千雪,…………そんなこと、ないんです,…………Bukan begitu
+0000000000000,プロデューサー,"少し涼しいとはいえ、油断は禁物だ
+水分補給はこまめにするんだぞ","Meski sedikit sejuk, jangan lengah\nminum air sering-sering lho"
+0000000000000,プロデューサー,"……って
+今更、わかってるかもしれないけど","……Eh\nsekarang, kamu mungkin sudah tahu sih"
+2016008010250,千雪,いえ、そんなこと……！,"Tidak, bukan begitu……!"
+0000000000000,プロデューサー,それじゃあ、また後で,"Kalau begitu, sampai nanti"
+2016008010260,千雪,"──あ……！
+……はい、また","──Ah……!\n……Baik, sampai nanti"
+2016008010270,千雪,…………,…………
+info,produce_events/201600801.json,,
+Translator,cloverbunz,,

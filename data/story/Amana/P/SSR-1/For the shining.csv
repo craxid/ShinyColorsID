@@ -1,0 +1,71 @@
+id,name,text,trans
+2014004030010,甘奈,ふたりでおでかけ……だよね,"Pergi berdua……, kan."
+2014004030020,甘奈,いつもより入念に……,Lebih teliti dari biasanya……
+2014004030030,甘奈,うん、オッケーかな☆,"Iya, oke☆"
+2014004030040,甘奈,"あ！　プロデューサーさん！
+もしかして、待たせちゃった？","Ah! Produser-san!
+Jangan-jangan aku membuatmu menunggu?"
+0000000000000,プロデューサー,"おはよう、甘奈
+大丈夫、まだ10分前だしな","Selamat pagi, Amana.
+Tidak apa-apa, masih 10 menit sebelumnya."
+2014004030050,甘奈,"えへ、そう言ってもらえると助かるかも
+今日は付き合ってくれてありがと！","Hehe, kalau dibilang begitu aku terbantu.
+Terima kasih sudah menemaniku hari ini!"
+2014004030060,甘奈,"お仕事の服だから
+プロデューサーさんの意見も聞きたくて","Soalnya pakaian untuk pekerjaan,
+aku ingin mendengar pendapat Produser-san juga."
+0000000000000,プロデューサー,"気にしなくて良いぞ
+イメージとの兼ね合いもあるからな","Tidak perlu sungkan.
+Soalnya ada keseimbangan dengan citra juga."
+2014004030070,甘奈,うん！　今日は色々とアドバイス欲しいな,Iya! Hari ini aku ingin berbagai saran.
+2014004030080,甘奈,"でも、ふたりっきりでお出かけだなんて
+まわりから見たらデートに見えちゃったりして☆","Tapi pergi hanya berdua,
+dari sekitar mungkin terlihat seperti kencan☆"
+0000000000000,プロデューサー,こら、からかうんじゃない,"Hei, jangan menggodaku."
+2014004030090,甘奈,"えへっ、ごめんね☆
+じゃあ行こっか、プロデューサーさんっ","Hehe, maaf☆
+Kalau begitu ayo pergi, Produser-san."
+2014004030100,甘奈,"このミニ、生地はスエードなんだ？　フレアがかわいー
+甘奈、こーいうの好きかも","Mini ini bahannya suede? Flare-nya lucu.
+Amana mungkin suka yang seperti ini."
+0000000000000,プロデューサー,テレビ映えもしそうだし、衣装との相性も良さそうだ,Kelihatannya bagus di TV dan cocok dengan kostum.
+0000000000000,プロデューサー,他のはどうだ？,Yang lain bagaimana?
+2014004030110,甘奈,"あっちのデニム地のも良さそうかな？
+それか向こうの花柄ワンピに白カーデを合わせて……","Yang bahan denim sebelah sana juga kelihatannya bagus?
+Atau gaun motif bunga sebelah sana dipadukan kardigan putih……"
+2014004030120,甘奈,うーん……悩むなぁ,Hmm…… aku bingung.
+2014004030130,甘奈,"プロデューサーさん、ちょっと試着してみるから
+実際に見て、意見もらっても良いかな？","Produser-san, aku akan mencoba memakainya sebentar,
+boleh lihat langsung dan beri pendapat?"
+0000000000000,プロデューサー,ああ、わかった,"Iya, paham."
+2014004030140,甘奈,えへへ、ありがとっ☆,"Hehe, terima kasih☆"
+2014004030150,甘奈,"どーにかふたつのコーデまで絞れたけど……
+どっちも良いな～","Aku berhasil mempersempit sampai dua padu padan, tapi……
+dua-duanya bagus."
+2014004030160,甘奈,"ピンクメインの甘々コーデかデニムを入れたのか
+プロデューサーさん、どっちが良いと思う？","Padu padan manis utama pink atau yang memasukkan denim,
+menurut Produser-san mana yang bagus?"
+0000000000000,プロデューサー,"そうだな……俺が選ぶならデニムの方かな
+テレビに映った時の印象が強くなる","Begitu…… kalau aku memilih, yang denim.
+Kesan saat terlihat di TV jadi kuat."
+2014004030170,甘奈,"なるほど……うんっ！　そうだね！
+プロデューサーさんの言った方にする！","Begitu…… iya! Betul juga!
+Aku akan memakai yang dikatakan Produser-san!"
+2014004030180,甘奈,"……ごめんね、プロデューサーさん
+めっちゃ時間かけちゃった","……Maaf, Produser-san.
+Aku memakan waktu banget."
+0000000000000,プロデューサー,"気にすることないぞ
+甘奈が納得できるものを買えて良かったじゃないか","Tidak perlu dipikirkan.
+Syukurlah kamu bisa membeli yang membuat Amana puas, kan."
+2014004030190,甘奈,"プロデューサーさんのおかげで良い服が買えたよ
+ホントにありがと！","Berkat Produser-san aku bisa membeli pakaian bagus.
+Benar-benar terima kasih!"
+2014004030200,甘奈,えへへ、この服でお仕事するの楽しみだな☆,"Hehe, aku menantikan bekerja dengan pakaian ini☆"
+0000000000000,プロデューサー,ああ、甘奈によく似合ってたからな,"Iya, soalnya sangat cocok untuk Amana."
+2014004030210,甘奈,"似合ってた……
+う、うん。ありがと……","Cocok untukku……
+I-iya. Terima kasih……"
+2014004030220,甘奈,……今日のおでかけ楽しかった,……Pergi hari ini menyenangkan.
+2014004030230,甘奈,……また、一緒に行けたら良いな,……Semoga lain kali bisa pergi bersama lagi.
+info,produce_events/201400403.json,,
+Translator,,,

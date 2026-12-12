@@ -1,0 +1,20 @@
+id,name,text,trans
+4019001000110010,愛依,プロデューサー、今日のうち、キマってるっしょ？,"Produser, aku hari ini pas kan?"
+0000000000000,プロデューサー,（そうだな……）,(Benar juga ya……)
+select,,写メっとくか,Foto yuk
+select,,いつもキマってるよ,Selalu pas lho
+select,,特にどの辺りだ？,Terutama bagian mana?
+4019001000110020,愛依,"お、マジでマジで～？　サンキュ！
+後で友達に自慢しよ～っと","Oh, serius serius~? Thank you!
+Nanti pamer ke teman ah"
+0000000000000,プロデューサー,（上手く乗せられたな）,(Berhasil mengikuti ya)
+4019001000110030,愛依,"え～、そんな褒めたって何も出ないって～
+ま、嬉しいは嬉しいけどさ～","E~, dipuji begitu tidak keluar apa-apa lho~
+Yah senang sih senang sih~"
+0000000000000,プロデューサー,（本心なんだがな……）,(Padahal perasaan sebenarnya ya……)
+4019001000110040,愛依,"どの辺って言われると～、そだな～……
+ん？　どの辺だろ……","Kalau dibilang bagian mana~, benar juga ya~……
+Hm? Bagian mana ya……"
+0000000000000,プロデューサー,（悩ませてしまった……）,(Membuatnya bingung……)
+info,produce_communication_cheers/401900100011.json,,
+Translator,,,

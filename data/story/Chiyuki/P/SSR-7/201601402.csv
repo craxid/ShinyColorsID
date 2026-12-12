@@ -1,0 +1,89 @@
+id,name,text,trans
+0000000000000,プロデューサー,驚いた……,Aku terkejut...
+0000000000000,プロデューサー,"この辺り、
+オフィスビルばっかりだと思ってたのにさ","Daerah ini,\nkupikir hanya gedung perkantoran."
+0000000000000,プロデューサー,"通りを一歩入ると、
+ああいう昔ながらの和菓子屋さんがあるんだな……","Kalau masuk selangkah ke jalan ini,\nternyata ada toko wagashi kuno seperti itu..."
+2016014020010,千雪,そうなんです,"Iya, benar."
+2016014020020,千雪,ちょっと、ギャップがありますよね,"Ada sedikit kontrasnya, ya."
+0000000000000,プロデューサー,"うん
+下町らしさもわりと残ってるんだな",Iya.\nNuansa kota lamanya juga cukup tersisa.
+0000000000000,プロデューサー,"ガラス張りの新しいビルの谷間に建つ
+瓦葺きの一軒家、絵になると思ったよ","Rumah beratap genteng yang berdiri di lembah gedung kaca baru,\nmenurutku terlihat seperti lukisan."
+2016014020030,千雪,"小上がりが、
+イートインスペースになっていましたよね","Ruang kecil yang ditinggikan itu\njadi area makan di tempat, ya."
+2016014020040,千雪,"あそこでお菓子をいただいてると、
+私、今どこにいるんだろうって……","Saat makan kue di sana,\nsaya berpikir, saya sedang di mana ya..."
+0000000000000,プロデューサー,わかるな……,Aku mengerti...
+0000000000000,プロデューサー,"ちょっと時間を忘れるっていうか
+……うん。いい雰囲気だな","Seperti sedikit lupa waktu, atau\n...iya. Suasananya bagus."
+0000000000000,プロデューサー,ありがとう、千雪,"Terima kasih, Chiyuki."
+0000000000000,プロデューサー,いい店を教えてもらった,Kamu sudah memberitahuku toko yang bagus.
+0000000000000,プロデューサー,"今度この辺に来た時は、
+俺も入ってみようかな","Lain kali kalau datang ke daerah ini,\naku juga coba masuk, ya."
+2016014020050,千雪,"……よかった
+プロデューサーさんがそう言ってくださって",...Syukurlah\nProduser-san bilang begitu.
+2016014020060,千雪,"読者の方も、
+そう思ってくれたらいいな……",Semoga pembaca juga\nberpikir begitu...
+0000000000000,プロデューサー,"はは、コラムのネタだったのか
+今回も楽しみにしてるぞ","Haha, itu bahan kolom, ya?\nKali ini pun aku menantikannya."
+2016014020070,千雪,ふふっ、ありがとうございます,"Fufu, terima kasih banyak."
+2016014020080,千雪,……頑張らなくちゃですね,"...Saya harus berusaha, ya."
+2016014020090,千雪,あ……,Ah...
+0000000000000,プロデューサー,どうした、千雪？,"Ada apa, Chiyuki?"
+2016014020100,千雪,ほら、プロデューサーさん……！,"Lihat, Produser-san...!"
+2016014020110,千雪,"ビルの間……ほら！
+あんなに大きな────",Di antara gedung... lihat!\nSebesar itu────
+0000000000000,プロデューサー,……おお、すごいな……！,"...Oh, hebat...!"
+2016014020120,千雪,ええ……,Iya...
+2016014020121,千雪,────……,────...
+0000000000000,プロデューサー,……これも、ギャップじゃないか？,"...Ini juga kontras, bukan?"
+2016014020130,千雪,……え？,...Eh?
+0000000000000,プロデューサー,"はは、さっきのお店みたいだ
+ビルの間にさ、ぽっかり覗いてて","Haha, seperti toko tadi.\nMengintip di antara gedung-gedung."
+2016014020140,千雪,"わ……
+ええ……！",Wah...\nIya...!
+2016014020150,千雪,"……ふふっ
+和菓子屋さんとビルと、月────","...Fufu.\nToko wagashi, gedung, dan bulan────"
+2016014020160,千雪,"────なんだか、時間を忘れちゃいます
+ここがどこだっけってことも",────Entah kenapa saya jadi lupa waktu.\nJuga lupa ini di mana.
+2016014020170,千雪,"私、こういう感じ
+とっても楽しいです……",Saya sangat menikmati\nperasaan seperti ini...
+0000000000000,プロデューサー,千雪……,Chiyuki...
+select,,うん,Iya.
+select,,形にできるといいな,"Semoga bisa\ndiwujudkan, ya."
+select,,"もうちょっと
+言葉になるか？",Bisa diungkapkan\ndengan kata sedikit lagi?
+0000000000000,プロデューサー,俺も楽しいよ,Aku juga menikmatinya.
+0000000000000,プロデューサー,"こういう風景、
+べつに初めて見たわけじゃないけど……","Pemandangan seperti ini,\nbukan pertama kali kulihat, tapi..."
+0000000000000,プロデューサー,"千雪に見えてるものが、
+俺にもうつったのかもしれない",hal yang terlihat oleh Chiyuki\nmungkin menular padaku juga.
+2016014020180,千雪,そうなんです……？,Begitu ya...?
+0000000000000,プロデューサー,"そう
+……こうやってさ、読者の人にも見せてあげてくれ","Iya.\n...Seperti ini, tunjukkan juga pada pembaca."
+0000000000000,プロデューサー,千雪に見えてるもの,Hal yang terlihat oleh Chiyuki.
+0000000000000,プロデューサー,"……その気持ちも
+コラムにしたらどうだ？","...Perasaan itu juga,\nbagaimana kalau dijadikan kolom?"
+2016014020190,千雪,"……？
+ええと……",...?\nEhm...
+0000000000000,プロデューサー,和菓子屋さんとビルと、月────,"Toko wagashi, gedung, dan bulan────"
+0000000000000,プロデューサー,"なんていうか、
+千雪の原稿読んでるみたいな気がするよ","Bagaimana ya,\nrasanya seperti membaca naskah Chiyuki."
+2016014020200,千雪,"……
+プロデューサーさん……",...\nProduser-san...
+2016014020210,千雪,"ふふっ
+それ、頂いちゃいますね……？","Fufu.\nItu, saya ambil ya...?"
+2016014020220,千雪,"……
+ええと……",...\nEhm...
+2016014020230,千雪,……ふふっ、難しい,"...Fufu, sulit."
+2016014020240,千雪,"プロデューサーさんも
+もしかしておんなじ気持ちかなって……思ってたんですけど","Saya berpikir, Produser-san juga\nmungkin merasakan hal yang sama, tapi..."
+0000000000000,プロデューサー,"えっ
+ええと……なんとなくは、わかるんだけど……！","Eh?\nEhm... entah kenapa aku mengerti, tapi...!"
+2016014020250,千雪,いえ、ごめんなさい……！,"Tidak, maaf...!"
+2016014020260,千雪,言葉にしてみますね、色んな気持ち,Saya akan mencoba mengungkapkan berbagai perasaan dengan kata.
+2016014020270,千雪,"プロデューサーさんにも、
+読者の方にも……！","Untuk Produser-san juga,\ndan untuk pembaca...!"
+info,produce_events/201601402.json,,
+Translator,cloverbunz,,

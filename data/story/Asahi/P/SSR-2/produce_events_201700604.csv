@@ -1,0 +1,174 @@
+id,name,text,trans
+0000000000000,プロデューサー,"──ふぁ……
+腹、減ったな…………","──Hoam……
+Lapar………… "
+0000000000000,プロデューサー,"昼食わなかったやつ……
+──いやさすがに冷めててアレか……","Yang nggak kumakan siang tadi……
+──Bukan, memang sudah dingin dan jadi kurang enak, ya……"
+2017006040010,あさひ,"おおっ
+プロデューサーさん、コロッケっすか！","Wah!
+Produser-san, itu kroket?"
+0000000000000,プロデューサー,"え？　おう
+──お疲れ、あさひ","Eh? Oh.
+──Terima kasih atas kerja kerasnya, Asahi."
+2017006040020,あさひ,"お疲れ様っす！
+いいな～コロッケ！","Terima kasih juga!
+Enaknya~ kroket!"
+0000000000000,プロデューサー,"ああ──
+まぁ、だいぶ冷めちゃってるんだけどな","Iya──
+Yah, sudah lumayan dingin, sih."
+2017006040030,あさひ,食べないんすか？,Kamu nggak makan?
+0000000000000,プロデューサー,"うーん、腹は減ってるんだけど……
+レンチンすると、べちゃってなっちゃうしなぁ","Hmm, aku lapar, sih……
+Kalau dipanaskan di microwave, nanti jadi lembek."
+2017006040040,あさひ,"あー
+食べないんなら、欲しいっす！","Ah.
+Kalau kamu nggak makan, aku mau!"
+0000000000000,プロデューサー,え？,Eh?
+2017006040050,あさひ,"えへへっ
+いいものがあるんっすよ！","Ehehe.
+Aku punya barang bagus!"
+2017006040060,あさひ,"──ん、しょっ
+コッペパン、持って帰ってきたっす！","──Hup.
+Aku bawa pulang roti koppe!"
+0000000000000,プロデューサー,"おー、給食か？
+でも昼はちゃんと食べなきゃ──","Wah, makan siang sekolah?
+Tapi siang harus makan dengan benar──"
+2017006040070,あさひ,昼はお腹空いてなかったんすよ,Siang tadi aku nggak lapar.
+2017006040080,あさひ,"プロデューサーさん、
+これでコロッケサンド作るっす！","Produser-san,
+aku buat sandwich kroket pakai ini!"
+0000000000000,プロデューサー,お、おぉ…………！,W-wah…………!
+select,,"……実は、
+メンチもあるんだ！","……Sebenarnya,
+ada menchi juga!"
+select,,"牛乳も
+添えたいな……！","Aku juga mau
+menambahkan susu……!"
+select,,なんて発想だ……！,Ide apa ini……!
+2017006040090,あさひ,"ええっ、じゃあ
+コロッケメンチカツサンドになるっすね！","Wah, kalau begitu
+jadi sandwich kroket dan menchi katsu, ya!"
+0000000000000,プロデューサー,"おう！　すごいな
+それなら冷めててもいける──","Oh! Keren.
+Kalau begitu walau dingin pun tetap enak──"
+2017006040100,あさひ,えっ、プロデューサーさんも食べるっすか,"Eh, Produser-san juga mau makan?"
+0000000000000,プロデューサー,"──あぁ、いや……あさひにあげるんだもんな
+つい美味そうだなって思って、はは","──Ah, bukan…… ini kan mau kuberikan ke Asahi.
+Aku cuma kepikiran kelihatannya enak, haha."
+2017006040110,あさひ,"あー
+じゃあ半分こっすね","Ah.
+Kalau begitu bagi dua, ya."
+0000000000000,プロデューサー,ほんとか,Benarkah?
+2017006040120,あさひ,"いいっすよ
+えっと、パンの真ん中を割って────","Boleh, kok.
+Ehm, belah tengah rotinya────"
+0000000000000,プロデューサー,"あ、待ってくれ
+せっかくならもっといい感じにしよう！","Ah, tunggu dulu.
+Sekalian ayo buat jadi lebih enak!"
+0000000000000,プロデューサー,バターか何かないかな……,"Ada mentega atau sesuatu nggak, ya……"
+2017006040130,あさひ,"……！　すっごいやつにするっすか！？
+それならソースがいいっす","……! Mau dibuat jadi yang luar biasa!?
+Kalau begitu saus lebih bagus."
+0000000000000,プロデューサー,"あぁ、ソースもいいな
+本当はキャベツがあったら最高なんだけど","Ah, saus juga bagus.
+Sebenarnya kalau ada kubis pasti paling mantap."
+2017006040140,あさひ,"ダメっすよ！
+キャベツよりタマゴサラダがいいっす！","Nggak boleh!
+Salad telur lebih bagus daripada kubis!"
+0000000000000,プロデューサー,"そ、それは最高だけど……！
+ないよ、さすがに","I-itu memang paling mantap, tapi……!
+Nggak ada, sayangnya."
+2017006040141,あさひ,…………,…………
+2017006040142,あさひ,────あぁー、ない…………！,"────Wah, nggak ada…………!"
+0000000000000,プロデューサー,"──よし、あさひ
+コンビニ行こう","──Oke, Asahi.
+Ayo ke minimarket."
+2017006040150,あさひ,"……！　はいっす！
+タマゴサラダっすね","……! Siap!
+Salad telur, ya."
+0000000000000,プロデューサー,"おう、タマゴサラダもソースもバターも……
+全部だ！","Oh, salad telur, saus, mentega……
+Semuanya!"
+2017006040160,あさひ,"えっ、せっかくなら
+もっといい飲み物がいいっすよ！","Eh, sekalian
+minuman yang lebih enak juga, dong!"
+0000000000000,プロデューサー,"はは、あさひはいつも飲んでるんだもんな
+給食を思い出したら、懐かしくてさ……","Haha, Asahi kan selalu minum itu.
+Mengingat makan siang sekolah membuatku nostalgia……"
+0000000000000,プロデューサー,"俺もこうして、フォークみたいなスプーンでさ
+パンの真ん中を割って……","Aku juga dulu begini, pakai sendok mirip garpu,
+membelah tengah roti……"
+2017006040170,あさひ,"あっ、プロデューサーさん
+お腹鳴ったっす！","Ah, Produser-san,
+perutmu bunyi!"
+0000000000000,プロデューサー,す、すまん……,M-maaf……
+2017006040180,あさひ,"牛乳はないけど、
+色々あるっすよ","Susu memang nggak ada, tapi
+ada macam-macam, lho."
+2017006040190,あさひ,"えっと、ちくわの磯辺揚げと
+キャラメルポテトと冷凍みかんと──","Ehm, chikuwa goreng isobe,
+kentang karamel, jeruk beku, dan──"
+0000000000000,プロデューサー,"えっ、キャラ……？
+──っていうか、そんなに持って帰ってきたのか","Eh, kara……?
+──Ngomong-ngomong, kamu bawa pulang sebanyak itu?"
+2017006040200,あさひ,"食べないなら、
+基地に置いてくるっす","Kalau kamu nggak makan,
+aku taruh di markas saja."
+0000000000000,プロデューサー,"えっ、いや基地って倉庫のことだろ……！
+生ものを置いちゃダメだ","Eh, bukan, markas itu gudang, kan……!
+Nggak boleh menaruh makanan segar di sana."
+2017006040210,あさひ,ええー,Eeh~
+0000000000000,プロデューサー,"っ、すまん……腹が────
+これ……もらっていいのか？","Ah, maaf…… perutku────
+Ini…… boleh kuminta?"
+2017006040220,あさひ,"まぁ、半分こになるっすけど
+いいっすよ","Yah, nanti kita bagi dua, sih,
+tapi boleh, kok."
+0000000000000,プロデューサー,そ、それじゃあ──！,K-kalau begitu──!
+2017006040230,あさひ,"はいっす
+それじゃあ、給食っす！","Siap.
+Kalau begitu, makan siang sekolah!"
+0000000000000,プロデューサー,あさひ、それはすごいな……,"Asahi, itu keren banget……"
+2017006040240,あさひ,じゃあ、コロッケもらうっすよ,"Kalau begitu, kroketnya kuminta, ya."
+0000000000000,プロデューサー,"お、おう……！
+あっ、やっぱり待った！","O-oh……!
+Ah, tunggu dulu!"
+2017006040250,あさひ,……？,……?
+0000000000000,プロデューサー,"コロッケを渡すかわりに、
+俺にもひと口もらえないかな？","Sebagai ganti memberikan kroketnya,
+boleh aku minta sesuap juga?"
+2017006040260,あさひ,え、コッペパンっすか？,"Eh, roti koppenya?"
+0000000000000,プロデューサー,いや、コロッケパンになったところをひと口……,"Bukan, sesuap setelah jadi roti kroket……"
+2017006040270,あさひ,"あー、いいっすよ
+じゃあパン割るんで──","Ah, boleh, kok.
+Kalau begitu aku belah rotinya──"
+2017006040280,あさひ,それじゃ、いただきまーす！,"Kalau begitu, selamat makan!"
+2017006040281,あさひ,むっ……んぐ……,Hmm…… nyam……
+0000000000000,プロデューサー,"……いい食べっぷりだ
+美味いか？","……Cara makanmu mantap.
+Enak?"
+2017006040290,あさひ,"ふあいっす！
+んぐ……","Enak banget!
+Nyam……"
+0000000000000,プロデューサー,"おう、よかったな！
+──ええと、その……","Oh, syukurlah!
+──Ehm, anu……"
+2017006040300,あさひ,むっ……むぐ…………,Hmm…… nyam…………
+0000000000000,プロデューサー,えっと、俺の分……────,"Ehm, bagianku……────"
+0000000000000,プロデューサー,────…………,────…………
+2017006040310,あさひ,"──あー！　美味しかったっす！
+はい、これどうぞっす","──Ah! Enak banget!
+Ini, silakan."
+0000000000000,プロデューサー,"お、おお……！
+忘れられたかと思った……","O-oh……!
+Kukira aku dilupakan……"
+2017006040320,あさひ,"忘れないっすよ
+プロデューサーさんのひと口、作ったんす！","Nggak kulupakan, kok.
+Aku sudah membuat sesuap untuk Produser-san!"
+0000000000000,プロデューサー,"あぁ、なるほど……！
+ひと口を作ったのか…………","Ah, begitu……!
+Kamu membuat sesuap, ya…………"
+0000000000000,プロデューサー,────なんて発想だ……,────Ide apa ini……
+info,produce_events/201700604.json,,
+Translator,Dee,,

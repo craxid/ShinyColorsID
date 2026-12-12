@@ -1,0 +1,44 @@
+id,name,text,trans
+0000000000000,プロデューサー,冬優子、待っててくれたのか,"Fuyuko, kamu menungguku?"
+7018001050010,冬優子,……まあね,"……Yah, begitu."
+0000000000000,プロデューサー,"結果は、さっきはづきさんから教えてもらったよ
+三次審査は──","Hasilnya baru saja diberitahu Hazuki-san.
+Seleksi ketiga──"
+7018001050020,冬優子,待って！,Tunggu!
+0000000000000,プロデューサー,！,!
+7018001050030,冬優子,"今、心の準備するから……
+お願い、ちょっと待って","Sekarang saya menyiapkan hati……
+Tolong tunggu sebentar."
+7018001050040,冬優子,"すー……はー……すー……はー……
+……よしっ、いいわ！","Huh…… hah…… huh…… hah……
+……Baik, boleh!"
+0000000000000,プロデューサー,ああ、結果はだな……,"Iya, hasilnya……
+"
+0000000000000,プロデューサー,三次審査通過だ！　おめでとう、冬優子！,"Lolos seleksi ketiga! Selamat, Fuyuko!"
+7018001050050,冬優子,へ……,Eh……
+7018001050060,冬優子,"……ほんとに？　ほんとなの？
+あんた、嘘とかついてないでしょうね！？","……Benarkah? Benar?
+Kamu nggak berbohong, kan!?"
+0000000000000,プロデューサー,"はは、当たり前だろ
+全部、本当だ","Haha, sudah jelas, kan?
+Semua benar."
+7018001050070,冬優子,よ…………,Syu……
+7018001050080,冬優子,よかった～～,Syukurlah~~
+0000000000000,プロデューサー,"お、おいおい
+そんなに心配してたのか？","H-hei, hei.
+Kamu segitu khawatirnya?"
+7018001050090,冬優子,"だって、今のふゆじゃ
+絶対通らないって思ったし……","Soalnya saya yang sekarang
+pasti nggak lolos, pikirku……"
+7018001050100,冬優子,"だから、ダメだったって言われても泣かないようにって、
+覚悟してたのに……","Makanya saya sudah bersiap supaya nggak menangis walau
+dibilang nggak lolos……"
+7018001050110,冬優子,ふゆ、まだ頑張っていいんだ……,Saya masih boleh berusaha……
+0000000000000,プロデューサー,"ああ。……それに、頑張るのはいつだってできる
+だから、これからも頑張り続けよう","Iya. ……Lagipula berusaha bisa kapan saja.
+Makanya ayo terus berusaha mulai sekarang."
+7018001050120,冬優子,"……あっはは、当ったり前じゃない！
+ふゆはこんなとこで止まらないんだから！","……Ahaha, sudah jelas, kan!
+Saya nggak akan berhenti di tempat seperti ini!"
+info,produce_events/701800105.json,,
+Translator,,,

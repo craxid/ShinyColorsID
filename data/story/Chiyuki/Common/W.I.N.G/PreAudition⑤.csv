@@ -1,0 +1,21 @@
+id,name,text,trans
+4016001000220010,千雪,"プロデューサーさん？
+……ふふ、プロデューサーさんが緊張してるみたい","Produser-san?\n……Fufu, Produser-san terlihat gugup"
+0000000000000,プロデューサー,（千雪、本番前なのに落ち着いてる……頼もしいな）,(Chiyuki tenang padahal sebelum tampil…… bisa diandalkan)
+select,,"千雪には
+負けられないな",Aku tidak boleh\nkalah dari Chiyuki
+select,,"千雪には
+敵わないなぁ",Aku tidak\nmenang melawan Chiyuki
+select,,"いや、何でも
+頼ってくれ","Tidak, andalkan aku\nuntuk apa pun"
+4016001000220020,千雪,"わぁ、じゃあ、今日のライバルはプロデューサーさんですね
+……なんて。ふふ、私、頑張れそうです","Wah, kalau begitu saingan hari ini adalah Produser-san ya\n……Bercanda. Fufu, saya sepertinya bisa berusaha"
+0000000000000,プロデューサー,（力になれたみたいだな）,(Sepertinya aku bisa membantu)
+4016001000220030,千雪,"ふふ……ここまできたら、覚悟を決めるしかないですから
+頑張りますね。みなさんと、プロデューサーさんのためにも","Fufu…… sudah sampai sini, hanya bisa membulatkan tekad\nSaya akan berusaha ya. Demi semua orang dan Produser-san juga"
+0000000000000,プロデューサー,（迷いはないみたいだな）,(Sepertinya tidak ada keraguan)
+4016001000220040,千雪,"はい♪　……でも、そんなに心配させちゃってますか？
+大丈夫です。私、きっと笑顔でここに戻って来ますから","Baik♪ ……Tapi, apa saya membuat Anda sekhawatir itu?\nTidak apa-apa. Saya pasti kembali ke sini dengan senyum"
+0000000000000,プロデューサー,（もうちょっと力になりたかったな……）,(Aku ingin sedikit lebih membantu……)
+info,produce_communication_cheers/401600100022.json,,
+Translator,Edits - Tuna/Doodle,,

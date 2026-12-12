@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,"Begitu…… nggak bisa ikut, ya?"
+7901001080010,はづき,"……不参加って連絡が来たとき、
+聞き間違いかと思いました","……Saat ada pemberitahuan nggak ikut,
+saya kira saya salah dengar."
+7901001080020,はづき,"私には、どうして彼女が参加できないのか
+ちっともわかりません……！","Saya sama sekali nggak paham
+kenapa dia nggak bisa ikut……!"
+7902001080010,社長,"その気持ちはわかるが……これが結果なんだ
+受け入れるより他にあるまい","Perasaan itu saya paham, tapi…… ini hasilnya.
+Nggak ada pilihan selain menerimanya."
+7901001080030,はづき,"……私、きっとあの子のファンだったんですね
+だからこの結果が、悔しくてたまらないんです……","……Saya pasti penggemar anak itu, ya.
+Makanya hasil ini sangat menyebalkan……"
+0000000000000,プロデューサー,"俺もです。彼女のプロデューサーである俺自身が、
+誰よりも彼女のファンでしたから","Aku juga. Aku sendiri yang Produsernya
+adalah penggemar terbesarnya."
+0000000000000,プロデューサー,"……社長
+俺、彼女に会いに行ってきます","……Presiden.
+Saya pergi menemuinya."
+7902001080020,社長,ああ、そうするといい,"Iya, lakukan begitu."
+7018001080010,冬優子,悔しい……！,Menyebalkan……!
+7018001080020,冬優子,"今からでも遅くないなら頑張ろうって……
+どんなことでもしてやろうって思ってたのに……","Saya pikir kalau mulai sekarang belum terlambat, saya akan berusaha……
+apa pun akan saya lakukan, padahal……"
+7018001080030,冬優子,でも、遅かったんだ……！,Tapi sudah terlambat……!
+0000000000000,プロデューサー,遅くないよ、冬優子,"Belum terlambat, Fuyuko."
+0000000000000,プロデューサー,"まだ終わりじゃない
+アイドルとしてこれから、いくらだって頑張れるんだ","Belum selesai.
+Sebagai idol mulai sekarang, kamu bisa berusaha seberapa pun."
+7018001080040,冬優子,……そうね,……Betul.
+7018001080050,冬優子,"うん……
+あんたが、そう言ってくれるなら……","Iya……
+Kalau kamu bilang begitu……"
+7018001080060,冬優子,もうちょっとだけ……頑張りたい、な,Sedikit lagi…… saya ingin berusaha.
+info,produce_events/701800108.json,,
+Translator,,,

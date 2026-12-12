@@ -1,0 +1,32 @@
+id,name,text,trans
+1015001000310010,甜花,"なーちゃん、可愛い……
+……でも……","Naa-chan lucu...
+...Tapi..."
+0000000000000,プロデューサー,急にどうしたんだ？,Tiba-tiba ada apa?
+1015001000310020,甜花,"……ううん……
+思っただけ……なんでもない……","...Nggak...
+Cuma kepikiran... bukan apa-apa..."
+0000000000000,プロデューサー,（甜花、何か落ち込んでいるようだ……）,(Tenka kayaknya sedang murung...)
+select,,"甜花もいいところが
+あると思うぞ","Tenka juga punya sisi bagus
+menurutku lho."
+select,,"甘奈はいい
+アイドルだよな",Amana idol yang bagus ya.
+select,,悩みでもあるのか？,Kamu punya kekhawatiran?
+1015001000310030,甜花,"そ、そうかな……？　でも、プロデューサーさんが、
+言ってくれるなら……そうなのかも……","B-begitu ya...? Tapi kalau Produser-san
+bilang begitu... mungkin memang begitu..."
+1015001000310040,甜花,甜花、もうちょっと……頑張ってみる、ね……,Tenka akan berusaha sedikit lagi ya...
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, bisa bicara dengan senang.)"
+1015001000310050,甜花,"う、うんっ！
+甜花も、そう思う……っ","Y-ya!
+Tenka juga berpikir begitu..."
+1015001000310060,甜花,"にへへ……なーちゃん、やっぱりすごいよね……
+……甜花より、ずっと……","Nihehe... Naa-chan memang hebat ya...
+...Jauh lebih dari Tenka..."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, bisa bicara biasa ya.)"
+1015001000310070,甜花,あう……違う……あの……,Au... bukan... anu...
+1015001000310080,甜花,や、やっぱり……なんでもない……,M-memang... bukan apa-apa...
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Seharusnya aku bilang hal lain ya...)
+info,produce_communications/101500100031.json,,
+Translator,,,

@@ -1,0 +1,150 @@
+id,name,text,trans
+0000000000000,クライアント,"本日はありがとうございました
+またよろしくお願いいたします","Terima kasih untuk hari ini.
+Mohon bantuannya lagi."
+3019011030010,愛依,はい、ありがとうございました,"Baik, terima kasih."
+0000000000000,トレーナー,"それじゃ、今日はここまで！
+お疲れ様！","Kalau begitu hari ini sampai sini!
+Kerja bagus!"
+3019011030020,愛依,お疲れ様……でした……！,Kerja bagus…… ya……!
+3019011030030,愛依,っ……はぁ～……！,!……hah~……!
+3019011030040,愛依,（今日のうち、ちょー頑張ってない！？）,(Aku hari ini berusaha banget nggak sih!?)
+3019011030050,愛依,"！　
+あ……！","! 
+Ah……!"
+3019011030060,愛依,"（アハハ……ずっと動きっぱだったもんね～
+そりゃそうなるか～）","(Ahaha…… aku bergerak terus ya~
+Memang jadi begitu ya~)"
+0000000000000,店員,"はい！　肉まんとピザまんお待ち！
+一個ずつおまけしといたよ！","Nih! Nikuman dan pizza man ditunggu!
+Kuberi bonus satu-satu lho!"
+3019011030070,愛依,マジで！？　いいの？,Serius!? Boleh?
+0000000000000,店員,"若いんだから遠慮すんじゃないよ！
+ほら、持ってった持ってった！","Karena masih muda jangan sungkan!
+Nih, bawa bawa!"
+3019011030080,愛依,"サンキュ～！
+また来るね～♪","Makasih~!
+Aku datang lagi ya~♪"
+3019011030090,愛依,"（やった～、ちょーラッキー！
+今日頑張ったうちへのご褒美？　的なカンジかな～♪）","(Yes~, beruntung banget!
+Hadiah untuk aku yang berusaha hari ini? Gitu rasanya~♪)"
+3019011030100,愛依,"こういう時って～
+続けていいこと起こったりし──","Saat seperti ini~
+hal baik terus terjadi──"
+3019011030110,愛依,（アハハ、早速♪）,"(Ahaha, langsung♪)"
+3019011030120,愛依,ふーゆーこーちゃんっ♪,Fu-yu-ko-chan♪
+3019011030130,冬優子,！,!
+3019011030140,冬優子,"なんだあんたか……
+びっくりさせないでよね……","Apa kamu ya……
+Jangan mengejutkan dong……"
+3019011030150,愛依,"あれ？　
+なんかお疲れなカンジ？","Eh? 
+Entah kenapa terasa capek?"
+3019011030160,冬優子,昼から何も食べてないのよ,Saya belum makan apa-apa sejak siang.
+3019011030170,愛依,"あ、マジで！？
+じゃあ──","Ah, serius!?
+Kalau gitu──"
+3019011030180,愛依,"肉まんかピザまんあげる！
+さっきおまけしてもらっちゃったんだ～♪","Kuberi nikuman atau pizza man!
+Barusan aku dapat bonus~♪"
+3019011030190,冬優子,……え、いいの？,"……Eh, boleh?"
+3019011030200,愛依,いいに決まってんじゃーん,Boleh dong.
+3019011030210,冬優子,じゃあ、肉まん,Kalau begitu nikuman.
+3019011030220,愛依,ほい！,Nih!
+3019011030230,冬優子,ありがとう,Makasih.
+3019011030231,冬優子＆愛依,"……
+あむっ","……
+hap."
+3019011030240,愛依,"ね、冬優子ちゃん！
+次は何にする？","Hei, Fuyuko-chan!
+Berikutnya apa?"
+0000000000000,冬優子,え？,Eh?
+3019011030260,愛依,"デザートデザート♪
+なんか甘いもの食べようよ","Dessert dessert♪
+Makan yang manis yuk."
+3019011030270,冬優子,"……いいわよ
+あんたが決めて","……Boleh lho.
+Kamu yang putuskan."
+3019011030280,愛依,"やったー！
+じゃあそこのアイスにしよ！","Yes!
+Kalau gitu es di sana yuk!"
+3019011030290,あさひ,あっ！,Ah!
+3019011030300,愛依,どれにしよっかな～♪,Pilih yang mana ya~♪
+3019011030310,冬優子,"決まったら教えて
+ここふゆが出すから","Kalau sudah putuskan kasih tahu.
+Di sini Fuyu yang bayar."
+3019011030320,愛依,ちょ！？　マジで！？,Eh!? Serius!?
+3019011030330,冬優子,"マジで
+……まぁ、さっきのお返し？","Serius.
+……Ya, balasan barusan?"
+3019011030340,愛依,え？　いやでも、あれおまけだし,Eh? Tapi itu bonus sih.
+3019011030350,冬優子,"もらったことには変わりないもの
+で、何にするの？","Fakta saya menerima tidak berubah.
+Jadi mau apa?"
+3019011030360,あさひ,──これ！　美味しそっす！,──Ini! Kelihatan enak!
+3019011030361,冬優子＆愛依,！？,!?
+3019011030370,愛依,あさひちゃん！,Asahi-chan!
+3019011030380,あさひ,はいっす！,Iya!
+3019011030390,愛依,"聞いて聞いて～
+冬優子ちゃん、アイスおごってくれんだって♪","Dengar dengar~
+Fuyuko-chan mau mentraktir es katanya♪"
+3019011030400,あさひ,本当っすか！？,Benarkah!?
+3019011030410,冬優子,愛依の分はね,Bagian Mei saja ya.
+3019011030420,あさひ,"えー！
+なんでっすか～！","Eh!
+Kenapa~!"
+3019011030430,冬優子,"何もないのに
+あんたの分まで出すわけないでしょ","Padahal tidak ada apa-apa
+mana mungkin saya bayar bagianmu juga kan."
+3019011030440,冬優子,"どうしてもっていうなら
+貸しにしとくけどー？","Kalau kamu memaksa
+saya jadikan utang sih?"
+3019011030450,あさひ,"わかったっす！
+じゃあそれで！","Baiklah!
+Kalau begitu itu saja!"
+3019011030460,冬優子,……,……
+3019011030470,愛依,"冬優子ちゃーん
+うちこれにするわ～","Fuyuko-chan.
+Aku pilih ini ya~"
+3019011030480,冬優子,"はーい
+……ああ、ふゆもそれにしようと思ってた","Baik.
+……Ah, Fuyu juga kepikiran pilih itu."
+3019011030490,愛依,"え！？　そうなん！？
+じゃあ変えるわ！","Eh!? Begitu!?
+Kalau gitu kuganti!"
+3019011030500,冬優子,"？
+なんで？","?
+Kenapa?"
+3019011030510,愛依,それじゃシェアできないっしょ！,Kalau begitu nggak bisa berbagi dong!
+3019011030520,あさひ,"冬優子ちゃーん！　愛依ちゃーん！
+ケーキあるっすよ～！　次これ食べるっす～！","Fuyuko-chan! Mei-chan!
+Ada kue lho~! Berikutnya makan ini yuk~!"
+3019011030530,愛依,"あんまり走ったら
+アイスべちゃーってなっちゃうよ～！　気を付けて～！","Kalau terlalu lari
+esnya jadi becek lho~! Hati-hati ya~!"
+3019011030540,冬優子,はい,Nih.
+3019011030550,愛依,"お、サンキュ～！
+それじゃ、冬優子ちゃんにも……","Oh, makasih~!
+Kalau begitu untuk Fuyuko-chan juga……"
+3019011030560,愛依,はい！,Nih!
+3019011030570,冬優子,ん,Hm.
+3019011030580,愛依,♪,♪
+3019011030590,冬優子,……何？,……Apa?
+3019011030600,愛依,"なんかさ～、みんなで買い食いとか
+放課後みたいじゃん？","Entah kenapa ya~, semua jajan bareng gitu
+seperti sepulang sekolah kan?"
+3019011030610,冬優子,……まぁそうね,……Ya begitu ya.
+3019011030620,愛依,"アイス、ご馳走様です
+冬優子先輩！","Esnya, terima kasih traktirannya.
+Fuyuko-senpai!"
+3019011030630,冬優子,"肉まん、ごちそうさまでした
+愛依先輩","Nikuman, terima kasih traktirannya.
+Mei-senpai."
+3019011030640,あさひ,"ふたりとも～！
+早くするっす～！","Kalian berdua~!
+Cepat dong~!"
+3019011030650,愛依,"はいはーい！
+今行くから、待ってて～！","Iya iya!
+Aku pergi sekarang, tunggu ya~!"
+info,produce_events/301901103.json,,
+Translator,Batsu,,

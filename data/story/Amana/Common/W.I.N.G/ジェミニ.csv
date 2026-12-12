@@ -1,0 +1,127 @@
+id,name,text,trans
+0000000000000,カメラマン,甘奈ちゃんいいねーかわいいよー！,"Amana-chan bagus, lucu!"
+1014001030010,甘奈,ありがとうございまーす！,Terima kasih banyak!
+0000000000000,プロデューサー,"（ファッション雑誌のモデルの仕事……
+甘奈なら大丈夫そうだな）","(Pekerjaan model majalah fashion……
+Kalau Amana kelihatannya tidak apa-apa.)"
+0000000000000,プロデューサー,"（甘奈は普段から雑誌をよく見てるし、
+うんうん、ポーズもよくキマっている）","(Amana biasanya sering melihat majalah,
+iya, iya, posenya juga bagus.)"
+0000000000000,カメラマン,よし、じゃあ今度はちょっと横向こうかー,"Baik, kalau begitu sekarang coba menoleh sedikit ke samping."
+1014001030020,甘奈,"はーい！　あっ……
+こんな感じですかー？","Baik! Ah……
+Seperti ini?"
+0000000000000,カメラマン,そうそう！　すごくいいよー,"Betul, betul! Sangat bagus."
+0000000000000,プロデューサー,（……ん？　甘奈……？）,(……Hm? Amana……?)
+0000000000000,カメラマン,"おっけーおっけー
+甘奈ちゃん、次は振り向く感じで！","Oke, oke.
+Amana-chan, berikutnya dengan perasaan menoleh ke belakang!"
+1014001030030,甘奈,"……あ……！　はーい！
+……こうですかー？","……Ah……! Baik!
+……Seperti ini?"
+0000000000000,カメラマン,"おーいいねー！
+ばっちりだよ！","Oh, bagus!
+Sempurna!"
+0000000000000,プロデューサー,（甘奈の調子が少し……いや……気のせいか？）,(Kondisi Amana sedikit…… tidak…… apa hanya perasaanku?)
+0000000000000,スタッフ,"すみませーん！
+ちょっと、休憩入りまーす！","Permisi!
+Sebentar, kita istirahat!"
+0000000000000,プロデューサー,（休憩……にしては、少し早くないか？）,"(Istirahat…… untuk itu, bukankah sedikit terlalu cepat?)"
+0000000000000,プロデューサー,甘奈、どうかしたのか？,"Amana, ada apa?"
+1014001030040,甘奈,"うーん、ちょっと集中できてなかった気がしてね
+休憩お願いしたんだ","Hmm, kurasa aku sedikit tidak bisa berkonsentrasi,
+jadi aku minta istirahat."
+0000000000000,プロデューサー,"やっぱりそうか
+もしかして……悩み事か？","Ternyata begitu.
+Jangan-jangan…… ada yang kamu khawatirkan?"
+1014001030050,甘奈,えっ……！,Eh……!
+0000000000000,プロデューサー,"あ、いや
+ないなら、それでいいんだが……","Ah, tidak.
+Kalau tidak ada, itu tidak apa-apa, tapi……"
+0000000000000,プロデューサー,（勘違いだったか？）,(Apa aku salah paham?)
+1014001030060,甘奈,"プロデューサーさん、よく気が付いたね
+さっすがー☆","Produser-san, kamu menyadarinya dengan baik.
+Memang hebat☆"
+1014001030070,甘奈,"……実はね、甜花ちゃんのこと考えてたんだー
+今頃何してるかな～って気になっちゃって","……Sebenarnya aku memikirkan Tenka-chan.
+Aku jadi penasaran sekarang dia sedang apa."
+0000000000000,プロデューサー,なるほど、甜花のことを気にしていたんだな……,"Begitu, kamu memikirkan Tenka……"
+1014001030080,甘奈,甜花ちゃん、上手くやれてるかなぁ,Apa Tenka-chan baik-baik saja?
+select,,心配することはないさ,Tidak perlu khawatir.
+select,,"一度は挫けそうに
+なっていた","Dia pernah
+hampir menyerah."
+select,,さすが姉妹だな,"Memang saudara, ya."
+1014001030090,甘奈,そう言われても、心配になっちゃうんだもん,"Meski dibilang begitu, aku tetap khawatir."
+0000000000000,プロデューサー,"甜花は上手くいかないときがあったって、
+乗り越えようと毎日頑張っているんだ","Meski ada saat Tenka tidak berjalan baik,
+dia berusaha setiap hari untuk melewatinya."
+0000000000000,プロデューサー,"甜花の地道な努力はいつか、実を結ぶよ
+甜花は甜花にしかできない輝き方をしているんだ","Usaha tekun Tenka suatu hari akan membuahkan hasil.
+Tenka bersinar dengan cara yang hanya bisa dilakukan Tenka."
+1014001030100,甘奈,甜花ちゃん、そんなに頑張ってるんだ……,Tenka-chan berusaha seperti itu……
+1014001030110,甘奈,（……あれ、じゃあ甘奈は……？）,"(……Eh, kalau begitu Amana……?)"
+1014001030120,甘奈,"（甜花ちゃんが頑張ってるのに、
+甘奈はこのままでいいの……？）","(Padahal Tenka-chan berusaha,
+apa Amana boleh begini terus……?)"
+0000000000000,プロデューサー,"甘奈？
+どうした、いきなりぼーっとして","Amana?
+Kenapa, tiba-tiba melamun?"
+0000000000000,プロデューサー,何かあるなら聞くぞ,"Kalau ada apa-apa, aku akan mendengarkan."
+1014001030130,甘奈,……ううん！,……Tidak!
+1014001030140,甘奈,"甜花ちゃんをやる気にさせるなんて、
+プロデューサーさんやるーって思ってたんだー","Membuat Tenka-chan bersemangat,
+Produser-san memang hebat, begitu pikirku."
+0000000000000,プロデューサー,"そうか？
+プロデューサーとして当然のことをしているだけだよ","Begitu?
+Aku hanya melakukan hal yang wajar sebagai produser."
+1014001030150,甘奈,またまた謙遜しちゃってー,Kamu merendah lagi.
+1014001030160,甘奈,"なんていうか……甘奈も頑張らなくちゃいけないね
+甜花ちゃんもプロデューサーさんも、頑張っているんだもん","Bagaimana, ya…… Amana juga harus berusaha.
+Soalnya Tenka-chan dan Produser-san juga berusaha."
+0000000000000,プロデューサー,"甘奈がそう言ってくれるとうれしいよ
+頑張っていこうな！","Aku senang Amana bilang begitu.
+Ayo berusaha!"
+1014001030170,甘奈,"え……
+甘奈、そんなの聞いてないよ","Eh……
+Amana tidak mendengar hal seperti itu."
+0000000000000,プロデューサー,"甜花は壁を乗り越え、アイドルを続けることを選んだんだ
+今は、少しでもアイドルとして輝けるように努力している","Tenka melewati dinding dan memilih melanjutkan menjadi idol.
+Sekarang dia berusaha agar bisa bersinar sebagai idol walau sedikit."
+1014001030180,甘奈,"そっか……
+だから前より……","Begitu……
+Jadi daripada sebelumnya……"
+1014001030190,甘奈,"（甜花ちゃん、きらきらしてるもんね……
+甘奈に相談してくれなかったのは寂しい、けど……）","(Tenka-chan berkilau, kan……
+Aku kesepian dia tidak berkonsultasi dengan Amana, tapi……)"
+1014001030200,甘奈,"良かった、プロデューサーさんがいてくれて
+これからも甜花ちゃんのこと、お願いね？","Syukurlah ada Produser-san.
+Mulai sekarang juga tolong jaga Tenka-chan, ya?"
+0000000000000,プロデューサー,"もちろん、
+しっかりと見ていくぞ","Tentu saja,
+aku akan melihatnya dengan benar."
+0000000000000,プロデューサー,それは、甘奈も同じだからな,Itu juga sama untuk Amana.
+1014001030210,甘奈,えへ、ありがと,"Hehe, terima kasih."
+1014001030220,甘奈,"プロデューサーさん、これからも
+甜花ちゃんと甘奈のこと、ちゃんと見ててよね！","Produser-san, mulai sekarang juga
+lihat Tenka-chan dan Amana dengan benar, ya!"
+1014001030230,甘奈,"（なんだか、甜花ちゃんに置いていかれちゃうような……
+ううん、そんなことない。甘奈ももっと頑張らなきゃ！）","(Entah kenapa rasanya Tenka-chan akan meninggalkanku……
+Tidak, tidak begitu. Amana juga harus lebih berusaha!)"
+1014001030240,甘奈,え？　どういうこと？,Eh? Maksudnya?
+0000000000000,プロデューサー,甜花もな、甘奈のこといつも考えているんだ,Tenka juga selalu memikirkan Amana.
+1014001030250,甘奈,甜花ちゃんも……？,Tenka-chan juga……?
+0000000000000,プロデューサー,"あぁ、甜花は甘奈に追いつこうと頑張っている
+その頑張りが今、いい流れになりつつあるんだ","Iya, Tenka berusaha mengejar Amana.
+Usaha itu sekarang mulai jadi aliran yang bagus."
+1014001030260,甘奈,"そっか、甜花ちゃんが甘奈のこと……
+えへ、うれしいな","Begitu, Tenka-chan memikirkan Amana……
+Hehe, aku senang."
+1014001030270,甘奈,"甜花ちゃんを引っ張っていけるように、
+甘奈も頑張るね！","Agar bisa menarik Tenka-chan,
+Amana juga akan berusaha!"
+1014001030280,甘奈,"（大丈夫。甜花ちゃんが甘奈から離れるなんて……
+ないよね、きっと）","(Tidak apa-apa. Tenka-chan menjauh dari Amana……
+tidak akan, pasti.)"
+info,produce_events/101400103.json,,
+Translator,,,

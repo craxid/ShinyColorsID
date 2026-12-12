@@ -1,0 +1,19 @@
+id,name,text,trans
+6016001030010,千雪,"プロデューサーさん……
+私……勝ちました！",Produser-san……\nSaya…… menang!
+0000000000000,プロデューサー,やったな、千雪！,"Berhasil ya, Chiyuki!"
+6016001030020,千雪,"はい、ありがとうございます！
+でも……","Iya, terima kasih!\nTapi……"
+0000000000000,プロデューサー,はは、なんだか「当然」って顔してるな？,"Haha, wajahmu seperti 'sudah sewajarnya' ya?"
+6016001030030,千雪,は、はい……すごくおこがましいんですけど……,"I-iya…… sangat lancang sih, tapi……"
+6016001030040,千雪,"プロデューサーさんがいて、
+ファンのみなさんがいて……","Ada Produser-san,\nada semua penggemar……"
+6016001030050,千雪,"嬉しい気持ちがたまっていって……
+これで足りないものって、なんだろうって","Perasaan senang menumpuk……\napalagi yang kurang, begitu saya pikir"
+0000000000000,プロデューサー,千雪……,Chiyuki……
+6016001030060,千雪,"次のステージは、
+感謝の気持ちと、もっと嬉しい気持ちを、表現したいです","Di panggung berikutnya,\nsaya ingin mengekspresikan rasa terima kasih dan perasaan lebih senang"
+0000000000000,プロデューサー,"ああ……
+俺もすごく楽しみだ",Iya……\naku juga sangat menantikannya
+info,produce_events/601600103.json,,
+Translator,Tuna/Doodle,,

@@ -1,0 +1,29 @@
+id,name,text,trans
+1014001000310010,甘奈,そろそろこのネイル、変えよっかなー,"Kuku ini sebentar lagi kuganti, ya."
+0000000000000,プロデューサー,何やってるんだ、甘奈？,"Kamu sedang apa, Amana?"
+1014001000310020,甘奈,"次のネイルはどんなのにしようかなーって考えてたの
+プロデューサーさんは、どんなのがいいと思うかな？","Aku sedang memikirkan kuku berikutnya mau seperti apa.
+Menurut Produser-san, yang seperti apa bagus?"
+0000000000000,プロデューサー,（甘奈に似合うネイルか……）,(Kuku yang cocok untuk Amana……)
+select,,シンプルに行こう,Yang sederhana saja.
+select,,流行りに合わせよう,Ikuti yang sedang tren.
+select,,派手なのがいい,Yang mencolok bagus.
+1014001000310030,甘奈,"そーだよね！
+シンプルって、大人っぽくていいと思うんだー☆","Betul juga!
+Yang sederhana terasa dewasa dan bagus, kan☆"
+1014001000310040,甘奈,"さっすが、プロデューサーさん！
+わかってる☆","Memang Produser-san!
+Kamu paham☆"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1014001000310050,甘奈,"流行りかー
+最近はナチュラルカラーがいいみたいなんだよねー！","Tren, ya.
+Akhir-akhir ini warna natural sedang bagus!"
+1014001000310060,甘奈,今度、雑誌でチェックしとこーっと,Nanti kucek di majalah.
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1014001000310070,甘奈,"んー……
+派手なのも悪くないんだけど","Hmm……
+Yang mencolok juga tidak buruk, sih."
+1014001000310080,甘奈,あんまりやりすぎるとケバくなるんだよねー,Tapi kalau berlebihan jadi norak.
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101400100031.json,,
+Translator,,,

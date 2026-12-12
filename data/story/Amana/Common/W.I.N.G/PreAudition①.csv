@@ -1,0 +1,24 @@
+id,name,text,trans
+4014001000110010,甘奈,わー、ちょっとドキドキしてきたかも！,"Wah, jantungku jadi sedikit berdebar!"
+0000000000000,プロデューサー,"（緊張してるみたいだな……
+なにか声をかけてあげよう）","(Kelihatannya dia gugup……
+Aku akan menyapanya.)"
+select,,"いつも通り
+明るく行こう！","Seperti biasa,
+ayo ceria!"
+select,,何とかなる！,Pasti akan beres!
+select,,流れに任せよう,Serahkan pada alurnya.
+4014001000110020,甘奈,"えへっ☆　甘奈、笑顔なら得意だよっ！
+今回も頑張ってくるね！","Hehe☆ Amana pandai tersenyum!
+Kali ini juga aku akan berusaha!"
+0000000000000,プロデューサー,（よかった、甘奈の心に余裕が生まれたようだ）,"(Syukurlah, hati Amana kelihatannya jadi lebih lega.)"
+4014001000110030,甘奈,"何とかなる……か！　えへへ、そうなんだ☆
+じゃあ甘奈も出たとこ勝負で頑張るよ！","Pasti akan beres……, ya! Hehe, betul☆
+Kalau begitu Amana juga akan berusaha semampunya!"
+0000000000000,プロデューサー,（……少し落ち着いたかな？）,(……Apa dia sedikit tenang?)
+4014001000110040,甘奈,"ええ～っ！
+もう少し具体的に何か言ってほしいかも","Eh!
+Aku ingin kamu mengatakan sesuatu yang sedikit lebih konkret."
+0000000000000,プロデューサー,（うーん、あまり力になれなかったようだ）,"(Hmm, kelihatannya aku tidak terlalu membantu.)"
+info,produce_communication_cheers/401400100011.json,,
+Translator,,,

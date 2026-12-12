@@ -1,0 +1,62 @@
+id,name,text,trans
+0000000000000,プロデューサー,肘を上げる……そう……！,Angkat siku…… begitu……!
+0000000000000,プロデューサー,腕全体で大きく円を描くように────,Seperti menggambar lingkaran besar dengan seluruh lengan────
+0000000000000,プロデューサー,手先だけで投げない……はいっ！,Jangan lempar hanya dengan ujung tangan…… baik!
+0000000000000,プロデューサー,よーし、オッケーだ────,"Baik, oke────"
+2016011010010,千雪,わぁ……はい……！,Wah…… iya……!
+0000000000000,プロデューサー,"──と、思う！
+休憩だ。すごくそれっぽくなってるぞ",──Begitu menurutku!\nIstirahat. Sudah sangat mirip lho
+2016011010020,千雪,ふふふっ────,Fufufu────
+2016011010030,千雪,"はぁ……やっとミットに収まるようになりましたね
+ボール投げるの、こんなに難しいなんて……！",Haa…… akhirnya bola bisa masuk mitt ya\nMelempar bola ternyata sesulit ini……!
+0000000000000,プロデューサー,いや、よく頑張ったよ,"Tidak, kamu sudah berusaha dengan baik"
+0000000000000,プロデューサー,"俺こそ、悪いな
+コーチが言ってたまんまのことしか教えられなくて",Aku yang maaf ya\nhanya bisa mengajari persis kata pelatih
+2016011010040,千雪,い、いえ……！,Ti-tidak……!
+2016011010050,千雪,"投球のシーン、一瞬だけなのに……
+こんなに付き合っていただいて、感謝してます","Adegan melempar hanya sesaat, tapi……\nterima kasih sudah menemani sebesar ini"
+0000000000000,プロデューサー,"ははっ
+俺はいい汗かいてるから、気にしないでくれ","Haha\nAku berkeringat enak, jadi jangan dipikirkan"
+2016011010060,千雪,わ──ぐっしょり……！,Wah──basah kuyup……!
+0000000000000,プロデューサー,え、ぐっしょ……そんなに────？,"Eh, basah kuyup…… sebegitu────?"
+2016011010061,千雪＆プロデューサー,────ふふふっ,────Fufufu
+2016011010070,千雪,見てるだけだったなぁ……,Dulu saya hanya menonton ya……
+0000000000000,プロデューサー,……え？,……Eh?
+2016011010080,千雪,"あ、いえ……
+私、美術部でしたから","Ah, tidak……\nsaya klub seni"
+2016011010090,千雪,"野球って、
+窓から見えたり聞こえたりするものだったというか──","Bisbol itu\nhal yang terlihat dan terdengar dari jendela, atau──"
+0000000000000,プロデューサー,"ああ、部活か
+応援に行ったりとかもしなかったのか？","Ah, kegiatan klub ya\nKamu tidak pergi mendukung atau semacamnya?"
+2016011010100,千雪,"ええ
+そんなに強いチームでもなかったみたいで",Iya\nTimnya sepertinya tidak terlalu kuat
+2016011010110,千雪,"──ふふっ、でも、すっごく素敵な声が聞こえてくるんです
+『最高だぜー！』って","──Fufu, tapi terdengar suara yang sangat indah\n'Terbaik!' begitu"
+0000000000000,プロデューサー,ええっ、何が,"Ee, apa yang"
+2016011010120,千雪,"ふふふっ、『さぁ、いこーぜー！』って
+声をかけながらキャッチボールしてるんですけど","Fufufu, 'Ayo, pergi!' begitu\nmereka bermain tangkap bola sambil bersuara"
+2016011010130,千雪,"それが、
+『最ー高ーだぜー！』って聞こえて……",Itu\nterdengar 'Ter-baik!'……
+0000000000000,プロデューサー,ははっ,Haha
+2016011010140,千雪,"ふふっ……
+彼らは、最高なんだなって",Fufu……\nmereka memang yang terbaik ya
+0000000000000,プロデューサー,────あぁ……,────Ah……
+0000000000000,プロデューサー,"でも、そうだよな
+その時その時が最高じゃないとさ","Tapi, memang begitu ya\nTiap saat harus yang terbaik"
+0000000000000,プロデューサー,一球で、夏が終わったりするんだもんな,"Dengan satu lemparan, musim panas bisa berakhir sih"
+2016011010150,千雪,……ええ,……Iya
+2016011010160,千雪,ですね……,Iya ya……
+2016011010170,千雪,"──ふうっ
+休憩終わりです、プロデューサーさん","──Fuu\nIstirahat selesai, Produser-san"
+0000000000000,プロデューサー,おっ、やるか,"Oh, mau lanjut?"
+2016011010180,千雪,はい,Baik
+2016011010190,千雪,私は……始めますから……！,Saya…… akan memulai……!
+2016011010200,千雪,始めますから、夏,"Saya mulai, musim panas"
+0000000000000,プロデューサー,"──おっ、いい構え……！
+振りかぶった……！","──Oh, kuda-kuda bagus……!\nAyunkan……!"
+2016011010210,千雪,──この、一球から────！,──Dari satu lemparan ini────!
+2016011010220,千雪,えいっ…………！,Ei…………!
+0000000000000,プロデューサー,────ははっ,────Haha
+0000000000000,プロデューサー,ずっしりきたよ、千雪────！,"Berat terasa lho, Chiyuki────!"
+info,produce_events/201601101.json,,
+Translator,cloverbunz,,

@@ -1,0 +1,22 @@
+id,name,text,trans
+6014003010010,甘奈,──……,──……
+0000000000000,プロデューサー,……甘奈？,……Amana?
+6014003010020,甘奈,"あっ、プロデューサーさん！
+……えへへ、やっぱりちょっと緊張しちゃうね","Ah, Produser-san!
+……Hehe, ternyata aku sedikit gugup."
+6014003010030,甘奈,"でもね、大丈夫☆　甘奈、これまでやってきたことを
+ちゃんと発揮してくるから！","Tapi tidak apa-apa☆ Amana akan menunjukkan
+dengan benar apa yang sudah kulakukan selama ini!"
+6014003010040,甘奈,"甘奈が勝ち残れるように、
+プロデューサーさんも応援よろしくね！","Agar Amana bisa bertahan menang,
+Produser-san juga dukung aku, ya!"
+0000000000000,プロデューサー,"ああ、それはもちろんだけど……
+…………","Iya, tentu saja, tapi……
+…………"
+6014003010050,甘奈,？,?
+0000000000000,プロデューサー,"……いや。なんでもないよ
+精一杯頑張ってこい、甘奈","……Tidak. Bukan apa-apa.
+Berusahalah sekuat tenaga, Amana."
+6014003010060,甘奈,はーい☆,Baik☆
+info,produce_events/601400301.json,,
+Translator,Yuzukicchi,,

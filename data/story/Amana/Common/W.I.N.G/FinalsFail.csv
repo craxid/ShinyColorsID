@@ -1,0 +1,20 @@
+id,name,text,trans
+6014001020010,甘奈,"ごめん、プロデューサーさん
+負けちゃった……","Maaf, Produser-san.
+Aku kalah……"
+6014001020020,甘奈,甘奈も輝けるって思ってたのに……なのに……,Padahal kupikir Amana juga bisa bersinar…… tapi……
+6014001020030,甘奈,"甘奈のがんばり
+伝わらなかったのかなぁ……","Apa usaha Amana
+tidak tersampaikan……"
+0000000000000,プロデューサー,大丈夫だ、甘奈はすでに輝き始めている,"Tidak apa-apa, Amana sudah mulai bersinar."
+0000000000000,プロデューサー,だから、いくらだってチャンスはあるさ,Jadi kesempatan akan ada banyak.
+6014001020040,甘奈,"……その言葉、信じちゃっていいよね、
+プロデューサーさん？","……Kata-kata itu boleh kupercaya, kan,
+Produser-san?"
+0000000000000,プロデューサー,もちろんだ,Tentu saja.
+6014001020050,甘奈,"ありがと、プロデューサーさん
+甘奈、これからもっとがんばるからね！","Terima kasih, Produser-san.
+Amana akan lebih berusaha mulai sekarang!"
+0000000000000,プロデューサー,ああ、一緒にがんばっていこう,"Iya, ayo berusaha bersama."
+info,produce_events/601400102.json,,
+Translator,Pluie,,

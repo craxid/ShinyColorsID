@@ -1,0 +1,41 @@
+id,name,text,trans
+0000000000000,プロデューサー,おはようございま──……,Selamat pag──……
+1018001000610010,冬優子,"おはようございますっ！
+えへへ、今日もいい天気で気持ちもぽかぽかです♡","Selamat pagi!
+Ehehe, hari ini cuacanya bagus dan perasaan saya hangat♡"
+0000000000000,プロデューサー,え……？,Eh……?
+1018001000610020,冬優子,"げ……
+……社長と間違えただけだから！　勘違いしないで！","Ah……
+……Saya cuma salah mengira kamu Presiden! Jangan salah paham!"
+select,,"なんで俺にだけ
+当たりが強いんだ……？","Kenapa cuma kepadaku
+sikapmu keras……?"
+select,,"社長とはづきさんには
+猫かぶりのままで
+いいのか？","Kepada Presiden dan Hazuki-san
+kamu tetap berpura-pura manis,
+nggak apa-apa?"
+select,,"他の人の前で
+間違えないようにな","Jangan sampai salah
+di depan orang lain."
+1018001000610030,冬優子,何？　文句でもあるの？,Apa? Kamu punya keluhan?
+1018001000610040,冬優子,"あんた相手の時くらい息抜き出来なきゃ
+肩が凝って仕方ないんだから！","Kalau saat bersamamu saja saya nggak bisa santai,
+bahu saya akan kaku dan nggak tertahankan!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, kami bisa bicara dengan menyenangkan.)"
+1018001000610050,冬優子,"あったりまえでしょ！
+社長ってことは、この事務所で一番偉いんだから！","Sudah jelas, kan!
+Presiden adalah orang paling hebat di kantor ini!"
+1018001000610060,冬優子,"ふゆのことを気に入ってくれたら、
+きっといい仕事をいっぱい持ってきてくれるわよね！","Kalau dia menyukai saya,
+pasti dia akan membawakan banyak pekerjaan bagus!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bisa bicara biasa, ya?)"
+1018001000610070,冬優子,"トーゼンじゃない！
+あんた、誰に向かって言ってんの！？","Sudah jelas, kan!
+Kamu, kamu bicara kepada siapa!?"
+1018001000610080,冬優子,"今のは……
+ちょっと、油断しただけなんだから！","Yang barusan……
+saya cuma sedikit lengah!"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Seharusnya aku bilang hal lain……)
+info,produce_communications/101800100061.json,,
+Translator,Autumn Cloud,,

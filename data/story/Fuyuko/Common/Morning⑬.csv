@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,"冬優子にファンレターが来てたぞ
+はづきさんが預かってるから、受け取ってくれ","Surat penggemar untuk Fuyuko datang, lho.
+Dititipkan kepada Hazuki-san, jadi terimalah."
+1018001001310010,冬優子,ふ、ふゆに……！？,U-untuk saya……!?
+0000000000000,プロデューサー,どうしたんだ、そんなに動揺して,"Ada apa, kamu segitu gelisahnya?"
+1018001001310020,冬優子,"……その、昔、ふゆもそういうの、送ったことがあって……
+自分が送られる側って、なんか、想像できなくて……","……Anu, dulu saya juga pernah mengirim yang seperti itu……
+Saya nggak bisa membayangkan diri saya jadi pihak yang dikirimi……"
+select,,"憧れられる側に
+なったんだな","Kamu jadi pihak yang
+dikagumi, ya."
+select,,でも、現実だぞ,"Tapi itu kenyataan, lho."
+select,,"どんなファンレター
+だったんだ？","Surat penggemar seperti apa
+itu?"
+1018001001310030,冬優子,"う、うっさい……
+クサいこと言わないでよ","B-berisik……
+Jangan bilang hal klise."
+1018001001310040,冬優子,"……今から、読んでくるから……
+絶対、覗き見したりしないでよね","……Saya akan membacanya sekarang……
+Jangan pernah mengintip, ya."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, kami bisa bicara dengan menyenangkan.)"
+1018001001310050,冬優子,わ、わかってるわよ……,S-saya tahu……
+1018001001310060,冬優子,"でも、やっぱり……
+ちょっと、信じられないんだもん……","Tapi memang……
+sedikit nggak bisa dipercaya……"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bisa bicara biasa, ya?)"
+1018001001310070,冬優子,"はあ！？
+なんであんたに教えなきゃいけないのよ！","Hah!?
+Kenapa saya harus memberitahumu!?"
+1018001001310080,冬優子,"あんたってほんっと、
+デリカシーってものがないわね","Kamu benar-benar
+nggak punya kepekaan, ya."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Seharusnya aku bilang hal lain……)
+info,produce_communications/101800100131.json,,
+Translator,Autumn Cloud,,

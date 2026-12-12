@@ -1,0 +1,24 @@
+id,name,text,trans
+4018001000220010,冬優子,"ねえ！　今日のふゆも可愛いでしょ？
+答えはわかってることだけど……念のため聞いてあげる！","Hei! Hari ini saya juga lucu, kan?
+Jawabannya sudah tahu, sih…… untuk memastikan saya tanya!"
+0000000000000,プロデューサー,（今の冬優子、か……）,"(Fuyuko sekarang, ya……)"
+select,,少し後ろ毛が跳ねてるぞ,"Rambut belakangmu sedikit mencuat, lho."
+select,,"もちろん、
+今日も決まってる","Tentu saja,
+hari ini juga rapi."
+select,,いつも通りだぞ,"Seperti biasa, lho."
+4018001000220020,冬優子,"あ……っ！　ま、まあ、鏡代わりくらいにはなったわね！
+このまま出るとこだったし、ちょっとだけ感謝してあげる！","Ah……! Y-yah, kamu jadi cermin, ya!
+Saya hampir keluar begini, jadi saya sedikit berterima kasih!"
+0000000000000,プロデューサー,（ステージに出る前に気づけてよかった）,(Syukurlah aku menyadarinya sebelum tampil di panggung.)
+4018001000220030,冬優子,"決まってるって……
+そこは可愛いって言いなさいよ！","Rapi, katamu……
+Di situ bilang lucu, dong!"
+0000000000000,プロデューサー,（うん、いつもの冬優子らしくやれそうだ）,"(Iya, sepertinya dia bisa melakukannya seperti Fuyuko biasa.)"
+4018001000220040,冬優子,"……なんか気が抜ける言い方ね
+まあ、あんたに言われなくてもわかってるもの！","……Cara bicara yang membuat semangat hilang, ya.
+Yah, tanpa dibilang olehmu pun saya tahu!"
+0000000000000,プロデューサー,（もう少し、気合を入れた方がよかったか？）,(Seharusnya aku sedikit lebih bersemangat?)
+info,produce_communication_cheers/401800100022.json,,
+Translator,Batsu,,

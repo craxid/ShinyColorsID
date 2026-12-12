@@ -1,0 +1,31 @@
+id,name,text,trans
+1019001001110010,愛依,プロデューサー、今日仕事の後って空いてる～？,"Produser, hari ini setelah kerja kosong~?"
+0000000000000,プロデューサー,"ああ、空いてるけど
+どうした？","Ya, kosong sih
+Kenapa?"
+1019001001110020,愛依,ちょっとお願いがあってさ～,Ada permintaan sedikit~
+0000000000000,プロデューサー,もしかして,Jangan-jangan
+select,,自主練したいのか,Ingin latihan mandiri?
+select,,息抜きか,Istirahat?
+select,,課題の手伝いか,Bantu tugas?
+1019001001110030,愛依,"当ったり～！
+さっすが～！","Tepat~!
+Seperti yang diharapkan~!"
+1019001001110040,愛依,"なんかプロデューサーに見てもらえんの
+楽しみってカンジ～♪","Entah kenapa dilihat Produser
+terasa ditunggu~♪"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa bicara menyenangkan ya)"
+0000000000000,,★選択肢②【息抜きか】,★Pilihan②
+1019001001110050,愛依,"まぁね～
+たまにはいいじゃん？","Yah ya~
+Sesekali bagus kan?"
+1019001001110060,愛依,"気になる場所あっからさ
+ちょびっと付き合ってよ","Ada tempat yang kupenasaran
+temani sebentar dong"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, bisa bicara biasa ya)"
+0000000000000,,★選択肢③【課題の手伝いか】,★Pilihan③
+1019001001110070,愛依,う……ヤなこと思い出しちゃった,Ugh……teringat hal menyebalkan
+1019001001110080,愛依,自主練したかったけど、今日はムリぽ～……,"Aku ingin latihan mandiri, tapi hari ini sepertinya tidak bisa~……"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh……gawat. Seharusnya bilang hal lain ya……)
+info,produce_communications/101900100111.json,,
+Translator,Batsu,,

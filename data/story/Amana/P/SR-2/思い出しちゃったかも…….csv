@@ -1,0 +1,122 @@
+id,name,text,trans
+0000000000000,プロデューサー,ふぅ、これで今日やることは片付いたな,"Huh, dengan ini hal yang harus dilakukan hari ini selesai."
+0000000000000,プロデューサー,"……ん？
+レッスン室の灯りが……まだ誰か残っているのか……？","……Hm?
+Lampu ruang latihan…… apa masih ada seseorang……?"
+2014005010010,甘奈,はぁ……,Hah……
+0000000000000,プロデューサー,おぉ、甘奈。お疲れさま,"Oh, Amana. Terima kasih atas kerja kerasmu."
+2014005010020,甘奈,"あっ、プロデューサーさん……！
+良かったぁ……","Ah, Produser-san……!
+Syukurlah……"
+0000000000000,プロデューサー,大丈夫か？　……何かあったのか？,Kamu baik-baik saja? ……Apa ada sesuatu?
+2014005010030,甘奈,"え、えーっとね？
+そうじゃ、ないんだけど……","Eh, anu?
+Bukan begitu, tapi……"
+0000000000000,プロデューサー,"本当に何もないなら良いんだが
+遠慮しないで言ってくれていいんだぞ","Kalau benar-benar tidak ada apa-apa bagus, tapi
+kamu boleh mengatakannya tanpa sungkan."
+2014005010040,甘奈,"……それじゃあ……言うね……！
+でも、笑わないで聞いてほしいんだけど","……Kalau begitu…… aku katakan……!
+Tapi dengarkan tanpa tertawa."
+0000000000000,プロデューサー,当然だろう、だからなんでも話してくれ,"Tentu saja, jadi ceritakan apa pun."
+2014005010050,甘奈,ありがと、プロデューサーさん,"Terima kasih, Produser-san."
+2014005010060,甘奈,"その……
+学校で、このあいだ見たテレビの話してて","Anu……
+di sekolah kami bicara soal TV yang kulihat tempo hari."
+2014005010070,甘奈,"ホラー特集とかあるじゃん……
+それで、友達から怖い話を聞いちゃったんだ","Ada edisi khusus horor, kan……
+lalu aku mendengar cerita seram dari teman."
+0000000000000,プロデューサー,"確かに怖い話って
+後から思い出して怖くなったりするよな","Memang cerita seram
+setelahnya teringat dan jadi takut."
+2014005010080,甘奈,そうなの！,Betul!
+2014005010090,甘奈,で、ちょっとひとりで帰るのが怖いというか……,Lalu aku sedikit takut pulang sendiri……
+2014005010100,甘奈,プロデューサーさん、もうお仕事終わってたりする……？,"Produser-san, apa pekerjaanmu sudah selesai……?"
+0000000000000,プロデューサー,あぁ、もう終わってるから送ってくよ,"Iya, sudah selesai, jadi aku akan mengantarmu."
+2014005010110,甘奈,ありがと！　プロデューサーさん！,Terima kasih! Produser-san!
+0000000000000,プロデューサー,はは、気にしないでくれ,"Haha, jangan pikirkan."
+select,,"それにしても
+そんな怖い話なのか","Meski begitu,
+apa cerita seramnya seperti itu?"
+select,,"ちょっと俺も
+思い出したことが","Aku juga sedikit
+teringat sesuatu."
+select,,あ、まだ散らかってた,"Ah, masih berantakan."
+2014005010120,甘奈,うん,Iya.
+2014005010130,甘奈,"あ、でも……お昼に友達と話してたときは
+すっごく楽しかったんだよ？","Ah, tapi…… saat bicara dengan teman di siang hari
+itu sangat menyenangkan, lho?"
+2014005010140,甘奈,"なんかね
+部活で遅くまで残ってた子の話なんだけど……","Entah kenapa
+cerita anak yang tinggal sampai larut untuk kegiatan klub……"
+0000000000000,プロデューサー,なるほど,Begitu ya.
+2014005010150,甘奈,"練習遅くなっちゃったから
+正門からじゃなくて裏口から下校しようとして——","Karena latihan terlambat,
+dia mencoba pulang bukan dari gerbang utama, tapi pintu belakang——"
+2014005010160,甘奈,......ごめん、やっぱなしっ！,"......Maaf, tidak jadi!"
+0000000000000,プロデューサー,"はは、なんだ……自分から話し始めたから
+もう平気なのかと思ったよ","Haha, apa…… karena kamu sendiri mulai bicara,
+kupikir kamu sudah baik-baik saja."
+0000000000000,プロデューサー,……ただ、なんとなく今の甘奈の状況に近いような……,……Hanya saja entah kenapa mirip keadaan Amana sekarang……
+2014005010170,甘奈,だから怖いんだって！,Jadi aku takut!
+0000000000000,プロデューサー,そ、そうか……すまん,Be-begitu…… maaf.
+2014005010180,甘奈,ね、だから早く帰ろ？,"Hei, jadi ayo cepat pulang?"
+0000000000000,プロデューサー,"おっと……！
+そうだな、じゃあ——","Ups……!
+Betul juga, kalau begitu——"
+0000000000000,プロデューサー,楽しい話でもしながら帰ろうか,Ayo pulang sambil bicara hal menyenangkan?
+2014005010190,甘奈,えへへっ、それなら大歓迎☆,"Hehe, kalau begitu aku sangat menyambutnya☆"
+2014005010200,甘奈,う、うん……何？,I-iya…… apa?
+0000000000000,プロデューサー,"これはな
+この間、事務所に遅くまで残ってた時のことなんだが","Ini
+kejadian saat tempo hari aku tinggal sampai larut di kantor."
+0000000000000,プロデューサー,"長いこと座りっぱなしで仕事してたから
+ふと時計を確認したんだ","Karena lama duduk terus bekerja,
+aku tiba-tiba memeriksa jam."
+0000000000000,プロデューサー,"そうしたら
+２階なのに、窓にちらっと影が見えて……","Lalu
+padahal di lantai dua, di jendela terlihat bayangan sekilas……"
+2014005010210,甘奈,そ、それってまさか……！,I-itu jangan-jangan……!
+0000000000000,プロデューサー,"……いやそれがな
+単に、自分の姿が窓に映ってただけだったんだ","……Tidak, itu
+ternyata hanya sosokku sendiri yang terpantul di jendela."
+2014005010220,甘奈,……,……
+2014005010230,甘奈,え？,Eh?
+0000000000000,プロデューサー,はは、ただの見間違いでしたってオチだ,"Haha, penutupnya hanya salah lihat."
+2014005010240,甘奈,"あ、あははっ……！
+なんだ……びっくりしたー","Ah, ahaha……!
+Apa…… aku kaget."
+2014005010250,甘奈,プロデューサーさんまで、怖い話するのかと思った！,Kupikir Produser-san juga akan menceritakan cerita seram!
+2014005010260,甘奈,"……あ、でも、いちおう聞くけど
+なんにもなかったんだよね？","……Ah, tapi untuk jaga-jaga aku bertanya,
+tidak ada apa-apa, kan?"
+0000000000000,プロデューサー,"ああ
+甘奈が聞いた話も、もしかしたら同じかもな","Iya.
+Cerita yang didengar Amana mungkin sama."
+2014005010270,甘奈,"……見間違いってこと？
+うーん……","……Maksudnya salah lihat?
+Hmm……"
+2014005010280,甘奈,"えへへ、そっか……そうだよね！
+プロデューサーさん、甘奈、帰る準備してくるね！","Hehe, begitu…… betul juga!
+Produser-san, Amana akan bersiap pulang!"
+2014005010290,甘奈,"事務所戻るんだよね
+じゃあ、甘奈も荷物、まとめちゃうね","Kamu kembali ke kantor, kan.
+Kalau begitu Amana juga akan merapikan barang."
+2014005010300,甘奈,"だから、ちょっと待ってて！
+一緒に行こ、プロデューサーさん","Jadi tunggu sebentar!
+Ayo pergi bersama, Produser-san."
+0000000000000,プロデューサー,ああ、わかった,"Iya, paham."
+2014005010310,甘奈,"……えっと、携帯はちゃんとカバンに入ってて
+あとは上着と……","……Anu, ponsel sudah masuk tas dengan benar,
+lalu jaket dan……"
+2014005010320,甘奈,……よし、これで全部,"……Baik, dengan ini semuanya."
+2014005010330,甘奈,プロデューサーさん、待たせちゃってごめんね,"Produser-san, maaf membuatmu menunggu."
+0000000000000,プロデューサー,"大丈夫だ
+むしろ俺のほうが、甘奈を待たせてしまいそうだよ","Tidak apa-apa.
+Justru aku yang mungkin akan membuat Amana menunggu."
+0000000000000,プロデューサー,けっこう、散らかってたかもしれないしな……,Mungkin cukup berantakan……
+2014005010340,甘奈,"じゃあ、早く行こ、プロデューサーさん！
+甘奈、片づけ手伝っちゃうから☆","Kalau begitu ayo cepat pergi, Produser-san!
+Amana akan membantu merapikan☆"
+info,produce_events/201400501.json,,
+Translator,,,

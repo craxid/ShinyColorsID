@@ -1,0 +1,31 @@
+id,name,text,trans
+1019001000210010,愛依,うっわ……ビミョー,Uwa……biasa saja
+0000000000000,プロデューサー,さっきから何回も撮り直してるな,Dari tadi kamu ambil ulang berkali-kali ya
+1019001000210020,愛依,マジ全然キマんないんだよね～,Benar-benar sama sekali tidak pas lho~
+0000000000000,プロデューサー,（自撮りが上手くいかないのか……）,(Selfie-nya tidak lancar ya……)
+select,,"スマホの調子を
+見てみたらどうだ","Coba lihat kondisi
+smartphone bagaimana"
+select,,"別の場所で
+試したか？","Sudah coba
+di tempat lain?"
+select,,"明日にしてみたら
+どうだ","Coba besok
+bagaimana"
+1019001000210030,愛依,"あ～！　それは見てなかったわ～！
+……っと","A~! Itu belum kulihat~
+……eh"
+1019001000210040,愛依,"うーわ、カメラちょーきたなっ
+そりゃキレーに撮れないワケだわ","Uwa, kamera sangat kotor
+Pantas tidak bisa ambil dengan indah"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa bicara menyenangkan ya)"
+1019001000210050,愛依,色々やってんだけどあんまし変わんないんだよね～,Sudah lakukan berbagai hal tapi tidak begitu berubah lho~
+1019001000210060,愛依,ま、とりあえず他んとこでもやってみよっと,Yah untuk sementara coba di tempat lain juga
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, bisa bicara biasa ya)"
+1019001000210070,愛依,"明日にしたらなんか変わんの？
+肌のチョーシとか？","Kalau besok ada yang berubah?
+Kondisi kulit?"
+1019001000210080,愛依,え、てか、うち今日化粧ノリいいんですけど～,"Eh, eh padahal hari ini makeup-ku menempel bagus lho~"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh……gawat. Seharusnya bilang hal lain ya……)
+info,produce_communications/101900100021.json,,
+Translator,Batsu,,

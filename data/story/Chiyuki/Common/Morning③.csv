@@ -1,0 +1,35 @@
+id,name,text,trans
+1016001000310010,千雪,"あれ？　プロデューサーさん
+今朝は、コンビニごはんですか？","Lho? Produser-san
+Pagi ini makanan minimarket?"
+0000000000000,プロデューサー,"ああ、そうなんだ
+バタバタしてて、あまり時間が取れなくてな","Ah, benar
+Sibuk jadi tidak banyak waktu"
+1016001000310020,千雪,"それだけだと、栄養が偏っちゃいますね……
+よかったら、私のお弁当、少しお分けしましょうか？","Kalau hanya itu gizinya tidak seimbang ya......
+Kalau mau saya bagi sedikit bekal saya?"
+0000000000000,プロデューサー,（千雪のお弁当、うまそうだ……）,(Bekal Chiyuki kelihatan enak......)
+select,,"千雪の分が
+なくなってしまう","Bagian Chiyuki
+akan habis"
+select,,"千雪は料理も
+できるんだな","Chiyuki juga bisa
+memasak ya"
+select,,"もったいなくて
+食べられないよ","Sayang jadi tidak
+bisa makan"
+1016001000310030,千雪,ふふ。お気遣いありがとうございます,Fufu. Makasih perhatiannya
+1016001000310040,千雪,"でも、プロデューサーさんが食べてくれたほうが、
+私も安心してお腹いっぱいになれますから♪","Tapi kalau Produser-san memakannya
+saya juga bisa kenyang dengan tenang♪"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa mengobrol dengan menyenangkan)"
+1016001000310050,千雪,ええ、人並みですけど……,"Ya, biasa saja sih......"
+1016001000310060,千雪,でも、お弁当を毎日考えて作るの、結構楽しいんですよ♪,Tapi memikirkan dan membuat bekal setiap hari cukup menyenangkan lho♪
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, bisa mengobrol biasa ya)"
+1016001000310070,千雪,そんなことないですよ……！,Tidak begitu lho......!
+1016001000310080,千雪,"でも、無理に押し付けてたらごめんなさい……
+……お昼は、ちゃんとしたものも食べてくださいね？","Tapi maaf kalau memaksakannya......
+......Makan siang makan yang benar juga ya?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh...... gawat. Seharusnya mengatakan hal lain......)
+info,produce_communications/101600100031.json,,
+Translator,Edits - Tuna/Doodle,,

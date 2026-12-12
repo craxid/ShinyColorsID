@@ -1,0 +1,25 @@
+id,name,text,trans
+1017001001210010,あさひ,あ、プロデューサーさん、聞いてくださいっす,"Oh, Produser-san, dengarin dong"
+0000000000000,プロデューサー,ん？　どうしたんだ？,Hm? Ada apa?
+1017001001210020,あさひ,さっき、愛依ちゃんに頭なでられたんすよ,Barusan kepalaku dielus Mei-chan lho
+0000000000000,プロデューサー,（仲がいいな）,(Mereka akrab ya)
+select,,可愛がられてるな,Kamu disayang ya
+select,,"なでやすいの
+かもな","Mungkin kepalamu
+enak dielus aja"
+select,,嫌なのか,Kamu nggak suka ya?
+1017001001210030,あさひ,よくなでてくるんすよね、愛依ちゃん,Mei-chan sering mengelus kepalaku ya
+1017001001210040,あさひ,あはは、なんだかいい気持ちになるんすよね！,"Ahaha, entah kenapa rasanya enak!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya seru juga)"
+1017001001210050,あさひ,なでやすい……ふむふむ……,Enak dielus…… Hmm-hmm……
+1017001001210060,あさひ,"高さ……？　頭の大きさ……
+それとも他の何か……","Tinggi badan……? Ukuran kepala……
+Atau hal lain……"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan bisa ngobrol normal lah)"
+1017001001210070,あさひ,別に嫌じゃないっすよ！,Bukan nggak suka kok!
+1017001001210080,あさひ,"もしかして、プロデューサーさんは
+なでられるの嫌なんすか……？","Jangan-jangan Produser-san
+nggak suka dielus kepalanya ya……?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… Aduh. Harusnya aku bilang hal lain……)
+info,produce_communications/101700100121.json,,
+Translator,Autumn Cloud,,

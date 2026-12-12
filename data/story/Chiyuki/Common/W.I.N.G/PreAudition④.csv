@@ -1,0 +1,18 @@
+id,name,text,trans
+4016001000210010,千雪,ええと、このときはこうして……よし♪,"Ehm, saat ini begini…… baik♪"
+0000000000000,プロデューサー,（最後の確認をしてるみたいだな）,(Sepertinya dia melakukan pengecekan terakhir)
+select,,笑顔、忘れてないな,"Senyum, tidak lupa ya"
+select,,"はやく審査員に
+見せたいな",Ingin cepat\nmenunjukkannya ke juri
+select,,完璧だぞ,Sempurna
+4016001000210020,千雪,"はい。プロデューサーさんに教えてもらった
+私の一番大事なものですから！",Baik. Itu hal terpenting saya\nyang diajarkan Produser-san!
+0000000000000,プロデューサー,（うん、本当にいい笑顔だ）,"(Iya, senyum yang benar-benar bagus)"
+4016001000210030,千雪,"ふふ、そんなふうに思ってくださるんですね
+でも……実は、私もちょっと楽しみなんです","Fufu, Anda berpikir seperti itu ya\nTapi…… sebenarnya, saya juga sedikit menantikannya"
+0000000000000,プロデューサー,（頼もしいな、この様子なら大丈夫だ）,"(Bisa diandalkan, kalau begini tidak apa-apa)"
+4016001000210040,千雪,"プロデューサーさんと、いっぱい頑張りましたから！
+でも、それだけじゃまだ……もっと頑張らなきゃ","Karena saya sudah banyak berusaha bersama Produser-san!\nTapi, itu saja masih belum…… saya harus lebih berusaha"
+0000000000000,プロデューサー,（理想に負けないようにな、千雪）,"(Jangan kalah oleh idealmu ya, Chiyuki)"
+info,produce_communication_cheers/401600100021.json,,
+Translator,Edits - Tuna/Doodle,,

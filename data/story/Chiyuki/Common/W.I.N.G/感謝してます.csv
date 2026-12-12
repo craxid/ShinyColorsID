@@ -1,0 +1,39 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,"Kamu, bagaimana pendapatmu tentang idol yang kamu tangani?"
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","……Memang kami kalah, tapi\nsaya pikir dia idol terbaik"
+6902001070020,社長,……！　そうか……,……! Begitu ya……
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね","Fufu\nKata yang ingin Presiden dengar, keluar begitu saja ya"
+6901001070020,はづき,"もし違う言葉が出てきたら、
+説教してやるって言って聞かなかったのに","Kalau kata lain yang keluar,\nbeliau bilang akan menceramahi dan tidak mau dengar, padahal"
+6902001070030,社長,"……うるさいぞ。とにかく、
+そういうことなら私から言うことはない","……Berisik. Pokoknya,\nkalau begitu tidak ada yang perlu kukatakan"
+6902001070040,社長,"さあ、早くその最高のアイドルに
+会いに行ってこい","Ayo, cepat temui\nidol terbaik itu"
+0000000000000,プロデューサー,……はい！,……Baik!
+0000000000000,プロデューサー,惜しかったな、『W.I.N.G.』……,"Sayang ya, 'W.I.N.G.'……"
+6016001070010,千雪,ええ……,Iya……
+6016001070020,千雪,"……でも、あのステージに立たせてもらったこと
+本当に感謝してます","……Tapi, bisa berdiri di panggung itu\nsaya benar-benar berterima kasih"
+0000000000000,プロデューサー,千雪……,Chiyuki……
+6016001070030,千雪,今までで、いちばんたくさんの笑顔を見たんです,Saya melihat senyum terbanyak sampai sekarang
+6016001070040,千雪,"そしたら、何か、ここまでやってきたことが、
+間違いじゃないって思えて……","Lalu, entah kenapa saya merasa hal yang saya lakukan sampai sini\ntidak salah……"
+6016001070050,千雪,だから、大丈夫です,"Karena itu, tidak apa-apa"
+6016001070060,千雪,一つひとつ、一人ひとり……笑顔を増やしていく,"Satu per satu, satu orang demi satu orang…… menambah senyum"
+6016001070070,千雪,"アイドルとしてやらなきゃいけないことは
+何も、変わらないですから",Hal yang harus dilakukan sebagai idol\ntidak ada yang berubah
+0000000000000,プロデューサー,ああ、俺も同じ気持ちだよ,"Iya, aku juga merasakan hal yang sama"
+0000000000000,プロデューサー,"……俺、千雪のプロデューサーをやれて、
+ほんとによかったなぁ",……Aku benar-benar beruntung bisa jadi\nproduser Chiyuki
+6016001070080,千雪,"プロデューサーさん……？
+……もう",Produser-san……?\n……Duh
+6016001070090,千雪,それ、勝った時に言うセリフなんじゃないです？,"Itu kalimat yang diucapkan saat menang, bukan?"
+0000000000000,プロデューサー,"ん？　いや
+今本当に言いたかったセリフだ",Nn? Tidak\nIni kalimat yang benar-benar ingin kukatakan sekarang
+6016001070100,千雪,……ふふ、プロデューサーさん……,"……Fufu, Produser-san……"
+6016001070110,千雪,"私も、あの時プロデューサーさんに声をかけてもらって
+ほんとによかったです……","Saya juga, waktu itu disapa Produser-san\nbenar-benar beruntung……"
+info,produce_events/601600107.json,,
+Translator,Kosakyun,,

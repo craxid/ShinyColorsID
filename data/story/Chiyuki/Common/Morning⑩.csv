@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000,プロデューサー,"おはよう千雪
+それ……スケッチしてるのか？","Selamat pagi Chiyuki
+Itu...... sedang sketsa?"
+1016001001010010,千雪,"はい、衣装作りで、お姫様のドレスをイメージしてたら
+止まらなくなってしまって……","Ya, untuk membuat kostum membayangkan gaun putri
+jadi tidak bisa berhenti......"
+1016001001010020,千雪,"プロデューサーさんは
+この中で、どれか好きなのありますか？","Produser-san
+di antara ini ada yang disukai?"
+0000000000000,プロデューサー,（うーん、色々あるけど……）,"(Hmm, ada berbagai macam sih......)"
+select,,シフォンのドレス,Gaun sifon
+select,,"ハートの
+ついたドレス","Gaun dengan
+hati"
+select,,フリルのドレス,Gaun renda
+1016001001010030,千雪,ふふ、私もこの衣装、お気に入りなんです,"Fufu, saya juga suka kostum ini"
+1016001001010040,千雪,昔、絵本で読んだシンデレラの衣装みたいで……！,Seperti kostum Cinderella yang dibaca di buku bergambar dulu......!
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa mengobrol dengan menyenangkan)"
+1016001001010050,千雪,"ああ～！　私も好きなんです！
+好きなんですけど……","Aa~! Saya juga suka!
+Suka sih......"
+1016001001010060,千雪,"ちょっと可愛くしすぎちゃって……
+甘奈ちゃんとか甜花ちゃんなら似合うかしら……","Sedikit terlalu lucu......
+kalau Amana-chan atau Tenka-chan cocok ya......"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, bisa mengobrol biasa ya)"
+1016001001010070,千雪,"フリル、ですか……
+確かにお好きな方が多い気がします","Renda ya......
+Memang rasanya banyak yang suka"
+1016001001010080,千雪,"もうちょっと研究して
+ファンのみなさんに喜んでもらえるドレスを考えますね","Sedikit lagi meneliti
+memikirkan gaun yang membuat penggemar senang ya"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh...... gawat. Seharusnya mengatakan hal lain......)
+info,produce_communications/101600100101.json,,
+Translator,Edits - Tuna/Doodle,,

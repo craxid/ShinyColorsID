@@ -1,0 +1,39 @@
+id,name,text,trans
+1015001001210010,甜花,"プロデューサーさん……
+甜花、おしゃべりの……練習したいんだけど……","Produser-san...
+Tenka ingin latihan... ngobrol..."
+0000000000000,プロデューサー,"おしゃべり？
+トークの練習ってことか？","Ngobrol?
+Maksudnya latihan talk, ya?"
+1015001001210020,甜花,"えっと……お仕事もそうだけど……
+も、もう少し……他の人とも、話せたらなって……","Anu... untuk kerja juga sih...
+Ta-tapi... Tenka ingin bisa ngobrol... dengan orang lain juga..."
+0000000000000,プロデューサー,"そういうことか
+なら……","Begitu, ya.
+Kalau begitu..."
+select,,とことん付き合うぞ,Aku temani sampai tuntas
+select,,"事務所のみんなと
+話してみたら？","Bagaimana kalau ngobrol
+dengan semua orang di kantor?"
+select,,外の人に声をかける,Menyapa orang di luar
+1015001001210030,甜花,"にへへ……ありがとう
+プロデューサーさん、優しいね……","Nihehe... terima kasih.
+Produser-san baik, ya..."
+1015001001210040,甜花,"じゃあ……えっと……
+い、いい天気でしゅ、ね！　……あう……","Kalau begitu... anu...
+Cu-cuacanya cerah, ya! ...Auu..."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1015001001210050,甜花,"うん……
+事務所のみんなは……優しいから、平気……","Iya...
+Semua orang di kantor... baik, jadi tidak apa-apa..."
+1015001001210060,甜花,"にへへ……
+プロデューサーさん……ありがと……","Nihehe...
+Produser-san... terima kasih..."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan bisa ngobrol biasa.)"
+1015001001210070,甜花,え……？　いきなり、知らない人と……話すの……？,Eh...? Tiba-tiba ngobrol... dengan orang yang tidak dikenal...?
+1015001001210080,甜花,"あうう……
+甜花には……まだ、無理……だと思う……","Auuu...
+Buat Tenka... rasanya masih... tidak bisa..."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh... gawat. Harusnya aku bilang hal lain saja...)
+info,produce_communications/101500100121.json,,
+Translator,,,

@@ -1,0 +1,41 @@
+id,name,text,trans
+7901001040010,はづき,"残念ですね……。一次審査を突破できたんですし、
+この調子で、と思ったんですけど","Sayang ya…… Padahal dia bisa melewati seleksi pertama,\nsaya pikir akan terus seperti ini"
+7901001040020,はづき,現実は、なかなか厳しいですね……,Kenyataannya cukup keras ya……
+7902001040010,社長,"しかし、新人アイドルと新人プロデューサーにしては、
+悪くない結果だった","Namun, untuk idol baru dan produser baru,\nhasilnya tidak buruk"
+0000000000000,プロデューサー,"でも、まだまだ先にも行けたと思うんです
+俺にもっと力があれば……！","Tapi, saya pikir masih bisa pergi lebih jauh\nKalau saya punya lebih banyak kekuatan……!"
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Saya menghargainya, tapi saya tidak ingin mendengar keluhan"
+7902001040030,社長,"力が足りないのなら、彼女とともに
+これから成長していけばいいだけのことだ","Kalau kekuatanmu kurang, tinggal tumbuh\nbersamanya mulai sekarang"
+0000000000000,プロデューサー,"……そうですね
+彼女に、会いに行ってきます",……Iya ya\nSaya akan menemuinya
+7902001040040,社長,ああ、行ってこい,"Iya, pergilah"
+0000000000000,プロデューサー,"千雪、二次審査の結果だが……
+通過出来なかった","Chiyuki, soal hasil seleksi kedua……\ntidak bisa lolos"
+7016001040010,千雪,"そうでしたか……
+私、このままではもっとご迷惑を──","Begitu ya……\nKalau begini terus, saya akan lebih merepotkan──"
+7016001040020,千雪,いえ、なんでもありません,"Tidak, bukan apa-apa"
+0000000000000,プロデューサー,"……千雪
+何を言いたいのかはわかってる",……Chiyuki\nAku tahu apa yang ingin kamu katakan
+0000000000000,プロデューサー,それは、この結果で決めることじゃないぞ,Itu bukan hal yang diputuskan dari hasil ini
+0000000000000,プロデューサー,"『W.I.N.G』が全てじゃない。今回のことに囚われず
+自分の本当にやりたいことをやってほしいんだ","'W.I.N.G' bukan segalanya. Jangan terpaku pada hal kali ini,\nlakukan hal yang benar-benar ingin kamu lakukan"
+7016001040030,千雪,プロデューサーさん……,Produser-san……
+7016001040040,千雪,"自分でも、わかってるんです
+いつまでも考えていられないこと……",Saya sendiri paham\nSaya tidak bisa terus berpikir selamanya……
+7016001040050,千雪,"こうしている間は、
+たった一人の笑顔も生み出せないこと……","Selama seperti ini,\nsaya tidak bisa menciptakan senyum satu orang pun……"
+0000000000000,プロデューサー,千雪……,Chiyuki……
+0000000000000,プロデューサー,"俺は千雪の気持ちを応援する
+今の気持ちも",Aku mendukung perasaan Chiyuki\nPerasaanmu sekarang juga
+7016001040060,千雪,プロデューサーさん……,Produser-san……
+0000000000000,プロデューサー,"待つことしかできないが、
+それは俺の応援だと思ってくれ","Aku hanya bisa menunggu, tapi\nanggap itu dukunganku"
+0000000000000,プロデューサー,"どういう結論になったとしても、
+俺はちゃんと一緒に考えるからな","Kesimpulan apa pun yang diambil,\naku akan memikirkannya bersama dengan benar"
+7016001040070,千雪,"はい……
+もう少しだけ、待っててください……！",Baik……\nTunggu saya sedikit lagi……!
+info,produce_events/701600104.json,,
+Translator,Kosakyun,,

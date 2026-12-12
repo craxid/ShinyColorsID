@@ -1,0 +1,22 @@
+id,name,text,trans
+6014003030010,甘奈,"……やっぱり──……
+…………","……Ternyata──……
+…………"
+0000000000000,プロデューサー,"甘奈──その……
+残念だったな……","Amana──anu……
+Sayang sekali……"
+6014003030020,甘奈,プロデューサーさん……,Produser-san……
+6014003030030,甘奈,……うん。甘奈、まだまだだった,……Iya. Amana masih kurang.
+6014003030040,甘奈,"……ごめんなさい。プロデューサーさん、
+新しいお仕事だって取ってきてくれたのに……","……Maafkan aku. Produser-san,
+padahal kamu sudah mencarikan pekerjaan baru untukku……"
+0000000000000,プロデューサー,いやっ、それは気にすることじゃ──,"Tidak, itu bukan hal yang perlu kamu pikirkan──"
+6014003030050,甘奈,"ううん、気にするよ
+期待に応えられなかったんだもん。……ごめんなさい","Tidak, aku memikirkannya.
+Soalnya aku tidak bisa memenuhi harapan. ……Maafkan aku."
+6014003030060,甘奈,"……でも、ううん。だから──
+敗者復活戦では、負けないから","……Tapi, tidak. Jadi──
+di babak repechage, aku tidak akan kalah."
+6014003030070,甘奈,……絶対に、負けないから,……Aku pasti tidak akan kalah.
+info,produce_events/601400303.json,,
+Translator,Yuzukicchi,,

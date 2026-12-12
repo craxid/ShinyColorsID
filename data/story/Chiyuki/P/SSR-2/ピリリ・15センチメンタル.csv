@@ -1,0 +1,114 @@
+id,name,text,trans
+0000000000000,プロデューサー,──千雪、どうかしたのか,"──Chiyuki, ada apa"
+2016007020010,千雪,"えっ
+わ、私ですか……？",Eh\nsa-saya ya……?
+0000000000000,プロデューサー,"ああ
+何か、俺に用事でも……",Iya\nAda urusan denganku……
+2016007020020,千雪,"……いえ！
+なんでもないです～……！",……Tidak!\nBukan apa-apa~……!
+0000000000000,プロデューサー,……？,……?
+0000000000000,プロデューサー,"──あれ
+千雪、今日はいつもと雰囲気違うんだな","──Lho\nChiyuki, hari ini suasanamu berbeda dari biasanya ya"
+2016007020030,千雪,……あ、もしかしたらメイクのせいかもしれないです,"……Ah, mungkin karena makeup"
+2016007020040,千雪,"最近だんだんと温かくなってきましたし
+春に合わせてといいますか……！","Belakangan ini makin hangat\nmenyesuaikan musim semi, atau……!"
+2016007020050,千雪,あの。……ど、どうでしょうか……？,Anu. ……Ba-bagaimana……?
+0000000000000,プロデューサー,え？,Eh?
+2016007020060,千雪,……あ、変じゃないかなって……！,"……Ah, apa tidak aneh……!"
+2016007020070,千雪,"似合ってなかったりとか、
+そういうのがあれば、教えていただきたくて……","Kalau tidak cocok,\nhal seperti itu, saya ingin diberitahu……"
+0000000000000,プロデューサー,"あぁ、それなら大丈夫だ
+似合ってるぞ","Ah, kalau itu tidak apa-apa\nCocok lho"
+2016007020080,千雪,"……そ、そうですか……！
+よかったぁ……",……Be-begitu ya……!\nSyukurlah……
+0000000000000,プロデューサー,…………？,…………?
+2016007020090,千雪,…………,…………
+0000000000000,プロデューサー,"……おお
+千雪、ここにいたのか","……Oh\nChiyuki, kamu di sini ya"
+0000000000000,プロデューサー,"今度の打ち合わせの場所なんだが……
+……？　千雪？","Tempat rapat berikutnya, tapi……\n……? Chiyuki?"
+2016007020100,千雪,…………,…………
+0000000000000,プロデューサー,おーい、千雪──,"Hei, Chiyuki──"
+2016007020110,千雪,──えっ！？,──Eh!?
+2016007020120,千雪,プロデューサーさん……！,Produser-san……!
+2016007020130,千雪,"す、すみません、ぶつかってしまって……
+大丈夫でしたか？","Ma-maaf, saya menabrak Anda……\nTidak apa-apa?"
+0000000000000,プロデューサー,"あ、あぁ……こっちこそすまない
+集中してる時に……──","Ah, iya…… aku juga maaf\nSaat kamu berkonsentrasi……──"
+0000000000000,プロデューサー,というか、今日はレッスンの日じゃなかったよな？,"Ngomong-ngomong, hari ini bukan hari pelajaran, kan?"
+2016007020140,千雪,"……は、はい
+ええと、歌の、自主レッスンを……！","……I-iya\nEhm, pelajaran menyanyi mandiri……!"
+0000000000000,プロデューサー,"……千雪
+最近、何かあったのか？","……Chiyuki\nbelakangan ini, ada sesuatu?"
+2016007020150,千雪,…………あ,…………Ah
+2016007020160,千雪,"……すみません、
+余計なご心配をおかけしてしまって……","……Maaf,\nsaya membuat Anda khawatir tidak perlu……"
+2016007020170,千雪,……実は、歌のレッスンで,"……Sebenarnya, di pelajaran menyanyi"
+2016007020180,千雪,"トレーナーさんから、もっと気持ちを込めるようにと
+ご指導をいただいたんです",pelatih memberi bimbingan agar\nlebih memasukkan perasaan
+2016007020190,千雪,"それで、詞の内容を自分なりに理解しようとして
+色々と試してたんですけど……","Lalu, saya mencoba memahami isi lirik dengan cara saya\ndan mencoba berbagai hal, tapi……"
+0000000000000,プロデューサー,……そうか……,……Begitu ya……
+select,,具体的には？,Secara konkret?
+select,,"力みすぎてる
+ように見えるよ",Kamu terlihat\nterlalu memaksakan diri lho
+select,,それこそ……,Itu justru……
+0000000000000,プロデューサー,"……色々試したって言ってたからさ
+どんなことをしたのかなって",……Kamu bilang mencoba berbagai hal\naku penasaran hal apa yang kamu lakukan
+2016007020200,千雪,"あ、その……！　詞と同じことをしてみようと
+思いまして、メイクを変えてみたり……とか……！","Ah, anu……! Saya berpikir melakukan hal yang sama dengan lirik,\nmencoba mengubah makeup…… atau……!"
+0000000000000,プロデューサー,"あぁ、
+この前のはそういうことだったのか……！","Ah,\nyang tempo hari maksudnya itu ya……!"
+2016007020210,千雪,は、はい～…………,I-iya~…………
+0000000000000,プロデューサー,"けど……
+うーん、そうか……","Tapi……\nhmm, begitu ya……"
+0000000000000,プロデューサー,"例えば、物語を読むみたいな気持ちで
+歌詞について考えてみるのはどうだ？","Misalnya, dengan perasaan seperti membaca cerita\nbagaimana memikirkan lirik?"
+0000000000000,プロデューサー,千雪、そういうのは得意そうだしさ,Chiyuki sepertinya mahir hal seperti itu
+2016007020220,千雪,──歌詞を、物語として……,──Lirik sebagai cerita……
+2016007020230,千雪,"……そっか
+なんだか、光が見えた気がします～……！","……Begitu ya\nentah kenapa, saya merasa melihat cahaya~……!"
+2016007020240,千雪,"プロデューサーさん、ありがとうございます！
+私、やってみますね……！","Produser-san, terima kasih!\nSaya akan mencobanya ya……!"
+0000000000000,プロデューサー,無理に詞のことだけを考えなくてもさ,Tidak perlu memaksakan hanya memikirkan lirik
+0000000000000,プロデューサー,"もっと自然に、千雪なりの気持ちを
+込めてみればいいんじゃないか？","Lebih alami, memasukkan perasaan khas Chiyuki\nsepertinya bagus, bukan?"
+0000000000000,プロデューサー,"……なんて
+あんまり俺が偉そうに言えることじゃないけどな",……Begitu\nmeski aku tidak bisa bilang dengan sombong sih
+2016007020250,千雪,いえ……,Tidak……
+2016007020260,千雪,"……そう、ですよね……
+私なりの……","……Iya, ya……\nperasaan khas saya……"
+2016007020270,千雪,──恋する女の子の気持ち……,──Perasaan gadis yang jatuh cinta……
+0000000000000,プロデューサー,"うーん……それはちょっと、
+アイドルには難しい内容かもしれないな……？","Hmm…… itu sedikit,\nisi yang sulit untuk idol mungkin ya……?"
+2016007020280,千雪,"あっ、そ……
+そうですよね、あはは……！","Ah, i……\niya ya, ahaha……!"
+0000000000000,プロデューサー,"ちゃんとしたアドバイスができずにすまないが……
+頑張ってくれ、千雪……！","Maaf tidak bisa memberi saran yang benar, tapi……\nberjuanglah, Chiyuki……!"
+2016007020290,千雪,"は、はいっ
+頑張ります……！",Ba-baik\nsaya akan berusaha……!
+0000000000000,プロデューサー,"ヒロインだよ
+この前話していたみたいなさ",Heroine lho\nseperti yang dibicarakan tempo hari
+2016007020300,千雪,え？,Eh?
+0000000000000,プロデューサー,"えっと、詞の中のヒロインの気持ちに
+なって歌ってみる……とかどうかなって","Ehm, menjadi perasaan heroine dalam lirik\nlalu bernyanyi…… bagaimana"
+2016007020310,千雪,な、なるほど……！,Be-begitu ya……!
+0000000000000,プロデューサー,"ちなみに、
+その曲はどんな内容の詞なんだっけ","Ngomong-ngomong,\nlagu itu liriknya isi seperti apa ya"
+2016007020320,千雪,"ええと……
+一筋縄ではいかない恋のうた、でしょうか……","Ehm……\nlagu cinta yang tidak sederhana, ya……"
+0000000000000,プロデューサー,"そ、そうか……
+う～ん……難しい内容だな",Be-begitu ya……\nhmm…… isi yang sulit ya
+2016007020330,千雪,"そうですね
+……難しいです",Iya ya\n……Sulit
+2016007020340,千雪,"でも、そっか……
+気持ち、ですね……","Tapi, begitu ya……\nperasaan ya……"
+2016007020350,千雪,"……私、もしかすると
+形にとらわれていたかもしれません",……Saya mungkin\nterpaku pada bentuk
+2016007020360,千雪,"もっとこの詞のヒロインの気持ちになって
+歌えるよう、頑張ってみますね……！",Saya akan berusaha agar bisa bernyanyi\nmenjadi perasaan heroine lirik ini ya……!
+0000000000000,プロデューサー,"お、おお……！
+ならよかった。頑張ってくれよ、千雪！","O-oh……!\nKalau begitu syukurlah. Berjuanglah ya, Chiyuki!"
+2016007020370,千雪,……はいっ,……Baik
+info,produce_events/201600702.json,,
+Translator,cloverbunz,,

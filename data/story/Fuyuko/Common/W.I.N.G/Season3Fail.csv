@@ -1,0 +1,46 @@
+id,name,text,trans
+7902001060010,社長,"やはりここまで来ると、
+乗り越えるべき壁も高かったな……","Memang setelah sampai sini,
+dinding yang harus dilewati juga tinggi, ya……"
+7901001060010,はづき,"結果は残念でしたけど……
+おふたりは立派にやってましたよ！","Hasilnya sayang sekali, tapi……
+kalian berdua melakukannya dengan hebat!"
+7901001060020,はづき,"ここまで来れただけでも、
+胸を張って誇れることだと私は思います","Bisa sampai sini saja
+menurut saya adalah hal yang bisa dibanggakan dengan dada tegak."
+7902001060020,社長,"ああ、良い活躍だった
+それはたしかだ","Iya, aktivitas yang bagus.
+Itu pasti."
+0000000000000,プロデューサー,"……俺もそう思います
+彼女はよくやってくれました","……Saya juga berpikir begitu.
+Dia melakukannya dengan baik."
+7901001060030,はづき,"その言葉を、彼女に直接
+言ってあげましょう？","Kata itu, bagaimana kalau katakan langsung
+kepadanya?"
+0000000000000,プロデューサー,……はい,……Baik.
+0000000000000,プロデューサー,"冬優子、残念だけど
+三次審査の結果は落選だった……","Fuyuko, sayang sekali, tapi
+hasil seleksi ketiga adalah gugur……"
+7018001060010,冬優子,"え……
+…………そっか","Eh……
+…………Begitu."
+0000000000000,プロデューサー,"ショックだよな……
+いいところまで来れたのに","Kaget, ya……
+Padahal kita bisa sampai tempat yang bagus."
+7018001060020,冬優子,"…………はっ、んなわけないでしょ
+わかってたっての、私になんか無理だって","…………Hah, nggak mungkin, kan?
+Saya sudah tahu, saya nggak mungkin bisa."
+7018001060030,冬優子,"──でも……でもね、ほんのちょっとだけ
+もしかしたら……なんて、思っちゃってた","──Tapi…… tapi, sedikit saja
+saya berpikir mungkin……"
+7018001060040,冬優子,私、ほんとバカだな……,"Saya benar-benar bodoh, ya……"
+0000000000000,プロデューサー,冬優子、『W.I.N.G.』は終わってしまったけど──,"Fuyuko, “W.I.N.G.” sudah selesai, tapi──"
+0000000000000,プロデューサー,"アイドルとしての冬優子は始まったばかりなんだ
+これから頑張ろう","Fuyuko sebagai idol baru saja dimulai.
+Ayo berusaha mulai sekarang."
+7018001060050,冬優子,……ん,……Hmm.
+7018001060060,冬優子,"まあ、あんたがそう言うなら……
+付き合ってあげる","Yah, kalau kamu bilang begitu……
+saya temani."
+info,produce_events/701800106.json,,
+Translator,,,

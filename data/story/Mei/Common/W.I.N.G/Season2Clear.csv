@@ -1,0 +1,35 @@
+id,name,text,trans
+7019001030010,愛依,……,……
+0000000000000,プロデューサー,愛依、大丈夫か……？,"Mei, kamu baik-baik saja……?"
+7019001030020,愛依,うん……結果、出たんだよね？,"Iya…… hasilnya sudah keluar, kan?"
+0000000000000,プロデューサー,ああ、でも、落ち着くまで少し待とうか？,"Iya, tapi mau tunggu sampai kamu tenang dulu?"
+7019001030030,愛依,大丈夫、言っちゃって,"Nggak apa-apa, bilang saja."
+0000000000000,プロデューサー,わかった……,Baiklah……
+0000000000000,プロデューサー,おめでとう、無事に通過してたぞ！,"Selamat, kamu lolos dengan selamat!"
+7019001030040,愛依,へ……？　マジで……？,Eh……? Serius……?
+0000000000000,プロデューサー,ああ、本当だ,"Iya, sungguh."
+7019001030050,愛依,アハハ……よかった～……！,Ahaha…… syukurlah~……!
+0000000000000,プロデューサー,この前のこと、やっぱり気になるのか,"Soal yang kemarin, kamu memang kepikiran ya."
+7019001030060,愛依,"だってさぁ、あれ
+マジにやらかしちゃったやつじゃん？","Soalnya itu
+aku benar-benar bikin kacau, kan?"
+7019001030070,愛依,"プロデューサーにも
+ちょーメーワクかけちゃったし……","Aku juga bikin Produser
+repot banget……"
+0000000000000,プロデューサー,うん、反省するのは大切だ,"Iya, merenung itu penting."
+0000000000000,プロデューサー,"けど、そこまで気に病む必要はないぞ
+次は挽回すればいいんだ","Tapi kamu tidak perlu sampai kepikiran segitunya.
+Tinggal tebus di kesempatan berikutnya."
+7019001030080,愛依,そー言ってくれるのは嬉しいけどさ～,Senang sih dengar kamu bilang begitu~
+7019001030090,愛依,"でも、やっぱなんかヤじゃん？
+だから、これ以上そーなんないように、頑張る","Tapi tetap saja nggak enak, kan?
+Makanya aku akan berusaha supaya nggak terulang lagi."
+0000000000000,プロデューサー,"愛依、その気持ちでレッスンに励んでいけば
+きっと大丈夫だ","Mei, kalau kamu latihan dengan perasaan itu,
+pasti baik-baik saja."
+0000000000000,プロデューサー,"けど、もし不安なことがあったら
+なんでも聞いてくるんだぞ","Tapi kalau ada yang bikin kamu cemas,
+tanya apa saja kepadaku ya."
+7019001030100,愛依,うん、サンキュ、プロデューサー,"Iya, makasih, Produser."
+info,produce_events/701900103.json,,
+Translator,Batsu,,

@@ -1,0 +1,47 @@
+id,name,text,trans
+0000000000000,プロデューサー,……,......
+0000000000000,プロデューサー,！,!
+0000000000000,プロデューサー,用紙切れか……倉庫に替え、あったかな,"Mulai sekarang juga temukan banyak
+Amana yang tidak diketahui Amana, Produser-san☆"
+0000000000000,プロデューサー,（ちょっと見にいってみよう）,Kertasnya habis…… apa di gudang ada pengganti?
+0000000000000,プロデューサー,……,......
+0000000000000,プロデューサー,おぉ、甘奈、おはよ──,(Aku coba lihat sebentar.)
+2014007010010,甘奈,──あ、プロデューサーさん……,"Oh, Amana, selamat pa──"
+0000000000000,プロデューサー,その格好、どうしたんだ……？,"──Ah, Produser-san……"
+2014007010020,甘奈,えっと……,Penampilan itu kenapa……?
+0000000000000,プロデューサー,タオル取ってくるから、ちょっと待っててくれ！,"Aku ambilkan handuk, tunggu sebentar!"
+2014007010030,甘奈,あ！　自分で……！,Ah! Aku sendiri……!
+2014007010040,甘奈,行っちゃった……,Dia pergi……
+2014007010050,甘奈,……悪いことしちゃったな……,……Aku melakukan hal buruk……
+0000000000000,プロデューサー,"お茶を淹れてきたよ
+体、冷えるとよくないからな","Aku membuatkan teh.
+Tidak baik kalau badanmu dingin."
+2014007010060,甘奈,ありがと、プロデューサーさん……,"Terima kasih, Produser-san……"
+2014007010070,甘奈,……温かい,……Hangat.
+0000000000000,プロデューサー,"災難だったな……車に水をかけられるなんて……
+怪我はないか？","Itu musibah…… disiram air mobil……
+Apa kamu tidak luka?"
+2014007010080,甘奈,うん、大丈夫、ぶつかったわけじゃないから,"Iya, tidak apa-apa, soalnya aku tidak tertabrak."
+0000000000000,プロデューサー,あぁ……それならよかった,Ah…… kalau begitu syukurlah.
+2014007010090,甘奈,心配かけちゃってごめんね,Maaf membuatmu khawatir.
+2014007010100,甘奈,……,……
+0000000000000,プロデューサー,"……甘奈、やっぱりどこか悪いんじゃないか？
+調子、よくなさそうだが……","……Amana, ternyata ada yang tidak beres, kan?
+Kondisimu kelihatannya tidak bagus……"
+2014007010110,甘奈,ううん、本当になんともないよ,"Tidak, benar-benar tidak apa-apa."
+2014007010120,甘奈,ただ、あんな格好、見られちゃったから……,Hanya saja penampilanku seperti itu terlihat……
+0000000000000,プロデューサー,"……あ……ああ……
+ごめんな、気付けなくて……","……Ah…… ah……
+Maaf, aku tidak menyadarinya……"
+2014007010130,甘奈,"！　あっ、ごめん……！
+プロデューサーさんが悪いんじゃないの……","! Ah, maaf……!
+Bukan Produser-san yang salah……"
+0000000000000,プロデューサー,いや、すまない、そこまで考えられなくてな,"Tidak, maaf, aku tidak bisa memikirkan sampai situ."
+2014007010140,甘奈,"ううん、甘奈こそ……
+プロデューサーさんに迷惑かけちゃったし……","Tidak, Amana juga……
+aku merepotkan Produser-san……"
+0000000000000,プロデューサー,……,......
+0000000000000,プロデューサー,甘奈に落ち度はないんだから、謝らないでくれ……,"Amana tidak punya kesalahan, jadi jangan minta maaf……"
+2014007010150,甘奈,うん……そう、だね……,Iya…… betul juga……
+info,produce_events/201400701.json,,
+Translator,Yuzukicchi,,

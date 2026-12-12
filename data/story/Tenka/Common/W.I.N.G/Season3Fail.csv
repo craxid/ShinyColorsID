@@ -1,0 +1,46 @@
+id,name,text,trans
+7902001060010,社長,"やはりここまで来ると、
+乗り越えるべき壁も高かったな……","Memang kalau sudah sampai sejauh ini,
+dinding yang harus dilewati juga tinggi, ya..."
+7901001060010,はづき,"結果は残念でしたけど……
+おふたりは立派にやってましたよ！","Hasilnya sayang sekali, tapi...
+kalian berdua sudah melakukannya dengan hebat, lho!"
+7901001060020,はづき,"ここまで来れただけでも、
+胸を張って誇れることだと私は思います","Hanya bisa sampai sejauh ini saja
+menurut saya hal yang bisa dibanggakan dengan dada tegak."
+7902001060020,社長,"ああ、良い活躍だった
+それはたしかだ","Iya, usaha yang bagus.
+Itu pasti."
+0000000000000,プロデューサー,"……俺もそう思います
+彼女はよくやってくれました","...Saya juga berpikir begitu.
+Dia sudah melakukannya dengan baik."
+7901001060030,はづき,"その言葉を、彼女に直接
+言ってあげましょう？","Kata-kata itu, bagaimana kalau
+sampaikan langsung padanya?"
+0000000000000,プロデューサー,……はい,...Baik.
+0000000000000,プロデューサー,"三次審査の結果が出たんだが……
+落選だった……","Hasil penilaian ketiga sudah keluar, tapi...
+kamu tidak lulus..."
+7015001060010,甜花,プロデューサーさん、ごめんなさい……,"Produser-san, maaf..."
+7015001060020,甜花,"甜花……頑張ってみたけど……結果、出せなかった……
+プロデューサーさんも応援……してくれたのに……","Tenka sudah coba berjuang, tapi tidak bisa menghasilkan hasil...
+padahal Produser-san juga mendukung Tenka..."
+0000000000000,プロデューサー,"……なあ甜花。確かに今回の結果は残念だったけど、
+甜花はしっかり前に進んでる。俺はそう思ってるよ","...Hei, Tenka. Memang hasil kali ini sayang sekali, tapi
+kamu maju dengan benar. Aku berpikir begitu."
+7015001060030,甜花,本当……？,Sungguh...?
+0000000000000,プロデューサー,"ああ。自分だと気づきにくいだろうけどな
+だからもう一度、前を向いてみないか？","Iya. Kalau diri sendiri memang sulit sadar, sih.
+Jadi mau coba menghadap ke depan sekali lagi?"
+7015001060040,甜花,"……わかった……プロデューサーさんと一緒に……
+前に進んでみる……","...Mengerti... bareng Produser-san...
+Tenka coba maju ke depan..."
+0000000000000,プロデューサー,"よし！
+また一緒に、頑張っていこうな","Baik!
+Ayo berjuang bareng lagi, ya."
+7015001060050,甜花,"うん……
+にへへ……ちょっと、元気出た……","Iya...
+nihehe... Tenka sedikit bersemangat..."
+7015001060060,甜花,ありがとね……,"Terima kasih, ya..."
+info,produce_events/701500106.json,,
+Translator,,,

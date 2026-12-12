@@ -1,0 +1,66 @@
+id,name,text,trans
+0000000000000,プロデューサー,お疲れ様、甜花！,"Terima kasih atas kerja kerasnya, Tenka!"
+2015011040010,甜花,お疲れ様……でしたー……！,Terima kasih atas kerja kerasnya……!
+0000000000000,プロデューサー,"３か月間、本当によく頑張ったな
+ファンのみんなからの反応も上々だ",Selama 3 bulan kamu benar-benar berusaha.\nRespons penggemar juga sangat bagus.
+2015011040020,甜花,"わ……！
+……にへへ……楽しんで、もらえた……かな……","Wa……!\n……Nihehe…… apa mereka menikmatinya, ya……"
+0000000000000,プロデューサー,ああ、それは間違いないぞ,"Iya, itu tanpa ragu."
+0000000000000,プロデューサー,──さて……,──Nah……
+0000000000000,プロデューサー,──……やっぱり、この時間は人が多いな,──……Memang jam ini orangnya banyak.
+2015011040030,甜花,"みんな……どこ、行くんだろ……
+いっぱい……","Semua orang pergi ke mana, ya……\nbanyak……"
+0000000000000,プロデューサー,色んなお店があるからな……,Karena ada berbagai toko……
+2015011040040,甜花,な、なるほど……！,B-begitu……!
+0000000000000,プロデューサー,"──そうだ、せっかく最終日なんだ
+人混みが落ち着くのを待ちながら、どこかで食事するか？","──Benar, mumpung hari terakhir,\nsambil menunggu keramaian tenang mau makan di suatu tempat?"
+0000000000000,プロデューサー,甜花の好きなところに行っていいぞ,Pergi ke tempat kesukaan Tenka boleh.
+2015011040050,甜花,わあ……！,Waa……!
+2015011040060,甜花,……あ……でも……,……Ah…… tapi……
+0000000000000,プロデューサー,？,?
+2015011040070,甜花,"甜花……その……
+……事務所、戻りたい……かも……",Tenka itu……\n……mungkin ingin kembali ke kantor……
+0000000000000,プロデューサー,そうなのか？,Begitu?
+2015011040080,甜花,"あ、その……！
+ご飯、やなんじゃなくて、その……","Ah, itu……!\nBukan tidak suka makan, itu……"
+2015011040090,甜花,"……買ったばっかの、ゲーム……
+事務所帰って、したいなって……",……Game yang baru dibeli……\nTenka ingin pulang ke kantor dan memainkannya……
+0000000000000,プロデューサー,"……はは
+さすが、甜花らしいな",……Haha.\nMemang khas Tenka.
+2015011040100,甜花,にへへ……,Nihehe……
+0000000000000,プロデューサー,"けど、それじゃあ……
+この人混みを歩かないといけないな",Tapi kalau begitu……\nharus berjalan di keramaian ini.
+0000000000000,プロデューサー,"この前見つけた公園の通りも、
+駅にはつながってないし……",Jalan taman yang ditemukan kemarin juga\ntidak terhubung ke stasiun……
+2015011040110,甜花,だ、大丈夫……！,T-tidak apa-apa……!
+2015011040120,甜花,"プロデューサーさんに……
+ちゃんと、ついてく……！",Tenka akan mengikuti Produser-san dengan benar……!
+0000000000000,プロデューサー,……そうか,……Begitu.
+0000000000000,プロデューサー,"──それじゃあ甜花！
+ここから挑むのは大都会ダンジョンだ！",──Kalau begitu Tenka!\nYang ditantang dari sini adalah dungeon kota besar!
+2015011040130,甜花,"！　大都会、ダンジョン……！
+じゃあ……甜花たちは……",! Dungeon kota besar……!\nKalau begitu Tenka dan yang lain……
+2015011040140,甜花,……パーティ……！,……Party……!
+0000000000000,プロデューサー,ああ、そうだ,"Iya, benar."
+2015011040150,甜花,"じゃあ、じゃあ……！
+目的地……駅で……歩いてる人が……エネミー……！","Kalau begitu, kalau begitu……!\nTujuannya stasiun…… dan orang yang berjalan enemy……!"
+2015011040160,甜花,"目的地、着くまでに……
+ぶつかったら……負け……！",Sampai tiba tujuan……\nkalau menabrak kalah……!
+0000000000000,プロデューサー,"そういうことだ！
+さすが甜花、ゲームと思えば一直線だな","Begitu!\nMemang Tenka, kalau dipikir game jadi lurus."
+2015011040170,甜花,にへへ……,Nihehe……
+2015011040180,甜花,──……あ……,──……Ah……
+0000000000000,プロデューサー,甜花……？,Tenka……?
+2015011040190,甜花,歩いてる人、ぶつかったら……ゲームオーバーで……,Kalau menabrak orang yang berjalan game over……
+2015011040200,甜花,"あと……プロデューサーさんと、はぐれても……
+ゲームオーバー、だから……","Dan kalau terpisah dari Produser-san juga game over, jadi……"
+2015011040210,甜花,"だから、甜花……
+こうやって……プロデューサーさん、掴んでる……！",Jadi Tenka begini memegang Produser-san……!
+2015011040220,甜花,"……プロデューサーさんと……
+はぐれない、ように……！",……Supaya tidak terpisah dari Produser-san……!
+0000000000000,プロデューサー,──そうか,──Begitu.
+0000000000000,プロデューサー,"それじゃあ甜花、
+はぐれないように、ゲームクリアしよう！","Kalau begitu Tenka,\nayo clear game supaya tidak terpisah!"
+2015011040230,甜花,おー……！,Oo……!
+info,produce_events/201501104.json,,
+Translator,kotonekotoP,,

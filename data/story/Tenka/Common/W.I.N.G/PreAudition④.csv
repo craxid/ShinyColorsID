@@ -1,0 +1,28 @@
+id,name,text,trans
+4015001000210010,甜花,"プロデューサーさん……ちゃ、ちゃんと……
+歌って……くるね……","Produser-san... Te-Tenka akan
+menyanyi dengan benar... lalu kembali, ya..."
+0000000000000,プロデューサー,"甜花、なんだかあんまり声が出てないな
+それなら……","Tenka, suaramu entah kenapa tidak terlalu keluar, ya.
+Kalau begitu..."
+select,,のど飴をあげる,"Nih, permen tenggorokan"
+select,,水を飲んでおこう,Ayo minum air dulu
+select,,大きな声を出してみよう,Coba keluarkan suara besar
+4015001000210020,甜花,"ありがと……あ、イチゴ味だ……
+にへへ、おいしい……本番、ちゃんと歌えそう……","Terima kasih... ah, rasa stroberi...
+nihehe, enak... saat tampil Tenka sepertinya bisa menyanyi dengan benar..."
+0000000000000,プロデューサー,"（声も出るようになったし、
+緊張もほぐしてあげられたみたいだな）","(Suaranya jadi keluar,
+dan kegugupannya sepertinya bisa kuredakan.)"
+4015001000210030,甜花,"ごく……ごく……ふぅ……
+あ……声、ちゃんと出てなかったかも……","Glek... glek... fuu...
+ah... suara Tenka mungkin tidak keluar dengan benar..."
+0000000000000,プロデューサー,"（緊張して喉が乾いてたのか……
+これで、良い声が出せるようになったな）","(Dia gugup dan tenggorokannya kering, ya...
+Dengan ini dia bisa mengeluarkan suara bagus.)"
+4015001000210040,甜花,"お、おっきい声……？　あ……あー！！
+こんな、感じ……？","Su-suara besar...? A... aaa!!
+Seperti ini...?"
+0000000000000,プロデューサー,（さっきよりは声が出るようになったかな）,"(Suaranya jadi lebih keluar dari tadi, ya.)"
+info,produce_communication_cheers/401500100021.json,,
+Translator,,,

@@ -1,0 +1,70 @@
+id,name,text,trans
+0000000000000,プロデューサー,"！
+どうだった、千雪……？","!\nBagaimana, Chiyuki……?"
+1016005040010,千雪,はい……,Iya……
+1016005040020,千雪,"過労が原因って……
+お医者さんにも言われちゃいました",Katanya karena kelelahan berlebihan……\ndokter juga bilang begitu
+0000000000000,プロデューサー,そうか,Begitu ya
+0000000000000,プロデューサー,"身体は辛いと思うが……
+大きな病気じゃなくてほっとしたよ","Badanmu pasti berat, tapi……\naku lega bukan penyakit besar"
+0000000000000,プロデューサー,まずはゆっくり養生してくれ,"Pertama, istirahatlah dengan tenang"
+1016005040030,千雪,"……本当にすみません
+仕事に穴をあけるなんて……",……Sungguh maaf\nSampai mengganggu pekerjaan……
+1016005040040,千雪,社会人としても、大人としても、──,"Sebagai pekerja, sebagai orang dewasa,──"
+1016005040050,千雪,…………,…………
+0000000000000,プロデューサー,それは違う、千雪,"Itu salah, Chiyuki"
+0000000000000,プロデューサー,俺の采配がよくなかったんだ,Pengaturanku yang tidak baik
+0000000000000,プロデューサー,"……無理をしてくれているのをわかってたのに、
+それに甘えて、千雪に無理をさせすぎた","……Padahal aku tahu kamu memaksakan diri,\naku malah memanfaatkannya dan membuatmu terlalu memaksakan diri"
+0000000000000,プロデューサー,ごめんな、千雪,"Maaf ya, Chiyuki"
+1016005040060,千雪,"そんな……
+とんでもありません……",Jangan begitu……\nTidak sama sekali……
+1016005040070,千雪,…………,…………
+1016005040080,千雪,荷物……持っていただいてありがとうございます,Terima kasih sudah membawakan barang saya……
+0000000000000,プロデューサー,"はは、このカバンにつけてるハリネズミ、
+可愛いなと思って見ていたよ","Haha, landak yang terpasang di tas ini,\naku lihat-lihat karena lucu"
+0000000000000,プロデューサー,じゃあ、会計してくるから……,"Kalau begitu, aku bayar dulu……"
+1016005040090,小さな声,『本当に情けない』,"""Benar-benar menyedihkan"""
+1016005040100,小さな声,"『店長さんにも、プロデューサーさんにも……
+こんなにご迷惑をおかけして……』","""Ke manajer, ke Produser-san……\nsudah merepotkan sebesar ini……"""
+1016005040110,小さな声,"『アイドルの世界を少しだけ覗かせてもらって……
+いい夢も見たよね？』","""Diberi kesempatan mengintip dunia idol sebentar……\nmimpi yang indah, ya?"""
+1016005040120,小さな声,『……もう満足でしょう？』,"""……Sudah puas, kan?"""
+1016005040130,千雪,……本当にそうだよね,……Memang begitu ya
+1016005040140,千雪,でも、それでも私──,"Tapi, meski begitu saya──"
+1016005040150,千雪,"あ、……ハリネズミくん
+ピン止め、甘かったのかな……","Ah, ……Landak-kun\nPinnya kurang kuat, ya……"
+1016005040160,千雪,ごめんね,Maaf ya
+1016005040170,ハリネズミくん,『ううん、でも……』,"""Tidak, tapi……"""
+1016005040180,ハリネズミくん,『一回も夢見たことのない『アイドル』』,"""'Idol' yang tidak pernah sekali pun kamu impikan"""
+1016005040190,ハリネズミくん,"『そのために捨てられるほど、
+雑貨は……ボクたちはどうでもいいことだったの？』","""Demi itu, apa pernak-pernik…… kami ini\nsampai bisa dibuang begitu saja?"""
+1016005040200,千雪,"違う、
+そういうわけじゃない、でも──","Bukan,\nbukan begitu, tapi──"
+1016005040210,ハリネズミくん,『…………』,"""…………"""
+0000000000000,プロデューサー,千雪……？,Chiyuki……?
+1016005040220,千雪,あ……,Ah……
+1016005040230,千雪,"プロデューサーさん、お戻りになったんですね
+ごめんなさい、ご迷惑をおかけして……","Produser-san, Anda sudah kembali ya\nMaaf, sudah merepotkan……"
+0000000000000,プロデューサー,迷惑なんかじゃないから、気にしないでくれ,"Itu bukan merepotkan, jangan dipikirkan"
+0000000000000,プロデューサー,なあ、千雪,"Hei, Chiyuki"
+0000000000000,プロデューサー,俺は、千雪がどんな道を歩むと決めても応援する,Aku akan mendukungmu jalan apa pun yang kamu putuskan
+0000000000000,プロデューサー,アイドルになってくれたときだけじゃない,Bukan hanya saat kamu menjadi idol
+0000000000000,プロデューサー,"このまま二足のわらじを履く、
+雑貨屋一本でいく、どんな人生を選んでも、だ","Tetap menjalani dua pekerjaan,\nfokus di toko pernak-pernik saja, hidup apa pun yang kamu pilih"
+1016005040240,千雪,プロデューサーさん……,Produser-san……
+0000000000000,プロデューサー,"千雪に声をかけたのは、
+その笑顔に惹きつけられたからなんだけど……","Aku menyapamu karena\ntertarik pada senyummu itu, tapi……"
+0000000000000,プロデューサー,今の俺は、何より──,"Aku yang sekarang, lebih dari apa pun──"
+select,,千雪に笑顔でいてほしい,ingin Chiyuki tetap tersenyum
+1016005040250,千雪,…………,…………
+1016005040260,千雪,ありがとうございます…………,Terima kasih…………
+1016005040270,千雪,……よく、考えてみますね,……Saya akan memikirkannya baik-baik
+0000000000000,プロデューサー,……ああ,……Iya
+1016005040280,千雪,"（……体調も、心も、元気……ってわけにはいかないけど
+それでも……私はアイドルを続けたいって思ってる）",(……Kondisi badan dan hati saya memang tidak bisa dibilang baik\nTapi meski begitu…… saya ingin terus menjadi idol)
+1016005040290,千雪,（……いろんな声が聞こえているのに）,(……Padahal berbagai suara terdengar)
+1016005040300,千雪,…………,…………
+1016005040310,千雪,（だったら、私の道は──）,"(Kalau begitu, jalan saya──)"
+info,produce_events/101600504.json,,
+Translator,K,,

@@ -1,0 +1,97 @@
+id,name,text,trans
+0000000000000,プロデューサー,今日の仕事はどうだった？,Bagaimana pekerjaan hari ini?
+2015004030010,甜花,"うん、緊張したけど……
+甜花なりに……頑張れたと、思う","Iya, Tenka gugup, tapi……\nmenurut Tenka, Tenka bisa berusaha dengan cara Tenka."
+0000000000000,プロデューサー,"そうだな
+練習の成果が出ていたと思うよ",Begitu.\nMenurutku hasil latihan terlihat.
+0000000000000,プロデューサー,声はよく出ていたし、ダンスもミスがなかったし……,"Suaramu keluar dengan baik, dansanya juga tanpa kesalahan……"
+2015004030020,甜花,……,……
+0000000000000,プロデューサー,"（ん？　なんだか甜花、ぼんやりしてるな
+疲れてるのか？　いや、何か見て……）","(Hm? Entah kenapa Tenka melamun.\nApa dia lelah? Tidak, dia melihat sesuatu……)"
+0000000000000,プロデューサー,甜花？,Tenka?
+2015004030030,甜花,"ひゃい……！？
+あ……ぼ、ぼーっとしてて、ごめんなさい……",Hyaa……!?\nAh…… m-maaf Tenka melamun……
+0000000000000,プロデューサー,"こ、こっちこそごめんな、おどろかせて
+何か気になるものでもあるのか？",A-aku juga maaf mengejutkanmu.\nAda sesuatu yang menarik perhatianmu?
+2015004030040,甜花,"そ、その……
+あれ……",I-itu……\nyang itu……
+0000000000000,プロデューサー,"あれって……
+何かのお店か？",Yang itu……\ntoko sesuatu?
+2015004030050,甜花,"うん……あそこで売ってるスイーツ、美味しいって……
+なーちゃんから聞いて……",Iya…… kudapan manis yang dijual di sana enak……\nTenka dengar dari Naa-chan……
+2015004030060,甜花,"食べてみたいけど……
+いっつも、いっぱい人、並んでて……","Tenka ingin mencobanya, tapi……\nselalu banyak orang mengantre……"
+0000000000000,プロデューサー,"人気の店なんだな
+でも今は、並んでいないみたいだけど","Toko populer, ya.\nTapi sekarang kelihatannya tidak mengantre."
+2015004030070,甜花,"うん……
+おやつには、ちょっと遅いから……かな……？",Iya……\nkarena untuk camilan agak terlambat…… mungkin……?
+0000000000000,プロデューサー,……せっかくだから行ってみるか？,"……Mumpung di sini, mau mampir?"
+2015004030080,甜花,"で、でも……事務所に戻るまでが仕事……だよね？
+だから、終わってない……",T-tapi…… sampai kembali ke kantor masih pekerjaan…… kan?\nJadi belum selesai……
+0000000000000,プロデューサー,"（そうか、事務所に帰るまではまだ仕事だと思って、
+気軽に寄り道しようと思えなかったんだな）","(Begitu, dia berpikir sampai pulang ke kantor masih pekerjaan,\njadi tidak bisa santai mampir.)"
+select,,一緒に行くか？,Mau pergi bersama?
+select,,じゃあ、買ってこうか,Kalau begitu ayo beli.
+select,,近くで見てみようか,Ayo lihat dari dekat.
+2015004030090,甜花,ほ、ほんと？　良いの……？,B-benarkah? Boleh……?
+0000000000000,プロデューサー,"ああ。仕事、頑張ってただろ？
+そのご褒美にしよう","Iya. Kamu sudah berusaha dalam pekerjaan, kan?\nJadikan ini hadiahnya."
+2015004030100,甜花,"う、うん……
+プロデューサーさん、ありがと……！","I-iya……\nProduser-san, terima kasih……!"
+0000000000000,プロデューサー,"お礼を言われることじゃないさ
+甜花は、いつも一生懸命に仕事をしているからな",Tidak perlu berterima kasih.\nTenka selalu bekerja sepenuh hati.
+2015004030110,甜花,"にへへ……
+そ、そうかな……","Nihehe……\nb-begitu, ya……"
+0000000000000,プロデューサー,"ああ、だからこのくらいのご褒美、当たり前だ
+よし、じゃあお店に入るか","Iya, jadi hadiah segini wajar.\nBaik, ayo masuk toko."
+2015004030120,甜花,うん……！,Iya……!
+2015004030130,甜花,"にへへ……
+甜花……これからもお仕事、頑張るね……！",Nihehe……\nTenka akan terus berusaha dalam pekerjaan……!
+2015004030140,甜花,良いの……？,Boleh……?
+0000000000000,プロデューサー,"ああ、テイクアウトできるみたいだから
+持って帰って、事務所で食べよう","Iya, sepertinya bisa takeout,\njadi bawa pulang dan makan di kantor."
+2015004030150,甜花,"うん……！
+ありがと、プロデューサーさん","Iya……!\nTerima kasih, Produser-san."
+0000000000000,プロデューサー,"けど、スイーツ食べて終わりじゃないからな
+打ち合わせ、ちゃんとやるんだぞ","Tapi bukan berarti selesai setelah makan kudapan manis.\nRapatnya lakukan dengan benar, ya."
+2015004030160,甜花,"わ、わかった……
+甜花、ちゃんと頑張る……！",B-baik……\nTenka akan berusaha dengan benar……!
+0000000000000,プロデューサー,"うん、良い意気込みだ
+じゃあ、買ってこようか","Iya, semangat yang bagus.\nKalau begitu ayo beli."
+2015004030170,甜花,"うん……！
+あ、プロデューサーさんは、買うの……？","Iya……!\nAh, Produser-san beli tidak……?"
+0000000000000,プロデューサー,"俺……？
+うーん、どうしようかなぁ","Aku……?\nHmm, bagaimana, ya."
+2015004030180,甜花,"て、甜花……
+プロデューサーさんと食べたい、な……",T-Tenka ingin makan bersama Produser-san……
+0000000000000,プロデューサー,"甜花……
+そうだな、せっかくだから、一緒に食べようか","Tenka……\nbegitu, mumpung di sini ayo makan bersama."
+2015004030190,甜花,"うん……！
+にへへ、プロデューサーさんと食べるの、楽しみ……","Iya……!\nNihehe, Tenka menantikan makan bersama Produser-san……"
+2015004030200,甜花,"良いの……？
+うん、行く……！","Boleh……?\nIya, ayo pergi……!"
+0000000000000,プロデューサー,甜花、こっちにメニューが載ってる看板があるみたいだ,"Tenka, sepertinya di sini ada papan menu."
+2015004030210,甜花,わぁ……！,Waa……!
+0000000000000,プロデューサー,"ははっ
+甜花、目がきらきらしてるぞ",Haha.\nMata Tenka berbinar.
+2015004030220,甜花,ど、どれも美味しそうだから……,K-karena semuanya kelihatan enak……
+0000000000000,プロデューサー,"トッピングまで細かく選べるみたいだな
+甜花は、どれが良いんだ？",Topping-nya juga bisa dipilih detail.\nTenka mau yang mana?
+2015004030230,甜花,"……マシュマロ……クッキー……
+あっ、白玉もある……あうぅ、チョコもいっぱい……","……Marshmallow…… kue kering……\nAh, ada shiratama juga…… auu, cokelatnya banyak……"
+0000000000000,プロデューサー,甜花？,Tenka?
+2015004030240,甜花,"しゅ、種類が、いっぱいあって……決められない……
+……どうしよう……",J-jenisnya banyak…… Tenka tidak bisa memutuskan……\n……Bagaimana ini……
+0000000000000,プロデューサー,"確かに、こんなに組み合わせがあるんじゃ、
+迷うのもしかたないな","Memang, kalau kombinasinya sebanyak ini,\nwajar bingung."
+2015004030250,甜花,"ご、ごめんなさい……
+すぐ、決める、から……えっと、えっと……","M-maaf……\nTenka segera memutuskan…… anu, anu……"
+0000000000000,プロデューサー,"大丈夫だ
+甜花が決められるまで待ってるから",Tidak apa-apa.\nAku menunggu sampai Tenka bisa memutuskan.
+2015004030260,甜花,待ってて……くれるの……？,Produser-san mau menunggu……?
+0000000000000,プロデューサー,"ああ。だから、どれが良いか好きなだけ悩んでいいぞ
+決まったら、それを食べよう","Iya. Jadi pikirkan sepuasnya mana yang bagus.\nKalau sudah diputuskan, ayo makan itu."
+2015004030270,甜花,"プロデューサーさん……ありがと
+にへへ、どれにしようかな……","Produser-san…… terima kasih.\nNihehe, pilih yang mana, ya……"
+info,produce_events/201500403.json,,
+Translator,@kotonekotoP,,

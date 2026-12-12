@@ -1,0 +1,29 @@
+id,name,text,trans
+1017001001010010,あさひ,"プロデューサーさん、昨日倉庫で
+こんなの見つけたっす","Produser-san, kemarin di gudang
+aku nemu yang kayak gini"
+0000000000000,プロデューサー,ん？　なんだろうなこれ、紙の切れ端みたいだけど,"Hm? Apa ya ini, kayaknya potongan kertas sih"
+1017001001010020,あさひ,"もしかして事務所の重要な秘密だったり
+するっすかね？","Jangan-jangan ini rahasia penting kantor
+atau semacamnya ya?"
+0000000000000,プロデューサー,（あさひはそう考えたのか）,(Asahi mikirnya begitu ya)
+select,,"誰にも
+言っちゃダメだ","Jangan bilang
+ke siapa pun"
+select,,"すぐに
+返してくるんだ","Cepat kembalikan
+ke tempatnya"
+select,,"それ、
+領収書の切れ端だ","Itu potongan
+kuitansi"
+1017001001010030,あさひ,わかったっす！　絶対誰にも言わないっす！,Siap! Aku pasti nggak bakal bilang ke siapa pun!
+1017001001010040,あさひ,任せておくっすよ！,Serahkan padaku!
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya seru juga)"
+1017001001010050,あさひ,もしかして、これ危険な物なんすか！,Jangan-jangan ini barang berbahaya!
+1017001001010060,あさひ,それなら仕方ないっす！　返してくるっす！,Kalau gitu mau gimana lagi! Aku kembalikan ya!
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan bisa ngobrol normal lah)"
+1017001001010070,あさひ,それって、上様って書くやつっすよね？,Itu yang tulisannya buat pelanggan itu kan?
+1017001001010080,あさひ,な～んだ、全然面白くないっすよ～,Yah~ Nggak seru sama sekali~
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… Aduh. Harusnya aku bilang hal lain……)
+info,produce_communications/101700100101.json,,
+Translator,Autumn Cloud,,

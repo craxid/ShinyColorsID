@@ -1,0 +1,63 @@
+id,name,text,trans
+2016010020010,千雪,"ああ……
+いい天気……！",Ah...\nCuacanya bagus...!
+2016010020020,千雪,……ふふっ,...Fufu.
+2016010020030,千雪,春なんだなぁ……──,"Sudah musim semi, ya...──"
+0000000000000,プロデューサー,ああ──,Ah──
+0000000000000,プロデューサー,あったかいなぁ、今日,"Hari ini hangat, ya."
+2016010020040,千雪,あっ……,Ah...
+2016010020050,千雪,プロデューサーさーん！,Produser-san!
+0000000000000,プロデューサー,"──ん……
+……あれ、千雪……！","──Hm...\n...Eh, Chiyuki...!"
+2016010020060,千雪,"……はぁ
+お疲れ様ですー……！",...Hah.\nTerima kasih atas kerja kerasnya...!
+2016010020070,千雪,外出されるんですね,"Kamu mau pergi, ya."
+0000000000000,プロデューサー,"おう、打ち合わせがあってな
+千雪もお出かけか？","Iya, ada pertemuan.\nChiyuki juga mau pergi?"
+2016010020080,千雪,"いえ、お出かけってほどじゃ
+ないんですけど……","Tidak, bukan pergi jauh, kok..."
+2016010020090,千雪,駅の向こうのスーパーまで,Cuma ke supermarket di seberang stasiun.
+0000000000000,プロデューサー,"お、いいなぁ
+オフって感じだ","Oh, enak ya.\nRasanya seperti hari libur."
+0000000000000,プロデューサー,"──あれ、でも……
+遠回りじゃないか？","──Eh, tapi...\nBukankah ini jalan memutar?"
+2016010020100,千雪,ふふっ、私もそう思いますー,"Fufu, saya juga berpikir begitu."
+2016010020110,千雪,"でも、外に出たら
+とっても空気が澄んでて","Tapi waktu keluar,\nudara terasa sangat jernih."
+2016010020120,千雪,"陽射しも柔らかくて
+木の芽のにおいがして──","Sinar mataharinya lembut,\ndan tercium aroma kuncup pohon──"
+2016010020130,千雪,つい、遠回りしちゃいたくなって,saya jadi ingin memutar jalan.
+0000000000000,プロデューサー,ああ……,Ah...
+0000000000000,プロデューサー,ははっ、そうか,"Haha, begitu ya."
+0000000000000,プロデューサー,"俺も外出て、
+いい天気だなぁって思ってさ","Aku juga waktu keluar berpikir,\ncuacanya bagus sekali."
+0000000000000,プロデューサー,──気持ちいいなぁ……,──Rasanya menyenangkan...
+2016010020140,千雪,はい……,Iya...
+0000000000000,プロデューサー,…………,............
+2016010020150,千雪,…………,............
+2016010020160,千雪,"────……あっ、お引き留めしちゃってますね
+ごめんなさい……！","────...Ah, saya menahanmu, ya.\nMaaf...!"
+0000000000000,プロデューサー,"え？　ああ
+俺はそんなに急がないけど……","Eh? Ah,\naku tidak terlalu terburu-buru, tapi..."
+0000000000000,プロデューサー,そろそろ、行こうかな,"Sebentar lagi aku pergi, ya."
+2016010020170,千雪,はい,Baik.
+0000000000000,プロデューサー,"うん
+それじゃ、俺こっちだから……","Iya.\nKalau begitu, aku ke arah sini, jadi..."
+0000000000000,プロデューサー,またな！,Sampai jumpa!
+2016010020180,千雪,はい、お気をつけて……！,"Baik, hati-hati...!"
+0000000000000,プロデューサー,"──空気が澄んでて、
+陽射しが柔らかくて……","──Udaranya jernih,\nsinar mataharinya lembut..."
+0000000000000,プロデューサー,"俺もさ
+春だなぁって、思ったんだよ","Aku juga berpikir,\nsudah musim semi, ya."
+0000000000000,プロデューサー,そしたら──,Lalu──
+0000000000000,プロデューサー,千雪がいたんだ,ada Chiyuki di sana.
+2016010020190,千雪,──プロデューサーさーん……！,──Produser-san...!
+0000000000000,プロデューサー,……ん？,...Hm?
+0000000000000,プロデューサー,──おお、なんだ？,"──Oh, ada apa?"
+2016010020200,千雪,いってらっしゃいですー……！,Hati-hati di jalan ya...!
+0000000000000,プロデューサー,……！,...!
+0000000000000,プロデューサー,ははっ,Haha.
+0000000000000,プロデューサー,おう！　行ってきます,Oh! Aku berangkat.
+0000000000000,プロデューサー,春がきたんだな……,"Musim semi sudah datang, ya..."
+info,produce_events/201601002.json,,
+Translator,cloverbunz,,

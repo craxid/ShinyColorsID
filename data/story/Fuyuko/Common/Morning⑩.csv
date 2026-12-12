@@ -1,0 +1,37 @@
+id,name,text,trans
+1018001001010010,冬優子,"おはよーございまーす……
+はー、疲れた","Selamat pagi……
+Hah, capek."
+0000000000000,プロデューサー,"おはよ――
+すごい荷物だな……","Selamat pag――
+Barang bawaanmu banyak, ya……"
+1018001001010020,冬優子,"事務所に来る前に、
+ちょっとショップに寄ってきたの","Sebelum datang ke kantor,
+saya mampir ke toko sebentar."
+0000000000000,プロデューサー,（フィギュアやDVDが袋から見えるな……）,(Figur dan DVD kelihatan dari tasnya……)
+select,,どんなのを買ったんだ？,Kamu membeli yang seperti apa?
+select,,俺も見ていいか？,Boleh aku lihat juga?
+select,,"事務所は
+荷物置きじゃないんだぞ","Kantor bukan
+tempat menitipkan barang, lho."
+1018001001010030,冬優子,あんたに説明しても、どーせわかんないでしょ,"Walau kujelaskan kepadamu, toh kamu nggak akan paham, kan?"
+1018001001010040,冬優子,"でも、ちゃんと話聞くつもりあるなら……
+教えてあげないわけでもないけど……","Tapi kalau kamu berniat mendengarkan dengan benar……
+bukan berarti saya nggak mau memberitahumu, sih……"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, kami bisa bicara dengan menyenangkan.)"
+1018001001010050,冬優子,"適当なこと言って、
+あんた、どうせ話わかんないでしょ","Kamu bilang hal asal,
+toh kamu nggak akan paham ceritanya, kan?"
+1018001001010060,冬優子,"別にいいけど
+ふゆの邪魔はしないでよね","Nggak apa-apa, sih.
+Jangan ganggu saya, ya."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bisa bicara biasa, ya?)"
+1018001001010070,冬優子,"しょーがないじゃない
+今買わなかったらもう会えないかもしれないんだから","Mau bagaimana lagi, kan?
+Kalau sekarang nggak kubeli, mungkin nggak akan bertemu lagi."
+1018001001010080,冬優子,"そのくらいいいじゃない
+融通利かないわね","Segitu saja nggak apa-apa, kan?
+Kamu nggak fleksibel, ya."
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Seharusnya aku bilang hal lain……)
+info,produce_communications/101800100101.json,,
+Translator,Autumn Cloud,,

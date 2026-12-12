@@ -1,0 +1,37 @@
+id,name,text,trans
+1016002010010,千雪,……ステージに向かって歩いていく時──,……Saat berjalan menuju panggung──
+1016002010020,千雪,"夢みたいな場所に、一歩ずつ近づいていくような…… 
+そんな気持ちになるんです",Seperti selangkah demi selangkah mendekati tempat seperti mimpi……\nperasaan seperti itu muncul
+0000000000000,プロデューサー,……ステージが、夢……か……,……Panggung adalah mimpi…… ya……
+1016002010030,千雪,……はい,……Iya
+1016002010040,千雪,"ただの桑山千雪が、
+アルストロメリアの桑山千雪になれる場所……",Tempat Kuwayama Chiyuki biasa bisa menjadi\nKuwayama Chiyuki dari ALSTROEMERIA……
+1016002010050,千雪,"そこに向かっていく時間が、
+なんだかすごく大切に思えて……","Waktu menuju ke sana,\nentah kenapa terasa sangat berharga……"
+1016002010060,千雪,……少し特別に思っちゃってるのかも,……Mungkin saya menganggapnya sedikit istimewa
+0000000000000,プロデューサー,"いいんじゃないか
+験担ぎみたいなもんだろう","Bagus, bukan\nSeperti ritual keberuntungan"
+1016002010070,千雪,……ふふ、はいっ,"……Fufu, baik"
+0000000000000,プロデューサー,"千雪が大切だと思ったものは、
+きっと未来で千雪を輝かせてくれる","Hal yang Chiyuki anggap berharga,\npasti akan membuat Chiyuki bersinar di masa depan"
+0000000000000,プロデューサー,それは証明されてるんだからさ,Itu sudah terbukti
+1016002010080,千雪,"……ありがとうございます
+でも、それは……","……Terima kasih\nTapi, itu……"
+1016002010090,千雪,"……私が、欲しいものに手を伸ばしても
+いいんだって思えるのは──",……Saya bisa merasa boleh mengulurkan tangan\nke hal yang saya inginkan itu──
+1016002010100,千雪,"プロデューサーさんが、支えてくださるから……
+なんですよ……？",karena Produser-san mendukung saya……\nlho……?
+0000000000000,スタッフ,"──桑山さん！
+スタンバイお願いしまーす！",──Kuwayama-san!\nMohon bersiap!
+1016002010110,千雪,あ……,Ah……
+0000000000000,プロデューサー,……そろそろだな,……Sudah waktunya ya
+1016002010120,千雪,"はい
+……行ってきますね、プロデューサーさん","Baik\n……Saya pergi dulu ya, Produser-san"
+0000000000000,プロデューサー,──千雪！,──Chiyuki!
+1016002010130,千雪,──？,──?
+0000000000000,プロデューサー,今日も、楽しんでこい！,"Hari ini pun, bersenang-senanglah!"
+1016002010140,千雪,はいっ,Baik!
+1016002010150,千雪,"夢の中に立つ私を──
+きっと、今日も見ていてくださいね","Saya yang berdiri di dalam mimpi──\nhari ini pun, tolong lihat ya"
+info,produce_events/101600201.json,,
+Translator,Tuna/Doodle,,

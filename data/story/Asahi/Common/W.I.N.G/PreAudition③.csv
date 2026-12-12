@@ -1,0 +1,23 @@
+id,name,text,trans
+4017001000130010,あさひ,ここでこうすれば……よし、いけそうっす！,"Di sini kalau gini…… Oke, kayaknya bisa!"
+0000000000000,プロデューサー,（何かをつかんだみたいだ）,(Kayaknya dia dapat sesuatu)
+select,,早く試したいな,"Kayaknya kamu mau
+cepat coba ya"
+select,,何を思いついたんだ,"Kamu kepikiran
+apa?"
+select,,"急に新しい
+ことはしない方が","Mending jangan
+lakukan hal baru
+tiba-tiba deh"
+4017001000130020,あさひ,そうなんすよ！　あ～、気分が盛り上がってきたっす！,"Iya! Ah~, perasaanku makin semangat nih!"
+0000000000000,プロデューサー,（よし、気合が入ったな）,"(Oke, semangatnya masuk ya)"
+4017001000130030,あさひ,"あはは、ちょっと秘密っすよ！　
+ステージ楽しみにしててほしいっす！","Ahaha, ini rahasia sedikit lho!
+Nantikan panggungnya ya!"
+0000000000000,プロデューサー,（よし、よく見ておこう）,"(Oke, aku lihat baik-baik deh)"
+4017001000130040,あさひ,"え～……やめた方がいいっすかー？
+む～","Eeh…… Mending berhenti ya?
+Hmph~"
+0000000000000,プロデューサー,（かえって気分を下げてしまった）,(Malah bikin perasaannya turun ya)
+info,produce_communication_cheers/401700100013.json,,
+Translator,Autumn Cloud,,

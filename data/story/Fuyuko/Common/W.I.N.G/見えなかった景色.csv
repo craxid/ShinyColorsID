@@ -1,0 +1,37 @@
+id,name,text,trans
+6902001070010,社長,お前、担当アイドルのことをどう思っている？,"Kamu, bagaimana pendapatmu tentang idol yang kamu tangani?"
+0000000000000,プロデューサー,"……たしかに負けてしまいましたけど、
+彼女こそが最高のアイドルだと思っています","……memang kami kalah, tapi
+saya berpikir dialah idol terbaik"
+6902001070020,社長,……！　そうか……,……! Begitu ya……
+6901001070010,はづき,"ふふ
+社長が聞きたかった言葉、そのまま出てきましたね","Fufu
+Kata-kata yang ingin didengar Presiden keluar persis seperti itu ya"
+6901001070020,はづき,"もし違う言葉が出てきたら、
+説教してやるって言って聞かなかったのに","Padahal kalau keluar kata-kata lain,
+dia bersikeras akan menceramahi kamu"
+6902001070030,社長,"……うるさいぞ。とにかく、
+そういうことなら私から言うことはない","……berisik. Pokoknya,
+kalau begitu tidak ada yang perlu kukatakan"
+6902001070040,社長,"さあ、早くその最高のアイドルに
+会いに行ってこい","Ayo, cepat pergi temui
+idol terbaik itu"
+0000000000000,プロデューサー,……はい！,……baik!
+6018001070010,冬優子,ふゆ……負けたんだ,Fuyu…… kalah ya
+0000000000000,プロデューサー,……ああ、そうだ,"……ya, benar"
+0000000000000,プロデューサー,"でも、たくさんいるアイドルの中で
+ここまで来れたのはすごいことなんだ","Tapi, di antara banyak idol
+bisa sampai sejauh ini itu luar biasa"
+6018001070020,冬優子,そうなのかも……しれないけど,Mungkin memang begitu…… sih
+6018001070030,冬優子,"……今ね、負けて悲しいのと
+ここまで来れただけでも嬉しいって気持ち、両方","……sekarang ya, sedih karena kalah dan
+senang bisa sampai sejauh ini, dua-duanya"
+6018001070040,冬優子,"もし勝ててたら……
+勝ててたら、どんな気持ちだったんだろ","Kalau saja bisa menang……
+kalau menang, perasaan seperti apa ya"
+0000000000000,プロデューサー,冬優子……,Fuyuko……
+6018001070050,冬優子,"でも……
+ふゆにはもう、わかんないんだよね","Tapi……
+Fuyu sudah tidak akan tahu ya"
+info,produce_events/601800107.json,,
+Translator,,,

@@ -1,0 +1,197 @@
+id,name,text,trans
+0000000000000,プロデューサー,『先生に、まずお礼を言いなさい……！』,‘Bilang terima kasih dulu ke gurumu……!’
+0000000000000,プロデューサー,────…………,────…………
+0000000000000,プロデューサー,"『ちゃんと教えてくれた先生に、
+とっても失礼だ……！』","‘Itu sangat nggak sopan ke guru
+yang sudah ngajarin kamu baik-baik……!’"
+0000000000000,プロデューサー,"──────
+はぁ………………","──────
+Hah………………"
+0000000000000,プロデューサー,（また……きつい言い方しちゃったな────）,(Lagi-lagi…… Aku ngomong terlalu keras ya────)
+0000000000000,プロデューサー,ごめんください────,Permisi────
+1017003050010,あさひ,"──プロデューサーさん……！
+来たっすか！","──Produser-san……!
+Kamu datang ya!"
+0000000000000,プロデューサー,"……おう、今日出前の日だろ？
+だから────","……Iya, hari ini hari antar pesanan kan?
+Makanya────"
+1017003050020,あさひ,"大変っす！
+師匠が手、やけどしちゃったっす！","Gawat!
+Tangan guru kena luka bakar!"
+0000000000000,そば屋の大将,"あちち……いや、ちょっと腫れてきてねぇ
+岡持ちは……持てねぇかなぁ……","Aduh panas…… Nggak, cuma agak bengkak.
+Kotak antarannya…… Kayaknya nggak bisa kubawa……"
+0000000000000,プロデューサー,だ、大丈夫ですか……！,Ka-kamu nggak apa-apa……!?
+1017003050030,あさひ,"師匠、わたしが出前行くっすよ！
+それ貸してほしいっす！","Guru, aku yang pergi antar pesanannya ya!
+Pinjam itu dong!"
+0000000000000,そば屋の大将,"ありがとなぁ、あさひちゃん
+でも、事情を話してキャンセルにしてもらうしかねえな","Makasih ya, Asahi-chan.
+Tapi kita harus jelasin keadaannya dan minta dibatalkan deh"
+1017003050040,あさひ,"ええっ、ダメっすよ！
+行くっす行くっす！","Eeh, nggak boleh!
+Aku pergi, aku pergi!"
+0000000000000,そば屋の大将,ううーん……まだちょっとなぁ……！,Hmm…… Masih agak belum bisa ya……!
+0000000000000,プロデューサー,あさひ────,Asahi────
+1017003050050,あさひ,"プロデューサーさんは、心を込めて
+『毎度ありがとうございます』できるっすか？","Produser-san bisa bilang ‘Terima kasih sudah selalu memesan’
+sepenuh hati nggak?"
+0000000000000,プロデューサー,"──ただ届けるってだけじゃ
+ダメなんだ、あさひ","──Cuma mengantar aja
+nggak cukup lho, Asahi"
+1017003050060,あさひ,……っ,……!
+0000000000000,プロデューサー,"師匠は、そばを運んでるってだけじゃない
+そう教わったんじゃないか？","Gurumu itu bukan cuma bawa soba.
+Kamu diajarin gitu kan?"
+1017003050070,あさひ,"……
+意味がわからないっす","……
+Aku nggak paham maksudnya"
+0000000000000,プロデューサー,"大将……
+俺に、やらせてもらえないですか！","Bos……
+Biar aku aja yang lakukan, boleh nggak!?"
+1017003050080,あさひ,"ええっ……！
+ずるいっす！　わたしの方が上手くできるっすよ！","Eeh……!
+Curang! Aku bisa lebih jago lho!"
+0000000000000,プロデューサー,あさひは、俺の出前を見ていてほしいんだ,Aku mau Asahi lihat antar pesananku
+0000000000000,プロデューサー,"──大将、そばのことはわかりませんが……
+何を届けなきゃいけないかってことは、わかるつもりです","──Bos, aku nggak paham soal soba sih……
+Tapi aku rasa aku paham apa yang harus diantar"
+0000000000000,そば屋の大将,"────あんた…………
+へへへ、あんたやっぱり、プロデューサーさんだ","────Kamu…………
+Hehehe, kamu memang Produser-san ya"
+0000000000000,プロデューサー,"あ、あさひ……！
+ちゃんと安全運転だ。俺の後ろについてくれ！","Oh, Asahi……!
+Hati-hati di jalan ya. Ikuti di belakangku!"
+1017003050090,あさひ,…………,…………
+0000000000000,プロデューサー,"──それに、そっち３丁目じゃないか……？
+２丁目のてんぷらと月見が先だぞ……！","──Terus, itu arah 3-chome kan……?
+Tempura dan tsukimi 2-chome duluan lho……!"
+1017003050100,あさひ,"３丁目から行くっすよ
+３丁目の方が近いっす","Aku pergi dari 3-chome lho.
+3-chome lebih dekat"
+0000000000000,プロデューサー,"いや、でも順番だし
+お待たせしちゃ────","Nggak, tapi ini soal urutan,
+nanti mereka menunggu────"
+1017003050110,あさひ,"────
+絶対わたしの方が上手くできるのに……","────
+Padahal aku pasti bisa lebih jago……"
+1017003050120,あさひ,"２丁目の人、熱いの苦手っす
+あと、柔らかいそばが好きっす","Orang 2-chome nggak suka yang panas.
+Terus dia suka soba yang lunak"
+1017003050130,あさひ,"３丁目は近道あるっすから
+先に行く方が効率いいっす","3-chome ada jalan pintasnya,
+jadi pergi ke sana dulu lebih efisien"
+0000000000000,プロデューサー,"そ、そうなのか……！
+ていっても、慣れてる道じゃないから────","Gi-gitu ya……!
+Tapi itu bukan jalan yang biasa kulewati────"
+1017003050140,あさひ,"注文する人の家、
+全部覚えてるっすよ","Rumah orang yang pesan,
+semuanya aku ingat lho"
+0000000000000,プロデューサー,……え────,……Eh────
+1017003050150,あさひ,"２丁目の人、おじいちゃんとおばあちゃんで
+３丁目は会社っす。顔と電話番号も全部覚えてるっす","Orang 2-chome itu kakek dan nenek,
+3-chome itu perusahaan. Wajah dan nomor teleponnya juga semua aku ingat"
+0000000000000,プロデューサー,"────！？
+あさひ…………すごいな！？","────!?
+Asahi………… Hebat banget!?"
+1017003050160,あさひ,"だから言ったっすよ
+プロデューサーさんよりわたしの方が上手くできるって","Makanya aku bilang kan,
+aku lebih jago dari Produser-san"
+0000000000000,プロデューサー,"────すごいよ、確かにすごい
+俺はそういうこと、全然わかってなくて…………","────Hebat, memang hebat.
+Aku sama sekali nggak paham hal kayak gitu…………"
+1017003050170,あさひ,じゃあその岡持ち、貸してほしいっす！,Kalau gitu kotak antarannya pinjam dong!
+0000000000000,プロデューサー,……いや、勝負はここからだ,"……Nggak, pertandingannya mulai dari sini"
+0000000000000,プロデューサー,"──でも、３丁目から回ることにするよ！
+行こう！","──Tapi kita putar dari 3-chome dulu ya!
+Ayo!"
+1017003050180,あさひ,"……！
+はいっす……","……!
+Siap……"
+0000000000000,プロデューサー,毎度どうもー！　おそばお持ちしました！,Terima kasih sudah selalu memesan! Sobanya saya bawa!
+0000000000000,老婦人,"…………はぁい、どうも
+まぁ、今日は大将じゃないの……？","…………Iya, terima kasih.
+Wah, hari ini bukan bosnya ya……?"
+1017003050190,あさひ,"そっす！
+これ、850円と800円っす","Iya!
+Ini 850 yen dan 800 yen"
+0000000000000,老婦人,"あら……
+はいはい、ちょっと待ってね…………","Wah……
+Iya, iya, tunggu sebentar ya…………"
+0000000000000,プロデューサー,"あさひ──失礼しました……！
+あいにくと大将は今日伺えませんで","Asahi──Maaf mengganggu……!
+Sayangnya bosnya hari ini nggak bisa datang"
+0000000000000,老婦人,まぁ、そうなの……,"Wah, gitu ya……"
+0000000000000,プロデューサー,"あ、熱いので気を付けてくださいね……！
+よかったらハンカチ、使っていただければ！","Oh, hati-hati ya, ini panas……!
+Kalau mau, silakan pakai saputangan ini!"
+1017003050200,あさひ,…………,…………
+0000000000000,老婦人,"あらあら……！　ありがとねぇ……
+熱いのが苦手なのよ…………ええと、お代…………","Wah, wah……! Makasih ya……
+Aku nggak kuat yang panas soalnya………… Eeh, bayarannya…………"
+0000000000000,プロデューサー,"──あ、どうぞごゆっくり……！
+お待ちしますので……！","──Oh, silakan pelan-pelan aja……!
+Saya tunggu kok……!"
+1017003050210,あさひ,"…………
+早く戻らないと、次の出前できないっすよ","…………
+Kalau nggak cepat balik, antar pesanan berikutnya nggak bisa lho"
+0000000000000,プロデューサー,"あさひ
+今だって、出前だ","Asahi,
+sekarang ini juga antar pesanan lho"
+0000000000000,老婦人,"────はいお待たせ、ありがとねぇ……
+大将じゃなくても、お宅は気持ちいいおそばをくれるのね","────Ini, maaf menunggu, makasih ya……
+Walau bukan bosnya, kedaimu tetap kasih soba yang terasa enak ya"
+0000000000000,老婦人,"お兄さん、また来てちょうだい
+お嬢さんも……いつもありがとうね","Mas, datang lagi ya.
+Nona juga…… Makasih selalu ya"
+1017003050220,あさひ,"……
+いっすよ、また来るっす","……
+Nggak apa-apa, nanti aku datang lagi"
+0000000000000,プロデューサー,"あさひ……！
+────","Asahi……!
+────"
+select,,"──毎度
+ありがとうございます","──Terima kasih sudah
+selalu memesan"
+select,,"この子ともども
+よろしくお願いします","Mohon bantuannya juga
+buat anak ini"
+select,,"喜んでいただけたら
+何よりです","Kalau bisa bikin senang,
+itu yang paling bagus"
+0000000000000,プロデューサー,"大将のそば、美味しくて、心のこもったそばです
+どうぞ冷たくならないうちに……！","Soba bosnya itu enak dan penuh hati.
+Silakan sebelum dingin……!"
+0000000000000,老婦人,"うふふ、そうしましょうね……
+あなたたちも、心を込めて届けてくれたんだものねぇ","Hihi, ayo begitu ya……
+Kalian juga mengantarnya sepenuh hati kan"
+1017003050230,あさひ,…………,…………
+1017003050240,あさひ,…………,…………
+0000000000000,プロデューサー,"また機会があれば……
+大将のそば、心をこめてお届けします！","Kalau ada kesempatan lagi……
+Soba bosnya bakal kuantar sepenuh hati!"
+0000000000000,老婦人,"うふふ、立派な店員さんねぇ……
+頑張ってね……","Hihi, pegawai yang hebat ya……
+Semangat ya……"
+0000000000000,老婦人,"大将も、心のあるこんないい子たちに手伝ってもらって
+幸せねぇ……","Bosnya juga beruntung ya dibantu anak-anak baik
+yang punya hati kayak gini……"
+1017003050250,あさひ,…………,…………
+0000000000000,プロデューサー,（──あさひ…………）,(──Asahi…………)
+1017003050260,あさひ,"────
+毎度ありがとうございます","────
+Terima kasih sudah selalu memesan"
+0000000000000,プロデューサー,…………！,…………!
+1017003050270,あさひ,"……早く食べるっすよ！
+部屋まで持ってくっす！","……Cepat makan ya!
+Aku bawa sampai kamar ya!"
+0000000000000,プロデューサー,"──こ、こら、あさひ……！
+お宅に勝手に────","──He-hei, Asahi……!
+Jangan masuk rumah orang seenaknya────"
+0000000000000,老婦人,"──あら、まぁまぁ……
+うふふ、助かるわ……","──Wah, wah wah……
+Hihi, terbantu deh……"
+0000000000000,プロデューサー,────ははっ……,────Haha……
+0000000000000,プロデューサー,ちょっとは伝わってるのか…………？　あさひ──────,Sedikitnya tersampaikan nggak ya…………? Asahi──────
+info,produce_events/101700305.json,,
+Translator,Dee,,

@@ -1,0 +1,22 @@
+id,name,text,trans
+6016001040010,千雪,……,……
+0000000000000,プロデューサー,"千雪、どうした？
+何か飲み物でも取ってこようか","Chiyuki, ada apa?\nMau kuambilkan minuman?"
+6016001040020,千雪,"あ……いえ！
+ふふ……",Ah…… tidak!\nFufu……
+6016001040030,千雪,私、震えてて,Saya gemetar
+0000000000000,プロデューサー,ん？　どうした、大丈夫か……？,"Nn? Ada apa, tidak apa-apa……?"
+6016001040040,千雪,"いえ……違うんです
+違うっていうか……","Tidak…… bukan begitu\nBukan begitu, atau……"
+6016001040050,千雪,とっても、心がびりびりしてて、熱いんです,Hati saya sangat bergetar dan panas
+6016001040060,千雪,"私、勝敗は大事じゃないって思いながら、
+ここで勝ちたい、ここで勝って笑いたいって","Saya, sambil berpikir menang kalah tidak penting,\ningin menang di sini, ingin menang dan tersenyum di sini"
+6016001040070,千雪,そんなふうにも思ってます,Saya juga berpikir begitu
+0000000000000,プロデューサー,"千雪……
+アイドルって、そういうことなんだな",Chiyuki……\nidol memang begitu ya
+0000000000000,プロデューサー,俺も、いつもいつも、千雪から学ばされるよ,Aku juga selalu belajar dari Chiyuki
+6016001040080,千雪,プロデューサーさん……,Produser-san……
+0000000000000,プロデューサー,"よし、勝とう！
+行ってらっしゃい、千雪","Baik, ayo menang!\nSelamat jalan, Chiyuki"
+info,produce_events/601600104.json,,
+Translator,Tuna/Doodle,,

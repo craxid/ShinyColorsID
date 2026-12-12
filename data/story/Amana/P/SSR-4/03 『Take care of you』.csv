@@ -1,0 +1,109 @@
+id,name,text,trans
+0000000000000,プロデューサー,……,...
+2014009030010,甘奈,"測り終わったみたいだね……
+ちょっと見せて","Kayaknya sudah selesai diukur ya...
+Coba kulihat sebentar."
+2014009030020,甘奈,うーん……なかなか下がらないね……,Hmm... nggak turun-turun ya...
+0000000000000,プロデューサー,早くよくなるといいんだがな……,Semoga cepat membaik ya...
+0000000000000,プロデューサー,"甘奈、看病してくれてありがとう
+本当に助かるよ","Amana, terima kasih sudah merawatku.
+Benar-benar tertolong."
+2014009030030,甘奈,ううん、気にしないで,"Nggak, jangan dipikirkan."
+2014009030040,甘奈,甘奈、今日はちょうど出番ないし！,Amana hari ini kebetulan nggak ada giliran tampil!
+0000000000000,プロデューサー,"そっか、オフだったよな……
+すまない","Begitu ya, hari libur ya...
+Maaf ya."
+2014009030050,甘奈,もう、謝らなくていいからっ,"Aduh, nggak usah minta maaf!"
+2014009030060,甘奈,"こういう時は遠慮しちゃダメだよ
+ちゃーんと甘えるの！","Di saat seperti ini nggak boleh sungkan.
+Bermanjalah dengan benar!"
+2014009030070,甘奈,本当になんでも言ってくれていいからね！,Benar-benar boleh bilang apa pun lho!
+0000000000000,プロデューサー,"ああ……
+じゃあ水をもらってもいいかな","Ya...
+Kalau begitu boleh minta air?"
+2014009030080,甘奈,うん！,Ya!
+2014009030090,甘奈,はい！　どーぞ,Ini! Silakan.
+0000000000000,プロデューサー,ありがとう──,Terima kasih--
+0000000000000,プロデューサー,──げほっ！,--Uhuk!
+2014009030100,甘奈,大丈夫！？,Nggak apa-apa!?
+2014009030110,甘奈,……,...
+0000000000000,プロデューサー,"変なところに入ったみたいだ……
+背中、さすってくれてありがとう、だいぶ楽になったよ","Kayaknya masuk ke tempat yang salah...
+Terima kasih sudah mengusap punggungku, jauh lebih enakan."
+2014009030120,甘奈,よかった……,Syukurlah...
+2014009030130,甘奈,"！
+プロデューサーさん、お腹減った？","!
+Produser-san, lapar?"
+2014009030140,甘奈,甘奈、何か買ってくるね！,Amana belikan sesuatu ya!
+0000000000000,プロデューサー,"ああ、すまん……
+何から何まで……","Ya, maaf...
+Sampai segalanya..."
+2014009030150,甘奈,"ううん、お薬も飲まなくちゃだし！
+何がいい？","Nggak, kamu juga harus minum obat!
+Mau apa?"
+select,,"おかゆを
+頼んでいいかな","Boleh minta
+bubur?"
+select,,"ゼリーを
+お願いするよ","Aku minta
+jeli ya."
+select,,揚げ物を……,Makanan gorengan...
+2014009030160,甘奈,うん！　任せてっ☆,Ya! Serahkan padaku☆
+2014009030170,甘奈,"おかゆなら作る方が早いから
+そこのキッチン借りるね！","Kalau bubur, lebih cepat kalau kubuat,
+jadi kupinjam dapur di sana ya!"
+2014009030180,甘奈,はい、お待ちどうさま！,"Ini, terima kasih sudah menunggu!"
+0000000000000,プロデューサー,"ありがとう、さすが甘奈だな
+美味しそうだ","Terima kasih, memang Amana ya.
+Kelihatan enak."
+2014009030190,甘奈,"大げさだよ～
+このくらいなら大したことないから","Berlebihan ah~
+Kalau segini bukan apa-apa kok."
+2014009030200,甘奈,じゃ、その……,"Kalau begitu, itu..."
+2014009030210,甘奈,口、開けて……？,Buka mulutmu...?
+0000000000000,プロデューサー,"え？　
+ああ、大丈夫だよ、自分で食べられるから……","Eh? 
+Ah, nggak apa-apa, aku bisa makan sendiri..."
+2014009030220,甘奈,"さっき水飲む時、手震えてたよ？
+こぼしてやけどしちゃったら大変だし……","Tadi waktu minum air, tanganmu gemetar lho?
+Kalau tumpah dan kena luka bakar, repot..."
+2014009030230,甘奈,"だから……
+はい！　あーん！","Karena itu...
+Ini! Aaa!"
+2014009030240,甘奈,"はーい
+ちょっと行ってくるね！","Baik~
+Aku pergi sebentar ya!"
+2014009030250,甘奈,プロデューサーさん！　お待たせ──,Produser-san! Maaf menunggu--
+0000000000000,プロデューサー,……,...
+2014009030260,甘奈,……眠ってる……,...Kamu tidur...
+2014009030270,甘奈,"……早くよくなってね……
+甘奈の大切な──","...Cepat sembuh ya...
+Orang tercinta Amana--"
+0000000000000,プロデューサー,──ん……,--Hm...
+2014009030280,甘奈,！,!
+0000000000000,プロデューサー,……寝ちゃってたのか……,...Aku tertidur ya...
+2014009030290,甘奈,"プロデューサーさん
+お、おはよう……！","Produser-san,
+s-selamat pagi...!"
+0000000000000,プロデューサー,おはよう……,Selamat pagi...
+0000000000000,プロデューサー,"甘奈に買いに行かせておいて
+自分は寝ちゃってたのか……すまん","Padahal menyuruh Amana pergi membeli,
+aku sendiri malah tidur... maaf ya."
+2014009030300,甘奈,ううん！　気にしないで！,Nggak! Jangan dipikirkan!
+2014009030310,甘奈,"……プロデューサーさん
+もしかして聞いてた……？","...Produser-san,
+jangan-jangan kamu dengar...?"
+0000000000000,プロデューサー,ん？　なんのことだ？,Hm? Soal apa?
+2014009030320,甘奈,ううん！　なんでもないよ！,Nggak! Bukan apa-apa!
+2014009030330,甘奈,うーん……,Hmm...
+2014009030340,甘奈,食べられるかな……？,Bisa makan nggak ya...?
+2014009030350,甘奈,気持ち悪くなっちゃわない……？,Nggak akan jadi mual...?
+0000000000000,プロデューサー,食欲はあるんだけどな……,Padahal aku punya nafsu makan...
+2014009030360,甘奈,……,...
+0000000000000,プロデューサー,"やっぱりやめておくよ
+確かにそうなりそうな気がしてきた","Sebaiknya nggak usah saja.
+Memang kayaknya akan jadi begitu."
+2014009030370,甘奈,消化にいいもの作るね,Aku buatkan yang mudah dicerna ya.
+2014009030380,甘奈,揚げ物は治ったら作ってあげるっ,Gorengannya kubuatkan setelah kamu sembuh.
+info,produce_events/201400903.json,,
+Translator,Yuzukicchi,,

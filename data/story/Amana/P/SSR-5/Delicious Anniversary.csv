@@ -1,0 +1,74 @@
+id,name,text,trans
+0000000000000,プロデューサー,よし、いい感じだな……！,"Oke, kelihatan bagus...!"
+0000000000000,プロデューサー,あとはこれを冷蔵庫で冷やして……,Selanjutnya ini didinginkan di kulkas...
+2014011110010,甘奈,～♪,~♪
+0000000000000,プロデューサー,甘奈、お待ちどうさま,"Amana, maaf menunggu."
+2014011110020,甘奈,"わー！　すごい！
+めっちゃ美味しそう！","Wah! Hebat!
+Kelihatan enak sekali!"
+2014011110030,甘奈,もう食べていい！？,Boleh makan sekarang!?
+0000000000000,プロデューサー,"ああ、できたてで熱いと思うから
+少し冷ましてからでもいいぞ","Ya, baru matang jadi kayaknya panas,
+boleh dinginkan sebentar dulu."
+2014011110040,甘奈,"ううん！　大丈夫！
+もし熱かったら、ふーふーして食べるから","Nggak! Nggak apa-apa!
+Kalau panas, kutiup-tiup sambil makan."
+0000000000000,プロデューサー,はは、そうか,"Haha, begitu ya."
+2014011110050,甘奈,じゃあ、プロデューサーさん、いただきます！,"Kalau begitu, Produser-san, selamat makan!"
+0000000000000,プロデューサー,"ああ、召し上がれ
+俺もいただきます","Ya, silakan makan.
+Aku juga selamat makan."
+2014011110060,甘奈,……,...
+0000000000000,プロデューサー,……,...
+2014011110070,甘奈,"めっちゃ美味しいよ～！
+プロデューサーさん！","Enak sekali~!
+Produser-san!"
+0000000000000,プロデューサー,おお、そうか！,"Oh, begitu ya!"
+2014011110080,甘奈,うん！　いくらでも食べられちゃいそう☆,Ya! Kayaknya bisa makan berapa pun☆
+0000000000000,プロデューサー,そこまで言ってもらえると嬉しいな,Aku senang kamu bilang sampai segitunya.
+2014011110090,甘奈,"えへへ、
+時々お願いしちゃいたいくらい☆","Ehehe,
+sampai ingin sesekali minta dibuatkan lagi☆"
+2014011110100,甘奈,"美味しかった～！
+プロデューサーさん、ごちそうさま！","Enak~!
+Produser-san, terima kasih makanannya!"
+0000000000000,プロデューサー,おそまつさまでした,Maaf kalau seadanya.
+0000000000000,プロデューサー,"っと、そうだ甘奈
+まだお腹に余裕あるか？","Oh, iya Amana,
+perutmu masih ada ruang?"
+2014011110110,甘奈,？　うん、まだ少しなら大丈夫だよ～！,"? Ya, kalau sedikit lagi masih bisa~!"
+0000000000000,プロデューサー,じゃあ、ちょっと待っててもらってもいいかな,"Kalau begitu, boleh tunggu sebentar?"
+0000000000000,プロデューサー,うん、いい感じに固まってる,"Ya, mengeras dengan bagus."
+2014011110120,甘奈,～♪,~♪
+0000000000000,プロデューサー,お待たせ、甘奈,"Maaf menunggu, Amana."
+2014011110130,甘奈,"わ！　デザートだ！
+写真撮っていい？","Wah! Makanan penutup!
+Boleh foto?"
+0000000000000,プロデューサー,"簡単なプリンだけだから
+あまり映えないかもしれないけどな","Cuma puding sederhana,
+jadi mungkin nggak terlalu fotogenik."
+2014011110140,甘奈,"プロデューサーさんが作ってくれたものだから
+記念に残しておきたいの～","Karena ini dibuatkan Produser-san,
+aku ingin menyimpannya sebagai kenangan~"
+0000000000000,プロデューサー,"ありがとう
+じゃあ、写しやすいように、並べるぞ","Terima kasih.
+Kalau begitu, kuatur agar mudah difoto."
+2014011110150,甘奈,えへへ、綺麗に撮れた！,"Ehehe, terfoto dengan cantik!"
+2014011110160,甘奈,あとでプロデューサーさんにも送るね☆,Nanti kukirim ke Produser-san juga ya☆
+2014011110170,甘奈,"『プロデューサーさん、今日は
+美味しいごはん、ありがと！』","'Produser-san, hari ini
+terima kasih makanan enaknya!'"
+2014011110180,甘奈,"『デザートもたくさん食べてお腹いっぱい！
+今、めっちゃ幸せな気分だよ！』","'Makanan penutup juga kumakan banyak sampai kenyang!
+Sekarang rasanya bahagia sekali!'"
+2014011110190,甘奈,"『おかげでエネルギー満タン！
+明日からも、しっかり頑張るね！』","'Berkat itu energiku penuh!
+Mulai besok pun aku akan berusaha dengan benar!'"
+2014011110200,甘奈,『☆追伸☆』,'☆Catatan tambahan☆'
+2014011110210,甘奈,『デザートの写真、ちょっと加工してみたよっ！』,'Foto makanan penutupnya sedikit kuedit!'
+0000000000000,off,甘奈 が写真を送信しました,Amana mengirim foto.
+2014011110220,甘奈,"『Very delicious and sweet time
+made by Producer san☆』","『Very delicious and sweet time
+made by Producer san☆』"
+info,produce_events/201401111.json,,
+Translator,Yuzukicchi,,

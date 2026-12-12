@@ -1,0 +1,45 @@
+id,name,text,trans
+4901007600010,？？？,プロデューサーさん……！,Produser-san...!
+0000000000000,プロデューサー,"わ……っ
+……って、甜花か。どうしたんだ？","Wa...!
+...Oh, Tenka, ya. Ada apa?"
+4901007600020,甜花,プロデューサーさん……これ……！,Produser-san... ini...!
+0000000000000,プロデューサー,"これ……？
+……どうしたんだ？　この箱","Ini...?
+...Ada apa dengan kotak ini?"
+4901007600030,甜花,"プレゼント……！
+……えと、その……クリスマスの……！","Hadiah...!
+...Anu, itu... untuk Natal...!"
+0000000000000,プロデューサー,"え、これを俺にくれるのか？
+……そっか、ありがとな、甜花","Eh, ini untukku?
+...Begitu, ya, terima kasih, Tenka."
+4901007600040,甜花,"にへへ……
+プロデューサーさん、開けてみて……！","Nihehe...
+Produser-san, coba buka...!"
+0000000000000,プロデューサー,"ああ、そうだな……
+……これは……──？","Iya, benar juga...
+...Ini...──?"
+4901007600050,甜花,"コントローラー……
+甜花と……２Ｐプレイ、できる……","Controller...
+Bisa main 2P... bareng Tenka..."
+0000000000000,プロデューサー,"なるほど……
+……ありがとうな、甜花。嬉しいよ","Begitu, ya...
+...Terima kasih, Tenka. Aku senang."
+4901007600060,甜花,"わ……！
+にへへ……","Wa...!
+Nihehe..."
+0000000000000,プロデューサー,"プレゼントのお礼に何かしないとな
+甜花、何かしてほしいこととかあるか？","Aku harus membalas hadiah ini dengan sesuatu.
+Tenka, ada yang ingin kamu minta?"
+4901007600070,甜花,"え、えっとね……
+甜花、一緒にゲームしたい……！","E-anu, ya...
+Tenka ingin main game bareng...!"
+4901007600080,甜花,その、コントローラーで……！,Pakai controller itu...!
+0000000000000,プロデューサー,"……ははっ
+そうだな、いっぱいしようか","...Haha.
+Benar juga, ayo main banyak-banyak."
+4901007600090,甜花,"うん……！
+いっぱい……ゲーム、する……！","Iya...!
+Main game... banyak-banyak...!"
+info,special_communications/490100760.json,,
+Translator,kotonekotoP,,

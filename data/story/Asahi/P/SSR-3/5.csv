@@ -1,0 +1,73 @@
+id,name,text,trans
+0000000000000,プロデューサー,？,?
+2017007110010,あさひ,"『プロデューサーさん！
+すごいっす！』","“Produser-san!
+Luar biasa!”"
+0000000000000,プロデューサー,『ん？　どうした』,“Hmm? Ada apa?”
+2017007110020,あさひ,『動いたんすよ！』,“Dia bergerak!”
+0000000000000,プロデューサー,『何が動いたんだ？』,“Apa yang bergerak?”
+0000000000000,off,あさひ　が画像を送信しました,Asahi mengirim gambar.
+0000000000000,プロデューサー,……ぬいぐるみのことか,"……Soal boneka, ya."
+2017007110030,あさひ,"プロデューサーさん！
+見たっすよね！","Produser-san!
+Kamu lihat, kan!?"
+0000000000000,プロデューサー,ああ、見たぞ,"Iya, aku lihat."
+2017007110040,あさひ,すごかったっすよ～！,Luar biasa banget~!
+2017007110050,あさひ,"夜中にもそもそ！　って音がしたから
+目を開けたんすよ！","Tengah malam ada suara kresek! makanya
+aku membuka mata!"
+2017007110060,あさひ,そしたら、動いてたんす！,Lalu mereka bergerak!
+0000000000000,プロデューサー,"……そうなのか……！
+すごいじゃないか","……Begitu, ya……!
+Luar biasa, kan?"
+2017007110070,あさひ,"はいっす！　
+わたしもびっくりしたっす！","Iya!
+Aku juga kaget!"
+0000000000000,プロデューサー,"だけど、
+随分、早く動いてくれたなあ","Tapi,
+mereka bergerak cukup cepat, ya."
+2017007110080,あさひ,うーん……,Hmm……
+2017007110090,あさひ,毎日みんなと話したのがよかったんすかねぇ……,"Apa karena setiap hari aku berbicara dengan mereka, ya……"
+0000000000000,プロデューサー,お、なるほど……,"Oh, begitu……"
+2017007110100,あさひ,"はいっす
+あと、寝る時も一緒にいるようにして……","Iya.
+Lalu saat tidur aku juga bersama mereka……"
+2017007110110,あさひ,あ！　ちゃんとお風呂にもいれたっす！,Ah! Aku juga memasukkan mereka ke bak mandi dengan benar!
+0000000000000,プロデューサー,はは、それは仲良しだな,"Haha, kalian akrab banget, ya."
+2017007110120,あさひ,"プロデューサーさんは
+どれが一番効果的だったと思うっすか？","Menurut Produser-san,
+mana yang paling efektif?"
+0000000000000,プロデューサー,"はは……
+そうだな、どれだろう……？","Haha……
+Begitu, ya, yang mana, ya……?"
+2017007110130,あさひ,え～？,Eeh~?
+0000000000000,プロデューサー,"いや、だって……
+それはこれから検証していくところだろう？","Bukan, soalnya……
+Itu hal yang akan kamu buktikan mulai sekarang, kan?"
+0000000000000,プロデューサー,"だけど、あさひがほったらかさないで
+大事にしてあげたから動いてくれたのかもしれない","Tapi mungkin mereka bergerak karena Asahi nggak menelantarkan
+mereka dan merawatnya dengan baik."
+2017007110140,あさひ,"うーん……？
+そうかもしれないっすね……！","Hmm……?
+Mungkin begitu, ya……!"
+0000000000000,プロデューサー,"──なあ、あさひ
+そうやって、他のことも……","──Hei, Asahi.
+Dengan cara seperti itu, hal lain juga……"
+0000000000000,プロデューサー,"ぬいぐるみだけじゃなくて、色んなもの
+色んな人の気持ちのことも大切に考えていきたいよな……！","Bukan hanya boneka, kita juga ingin memikirkan dengan baik
+berbagai hal dan perasaan berbagai orang, kan……!"
+2017007110150,あさひ,……,……
+2017007110160,あさひ,いっすよ！,Oke!
+0000000000000,プロデューサー,あさひ……！,Asahi……!
+2017007110170,あさひ,そしたら、それもきっと動くっすよね！,"Kalau begitu, itu juga pasti akan bergerak, kan!"
+0000000000000,プロデューサー,え……？,Eh……?
+2017007110180,あさひ,まずはこのストラップから試してみるっす……！,Pertama-tama aku coba dari strap ini……!
+2017007110190,あさひ,おーい、ストラップ～！,"Heei, strap~!"
+0000000000000,プロデューサー,…………,…………
+2017007110200,あさひ,ほら、プロデューサーさんも一緒に話しかけるっすよ！,"Lihat, Produser-san juga ikut menyapanya!"
+0000000000000,プロデューサー,"……はは
+よし！","……Haha.
+Oke!"
+2017007110201,あさひ＆プロデューサー,おーい、ストラップ～！,"Heei, strap~!"
+info,produce_events/201700711.json,,
+Translator,nkei,,

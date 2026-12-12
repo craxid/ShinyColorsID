@@ -1,0 +1,29 @@
+id,name,text,trans
+1019001000810010,愛依,"プロデューサーってさ～
+なんか覚える時ってどーしてる～？","Produser ya~
+kalau mengingat sesuatu bagaimana~?"
+0000000000000,プロデューサー,"そうだな……内容によって変わるけど
+何を覚えなくちゃならないんだ？","Begitu ya……tergantung isinya sih
+Apa yang harus kamu ingat?"
+1019001000810020,愛依,"テストで同じとこ間違えちゃってさ～
+そこ覚えてないと次はヤバいんだよね～","Di tes salah di tempat sama~
+Kalau tidak ingat sana berikutnya gawat lho~"
+0000000000000,プロデューサー,そういうことなら……,Kalau begitu……
+select,,"部屋のドアに
+答えを貼っておく","Tempel jawaban
+di pintu kamar"
+select,,何回も書いて覚える,Tulis berkali-kali dan ingat
+select,,音読をして覚える,Baca keras dan ingat
+1019001000810030,愛依,"あ、それ良さげ～
+部屋のドアなら絶対見るもんね～","Ah, itu sepertinya bagus~
+Kalau pintu kamar pasti lihat sih~"
+1019001000810040,愛依,帰ったら貼っとこーっと♪,Kalau pulang tempel ah♪
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa bicara menyenangkan ya)"
+1019001000810050,愛依,それしかないか～,Hanya itu ya~
+1019001000810060,愛依,そういうのオードーって言うんだっけ？,Yang seperti itu disebut cara klasik ya?
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, bisa bicara biasa ya)"
+1019001000810070,愛依,えぇ～、声出す的なやつ～？,"Ee~, yang mengeluarkan suara begitu~?"
+1019001000810080,愛依,聞かれたら恥ずくな～い？,Kalau terdengar malu kan~?
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh……gawat. Seharusnya bilang hal lain ya……)
+info,produce_communications/101900100081.json,,
+Translator,Batsu,,

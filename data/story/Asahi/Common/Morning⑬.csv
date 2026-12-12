@@ -1,0 +1,24 @@
+id,name,text,trans
+1017001001310010,あさひ,あはは、これ、面白いっす～！,"Ahaha, ini seru banget~!"
+0000000000000,プロデューサー,お、マンガか,"Oh, manga ya"
+1017001001310020,あさひ,はいっす！　昨日本屋で見つけたんすよ,Iya! Kemarin aku nemu di toko buku
+0000000000000,プロデューサー,なるほどな……,Gitu ya……
+select,,どんな話なんだ？,Ceritanya kayak apa?
+select,,俺も最近読んだぞ,"Aku juga baru
+baca itu lho"
+select,,"ちょっと
+見せてくれるか？","Boleh lihat
+sebentar nggak?"
+1017001001310030,あさひ,プロデューサーさんも知りたいっすか！,Produser-san juga pengin tahu ya!
+1017001001310040,あさひ,"じゃあじゃあ、
+終わったら貸すんで読んでほしいっす！","Kalau gitu, kalau gitu,
+nanti kalau selesai aku pinjamkan, baca ya!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya seru juga)"
+1017001001310050,あさひ,ホントっすか！,Serius!
+1017001001310060,あさひ,じゃあ、わたしが読み終わったら、色々と話すっすよ！,"Kalau gitu, habis aku selesai baca, kita ngobrol macam-macam ya!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan bisa ngobrol normal lah)"
+1017001001310070,あさひ,今は、面白いところだからダメっす！,"Sekarang lagi bagian serunya, jadi nggak boleh!"
+1017001001310080,あさひ,取っちゃ嫌っすよ！,Jangan diambil ya!
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… Aduh. Harusnya aku bilang hal lain……)
+info,produce_communications/101700100131.json,,
+Translator,Autumn Cloud,,

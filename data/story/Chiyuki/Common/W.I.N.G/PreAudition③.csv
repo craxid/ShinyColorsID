@@ -1,0 +1,21 @@
+id,name,text,trans
+4016001000130010,千雪,"オーディションって、ステージ本番と違いますよね
+だから、気持ちの作り方が難しくて……","Audisi berbeda dengan panggung sungguhan ya\nKarena itu, cara menyiapkan perasaan itu sulit……"
+0000000000000,プロデューサー,（オーディションについての心構えか……）,(Soal kesiapan menghadapi audisi ya……)
+select,,"どっちも、自分と
+ファンのためになる",Keduanya demi diri sendiri\ndan penggemar
+select,,"ステージ本番だと
+思っていいぞ",Anggap saja panggung\nsungguhan
+select,,"自分の気持ちを
+大事に",Hargai perasaan\nsendiri
+4016001000130020,千雪,"……そうですよね。みなさんに届くように……！
+それから……プロデューサーさんにも届くように、です",……Iya ya. Agar sampai ke semua orang……!\nLalu…… agar sampai ke Produser-san juga
+0000000000000,プロデューサー,（迷いのない顔になったな）,(Wajahnya jadi tanpa keraguan)
+4016001000130030,千雪,"そう……ですね。私、目先の事に囚われていたかも……
+合格した後のつもりで、どーんと頑張ってきます！",Iya…… ya. Saya mungkin terpaku pada hal di depan mata……\nSaya akan berusaha dengan mantap seolah sudah lulus!
+0000000000000,プロデューサー,（よし、緊張はとけたみたいだな）,"(Baik, kegugupannya sepertinya hilang)"
+4016001000130040,千雪,"ここに立っているのは、みなさんのおかげなので……
+でも、ありがとうございます。頑張りますね","Saya bisa berdiri di sini berkat semua orang……\ntapi, terima kasih. Saya akan berusaha ya"
+0000000000000,プロデューサー,（もっと別の言葉がよかったかもしれない……）,(Mungkin kata lain lebih baik……)
+info,produce_communication_cheers/401600100013.json,,
+Translator,Tuna/Doodle,,

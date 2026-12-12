@@ -1,0 +1,37 @@
+id,name,text,trans
+0000000000000,プロデューサー,甘奈、次のステージの衣装が届いたぞ,"Amana, kostum untuk panggung berikutnya sudah tiba."
+1014001000210010,甘奈,"わぁ、
+この衣装、めっちゃかわいくない？","Wah,
+kostum ini lucu banget, kan?"
+1014001000210020,甘奈,こういうの、甘奈大好きなんだー,Yang seperti ini Amana suka banget.
+0000000000000,プロデューサー,（衣装を気に入ってもらえたようだ）,(Kelihatannya dia menyukai kostumnya.)
+select,,"これから、
+たくさん着れるさ","Mulai sekarang,
+kamu bisa sering memakainya."
+select,,"甘奈は、
+本当に服が
+好きなんだな","Amana,
+kamu memang
+suka pakaian, ya."
+select,,なんでも似合うぞ,Apa pun cocok untukmu.
+1014001000210030,甘奈,"うんっ！
+アイドルしてたら、こういうかわいーのいっぱい着られるよね","Iya!
+Kalau jadi idol, bisa memakai banyak yang lucu seperti ini, kan?"
+1014001000210040,甘奈,"どんな衣装があるんだろー
+甘奈、楽しみ☆","Kostum seperti apa lagi, ya.
+Amana tidak sabar☆"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1014001000210050,甘奈,"うん、好き！
+雑誌見てコーデ考えるのも好きだよ","Iya, suka!
+Aku juga suka melihat majalah dan memikirkan padu padan."
+1014001000210060,甘奈,"ウィンドウショッピングもワクワクするしー
+おしゃれって、すっごい楽しいよ！","Window shopping juga seru,
+berdandan itu menyenangkan banget!"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1014001000210070,甘奈,"なんでも？
+えー、それだけなんだー","Apa pun?
+Eh, cuma itu?"
+1014001000210080,甘奈,プロデューサーさんから、なんか意見ほしいな～,Aku ingin dengar pendapat dari Produser-san.
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101400100021.json,,
+Translator,,,

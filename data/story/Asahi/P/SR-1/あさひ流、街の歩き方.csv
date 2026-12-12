@@ -1,0 +1,96 @@
+id,name,text,trans
+0000000000000,プロデューサー,"『はい、明日もよろしくお願いします
+では、失礼いたします』","‘Iya, besok juga mohon bantuannya.
+Kalau gitu saya permisi’"
+0000000000000,プロデューサー,"よし、これで今日の予定は終わりだ
+少し腹も減ったしどこかに寄って……","Oke, dengan ini jadwal hari ini selesai.
+Aku agak lapar juga, mampir ke mana ya……"
+0000000000000,プロデューサー,……ん？,……Hm?
+0000000000000,プロデューサー,（あさひ……？　何してるんだ……？）,(Asahi……? Dia ngapain……?)
+0000000000000,プロデューサー,（ちょっと行ってみるか）,(Coba pergi sebentar deh)
+2017003010010,あさひ,あっちかな～？,Ke sana ya~?
+0000000000000,あさひ,それともこっちの方？,Atau ke arah sini?
+0000000000000,プロデューサー,あさひ！,Asahi!
+2017003010020,あさひ,？,?
+2017003010030,あさひ,"あれ、プロデューサーさんじゃないっすか！
+こんなところで何してるんす？","Lho, Produser-san toh!
+Kamu ngapain di tempat kayak gini?"
+0000000000000,プロデューサー,俺は仕事の帰りだぞ,Aku pulang kerja lho
+2017003010040,あさひ,なーんだ、そうだったんすね！,"Oh, gitu ya!"
+0000000000000,プロデューサー,それよりも、あさひが何をしてたか気になるんだが……,"Daripada itu, aku penasaran Asahi ngapain sih……"
+2017003010050,あさひ,"わたしっすか？
+わたしは何か楽しいことがないか探してたんすよ！","Aku ya?
+Aku lagi mencari ada hal seru nggak lho!"
+2017003010060,あさひ,"それで、公園にマジシャンがいるって聞いたんで
+行こうと思ってたんす！","Terus aku dengar di taman ada pesulap,
+jadi kupikir mau pergi!"
+0000000000000,プロデューサー,それで色々な人に話を聞いたりしてたのか,Makanya kamu tanya-tanya macam-macam orang ya
+2017003010070,あさひ,"はいっす！　楽しいこと探しの基本は
+情報を集めるところからなんす！","Iya! Dasar mencari hal seru itu
+mulai dari mengumpulkan informasi lho!"
+0000000000000,プロデューサー,"確かにそれで、楽しいことは見つかるかもしれないが
+あまり知らない人に話しかけたらダメだぞ？","Memang dengan itu hal seru mungkin ketemu sih,
+tapi jangan ajak bicara orang yang nggak terlalu kamu kenal ya?"
+2017003010080,あさひ,？　どういうことっすか？,? Maksudnya gimana?
+0000000000000,プロデューサー,"世の中は良い人ばかりじゃないからな
+危ない目に遭わないとも限らないんだ","Dunia ini nggak cuma orang baik soalnya.
+Nggak menutup kemungkinan kamu kena bahaya lho"
+2017003010090,あさひ,"あはは、何言ってるんすか、プロデューサーさん
+今までそんなことなかったっすよ～？","Ahaha, kamu ngomong apa sih, Produser-san.
+Selama ini nggak pernah kayak gitu lho~?"
+0000000000000,プロデューサー,"それはあさひの運がよかったからだ
+何かあってからじゃ、遅いんだ","Itu karena Asahi beruntung.
+Kalau sudah terjadi sesuatu, terlambat lho"
+2017003010100,あさひ,うーん……わかったっす～,Hmm…… Siap~
+0000000000000,プロデューサー,"まったく……
+それで、今からマジシャンを探しに行くんだよな？","Duh……
+Terus sekarang kamu mau pergi cari pesulapnya kan?"
+2017003010110,あさひ,そうっす！,Iya!
+0000000000000,プロデューサー,"俺もついていこう
+あさひひとりじゃちょっと不安だしな","Aku ikut juga deh.
+Kalau Asahi sendiri aku agak khawatir soalnya"
+2017003010120,あさひ,あれ……？,Lho……?
+0000000000000,プロデューサー,特にそれらしい人はいないな,Nggak ada orang yang kelihatan kayak gitu ya
+2017003010130,あさひ,そうっすね……うーん……残念っす,Iya ya…… Hmm…… Sayang banget
+0000000000000,プロデューサー,（少し落ち込んでるみたいだな）,(Kayaknya dia agak murung ya)
+select,,"どんな格好を
+しているんだ？","Dia pakai pakaian
+kayak apa?"
+select,,"マジシャン
+じゃないけど","Kayaknya bukan
+pesulap deh"
+select,,"事務所に
+戻ってみるか？","Coba balik
+ke kantor nggak?"
+2017003010140,あさひ,シルクハットをかぶってるらしいっす,Katanya dia pakai topi silinder
+0000000000000,プロデューサー,なるほど……他にはないか？,Gitu ya…… Ada lagi nggak?
+2017003010150,あさひ,あと、青いスーツを着てるって聞いたっすね,Terus katanya dia pakai jas biru
+0000000000000,プロデューサー,かなり目立ちそうだな……それならすぐに見つかりそうだ！,Kayaknya cukup mencolok ya…… Kalau gitu pasti cepat ketemu!
+0000000000000,プロデューサー,"一旦さっきの通りまで戻ろう
+人の多いところにいそうだしな","Balik dulu ke jalan tadi yuk.
+Kayaknya dia ada di tempat ramai soalnya"
+2017003010160,あさひ,"はいっす！
+ふたりで探せば、きっと見つかるっすよね！","Siap!
+Kalau berdua cari, pasti ketemu kan!"
+0000000000000,プロデューサー,帰りに人だかりができてたのを見たぞ,Pas pulang aku lihat ada kerumunan lho
+2017003010170,あさひ,何かあったんすかね？,Ada apa ya?
+0000000000000,プロデューサー,"海外で大人気のお菓子らしいんだけど
+一号店が今日オープンしたらしい","Katanya camilan yang sangat populer di luar negeri,
+toko pertamanya baru buka hari ini katanya"
+0000000000000,プロデューサー,"あさひが探してるものじゃないが、行ってみるか？
+結構、美味しそうだったぞ","Bukan yang Asahi cari sih, tapi mau coba pergi nggak?
+Kelihatannya cukup enak lho"
+2017003010180,あさひ,それも面白そうっすね……,Itu juga kelihatannya seru ya……
+2017003010190,あさひ,うーん……,Hmm……
+2017003010200,あさひ,やっぱり、わたしはマジシャンを探すっす！,Tetap aja aku cari pesulapnya!
+0000000000000,プロデューサー,お、おぉ……そうか,O-oh…… Gitu ya
+2017003010210,あさひ,はいっす！　それじゃ、わたしは行くっすね！,Siap! Kalau gitu aku pergi ya!
+2017003010220,あさひ,？　事務所に何かあるんすか？,? Di kantor ada apa?
+0000000000000,プロデューサー,いやまぁ、何ってこともないんだがな,"Nggak, yah, nggak ada apa-apa sih, tapi ya"
+0000000000000,プロデューサー,"灯台下暗しって言うし、事務所に戻ったら
+偶然、何かが起きるんじゃないかと思ってな","Ada pepatah gelap di bawah mercusuar, jadi kalau balik kantor
+kupikir mungkin kebetulan sesuatu terjadi"
+2017003010230,あさひ,うーん……なるほど……,Hmm…… Gitu ya……
+2017003010240,あさひ,じゃあ、そういうことにしておくっす,Kalau gitu anggap aja begitu deh
+info,produce_events/201700301.json,,
+Translator,Autumn Cloud,,

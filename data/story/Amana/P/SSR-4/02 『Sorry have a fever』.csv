@@ -1,0 +1,104 @@
+id,name,text,trans
+0000000000000,プロデューサー,……,...
+0000000000000,プロデューサー,……けほっ……,...Uhuk...
+0000000000000,プロデューサー,……熱、測っておくか,...Ukur suhu dulu ya.
+0000000000000,プロデューサー,うーん……少しだけある……,Hmm... sedikit naik...
+0000000000000,プロデューサー,"医者は高熱が出るかもしれない
+って言ってたな……","Dokter bilang mungkin
+akan demam tinggi ya..."
+0000000000000,プロデューサー,"休むべきなんだろうけど……
+今日は甘奈の大切なシーンがある","Seharusnya istirahat sih...
+Hari ini ada adegan penting Amana."
+0000000000000,プロデューサー,"（……
+傍にいて見守りたいな……）","(...
+Aku ingin berada di dekatnya dan mengawasinya...)"
+0000000000000,プロデューサー,……動けるうちは頑張ろう！,"...Selagi masih bisa bergerak, aku akan berusaha!"
+2014009020010,甘奈,"えへへ、そうだね……！
+自分は大切にしないとだもんね","Ehehe, iya ya...!
+Diri sendiri harus dijaga, kan."
+0000000000000,プロデューサー,……,...
+0000000000000,プロデューサー,甘奈には正直に考えを伝えよう──,Aku akan menyampaikan pikiranku dengan jujur pada Amana--
+0000000000000,プロデューサー,──今出ます！,--Aku keluar sekarang!
+0000000000000,プロデューサー,"あ、甘奈……！
+おはよう。どうしたんだ、こんな早くに","Ah, Amana...!
+Selamat pagi. Ada apa pagi-pagi begini?"
+2014009020020,甘奈,"プロデューサーさんの体調……
+気になっちゃって……","Kondisi Produser-san...
+aku kepikiran..."
+2014009020030,甘奈,"具合はどう……？
+熱、上がってない？","Bagaimana keadaanmu...?
+Demamnya nggak naik?"
+0000000000000,プロデューサー,"そうだな……
+今測ったら、少しあったよ","Begitu ya...
+Barusan kuukur, sedikit ada."
+2014009020040,甘奈,お医者さんの言ったとおりだったんだね……,Seperti kata dokter ya...
+2014009020050,甘奈,……,...
+2014009020060,甘奈,今日、お休み……できる……？,"Hari ini, bisa istirahat...?"
+0000000000000,プロデューサー,"……甘奈が休んでほしいって思っているのはわかるよ
+俺もそうしたほうがいいのはわかっている","...Aku tahu Amana ingin aku istirahat.
+Aku juga tahu sebaiknya begitu."
+2014009020070,甘奈,……うん,...Ya.
+0000000000000,プロデューサー,"けど、やっぱり行かせてほしい
+動けるうちは頑張りたいから","Tapi, aku tetap ingin pergi.
+Selagi masih bisa bergerak, aku ingin berusaha."
+0000000000000,プロデューサー,……だから、少しだけ無理させてもらってもいいかな,"...Jadi, boleh aku sedikit memaksakan diri?"
+2014009020080,甘奈,……,...
+2014009020090,甘奈,プロデューサーさんはズルいな……,Produser-san curang ya...
+2014009020100,甘奈,"そんなふうに言われちゃったら
+ダメなんて言えないよ……","Kalau dibilang seperti itu,
+aku nggak bisa bilang nggak boleh..."
+0000000000000,プロデューサー,すまん……,Maaf...
+2014009020110,甘奈,……,...
+2014009020120,甘奈,わかった……,Baiklah...
+0000000000000,プロデューサー,ありがとう,Terima kasih.
+2014009020130,甘奈,でも、代わりに約束して,"Tapi sebagai gantinya, janji ya."
+2014009020140,甘奈,"本当に体調が悪くなっちゃったら
+監督さんに言って、宿に戻らせてもらうって！","Kalau kondisi tubuhmu benar-benar memburuk,
+bilang pada sutradara dan minta pulang ke penginapan!"
+0000000000000,プロデューサー,ああ、約束する！,"Ya, janji!"
+2014009020150,甘奈,うん……！,Ya...!
+select,,迷惑かけるな,Jangan merepotkan ya.
+select,,"本当に
+悪化したら……","Kalau benar-benar
+memburuk..."
+select,,"そうならないと
+いいんだけどな","Semoga nggak
+sampai begitu."
+2014009020160,甘奈,そうだね……,Iya ya...
+2014009020170,甘奈,本当にすぐ無理しちゃうよね……,Kamu memang langsung memaksakan diri ya...
+2014009020180,甘奈,"けど、プロデューサーさんが
+仕事に一生懸命だから……だもんね","Tapi karena Produser-san
+bersungguh-sungguh dalam pekerjaan... ya."
+0000000000000,プロデューサー,本当にすま──,Benar-benar ma--
+2014009020190,甘奈,──ううん、謝らないで！,"--Nggak, jangan minta maaf!"
+2014009020200,甘奈,"プロデューサーさんのことは
+甘奈がちゃんと見てるから！","Produser-san
+Amana awasi dengan benar kok!"
+2014009020210,甘奈,ちゃんと……見守ってるから……！,Aku benar-benar... mengawasimu...!
+2014009020220,甘奈,"もちろん、その時は甘奈がつきっきりで
+看病するからね！","Tentu saja, saat itu Amana akan terus menemani
+dan merawatmu!"
+2014009020230,甘奈,遠慮はさせないよ！,Nggak akan kubiarkan sungkan!
+0000000000000,プロデューサー,はは、頼もしいな,"Haha, bisa diandalkan ya."
+0000000000000,プロデューサー,"そうならないことが一番だけど
+その時は甘えさせてもらうな、ありがとう","Paling baik kalau nggak sampai begitu,
+tapi saat itu aku akan bermanja ya, terima kasih."
+2014009020240,甘奈,えへへ、任せて！,"Ehehe, serahkan padaku!"
+2014009020250,甘奈,"早く治るようにしっかりお世話するよ！
+覚悟してね！","Aku akan merawatmu dengan benar supaya cepat sembuh!
+Siap-siap ya!"
+2014009020260,甘奈,それなら、やれることはやっておかないとだね！,"Kalau begitu, yang bisa dilakukan harus dilakukan dulu ya!"
+2014009020270,甘奈,プロデューサーさん！,Produser-san!
+0000000000000,プロデューサー,お、おう……！,O-oh...!
+2014009020280,甘奈,ちゃんとあったかくしてますか！,Kamu sudah berpakaian hangat dengan benar?!
+0000000000000,プロデューサー,"え？　
+あ、ああ……あったかく……してるぞ……！","Eh? 
+Y-ya... sudah hangat... kok...!"
+2014009020290,甘奈,……プロデューサーさん……？,...Produser-san...?
+2014009020300,甘奈,ちゃんと！　あったかく！　してますか！,Sudah! Hangat! Dengan benar?!
+0000000000000,プロデューサー,……！　はい、ちゃんと着込んでます！,"...! Ya, aku sudah memakai pakaian berlapis dengan benar!"
+2014009020310,甘奈,睡眠は足りてますか！,Tidurmu cukup?!
+0000000000000,プロデューサー,昨日はかなり早めに寝ました！,Kemarin aku tidur cukup awal!
+2014009020320,甘奈,はい！　よくできました！,Ya! Bagus sekali!
+info,produce_events/201400902.json,,
+Translator,Yuzukicchi,,

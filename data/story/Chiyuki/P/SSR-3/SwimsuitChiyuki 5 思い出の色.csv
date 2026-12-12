@@ -1,0 +1,66 @@
+id,name,text,trans
+0000000000000,プロデューサー,──あれ……,──Eh...
+0000000000000,プロデューサー,……こっちじゃなかったか……,"...Bukan ke arah sini, ya..."
+0000000000000,プロデューサー,……ふう……,...Fuh...
+0000000000000,プロデューサー,"す、すまん、千雪……
+暑い中歩かせてしまって……","M-maaf, Chiyuki...\nSudah membuatmu berjalan di tengah panas begini..."
+2016008110010,千雪,……あ、いえっ！　私は全然……！,"...Ah, tidak! Saya tidak apa-apa sama sekali...!"
+2016008110020,千雪,"……でも
+今日の撮影スタジオ、見つからないですね……","...Tapi,\nstudio pemotretan hari ini tidak ketemu ya..."
+0000000000000,プロデューサー,ああ……,Iya...
+0000000000000,プロデューサー,"えーと、サイトの地図には──
+『青い看板が目印の、大きなビル』","Ehm, di peta situsnya tertulis──\n'Gedung besar dengan papan nama biru sebagai penanda'"
+0000000000000,プロデューサー,"……『の隣のビルです』
+って書いてあるけど……","...'gedung di sebelahnya'.\nBegitu tulisannya, tapi..."
+2016008110030,千雪,"青い看板……
+なさそうです……",Papan nama biru...\nSepertinya tidak ada...
+0000000000000,プロデューサー,"うーん……
+位置情報がどうも変なところにあるんだよなぁ……",Hmm...\nInformasi lokasinya entah kenapa ada di tempat yang aneh...
+2016008110040,千雪,早めに出てきて、正解でしたね……！,Berangkat lebih awal ternyata keputusan yang tepat ya...!
+0000000000000,プロデューサー,"ああ
+とはいえ、ずっと迷ってるわけにもいかないよな……",Iya.\nTapi kita tidak bisa terus tersesat...
+0000000000000,プロデューサー,"えーと時間は──
+って……腕時計、つけ忘れてきちゃったか……","Ehm, sekarang jam──\neh... Aku lupa memakai jam tangan..."
+2016008110050,千雪,"あら……！
+ちょっと待ってくださいね……",Wah...!\nTunggu sebentar ya...
+2016008110060,千雪,"大丈夫ですよ、
+まだ30分は余裕があります","Tidak apa-apa,\nmasih ada waktu 30 menit lagi."
+0000000000000,プロデューサー,"そうか……！
+ありがとうな、千雪","Begitu ya...!\nTerima kasih, Chiyuki."
+0000000000000,プロデューサー,"それじゃあもう少し、
+地図を信じて歩いてみるか","Kalau begitu, kita percaya peta ini sedikit lagi\ndan lanjut berjalan, ya."
+2016008110070,千雪,はいっ,Baik.
+2016008110080,千雪,…………,............
+0000000000000,プロデューサー,"……？
+千雪、どうかしたか？","...?\nChiyuki, ada apa?"
+2016008110090,千雪,"あ、いえ……！
+──プロデューサーさん、焼けたなぁって思って","Ah, tidak...!\n──Saya berpikir, Produser-san jadi lebih cokelat karena matahari."
+0000000000000,プロデューサー,"えっ？
+……ああ",Eh?\n...Ah.
+0000000000000,プロデューサー,"改めて見ると、くっきり時計の跡がついちゃってる
+……はは、みっともないな","Kalau dilihat lagi, bekas jam tangannya jelas sekali.\n...Haha, memalukan ya."
+2016008110100,千雪,"いえ、そんなこと……
+……少し、羨ましいですよ","Tidak, bukan begitu...\n...Saya malah sedikit iri."
+2016008110110,千雪,私は日焼け、しなかったですから,"Saya tidak terbakar matahari, soalnya."
+0000000000000,プロデューサー,……しっかり対策してたもんな,...Kamu memang selalu melindungi diri dengan baik.
+2016008110120,千雪,ふふ……はい,Fufu... iya.
+2016008110130,千雪,"……いつの間にか、
+たくさんの時間を過ごしてきてたんですよね","...Tanpa terasa,\nkita sudah melewati banyak waktu bersama ya."
+2016008110140,千雪,"いつの間にか、夏も終わってしまいそうで……
+……プロデューサーさんの時計の跡は","Tanpa terasa, musim panas pun sepertinya akan berakhir...\n...Bekas jam tangan Produser-san itu,"
+2016008110150,千雪,"私の代わりに、
+思い出を残してくれてるみたいです",seperti menggantikan saya\nmenyimpan kenangannya.
+0000000000000,プロデューサー,"はは……
+そう言ってくれるなら、俺の日焼けも報われそうだよ","Haha...\nKalau kamu bilang begitu, kulit terbakar matahari ini jadi terasa tidak sia-sia."
+0000000000000,プロデューサー,──あれっ,──Eh.
+2016008110160,千雪,……？,...?
+0000000000000,プロデューサー,"向こうの看板──
+目印の青い看板じゃないか……！？","Papan nama di sana──\nItu papan nama biru penandanya, bukan...!?"
+2016008110170,千雪,あ、プロデューサーさん──,"Ah, Produser-san──"
+0000000000000,プロデューサー,──やっぱりそうだ,──Benar juga.
+0000000000000,プロデューサー,"結構距離があるみたいだな……
+おーい！　急ごう、千雪っ","Sepertinya jaraknya cukup jauh...\nHei! Ayo buruan, Chiyuki!"
+2016008110180,千雪,…………,............
+2016008110190,千雪,はーいっ……──,Iyaa...──
+info,produce_events/201600811.json,,
+Translator,cloverbunz,,

@@ -1,0 +1,24 @@
+id,name,text,trans
+1017001000910010,あさひ,プロデューサーさん、窓の外ちょっと見てほしいっす！,"Produser-san, coba lihat ke luar jendela sebentar dong!"
+0000000000000,プロデューサー,いいぞ、どうしたんだ？,"Boleh, ada apa?"
+1017001000910020,あさひ,あそこに見えるの、あれなんすかね？,"Yang kelihatan di sana itu, apaan ya?"
+0000000000000,プロデューサー,あれか……,Itu ya……
+select,,謎の物体だな,"Itu benda
+misterius"
+select,,"ここからじゃ
+わからないな","Dari sini
+nggak kelihatan jelas"
+select,,虫じゃないか,Kayaknya serangga deh
+1017001000910030,あさひ,"謎の物体っすか！？
+……気になってきたっす！","Benda misterius!?
+……Aku jadi penasaran!"
+1017001000910040,あさひ,プロデューサーさん！　近くまで見に行くっすよ！,Produser-san! Ayo lihat dari dekat!
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, obrolannya seru juga)"
+1017001000910050,あさひ,プロデューサーさんにもわからないんすね……,Produser-san juga nggak tahu ya……
+1017001000910060,あさひ,ちょっと倉庫から双眼鏡持ってくるっす,Aku ambil teropong dari gudang sebentar ya
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, lumayan bisa ngobrol normal lah)"
+1017001000910070,あさひ,虫……っすか……,Serangga…… ya……
+1017001000910080,あさひ,面白くないっす～,Nggak seru~
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… Aduh. Harusnya aku bilang hal lain……)
+info,produce_communications/101700100091.json,,
+Translator,Autumn Cloud,,

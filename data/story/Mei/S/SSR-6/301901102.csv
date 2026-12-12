@@ -1,0 +1,87 @@
+id,name,text,trans
+3019011020010,あさひ,……,……
+3019011020020,？？？,おーい！,Hei!
+3019011020030,あさひ,？,?
+3019011020040,愛依,おはよう！　あさひちゃ──,Selamat pagi! Asahi-cha──
+3019011020050,愛依,（あ！　今日は違うか！）,(Ah! Hari ini beda ya!)
+3019011020060,愛依,"おはようございます！
+あさひ先輩！","Selamat pagi!
+Asahi-senpai!"
+0000000000000,スマホからの音声,それでは、ルーレットスタート！,Kalau begitu roulette mulai!
+0000000000000,スマホからの音声,罰ゲームの内容は～──,Isi hukumannya~──
+3019011020070,あさひ,一日,Satu hari
+3019011020080,冬優子,みんなの,Menjadi milik semua
+3019011020090,愛依,後輩,Kouhai
+3019011020100,愛依,うちが、ふたりの後輩になるってこと～？,Aku jadi kouhai kalian berdua gitu~?
+3019011020110,あさひ,おはよっす！　愛依ちゃん！,Pagi! Mei-chan!
+3019011020120,愛依,……,……
+3019011020130,あさひ,……,……
+3019011020131,あさひ＆愛依,……,……
+3019011020140,愛依,"あさひちゃん、なんかないの──じゃない
+あさひ先輩、何かないですか？","Asahi-chan, nggak ada sesuatu── bukan.
+Asahi-senpai, ada sesuatu?"
+3019011020150,あさひ,何かってなんすか？,Sesuatu itu apa?
+3019011020160,愛依,"いやほら、うち今日はあさひ先輩の
+『後輩』じゃないですか","Nggak, lihat, hari ini aku kouhai
+Asahi-senpai kan."
+3019011020170,あさひ,そうっすね,Iya ya.
+3019011020171,あさひ＆愛依,……,……
+3019011020180,愛依,（あ、これもしかして……）,"(Ah, jangan-jangan ini……)"
+3019011020190,愛依,"あさひ先輩
+今日はうち、後輩っていう立場なんですよ","Asahi-senpai.
+Hari ini aku dalam posisi kouhai lho."
+3019011020200,あさひ,わかってるっすよ,Aku paham kok.
+3019011020210,愛依,"あー……だからですね……？
+あさひ先輩はうちに……","Ah…… jadi ya……?
+Asahi-senpai kepadaku……"
+3019011020220,あさひ,愛依ちゃんになんすか？,Kepada Mei-chan apa?
+3019011020230,愛依,"（あれ？　後輩って
+具体的にどうすればいい系！？）","(Eh? Kouhai itu
+secara konkret harus bagaimana gitu!?)"
+3019011020240,愛依,（冷静になるとわかんないわこれ！）,(Kalau tenang aku nggak paham ini!)
+3019011020250,あさひ,愛依ちゃん？,Mei-chan?
+3019011020260,愛依,"あさひ先輩……
+後輩って何すればいいと思います？","Asahi-senpai……
+Menurutmu kouhai harus melakukan apa?"
+3019011020270,あさひ,わかんないっすね,Aku nggak tahu ya.
+3019011020271,あさひ＆愛依,……,……
+3019011020280,愛依,"おはようございます！
+冬優子先輩！","Selamat pagi!
+Fuyuko-senpai!"
+3019011020290,冬優子,"え、ええ
+おはよう……","Eh, iya.
+Pagi……"
+3019011020300,冬優子,……思ったよりきっちりした感じでくるのね,……Kamu datang dengan rasa lebih rapi dari dugaan ya.
+3019011020310,愛依,アハハ、後輩ですからね！,"Ahaha, karena aku kouhai!"
+3019011020320,愛依,"ところで冬優子先輩！
+うち、今困ってます！","Ngomong-ngomong Fuyuko-senpai!
+Aku sekarang kesulitan!"
+3019011020330,冬優子,……なんで？,……Kenapa?
+3019011020340,愛依,"後輩って具体的に
+どうすればいいのかわかりません！","Kouhai secara konkret
+harus bagaimana aku nggak paham!"
+3019011020350,冬優子,あんたねぇ……,Kamu ya……
+3019011020360,冬優子,──あ,──Ah.
+3019011020370,愛依,なんかありましたか！？,Ada sesuatu!?
+3019011020380,冬優子,"んー
+まぁ、お題ぐらいは出してあげようかなって","Hmm.
+Ya, saya beri tema saja mungkin."
+3019011020390,冬優子,ふゆが今何してほしいか考えてみなさい、後輩ちゃん,"Coba pikirkan sekarang Fuyu ingin apa, Kouhai-chan."
+3019011020400,愛依,"お、おぉ……！
+なかなか難しそうですね……！","Oh, oh……!
+Kelihatan lumayan sulit ya……!"
+3019011020410,冬優子,"あら～？　不満～？
+困ってるって言うから先輩が助け船出してあげたのに","Ara~? Tidak puas~?
+Karena kamu bilang kesulitan senpai memberi bantuan padahal."
+3019011020420,冬優子,"今のなしにしてイチから全部あんたが考える
+ってことにしてもいいのよー","Yang barusan dibatalkan dan kamu memikirkan semuanya dari awal
+dijadikan begitu juga boleh lho."
+3019011020430,愛依,"わ、わかりました！
+全力で考えます！","Ba, baiklah!
+Aku pikirkan sekuat tenaga!"
+3019011020440,愛依,"えーと……
+冬優子先輩は今──","Anu……
+Fuyuko-senpai sekarang──"
+3019011020450,冬優子,……,……
+info,produce_events/301901102.json,,
+Translator,Batsu,,

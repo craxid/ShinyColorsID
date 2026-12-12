@@ -1,0 +1,34 @@
+id,name,text,trans
+0000000000000,プロデューサー,"おはよう……
+甘奈……","Selamat pagi……
+Amana……"
+1014001001110010,甘奈,"プロデューサーさん、どーしたの？
+なんか眠そうだねー","Produser-san, kenapa?
+Kamu kelihatan mengantuk."
+1014001001110020,甘奈,"無理してない？
+甘奈、心配だよー","Kamu tidak memaksakan diri?
+Amana khawatir."
+0000000000000,プロデューサー,（心配してくれているのか……）,(Dia mengkhawatirkanku……)
+select,,ちょっと忙しいだけ,Hanya sedikit sibuk.
+select,,大丈夫だ,Aku baik-baik saja.
+select,,寝れなくて起きてた,"Aku tidak bisa tidur,
+jadi tetap terjaga."
+1014001001110030,甘奈,甘奈たちのためにがんばってくれてるんだよね？,"Kamu berusaha untuk kami, kan?"
+1014001001110040,甘奈,"嬉しいけど、身体は大事にしてほしいかな？
+倒れちゃったら悲しいもん","Aku senang, tapi maukah kamu menjaga badanmu?
+Kalau kamu tumbang, aku sedih."
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Bagus, obrolannya menyenangkan.)"
+1014001001110050,甘奈,"そうかなー？
+無理だけはしないでね？","Begitu, ya?
+Jangan memaksakan diri, ya?"
+1014001001110060,甘奈,"甘奈にできることがあったら
+なんでも言ってね","Kalau ada yang bisa Amana lakukan,
+katakan saja apa pun."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, obrolannya lumayan lancar.)"
+1014001001110070,甘奈,"そんな～
+もしかして、全然寝てないの？","Ya ampun.
+Jangan-jangan kamu tidak tidur sama sekali?"
+1014001001110080,甘奈,ちゃんと寝なきゃだよー！,Kamu harus tidur dengan benar!
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh... gawat. Harusnya aku bilang hal lain...)
+info,produce_communications/101400100111.json,,
+Translator,Aria,,

@@ -1,0 +1,64 @@
+id,name,text,trans
+2017004110010,あさひ,～♪,~♪
+0000000000000,プロデューサー,"あれ、あさひ
+ここで降りなくていいのか？","Lho, Asahi.
+Kamu nggak turun di sini?"
+2017004110020,あさひ,今日はいいんす,Hari ini nggak usah
+2017004110030,あさひ,ちょっとやりたいことがあるんすよ！,Ada hal yang mau kulakukan lho!
+0000000000000,プロデューサー,買い物とかか？,Belanja atau semacamnya ya?
+2017004110040,あさひ,違うっすよ～、景色が見たいんす！,"Bukan lho~, aku mau lihat pemandangan!"
+0000000000000,プロデューサー,"景色……あぁ、そういえばさっきも
+ずっと窓の外見てたな","Pemandangan…… Oh, iya juga tadi
+kamu terus lihat luar jendela ya"
+0000000000000,プロデューサー,今日、天気いいしな,Hari ini cuacanya bagus soalnya
+2017004110050,あさひ,"そっす！　だからいつも行かないところまで行って
+もっと景色が見たいんすよ！","Iya! Makanya aku mau pergi sampai tempat yang biasanya nggak kudatangi
+dan lihat pemandangan lebih banyak lho!"
+2017004110060,あさひ,面白いもの、見れるっすかね～♪,Hal seru bisa kulihat nggak ya~♪
+0000000000000,プロデューサー,いい景色が見られたら今度話聞かせてくれ,"Kalau bisa lihat pemandangan bagus, kapan-kapan ceritain ya"
+2017004110070,あさひ,ッ……今度？,……Kapan-kapan?
+0000000000000,プロデューサー,え？　ああ、今度時間があるときに──,"Eh? Iya, kapan-kapan pas ada waktu──"
+2017004110080,あさひ,"そんな必要ないっすよ
+プロデューサーさんも行くんすから","Nggak perlu kayak gitu kok.
+Soalnya Produser-san juga pergi"
+0000000000000,プロデューサー,お、おぉ、そうか……ちょっと待ってくれるか,"O-oh, gitu ya…… Tunggu sebentar ya"
+0000000000000,プロデューサー,（急ぎの仕事は……なかったか……）,(Kerjaan mendesak…… Nggak ada ya……)
+0000000000000,プロデューサー,"（それなら、あさひのことをより深く知る
+いい機会かもしれないな……）","(Kalau gitu ini mungkin kesempatan bagus
+buat kenal Asahi lebih dalam ya……)"
+0000000000000,プロデューサー,わかった、行こう,"Siap, ayo pergi"
+2017004110090,あさひ,もっと景色が見やすい場所、探すっすよ！,Ayo cari tempat yang pemandangannya lebih gampang dilihat ya!
+2017004110100,あさひ,"お！　プロデューサーさん！
+あっち見てほしいっす！","Oh! Produser-san!
+Lihat ke sana dong!"
+2017004110110,あさひ,同じ形の家が何軒も並んでるっすよ！,Rumah bentuknya sama berderet banyak lho!
+0000000000000,プロデューサー,"おぉ、ホントだ！
+家自体もちょっと変わった形だし、目立つな","Oh, benar!
+Rumahnya sendiri bentuknya agak aneh, jadi mencolok ya"
+0000000000000,プロデューサー,"それにしても相当長く続いているな……
+あれだけ並ぶと壮観だ","Tapi deretannya panjang banget ya……
+Kalau berderet segitu megah ya"
+2017004110120,あさひ,お城の壁みたいっすね！,Kayak dinding kastel ya!
+0000000000000,プロデューサー,城壁か……なるほどそう見えたのか……,Dinding kastel ya…… Gitu ya kelihatannya gitu……
+2017004110130,あさひ,プロデューサーさんにはどう見えたっすか？,Buat Produser-san kelihatannya gimana?
+0000000000000,プロデューサー,"俺はせいぜい『家が並んでる』くらいにしか
+思わなかったよ──","Aku paling cuma mikir ‘rumahnya berderet’
+aja lho──"
+2017004110140,あさひ,"──あ！　プロデューサーさん！
+後ろ後ろ！　後ろの方見てほしいっす！","──Oh! Produser-san!
+Belakang, belakang! Lihat arah belakang dong!"
+0000000000000,プロデューサー,お、どれどれ,"Oh, mana, mana?"
+2017004110150,あさひ,あれなんすけどね──,Itu nih ya──
+0000000000000,プロデューサー,終点まで来ちゃったな,Kita sampai stasiun terakhir ya
+2017004110160,あさひ,あはは！　色々と見られて楽しかったっすね！,"Ahaha! Bisa lihat macam-macam, seru ya!"
+0000000000000,プロデューサー,"ああ、そうだな
+あさひのものの見方がわかったし、楽しかったよ","Iya, iya.
+Aku jadi paham cara Asahi melihat sesuatu, dan seru lho"
+2017004110170,あさひ,"わたしもプロデューサーさんの見方
+色々知れて面白かったっす","Aku juga jadi tahu macam-macam
+cara Produser-san melihat, seru"
+2017004110180,あさひ,"プロデューサーさん、次はどこ行きたいっすか？
+わたしはも～っと遠くまで行ってみたいっす！","Produser-san, berikutnya mau pergi ke mana?
+Aku mau coba pergi lebih jauh lagi!"
+info,produce_events/201700411.json,,
+Translator,Autumn Cloud,,

@@ -1,0 +1,41 @@
+id,name,text,trans
+0000000000000,プロデューサー,（うーん……どうしようかな、これ……）,(Hmm...... bagaimana ini......)
+1016001000910010,千雪,"おはようございます
+……あら、プロデューサーさん、そのハンカチ……","Selamat pagi
+......Wah, Produser-san, saputangan itu......"
+0000000000000,プロデューサー,"ああ、アイドル番組のディレクターからもらったんだ
+テレビ局のマスコットグッズらしいんだが……","Ah, diberikan sutradara acara idol
+Katanya barang maskot stasiun TV sih......"
+1016001000910020,千雪,"わぁ、そうなんですね……
+すごく可愛い……！","Waa, begitu ya......
+Sangat lucu......!"
+select,,"……千雪、
+よかったら使うか？","......Chiyuki
+kalau mau pakai?"
+select,,"そんなに
+気に入ったのか？","Sebegitu
+sukanya?"
+select,,"俺にはあまり
+わからないが……","Aku tidak terlalu
+paham sih......"
+1016001000910030,千雪,えっ、いいんですか？,"Eh, boleh?"
+1016001000910040,千雪,"きゃ～っありがとうございます！
+ふふっ、今日から使っちゃいます……♪","Kya~ terima kasih!
+Fufu, mulai hari ini saya pakai......♪"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Baik, bisa mengobrol dengan menyenangkan)"
+1016001000910050,千雪,"い、いえ、その……
+とっても可愛いハンカチなので、つい……","Ti-tidak, itu......
+karena saputangannya sangat lucu jadi tanpa sadar......"
+1016001000910060,千雪,"なんだか、はしゃいじゃいましたね……
+恥ずかしい～……","Rasanya jadi bersemangat ya......
+Malu sekali~......"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Ya, bisa mengobrol biasa ya)"
+1016001000910070,千雪,"ええ～
+こんなに可愛いのに……","Eeh~
+Padahal selucu ini......"
+1016001000910080,千雪,"プロデューサーさん
+そんなこと言っちゃ、この子がかわいそうですよ？","Produser-san
+kalau bilang begitu anak ini kasihan lho?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Ugh...... gawat. Seharusnya mengatakan hal lain......)
+info,produce_communications/101600100091.json,,
+Translator,Edits - Tuna/Doodle,,

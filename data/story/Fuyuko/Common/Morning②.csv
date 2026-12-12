@@ -1,0 +1,40 @@
+id,name,text,trans
+0000000000000,プロデューサー,そういえば、ユニットのみんなとは上手くやれてるのか？,"Ngomong-ngomong, kamu bisa akur dengan semua orang di unit?"
+1018001000210010,冬優子,"はい！
+あさひちゃんも愛依ちゃんもすっごく可愛くて……","Iya!
+Asahi-chan dan Mei-chan sangat lucu……"
+1018001000210020,冬優子,"こんな可愛い子たちと一緒のユニットでいいのかなって、
+ちょっと不安になっちゃいます……えへへ","Saya jadi sedikit cemas, apa nggak apa-apa berada di unit bersama
+anak-anak selucu ini…… ehehe."
+0000000000000,プロデューサー,"そんなふうに言うことないんだぞ
+だって……","Kamu nggak perlu bilang begitu.
+Soalnya……"
+select,,期待してるんだからな,Aku mengharapkanmu.
+select,,"冬優子も
+可愛いんだからな","Fuyuko juga
+lucu."
+select,,最年長なんだからな,"Karena kamu yang
+paling tua."
+1018001000210030,冬優子,"期待……
+ふゆに期待、ですか……？","Harapan……
+Harapan kepada saya……?"
+1018001000210040,冬優子,"……えへへっ！　ありがとうございます！
+そう言われたら、弱音なんて言ってられないですね！","……Ehehe! Terima kasih!
+Kalau dibilang begitu, saya nggak bisa mengeluh, ya!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, kami bisa bicara dengan menyenangkan.)"
+1018001000210050,冬優子,"そ、そんな……！
+ふゆなんて、みんなに比べたらまだまだ……","B-begitu……!
+Saya dibandingkan semua orang masih jauh……"
+1018001000210060,冬優子,"……でも、プロデューサーさんのこと……
+信じて、ますからね……？","……Tapi saya……
+percaya kepada Produser-san, ya……?"
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bisa bicara biasa, ya?)"
+1018001000210070,冬優子,"最年長……
+確かに、ふゆが一番年上、ですもんね……","Paling tua……
+Memang saya yang paling tua, ya……"
+1018001000210080,冬優子,"お姉さんなんだから……
+ちゃんとしないと、ですよね……","Karena saya onee-san……
+saya harus bersikap benar, ya……"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Seharusnya aku bilang hal lain……)
+info,produce_communications/101800100021.json,,
+Translator,Autumn Cloud,,

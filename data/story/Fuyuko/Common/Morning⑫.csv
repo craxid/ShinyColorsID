@@ -1,0 +1,33 @@
+id,name,text,trans
+1018001001210010,冬優子,ふふんふーんふーん,Hum hum hum.
+0000000000000,プロデューサー,"おはよう、冬優子
+朝から上機嫌だな","Selamat pagi, Fuyuko.
+Pagi-pagi suasana hatimu bagus, ya."
+1018001001210020,冬優子,"え……っ！？
+あ、あんた、今の聞いてたの！？","Eh……!?
+K-kamu mendengar yang barusan!?"
+0000000000000,プロデューサー,ああ、聞いてたけど……,"Iya, aku mendengarnya……"
+select,,よく声が出てたな,"Suaramu keluar dengan baik, ya."
+select,,楽しそうだな,"Kelihatannya menyenangkan, ya."
+select,,"いいことでも
+あったのか？","Ada hal bagus
+yang terjadi?"
+1018001001210030,冬優子,いや、そうじゃなくて……！,"Bukan, bukan begitu……!"
+1018001001210040,冬優子,"……ま、これからボイトレだし……
+そういうことにしてあげる！","……Yah, setelah ini latihan vokal……
+Anggap saja begitu!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, kami bisa bicara dengan menyenangkan.)"
+1018001001210050,冬優子,わざわざ言わなくていいっての,Nggak perlu repot-repot bilang begitu.
+1018001001210060,冬優子,"……プロデューサーのあんたが言うなら、
+そうかもしれないわね","……Kalau kamu yang Produser bilang begitu,
+mungkin memang begitu."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bisa bicara biasa, ya?)"
+1018001001210070,冬優子,"うっさい！
+あっても、あんたには絶対教えてあげないんだから！","Berisik!
+Walau ada, saya nggak akan pernah memberitahumu!"
+1018001001210080,冬優子,"せいぜいふゆに何があったのかなって、
+想像してればいいの！","Bayangkan saja
+apa yang terjadi pada saya!"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Seharusnya aku bilang hal lain……)
+info,produce_communications/101800100121.json,,
+Translator,Autumn Cloud,,

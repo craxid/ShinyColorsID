@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000,プロデューサー,"冬優子、何を読んでるんだ？
+これは……ギャル向けのファッション雑誌？","Fuyuko, kamu membaca apa?
+Ini…… majalah fesyen untuk gyaru?"
+1018001001410010,冬優子,"この前愛依と話しててね
+ふゆにこういうのが似合いそうってなったの","Waktu itu saat bicara dengan Mei,
+katanya yang seperti ini sepertinya cocok untuk saya."
+1018001001410020,冬優子,"ふゆは興味ないんだけど？
+お願いされたなら、着てみてあげようかなって","Saya nggak tertarik, sih?
+Tapi kalau diminta, saya pikir akan mencobanya."
+0000000000000,プロデューサー,（とか言いつつ、楽しそうだな……）,"(Dia bilang begitu, tapi kelihatannya senang……)"
+select,,"冬優子なら
+似合うだろうな","Kalau Fuyuko,
+pasti cocok."
+select,,あんまり似合わなそうだ,Sepertinya nggak terlalu cocok.
+select,,冬優子らしくないな,"Nggak seperti Fuyuko, ya."
+1018001001410030,冬優子,"ふふん、当然でしょ
+ふゆを誰だと思ってんのよ","Hehe, sudah jelas, kan?
+Kamu pikir saya siapa?"
+1018001001410040,冬優子,"愛依がかすんじゃうくらい、
+完璧に着こなしてやるんだから！","Saya akan memakainya dengan sempurna sampai
+Mei kalah pamor!"
+0000000000000,プロデューサー,（よし、楽しく話せたな）,"(Oke, kami bisa bicara dengan menyenangkan.)"
+1018001001410050,冬優子,ま、そうでしょうね,"Yah, memang begitu."
+1018001001410060,冬優子,"でも……
+たまには、着てあげてもいいかなって","Tapi……
+kadang-kadang saya pikir boleh juga memakainya."
+0000000000000,プロデューサー,（まぁ、普通に話せたかな）,"(Yah, kami bisa bicara biasa, ya?)"
+1018001001410070,冬優子,ふゆだってわかってるわよ、それくらい,Saya juga tahu hal sebesar itu.
+1018001001410080,冬優子,"でも、その可能性を切り開くのが
+プロデューサーってもんじゃないの？","Tapi bukankah membuka kemungkinan itu
+tugas Produser?"
+0000000000000,プロデューサー,（うっ……しまった。別のことを言えば良かったな……）,(Uh…… gawat. Seharusnya aku bilang hal lain……)
+info,produce_communications/101800100141.json,,
+Translator,Autumn Cloud,,

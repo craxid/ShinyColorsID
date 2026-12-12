@@ -1,0 +1,41 @@
+id,name,text,trans
+7901001040010,はづき,"残念ですね……。一次審査を突破できたんですし、
+この調子で、と思ったんですけど","Sayang ya…… Padahal dia bisa melewati seleksi pertama,
+kupikir dengan laju ini bisa, tapi"
+7901001040020,はづき,現実は、なかなか厳しいですね……,Kenyataannya cukup berat ya……
+7902001040010,社長,"しかし、新人アイドルと新人プロデューサーにしては、
+悪くない結果だった","Tapi buat idol baru dan Produser baru,
+hasilnya nggak buruk"
+0000000000000,プロデューサー,"でも、まだまだ先にも行けたと思うんです
+俺にもっと力があれば……！","Tapi menurutku kami masih bisa pergi lebih jauh.
+Kalau saja aku lebih kuat……!"
+7902001040020,社長,評価はしているが、弱音を聞きたいわけではないぞ,"Aku menghargainya sih, tapi aku nggak mau dengar keluhan lho"
+7902001040030,社長,"力が足りないのなら、彼女とともに
+これから成長していけばいいだけのことだ","Kalau kekuatanmu kurang,
+kamu tinggal tumbuh bareng dia mulai sekarang"
+0000000000000,プロデューサー,"……そうですね
+彼女に、会いに行ってきます","……Iya juga ya.
+Saya pergi menemuinya dulu"
+7902001040040,社長,ああ、行ってこい,"Iya, pergi sana"
+0000000000000,プロデューサー,すまない、二次審査は突破できなかった……,"Maaf, kamu nggak bisa melewati seleksi kedua……"
+7017001040010,あさひ,……,……
+7017001040020,あさひ,もう少しで見えそうだったんすけどね……,Padahal sedikit lagi kayaknya kelihatan……
+0000000000000,プロデューサー,見えそうだった？,Kayaknya kelihatan?
+7017001040030,あさひ,"あのステップ、もう少しで何か……
+これだってものが見えそうだったんす","Langkah itu, sedikit lagi ada sesuatu……
+Hal yang terasa ‘ini dia’ kayaknya kelihatan"
+7017001040040,あさひ,"ごめんなさいっす、プロデューサーさん
+色々教えてもらったのに","Maaf ya, Produser-san.
+Padahal aku sudah diajarin macam-macam"
+7017001040050,あさひ,"ダメだったのは、きっと
+何かを見つけられなかったから……","Gagalnya pasti
+karena aku nggak bisa nemuin sesuatu……"
+0000000000000,プロデューサー,"いや、あの時点で充分ステップの出来は良かった
+俺がもっと他に的確なアドバイスをしていれば……","Nggak, waktu itu langkahnya sudah cukup bagus kok.
+Kalau saja aku kasih saran lain yang lebih tepat……"
+7017001040060,あさひ,プロデューサーさんのせいじゃないっす,Bukan salah Produser-san kok
+7017001040070,あさひ,"わたしが気付けなかったから……
+なんかこう……モヤモヤするっす","Karena aku nggak sadar……
+Rasanya kayak…… mengganjal gitu"
+info,produce_events/701700104.json,,
+Translator,Autumn Cloud,,

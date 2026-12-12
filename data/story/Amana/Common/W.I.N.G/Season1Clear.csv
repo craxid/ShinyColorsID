@@ -1,0 +1,39 @@
+id,name,text,trans
+0000000000000,プロデューサー,"甘奈おめでとう！
+『W.I.N.G.』第１審査、合格だぞ","Amana, selamat!
+Kamu lulus penilaian pertama “W.I.N.G.”."
+7014001010010,甘奈,"え、合格！？
+そっか……よかったー","Eh, lulus!?
+Begitu…… syukurlah."
+0000000000000,プロデューサー,なんだか、嬉しいっていうよりも安心したって顔だな,Wajahmu lebih terlihat lega daripada senang.
+7014001010020,甘奈,"えへへ、そう見えちゃった？
+でも、プロデューサーさんの言う通りかな","Hehe, terlihat begitu?
+Tapi mungkin seperti kata Produser-san."
+0000000000000,プロデューサー,俺は納得できる結果だと思うけどな,Kurasa ini hasil yang bisa kuterima.
+7014001010030,甘奈,そーなの、かな？,"Begitu, ya?"
+0000000000000,プロデューサー,"あぁ、
+甘奈は、良くやってると思うぞ","Iya,
+kurasa Amana sudah melakukannya dengan baik."
+0000000000000,プロデューサー,"歌もダンスも良くできているし、
+ファンサービスだって申し分ない","Nyanyian dan tarianmu bagus,
+dan layanan penggemarmu juga tidak kurang."
+7014001010040,甘奈,え～買いかぶりすぎだよ～,"Eh, kamu terlalu memujiku."
+0000000000000,プロデューサー,"そんなことないさ
+甘奈を見ていたお客さん、みんな笑顔だった","Tidak begitu.
+Para penonton yang melihat Amana semua tersenyum."
+0000000000000,プロデューサー,"ステージの袖で見ていて、俺はうれしかったよ
+甘奈ならこの調子でどんどん進めるはずだって思えたんだ","Melihat dari sisi panggung, aku senang.
+Aku merasa Amana dengan semangat ini pasti bisa terus maju."
+7014001010050,甘奈,えへへ、ありがと！,"Hehe, terima kasih!"
+7014001010060,甘奈,"でも、プロデューサーさんにそう言われると
+本当にいけそうな気がしてきちゃうね","Tapi kalau Produser-san bilang begitu,
+aku jadi merasa benar-benar bisa."
+0000000000000,プロデューサー,いやいや、俺は確信して言ってるぞ！,"Tidak, tidak, aku mengatakannya dengan yakin!"
+7014001010070,甘奈,じゃあ、甘奈も期待しちゃおっかな,Kalau begitu Amana juga akan berharap.
+7014001010080,甘奈,甘奈、次のステージもがんばるね,Amana akan berusaha juga di panggung berikutnya.
+7014001010090,甘奈,"早速、レッスンしに行こっ
+プロデューサーさん、付き合ってくれる？","Ayo segera pergi latihan.
+Produser-san, maukah menemaniku?"
+0000000000000,プロデューサー,あぁ、もちろんだ！,"Iya, tentu saja!"
+info,produce_events/701400101.json,,
+Translator,,,

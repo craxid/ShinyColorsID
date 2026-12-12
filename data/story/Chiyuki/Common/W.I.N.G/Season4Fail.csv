@@ -1,0 +1,35 @@
+id,name,text,trans
+0000000000000,プロデューサー,そうですか……参加はできませんでしたか,Begitu ya…… tidak bisa ikut ya
+7901001080010,はづき,"……不参加って連絡が来たとき、
+聞き間違いかと思いました","……Saat kabar tidak ikut datang,\nsaya kira salah dengar"
+7901001080020,はづき,"私には、どうして彼女が参加できないのか
+ちっともわかりません……！",Saya sama sekali tidak paham\nkenapa dia tidak bisa ikut……!
+7902001080010,社長,"その気持ちはわかるが……これが結果なんだ
+受け入れるより他にあるまい","Perasaan itu saya paham, tapi…… ini hasilnya\nTidak ada pilihan selain menerimanya"
+7901001080030,はづき,"……私、きっとあの子のファンだったんですね
+だからこの結果が、悔しくてたまらないんです……",……Saya pasti penggemar anak itu ya\nKarena itu hasil ini membuat saya sangat kesal……
+0000000000000,プロデューサー,"俺もです。彼女のプロデューサーである俺自身が、
+誰よりも彼女のファンでしたから","Saya juga. Saya sendiri sebagai produsernya,\nlebih dari siapa pun adalah penggemarnya"
+0000000000000,プロデューサー,"……社長
+俺、彼女に会いに行ってきます",……Presiden\nSaya akan menemuinya
+7902001080020,社長,ああ、そうするといい,"Iya, lakukan itu"
+0000000000000,プロデューサー,"すまない、千雪……俺の力不足だ
+『W.I.N.G.』には、出られない","Maaf, Chiyuki…… ini kekurangan kekuatanku\nKamu tidak bisa tampil di 'W.I.N.G.'"
+7016001080010,千雪,"そうですか……
+ふふ、そうなんですね","Begitu ya……\nFufu, begitu rupanya"
+7016001080020,千雪,"でも、プロデューサーさんの力不足だなんてお言葉は、
+頷けないです","Tapi, kata-kata bahwa ini kekurangan kekuatan Produser-san,\nsaya tidak bisa menyetujuinya"
+0000000000000,プロデューサー,いや、千雪にはまったく非がないからな,"Tidak, Chiyuki sama sekali tidak bersalah"
+7016001080030,千雪,"いえ……きっと何か、
+足りないところがあるんだと思います",Tidak…… pasti ada\nbagian yang kurang dari saya
+7016001080040,千雪,"ふぅ～……
+でも、不思議です……","Fuu~……\nTapi, aneh ya……"
+7016001080050,千雪,私、悔しいって思ってるんだなって,Saya ternyata merasa kesal ya
+0000000000000,プロデューサー,無理をしなくて、いいんだぞ？,"Tidak perlu memaksakan diri, ya?"
+7016001080060,千雪,"ありがとうございます
+でも、大丈夫です","Terima kasih\nTapi, tidak apa-apa"
+7016001080070,千雪,"すっごく悔しいですし
+みなさんに、申し訳ないですけど……","Saya sangat kesal\ndan merasa bersalah ke semua orang, tapi……"
+7016001080080,千雪,笑顔だけは、忘れたくないですから,"Hanya senyum, saya tidak ingin melupakannya"
+info,produce_events/701600108.json,,
+Translator,Tuna/Doodle,,

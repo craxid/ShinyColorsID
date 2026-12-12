@@ -1,0 +1,135 @@
+id,name,text,trans
+0000000000000,プロデューサー,"（２８３プロダクションに入社して数か月……
+いよいよ俺が、アイドルをプロデュースする時が来た）","(Beberapa bulan sejak masuk 283 Production……
+Akhirnya waktunya aku memproduseri idol datang)"
+0000000000000,プロデューサー,"（ずっと憧れていた仕事をようやく任されたんだ、
+これから精一杯頑張るぞ！）","(Kerja yang selama ini kuimpikan akhirnya dipercayakan,
+mulai sekarang aku semangat sekuat tenaga!)"
+0000000000000,プロデューサー,"おはようございます！
+って、天井社長……？","Selamat pagi!
+Eh, Presiden Amai……?"
+1902001010010,社長,おはよう、お前を待っていたぞ,"Selamat pagi, aku menunggumu lho"
+0000000000000,プロデューサー,"（この２８３プロダクションを束ねる
+天井社長……あいかわらずダンディな雰囲気だ）","(Presiden Amai yang memimpin 283 Production ini……
+Suasananya tetap dandy ya)"
+1902001010020,社長,"お前には今日から、アイドルを
+プロデュースしてもらうと伝えていたが……","Kamu mulai hari ini
+kuminta memproduseri idol, sudah kusampaikan sih, tapi……"
+1902001010030,社長,"素晴らしい結果を期待させてもらう
+私は甘くないぞ","Aku nantikan hasil yang hebat.
+Aku nggak lunak lho"
+0000000000000,プロデューサー,は、はい！　よろしくお願いします！,I-iya! Mohon bantuannya!
+1902001010040,社長,よろしい。では、仕事の説明ははづきに任せて……,Bagus. Kalau gitu penjelasan kerjanya kuserahkan ke Hazuki……
+0000000000000,プロデューサー,？　はづきさんはどこにも……あっ！？,? Hazuki-san nggak ada di mana pun…… Oh!?
+0000000000000,プロデューサー,（そ、ソファの裏で誰かが倒れてる！？）,(A-ada orang tumbang di belakang sofa!?)
+1901001010010,はづき,"……ふわぁ～？
+なんですか～急に大きな声出して～……","……Huaa~?
+Ada apa~ tiba-tiba bersuara keras~……"
+1902001010050,社長,は、はづき……なぜ床で寝ているんだ,Ha-Hazuki…… Kenapa kamu tidur di lantai?
+1901001010020,はづき,"すみません、ソファへ着く前に
+眠気に負けてしまいまして～……","Maaf, sebelum sampai sofa
+saya kalah sama kantuk~……"
+1902001010060,社長,せっかくまじめな雰囲気を出したというのに……,Padahal sudah kubikin suasana serius……
+1902001010070,社長,"……ともかく！
+彼に仕事の説明をしてくれ","……Pokoknya!
+Jelasin kerjaannya ke dia"
+1901001010030,はづき,"はい、もちろんです
+プロデューサーさん、どうぞ～","Iya, tentu.
+Produser-san, silakan~"
+0000000000000,プロデューサー,"ありがとうございます
+……あいかわらず、わかりやすくまとまってますね、資料","Makasih banyak.
+……Dokumennya tetap dirangkum gampang dipahami ya"
+0000000000000,プロデューサー,（はづきさん、こういうところは頼れるんだよな……）,(Hazuki-san di bagian kayak gini bisa diandalkan ya……)
+1901001010040,はづき,"ありがとうございます
+それじゃあ、さっそくお仕事の説明に入りますね～","Makasih banyak.
+Kalau gitu langsung masuk penjelasan kerjaannya ya~"
+1901001010050,はづき,まず、今回のプロデュースの目標についてですが……,"Pertama soal target produseri kali ini sih, tapi……"
+1901001010060,はづき,"ワンダーアイドルノヴァ・グランプリ……
+通称『W.I.N.G.』への出場を目指してください","Wonder Idol Nova Grand Prix……
+Tolong incar tampil di yang biasa disebut ‘W.I.N.G.’ ya"
+0000000000000,プロデューサー,『W.I.N.G.』……ですか,‘W.I.N.G.’…… ya
+1901001010070,はづき,"はい
+新人アイドルの祭典とも言われる、すごいライブなんです","Iya.
+Itu live hebat yang juga disebut festival idol pendatang baru"
+1901001010080,はづき,"祭典と言われるだけあって、この『W.I.N.G.』は
+出場資格を手に入れるまでが厳しいんです……","Sesuai disebut festival, ‘W.I.N.G.’ ini
+sampai dapat kualifikasi tampilnya berat lho……"
+1901001010090,はづき,"エントリーしたアイドルは開催前まで、
+全４回のシーズンごとに審査を受けます","Idol yang daftar sampai sebelum acara,
+tiap musim total 4 kali menerima seleksi"
+1901001010100,はづき,"その時、一定のランクに達していないと、
+出場資格を失ってしまうんです","Waktu itu kalau nggak mencapai rank tertentu,
+kualifikasi tampilnya hilang lho"
+1901001010110,はづき,"ですので、精一杯頑張っていきましょ～！
+私もたくさんサポートさせていただきますね～","Makanya ayo semangat sekuat tenaga ya~!
+Saya juga bakal banyak mendukung lho~"
+1902001010080,社長,"……少しアドバイスをしておくが、
+お前は、２８３プロダクションのプロデューサーだ","……Kukasih saran sedikit ya,
+kamu itu Produser 283 Production"
+1902001010090,社長,"担当アイドルと他のアイドルたちを
+交流させることも重要になってくる","Membuat idol yang kamu tangani berinteraksi
+dengan idol lain juga bakal penting"
+1902001010100,社長,互いに影響しあうことで目指せる高みもあるだろう,"Dengan saling memengaruhi, ada ketinggian yang bisa diincar kan"
+1902001010110,社長,"まあ、まずは思うようにやってみるといい
+結果がついてくるかは、お前とアイドルの頑張り次第だ","Yah, pertama coba lakukan sesukamu aja.
+Hasilnya mengikuti atau nggak tergantung semangatmu dan idolnya"
+1901001010120,はづき,"では、そろそろお仕事に移ってもらいましょうか
+今回プロデュースするアイドルは──","Kalau gitu sebentar lagi pindah ke kerjaannya yuk.
+Idol yang diproduseri kali ini──"
+0000000000000,プロデューサー,"ふぅ……
+少し休憩するか","Fuh……
+Istirahat sebentar deh"
+0000000000000,プロデューサー,"（さすがにそう簡単に、
+ピンとくる子は見つからないよなぁ……）","(Memang nggak semudah itu
+nemu anak yang langsung terasa pas ya……)"
+0000000000000,プロデューサー,"あのモニターに映ってるCM、最近よく見るなぁ
+人気のアイドルだけあって、歌もダンスも本格的だな","CM yang tampil di monitor itu belakangan sering kulihat ya.
+Sesuai idol populer, lagu dan tariannya juga serius ya"
+1017001010010,？？？,よっ……ほっ……っと,Yop…… Hop…… Top
+0000000000000,プロデューサー,よし……そろそろ行こう──,Oke…… Sebentar lagi pergi deh──
+1017001010020,？？？,──ここは……こう？──,──Di sini…… Kayak gini?──
+0000000000000,プロデューサー,"（あの子、さっきから踊ってるな……
+ん？　でもあのダンス……！）","(Anak itu dari tadi menari ya……
+Hm? Tapi tarian itu……!)"
+1017001010030,？？？,──っと……うん、決まった！,"──Top…… Hm, berhasil!"
+0000000000000,プロデューサー,君、ちょっといいかな？,"Kamu, boleh sebentar nggak?"
+1017001010040,？？？,？　わたしっすか？,? Aku ya?
+0000000000000,プロデューサー,"ああ、さっきのダンスって、
+モニターで流れてたCMのやつだよね？　練習してたの？","Iya, tarian tadi itu
+yang CM-nya diputar di monitor kan? Kamu latihan ya?"
+1017001010050,？？？,"ううん、ちょっとやってみただけっすよ
+見てたら楽しそうだったんで！","Nggak, aku cuma coba lakukan aja kok.
+Pas lihat kelihatannya seru soalnya!"
+0000000000000,プロデューサー,"え？　それってつまり……
+その場で見て、マネしてみたってことなのか？","Eh? Itu artinya……
+Kamu lihat di tempat itu lalu menirunya ya?"
+1017001010060,？？？,はいっす！,Iya!
+0000000000000,プロデューサー,"（……簡単に言ってのけたけど、
+この子、すごいことをしている自覚はないのか……）","(……Dia bilang gampang sih,
+tapi anak ini nggak sadar dia melakukan hal hebat ya……)"
+0000000000000,プロデューサー,（もしかしたら……とんでもない才能を持ってるのかも）,(Jangan-jangan…… Dia punya bakat luar biasa ya)
+1017001010070,？？？,～♪,~♪
+0000000000000,プロデューサー,実は俺、こういうものなんだ,Sebenarnya aku orang kayak gini
+1017001010080,？？？,……,……
+1017001010090,？？？,『プロデューサー』……っすか？,‘Produser’…… ya?
+0000000000000,プロデューサー,"ああ、アイドルのプロデュースをしてるんだ
+君、もし良かったらアイドルになってみないか？","Iya, aku memproduseri idol.
+Kamu kalau mau coba jadi idol nggak?"
+1017001010100,？？？,アイドルって、どんなことするんすか？,Idol itu ngapain aja?
+0000000000000,プロデューサー,"さっき君がマネをしてた女の子のように
+ダンスしたり、歌を歌ったりするんだ","Kayak gadis yang tadi kamu tiru,
+menari dan nyanyi lho"
+0000000000000,プロデューサー,他には──,Terus lain──
+0000000000000,プロデューサー,──といった具合だね,──Kayak gitu deh
+1017001010110,？？？,……！,……!
+1017001010120,？？？,"面白そーっす！
+わたし、アイドルやってみたいっす！","Kelihatannya seru!
+Aku mau coba jadi idol!"
+0000000000000,プロデューサー,"そ、そうか！　ありがとう！
+これからよろしく！","Gi-gitu ya! Makasih!
+Mulai sekarang mohon bantuannya!"
+1017001010130,あさひ,"はい！　わたし、芹沢あさひっす！
+よろしくっす！","Iya! Aku Serizawa Asahi!
+Mohon bantuannya!"
+info,produce_events/101700101.json,,
+Translator,Cheez,,
